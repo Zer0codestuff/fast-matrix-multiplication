@@ -1,0 +1,43 @@
+symbolic cut 1 cached scalar entries CacheInfo(hits=0, misses=200, maxsize=None, currsize=200)
+symbolic cut 2 cached scalar entries CacheInfo(hits=0, misses=600, maxsize=None, currsize=600)
+symbolic cut 3 cached scalar entries CacheInfo(hits=2720, misses=1600, maxsize=None, currsize=1600)
+symbolic cut 4 cached scalar entries CacheInfo(hits=5440, misses=3200, maxsize=None, currsize=3200)
+symbolic cut 5 cached scalar entries CacheInfo(hits=16720, misses=5800, maxsize=None, currsize=5800)
+completion data 16 sec 5.8
+{
+  "d_min": 13,
+  "auxiliary": true,
+  "rank": "R_LITA(2d)-60d-7",
+  "additional_linear": "9*m + 1017",
+  "uniform_linear": "-d**3 + 42*d**2 + 890*d + 7*r + 926",
+  "phase_ledgers": {
+    "1": {
+      "('boundary', (0,), 12)": "17",
+      "('boundary', (1,), 8)": "6*m + 38",
+      "('boundary', (1,), 11)": "7*m + 47",
+      "phase_ops": "2*m + 233",
+      "physical_shift_ops": "32",
+      "separate_pivot_ops": "18",
+      "two_shifted_pivot_overlaps": [
+        "0",
+        "0"
+      ],
+      "residual_ops": "2*m + 183",
+      "fixed_arc_spliced": 33,
+      "residual_orbits_by_degree": {
+        "0": 126,
+        "1": 35
+      }
+    },
+    "2": {
+      "('boundary', (1,), 1)": "7*m + 30",
+      "phase_ops": "7*m + 784",
+      "dot_old_adjoint_ops": "34",
+      "auxiliary_coordinate_ops": "476",
+      "auxiliary_fixed_arc_orbits": 94,
+      "synthetic_extra_frontier": 230,
+      "rank_one_output_ops": "7*m + 43",
+      "sum_two_dots": 1
+    }
+  }
+}

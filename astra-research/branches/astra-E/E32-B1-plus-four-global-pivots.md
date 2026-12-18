@@ -1,0 +1,18 @@
+# E32: four additional exact global pair eliminations after B's boundary completion
+
+Over Q for every integer d>=13, with R_LITA(N)=(N^3+9N^2+17N+12)/3:
+
+    r_Q(2d-6, 2d-1, 2d) <= R_LITA(2d) - 60d - 7.
+
+This refines B's earlier `R_LITA−60d−3` straight completion, not the original E20 format: B's free C column removed a coordinate from the short axis. E20 then B's zero/merge removals are fully accounted before E32 starts. Pair maps are on the remaining terms, not on the raw source before the B deletions.
+
+Two mode-1 pair dependencies have 22 supporting orbits each (395/458 coefficient orbit checks), and preserve all raw coefficients ±1 in gauge with weight absorbed in the A factor. The third, on A⊗C as well, uses 809 orbits (9,906 coefficient equations, 200,228 nonzero aggregated entries). The mode-2/A⊗B relation has 325 orbits (8,961 equations, 168,998 nonzero aggregated entries). All exact zero in Q(m), m=d−6. Cubic orbits are involved only in the two dense relations. Their nonconstant coefficients are (m+6)/2 and signed multiples of (m+4)^2/(m+5); no pole at integer m≥7. The coefficient from each term to an orbit row is regularized as `(m-b)_(a+q-b) / (σ · (M0-a)_q)` prior to summing; term- and row-label pattern witnesses require at most seven ordinary names. Source certificates:
+- `E20-B1-symbolic-extra-pair-kernels.json` (small mode-1 dependencies).
+- `E20-B1-symbolic-extra-pair-kernel-j1-index2.json` and `E20-B1-symbolic-extra-pair-kernel-j2-index0.json`.
+- `E20-B1-symbolic-compatibility.json` (cross-axis compatibility entirely in Q(m)).
+
+Choose three mode-1 pivots: boundary f0 slot 12, f1 slot 8 and f1 slot 11. The pivot minor determinant is −1. The mode-2 relation vanishes on all three, and its coefficient at f1 slot 1 is +1. It stays valid after the three prior removals: the contractions between the mode-2 coefficient and each mode-1 coefficient row, weighted by the A form, vanish exactly. The supports of the two small rows are disjoint from the mode-2 row; for the dense row the contraction touches 256 orbit labels and checks 8,216 nonzero source entries aggregated in 92 coefficient orbits.
+
+Exact check d19: 32×38×37 with 21,695 products, 2,024,280,064 Brent coefficients and three noncommutative block trials, zero violations; uncompressed SHA-256 `1504f925af803812d624a0181ed95a2c60ba42b74468c7e2814193057f5fc564`. Exact check d24: 42×48×47 with 42,605 products, 8,977,941,504 coefficients and three noncommutative block trials, zero violations; SHA-256 `c2de2ccdfa9a446f81aede3a5f6c3c9fa5d3a3f34809a6d3c49ba950e6b1a33f`. Earlier d19 two-pivot intermediate 21,697 also passed full verification. B's optimized separate d19 circuit compiles the four updates into 166,732 linear operations (3,552 exact output checks); see `../astra-B/B60-E-PAIR-COMPILED-d19-cumulative4-lift-fold.json`.
+
+No new one-mode pair elimination remains at d19 in this decomposition: all three post-minus-four pair maps have rank 3,473/3,473 on the subgroup fixing three marked ordinary names, modulo 65,521. These are sound lower bounds over Q: entries are exact orbit coefficients before reduction, and the sketch is an explicitly linear map on the coefficient rows. Any nonzero full pair-kernel vector can be renamed so that one nonzero entry's ≤3 ordinary names are fixed, and averaging over the rest preserves that entry. This extends to all but finitely many d by a stable rational-function minor, but not every integer d is claimed for the lower bound. After B1 but before the four new corrections the same quotient ranks detected exactly 0,3,1 dependencies in the three modes. This rules out further single-factor pair update, not all rank improvements.

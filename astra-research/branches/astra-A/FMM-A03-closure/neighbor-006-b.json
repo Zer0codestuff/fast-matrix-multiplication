@@ -1,0 +1,37 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "old_rank": 313,
+  "new_rank": null,
+  "stats": {
+    "0,1": {
+      "groups_k0": 8,
+      "groups_k1": 7,
+      "paired_groups": 56,
+      "support_gate_passes": 77,
+      "modular_gate_passes": 1
+    },
+    "0,2": {
+      "groups_k0": 8,
+      "groups_k1": 24,
+      "paired_groups": 192,
+      "support_gate_passes": 208,
+      "pairs_that_share_terms": 5,
+      "modular_gate_passes": 10
+    },
+    "1,2": {
+      "groups_k0": 7,
+      "groups_k1": 24,
+      "paired_groups": 168,
+      "support_gate_passes": 209,
+      "modular_gate_passes": 7,
+      "pairs_that_share_terms": 3
+    }
+  },
+  "prime": 65521,
+  "coverage": "all nontrivial different-mode pairs; if overlap, assign common terms either way",
+  "input_sha256": "b520717e6d56181f87b4e87a7b9513232a421a30f05ae64cb5875f65a8318f3c"
+}

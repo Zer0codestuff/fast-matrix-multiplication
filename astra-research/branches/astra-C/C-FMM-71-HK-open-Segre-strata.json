@@ -1,0 +1,3339 @@
+[
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "component": [
+      2,
+      1
+    ],
+    "tested": 360,
+    "rejected": 355,
+    "rows": [
+      {
+        "fix": [
+          0,
+          1
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          2
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          3
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          4
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          5
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          6
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          7
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          8
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 1,
+        "potential": [
+          {
+            "common_basis": [
+              6,
+              8,
+              9
+            ],
+            "exceptions": [
+              null,
+              null
+            ],
+            "certificate": [
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  4,
+                  5,
+                  7,
+                  8
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 0,
+                "failed_collinearity": 0,
+                "tested_mask_count": 1,
+                "support": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  6,
+                  9
+                ],
+                "line_classes": [
+                  1,
+                  2,
+                  8,
+                  68,
+                  512
+                ]
+              },
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  0
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 1,
+                "failed_collinearity": 3,
+                "tested_mask_count": 5,
+                "support": [
+                  1,
+                  2,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "line_classes": [
+                  82,
+                  292,
+                  640
+                ]
+              }
+            ]
+          },
+          {
+            "common_basis": [
+              6,
+              9,
+              10
+            ],
+            "exceptions": [
+              null,
+              null
+            ],
+            "certificate": [
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  4,
+                  8,
+                  9
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 0,
+                "failed_collinearity": 0,
+                "tested_mask_count": 1,
+                "support": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  5,
+                  6,
+                  7
+                ],
+                "line_classes": [
+                  1,
+                  2,
+                  8,
+                  68,
+                  160
+                ]
+              },
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  0
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 1,
+                "failed_collinearity": 3,
+                "tested_mask_count": 5,
+                "support": [
+                  1,
+                  2,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "line_classes": [
+                  82,
+                  292,
+                  640
+                ]
+              }
+            ]
+          },
+          {
+            "common_basis": [
+              8,
+              9,
+              10
+            ],
+            "exceptions": [
+              null,
+              null
+            ],
+            "certificate": [
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  4,
+                  8,
+                  9
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 0,
+                "failed_collinearity": 0,
+                "tested_mask_count": 1,
+                "support": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  5,
+                  6,
+                  7
+                ],
+                "line_classes": [
+                  1,
+                  2,
+                  8,
+                  68,
+                  160
+                ]
+              },
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  0,
+                  7,
+                  9
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 29,
+                "failed_collinearity": 3,
+                "tested_mask_count": 33,
+                "support": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  8
+                ],
+                "line_classes": [
+                  14,
+                  16,
+                  32,
+                  256
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fix": [
+          1,
+          2
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          3
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          4
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          5
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          6
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          7
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          8
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          3
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          4
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          5
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          6
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          7
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          8
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          4
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          5
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          6
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          7
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          8
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          5
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          6
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          7
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          8
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          6
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          7
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          8
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          7
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          8
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          8
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 4,
+        "rejected": 2,
+        "potential": [
+          {
+            "common_basis": [
+              6,
+              9,
+              10
+            ],
+            "exceptions": [
+              null,
+              null
+            ],
+            "certificate": [
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  3,
+                  8,
+                  9
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 0,
+                "failed_collinearity": 0,
+                "tested_mask_count": 1,
+                "support": [
+                  0,
+                  1,
+                  2,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "line_classes": [
+                  2,
+                  4,
+                  16,
+                  33,
+                  192
+                ]
+              },
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  5
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 13,
+                "failed_collinearity": 3,
+                "tested_mask_count": 17,
+                "support": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "line_classes": [
+                  7,
+                  328,
+                  640
+                ]
+              }
+            ]
+          },
+          {
+            "common_basis": [
+              8,
+              9,
+              10
+            ],
+            "exceptions": [
+              null,
+              null
+            ],
+            "certificate": [
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  3,
+                  8,
+                  9
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 0,
+                "failed_collinearity": 0,
+                "tested_mask_count": 1,
+                "support": [
+                  0,
+                  1,
+                  2,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "line_classes": [
+                  2,
+                  4,
+                  16,
+                  33,
+                  192
+                ]
+              },
+              {
+                "possible": true,
+                "forbidden_pins": [
+                  5,
+                  7,
+                  9
+                ],
+                "conflicting_rank_bounds": 0,
+                "failed_cardinality": 13,
+                "failed_collinearity": 3,
+                "tested_mask_count": 17,
+                "support": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  6,
+                  8
+                ],
+                "line_classes": [
+                  7,
+                  8,
+                  64,
+                  256
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fix": [
+          8,
+          9
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          8,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          8,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          9,
+          10
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          9,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          10,
+          11
+        ],
+        "old_support": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      }
+    ]
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "component": [
+      2,
+      2
+    ],
+    "tested": 478,
+    "rejected": 478,
+    "rows": [
+      {
+        "fix": [
+          0,
+          1
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          2
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          3
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          4
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          5
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          6
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          7
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          8
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          2
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          3
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 16,
+        "rejected": 16,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          4
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          5
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          6
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          7
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          8
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          3
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 16,
+        "rejected": 16,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          4
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          5
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          6
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          7
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          8
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          4
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 20,
+        "rejected": 20,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          5
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 20,
+        "rejected": 20,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          6
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          7
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 16,
+        "rejected": 16,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          8
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 16,
+        "rejected": 16,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          5
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          6
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          7
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          8
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          6
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          7
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          8
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          7
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          8
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          8
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          8,
+          9
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          8,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          8,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          9,
+          10
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          9,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          10,
+          11
+        ],
+        "old_support": [
+          1,
+          2,
+          7,
+          10
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      }
+    ]
+  },
+  {
+    "src": "2x2x3_m11_cr20_cn20_ZT_reduced.json",
+    "component": [
+      2,
+      2
+    ],
+    "tested": 462,
+    "rejected": 462,
+    "rows": [
+      {
+        "fix": [
+          0,
+          1
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          2
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          3
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          4
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          5
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          6
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          7
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          8
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          0,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          2
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          3
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          4
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          5
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          6
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          7
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          8
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          1,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          3
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          4
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          5
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          6
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          7
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          8
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          2,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          4
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          5
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          6
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          7
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          8
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 20,
+        "rejected": 20,
+        "potential": []
+      },
+      {
+        "fix": [
+          3,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          5
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          6
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          7
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          8
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          4,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          6
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          7
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          8
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 20,
+        "rejected": 20,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          5,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          7
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          8
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 8,
+        "rejected": 8,
+        "potential": []
+      },
+      {
+        "fix": [
+          6,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 1,
+        "rejected": 1,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          8
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          7,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          8,
+          9
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          8,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          8,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          9,
+          10
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 10,
+        "rejected": 10,
+        "potential": []
+      },
+      {
+        "fix": [
+          9,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      },
+      {
+        "fix": [
+          10,
+          11
+        ],
+        "old_support": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "checked": 4,
+        "rejected": 4,
+        "potential": []
+      }
+    ]
+  }
+]

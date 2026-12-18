@@ -1,0 +1,155 @@
+{
+  "format": [
+    13,
+    14,
+    14
+  ],
+  "rank": 1537,
+  "source": "13x14x14_m1537_Q.txt.gz",
+  "weight_scalings": 756,
+  "same_tensor_verified_by_form_equality": true,
+  "sign_negation_free": true,
+  "mode0": "independent canonical sums with scalar cache",
+  "mode1": "shared parallel signed pairs with scalar cache",
+  "mode2": "shared proportional pairs with scalar cache",
+  "results": {
+    "0": {
+      "additions": 85656,
+      "scalars": 4579,
+      "total_linear": 90235,
+      "slots": [
+        {
+          "additions": 26630,
+          "scalars": 1437,
+          "ops": 28067,
+          "source_inputs": 182,
+          "source_outputs": 1537,
+          "interned_pair_keys": 0,
+          "orientation": "direct",
+          "matrix_source_additions": 26630,
+          "matrix_source_scalars": 1437,
+          "circuit_additions": 26630,
+          "circuit_ops": 28067
+        },
+        {
+          "additions": 29419,
+          "scalars": 1229,
+          "ops": 30648,
+          "source_inputs": 196,
+          "source_outputs": 1537,
+          "interned_pair_keys": 0,
+          "orientation": "direct",
+          "matrix_source_additions": 29419,
+          "matrix_source_scalars": 1229,
+          "circuit_additions": 29419,
+          "circuit_ops": 30648
+        },
+        {
+          "additions": 28252,
+          "scalars": 1157,
+          "ops": 29409,
+          "source_inputs": 182,
+          "source_outputs": 1537,
+          "interned_pair_keys": 0,
+          "orientation": "direct",
+          "matrix_source_additions": 28252,
+          "matrix_source_scalars": 1157,
+          "circuit_additions": 29607,
+          "circuit_ops": 30764
+        }
+      ]
+    },
+    "1": {
+      "additions": 22198,
+      "scalars": 5512,
+      "total_linear": 27710,
+      "slots": [
+        {
+          "additions": 6944,
+          "scalars": 1722,
+          "ops": 8666,
+          "source_inputs": 182,
+          "source_outputs": 1537,
+          "interned_pair_keys": 70017,
+          "orientation": "direct",
+          "matrix_source_additions": 6944,
+          "matrix_source_scalars": 1722,
+          "circuit_additions": 6944,
+          "circuit_ops": 8666
+        },
+        {
+          "additions": 7092,
+          "scalars": 1532,
+          "ops": 8624,
+          "source_inputs": 196,
+          "source_outputs": 1537,
+          "interned_pair_keys": 71176,
+          "orientation": "direct",
+          "matrix_source_additions": 7092,
+          "matrix_source_scalars": 1532,
+          "circuit_additions": 7092,
+          "circuit_ops": 8624
+        },
+        {
+          "additions": 6807,
+          "scalars": 1502,
+          "ops": 8309,
+          "source_inputs": 182,
+          "source_outputs": 1537,
+          "interned_pair_keys": 63461,
+          "orientation": "direct",
+          "matrix_source_additions": 6807,
+          "matrix_source_scalars": 1502,
+          "circuit_additions": 8162,
+          "circuit_ops": 9664
+        }
+      ]
+    },
+    "2": {
+      "additions": 15645,
+      "scalars": 5434,
+      "total_linear": 21079,
+      "slots": [
+        {
+          "additions": 4875,
+          "scalars": 1615,
+          "ops": 6490,
+          "source_inputs": 182,
+          "source_outputs": 1537,
+          "interned_pair_keys": 184960,
+          "orientation": "direct",
+          "matrix_source_additions": 4875,
+          "matrix_source_scalars": 1615,
+          "circuit_additions": 4875,
+          "circuit_ops": 6490
+        },
+        {
+          "additions": 4854,
+          "scalars": 1567,
+          "ops": 6421,
+          "source_inputs": 196,
+          "source_outputs": 1537,
+          "interned_pair_keys": 184287,
+          "orientation": "direct",
+          "matrix_source_additions": 4854,
+          "matrix_source_scalars": 1567,
+          "circuit_additions": 4854,
+          "circuit_ops": 6421
+        },
+        {
+          "additions": 4561,
+          "scalars": 1496,
+          "ops": 6057,
+          "source_inputs": 182,
+          "source_outputs": 1537,
+          "interned_pair_keys": 164851,
+          "orientation": "direct",
+          "matrix_source_additions": 4561,
+          "matrix_source_scalars": 1496,
+          "circuit_additions": 5916,
+          "circuit_ops": 7412
+        }
+      ]
+    }
+  }
+}

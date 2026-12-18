@@ -1,0 +1,139 @@
+{
+  "cap": 64,
+  "mode": "Q/Z",
+  "all_sources_may_crop_in": true,
+  "include_55_and_formulas": true,
+  "rounds": 7,
+  "result": {
+    "16x17x17": {
+      "rank": 2546,
+      "comparison": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "source": "MatMulCatalog-noncommutative-Q/Z",
+        "count": 2546
+      }
+    },
+    "16x16x17": {
+      "rank": 2385,
+      "comparison": {
+        "shape": [
+          16,
+          16,
+          17
+        ],
+        "source": "MatMulCatalog-noncommutative-Q/Z",
+        "count": 2385
+      }
+    },
+    "32x33x33": {
+      "rank": 15939,
+      "comparison": {
+        "shape": [
+          32,
+          33,
+          33
+        ],
+        "op": "crop",
+        "leaves": [
+          {
+            "shape": [
+              33,
+              33,
+              33
+            ],
+            "source": "E34-odd-uniform",
+            "count": 15939
+          }
+        ]
+      }
+    },
+    "32x32x33": {
+      "rank": 15204,
+      "comparison": {
+        "shape": [
+          32,
+          32,
+          33
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              1,
+              32,
+              32
+            ],
+            "source": "naive",
+            "count": 1024
+          },
+          {
+            "shape": [
+              32,
+              32,
+              32
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 14180
+          }
+        ]
+      }
+    },
+    "46x47x47": {
+      "rank": 42553,
+      "comparison": {
+        "shape": [
+          46,
+          47,
+          47
+        ],
+        "op": "crop",
+        "leaves": [
+          {
+            "shape": [
+              47,
+              47,
+              47
+            ],
+            "source": "E34-odd-uniform",
+            "count": 42553
+          }
+        ]
+      }
+    },
+    "46x46x47": {
+      "rank": 41174,
+      "comparison": {
+        "shape": [
+          46,
+          46,
+          47
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              1,
+              46,
+              46
+            ],
+            "source": "naive",
+            "count": 2116
+          },
+          {
+            "shape": [
+              46,
+              46,
+              46
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 39058
+          }
+        ]
+      }
+    }
+  }
+}

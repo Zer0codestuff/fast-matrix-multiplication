@@ -1,0 +1,94 @@
+{
+  "N": 33,
+  "d": 16,
+  "mode": "improved-oblique",
+  "shape": [
+    32,
+    32,
+    33
+  ],
+  "mask": [
+    0,
+    1
+  ],
+  "products": 14753,
+  "linear_upper": 121943,
+  "same_family_saving": 11348,
+  "steiner_alone_saving": 2328,
+  "precise_operations": [
+    {
+      "steiner": false,
+      "normalized_and_deferred": false,
+      "direct": [
+        {
+          "A": 35931,
+          "S": 3263
+        },
+        {
+          "A": 37104,
+          "S": 3010
+        },
+        {
+          "A": 35900,
+          "S": 3330
+        }
+      ],
+      "transposition_adjustment": 13697,
+      "output_unscale": 1056,
+      "linear": 133291
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": false,
+      "direct": [
+        {
+          "A": 35155,
+          "S": 3263
+        },
+        {
+          "A": 36328,
+          "S": 3010
+        },
+        {
+          "A": 35124,
+          "S": 3330
+        }
+      ],
+      "transposition_adjustment": 13697,
+      "output_unscale": 1056,
+      "linear": 130963
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": true,
+      "direct": [
+        {
+          "A": 34244,
+          "S": 1058
+        },
+        {
+          "A": 35431,
+          "S": 1073
+        },
+        {
+          "A": 34258,
+          "S": 2182
+        }
+      ],
+      "transposition_adjustment": 13697,
+      "output_unscale": 0,
+      "linear": 121943
+    }
+  ],
+  "explicit_zero_tags": 1192,
+  "fill_ranks": [
+    16,
+    16
+  ],
+  "full_exact_output_checks": [
+    3168,
+    3168,
+    3168
+  ],
+  "field": "Q"
+}

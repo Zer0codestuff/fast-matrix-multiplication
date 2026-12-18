@@ -1,0 +1,1856 @@
+[
+  {
+    "d": 20,
+    "anchor": 0,
+    "partner": 1,
+    "coefficient": "0",
+    "anchor_row_slope": "0",
+    "order": "sparse",
+    "preserve_zero_count": 81,
+    "preserve_pair_edges": 82,
+    "preserved_row_rank": 40,
+    "zero_row_rank": 40,
+    "pair_added_rank": 0,
+    "free_directions": 0,
+    "proposed": [],
+    "proposed_indices": []
+  },
+  {
+    "d": 20,
+    "anchor": 0,
+    "partner": 1,
+    "coefficient": "1",
+    "anchor_row_slope": "0",
+    "order": "sparse",
+    "preserve_zero_count": 0,
+    "preserve_pair_edges": 1,
+    "preserved_row_rank": 0,
+    "zero_row_rank": 0,
+    "pair_added_rank": 0,
+    "free_directions": 40,
+    "proposed": [
+      [
+        "compiled",
+        [],
+        258
+      ],
+      [
+        "compiled",
+        [],
+        268
+      ],
+      [
+        "compiled",
+        [],
+        3227
+      ],
+      [
+        "compiled",
+        [],
+        3499
+      ],
+      [
+        "compiled",
+        [],
+        3755
+      ],
+      [
+        "compiled",
+        [],
+        3995
+      ],
+      [
+        "compiled",
+        [],
+        4219
+      ],
+      [
+        "compiled",
+        [],
+        4427
+      ],
+      [
+        "compiled",
+        [],
+        4619
+      ],
+      [
+        "compiled",
+        [],
+        4795
+      ],
+      [
+        "compiled",
+        [],
+        4955
+      ],
+      [
+        "compiled",
+        [],
+        5099
+      ],
+      [
+        "compiled",
+        [],
+        5227
+      ],
+      [
+        "compiled",
+        [],
+        5339
+      ],
+      [
+        "compiled",
+        [],
+        5435
+      ],
+      [
+        "compiled",
+        [],
+        5515
+      ],
+      [
+        "compiled",
+        [],
+        5579
+      ],
+      [
+        "compiled",
+        [],
+        5627
+      ],
+      [
+        "compiled",
+        [],
+        5659
+      ],
+      [
+        "compiled",
+        [],
+        21064
+      ],
+      [
+        "compiled",
+        [],
+        21074
+      ],
+      [
+        "compiled",
+        [],
+        21076
+      ],
+      [
+        "compiled",
+        [],
+        21077
+      ],
+      [
+        "compiled",
+        [],
+        21084
+      ],
+      [
+        "compiled",
+        [],
+        21103
+      ],
+      [
+        "compiled",
+        [],
+        21122
+      ],
+      [
+        "compiled",
+        [],
+        21141
+      ],
+      [
+        "compiled",
+        [],
+        21160
+      ],
+      [
+        "compiled",
+        [],
+        21179
+      ],
+      [
+        "compiled",
+        [],
+        21198
+      ],
+      [
+        "compiled",
+        [],
+        21217
+      ],
+      [
+        "compiled",
+        [],
+        21236
+      ],
+      [
+        "compiled",
+        [],
+        21255
+      ],
+      [
+        "compiled",
+        [],
+        21274
+      ],
+      [
+        "compiled",
+        [],
+        21293
+      ],
+      [
+        "compiled",
+        [],
+        21312
+      ],
+      [
+        "compiled",
+        [],
+        21331
+      ],
+      [
+        "compiled",
+        [],
+        21350
+      ],
+      [
+        "compiled",
+        [],
+        25367
+      ],
+      [
+        "compiled",
+        [],
+        5679
+      ]
+    ],
+    "proposed_indices": [
+      258,
+      268,
+      3227,
+      3499,
+      3755,
+      3995,
+      4219,
+      4427,
+      4619,
+      4795,
+      4955,
+      5099,
+      5227,
+      5339,
+      5435,
+      5515,
+      5579,
+      5627,
+      5659,
+      21064,
+      21074,
+      21076,
+      21077,
+      21084,
+      21103,
+      21122,
+      21141,
+      21160,
+      21179,
+      21198,
+      21217,
+      21236,
+      21255,
+      21274,
+      21293,
+      21312,
+      21331,
+      21350,
+      25367,
+      5679
+    ],
+    "profile": {
+      "shape": [
+        34,
+        39,
+        40
+      ],
+      "products": 25324,
+      "linear": 190537,
+      "phase": [
+        54200,
+        55511,
+        80826
+      ],
+      "mode": "proportion",
+      "stats": {
+        "tape": "merge",
+        "deleted": 60,
+        "vanish_by_leg": {
+          "2": 42,
+          "0": 18
+        },
+        "zero_candidates": [
+          14,
+          0,
+          42
+        ],
+        "exact_zero_distinct": [
+          14,
+          0,
+          42
+        ],
+        "merge": [
+          {
+            "equal": 843,
+            "proportion": 1137,
+            "zero": 39,
+            "collision": 0
+          },
+          {
+            "equal": 150,
+            "proportion": 1132,
+            "zero": 19,
+            "collision": 0
+          },
+          {
+            "equal": 2103,
+            "proportion": 1164,
+            "zero": 173,
+            "collision": 0
+          }
+        ],
+        "groups": [
+          {
+            "leg": 0,
+            "groups": {
+              "2": 15
+            },
+            "zero_groups": 0,
+            "removed": 15
+          },
+          {
+            "leg": 1,
+            "groups": {
+              "2": 1
+            },
+            "zero_groups": 0,
+            "removed": 1
+          }
+        ]
+      },
+      "dense_output_checks": 1360,
+      "drop": [
+        [],
+        [],
+        []
+      ],
+      "shear": null
+    }
+  },
+  {
+    "d": 20,
+    "anchor": 1,
+    "partner": 0,
+    "coefficient": "0",
+    "anchor_row_slope": "0",
+    "order": "sparse",
+    "preserve_zero_count": 70,
+    "preserve_pair_edges": 3,
+    "preserved_row_rank": 40,
+    "zero_row_rank": 40,
+    "pair_added_rank": 0,
+    "free_directions": 0,
+    "proposed": [],
+    "proposed_indices": []
+  },
+  {
+    "d": 20,
+    "anchor": 1,
+    "partner": 0,
+    "coefficient": "1",
+    "anchor_row_slope": "0",
+    "order": "sparse",
+    "preserve_zero_count": 0,
+    "preserve_pair_edges": 0,
+    "preserved_row_rank": 0,
+    "zero_row_rank": 0,
+    "pair_added_rank": 0,
+    "free_directions": 40,
+    "proposed": [
+      [
+        "compiled",
+        [],
+        266
+      ],
+      [
+        "compiled",
+        [],
+        497
+      ],
+      [
+        "compiled",
+        [],
+        3519
+      ],
+      [
+        "compiled",
+        [],
+        5815
+      ],
+      [
+        "compiled",
+        [],
+        5822
+      ],
+      [
+        "compiled",
+        [],
+        6057
+      ],
+      [
+        "compiled",
+        [],
+        6069
+      ],
+      [
+        "compiled",
+        [],
+        6309
+      ],
+      [
+        "compiled",
+        [],
+        6533
+      ],
+      [
+        "compiled",
+        [],
+        6741
+      ],
+      [
+        "compiled",
+        [],
+        6933
+      ],
+      [
+        "compiled",
+        [],
+        7109
+      ],
+      [
+        "compiled",
+        [],
+        7269
+      ],
+      [
+        "compiled",
+        [],
+        7413
+      ],
+      [
+        "compiled",
+        [],
+        7541
+      ],
+      [
+        "compiled",
+        [],
+        7653
+      ],
+      [
+        "compiled",
+        [],
+        7749
+      ],
+      [
+        "compiled",
+        [],
+        7829
+      ],
+      [
+        "compiled",
+        [],
+        7893
+      ],
+      [
+        "compiled",
+        [],
+        7941
+      ],
+      [
+        "compiled",
+        [],
+        7973
+      ],
+      [
+        "compiled",
+        [],
+        21072
+      ],
+      [
+        "compiled",
+        [],
+        21385
+      ],
+      [
+        "compiled",
+        [],
+        21422
+      ],
+      [
+        "compiled",
+        [],
+        21446
+      ],
+      [
+        "compiled",
+        [],
+        21470
+      ],
+      [
+        "compiled",
+        [],
+        21494
+      ],
+      [
+        "compiled",
+        [],
+        21518
+      ],
+      [
+        "compiled",
+        [],
+        21542
+      ],
+      [
+        "compiled",
+        [],
+        21566
+      ],
+      [
+        "compiled",
+        [],
+        21590
+      ],
+      [
+        "compiled",
+        [],
+        21614
+      ],
+      [
+        "compiled",
+        [],
+        21638
+      ],
+      [
+        "compiled",
+        [],
+        21662
+      ],
+      [
+        "compiled",
+        [],
+        21686
+      ],
+      [
+        "compiled",
+        [],
+        21710
+      ],
+      [
+        "compiled",
+        [],
+        21734
+      ],
+      [
+        "compiled",
+        [],
+        21770
+      ],
+      [
+        "compiled",
+        [],
+        24954
+      ],
+      [
+        "compiled",
+        [],
+        7993
+      ]
+    ],
+    "proposed_indices": [
+      266,
+      497,
+      3519,
+      5815,
+      5822,
+      6057,
+      6069,
+      6309,
+      6533,
+      6741,
+      6933,
+      7109,
+      7269,
+      7413,
+      7541,
+      7653,
+      7749,
+      7829,
+      7893,
+      7941,
+      7973,
+      21072,
+      21385,
+      21422,
+      21446,
+      21470,
+      21494,
+      21518,
+      21542,
+      21566,
+      21590,
+      21614,
+      21638,
+      21662,
+      21686,
+      21710,
+      21734,
+      21770,
+      24954,
+      7993
+    ],
+    "profile": {
+      "shape": [
+        34,
+        39,
+        40
+      ],
+      "products": 25349,
+      "linear": 190780,
+      "phase": [
+        54301,
+        55525,
+        80954
+      ],
+      "mode": "proportion",
+      "stats": {
+        "tape": "merge",
+        "deleted": 50,
+        "vanish_by_leg": {
+          "2": 42,
+          "0": 8
+        },
+        "zero_candidates": [
+          6,
+          0,
+          42
+        ],
+        "exact_zero_distinct": [
+          6,
+          0,
+          42
+        ],
+        "merge": [
+          {
+            "equal": 851,
+            "proportion": 1142,
+            "zero": 41,
+            "collision": 0
+          },
+          {
+            "equal": 150,
+            "proportion": 1132,
+            "zero": 19,
+            "collision": 0
+          },
+          {
+            "equal": 2033,
+            "proportion": 1168,
+            "zero": 116,
+            "collision": 0
+          }
+        ],
+        "groups": [
+          {
+            "leg": 1,
+            "groups": {
+              "2": 1
+            },
+            "zero_groups": 0,
+            "removed": 1
+          }
+        ]
+      },
+      "dense_output_checks": 1360,
+      "drop": [
+        [],
+        [],
+        []
+      ],
+      "shear": null
+    }
+  },
+  {
+    "d": 20,
+    "anchor": 2,
+    "partner": 0,
+    "coefficient": "0",
+    "anchor_row_slope": "0",
+    "order": "sparse",
+    "preserve_zero_count": 59,
+    "preserve_pair_edges": 0,
+    "preserved_row_rank": 39,
+    "zero_row_rank": 39,
+    "pair_added_rank": 0,
+    "free_directions": 1,
+    "proposed": [
+      [
+        "compiled",
+        [],
+        3227
+      ]
+    ],
+    "proposed_indices": [
+      3227
+    ],
+    "profile": {
+      "shape": [
+        34,
+        39,
+        40
+      ],
+      "products": 25331,
+      "linear": 189837,
+      "phase": [
+        54342,
+        55322,
+        80173
+      ],
+      "mode": "proportion",
+      "stats": {
+        "tape": "merge",
+        "deleted": 68,
+        "vanish_by_leg": {
+          "2": 60,
+          "0": 8
+        },
+        "zero_candidates": [
+          6,
+          0,
+          8
+        ],
+        "exact_zero_distinct": [
+          6,
+          0,
+          8
+        ],
+        "merge": [
+          {
+            "equal": 897,
+            "proportion": 1162,
+            "zero": 41,
+            "collision": 0
+          },
+          {
+            "equal": 150,
+            "proportion": 1094,
+            "zero": 19,
+            "collision": 0
+          },
+          {
+            "equal": 1935,
+            "proportion": 1128,
+            "zero": 96,
+            "collision": 0
+          }
+        ],
+        "groups": [
+          {
+            "leg": 2,
+            "groups": {
+              "2": 1
+            },
+            "zero_groups": 0,
+            "removed": 1
+          }
+        ]
+      },
+      "dense_output_checks": 1360,
+      "drop": [
+        [],
+        [],
+        []
+      ],
+      "shear": null
+    }
+  },
+  {
+    "d": 20,
+    "anchor": 4,
+    "partner": 0,
+    "coefficient": "1",
+    "anchor_row_slope": "0",
+    "order": "sparse",
+    "preserve_zero_count": 0,
+    "preserve_pair_edges": 0,
+    "preserved_row_rank": 0,
+    "zero_row_rank": 0,
+    "pair_added_rank": 0,
+    "free_directions": 40,
+    "proposed": [
+      [
+        "compiled",
+        [],
+        258
+      ],
+      [
+        "compiled",
+        [],
+        276
+      ],
+      [
+        "compiled",
+        [],
+        325
+      ],
+      [
+        "compiled",
+        [],
+        3215
+      ],
+      [
+        "compiled",
+        [],
+        3227
+      ],
+      [
+        "compiled",
+        [],
+        3499
+      ],
+      [
+        "compiled",
+        [],
+        3755
+      ],
+      [
+        "compiled",
+        [],
+        3995
+      ],
+      [
+        "compiled",
+        [],
+        4427
+      ],
+      [
+        "compiled",
+        [],
+        4619
+      ],
+      [
+        "compiled",
+        [],
+        4795
+      ],
+      [
+        "compiled",
+        [],
+        4955
+      ],
+      [
+        "compiled",
+        [],
+        5099
+      ],
+      [
+        "compiled",
+        [],
+        5227
+      ],
+      [
+        "compiled",
+        [],
+        5339
+      ],
+      [
+        "compiled",
+        [],
+        5435
+      ],
+      [
+        "compiled",
+        [],
+        5515
+      ],
+      [
+        "compiled",
+        [],
+        5579
+      ],
+      [
+        "compiled",
+        [],
+        5627
+      ],
+      [
+        "compiled",
+        [],
+        5659
+      ],
+      [
+        "compiled",
+        [],
+        21131
+      ],
+      [
+        "compiled",
+        [],
+        21458
+      ],
+      [
+        "compiled",
+        [],
+        21887
+      ],
+      [
+        "compiled",
+        [],
+        22090
+      ],
+      [
+        "compiled",
+        [],
+        22426
+      ],
+      [
+        "compiled",
+        [],
+        22750
+      ],
+      [
+        "compiled",
+        [],
+        22774
+      ],
+      [
+        "compiled",
+        [],
+        22798
+      ],
+      [
+        "compiled",
+        [],
+        22822
+      ],
+      [
+        "compiled",
+        [],
+        22846
+      ],
+      [
+        "compiled",
+        [],
+        22870
+      ],
+      [
+        "compiled",
+        [],
+        22894
+      ],
+      [
+        "compiled",
+        [],
+        22918
+      ],
+      [
+        "compiled",
+        [],
+        22942
+      ],
+      [
+        "compiled",
+        [],
+        22966
+      ],
+      [
+        "compiled",
+        [],
+        22990
+      ],
+      [
+        "compiled",
+        [],
+        23014
+      ],
+      [
+        "compiled",
+        [],
+        23050
+      ],
+      [
+        "compiled",
+        [],
+        25055
+      ],
+      [
+        "compiled",
+        [],
+        5679
+      ]
+    ],
+    "proposed_indices": [
+      258,
+      276,
+      325,
+      3215,
+      3227,
+      3499,
+      3755,
+      3995,
+      4427,
+      4619,
+      4795,
+      4955,
+      5099,
+      5227,
+      5339,
+      5435,
+      5515,
+      5579,
+      5627,
+      5659,
+      21131,
+      21458,
+      21887,
+      22090,
+      22426,
+      22750,
+      22774,
+      22798,
+      22822,
+      22846,
+      22870,
+      22894,
+      22918,
+      22942,
+      22966,
+      22990,
+      23014,
+      23050,
+      25055,
+      5679
+    ],
+    "profile": {
+      "shape": [
+        34,
+        39,
+        40
+      ],
+      "products": 25350,
+      "linear": 190646,
+      "phase": [
+        54318,
+        55532,
+        80796
+      ],
+      "mode": "proportion",
+      "stats": {
+        "tape": "merge",
+        "deleted": 48,
+        "vanish_by_leg": {
+          "2": 40,
+          "0": 8
+        },
+        "zero_candidates": [
+          6,
+          0,
+          40
+        ],
+        "exact_zero_distinct": [
+          6,
+          0,
+          40
+        ],
+        "merge": [
+          {
+            "equal": 849,
+            "proportion": 1144,
+            "zero": 41,
+            "collision": 0
+          },
+          {
+            "equal": 150,
+            "proportion": 1132,
+            "zero": 19,
+            "collision": 0
+          },
+          {
+            "equal": 2209,
+            "proportion": 1146,
+            "zero": 115,
+            "collision": 0
+          }
+        ],
+        "groups": [
+          {
+            "leg": 1,
+            "groups": {
+              "2": 2
+            },
+            "zero_groups": 0,
+            "removed": 2
+          }
+        ]
+      },
+      "dense_output_checks": 1360,
+      "drop": [
+        [],
+        [],
+        []
+      ],
+      "shear": null
+    }
+  },
+  {
+    "d": 20,
+    "anchor": 0,
+    "partner": 2,
+    "coefficient": "1",
+    "anchor_row_slope": "0",
+    "order": "sparse",
+    "preserve_zero_count": 0,
+    "preserve_pair_edges": 1,
+    "preserved_row_rank": 0,
+    "zero_row_rank": 0,
+    "pair_added_rank": 0,
+    "free_directions": 40,
+    "proposed": [
+      [
+        "compiled",
+        [],
+        258
+      ],
+      [
+        "compiled",
+        [],
+        268
+      ],
+      [
+        "compiled",
+        [],
+        3227
+      ],
+      [
+        "compiled",
+        [],
+        3499
+      ],
+      [
+        "compiled",
+        [],
+        3755
+      ],
+      [
+        "compiled",
+        [],
+        3995
+      ],
+      [
+        "compiled",
+        [],
+        4219
+      ],
+      [
+        "compiled",
+        [],
+        4427
+      ],
+      [
+        "compiled",
+        [],
+        4619
+      ],
+      [
+        "compiled",
+        [],
+        4795
+      ],
+      [
+        "compiled",
+        [],
+        4955
+      ],
+      [
+        "compiled",
+        [],
+        5099
+      ],
+      [
+        "compiled",
+        [],
+        5227
+      ],
+      [
+        "compiled",
+        [],
+        5339
+      ],
+      [
+        "compiled",
+        [],
+        5435
+      ],
+      [
+        "compiled",
+        [],
+        5515
+      ],
+      [
+        "compiled",
+        [],
+        5579
+      ],
+      [
+        "compiled",
+        [],
+        5627
+      ],
+      [
+        "compiled",
+        [],
+        5659
+      ],
+      [
+        "compiled",
+        [],
+        21064
+      ],
+      [
+        "compiled",
+        [],
+        21074
+      ],
+      [
+        "compiled",
+        [],
+        21076
+      ],
+      [
+        "compiled",
+        [],
+        21077
+      ],
+      [
+        "compiled",
+        [],
+        21084
+      ],
+      [
+        "compiled",
+        [],
+        21103
+      ],
+      [
+        "compiled",
+        [],
+        21122
+      ],
+      [
+        "compiled",
+        [],
+        21141
+      ],
+      [
+        "compiled",
+        [],
+        21160
+      ],
+      [
+        "compiled",
+        [],
+        21179
+      ],
+      [
+        "compiled",
+        [],
+        21198
+      ],
+      [
+        "compiled",
+        [],
+        21217
+      ],
+      [
+        "compiled",
+        [],
+        21236
+      ],
+      [
+        "compiled",
+        [],
+        21255
+      ],
+      [
+        "compiled",
+        [],
+        21274
+      ],
+      [
+        "compiled",
+        [],
+        21293
+      ],
+      [
+        "compiled",
+        [],
+        21312
+      ],
+      [
+        "compiled",
+        [],
+        21331
+      ],
+      [
+        "compiled",
+        [],
+        21350
+      ],
+      [
+        "compiled",
+        [],
+        25367
+      ],
+      [
+        "compiled",
+        [],
+        5679
+      ]
+    ],
+    "proposed_indices": [
+      258,
+      268,
+      3227,
+      3499,
+      3755,
+      3995,
+      4219,
+      4427,
+      4619,
+      4795,
+      4955,
+      5099,
+      5227,
+      5339,
+      5435,
+      5515,
+      5579,
+      5627,
+      5659,
+      21064,
+      21074,
+      21076,
+      21077,
+      21084,
+      21103,
+      21122,
+      21141,
+      21160,
+      21179,
+      21198,
+      21217,
+      21236,
+      21255,
+      21274,
+      21293,
+      21312,
+      21331,
+      21350,
+      25367,
+      5679
+    ],
+    "profile": {
+      "shape": [
+        34,
+        39,
+        40
+      ],
+      "products": 25324,
+      "linear": 190540,
+      "phase": [
+        54200,
+        55511,
+        80829
+      ],
+      "mode": "proportion",
+      "stats": {
+        "tape": "merge",
+        "deleted": 60,
+        "vanish_by_leg": {
+          "2": 42,
+          "0": 18
+        },
+        "zero_candidates": [
+          14,
+          0,
+          42
+        ],
+        "exact_zero_distinct": [
+          14,
+          0,
+          42
+        ],
+        "merge": [
+          {
+            "equal": 843,
+            "proportion": 1137,
+            "zero": 39,
+            "collision": 0
+          },
+          {
+            "equal": 150,
+            "proportion": 1132,
+            "zero": 19,
+            "collision": 0
+          },
+          {
+            "equal": 2102,
+            "proportion": 1143,
+            "zero": 173,
+            "collision": 0
+          }
+        ],
+        "groups": [
+          {
+            "leg": 0,
+            "groups": {
+              "2": 15
+            },
+            "zero_groups": 0,
+            "removed": 15
+          },
+          {
+            "leg": 1,
+            "groups": {
+              "2": 1
+            },
+            "zero_groups": 0,
+            "removed": 1
+          }
+        ]
+      },
+      "dense_output_checks": 1360,
+      "drop": [
+        [],
+        [],
+        []
+      ],
+      "shear": null
+    }
+  },
+  {
+    "d": 20,
+    "anchor": 0,
+    "partner": 3,
+    "coefficient": "1",
+    "anchor_row_slope": "0",
+    "order": "sparse",
+    "preserve_zero_count": 0,
+    "preserve_pair_edges": 1,
+    "preserved_row_rank": 0,
+    "zero_row_rank": 0,
+    "pair_added_rank": 0,
+    "free_directions": 40,
+    "proposed": [
+      [
+        "compiled",
+        [],
+        258
+      ],
+      [
+        "compiled",
+        [],
+        268
+      ],
+      [
+        "compiled",
+        [],
+        3227
+      ],
+      [
+        "compiled",
+        [],
+        3499
+      ],
+      [
+        "compiled",
+        [],
+        3755
+      ],
+      [
+        "compiled",
+        [],
+        3995
+      ],
+      [
+        "compiled",
+        [],
+        4219
+      ],
+      [
+        "compiled",
+        [],
+        4427
+      ],
+      [
+        "compiled",
+        [],
+        4619
+      ],
+      [
+        "compiled",
+        [],
+        4795
+      ],
+      [
+        "compiled",
+        [],
+        4955
+      ],
+      [
+        "compiled",
+        [],
+        5099
+      ],
+      [
+        "compiled",
+        [],
+        5227
+      ],
+      [
+        "compiled",
+        [],
+        5339
+      ],
+      [
+        "compiled",
+        [],
+        5435
+      ],
+      [
+        "compiled",
+        [],
+        5515
+      ],
+      [
+        "compiled",
+        [],
+        5579
+      ],
+      [
+        "compiled",
+        [],
+        5627
+      ],
+      [
+        "compiled",
+        [],
+        5659
+      ],
+      [
+        "compiled",
+        [],
+        21064
+      ],
+      [
+        "compiled",
+        [],
+        21074
+      ],
+      [
+        "compiled",
+        [],
+        21076
+      ],
+      [
+        "compiled",
+        [],
+        21077
+      ],
+      [
+        "compiled",
+        [],
+        21084
+      ],
+      [
+        "compiled",
+        [],
+        21103
+      ],
+      [
+        "compiled",
+        [],
+        21122
+      ],
+      [
+        "compiled",
+        [],
+        21141
+      ],
+      [
+        "compiled",
+        [],
+        21160
+      ],
+      [
+        "compiled",
+        [],
+        21179
+      ],
+      [
+        "compiled",
+        [],
+        21198
+      ],
+      [
+        "compiled",
+        [],
+        21217
+      ],
+      [
+        "compiled",
+        [],
+        21236
+      ],
+      [
+        "compiled",
+        [],
+        21255
+      ],
+      [
+        "compiled",
+        [],
+        21274
+      ],
+      [
+        "compiled",
+        [],
+        21293
+      ],
+      [
+        "compiled",
+        [],
+        21312
+      ],
+      [
+        "compiled",
+        [],
+        21331
+      ],
+      [
+        "compiled",
+        [],
+        21350
+      ],
+      [
+        "compiled",
+        [],
+        25367
+      ],
+      [
+        "compiled",
+        [],
+        5679
+      ]
+    ],
+    "proposed_indices": [
+      258,
+      268,
+      3227,
+      3499,
+      3755,
+      3995,
+      4219,
+      4427,
+      4619,
+      4795,
+      4955,
+      5099,
+      5227,
+      5339,
+      5435,
+      5515,
+      5579,
+      5627,
+      5659,
+      21064,
+      21074,
+      21076,
+      21077,
+      21084,
+      21103,
+      21122,
+      21141,
+      21160,
+      21179,
+      21198,
+      21217,
+      21236,
+      21255,
+      21274,
+      21293,
+      21312,
+      21331,
+      21350,
+      25367,
+      5679
+    ],
+    "profile": {
+      "shape": [
+        34,
+        39,
+        40
+      ],
+      "products": 25324,
+      "linear": 190539,
+      "phase": [
+        54200,
+        55511,
+        80828
+      ],
+      "mode": "proportion",
+      "stats": {
+        "tape": "merge",
+        "deleted": 60,
+        "vanish_by_leg": {
+          "2": 42,
+          "0": 18
+        },
+        "zero_candidates": [
+          14,
+          0,
+          42
+        ],
+        "exact_zero_distinct": [
+          14,
+          0,
+          42
+        ],
+        "merge": [
+          {
+            "equal": 843,
+            "proportion": 1137,
+            "zero": 39,
+            "collision": 0
+          },
+          {
+            "equal": 150,
+            "proportion": 1132,
+            "zero": 19,
+            "collision": 0
+          },
+          {
+            "equal": 2102,
+            "proportion": 1143,
+            "zero": 173,
+            "collision": 0
+          }
+        ],
+        "groups": [
+          {
+            "leg": 0,
+            "groups": {
+              "2": 15
+            },
+            "zero_groups": 0,
+            "removed": 15
+          },
+          {
+            "leg": 1,
+            "groups": {
+              "2": 1
+            },
+            "zero_groups": 0,
+            "removed": 1
+          }
+        ]
+      },
+      "dense_output_checks": 1360,
+      "drop": [
+        [],
+        [],
+        []
+      ],
+      "shear": null
+    }
+  },
+  {
+    "d": 20,
+    "anchor": 0,
+    "partner": 1,
+    "coefficient": "0",
+    "anchor_row_slope": "1",
+    "order": "sparse",
+    "preserve_zero_count": 80,
+    "preserve_pair_edges": 84,
+    "preserved_row_rank": 40,
+    "zero_row_rank": 40,
+    "pair_added_rank": 0,
+    "free_directions": 0,
+    "proposed": [],
+    "proposed_indices": []
+  },
+  {
+    "d": 20,
+    "anchor": 0,
+    "partner": 1,
+    "coefficient": "0",
+    "anchor_row_slope": "-1",
+    "order": "sparse",
+    "preserve_zero_count": 81,
+    "preserve_pair_edges": 83,
+    "preserved_row_rank": 40,
+    "zero_row_rank": 40,
+    "pair_added_rank": 0,
+    "free_directions": 0,
+    "proposed": [],
+    "proposed_indices": []
+  },
+  {
+    "d": 20,
+    "anchor": 0,
+    "partner": 1,
+    "coefficient": "0",
+    "anchor_row_slope": "1/2",
+    "order": "sparse",
+    "preserve_zero_count": 81,
+    "preserve_pair_edges": 83,
+    "preserved_row_rank": 40,
+    "zero_row_rank": 40,
+    "pair_added_rank": 0,
+    "free_directions": 0,
+    "proposed": [],
+    "proposed_indices": []
+  },
+  {
+    "d": 20,
+    "anchor": 0,
+    "partner": 1,
+    "coefficient": "0",
+    "anchor_row_slope": "-1/2",
+    "order": "sparse",
+    "preserve_zero_count": 81,
+    "preserve_pair_edges": 83,
+    "preserved_row_rank": 40,
+    "zero_row_rank": 40,
+    "pair_added_rank": 0,
+    "free_directions": 0,
+    "proposed": [],
+    "proposed_indices": []
+  }
+]

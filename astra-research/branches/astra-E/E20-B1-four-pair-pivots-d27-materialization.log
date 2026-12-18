@@ -1,0 +1,6 @@
+postmerge (48, 54, 53) 59923 seconds 5.2
+PASS mode 1 kernel 0 support 22 rows 395 entries 5157 violations 0 first [] seconds 0.1
+PASS mode 1 kernel 1 support 22 rows 458 entries 5105 violations 0 first [] seconds 0.1
+PASS mode 1 kernel 2 support 809 rows 9906 entries 1443675 violations 0 first [] seconds 2.2
+PASS mode 2 kernel 0 support 325 rows 8961 entries 1075848 violations 0 first [] seconds 1.7
+cumulative pivots [{'mode': 1, 'old_index': 59614, 'tag': ('boundary', (0,), 12)}, {'mode': 1, 'old_index': 59636, 'tag': ('boundary', (1,), 8)}, {'mode': 1, 'old_index': 59639, 'tag': ('boundary', (1,), 11)}, {'mode': 2, 'old_index': 59629, 'tag': ('boundary', (1,), 1)}]

@@ -1,0 +1,177 @@
+{
+  "guarantee": "7r(d)+196d^2+909d+22096 linear operations over Q, d>=13",
+  "examples": [
+    {
+      "d": 13,
+      "N": 26,
+      "rank": 7513,
+      "linear_upper_bound": 119628,
+      "residual": 67037,
+      "source_prep": 18432,
+      "source_extra": 738,
+      "fill_cost_each": 7882,
+      "relation_updates": 4171,
+      "relation_scales": 86,
+      "product_scales": 1596
+    },
+    {
+      "d": 25,
+      "N": 50,
+      "rank": 48461,
+      "linear_upper_bound": 506548,
+      "residual": 167321,
+      "source_prep": 65988,
+      "source_extra": 1314,
+      "fill_cost_each": 13738,
+      "relation_updates": 22075,
+      "relation_scales": 86,
+      "product_scales": 5460
+    },
+    {
+      "d": 40,
+      "N": 80,
+      "rank": 188746,
+      "linear_upper_bound": 1693278,
+      "residual": 372056,
+      "source_prep": 166743,
+      "source_extra": 2034,
+      "fill_cost_each": 24298,
+      "relation_updates": 64705,
+      "relation_scales": 86,
+      "product_scales": 13530
+    },
+    {
+      "d": 78,
+      "N": 156,
+      "rank": 1336308,
+      "linear_upper_bound": 10639618,
+      "residual": 1285462,
+      "source_prep": 627417,
+      "source_extra": 3858,
+      "fill_cost_each": 67162,
+      "relation_updates": 273401,
+      "relation_scales": 86,
+      "product_scales": 50086
+    },
+    {
+      "d": 100,
+      "N": 200,
+      "rank": 2783886,
+      "linear_upper_bound": 21560198,
+      "residual": 2072996,
+      "source_prep": 1028763,
+      "source_extra": 4914,
+      "fill_cost_each": 102538,
+      "relation_updates": 460225,
+      "relation_scales": 86,
+      "product_scales": 81810
+    }
+  ],
+  "tags": [
+    {
+      "factor": 2,
+      "degree_counts": {
+        "0": 227,
+        "1": 104,
+        "2": 10
+      },
+      "cubic": [],
+      "distinct_coefficients": 6
+    },
+    {
+      "factor": 0,
+      "degree_counts": {
+        "0": 148,
+        "1": 138,
+        "2": 36,
+        "3": 4
+      },
+      "cubic": [
+        [
+          [
+            "triangle",
+            [
+              6,
+              7,
+              8
+            ],
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            "triangle",
+            [
+              6,
+              7,
+              8
+            ],
+            3
+          ],
+          "-1"
+        ],
+        [
+          [
+            "triangle_cube",
+            [
+              6,
+              7,
+              8
+            ],
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            "triangle_cube",
+            [
+              6,
+              7,
+              8
+            ],
+            3
+          ],
+          "1"
+        ]
+      ],
+      "distinct_coefficients": 16
+    }
+  ],
+  "fill_demo_checks": 102,
+  "uniform_classical_leaf_crossover": {
+    "2": {
+      "d_min": 78,
+      "previous_margin_scaled": -6633,
+      "at_margin_scaled": 26846,
+      "first_diff": 35175,
+      "second_diff": 1728,
+      "third_diff": 32
+    },
+    "3": {
+      "d_min": 32,
+      "previous_margin_scaled": -8753,
+      "at_margin_scaled": 9080,
+      "first_diff": 19977,
+      "second_diff": 2240,
+      "third_diff": 96
+    },
+    "4": {
+      "d_min": 23,
+      "previous_margin_scaled": -4762,
+      "at_margin_scaled": 11473,
+      "first_diff": 18859,
+      "second_diff": 2784,
+      "third_diff": 160
+    },
+    "5": {
+      "d_min": 19,
+      "previous_margin_scaled": -4166,
+      "at_margin_scaled": 11815,
+      "first_diff": 19053,
+      "second_diff": 3296,
+      "third_diff": 224
+    }
+  }
+}

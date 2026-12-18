@@ -1,0 +1,165 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "rank": 313,
+  "mode": 0,
+  "coset_dimension": 11,
+  "cuts_tested": [
+    1953,
+    1953
+  ],
+  "nonvacuous_cuts": [
+    3,
+    2
+  ],
+  "remaining_linear_subspaces": 2,
+  "remaining_dimensions": [
+    7,
+    8
+  ],
+  "remaining_rows": [
+    [
+      [
+        1,
+        132
+      ],
+      [
+        8,
+        1408
+      ],
+      [
+        144,
+        0
+      ],
+      [
+        1056,
+        0
+      ]
+    ],
+    [
+      [
+        8,
+        1408
+      ],
+      [
+        144,
+        0
+      ],
+      [
+        1056,
+        0
+      ]
+    ]
+  ],
+  "iterations": [
+    {
+      "cut": [
+        1,
+        [
+          [
+            48,
+            1
+          ]
+        ],
+        [
+          [
+            50,
+            1
+          ]
+        ],
+        42,
+        32
+      ],
+      "branches": 1,
+      "max_surviving_dim": 9
+    },
+    {
+      "cut": [
+        2,
+        [
+          [
+            14,
+            1
+          ]
+        ],
+        [
+          [
+            20,
+            1
+          ]
+        ],
+        41,
+        43
+      ],
+      "branches": 1,
+      "max_surviving_dim": 8
+    },
+    {
+      "cut": [
+        1,
+        [
+          [
+            48,
+            1
+          ]
+        ],
+        [
+          [
+            49,
+            1
+          ]
+        ],
+        44,
+        27
+      ],
+      "branches": 1,
+      "max_surviving_dim": 8
+    },
+    {
+      "cut": [
+        1,
+        [
+          [
+            49,
+            1
+          ]
+        ],
+        [
+          [
+            50,
+            1
+          ]
+        ],
+        35,
+        45
+      ],
+      "branches": 1,
+      "max_surviving_dim": 8
+    },
+    {
+      "cut": [
+        2,
+        [
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            10,
+            1
+          ]
+        ],
+        33,
+        63
+      ],
+      "branches": 2,
+      "max_surviving_dim": 8
+    }
+  ],
+  "scope": "Every rank-one residue projects to a 2-row rank-one matrix under each cut. Nonzero quotient classes surviving all cuts are only necessary candidates, not rank-one points."
+}

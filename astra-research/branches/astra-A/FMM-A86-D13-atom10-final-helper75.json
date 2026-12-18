@@ -1,0 +1,47 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "ids": [
+    3,
+    49,
+    65,
+    71,
+    96,
+    131,
+    202,
+    278,
+    283,
+    97
+  ],
+  "helper": 75,
+  "shift": "0002000",
+  "checks": [
+    {
+      "mode": 2,
+      "basis": {
+        "contraction_dimension": 8,
+        "shape": [
+          7,
+          7
+        ],
+        "rank1_lines": 7,
+        "rank2_lines": 42,
+        "rank3_lines": 148,
+        "rank1_span": 3,
+        "rank2_span": 5,
+        "one_extensions": 40,
+        "candidate_two_planes": 12268,
+        "repaired_dimension_histogram": {
+          "1": 12214,
+          "2": 54
+        },
+        "required_repaired_dimension": 5,
+        "survivor_planes": 0
+      },
+      "direct_audit_matches": true
+    }
+  ]
+}

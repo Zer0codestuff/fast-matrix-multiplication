@@ -1,0 +1,148 @@
+# Local fast matrix multiplication research
+
+This directory contains explicit rational bilinear algorithms, an exact
+verifier, and a separate theorem about lifting binary algorithms. No
+Flywheel writes are needed to reproduce any of the results.
+
+## Rectangular multiplication
+
+[results.csv](results.csv) lists 55 distinct formats whose product counts
+are below the comparison table built from the 2026-12-18 snapshot.
+All 21,113,469,604 coefficient equations held exactly, as did 165 tests
+with noncommuting 2 by 2 integer blocks. Selected examples follow.
+
+| Format | Products here | Catalogue minimum | Stronger comparison | Saved vs stronger |
+| --- | ---: | ---: | ---: | ---: |
+| 13 × 14 × 14 | 1,537 | 1,538 | 1,538 | 1 |
+| 14 × 16 × 16 | 2,099 | 2,110 | 2,110 | 11 |
+| 21 × 26 × 26 | 7,513 | 7,702 | 7,605 | 92 |
+| 23 × 28 × 28 | 9,268 | 9,527 | 9,364 | 96 |
+| 25 × 30 × 30 | 11,271 | 11,580 | 11,393 | 122 |
+| 27 × 32 × 32 | 13,538 | 13,878 | 13,657 | 119 |
+
+A format \(m\times n\times p\) multiplies an \(m\times n\) matrix by an
+\(n\times p\) matrix. A product counts one multiplication between a linear
+form of the first input and one of the second, in that order. The counts
+exclude additions and multiplication by constants. The coefficients are
+rational, sometimes with large denominators. These are explicit upper
+bounds. They do not establish optimality, a running-time improvement or a
+new asymptotic exponent.
+
+The schemes are based on the [LITA square generators](https://github.com/khoruzhii/lita/tree/1486ce42b393f689f509ecd79717f8bc98a9d57b).
+[primary.md](primary.md) derives two parametric restrictions of the even
+formula. Other cases use additional choices of pivots and exact dependency
+elimination. Every output has a replay recipe.
+
+## Derived formats
+
+[derived.csv](derived.csv) lists 130 further formats whose bound drops
+once the 55 schemes join the same closure that forms the stronger
+comparison. The total saving is 1,170 products, at most 31 per format,
+for example 25 × 28 × 32 at 11,240 from 4 × 25 × 28 and 25 × 28 × 28.
+Each row names its leaves, and every row uses at least one local scheme.
+These are combinations, not new searches, and they rely on the published
+schemes for the other leaves. Run `python3 derived.py` to rebuild the file.
+
+## Grouped square multiplication
+
+[The grouped-lift theorem](obstruction/README.md) shows that the specific
+binary construction containing the Flywheel 482-product scheme cannot
+give a mod-4 lift with fewer than 486 products, even if the lift changes
+every factor independently. The 486-product integer construction attains
+that bound in this class. The proof covers arbitrary inner algorithms in
+the 34 groups. Other constructions are outside the claim.
+
+## Verify from the supplied factors
+
+From this directory use a C++17 compiler with 128-bit integer support and
+zlib. The comparison and obstruction checks use Python 3.11 or later and
+the standard library. The following commands do not download anything.
+
+```sh
+mkdir -p .local
+c++ -O3 -std=c++17 -Wall -Wextra -Werror verify.cpp -lz -o .local/verify
+.local/verify schemes/25x30x30_m11271_Q.txt.gz
+python3 benchmarks.py --verify .local/verify --out .local/checked.csv
+cmp results.csv .local/checked.csv
+python3 obstruction/transfer.py
+python3 obstruction/verify.py
+```
+
+[verify.cpp](verify.cpp) clears denominators and checks every coefficient
+of the matrix multiplication tensor, one slice at a time. It bounds all
+partial sums before using signed 64-bit or 128-bit arithmetic. It rejects
+a malformed factor, a bound that is too large, or any mismatch. Three
+deterministic block tests also check the output convention. Each uses an
+explicit noncommuting pair of matrix units.
+
+The gzip files in [schemes](schemes) use ASCII. The header is
+`FMMQ1 m n p rank`. Each subsequent line is a numerator and a positive
+denominator followed by three sparse vectors. Each vector starts with its
+nonzero count, then pairs of zero-based index and signed integer value in
+increasing index order. The three vector shapes are \((m,n),(n,p),(p,m)\)
+in row-major order. The final index for an output entry \((i,k)\) is
+\(km+i\). Thus a record contributes its weight times the tensor product of
+the three vectors to the trace form \(\operatorname{tr}(ABC)\).
+The CSV hashes cover the uncompressed bytes.
+
+## Regenerate from the square formulas
+
+Only regeneration needs NumPy. The tested environment used Python 3.12
+and NumPy 2.5.5. The first command below opts in to fetching two pinned
+source files if missing. It verifies their SHA-256 values before importing
+them. For offline use place the pinned scripts in one directory and pass
+`--source-dir PATH` without `--fetch`.
+
+```sh
+python3 replay.py --fetch 25x30x30
+python3 replay.py --fetch
+python3 construct.py 16 --out .local/primary
+```
+
+[replay.py](replay.py) checks each generated uncompressed SHA-256 against
+[recipes.json.gz](recipes.json.gz). The default output is `.local/rebuilt`.
+[construct.py](construct.py) can also produce both cuts and the final
+merged pair without a recipe. The full set was rebuilt byte for byte
+using a fresh download of the two pinned scripts.
+
+For one cut, suppress a column on one side of a shared index. The adjacent
+input row is now free. If the pivot forms on that input have coefficient
+matrix M on the free row, solve for that row to make all pivot forms zero.
+For an arbitrary form with discarded row b this subtracts
+\(b M^{-1}\) times the pivot forms, followed by deletion of the free row.
+A rectangular pivot matrix uses a nonsingular column minor with other
+free entries set to zero. The opposite orientation works by transposition.
+
+In a dependency step let \(\sum_i d_i x_i\otimes y_i=0\) with
+\(d_p\ne0\). Replace every weighted third factor \(w_i z_i\) by
+\(w_i z_i-(d_i/d_p)w_p z_p\). This preserves the tensor and deletes
+product p. The three roles rotate. Every such relation is checked exactly
+at its point of use, including relations created by an earlier reduction.
+Indices inside one reduction batch stay fixed until the batch ends.
+The recipe flag `square_ids` uses original generator indices for cuts.
+Other cut indices refer to the current product list.
+
+## Comparison scope
+
+[baselines.json.gz](baselines.json.gz) contains the rank tables, source
+URLs, retrieval date and raw-index hashes. The catalogue minimum takes the
+smallest reported value across [Perminov](https://github.com/dronperminov/FastMatrixMultiplication),
+[Lille](https://fmm.univ-lille.fr/), its [digest](https://github.com/sedoglavic/fmm_digest)
+and [MatMulCatalog](https://www.solven.eu/matmulcatalog/), where available.
+A blank CSV field means no entry was extracted. The stronger comparison
+also uses public scheme filenames from
+[Greg Sidebottom](https://github.com/gsidebottom/mat_mul),
+[He](https://github.com/heht24-cyber/fmm-oblique-records),
+[Aviv Orly](https://github.com/avivorly/matmul-explicit-schemes),
+[aviv-stack](https://github.com/aviv-stack/matmul-explicit-schemes),
+[Zortex](https://github.com/ZortexHQ/fast-matrix-multiplication-certificates)
+and [Paradigma's 313-product result](https://github.com/paradigma-inc/matmul/tree/64a363965b91d48f08ff06a4f8d22a6feb3768c1).
+
+[benchmarks.py](benchmarks.py) closes the combined table under cropping,
+block splits, permutation of dimensions and tensor products to a fixed
+point with all intermediate dimensions at most 32. It excludes the
+schemes in this directory when forming the reference. For example, the
+11,393 reference uses a split into 4 × 25 × 30 and 25 × 26 × 30.
+Public bounds are used as comparison data. The search cannot exclude
+uncatalogued work or stronger combinations outside these operations.
+These rectangular results do not lower the 313 count for 7 × 7 × 9.

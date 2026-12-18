@@ -1,0 +1,151 @@
+{'pairs_need_one_add': '4*d - 12', 'cut_gates': '7*d - 5', 'transpose_addition_delta': '-10*d', 'combined_change_from_E20_preserving_its_rank_in_the_formula': 'd - 17', 'actual_rank': 'R_LITA(2d)-60d-3', 'linear_deferred': '-d**3 + 42*d**2 + 881*d + 7*r - 65', 'linear_non_deferred': '-d**3 + 46*d**2 + 865*d + 7*r - 47'}
+{'source': 'E20-B1-symbolic-extra-pair-kernels.json', 'pivot_matrix': [['0', '-1'], ['-1', '0']], 'delta_histogram': [(0, [-1, -1], 1), (0, [-1, 0], 3), (0, [0, -1], 11), (0, [0, 1], 3), (0, [1, 0], 11), (0, [1, 1], 1), (1, [-1, 0], 1), (1, [0, -1], 4), (1, [0, 1], 1), (1, [1, 0], 4)], 'terms_updated': '10*m+30', 'shared_precompute': 1, 'extra_nonunit_scales': 0, 'extra_linear': '10*m+31', 'combined_rank': 'R-60*d-5', 'combined_linear': '7*r-d**3+42*d**2+891*d-80'}
+{
+  "domain": "d>=13",
+  "rank": "R_LITA(2d)-60d-7",
+  "new_pivot_extra_m": 165,
+  "new_pivot_extra_fixed": 849,
+  "linear_non_deferred": "-d**3 + 46*d**2 + 1030*d + 7*r - 164",
+  "linear_deferred": "-d**3 + 42*d**2 + 1050*d + 7*r - 134",
+  "added_weight_frontier_m": 4,
+  "added_weight_frontier_fixed": 72,
+  "phase_ledgers": [
+    {
+      "mode": 1,
+      "pivot_determinant": "-1",
+      "beta": [
+        "1/3",
+        "0",
+        "0"
+      ],
+      "ordinary_edge_slots": {
+        "3": [
+          "-1",
+          "0",
+          "0"
+        ],
+        "6": [
+          "2",
+          "0",
+          "0"
+        ],
+        "10": [
+          "-1",
+          "0",
+          "0"
+        ]
+      },
+      "edge_gPi": [
+        "1/3",
+        "0",
+        "0"
+      ],
+      "edge_H3": [
+        "-2/3",
+        "0",
+        "0"
+      ],
+      "edge_H0": [
+        "4/3",
+        "0",
+        "0"
+      ],
+      "fixed_anchor_quadratic_residual_orbits": 56,
+      "fixed_anchor_quadratic_residual_tables": 28,
+      "low_degree_fixed": 441,
+      "low_degree_ordinary": 336,
+      "cached_pivot_combinations": 15,
+      "pivot_precompute_ops": 16,
+      "linear_add_m": 375,
+      "fixed_ops": 458,
+      "fixed_arc_triangle_degree1_orbits": 291,
+      "fixed_arc_triangle_degree1_tables": 188
+    },
+    {
+      "mode": 2,
+      "pivot_determinant": "1",
+      "beta": [
+        "1/3"
+      ],
+      "ordinary_edge_slots": {
+        "0": [
+          "3"
+        ],
+        "5": [
+          "-1"
+        ],
+        "8": [
+          "3"
+        ],
+        "9": [
+          "-1"
+        ]
+      },
+      "edge_gPi": [
+        "1/3"
+      ],
+      "edge_H3": [
+        "7/3"
+      ],
+      "edge_H0": [
+        "7/3"
+      ],
+      "fixed_anchor_quadratic_residual_orbits": 56,
+      "fixed_anchor_quadratic_residual_tables": 28,
+      "low_degree_fixed": 146,
+      "low_degree_ordinary": 138,
+      "cached_pivot_combinations": 9,
+      "pivot_precompute_ops": 8,
+      "linear_add_m": 177,
+      "fixed_ops": 155,
+      "fixed_arc_triangle_degree1_orbits": 96,
+      "fixed_arc_triangle_degree1_tables": 48,
+      "synthetic_frontier_extra_m": 4,
+      "synthetic_frontier_extra_fixed": 72,
+      "synthetic_degree1_folded_orbits": 48
+    }
+  ]
+}
+symbolic cut 1 cached scalar entries CacheInfo(hits=0, misses=200, maxsize=None, currsize=200)
+symbolic cut 2 cached scalar entries CacheInfo(hits=0, misses=600, maxsize=None, currsize=600)
+symbolic cut 3 cached scalar entries CacheInfo(hits=2720, misses=1600, maxsize=None, currsize=1600)
+symbolic cut 4 cached scalar entries CacheInfo(hits=5440, misses=3200, maxsize=None, currsize=3200)
+symbolic cut 5 cached scalar entries CacheInfo(hits=16720, misses=5800, maxsize=None, currsize=5800)
+completion data 16 sec 5.2
+{
+  "d_min": 13,
+  "auxiliary": true,
+  "rank": "R_LITA(2d)-60d-7",
+  "additional_linear": "28*m + 724",
+  "uniform_linear": "-d**3 + 42*d**2 + 909*d + 7*r + 519",
+  "phase_ledgers": {
+    "1": {
+      "('boundary', (0,), 12)": "17",
+      "('boundary', (1,), 8)": "6*m + 38",
+      "('boundary', (1,), 11)": "7*m + 47",
+      "phase_ops": "7*m + 299",
+      "physical_shift_ops": "3*m + 50",
+      "separate_pivot_ops": "18",
+      "two_shifted_pivot_overlaps": [
+        "0",
+        "0"
+      ],
+      "residual_ops": "4*m + 231",
+      "fixed_arc_spliced": 39,
+      "residual_orbits_by_degree": {
+        "0": 168,
+        "1": 43
+      }
+    },
+    "2": {
+      "('boundary', (1,), 1)": "7*m + 30",
+      "phase_ops": "21*m + 425",
+      "dot_old_adjoint_ops": "24",
+      "auxiliary_coordinate_ops": "14*m + 284",
+      "auxiliary_fixed_arc_orbits": 38,
+      "synthetic_extra_frontier": 73,
+      "rank_one_output_ops": "7*m + 43",
+      "sum_two_dots": 1
+    }
+  }
+}

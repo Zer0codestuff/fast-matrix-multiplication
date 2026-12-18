@@ -1,0 +1,33 @@
+{
+  "source": "FMM-A175-native314-parity-matroid.json",
+  "results": [
+    {
+      "last_source": null,
+      "packet_cols": 106,
+      "cap": 12,
+      "raw_rows": 196,
+      "augmented_rows": 1552,
+      "status": "UNSAT",
+      "nodes": 70472,
+      "contradiction_leaves": 32453,
+      "packing_prune": 27797,
+      "solution_leaves": 0,
+      "data": "FMM-A178-native314-parity-bnb-packet-106.txt",
+      "global_parity_lower_bound": 314
+    },
+    {
+      "last_source": "FMM-A159-native314-paired-closure-pool.json",
+      "packet_cols": 222,
+      "cap": 12,
+      "raw_rows": 209,
+      "augmented_rows": 572,
+      "status": "UNSAT",
+      "nodes": 21638950,
+      "contradiction_leaves": 18593064,
+      "packing_prune": 2068609,
+      "solution_leaves": 0,
+      "data": "FMM-A178-native314-parity-bnb-packet-222.txt",
+      "global_parity_lower_bound": 314
+    }
+  ]
+}

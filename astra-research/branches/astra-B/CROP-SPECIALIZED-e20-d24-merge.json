@@ -1,0 +1,132 @@
+{
+  "d": 24,
+  "variant": "e20",
+  "profiles": [
+    {
+      "shape": [
+        42,
+        48,
+        47
+      ],
+      "products": 42781,
+      "linear": 313759,
+      "phase": [
+        89801,
+        91001,
+        132957
+      ],
+      "mode": "proportion",
+      "stats": {
+        "tape": "merge",
+        "deleted": 115,
+        "vanish_by_leg": {
+          "0": 97,
+          "2": 18
+        },
+        "zero_candidates": [
+          32,
+          0,
+          14
+        ],
+        "exact_zero_distinct": [
+          32,
+          0,
+          14
+        ],
+        "merge": [
+          {
+            "equal": 2634,
+            "proportion": 1530,
+            "zero": 107,
+            "collision": 0
+          },
+          {
+            "equal": 176,
+            "proportion": 1487,
+            "zero": 23,
+            "collision": 0
+          },
+          {
+            "equal": 1027,
+            "proportion": 1551,
+            "zero": 47,
+            "collision": 0
+          }
+        ]
+      },
+      "dense_output_checks": 3948,
+      "drop": [
+        [
+          0
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "shape": [
+        43,
+        46,
+        46
+      ],
+      "products": 42705,
+      "linear": 313167,
+      "phase": [
+        90101,
+        90436,
+        132630
+      ],
+      "mode": "proportion",
+      "stats": {
+        "tape": "merge",
+        "deleted": 191,
+        "vanish_by_leg": {
+          "0": 14,
+          "1": 113,
+          "2": 64
+        },
+        "zero_candidates": [
+          9,
+          3,
+          0
+        ],
+        "exact_zero_distinct": [
+          9,
+          3,
+          0
+        ],
+        "merge": [
+          {
+            "equal": 2290,
+            "proportion": 1484,
+            "zero": 110,
+            "collision": 0
+          },
+          {
+            "equal": 347,
+            "proportion": 1518,
+            "zero": 25,
+            "collision": 0
+          },
+          {
+            "equal": 1026,
+            "proportion": 1503,
+            "zero": 47,
+            "collision": 0
+          }
+        ]
+      },
+      "dense_output_checks": 3956,
+      "drop": [
+        [],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  ]
+}

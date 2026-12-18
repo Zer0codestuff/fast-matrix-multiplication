@@ -1,0 +1,39 @@
+{
+  "best": "one",
+  "linear": 56785,
+  "shape": [
+    21,
+    26,
+    25
+  ],
+  "products": 7410,
+  "modes": {
+    "one": {
+      "cost": 56785,
+      "output_add_sub": 21429,
+      "output_scalars": 1072
+    },
+    "small": {
+      "cost": 56806,
+      "output_add_sub": 21430,
+      "output_scalars": 1092
+    },
+    "max": {
+      "cost": 56815,
+      "output_add_sub": 21429,
+      "output_scalars": 1102
+    },
+    "always": {
+      "cost": 56806,
+      "output_add_sub": 21430,
+      "output_scalars": 1092
+    },
+    "target": {
+      "cost": 56802,
+      "output_add_sub": 21430,
+      "output_scalars": 1088
+    }
+  },
+  "dense_output_checks": 1575,
+  "certificate": "REG512-E20-PORTFOLIO-TRACE-21x26x25.json"
+}

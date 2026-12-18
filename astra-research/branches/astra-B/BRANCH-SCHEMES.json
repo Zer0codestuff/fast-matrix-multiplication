@@ -1,0 +1,245 @@
+{
+  "14x16x16-C": {
+    "path": "sources/triangle-bridge/14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "source": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "sha256_uncompressed": "5f51d48414e118a937e048bbd0c10ce530bc8cac0bdaffe8908ba05d703f0264",
+    "products": 2098,
+    "provenance": "astra-C, exact triangle-bridge construction, local copy only"
+  },
+  "17x20x20-C": {
+    "path": "sources/triangle-bridge/17x20x20_m3753_triangle_bridge_Q.txt.gz",
+    "source": "17x20x20_m3753_triangle_bridge_Q.txt.gz",
+    "sha256_uncompressed": "1667663b19878916f9610128f5f739c5d412ba808a221864a79a8c4ecb736f0c",
+    "products": 3753,
+    "provenance": "astra-C, exact triangle-bridge construction, local copy only"
+  },
+  "21x26x26-C": {
+    "path": "sources/triangle-bridge/21x26x26_m7512_triangle_bridge_Q.txt.gz",
+    "source": "21x26x26_m7512_triangle_bridge_Q.txt.gz",
+    "sha256_uncompressed": "d8a598f2e3a541180cea5153238d9b6d6b99e7891d416ae326804bf93bd29e9a",
+    "products": 7512,
+    "provenance": "astra-C, exact triangle-bridge construction, local copy only"
+  },
+  "14x16x16-CS0": {
+    "path": "sources/triangle-shears/14x16x16_m2098_triangle_shear0_Q.txt.gz",
+    "source": "14x16x16_m2098_triangle_shear0_Q.txt.gz",
+    "products": 2098,
+    "sha256_uncompressed": "6cc4a4cbd9d0809e4d0973236f4445b3fc17ec4c2bcdb438e0327102153c701f",
+    "provenance": "astra-C triangle bridge followed by exact GL2 basis adjustment by astra-B",
+    "transformation": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "columns": [
+      2095,
+      2096
+    ],
+    "rawsource": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "estimated_cost": [
+      8,
+      4,
+      2,
+      2,
+      1,
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "14x16x16-CS1": {
+    "path": "sources/triangle-shears/14x16x16_m2098_triangle_shear1_Q.txt.gz",
+    "source": "14x16x16_m2098_triangle_shear1_Q.txt.gz",
+    "products": 2098,
+    "sha256_uncompressed": "e0381681042da3b4ba7f6e5bb628004625daaf754c0b96b9e9f764011d44dee6",
+    "provenance": "astra-C triangle bridge followed by exact GL2 basis adjustment by astra-B",
+    "transformation": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "columns": [
+      2095,
+      2096
+    ],
+    "rawsource": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "estimated_cost": [
+      9,
+      4,
+      3,
+      2,
+      1,
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ]
+  },
+  "14x16x16-CS2": {
+    "path": "sources/triangle-shears/14x16x16_m2098_triangle_shear2_Q.txt.gz",
+    "source": "14x16x16_m2098_triangle_shear2_Q.txt.gz",
+    "products": 2098,
+    "sha256_uncompressed": "5b7a4ccf1b05484910435bd90cde725e73d1ad68cc1ed450ec0d28f15cb9735c",
+    "provenance": "astra-C triangle bridge followed by exact GL2 basis adjustment by astra-B",
+    "transformation": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "columns": [
+      2095,
+      2096
+    ],
+    "rawsource": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "estimated_cost": [
+      9,
+      4,
+      3,
+      2,
+      1,
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "14x16x16-CS3": {
+    "path": "sources/triangle-shears/14x16x16_m2098_triangle_shear3_Q.txt.gz",
+    "source": "14x16x16_m2098_triangle_shear3_Q.txt.gz",
+    "products": 2098,
+    "sha256_uncompressed": "fcf5d60201f810dc233d04dca75011e9019acccefe52e9b2bc650fc60d032e4c",
+    "provenance": "astra-C triangle bridge followed by exact GL2 basis adjustment by astra-B",
+    "transformation": [
+      [
+        1,
+        -1
+      ],
+      [
+        3,
+        -4
+      ]
+    ],
+    "columns": [
+      2095,
+      2096
+    ],
+    "rawsource": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "estimated_cost": [
+      37,
+      21,
+      14,
+      2,
+      1,
+      [
+        1,
+        -1
+      ],
+      [
+        3,
+        -4
+      ]
+    ]
+  },
+  "14x16x16-CS4": {
+    "path": "sources/triangle-shears/14x16x16_m2098_triangle_shear4_Q.txt.gz",
+    "source": "14x16x16_m2098_triangle_shear4_Q.txt.gz",
+    "products": 2098,
+    "sha256_uncompressed": "e1a603a39694ad3b7ac55e4b58852d5c272707b84997a81f0bd74554aa2e04db",
+    "provenance": "astra-C triangle bridge followed by exact GL2 basis adjustment by astra-B",
+    "transformation": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        -4
+      ]
+    ],
+    "columns": [
+      2095,
+      2096
+    ],
+    "rawsource": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "estimated_cost": [
+      37,
+      21,
+      14,
+      2,
+      4,
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        -4
+      ]
+    ]
+  },
+  "14x16x16-CS5": {
+    "path": "sources/triangle-shears/14x16x16_m2098_triangle_shear5_Q.txt.gz",
+    "source": "14x16x16_m2098_triangle_shear5_Q.txt.gz",
+    "products": 2098,
+    "sha256_uncompressed": "6ebdc25993eae3da0a6218ed7684823f42a6de93fc7df5635e7226a499d477ff",
+    "provenance": "astra-C triangle bridge followed by exact GL2 basis adjustment by astra-B",
+    "transformation": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        -4
+      ]
+    ],
+    "columns": [
+      2095,
+      2096
+    ],
+    "rawsource": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "estimated_cost": [
+      38,
+      21,
+      15,
+      2,
+      3,
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        -4
+      ]
+    ]
+  }
+}

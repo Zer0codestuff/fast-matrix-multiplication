@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-18",
+  "files": [
+    "C-FMM-25-exchange393-site0-final-verification.jsonl"
+  ],
+  "input": [
+    {
+      "shape": [
+        22,
+        28,
+        28
+      ],
+      "old": 9124,
+      "rank": 9120,
+      "new": 9120
+    }
+  ],
+  "formats_changed": 1,
+  "changes": [
+    {
+      "shape": [
+        22,
+        28,
+        28
+      ],
+      "old": 9124,
+      "new": 9120,
+      "improvement": 4,
+      "via": "new_exact",
+      "leaves": [
+        "22x28x28:new_exact"
+      ]
+    }
+  ]
+}

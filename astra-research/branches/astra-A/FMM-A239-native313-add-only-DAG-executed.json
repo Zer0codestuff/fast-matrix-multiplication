@@ -1,0 +1,18 @@
+{
+  "DAG": "FMM-A234-native313-four-even-add-only-DAG.json",
+  "DAG_SHA256": "a16feebc9e5f03579d0a9e2cac7deabeeee2e27cae64c8a9575763ad3cf2ac8a",
+  "results": [
+    {
+      "scheme": "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+      "products": 314,
+      "verified_additions": 1566,
+      "exact_integer_matrix_trials": 80
+    },
+    {
+      "scheme": "FMM-A226-native313-eight-even-gauges-EXACT.json",
+      "products": 313,
+      "verified_additions": 1480,
+      "exact_integer_matrix_trials": 80
+    }
+  ]
+}

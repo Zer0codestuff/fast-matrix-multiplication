@@ -1,0 +1,23 @@
+{
+  "domain": "integer d>=6",
+  "shape": "(2d-5,2d,2d-1)",
+  "normalized_shape": "(2d-5,2d-1,2d)",
+  "rank_bound": "R(2d)-41d-14",
+  "whole_cut_dies": {
+    "0": 15,
+    "1": 2
+  },
+  "eliminates": "15+2m=2d+3",
+  "independently_checked_coefficients": 3278,
+  "denominators": [
+    [
+      "1",
+      "m + 4",
+      "m**2 + 8*m + 16"
+    ],
+    [
+      "1",
+      "m + 4"
+    ]
+  ]
+}

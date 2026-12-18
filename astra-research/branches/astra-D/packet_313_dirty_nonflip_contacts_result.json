@@ -1,0 +1,218 @@
+{
+  "sha": "d3aa17d4d64fe673094a25c7e9a36c9ad23eda995ba401f9f8dbccd7c10c0261",
+  "exact_ring_characterization": "s=1+t/2 is \u00b13^k",
+  "necessity_terms": [
+    47,
+    291
+  ],
+  "necessity_factors": [
+    "(1, -1, (-u - 2)/6)",
+    "(-3/(u + 2), -1, 2/3)"
+  ],
+  "laurent_certificates": [
+    {
+      "term": 47,
+      "lo": 0,
+      "hi": 1,
+      "witness_low": "-5*s**2 + 5*s",
+      "witness_high": "-5*s**2 + 5*s",
+      "count": 72
+    },
+    {
+      "term": 54,
+      "lo": -1,
+      "hi": 1,
+      "witness_low": "4*s**2 + 6*s - 4",
+      "witness_high": "4*s**2 + 6*s - 4",
+      "count": 252
+    },
+    {
+      "term": 110,
+      "lo": -1,
+      "hi": 0,
+      "witness_low": "16*s - 8",
+      "witness_high": "-2*s",
+      "count": 36
+    },
+    {
+      "term": 146,
+      "lo": -1,
+      "hi": 0,
+      "witness_low": "16*s - 16",
+      "witness_high": "-2*s",
+      "count": 52
+    },
+    {
+      "term": 158,
+      "lo": 0,
+      "hi": 1,
+      "witness_low": "-5*s**2 + 5*s",
+      "witness_high": "-5*s**2 + 5*s",
+      "count": 64
+    },
+    {
+      "term": 183,
+      "lo": 0,
+      "hi": 1,
+      "witness_low": "-s**2 + s",
+      "witness_high": "-s**2 + s",
+      "count": 30
+    },
+    {
+      "term": 201,
+      "lo": -1,
+      "hi": 1,
+      "witness_low": "8*s**2 - 8*s + 2",
+      "witness_high": "8*s**2 - 8*s + 2",
+      "count": 126
+    },
+    {
+      "term": 253,
+      "lo": 0,
+      "hi": 1,
+      "witness_low": "-5*s**2 + 5*s",
+      "witness_high": "-5*s**2 + 5*s",
+      "count": 30
+    },
+    {
+      "term": 260,
+      "lo": -1,
+      "hi": 0,
+      "witness_low": "4*s - 4",
+      "witness_high": "-2*s",
+      "count": 44
+    },
+    {
+      "term": 286,
+      "lo": -1,
+      "hi": 1,
+      "witness_low": "5*s**2 - 9*s - 2",
+      "witness_high": "5*s**2 - 9*s - 2",
+      "count": 108
+    },
+    {
+      "term": 291,
+      "lo": -1,
+      "hi": 1,
+      "witness_low": "-5*s**2 + 12*s - 4",
+      "witness_high": "-8*s**2 + 4*s",
+      "count": 138
+    }
+  ],
+  "k_zero_replay": {
+    "0": [
+      11,
+      0,
+      11,
+      11
+    ],
+    "-4": [
+      11,
+      0,
+      11,
+      11
+    ]
+  },
+  "permanent_contacts": [],
+  "finite_contacts": [
+    {
+      "parameter": "-2",
+      "s": "0",
+      "s_unit_three": false,
+      "valuation": null,
+      "contact": [
+        [
+          54,
+          110,
+          0
+        ],
+        [
+          54,
+          110,
+          2
+        ],
+        [
+          54,
+          146,
+          0
+        ],
+        [
+          54,
+          146,
+          2
+        ],
+        [
+          54,
+          291,
+          0
+        ],
+        [
+          54,
+          291,
+          2
+        ],
+        [
+          110,
+          146,
+          0
+        ],
+        [
+          110,
+          146,
+          2
+        ],
+        [
+          110,
+          291,
+          0
+        ],
+        [
+          110,
+          291,
+          2
+        ],
+        [
+          146,
+          291,
+          0
+        ],
+        [
+          146,
+          291,
+          2
+        ],
+        [
+          201,
+          260,
+          0
+        ],
+        [
+          201,
+          260,
+          2
+        ],
+        [
+          201,
+          286,
+          0
+        ],
+        [
+          201,
+          286,
+          2
+        ],
+        [
+          260,
+          286,
+          0
+        ],
+        [
+          260,
+          286,
+          2
+        ]
+      ],
+      "weights": null
+    }
+  ]
+}

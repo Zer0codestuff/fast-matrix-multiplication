@@ -1,0 +1,55 @@
+{
+  "format": [
+    21,
+    26,
+    26
+  ],
+  "rank": 7513,
+  "source": "21x26x26_m7513_Q.txt.gz",
+  "weight_scalings": 2278,
+  "same_tensor_verified_by_form_equality": true,
+  "sign_negation_free": true,
+  "results": {
+    "additions": 55375,
+    "scalars": 10952,
+    "total_linear": 66327,
+    "slots": [
+      {
+        "additions": 15335,
+        "scalars": 2899,
+        "ops": 18234,
+        "forest_head_adds": 6666,
+        "independent_tree_cost": 60027,
+        "orientation": "direct",
+        "matrix_source_additions": 15335,
+        "matrix_source_scalars": 2899,
+        "circuit_additions": 15335,
+        "circuit_ops": 18234
+      },
+      {
+        "additions": 17744,
+        "scalars": 2874,
+        "ops": 20618,
+        "forest_head_adds": 6824,
+        "independent_tree_cost": 63172,
+        "orientation": "direct",
+        "matrix_source_additions": 17744,
+        "matrix_source_scalars": 2874,
+        "circuit_additions": 17744,
+        "circuit_ops": 20618
+      },
+      {
+        "additions": 15329,
+        "scalars": 2901,
+        "ops": 18230,
+        "forest_head_adds": 6638,
+        "independent_tree_cost": 57859,
+        "orientation": "direct",
+        "matrix_source_additions": 15329,
+        "matrix_source_scalars": 2901,
+        "circuit_additions": 22296,
+        "circuit_ops": 25197
+      }
+    ]
+  }
+}

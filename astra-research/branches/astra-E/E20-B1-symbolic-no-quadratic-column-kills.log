@@ -1,0 +1,78 @@
+symbolic cut 1 cached scalar entries CacheInfo(hits=0, misses=200, maxsize=None, currsize=200)
+symbolic cut 2 cached scalar entries CacheInfo(hits=0, misses=600, maxsize=None, currsize=600)
+symbolic cut 3 cached scalar entries CacheInfo(hits=2720, misses=1600, maxsize=None, currsize=1600)
+symbolic cut 4 cached scalar entries CacheInfo(hits=5440, misses=3200, maxsize=None, currsize=3200)
+symbolic cut 5 cached scalar entries CacheInfo(hits=16720, misses=5800, maxsize=None, currsize=5800)
+1 ('edge', (6, 7), 0) free lambda sec 7.7
+2 ('edge', (6, 7), 1) zero lambda sec 10.6
+3 ('edge', (6, 7), 2) zero lambda sec 10.7
+4 ('edge', (6, 7), 3) zero lambda sec 10.9
+5 ('edge', (6, 7), 4) zero lambda sec 11.0
+6 ('edge', (6, 7), 5) protected lambda sec 11.0
+7 ('edge', (6, 7), 6) zero lambda sec 11.2
+8 ('edge', (6, 7), 7) zero lambda sec 11.3
+9 ('edge', (6, 7), 8) free lambda sec 11.3
+10 ('edge', (6, 7), 9) protected lambda sec 11.4
+11 ('edge', (6, 7), 10) zero lambda sec 11.5
+12 ('edge', (6, 7), 11) zero lambda sec 11.6
+13 ('triangle', (-1, 6, 7), 0) protected lambda sec 11.7
+14 ('triangle', (-1, 6, 7), 3) protected lambda sec 11.7
+15 ('triangle', (0, 6, 7), 0) free lambda sec 11.7
+16 ('triangle', (0, 6, 7), 3) free lambda sec 11.7
+17 ('triangle', (1, 6, 7), 0) protected lambda sec 11.8
+18 ('triangle', (1, 6, 7), 3) protected lambda sec 11.8
+19 ('triangle', (2, 6, 7), 0) zero lambda sec 11.9
+20 ('triangle', (2, 6, 7), 3) zero lambda sec 11.9
+21 ('triangle', (3, 6, 7), 0) protected lambda sec 12.0
+22 ('triangle', (3, 6, 7), 3) protected lambda sec 12.0
+23 ('triangle', (4, 6, 7), 0) protected lambda sec 12.1
+24 ('triangle', (4, 6, 7), 3) protected lambda sec 12.1
+25 ('triangle', (5, 6, 7), 0) protected lambda sec 12.1
+26 ('triangle', (5, 6, 7), 3) protected lambda sec 12.1
+27 ('triangle', (6, -1, 7), 0) protected lambda sec 12.1
+28 ('triangle', (6, -1, 7), 3) protected lambda sec 12.2
+29 ('triangle', (6, 0, 7), 0) free lambda sec 12.2
+30 ('triangle', (6, 0, 7), 3) free lambda sec 12.2
+31 ('triangle', (6, 1, 7), 0) protected lambda sec 12.3
+32 ('triangle', (6, 1, 7), 3) protected lambda sec 12.3
+33 ('triangle', (6, 2, 7), 0) zero lambda sec 12.3
+34 ('triangle', (6, 2, 7), 3) zero lambda sec 12.4
+35 ('triangle', (6, 3, 7), 0) protected lambda sec 12.7
+36 ('triangle', (6, 3, 7), 3) protected lambda sec 12.8
+37 ('triangle', (6, 4, 7), 0) protected lambda sec 12.8
+38 ('triangle', (6, 4, 7), 3) protected lambda sec 12.8
+39 ('triangle', (6, 5, 7), 0) protected lambda sec 12.8
+40 ('triangle', (6, 5, 7), 3) protected lambda sec 12.8
+41 ('triangle', (6, 7, -1), 0) protected lambda sec 12.9
+42 ('triangle', (6, 7, -1), 3) protected lambda sec 12.9
+43 ('triangle', (6, 7, 0), 0) free lambda sec 12.9
+44 ('triangle', (6, 7, 0), 3) free lambda sec 12.9
+45 ('triangle', (6, 7, 1), 0) protected lambda sec 12.9
+46 ('triangle', (6, 7, 1), 3) protected lambda sec 12.9
+47 ('triangle', (6, 7, 2), 0) zero lambda sec 13.0
+48 ('triangle', (6, 7, 2), 3) zero lambda sec 13.1
+49 ('triangle', (6, 7, 3), 0) protected lambda sec 13.1
+50 ('triangle', (6, 7, 3), 3) protected lambda sec 13.2
+51 ('triangle', (6, 7, 4), 0) protected lambda sec 13.2
+52 ('triangle', (6, 7, 4), 3) protected lambda sec 13.2
+53 ('triangle', (6, 7, 5), 0) protected lambda sec 13.2
+54 ('triangle', (6, 7, 5), 3) protected lambda sec 13.2
+55 ('triangle', (6, 7, 8), 0) protected lambda sec 13.3
+56 ('triangle', (6, 7, 8), 3) protected lambda sec 13.3
+57 ('triangle_cube', (-1, 6, 7), 0) protected lambda sec 13.3
+58 ('triangle_cube', (-1, 6, 7), 3) protected lambda sec 13.3
+59 ('triangle_cube', (0, 6, 7), 0) free lambda sec 13.3
+60 ('triangle_cube', (0, 6, 7), 3) free lambda sec 13.4
+61 ('triangle_cube', (1, 6, 7), 0) protected lambda sec 13.4
+62 ('triangle_cube', (1, 6, 7), 3) protected lambda sec 13.4
+63 ('triangle_cube', (2, 6, 7), 0) zero lambda sec 13.5
+64 ('triangle_cube', (2, 6, 7), 3) zero lambda sec 13.5
+65 ('triangle_cube', (3, 6, 7), 0) protected lambda sec 13.6
+66 ('triangle_cube', (3, 6, 7), 3) protected lambda sec 13.6
+67 ('triangle_cube', (4, 6, 7), 0) protected lambda sec 13.6
+68 ('triangle_cube', (4, 6, 7), 3) protected lambda sec 13.7
+69 ('triangle_cube', (5, 6, 7), 0) protected lambda sec 13.7
+70 ('triangle_cube', (5, 6, 7), 3) protected lambda sec 13.7
+71 ('triangle_cube', (6, 7, 8), 0) protected lambda sec 13.7
+72 ('triangle_cube', (6, 7, 8), 3) protected lambda sec 13.7
+{(2, 'free lambda'): 10, (2, 'zero lambda'): 16, (2, 'protected lambda'): 42, (3, 'protected lambda'): 4}

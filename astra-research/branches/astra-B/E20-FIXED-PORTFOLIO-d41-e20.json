@@ -1,0 +1,67 @@
+{
+  "d": 41,
+  "variant": "e20",
+  "shape": [
+    77,
+    82,
+    81
+  ],
+  "products": 202458,
+  "uniform_circuit": 1435201,
+  "best": "222",
+  "linear": 1427264,
+  "modes": {
+    "000": {
+      "linear": 1434763,
+      "adjoint": {
+        "A": 602054,
+        "S": 10890
+      }
+    },
+    "222": {
+      "linear": 1427264,
+      "adjoint": {
+        "A": 599427,
+        "S": 10851
+      }
+    }
+  },
+  "dense_output_checks": 18711,
+  "merge_profiles": [
+    [
+      {},
+      null,
+      {
+        "equal": 3573,
+        "proportion": 3990,
+        "zero": 177,
+        "collision": 0
+      }
+    ],
+    [
+      {},
+      null,
+      {
+        "equal": 297,
+        "proportion": 3967,
+        "zero": 40,
+        "collision": 0
+      }
+    ],
+    [
+      {},
+      null,
+      {
+        "equal": 1609,
+        "proportion": 4084,
+        "zero": 82,
+        "collision": 0
+      }
+    ]
+  ],
+  "classical_margin_normalized": {
+    "2": 4861,
+    "3": 622813,
+    "4": 1240765
+  }
+}

@@ -1,0 +1,29 @@
+symbolic cut 1 cached scalar entries CacheInfo(hits=0, misses=200, maxsize=None, currsize=200)
+symbolic cut 2 cached scalar entries CacheInfo(hits=0, misses=600, maxsize=None, currsize=600)
+symbolic cut 3 cached scalar entries CacheInfo(hits=2720, misses=1600, maxsize=None, currsize=1600)
+symbolic cut 4 cached scalar entries CacheInfo(hits=5440, misses=3200, maxsize=None, currsize=3200)
+symbolic cut 5 cached scalar entries CacheInfo(hits=16720, misses=5800, maxsize=None, currsize=5800)
+reused exact first-stage certificate 341
+symbolic merge coeff ('triangle_cube', (0, 1, 2), 3) ('triangle_cube', (0, 1, 3), 3) 1
+symbolic merge coeff ('triangle', (1, 2, 0), 3) ('triangle', (1, 3, 0), 3) 1
+columns 25 3407 secs 29.61 CacheInfo(hits=321830, misses=97684, maxsize=None, currsize=97684)
+columns 50 3697 secs 50.75 CacheInfo(hits=444430, misses=149284, maxsize=None, currsize=149284)
+columns 75 4007 secs 73.89 CacheInfo(hits=604794, misses=212980, maxsize=None, currsize=212980)
+columns 100 4387 secs 81.12 CacheInfo(hits=744178, misses=269956, maxsize=None, currsize=269956)
+columns 125 4542 secs 84.85 CacheInfo(hits=905222, misses=333748, maxsize=None, currsize=333748)
+columns 150 7586 secs 96.3 CacheInfo(hits=1063430, misses=396388, maxsize=None, currsize=396388)
+columns 175 8756 secs 110.38 CacheInfo(hits=1218860, misses=458260, maxsize=None, currsize=458260)
+columns 200 9005 secs 120.72 CacheInfo(hits=1374290, misses=520132, maxsize=None, currsize=520132)
+columns 225 9121 secs 129.58 CacheInfo(hits=1529720, misses=582004, maxsize=None, currsize=582004)
+columns 250 9190 secs 144.06 CacheInfo(hits=1721438, misses=655012, maxsize=None, currsize=655012)
+columns 275 9214 secs 154.7 CacheInfo(hits=1940390, misses=735220, maxsize=None, currsize=735220)
+columns 300 9214 secs 164.22 CacheInfo(hits=2097918, misses=797764, maxsize=None, currsize=797764)
+full matrix 9214 324
+sampled 7 digits 7
+sampled 8 digits 8
+sampled 9 digits 8
+sampled 10 digits 7
+sampled 11 digits 9
+sampled 12 digits 9
+sampled 13 digits 7
+symbolic complete, all rows exact 9214 functional samples 7

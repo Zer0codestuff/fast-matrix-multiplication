@@ -1,0 +1,30 @@
+gauge set 0 Jac 370 free coords [325, 334, 335, 406] free parities [1, 1, 1, 1] candidates 256 maxbits 8
+least integer violations 293 modulus 4 free (1, 1, 1, 1)
+least integer violations 292 modulus 4 free (1, 1, 1, -3)
+least integer violations 268 modulus 4 free (1, 1, -1, 1)
+least integer violations 235 modulus 4 free (1, -1, 1, 1)
+least integer violations 229 modulus 8 free (1, -1, 1, 1)
+least integer violations 125 modulus 8 free (1, -1, -1, 1)
+least integer violations 123 modulus 8 free (1, -1, -3, 1)
+least integer violations 62 modulus 16 free (-1, 1, 1, 1)
+least integer violations 40 modulus 8 free (-1, 1, -1, 1)
+least integer violations 0 modulus 16 free (-1, 1, -1, 1)
+VERIFIED integer rank17 (-1, 1, -1, 1)
+VERIFIED integer rank17 (-1, 1, -3, 1)
+complete scan Counter({'reaches_limit': 254}) min integer violations 0 integer points 2 sparsest (426, 2, 464)
+gauge set 1 Jac 370 free coords [333, 334, 335, 406] free parities [0, 1, 1, 1] candidates 192 maxbits 8
+least integer violations 206 modulus 4 free (0, 1, 1, 1)
+least integer violations 201 modulus 4 free (0, 1, -3, 1)
+least integer violations 199 modulus 4 free (2, 1, -1, 1)
+complete scan Counter({'reaches_limit': 192}) min integer violations 199 integer points 0 sparsest None
+gauge set 3 Jac 370 free coords [325, 334, 335, 406] free parities [1, 1, 1, 1] candidates 256 maxbits 8
+least integer violations 378 modulus 4 free (1, 1, 1, 1)
+least integer violations 304 modulus 4 free (1, 1, 1, -1)
+least integer violations 290 modulus 4 free (1, 1, -1, -1)
+least integer violations 261 modulus 4 free (1, -1, 1, -1)
+least integer violations 241 modulus 8 free (1, -1, 1, -1)
+least integer violations 177 modulus 8 free (1, -1, -1, -1)
+least integer violations 162 modulus 8 free (1, -1, -3, -1)
+least integer violations 102 modulus 16 free (-1, 1, 1, -1)
+least integer violations 56 modulus 16 free (-1, 1, -1, -1)
+complete scan Counter({'reaches_limit': 256}) min integer violations 56 integer points 0 sparsest None

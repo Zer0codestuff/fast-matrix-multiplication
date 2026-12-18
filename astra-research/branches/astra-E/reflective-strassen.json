@@ -1,0 +1,499 @@
+{
+  "kernel_exact_tensor_entries": 64,
+  "blocks": [
+    {
+      "n": 5,
+      "clusters": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "symmetry_codimension": 0,
+      "products": 123,
+      "exact_dense_tests": 4
+    },
+    {
+      "n": 6,
+      "clusters": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "symmetry_codimension": 1,
+      "products": 207,
+      "exact_dense_tests": 4
+    },
+    {
+      "n": 8,
+      "clusters": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "symmetry_codimension": 2,
+      "products": 484,
+      "exact_dense_tests": 4
+    }
+  ],
+  "rank_vs_symmetry_profile": {
+    "2": [
+      {
+        "codim": 0,
+        "upper": 7,
+        "method": [
+          "synchronized block clusters",
+          1
+        ]
+      },
+      {
+        "codim": 1,
+        "upper": 7,
+        "method": [
+          "synchronized block clusters",
+          1
+        ]
+      }
+    ],
+    "4": [
+      {
+        "codim": 0,
+        "upper": 62,
+        "method": [
+          "synchronized block clusters",
+          1
+        ]
+      },
+      {
+        "codim": 1,
+        "upper": 49,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "codim": 3,
+        "upper": 49,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          2,
+          1
+        ]
+      }
+    ],
+    "8": [
+      {
+        "codim": 0,
+        "upper": 508,
+        "method": [
+          "synchronized block clusters",
+          1
+        ]
+      },
+      {
+        "codim": 3,
+        "upper": 434,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          4,
+          0
+        ]
+      },
+      {
+        "codim": 4,
+        "upper": 343,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "codim": 7,
+        "upper": 343,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          4,
+          3
+        ]
+      }
+    ],
+    "12": [
+      {
+        "codim": 0,
+        "upper": 1722,
+        "method": [
+          "synchronized block clusters",
+          1
+        ]
+      },
+      {
+        "codim": 5,
+        "upper": 1491,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          6,
+          0
+        ]
+      },
+      {
+        "codim": 8,
+        "upper": 1274,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          6,
+          3
+        ]
+      },
+      {
+        "codim": 11,
+        "upper": 1274,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          6,
+          5
+        ]
+      }
+    ],
+    "16": [
+      {
+        "codim": 0,
+        "upper": 4088,
+        "method": [
+          "synchronized block clusters",
+          1
+        ]
+      },
+      {
+        "codim": 7,
+        "upper": 3556,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          8,
+          0
+        ]
+      },
+      {
+        "codim": 11,
+        "upper": 2401,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          8,
+          4
+        ]
+      },
+      {
+        "codim": 15,
+        "upper": 2401,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          8,
+          7
+        ]
+      }
+    ],
+    "24": [
+      {
+        "codim": 0,
+        "upper": 13812,
+        "method": [
+          "synchronized block clusters",
+          1
+        ]
+      },
+      {
+        "codim": 11,
+        "upper": 12054,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          12,
+          0
+        ]
+      },
+      {
+        "codim": 19,
+        "upper": 8918,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          12,
+          8
+        ]
+      },
+      {
+        "codim": 23,
+        "upper": 8918,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          12,
+          11
+        ]
+      }
+    ],
+    "32": [
+      {
+        "codim": 0,
+        "upper": 32752,
+        "method": [
+          "synchronized block clusters",
+          1
+        ]
+      },
+      {
+        "codim": 15,
+        "upper": 28616,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          16,
+          0
+        ]
+      },
+      {
+        "codim": 26,
+        "upper": 16807,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          16,
+          11
+        ]
+      },
+      {
+        "codim": 31,
+        "upper": 16807,
+        "method": [
+          "tensor product",
+          2,
+          0,
+          16,
+          15
+        ]
+      }
+    ]
+  },
+  "rectangular_cluster_profiles": [
+    {
+      "format": [
+        7,
+        7,
+        9
+      ],
+      "symmetry_codimension_budget": 2,
+      "selected_pair_block_counts": [
+        1,
+        1,
+        1
+      ],
+      "saved_from_naive": 1,
+      "products": 440
+    },
+    {
+      "format": [
+        7,
+        7,
+        9
+      ],
+      "symmetry_codimension_budget": 4,
+      "selected_pair_block_counts": [
+        2,
+        2,
+        1
+      ],
+      "saved_from_naive": 4,
+      "products": 437
+    },
+    {
+      "format": [
+        7,
+        7,
+        9
+      ],
+      "symmetry_codimension_budget": 8,
+      "selected_pair_block_counts": [
+        3,
+        3,
+        3
+      ],
+      "saved_from_naive": 27,
+      "products": 414
+    },
+    {
+      "format": [
+        7,
+        7,
+        9
+      ],
+      "symmetry_codimension_budget": 9,
+      "selected_pair_block_counts": [
+        3,
+        3,
+        4
+      ],
+      "saved_from_naive": 36,
+      "products": 405
+    },
+    {
+      "format": [
+        25,
+        30,
+        30
+      ],
+      "symmetry_codimension_budget": 2,
+      "selected_pair_block_counts": [
+        1,
+        1,
+        1
+      ],
+      "saved_from_naive": 1,
+      "products": 22499
+    },
+    {
+      "format": [
+        25,
+        30,
+        30
+      ],
+      "symmetry_codimension_budget": 4,
+      "selected_pair_block_counts": [
+        2,
+        2,
+        1
+      ],
+      "saved_from_naive": 4,
+      "products": 22496
+    },
+    {
+      "format": [
+        25,
+        30,
+        30
+      ],
+      "symmetry_codimension_budget": 8,
+      "selected_pair_block_counts": [
+        3,
+        3,
+        3
+      ],
+      "saved_from_naive": 27,
+      "products": 22473
+    },
+    {
+      "format": [
+        25,
+        30,
+        30
+      ],
+      "symmetry_codimension_budget": 41,
+      "selected_pair_block_counts": [
+        12,
+        15,
+        15
+      ],
+      "saved_from_naive": 2700,
+      "products": 19800
+    },
+    {
+      "format": [
+        13,
+        14,
+        14
+      ],
+      "symmetry_codimension_budget": 2,
+      "selected_pair_block_counts": [
+        1,
+        1,
+        1
+      ],
+      "saved_from_naive": 1,
+      "products": 2547
+    },
+    {
+      "format": [
+        13,
+        14,
+        14
+      ],
+      "symmetry_codimension_budget": 4,
+      "selected_pair_block_counts": [
+        2,
+        2,
+        1
+      ],
+      "saved_from_naive": 4,
+      "products": 2544
+    },
+    {
+      "format": [
+        13,
+        14,
+        14
+      ],
+      "symmetry_codimension_budget": 8,
+      "selected_pair_block_counts": [
+        3,
+        3,
+        3
+      ],
+      "saved_from_naive": 27,
+      "products": 2521
+    },
+    {
+      "format": [
+        13,
+        14,
+        14
+      ],
+      "symmetry_codimension_budget": 19,
+      "selected_pair_block_counts": [
+        6,
+        7,
+        7
+      ],
+      "saved_from_naive": 294,
+      "products": 2254
+    }
+  ]
+}

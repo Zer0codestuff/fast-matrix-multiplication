@@ -1,0 +1,126 @@
+{
+  "source": "FMM-A223-native313-nine-even-line-search-EXACT.json",
+  "seed": [
+    2,
+    8,
+    6446
+  ],
+  "best": [
+    2,
+    4,
+    5452
+  ],
+  "root_moves": 48,
+  "continuation_moves": 8,
+  "history": [
+    {
+      "depth": 1,
+      "node_count": 1,
+      "candidate_steps": 3744,
+      "best_score": 6131,
+      "exact_objective": [
+        2,
+        6,
+        5951
+      ]
+    },
+    {
+      "depth": 2,
+      "node_count": 6,
+      "candidate_steps": 3744,
+      "best_score": 5943,
+      "exact_objective": [
+        2,
+        4,
+        5823
+      ]
+    },
+    {
+      "depth": 3,
+      "node_count": 6,
+      "candidate_steps": 3744,
+      "best_score": 5823,
+      "exact_objective": [
+        2,
+        4,
+        5703
+      ]
+    },
+    {
+      "depth": 4,
+      "node_count": 6,
+      "candidate_steps": 3744,
+      "best_score": 5699,
+      "exact_objective": [
+        2,
+        4,
+        5579
+      ]
+    },
+    {
+      "depth": 5,
+      "node_count": 6,
+      "candidate_steps": 3744,
+      "best_score": 5572,
+      "exact_objective": [
+        2,
+        4,
+        5452
+      ]
+    }
+  ],
+  "path": [
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      3,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      6,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      2,
+      1,
+      0,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      4,
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "exact_win": "FMM-A226-native313-eight-even-gauges-EXACT.json",
+  "scope": "All first GL2(Z) blocks whose entries have absolute value <=2, modulo irrelevant simultaneous diagonal signs. Beam continuation, not a global gauge bound."
+}

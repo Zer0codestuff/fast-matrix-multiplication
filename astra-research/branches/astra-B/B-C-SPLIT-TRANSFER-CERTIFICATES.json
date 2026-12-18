@@ -1,0 +1,2994 @@
+{
+  "14x16x16": {
+    "split_witness": {
+      "shape": [
+        14,
+        16,
+        16
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "14x16x16",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "14x16x16",
+    "new_leaf_ranks": [
+      2098
+    ],
+    "new_rank": 2098,
+    "old_rank_same_tree": 2099,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "16x18x18": {
+    "split_witness": {
+      "shape": [
+        16,
+        18,
+        18
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "16x18x18",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "16x18x18",
+    "new_leaf_ranks": [
+      2876
+    ],
+    "new_rank": 2876,
+    "old_rank_same_tree": 2877,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "16x18x20": {
+    "split_witness": {
+      "shape": [
+        16,
+        18,
+        20
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            16,
+            18
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            16,
+            18,
+            18
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x16x18",
+        "avivorly"
+      ],
+      [
+        "16x18x18",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "16x18x18",
+    "new_leaf_ranks": [
+      411,
+      2876
+    ],
+    "new_rank": 3287,
+    "old_rank_same_tree": 3288,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "16x18x22": {
+    "split_witness": {
+      "shape": [
+        16,
+        18,
+        22
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            16,
+            18
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            16,
+            18,
+            18
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x16x18",
+        "avivorly"
+      ],
+      [
+        "16x18x18",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "16x18x18",
+    "new_leaf_ranks": [
+      750,
+      2876
+    ],
+    "new_rank": 3626,
+    "old_rank_same_tree": 3627,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "16x18x27": {
+    "split_witness": {
+      "shape": [
+        16,
+        18,
+        27
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            9,
+            16,
+            18
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            16,
+            18,
+            18
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "9x16x18",
+        "avivorly"
+      ],
+      [
+        "16x18x18",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "16x18x18",
+    "new_leaf_ranks": [
+      1501,
+      2876
+    ],
+    "new_rank": 4377,
+    "old_rank_same_tree": 4378,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "17x20x20": {
+    "split_witness": {
+      "shape": [
+        17,
+        20,
+        20
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "17x20x20",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "17x20x20",
+    "new_leaf_ranks": [
+      3753
+    ],
+    "new_rank": 3753,
+    "old_rank_same_tree": 3754,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "17x20x22": {
+    "split_witness": {
+      "shape": [
+        17,
+        20,
+        22
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            17,
+            20
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            17,
+            20,
+            20
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x17x20",
+        "avivorly"
+      ],
+      [
+        "17x20x20",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "17x20x20",
+    "new_leaf_ranks": [
+      482,
+      3753
+    ],
+    "new_rank": 4235,
+    "old_rank_same_tree": 4236,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "18x20x20": {
+    "split_witness": {
+      "shape": [
+        18,
+        20,
+        20
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "18x20x20",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "18x20x20",
+    "new_leaf_ranks": [
+      3822
+    ],
+    "new_rank": 3822,
+    "old_rank_same_tree": 3823,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "18x20x22": {
+    "split_witness": {
+      "shape": [
+        18,
+        20,
+        22
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            18,
+            20
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            18,
+            20,
+            20
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x18x20",
+        "avivorly"
+      ],
+      [
+        "18x20x20",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "18x20x20",
+    "new_leaf_ranks": [
+      509,
+      3822
+    ],
+    "new_rank": 4331,
+    "old_rank_same_tree": 4332,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "18x20x26": {
+    "split_witness": {
+      "shape": [
+        18,
+        20,
+        26
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            18,
+            20
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            18,
+            20,
+            20
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x18x20",
+        "solven"
+      ],
+      [
+        "18x20x20",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "18x20x20",
+    "new_leaf_ranks": [
+      1336,
+      3822
+    ],
+    "new_rank": 5158,
+    "old_rank_same_tree": 5159,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "18x20x29": {
+    "split_witness": {
+      "shape": [
+        18,
+        20,
+        29
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            9,
+            18,
+            20
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            18,
+            20,
+            20
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "9x18x20",
+        "avivorly"
+      ],
+      [
+        "18x20x20",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "18x20x20",
+    "new_leaf_ranks": [
+      1838,
+      3822
+    ],
+    "new_rank": 5660,
+    "old_rank_same_tree": 5661,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "18x20x32": {
+    "split_witness": {
+      "shape": [
+        18,
+        20,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            12,
+            18,
+            20
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            18,
+            20,
+            20
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "12x18x20",
+        "avivorly"
+      ],
+      [
+        "18x20x20",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "18x20x20",
+    "new_leaf_ranks": [
+      2439,
+      3822
+    ],
+    "new_rank": 6261,
+    "old_rank_same_tree": 6262,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "18x22x22": {
+    "split_witness": {
+      "shape": [
+        18,
+        22,
+        22
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "18x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "18x22x22",
+    "new_leaf_ranks": [
+      4768
+    ],
+    "new_rank": 4768,
+    "old_rank_same_tree": 4769,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "19x22x22": {
+    "split_witness": {
+      "shape": [
+        19,
+        22,
+        22
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "19x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "19x22x22",
+    "new_leaf_ranks": [
+      4876
+    ],
+    "new_rank": 4876,
+    "old_rank_same_tree": 4877,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "19x22x24": {
+    "split_witness": {
+      "shape": [
+        19,
+        22,
+        24
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            19,
+            22
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            19,
+            22,
+            22
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x19x22",
+        "avivorly"
+      ],
+      [
+        "19x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "19x22x22",
+    "new_leaf_ranks": [
+      586,
+      4876
+    ],
+    "new_rank": 5462,
+    "old_rank_same_tree": 5463,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "19x22x26": {
+    "split_witness": {
+      "shape": [
+        19,
+        22,
+        26
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            19,
+            22
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            19,
+            22,
+            22
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x19x22",
+        "avivorly"
+      ],
+      [
+        "19x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "19x22x22",
+    "new_leaf_ranks": [
+      1082,
+      4876
+    ],
+    "new_rank": 5958,
+    "old_rank_same_tree": 5959,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "19x22x28": {
+    "split_witness": {
+      "shape": [
+        19,
+        22,
+        28
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            19,
+            22
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            19,
+            22,
+            22
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x19x22",
+        "avivorly"
+      ],
+      [
+        "19x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "19x22x22",
+    "new_leaf_ranks": [
+      1567,
+      4876
+    ],
+    "new_rank": 6443,
+    "old_rank_same_tree": 6444,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "19x22x31": {
+    "split_witness": {
+      "shape": [
+        19,
+        22,
+        31
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            9,
+            19,
+            22
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                4,
+                9,
+                19
+              ],
+              "leaf": 0
+            },
+            {
+              "shape": [
+                9,
+                18,
+                19
+              ],
+              "leaf": 1
+            }
+          ]
+        },
+        {
+          "shape": [
+            19,
+            22,
+            22
+          ],
+          "leaf": 2
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x9x19",
+        "avivorly"
+      ],
+      [
+        "9x18x19",
+        "avivorly"
+      ],
+      [
+        "19x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "19x22x22",
+    "new_leaf_ranks": [
+      473,
+      1726,
+      4876
+    ],
+    "new_rank": 7075,
+    "old_rank_same_tree": 7076,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x22x22": {
+    "split_witness": {
+      "shape": [
+        20,
+        22,
+        22
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "20x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x22x22",
+    "new_leaf_ranks": [
+      4952
+    ],
+    "new_rank": 4952,
+    "old_rank_same_tree": 4953,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x22x24": {
+    "split_witness": {
+      "shape": [
+        20,
+        22,
+        24
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            20,
+            22
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            20,
+            22,
+            22
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x20x22",
+        "avivorly"
+      ],
+      [
+        "20x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x22x22",
+    "new_leaf_ranks": [
+      618,
+      4952
+    ],
+    "new_rank": 5570,
+    "old_rank_same_tree": 5571,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x22x26": {
+    "split_witness": {
+      "shape": [
+        20,
+        22,
+        26
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            20,
+            22
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            20,
+            22,
+            22
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x20x22",
+        "avivorly"
+      ],
+      [
+        "20x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x22x22",
+    "new_leaf_ranks": [
+      1113,
+      4952
+    ],
+    "new_rank": 6065,
+    "old_rank_same_tree": 6066,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x22x28": {
+    "split_witness": {
+      "shape": [
+        20,
+        22,
+        28
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            20,
+            22
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            20,
+            22,
+            22
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x20x22",
+        "avivorly"
+      ],
+      [
+        "20x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x22x22",
+    "new_leaf_ranks": [
+      1610,
+      4952
+    ],
+    "new_rank": 6562,
+    "old_rank_same_tree": 6563,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x22x30": {
+    "split_witness": {
+      "shape": [
+        20,
+        22,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            8,
+            20,
+            22
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            20,
+            22,
+            22
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "8x20x22",
+        "avivorly"
+      ],
+      [
+        "20x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x22x22",
+    "new_leaf_ranks": [
+      2102,
+      4952
+    ],
+    "new_rank": 7054,
+    "old_rank_same_tree": 7055,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x22x31": {
+    "split_witness": {
+      "shape": [
+        20,
+        22,
+        31
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            9,
+            20,
+            22
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            20,
+            22,
+            22
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "9x20x22",
+        "avivorly"
+      ],
+      [
+        "20x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x22x22",
+    "new_leaf_ranks": [
+      2329,
+      4952
+    ],
+    "new_rank": 7281,
+    "old_rank_same_tree": 7282,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x24x24": {
+    "split_witness": {
+      "shape": [
+        20,
+        24,
+        24
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "20x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x24x24",
+    "new_leaf_ranks": [
+      6082
+    ],
+    "new_rank": 6082,
+    "old_rank_same_tree": 6083,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x24x31": {
+    "split_witness": {
+      "shape": [
+        20,
+        24,
+        31
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            9,
+            20,
+            24
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            20,
+            22,
+            24
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                2,
+                20,
+                22
+              ],
+              "leaf": 1
+            },
+            {
+              "shape": [
+                20,
+                22,
+                22
+              ],
+              "leaf": 2
+            }
+          ]
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "9x20x24",
+        "avivorly"
+      ],
+      [
+        "2x20x22",
+        "avivorly"
+      ],
+      [
+        "20x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x22x22",
+    "new_leaf_ranks": [
+      2439,
+      618,
+      4952
+    ],
+    "new_rank": 8009,
+    "old_rank_same_tree": 8010,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "20x26x31": {
+    "split_witness": {
+      "shape": [
+        20,
+        26,
+        31
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            9,
+            20,
+            26
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            20,
+            22,
+            26
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                4,
+                20,
+                22
+              ],
+              "leaf": 1
+            },
+            {
+              "shape": [
+                20,
+                22,
+                22
+              ],
+              "leaf": 2
+            }
+          ]
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "9x20x26",
+        "avivorly"
+      ],
+      [
+        "4x20x22",
+        "avivorly"
+      ],
+      [
+        "20x22x22",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "20x22x22",
+    "new_leaf_ranks": [
+      2701,
+      1113,
+      4952
+    ],
+    "new_rank": 8766,
+    "old_rank_same_tree": 8767,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "21x24x24": {
+    "split_witness": {
+      "shape": [
+        21,
+        24,
+        24
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "21x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "21x24x24",
+    "new_leaf_ranks": [
+      6199
+    ],
+    "new_rank": 6199,
+    "old_rank_same_tree": 6200,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "21x24x26": {
+    "split_witness": {
+      "shape": [
+        21,
+        24,
+        26
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            21,
+            24
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            21,
+            24,
+            24
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x21x24",
+        "avivorly"
+      ],
+      [
+        "21x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "21x24x24",
+    "new_leaf_ranks": [
+      703,
+      6199
+    ],
+    "new_rank": 6902,
+    "old_rank_same_tree": 6903,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "21x24x28": {
+    "split_witness": {
+      "shape": [
+        21,
+        24,
+        28
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            21,
+            24
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            21,
+            24,
+            24
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x21x24",
+        "avivorly"
+      ],
+      [
+        "21x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "21x24x24",
+    "new_leaf_ranks": [
+      1249,
+      6199
+    ],
+    "new_rank": 7448,
+    "old_rank_same_tree": 7449,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "21x24x30": {
+    "split_witness": {
+      "shape": [
+        21,
+        24,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            21,
+            24
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            21,
+            24,
+            24
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x21x24",
+        "digest"
+      ],
+      [
+        "21x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "21x24x24",
+    "new_leaf_ranks": [
+      1800,
+      6199
+    ],
+    "new_rank": 7999,
+    "old_rank_same_tree": 8000,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "21x26x26": {
+    "split_witness": {
+      "shape": [
+        21,
+        26,
+        26
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "21x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "21x26x26",
+    "new_leaf_ranks": [
+      7512
+    ],
+    "new_rank": 7512,
+    "old_rank_same_tree": 7513,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x24x24": {
+    "split_witness": {
+      "shape": [
+        22,
+        24,
+        24
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "22x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x24x24",
+    "new_leaf_ranks": [
+      6282
+    ],
+    "new_rank": 6282,
+    "old_rank_same_tree": 6283,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x24x26": {
+    "split_witness": {
+      "shape": [
+        22,
+        24,
+        26
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            22,
+            24
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            22,
+            24,
+            24
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x22x24",
+        "avivorly"
+      ],
+      [
+        "22x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x24x24",
+    "new_leaf_ranks": [
+      736,
+      6282
+    ],
+    "new_rank": 7018,
+    "old_rank_same_tree": 7019,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x24x28": {
+    "split_witness": {
+      "shape": [
+        22,
+        24,
+        28
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            22,
+            24
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            22,
+            24,
+            24
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x22x24",
+        "avivorly"
+      ],
+      [
+        "22x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x24x24",
+    "new_leaf_ranks": [
+      1306,
+      6282
+    ],
+    "new_rank": 7588,
+    "old_rank_same_tree": 7589,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x24x30": {
+    "split_witness": {
+      "shape": [
+        22,
+        24,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            22,
+            24
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                6,
+                12,
+                22
+              ],
+              "leaf": 1
+            },
+            {
+              "shape": [
+                6,
+                12,
+                22
+              ],
+              "leaf": 0
+            }
+          ]
+        },
+        {
+          "shape": [
+            22,
+            24,
+            24
+          ],
+          "leaf": 2
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x12x22",
+        "avivorly"
+      ],
+      [
+        "6x12x22",
+        "avivorly"
+      ],
+      [
+        "22x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x24x24",
+    "new_leaf_ranks": [
+      949,
+      949,
+      6282
+    ],
+    "new_rank": 8180,
+    "old_rank_same_tree": 8181,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x24x32": {
+    "split_witness": {
+      "shape": [
+        22,
+        24,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            8,
+            22,
+            24
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            22,
+            24,
+            24
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "8x22x24",
+        "avivorly"
+      ],
+      [
+        "22x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x24x24",
+    "new_leaf_ranks": [
+      2488,
+      6282
+    ],
+    "new_rank": 8770,
+    "old_rank_same_tree": 8771,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x26x26": {
+    "split_witness": {
+      "shape": [
+        22,
+        26,
+        26
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "22x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x26x26",
+    "new_leaf_ranks": [
+      7612
+    ],
+    "new_rank": 7612,
+    "old_rank_same_tree": 7613,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x26x28": {
+    "split_witness": {
+      "shape": [
+        22,
+        26,
+        28
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            22,
+            26
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            22,
+            26,
+            26
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x22x26",
+        "avivorly"
+      ],
+      [
+        "22x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x26x26",
+    "new_leaf_ranks": [
+      802,
+      7612
+    ],
+    "new_rank": 8414,
+    "old_rank_same_tree": 8415,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x26x30": {
+    "split_witness": {
+      "shape": [
+        22,
+        26,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            22,
+            26
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                2,
+                4,
+                22
+              ],
+              "leaf": 0
+            },
+            {
+              "shape": [
+                4,
+                22,
+                24
+              ],
+              "leaf": 1
+            }
+          ]
+        },
+        {
+          "shape": [
+            22,
+            26,
+            26
+          ],
+          "leaf": 2
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x4x22",
+        "digest"
+      ],
+      [
+        "4x22x24",
+        "avivorly"
+      ],
+      [
+        "22x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x26x26",
+    "new_leaf_ranks": [
+      140,
+      1306,
+      7612
+    ],
+    "new_rank": 9058,
+    "old_rank_same_tree": 9059,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x28x28": {
+    "split_witness": {
+      "shape": [
+        22,
+        28,
+        28
+      ],
+      "split_axis": 1,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            22,
+            28
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            22,
+            24,
+            28
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                4,
+                22,
+                24
+              ],
+              "leaf": 1
+            },
+            {
+              "shape": [
+                22,
+                24,
+                24
+              ],
+              "leaf": 2
+            }
+          ]
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x22x28",
+        "avivorly"
+      ],
+      [
+        "4x22x24",
+        "avivorly"
+      ],
+      [
+        "22x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x24x24",
+    "new_leaf_ranks": [
+      1536,
+      1306,
+      6282
+    ],
+    "new_rank": 9124,
+    "old_rank_same_tree": 9125,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x28x30": {
+    "split_witness": {
+      "shape": [
+        22,
+        28,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            22,
+            28
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            22,
+            24,
+            28
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                4,
+                22,
+                24
+              ],
+              "leaf": 1
+            },
+            {
+              "shape": [
+                22,
+                24,
+                24
+              ],
+              "leaf": 2
+            }
+          ]
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x22x28",
+        "avivorly"
+      ],
+      [
+        "4x22x24",
+        "avivorly"
+      ],
+      [
+        "22x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x24x24",
+    "new_leaf_ranks": [
+      2224,
+      1306,
+      6282
+    ],
+    "new_rank": 9812,
+    "old_rank_same_tree": 9813,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "22x30x30": {
+    "split_witness": {
+      "shape": [
+        22,
+        30,
+        30
+      ],
+      "split_axis": 1,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            22,
+            30
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            22,
+            24,
+            30
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                6,
+                22,
+                24
+              ],
+              "split_axis": 2,
+              "pieces": [
+                {
+                  "shape": [
+                    6,
+                    12,
+                    22
+                  ],
+                  "leaf": 2
+                },
+                {
+                  "shape": [
+                    6,
+                    12,
+                    22
+                  ],
+                  "leaf": 1
+                }
+              ]
+            },
+            {
+              "shape": [
+                22,
+                24,
+                24
+              ],
+              "leaf": 3
+            }
+          ]
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x22x30",
+        "avivorly"
+      ],
+      [
+        "6x12x22",
+        "avivorly"
+      ],
+      [
+        "6x12x22",
+        "avivorly"
+      ],
+      [
+        "22x24x24",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "22x24x24",
+    "new_leaf_ranks": [
+      2340,
+      949,
+      949,
+      6282
+    ],
+    "new_rank": 10520,
+    "old_rank_same_tree": 10521,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "23x26x26": {
+    "split_witness": {
+      "shape": [
+        23,
+        26,
+        26
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "23x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "23x26x26",
+    "new_leaf_ranks": [
+      7738
+    ],
+    "new_rank": 7738,
+    "old_rank_same_tree": 7739,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "23x26x28": {
+    "split_witness": {
+      "shape": [
+        23,
+        26,
+        28
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            23,
+            26
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            23,
+            26,
+            26
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x23x26",
+        "avivorly"
+      ],
+      [
+        "23x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "23x26x26",
+    "new_leaf_ranks": [
+      840,
+      7738
+    ],
+    "new_rank": 8578,
+    "old_rank_same_tree": 8579,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "23x26x30": {
+    "split_witness": {
+      "shape": [
+        23,
+        26,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            23,
+            26
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            23,
+            26,
+            26
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x23x26",
+        "avivorly"
+      ],
+      [
+        "23x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "23x26x26",
+    "new_leaf_ranks": [
+      1505,
+      7738
+    ],
+    "new_rank": 9243,
+    "old_rank_same_tree": 9244,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "23x26x32": {
+    "split_witness": {
+      "shape": [
+        23,
+        26,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            23,
+            26
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            23,
+            26,
+            26
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x23x26",
+        "avivorly"
+      ],
+      [
+        "23x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "23x26x26",
+    "new_leaf_ranks": [
+      2180,
+      7738
+    ],
+    "new_rank": 9918,
+    "old_rank_same_tree": 9919,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "23x28x28": {
+    "split_witness": {
+      "shape": [
+        23,
+        28,
+        28
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "23x28x28",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "23x28x28",
+    "new_leaf_ranks": [
+      9267
+    ],
+    "new_rank": 9267,
+    "old_rank_same_tree": 9268,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "24x26x26": {
+    "split_witness": {
+      "shape": [
+        24,
+        26,
+        26
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "24x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "24x26x26",
+    "new_leaf_ranks": [
+      7828
+    ],
+    "new_rank": 7828,
+    "old_rank_same_tree": 7829,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "24x26x28": {
+    "split_witness": {
+      "shape": [
+        24,
+        26,
+        28
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            24,
+            26
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            24,
+            26,
+            26
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x24x26",
+        "avivorly"
+      ],
+      [
+        "24x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "24x26x26",
+    "new_leaf_ranks": [
+      875,
+      7828
+    ],
+    "new_rank": 8703,
+    "old_rank_same_tree": 8704,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "24x26x30": {
+    "split_witness": {
+      "shape": [
+        24,
+        26,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            24,
+            26
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            24,
+            26,
+            26
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x24x26",
+        "avivorly"
+      ],
+      [
+        "24x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "24x26x26",
+    "new_leaf_ranks": [
+      1559,
+      7828
+    ],
+    "new_rank": 9387,
+    "old_rank_same_tree": 9388,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "24x26x32": {
+    "split_witness": {
+      "shape": [
+        24,
+        26,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            6,
+            24,
+            26
+          ],
+          "split_axis": 2,
+          "pieces": [
+            {
+              "shape": [
+                6,
+                11,
+                24
+              ],
+              "leaf": 0
+            },
+            {
+              "shape": [
+                6,
+                15,
+                24
+              ],
+              "leaf": 1
+            }
+          ]
+        },
+        {
+          "shape": [
+            24,
+            26,
+            26
+          ],
+          "leaf": 2
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "6x11x24",
+        "avivorly"
+      ],
+      [
+        "6x15x24",
+        "digest"
+      ],
+      [
+        "24x26x26",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "24x26x26",
+    "new_leaf_ranks": [
+      950,
+      1280,
+      7828
+    ],
+    "new_rank": 10058,
+    "old_rank_same_tree": 10059,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "24x28x28": {
+    "split_witness": {
+      "shape": [
+        24,
+        28,
+        28
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "24x28x28",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "24x28x28",
+    "new_leaf_ranks": [
+      9374
+    ],
+    "new_rank": 9374,
+    "old_rank_same_tree": 9375,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "25x28x28": {
+    "split_witness": {
+      "shape": [
+        25,
+        28,
+        28
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "25x28x28",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "25x28x28",
+    "new_leaf_ranks": [
+      9509
+    ],
+    "new_rank": 9509,
+    "old_rank_same_tree": 9510,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "25x28x30": {
+    "split_witness": {
+      "shape": [
+        25,
+        28,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            25,
+            28
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            25,
+            28,
+            28
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x25x28",
+        "avivorly"
+      ],
+      [
+        "25x28x28",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "25x28x28",
+    "new_leaf_ranks": [
+      963,
+      9509
+    ],
+    "new_rank": 10472,
+    "old_rank_same_tree": 10473,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "25x28x32": {
+    "split_witness": {
+      "shape": [
+        25,
+        28,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            25,
+            28
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            25,
+            28,
+            28
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x25x28",
+        "avivorly"
+      ],
+      [
+        "25x28x28",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "25x28x28",
+    "new_leaf_ranks": [
+      1730,
+      9509
+    ],
+    "new_rank": 11239,
+    "old_rank_same_tree": 11240,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "25x30x30": {
+    "split_witness": {
+      "shape": [
+        25,
+        30,
+        30
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "25x30x30",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "25x30x30",
+    "new_leaf_ranks": [
+      11270
+    ],
+    "new_rank": 11270,
+    "old_rank_same_tree": 11271,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "26x28x28": {
+    "split_witness": {
+      "shape": [
+        26,
+        28,
+        28
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "26x28x28",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "26x28x28",
+    "new_leaf_ranks": [
+      9606
+    ],
+    "new_rank": 9606,
+    "old_rank_same_tree": 9607,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "26x28x30": {
+    "split_witness": {
+      "shape": [
+        26,
+        28,
+        30
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            26,
+            28
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            26,
+            28,
+            28
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x26x28",
+        "avivorly"
+      ],
+      [
+        "26x28x28",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "26x28x28",
+    "new_leaf_ranks": [
+      1002,
+      9606
+    ],
+    "new_rank": 10608,
+    "old_rank_same_tree": 10609,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "26x28x32": {
+    "split_witness": {
+      "shape": [
+        26,
+        28,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            4,
+            26,
+            28
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            26,
+            28,
+            28
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "4x26x28",
+        "avivorly"
+      ],
+      [
+        "26x28x28",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "26x28x28",
+    "new_leaf_ranks": [
+      1784,
+      9606
+    ],
+    "new_rank": 11390,
+    "old_rank_same_tree": 11391,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "26x30x30": {
+    "split_witness": {
+      "shape": [
+        26,
+        30,
+        30
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "26x30x30",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "26x30x30",
+    "new_leaf_ranks": [
+      11384
+    ],
+    "new_rank": 11384,
+    "old_rank_same_tree": 11385,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "26x30x32": {
+    "split_witness": {
+      "shape": [
+        26,
+        30,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            26,
+            30
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            26,
+            30,
+            30
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x26x30",
+        "avivorly"
+      ],
+      [
+        "26x30x30",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "26x30x30",
+    "new_leaf_ranks": [
+      1080,
+      11384
+    ],
+    "new_rank": 12464,
+    "old_rank_same_tree": 12465,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "27x30x30": {
+    "split_witness": {
+      "shape": [
+        27,
+        30,
+        30
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "27x30x30",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "27x30x30",
+    "new_leaf_ranks": [
+      11528
+    ],
+    "new_rank": 11528,
+    "old_rank_same_tree": 11529,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "27x30x32": {
+    "split_witness": {
+      "shape": [
+        27,
+        30,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            27,
+            30
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            27,
+            30,
+            30
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x27x30",
+        "avivorly"
+      ],
+      [
+        "27x30x30",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "27x30x30",
+    "new_leaf_ranks": [
+      1124,
+      11528
+    ],
+    "new_rank": 12652,
+    "old_rank_same_tree": 12653,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "27x32x32": {
+    "split_witness": {
+      "shape": [
+        27,
+        32,
+        32
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "27x32x32",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "27x32x32",
+    "new_leaf_ranks": [
+      13537
+    ],
+    "new_rank": 13537,
+    "old_rank_same_tree": 13538,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "28x30x30": {
+    "split_witness": {
+      "shape": [
+        28,
+        30,
+        30
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "28x30x30",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "28x30x30",
+    "new_leaf_ranks": [
+      11632
+    ],
+    "new_rank": 11632,
+    "old_rank_same_tree": 11633,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "28x30x32": {
+    "split_witness": {
+      "shape": [
+        28,
+        30,
+        32
+      ],
+      "split_axis": 2,
+      "pieces": [
+        {
+          "shape": [
+            2,
+            28,
+            30
+          ],
+          "leaf": 0
+        },
+        {
+          "shape": [
+            28,
+            30,
+            30
+          ],
+          "leaf": 1
+        }
+      ]
+    },
+    "leaves": [
+      [
+        "2x28x30",
+        "avivorly"
+      ],
+      [
+        "28x30x30",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "28x30x30",
+    "new_leaf_ranks": [
+      1165,
+      11632
+    ],
+    "new_rank": 12797,
+    "old_rank_same_tree": 12798,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "28x32x32": {
+    "split_witness": {
+      "shape": [
+        28,
+        32,
+        32
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "28x32x32",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "28x32x32",
+    "new_leaf_ranks": [
+      13658
+    ],
+    "new_rank": 13658,
+    "old_rank_same_tree": 13659,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "29x32x32": {
+    "split_witness": {
+      "shape": [
+        29,
+        32,
+        32
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "29x32x32",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "29x32x32",
+    "new_leaf_ranks": [
+      13811
+    ],
+    "new_rank": 13811,
+    "old_rank_same_tree": 13812,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  },
+  "30x32x32": {
+    "split_witness": {
+      "shape": [
+        30,
+        32,
+        32
+      ],
+      "leaf": 0
+    },
+    "leaves": [
+      [
+        "30x32x32",
+        "local_bridge"
+      ]
+    ],
+    "bridge_leaf": "30x32x32",
+    "new_leaf_ranks": [
+      13922
+    ],
+    "new_rank": 13922,
+    "old_rank_same_tree": 13923,
+    "linear_overhead_same_tree": 13,
+    "additions_overhead_same_tree": 4,
+    "scalings_overhead_same_tree": 9
+  }
+}

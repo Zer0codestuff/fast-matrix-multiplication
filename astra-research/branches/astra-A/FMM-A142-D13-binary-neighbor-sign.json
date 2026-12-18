@@ -1,0 +1,44 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "input_rank": 313,
+  "history": [
+    {
+      "depth": 1,
+      "parent_count": 1,
+      "new_neighbors": 110,
+      "tested": 110,
+      "exclusions": 110,
+      "parity_feasible": 0,
+      "certificate_size_histogram": {
+        "143": 102,
+        "147": 1,
+        "152": 1,
+        "156": 1,
+        "148": 1,
+        "144": 1,
+        "126": 1,
+        "145": 2
+      },
+      "binary_rank_drops": []
+    },
+    {
+      "depth": 2,
+      "parent_count": 22,
+      "new_neighbors": 2150,
+      "tested": 29,
+      "exclusions": 29,
+      "parity_feasible": 0,
+      "certificate_size_histogram": {
+        "143": 28,
+        "126": 1
+      },
+      "binary_rank_drops": []
+    }
+  ],
+  "scheme": null,
+  "scope": "Bounded flip-neighborhood search in F2 with exact parity filters for fixed-support signing; absence only certified at fully explored levels."
+}

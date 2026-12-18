@@ -1,0 +1,93 @@
+{
+  "bound": "7r-d^3+42d^2+666d-136",
+  "crossover": {
+    "2": {
+      "d_min": 41,
+      "positive_margin": 7697,
+      "previous": -3164
+    },
+    "3": {
+      "d_min": 20,
+      "positive_margin": 5824,
+      "previous": -1159
+    },
+    "4": {
+      "d_min": 15,
+      "positive_margin": 5527,
+      "previous": -816
+    },
+    "5": {
+      "d_min": 13,
+      "positive_margin": 7783,
+      "previous": null
+    },
+    "6": {
+      "d_min": 13,
+      "positive_margin": 21149,
+      "previous": null
+    }
+  },
+  "examples": [
+    {
+      "d": 13,
+      "rank": 7513,
+      "linear": 66014
+    },
+    {
+      "d": 25,
+      "rank": 48461,
+      "linear": 366366
+    },
+    {
+      "d": 40,
+      "rank": 188746,
+      "linear": 1350926
+    },
+    {
+      "d": 67,
+      "rank": 854035,
+      "linear": 5910506
+    },
+    {
+      "d": 100,
+      "rank": 2783886,
+      "linear": 18973666
+    }
+  ],
+  "template": {
+    "paid_local_gates": 15,
+    "one_arc_shared_deltas": [
+      [
+        0,
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "templates_checked": 3
+  }
+}

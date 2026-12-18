@@ -1,0 +1,2685 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "ids": [
+    3,
+    49,
+    65,
+    71,
+    96,
+    131,
+    202,
+    278,
+    283,
+    10,
+    22,
+    30,
+    47,
+    54,
+    97,
+    110,
+    117,
+    128,
+    140,
+    146,
+    147,
+    158,
+    181,
+    183,
+    192,
+    200,
+    201,
+    222,
+    253,
+    255,
+    260,
+    286,
+    287,
+    291,
+    306
+  ],
+  "section": [
+    [
+      0,
+      1,
+      2,
+      14
+    ],
+    [
+      4,
+      5,
+      7,
+      8,
+      10
+    ],
+    [
+      0,
+      3,
+      5,
+      6
+    ]
+  ],
+  "cases": 105,
+  "cached_tiny_models": 27,
+  "remaining": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      49,
+      0
+    ],
+    [
+      49,
+      2
+    ],
+    [
+      65,
+      0
+    ],
+    [
+      65,
+      2
+    ],
+    [
+      71,
+      0
+    ],
+    [
+      71,
+      2
+    ],
+    [
+      96,
+      0
+    ],
+    [
+      96,
+      1
+    ],
+    [
+      96,
+      2
+    ],
+    [
+      131,
+      0
+    ],
+    [
+      131,
+      1
+    ],
+    [
+      131,
+      2
+    ],
+    [
+      202,
+      0
+    ],
+    [
+      202,
+      1
+    ],
+    [
+      202,
+      2
+    ],
+    [
+      278,
+      0
+    ],
+    [
+      278,
+      2
+    ],
+    [
+      283,
+      0
+    ],
+    [
+      283,
+      2
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      22,
+      1
+    ],
+    [
+      22,
+      2
+    ],
+    [
+      30,
+      0
+    ],
+    [
+      30,
+      2
+    ],
+    [
+      47,
+      0
+    ],
+    [
+      54,
+      0
+    ],
+    [
+      97,
+      1
+    ],
+    [
+      110,
+      0
+    ],
+    [
+      117,
+      0
+    ],
+    [
+      117,
+      2
+    ],
+    [
+      128,
+      2
+    ],
+    [
+      140,
+      0
+    ],
+    [
+      140,
+      2
+    ],
+    [
+      147,
+      0
+    ],
+    [
+      147,
+      2
+    ],
+    [
+      158,
+      0
+    ],
+    [
+      181,
+      0
+    ],
+    [
+      181,
+      2
+    ],
+    [
+      183,
+      0
+    ],
+    [
+      192,
+      0
+    ],
+    [
+      192,
+      2
+    ],
+    [
+      200,
+      2
+    ],
+    [
+      201,
+      0
+    ],
+    [
+      222,
+      1
+    ],
+    [
+      222,
+      2
+    ],
+    [
+      253,
+      0
+    ],
+    [
+      255,
+      2
+    ],
+    [
+      286,
+      0
+    ],
+    [
+      287,
+      0
+    ],
+    [
+      287,
+      2
+    ],
+    [
+      291,
+      0
+    ],
+    [
+      306,
+      2
+    ]
+  ],
+  "checks": [
+    {
+      "slot": 3,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 3,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 3,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 49,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 49,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 49,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 65,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 65,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 65,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 71,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 71,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 71,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 96,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 96,
+      "retained_mode": 1,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 96,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 131,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 131,
+      "retained_mode": 1,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 131,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 202,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 202,
+      "retained_mode": 1,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 202,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 278,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 278,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 278,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 283,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 283,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 283,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 10,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 10,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 10,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "scalar": 2,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 22,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 22,
+      "retained_mode": 1,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 22,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 1,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 30,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 30,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 30,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 47,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 47,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 47,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 54,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 54,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 54,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 97,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 97,
+      "retained_mode": 1,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 97,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 110,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 110,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 110,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 117,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 117,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 117,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 128,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 128,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 128,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "already_tangent": true,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 140,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 140,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 140,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 146,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 146,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 146,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 147,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 147,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 147,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 158,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 158,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 158,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 181,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 181,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 181,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 183,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 183,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 183,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 192,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 192,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 192,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 200,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 200,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 200,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 201,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 201,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 201,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 222,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 222,
+      "retained_mode": 1,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 222,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 1,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 253,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 253,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 253,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 255,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 255,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 255,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 260,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 260,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 260,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 286,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 286,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 286,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 287,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 287,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 287,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 2,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 291,
+      "retained_mode": 0,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 0,
+      "linear_candidates": 9,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 291,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 291,
+      "retained_mode": 2,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 306,
+      "retained_mode": 0,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 306,
+      "retained_mode": 1,
+      "relaxed_member": false,
+      "linear_axis": 0,
+      "linear_candidates": 0,
+      "quotient_dims": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "slot": 306,
+      "retained_mode": 2,
+      "relaxed_member": true,
+      "witness": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "scalar": 1,
+      "linear_axis": 2,
+      "linear_candidates": 3,
+      "quotient_dims": [
+        4,
+        5,
+        3
+      ]
+    }
+  ],
+  "scope": "Necessary coordinate and retained-factor quotient, then exact rank-one membership."
+}

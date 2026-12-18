@@ -1,0 +1,76 @@
+{
+  "scheme": "4x4x4_48_201",
+  "rank_cap": 16,
+  "gates_vars": 8148,
+  "clauses": 28472,
+  "native_xor_clauses": 0,
+  "frozen_projected_pairs": [
+    [
+      5,
+      5
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      43,
+      16
+    ],
+    [
+      14,
+      29
+    ],
+    [
+      10,
+      58
+    ],
+    [
+      59,
+      28
+    ],
+    [
+      57,
+      60
+    ],
+    [
+      15,
+      63
+    ],
+    [
+      18,
+      6
+    ]
+  ],
+  "conflict_budget": 200000,
+  "planted_regression": false,
+  "lex_extras": true,
+  "slice_rank_cuts": false,
+  "first_eight_light_slice_original_mask": null,
+  "rank8_C_pencil_direct_split": false,
+  "pencil_old_C": false,
+  "stabilizer_first_pair_breaker": false,
+  "even_total_in_each_factor_mode": false,
+  "unsat_proof": {
+    "name": "4x4x4_48_201_binary_rank16_sat_keep11_omit0-1-13",
+    "cnf_sha256": "9f0f4b221d8c369794b9b87ec9a34e60e3283ffc6ae2d52ec822816546c1eb1f",
+    "drat_sha256": "2238cbcd4c38f175e9deb68eae83d94e647b43bd449297b2d6cd63f19efa1b4c",
+    "proof_bytes": 25522595
+  },
+  "result": false,
+  "solver_stats": {
+    "restarts": 6581,
+    "conflicts": 131915,
+    "decisions": 236665,
+    "propagations": 16147878
+  },
+  "wall_seconds": 37.448308416001964
+}

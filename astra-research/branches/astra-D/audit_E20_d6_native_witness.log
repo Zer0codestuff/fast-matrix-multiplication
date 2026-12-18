@@ -1,0 +1,45 @@
+symbolic cut 1 cached scalar entries CacheInfo(hits=0, misses=200, maxsize=360000, currsize=200)
+symbolic cut 2 cached scalar entries CacheInfo(hits=0, misses=600, maxsize=360000, currsize=600)
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_E20_d6_native_witness.py", line 14, in <module>
+    env['run'](int(sys.argv[1]) if len(sys.argv)>1 else 6,'a2-final2')
+  File "<E emitter, specialized small d>", line 3, in run
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/instantiate_symbolic_sparse.py", line 65, in setup
+    init(5);d0=None;C=[];stage=5;h=set()
+    ^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 238, in init
+    q=Cut(i+1,S[i]);cuts.append(q)
+      ^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 182, in __init__
+    A=[[self.kappa(p,q) for q in F] for p in self.p]
+        ^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 195, in kappa
+    return co(self.g,self.y,p,self.coord,q) if self.row else co(self.g,self.y,p,q,self.coord)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 225, in co
+    return raw(s,z,W,x,y)
+           ^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 232, in raw
+    return cuts[s-1].transform(z,tag,u,v)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 209, in transform
+    x=co(self.g,z,p,u,v)
+      ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 225, in co
+    return raw(s,z,W,x,y)
+           ^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 232, in raw
+    return cuts[s-1].transform(z,tag,u,v)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 211, in transform
+    a,b,c=canonical(('dummy',(),0),u,v);fixed_x,by_act,bucket=self.bridge(b,c)
+                                                              ^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/five_cut_symbolic.py", line 202, in bridge
+    avg=[(sum((tv[j][i] for j in known),zero)+(m-len(known))*tv[b][i])/m for i in range(2)]
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/fractions.py", line 615, in forward
+    return monomorphic_operator(a, b)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/fractions.py", line 763, in _div
+    raise ZeroDivisionError('Fraction(%s, 0)' % db)
+ZeroDivisionError: Fraction(1, 0)

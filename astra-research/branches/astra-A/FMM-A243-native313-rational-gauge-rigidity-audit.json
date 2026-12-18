@@ -1,0 +1,40 @@
+{
+  "source": "FMM-A226-native313-eight-even-gauges-EXACT.json",
+  "source_SHA256": "d4f602a4e5384986766f8ee06745e4e5ff5ddeb56164f0770cc3ee37fb019474",
+  "exact_marginals": "FMM-A242-native313-unimodular-rational-gauge-rigidity.json",
+  "unimodular_bases_audit": [
+    {
+      "mode": 0,
+      "unimodular_bases": 114,
+      "signed_determinants": {
+        "-1": 65,
+        "1": 49
+      },
+      "marginal_sum": "1"
+    },
+    {
+      "mode": 1,
+      "unimodular_bases": 335,
+      "signed_determinants": {
+        "-1": 166,
+        "1": 169
+      },
+      "marginal_sum": "1"
+    },
+    {
+      "mode": 2,
+      "unimodular_bases": 655,
+      "signed_determinants": {
+        "1": 332,
+        "-1": 323
+      },
+      "marginal_sum": "1"
+    }
+  ],
+  "normalized_marginals_positive": true,
+  "combined_equations_rank_mod2": 937,
+  "common_valuation_kernel_dim": 2,
+  "verified_all_prime_scope": true,
+  "complete_unimodular_gauge_exclusion": "FMM-A232-native313-three-axis-global-ternary.json",
+  "all_rational_projective_gauges_excluded": true
+}

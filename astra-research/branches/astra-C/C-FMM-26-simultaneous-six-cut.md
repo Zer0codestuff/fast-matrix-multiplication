@@ -1,0 +1,43 @@
+# C-FMM-26 · Completamenti simultanei e indipendenti sui sei tagli
+
+Sull'indice contratto condiviso da C e A, separare le coordinate nei disgiunti insiemi `K` (ritenute), `R` (tagli di riga) e `L` (tagli di colonna). Si impone `A_L=0` e `C_R=0`. Si possono dunque scegliere arbitrariamente e indipendentemente i completamenti lineari `A_R(A_K)` e `C_L(C_K)`: nell'espressione `tr(ABC)` i contributi su R e L sono comunque nulli. Il prodotto `j` sopravvive se e solo se entrambe le forme A/C corrette sono non nulle (B resta immutata). Questo permette di ottimizzare sulla loro intersezione direttamente, senza richiedere che tutti i pivot futuri delle restrizioni sequenziali siano ancora presenti come prodotti.
+
+Per una gamba, un insieme di condizioni pivoti `P` fissa le coordinate libere tramite una matrice quadrata `B_P`. Se la proiezione esatta esprime la riga i come `A'_i` più le coordinate `α_ip= (B_i B_P⁻¹)_p`, scambiare `p` con `j` dà `A''_i=A'_i−(α_ip/α_jp)A'_j`. Si contano le classi di rapporto di `A'_i/α_ip` tra i termini che sopravviverebbero sull'altra gamba, meno i termini precedentemente nulli che si riattivano. Le due proiezioni prime orientano la ricerca; ogni candidato è ricostruito con aritmetica esatta nelle forme originali e verificato sul tensore globale.
+
+Per n=28, `R=[16,17,14]`, `L=[2,3,0]`. L'inizializzazione riproduce il grezzo a 9127 dei due scambi in C25, poi i tre bordi portano a 9124. Sul completamento C:
+
+1. Spostare slot 83 su ID 386: grezzo −2. Dopo bordi e gauge, **9118** verificato di nuovo (`C-FMM-26-joint386-final-verification.jsonl`); il risparmio grezzo assorbe la relazione corta in C, non è un nuovo limite.
+2. Spostare slot 27 su ID 388: grezzo −1, poi tre bordi, due eliminazioni C + due A: **9117** verificato (`C-FMM-26-joint388-final-verification.jsonl`), `22x28x28_m9117_C22_axis0_joint388-CthenA_Q.txt.gz`, digest `62f466be6060327632676afc678bb908e8753b5585c63bedfca1b6c515eea788`.
+3. Spostare slot 62 su ID 3: ancora −1 sul grezzo e restano applicabili i tre bordi; 9120 prima dei gauge. Le basi esatte C/A rimaste eliminano due in ciascuna. Verifiche finali, chiusura e digest sotto.
+
+Le posizioni dei pivot sono zero-based e riferite alla concatenazione dei tre insiemi di pivot di tipo colonna. Tutti gli schemi vengono riprodotti da `C22_simultaneous_gauge.py 28 5`; il replay parametrico (`C22_joint_bootstrap.py`) usa etichette di orbita, mentre `C22_sparse_all_n.py` applica le stesse mappe senza materializzare i tensori densi. `C-FMM-26-simultaneous-six-cut-n28-k5.json` ha le liste complete. Non pubblicato né caricato.
+
+**Risultato 9116 verificato.** `22x28x28_m9116_C22_axis0_joint3-CthenA_Q.txt.gz`, digest SHA-256 non compresso `a8839d5df3c29addbc56187303b58aef2a746572c60455157a087d0f261c9cae`, 297.493.504 coefficienti Brent, zero violazioni, tre prove a blocchi; `C-FMM-26-joint3-final-verification.jsonl`. Il certificato del punto ottimo trovato è `C-FMM-26-closure-joint3-final.json`: `9124→9116`, un solo formato cambiato nella chiusura C17 a lato ≤32. A n=28 il replay sparso del punto precedente (9117 dopo i gauge, 9121 prima) produce lo stesso digest byte per byte del replay denso grezzo, `5eef23c8b630e7c01d0ad58dcbdc9cacbd3d4b79f586e2956b2c30d6d5aaa86d`. Il pilot euristico su due slot C dopo la discesa ha verificato 12.234 accoppiamenti modulari senza guadagno; non è un limite globale.
+
+## Certificato parametrico prima dei gauge residui
+
+Per `N=2d`, `d≥11`, si ottiene **`R_Q(⟨N−6,N,N⟩) ≤ R_LITA(N)−48d−40`**. Qui `R_LITA(N)=N³/3+3N²+17N/3+4`. Il certificato non si basa su interpolare conteggi numerici:
+
+1. Fissati 0,1,2,3,4,d−1, le altre `m=d−6` posizioni ordinarie sono scambiabili. Entrambe le matrici dei pivot hanno 36 condizioni fisse e sei per posizione variabile. Su coordinate costanti sulle fibre, e sulle differenze a somma zero, si riducono a un blocco 42×42 e uno 6×6. I determinanti sono `−(m+4)^8,−1` per A e `1,1` per C; nessuno si annulla nel dominio. `C-FMM-26-symbolic-six-k3.json` registra i coefficienti delle verifiche e le orbite eliminate. L'elenco di tutte le 1.658 orbite etichetta le forme sorgenti, e si controllano coefficienti in Q(m) per distinguere morte da sopravvivenza. Con molteplicità esatte a fattoriale decrescente, il conteggio grezzo è `(8m³+180m²+1186m+2265)/3 = R_LITA(N)−48d−37` (eventuali zeri in specializzazione possono solo abbassarlo).
+2. I tre bordi disgiunti r=0,2,3 hanno ciascuno un pencil 2×4×4. Per r=0, `det(M+λN)=−λ²(λ−1)/(m+6)` e si prende la slice `M+2N`; per r=2/3, `det(M+λN)=−2λ(λ+1)²/(m+6)` e si prende `M+N`. Le chart hanno pivot senza zeri/poli per interi `m≥5`. Per i tre `X=A_slice⁻¹N`, il certificato controlla `X(X−I)(X−I/2)=0` coefficientwise, non soltanto un fattore del caratteristico. Quindi ogni specializzazione ammessa è scindibile razionalmente con rango al più quattro. `C-FMM-26-symbolic-pencils-k3.json` contiene pivot, slice e spettro; `C22_symbolic_pencils.py` verifica gli annullatori.
+
+La formula precedente del ramo E A0+E16+C17, `R−44d−34`, è migliorata di `4d+6` su questo confronto di costruzioni. Questo confronto da solo non afferma un primato assoluto di catalogo su tutte le taglie e non cambia l'esponente asintotico.
+
+## Materializzazioni aggiuntive verificate
+
+- **26×32×32, 13.368**, con ambedue i gauge residui. `26x32x32_m13368_C22_axis0_jointN32-CthenA_Q.txt.gz`, digest `5132f34404cacc6e09fc861cf9537db7888c2dc03975022e9d34ee0f241b9ca8`. `C-FMM-26-N32-k3-final-verification.jsonl`: 708.837.376 coefficienti Brent, zero violazioni, tre prove a blocchi; −2 sul precedente locale 13.370.
+- **28×34×34, 15.911**, con due dei tre ultimi scambi e prima dei gauge residui. `28x34x34_m15911_C22_sparse_k2_Q.txt.gz`, digest `a77538ce1711fafb2a81fe4f054c64070f691618a75ce55f128abfa030687f81`. `C-FMM-26-N34-k2-raw-verification.jsonl`: 1.047.687.424 coefficienti Brent, zero violazioni, tre prove a blocchi. Il confronto confermato dal ramo E su questa taglia era 15.984 per la sua costruzione A0+E16+C17; precedente chiusura cap64 15.989 prima di quella famiglia.
+
+## Formula finale, con i due gauge residui: `R−48d−44`
+
+Il ghost C è la valutazione sulla matrice a nove unità nelle righe `(1,0),(1,2),(1,3)` e colonne `(0,0),(0,2),(0,3)`. Le colonne sono le coordinate eliminate L di C, e per costruzione `A_L=0`; l'identità delle colonne accoppiate segue da `tr(A B δC)=0`. Il certificato `C-FMM-26-symbolic-ghost.json` controlla su Q(m) che tutte le 154 orbite C-morte/A-vive abbiano coefficiente ghost zero, che due termini vivi abbiano coefficiente −1 e diventino nulli (`1→4`, slot 5 e 9), e che tutti e quindici i membri dei pencil abbiano coefficiente ghost zero.
+
+Per A, `C-FMM-26-symbolic-A-kernel.json` contiene 326 coefficienti orbitali in Q(m) della dipendenza globale su B⊗C. Il controllo esatto accoppia le forme originali B con C già completata e col ghost applicato; per ogni coefficiente orbitale della coppia usa le molteplicità di fattoriale decrescente appropriate. Tutti gli **8.774 coefficienti** hanno residuo zero. I quindici termini poi sostituiti dai pencil non hanno coefficiente nella dipendenza; gli slot 4 e 11 dell'arco `1→4` hanno forme A proporzionali col rapporto del certificato e si azzerano entrambi. Quindi i due gauge sono compatibili con le tre sostituzioni esatte, e il risultato uniforme è **`R_Q(⟨N−6,N,N⟩) ≤ (N³+9N²+17N+12)/3−48d−44`** per `N=2d`, `d≥11`. Il guadagno rispetto a E16-A0+C17 `R−44d−34` è `4d+10`; non è un esponente nuovo.
+
+Tre taglie maggiori completamente materializzate anche dopo gli ultimi due gauge, oltre a 22×28×28 e 26×32×32 già indicati:
+
+- **28×34×34 = 15.906 (−78)**: `28x34x34_m15906_C22_symbolic_gauges2_Q.txt.gz`, digest `fc1fafee25f25773e2b530bd11037a35e2805c3d7e811d144952a448482bf378`, 1.047.687.424 coefficienti Brent, 0 violazioni, 3 prove a blocchi; `C-FMM-26-N34-k3-final-verification.jsonl`.
+- **32×38×38 = 21.886 (−86)**: `32x38x38_m21886_C22_symbolic_gauges2_Q.txt.gz`, digest `3ec9666e8536d9fe3c3a9af4ee0caaf0aa34bbbb953618eaaa865089871c13ae`, 2.135.179.264 coefficienti Brent, 0 violazioni, 3 prove a blocchi; `C-FMM-26-N38-k3-final-verification.jsonl`.
+- **34×40×40 = 25.360 (−90)**: `34x40x40_m25360_C22_symbolic_gauges2_Q.txt.gz`, digest `bf002412c82d243432d7e3db6e2386768a2be70eef1e9ddcfbf749fdd2ebe091`, 2.959.360.000 coefficienti Brent, 0 violazioni, 3 prove a blocchi; `C-FMM-26-N40-k3-final-verification.jsonl`.
+
+La chiusura cap64 Q/Z su fonti fissate e precedenti E12–E16+C17 migliora **24 formati**: 11 sulla famiglia, 13 derivati, massimo risparmio 114. File `C-FMM-26-cap64-uniform-k44-allranks.json`. È un confronto riproducibile con quello snapshot: non include automaticamente altre aggiunte dei rami o cataloghi esterni successivi.

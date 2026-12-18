@@ -1,0 +1,2376 @@
+{
+  "native_anchors": [
+    54,
+    97,
+    106,
+    107,
+    114,
+    127,
+    128,
+    130,
+    182,
+    233,
+    240,
+    242,
+    279
+  ],
+  "total_helper_sets": 335246275,
+  "candidate_last_helpers": 268068,
+  "four_helper_cores": 102,
+  "certificates": {
+    "simultaneous": 47,
+    "open": 37,
+    "sequential": 18
+  },
+  "results": [
+    {
+      "helpers": [
+        0,
+        7,
+        10,
+        250
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        4,
+        31,
+        38,
+        105
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        4,
+        31,
+        45,
+        117
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        4,
+        31,
+        45,
+        162
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        4,
+        31,
+        83,
+        145
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        4,
+        31,
+        129,
+        231
+      ],
+      "kind": "simultaneous",
+      "initial": 2,
+      "allocation_mask": 5
+    },
+    {
+      "helpers": [
+        4,
+        31,
+        129,
+        234
+      ],
+      "kind": "simultaneous",
+      "initial": 2,
+      "allocation_mask": 5
+    },
+    {
+      "helpers": [
+        4,
+        31,
+        231,
+        234
+      ],
+      "kind": "simultaneous",
+      "initial": 2,
+      "allocation_mask": 1
+    },
+    {
+      "helpers": [
+        4,
+        129,
+        231,
+        234
+      ],
+      "kind": "simultaneous",
+      "initial": 2,
+      "allocation_mask": 3
+    },
+    {
+      "helpers": [
+        4,
+        138,
+        254,
+        303
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            4,
+            "0x1000000000002"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        15,
+        24,
+        25,
+        174
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        17,
+        272,
+        281,
+        282
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        31,
+        129,
+        231,
+        234
+      ],
+      "kind": "simultaneous",
+      "initial": 2,
+      "allocation_mask": 2
+    },
+    {
+      "helpers": [
+        31,
+        138,
+        254,
+        303
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        32,
+        47,
+        201,
+        264
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              5,
+              8,
+              9,
+              10,
+              12
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            11,
+            "0x86000000001000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        32,
+        118,
+        126,
+        139
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              6,
+              8
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            13,
+            "0x71f8fc7000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        34,
+        35,
+        37,
+        44
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        34,
+        37,
+        39,
+        43
+      ],
+      "kind": "open",
+      "tested_orders": [
+        {
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "initial_eliminated": 2,
+          "second_required": 2,
+          "systems": 7,
+          "bad": 1,
+          "linear_data": [
+            [
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              0
+            ],
+            [
+              [
+                1,
+                4,
+                5
+              ],
+              [
+                1,
+                2,
+                3,
+                8
+              ],
+              0
+            ],
+            [
+              [
+                1,
+                6,
+                7
+              ],
+              [
+                1,
+                2,
+                3,
+                12
+              ],
+              0
+            ],
+            [
+              [
+                2,
+                4,
+                6
+              ],
+              [
+                4,
+                8,
+                12
+              ],
+              1
+            ],
+            [
+              [
+                2,
+                5,
+                7
+              ],
+              [
+                1,
+                2,
+                3,
+                4,
+                8,
+                12
+              ],
+              0
+            ],
+            [
+              [
+                3,
+                4,
+                7
+              ],
+              [
+                1,
+                2,
+                3,
+                4,
+                8,
+                12
+              ],
+              0
+            ],
+            [
+              [
+                3,
+                5,
+                6
+              ],
+              [
+                1,
+                2,
+                3,
+                4,
+                8,
+                12
+              ],
+              0
+            ]
+          ],
+          "first_constraints": [
+            [
+              1,
+              "0xa01200009"
+            ],
+            [
+              14,
+              "0x0"
+            ],
+            [
+              15,
+              "0xa01200009"
+            ]
+          ]
+        },
+        {
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "initial_eliminated": 3,
+          "second_required": 1,
+          "systems": 1,
+          "bad": 1,
+          "linear_data": [
+            [
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                2,
+                4,
+                8,
+                12
+              ],
+              1
+            ]
+          ],
+          "first_constraints": [
+            [
+              3,
+              "0x10400000000000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "helpers": [
+        34,
+        37,
+        41,
+        43
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              12
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            1,
+            "0xa01200009"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        34,
+        40,
+        41,
+        122
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 3
+    },
+    {
+      "helpers": [
+        34,
+        40,
+        111,
+        246
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 1
+    },
+    {
+      "helpers": [
+        35,
+        39,
+        40,
+        246
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              4,
+              6,
+              8,
+              12
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            13,
+            "0x1000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        36,
+        83,
+        132,
+        241
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 4
+    },
+    {
+      "helpers": [
+        36,
+        83,
+        145,
+        254
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        36,
+        115,
+        239,
+        243
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 2
+    },
+    {
+      "helpers": [
+        36,
+        115,
+        241,
+        254
+      ],
+      "kind": "simultaneous",
+      "initial": 0,
+      "allocation_mask": 11
+    },
+    {
+      "helpers": [
+        36,
+        132,
+        145,
+        241
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        36,
+        145,
+        216,
+        254
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        36,
+        216,
+        236,
+        241
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "initial_eliminated": 1,
+        "second_required": 3,
+        "systems": 7,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1
+            ],
+            [
+              5,
+              6,
+              10
+            ],
+            0
+          ],
+          [
+            [
+              2
+            ],
+            [
+              1
+            ],
+            0
+          ],
+          [
+            [
+              3
+            ],
+            [
+              4,
+              6,
+              10
+            ],
+            0
+          ],
+          [
+            [
+              4
+            ],
+            [
+              2
+            ],
+            0
+          ],
+          [
+            [
+              5
+            ],
+            [
+              4,
+              5,
+              8
+            ],
+            0
+          ],
+          [
+            [
+              6
+            ],
+            [
+              1,
+              2
+            ],
+            0
+          ],
+          [
+            [
+              7
+            ],
+            [
+              4,
+              8
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            1,
+            "0x860c0000000100"
+          ],
+          [
+            2,
+            "0x80000000000100"
+          ],
+          [
+            3,
+            "0x60c0000000000"
+          ],
+          [
+            4,
+            "0x86000000000100"
+          ],
+          [
+            5,
+            "0xc0000000000"
+          ],
+          [
+            6,
+            "0x6000000000000"
+          ],
+          [
+            7,
+            "0x800c0000000100"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        36,
+        238,
+        241,
+        243
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        36,
+        241,
+        248,
+        254
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        38,
+        45,
+        105,
+        117
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        38,
+        45,
+        105,
+        162
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        38,
+        45,
+        119,
+        244
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        38,
+        47,
+        105,
+        119
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        38,
+        47,
+        119,
+        238
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        38,
+        83,
+        105,
+        145
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        38,
+        105,
+        123,
+        162
+      ],
+      "kind": "simultaneous",
+      "initial": 0,
+      "allocation_mask": 5
+    },
+    {
+      "helpers": [
+        38,
+        105,
+        246,
+        299
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        41,
+        42,
+        122,
+        311
+      ],
+      "kind": "simultaneous",
+      "initial": 0,
+      "allocation_mask": 5
+    },
+    {
+      "helpers": [
+        41,
+        111,
+        122,
+        246
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 3
+    },
+    {
+      "helpers": [
+        45,
+        47,
+        119,
+        244
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        45,
+        83,
+        117,
+        145
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        45,
+        83,
+        145,
+        162
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        45,
+        103,
+        244,
+        245
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              12
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            13,
+            "0x1b66ed9a036a0"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        45,
+        105,
+        117,
+        238
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        45,
+        105,
+        119,
+        244
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              6,
+              7,
+              8,
+              10
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            3,
+            "0x71e8bc7000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        45,
+        105,
+        162,
+        238
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        45,
+        117,
+        123,
+        162
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        47,
+        105,
+        119,
+        238
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        48,
+        56,
+        65,
+        73
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              4,
+              5,
+              6,
+              9,
+              12
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            7,
+            "0x10c000000004b"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        49,
+        104,
+        113,
+        139
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              6,
+              7,
+              9,
+              10
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            3,
+            "0x10400000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        49,
+        104,
+        121,
+        245
+      ],
+      "kind": "simultaneous",
+      "initial": 0,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        52,
+        165,
+        271,
+        275
+      ],
+      "kind": "simultaneous",
+      "initial": 2,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        59,
+        66,
+        101,
+        224
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        64,
+        87,
+        89,
+        91
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        65,
+        74,
+        75,
+        169
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        76,
+        133,
+        193,
+        232
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        77,
+        252,
+        261,
+        262
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        83,
+        115,
+        145,
+        241
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        83,
+        132,
+        145,
+        175
+      ],
+      "kind": "open",
+      "tested_orders": [
+        {
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "initial_eliminated": 3,
+          "second_required": 1,
+          "systems": 1,
+          "bad": 1,
+          "linear_data": [
+            [
+              [
+                1
+              ],
+              [
+                8,
+                10
+              ],
+              1
+            ]
+          ],
+          "first_constraints": [
+            [
+              5,
+              "0xc000006cd9b"
+            ]
+          ]
+        },
+        {
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "initial_eliminated": 1,
+          "second_required": 3,
+          "systems": 7,
+          "bad": 2,
+          "linear_data": [
+            [
+              [
+                1
+              ],
+              [
+                5,
+                10,
+                12,
+                15
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                5
+              ],
+              0
+            ],
+            [
+              [
+                3
+              ],
+              [
+                8,
+                10
+              ],
+              0
+            ],
+            [
+              [
+                4
+              ],
+              [
+                2,
+                4,
+                5,
+                7
+              ],
+              0
+            ],
+            [
+              [
+                5
+              ],
+              [
+                8
+              ],
+              1
+            ],
+            [
+              [
+                6
+              ],
+              [
+                2
+              ],
+              1
+            ],
+            [
+              [
+                7
+              ],
+              [
+                5,
+                8,
+                12,
+                13
+              ],
+              0
+            ]
+          ],
+          "first_constraints": [
+            [
+              1,
+              "0x43010c0000008002"
+            ],
+            [
+              4,
+              "0x4301000000008002"
+            ],
+            [
+              5,
+              "0xc0000000000"
+            ],
+            [
+              10,
+              "0x60c0000000000"
+            ],
+            [
+              11,
+              "0x4307000000008002"
+            ],
+            [
+              14,
+              "0x43070c0000008002"
+            ],
+            [
+              15,
+              "0x6000000000000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "helpers": [
+        83,
+        132,
+        238,
+        243
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            4,
+            "0x20800000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        83,
+        132,
+        248,
+        254
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 2
+    },
+    {
+      "helpers": [
+        83,
+        175,
+        238,
+        254
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        83,
+        175,
+        243,
+        248
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        85,
+        87,
+        94,
+        95
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        103,
+        162,
+        244,
+        245
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              10,
+              12
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            14,
+            "0x1366ed9a82680"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        105,
+        119,
+        238,
+        299
+      ],
+      "kind": "open",
+      "tested_orders": [
+        {
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "initial_eliminated": 2,
+          "second_required": 2,
+          "systems": 3,
+          "bad": 2,
+          "linear_data": [
+            [
+              [
+                1
+              ],
+              [
+                1
+              ],
+              1
+            ],
+            [
+              [
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              0
+            ],
+            [
+              [
+                3
+              ],
+              [
+                2
+              ],
+              1
+            ]
+          ],
+          "first_constraints": [
+            [
+              3,
+              "0x800000081020"
+            ],
+            [
+              5,
+              "0x244a91201480"
+            ],
+            [
+              6,
+              "0xa44a912804a0"
+            ]
+          ]
+        },
+        {
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "initial_eliminated": 2,
+          "second_required": 2,
+          "systems": 3,
+          "bad": 1,
+          "linear_data": [
+            [
+              [
+                1
+              ],
+              [
+                1,
+                3,
+                5
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              [
+                8
+              ],
+              0
+            ],
+            [
+              [
+                3
+              ],
+              [
+                3,
+                5,
+                9
+              ],
+              1
+            ]
+          ],
+          "first_constraints": [
+            [
+              4,
+              "0x20800000000000"
+            ],
+            [
+              8,
+              "0x20800000000000"
+            ],
+            [
+              12,
+              "0x0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "helpers": [
+        105,
+        123,
+        162,
+        238
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        115,
+        131,
+        132,
+        236
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 1
+    },
+    {
+      "helpers": [
+        115,
+        131,
+        132,
+        241
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        115,
+        131,
+        175,
+        216
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        115,
+        145,
+        236,
+        241
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        115,
+        145,
+        238,
+        241
+      ],
+      "kind": "simultaneous",
+      "initial": 0,
+      "allocation_mask": 10
+    },
+    {
+      "helpers": [
+        115,
+        145,
+        239,
+        241
+      ],
+      "kind": "open",
+      "tested_orders": [
+        {
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "initial_eliminated": 3,
+          "second_required": 1,
+          "systems": 1,
+          "bad": 1,
+          "linear_data": [
+            [
+              [
+                1
+              ],
+              [
+                5,
+                9,
+                12
+              ],
+              1
+            ]
+          ],
+          "first_constraints": [
+            [
+              11,
+              "0x71c0000827e00120"
+            ]
+          ]
+        },
+        {
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "initial_eliminated": 1,
+          "second_required": 3,
+          "systems": 7,
+          "bad": 1,
+          "linear_data": [
+            [
+              [
+                1
+              ],
+              [
+                5,
+                9,
+                12
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              [
+                1,
+                8,
+                9
+              ],
+              0
+            ],
+            [
+              [
+                3
+              ],
+              [
+                4
+              ],
+              1
+            ],
+            [
+              [
+                4
+              ],
+              [
+                2,
+                8,
+                10
+              ],
+              0
+            ],
+            [
+              [
+                5
+              ],
+              [
+                1,
+                2,
+                3,
+                5,
+                6
+              ],
+              0
+            ],
+            [
+              [
+                6
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              0
+            ],
+            [
+              [
+                7
+              ],
+              [
+                2,
+                4,
+                8,
+                10,
+                14
+              ],
+              0
+            ]
+          ],
+          "first_constraints": [
+            [
+              2,
+              "0x4301000000008002"
+            ],
+            [
+              5,
+              "0x6000000000000"
+            ],
+            [
+              7,
+              "0x4307000000008002"
+            ],
+            [
+              9,
+              "0x80000000000100"
+            ],
+            [
+              11,
+              "0x4381000000008102"
+            ],
+            [
+              12,
+              "0x86000000000100"
+            ],
+            [
+              14,
+              "0x4387000000008102"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "helpers": [
+        115,
+        216,
+        239,
+        248
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        115,
+        236,
+        238,
+        239
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        115,
+        236,
+        239,
+        241
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        115,
+        238,
+        239,
+        241
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1
+            ],
+            [
+              2,
+              7,
+              9,
+              11,
+              12
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            2,
+            "0x20800000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        131,
+        132,
+        238,
+        239
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1
+            ],
+            [
+              2,
+              4,
+              6,
+              10,
+              12
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            4,
+            "0x20800000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        131,
+        175,
+        239,
+        248
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        132,
+        145,
+        238,
+        243
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        132,
+        145,
+        248,
+        254
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        132,
+        175,
+        216,
+        236
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 1
+    },
+    {
+      "helpers": [
+        132,
+        175,
+        216,
+        241
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        132,
+        175,
+        238,
+        248
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1
+            ],
+            [
+              3,
+              4,
+              9,
+              13
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            4,
+            "0x20800000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        132,
+        175,
+        243,
+        254
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 1
+    },
+    {
+      "helpers": [
+        132,
+        239,
+        241,
+        248
+      ],
+      "kind": "simultaneous",
+      "initial": 0,
+      "allocation_mask": 7
+    },
+    {
+      "helpers": [
+        133,
+        135,
+        193,
+        249
+      ],
+      "kind": "simultaneous",
+      "initial": 0,
+      "allocation_mask": 1
+    },
+    {
+      "helpers": [
+        145,
+        175,
+        238,
+        254
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            4,
+            "0x20800000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        145,
+        175,
+        243,
+        248
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 2
+    },
+    {
+      "helpers": [
+        149,
+        152,
+        159,
+        160
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        155,
+        160,
+        164,
+        165
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              3,
+              6,
+              7,
+              9,
+              10
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            3,
+            "0x81020"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        170,
+        172,
+        179,
+        235
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        185,
+        187,
+        251,
+        267
+      ],
+      "kind": "simultaneous",
+      "initial": 0,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        216,
+        236,
+        238,
+        248
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        216,
+        236,
+        241,
+        248
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        216,
+        236,
+        243,
+        254
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        216,
+        238,
+        241,
+        248
+      ],
+      "kind": "sequential",
+      "certificate": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "initial_eliminated": 3,
+        "second_required": 1,
+        "systems": 1,
+        "bad": 0,
+        "linear_data": [
+          [
+            [
+              1
+            ],
+            [
+              2,
+              4,
+              12,
+              14
+            ],
+            0
+          ]
+        ],
+        "first_constraints": [
+          [
+            2,
+            "0x20800000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "helpers": [
+        217,
+        219,
+        222,
+        263
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    },
+    {
+      "helpers": [
+        238,
+        243,
+        248,
+        254
+      ],
+      "kind": "open",
+      "tested_orders": []
+    },
+    {
+      "helpers": [
+        258,
+        260,
+        265,
+        266
+      ],
+      "kind": "simultaneous",
+      "initial": 1,
+      "allocation_mask": 0
+    }
+  ],
+  "scope": "Exhaustive core extraction by A197 implies all non-cores peel to the closed triple theorem; direct core projections certified here, unresolved core cases remain open. No chance of treating core list as global rank bound."
+}

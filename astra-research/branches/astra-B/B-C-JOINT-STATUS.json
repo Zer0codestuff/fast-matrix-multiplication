@@ -1,0 +1,57 @@
+{
+  "ranks": "astra-C exact triangle bridge",
+  "circuits": "astra-B exact arithmetic compilation",
+  "joint": [
+    {
+      "shape": "14x16x16",
+      "products": 2098,
+      "old_products": 2099,
+      "add_sub": 16711,
+      "trace_scalars": 1670,
+      "product_scalars": 476,
+      "linear_total": 18857,
+      "old_linear": 18917,
+      "delta_linear": -60,
+      "signed_pair_same_rank": 35539,
+      "saving_percent_same_rank": 46.94,
+      "source": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+      "sha256_uncompressed": "5f51d48414e118a937e048bbd0c10ce530bc8cac0bdaffe8908ba05d703f0264",
+      "certificate": "REG256-MERGE-SHIFT-DAG-GAUGE-14x16x16-C.json",
+      "audit": "python3 -B audit_lita_gauge.py REG256-MERGE-SHIFT-DAG-GAUGE-14x16x16-C.json"
+    },
+    {
+      "shape": "17x20x20",
+      "products": 3753,
+      "old_products": 3754,
+      "add_sub": 28592,
+      "trace_scalars": 2231,
+      "product_scalars": 201,
+      "linear_total": 31024,
+      "old_linear": 31139,
+      "delta_linear": -115,
+      "signed_pair_same_rank": 57327,
+      "saving_percent_same_rank": 45.88,
+      "source": "17x20x20_m3753_triangle_bridge_Q.txt.gz",
+      "sha256_uncompressed": "1667663b19878916f9610128f5f739c5d412ba808a221864a79a8c4ecb736f0c",
+      "certificate": "REG4096-GRAFT2-17x20x20-C.json",
+      "audit": "python3 -B audit_lita_gauge.py REG4096-GRAFT2-17x20x20-C.json"
+    },
+    {
+      "shape": "21x26x26",
+      "products": 7512,
+      "old_products": 7513,
+      "add_sub": 53493,
+      "trace_scalars": 2965,
+      "product_scalars": 320,
+      "linear_total": 56778,
+      "old_linear": 56784,
+      "delta_linear": -6,
+      "signed_pair_same_rank": null,
+      "saving_percent_same_rank": null,
+      "source": "21x26x26_m7512_triangle_bridge_Q.txt.gz",
+      "sha256_uncompressed": "d8a598f2e3a541180cea5153238d9b6d6b99e7891d416ae326804bf93bd29e9a",
+      "certificate": "REG512-E12-REG-GRAFT3-21x26x26-C.json",
+      "audit": "python3 -B audit_lita_gauge.py REG512-E12-REG-GRAFT3-21x26x26-C.json"
+    }
+  ]
+}

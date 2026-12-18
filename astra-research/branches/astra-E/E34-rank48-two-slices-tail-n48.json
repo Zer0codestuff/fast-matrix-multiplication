@@ -1,0 +1,366 @@
+{
+  "upper": 2102170,
+  "arg": [
+    80,
+    80,
+    83
+  ],
+  "square_shape": 190,
+  "uncropped_shape": 192,
+  "uncropped_rank": 2114496,
+  "axes": [
+    {
+      "rank1_kernels": 16,
+      "distinct_tail_patterns": 161,
+      "undominated_patterns": 128
+    },
+    {
+      "rank1_kernels": 16,
+      "distinct_tail_patterns": 161,
+      "undominated_patterns": 128
+    },
+    {
+      "rank1_kernels": 16,
+      "distinct_tail_patterns": 197,
+      "undominated_patterns": 116
+    }
+  ],
+  "counts": [
+    [
+      [
+        46,
+        46,
+        46
+      ],
+      1
+    ],
+    [
+      [
+        46,
+        46,
+        48
+      ],
+      3
+    ],
+    [
+      [
+        46,
+        48,
+        48
+      ],
+      3
+    ],
+    [
+      [
+        48,
+        48,
+        48
+      ],
+      41
+    ]
+  ],
+  "restrictions": [
+    [
+      [
+        [
+          "0",
+          "0",
+          "1",
+          "-1"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0",
+          "1",
+          "-1"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "1",
+          "0",
+          "-1"
+        ]
+      ],
+      [
+        [
+          "0",
+          "1",
+          "0",
+          "-1"
+        ]
+      ]
+    ]
+  ],
+  "leaf_proofs": {
+    "46x46x46": {
+      "rank": 39058,
+      "comparison": {
+        "shape": [
+          46,
+          46,
+          46
+        ],
+        "source": "LITA-pinned-even-Q",
+        "count": 39058
+      }
+    },
+    "46x46x47": {
+      "rank": 41174,
+      "comparison": {
+        "shape": [
+          46,
+          46,
+          47
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              1,
+              46,
+              46
+            ],
+            "source": "naive",
+            "count": 2116
+          },
+          {
+            "shape": [
+              46,
+              46,
+              46
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 39058
+          }
+        ]
+      }
+    },
+    "46x46x48": {
+      "rank": 41993,
+      "comparison": {
+        "shape": [
+          46,
+          46,
+          48
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              2,
+              46,
+              46
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  2,
+                  15,
+                  46
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      2,
+                      15,
+                      23
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 488
+                  },
+                  {
+                    "shape": [
+                      2,
+                      15,
+                      23
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 488
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  2,
+                  31,
+                  46
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      2,
+                      21,
+                      31
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 895
+                  },
+                  {
+                    "shape": [
+                      2,
+                      25,
+                      31
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 1064
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              46,
+              46,
+              46
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 39058
+          }
+        ]
+      }
+    },
+    "46x47x47": {
+      "rank": 42553,
+      "comparison": {
+        "shape": [
+          46,
+          47,
+          47
+        ],
+        "op": "crop",
+        "leaves": [
+          {
+            "shape": [
+              47,
+              47,
+              47
+            ],
+            "source": "E34-exact-odd-guard-extension",
+            "count": 42553
+          }
+        ]
+      }
+    },
+    "46x47x48": {
+      "rank": 43667,
+      "comparison": {
+        "shape": [
+          46,
+          47,
+          48
+        ],
+        "op": "crop",
+        "leaves": [
+          {
+            "shape": [
+              46,
+              48,
+              48
+            ],
+            "source": "user-prior-parametric-first-two-cuts",
+            "count": 43667
+          }
+        ]
+      }
+    },
+    "46x48x48": {
+      "rank": 43667,
+      "comparison": {
+        "shape": [
+          46,
+          48,
+          48
+        ],
+        "source": "user-prior-parametric-first-two-cuts",
+        "count": 43667
+      }
+    },
+    "47x47x47": {
+      "rank": 42553,
+      "comparison": {
+        "shape": [
+          47,
+          47,
+          47
+        ],
+        "source": "E34-exact-odd-guard-extension",
+        "count": 42553
+      }
+    },
+    "47x47x48": {
+      "rank": 43884,
+      "comparison": {
+        "shape": [
+          47,
+          47,
+          48
+        ],
+        "op": "crop",
+        "leaves": [
+          {
+            "shape": [
+              47,
+              48,
+              48
+            ],
+            "source": "user-prior-parametric-first-two-cuts",
+            "count": 43884
+          }
+        ]
+      }
+    },
+    "47x48x48": {
+      "rank": 43884,
+      "comparison": {
+        "shape": [
+          47,
+          48,
+          48
+        ],
+        "source": "user-prior-parametric-first-two-cuts",
+        "count": 43884
+      }
+    },
+    "48x48x48": {
+      "rank": 44052,
+      "comparison": {
+        "shape": [
+          48,
+          48,
+          48
+        ],
+        "source": "LITA-pinned-even-Q",
+        "count": 44052
+      }
+    }
+  },
+  "elapsed": 3.214916291006375
+}

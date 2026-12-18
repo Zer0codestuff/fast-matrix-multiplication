@@ -1,0 +1,53 @@
+{
+  "native": "7x7x9_m314_ZT.json",
+  "pair": [
+    83,
+    145
+  ],
+  "results": [
+    {
+      "helper": 83,
+      "W_projection": "0x1a2",
+      "A_delta_projection": "0x13",
+      "common_contraction_dim": 10,
+      "fixed_rankone_count": 13,
+      "fixed_rankone_span": 8,
+      "quotient_rankone_line_histogram": {
+        "1": 62543,
+        "2": 16
+      },
+      "all_perturbations_tested": 256,
+      "target_line_rank_histogram": {
+        "1": 19,
+        "0": 237
+      },
+      "rank_at_least_four_survivors": [],
+      "candidate_plane_actual_extension_rank_histogram": {
+        "3": 148
+      }
+    },
+    {
+      "helper": 145,
+      "W_projection": "0x22",
+      "A_delta_projection": "0x13",
+      "common_contraction_dim": 10,
+      "fixed_rankone_count": 13,
+      "fixed_rankone_span": 8,
+      "quotient_rankone_line_histogram": {
+        "1": 62543,
+        "2": 16
+      },
+      "all_perturbations_tested": 256,
+      "target_line_rank_histogram": {
+        "1": 19,
+        "0": 237
+      },
+      "rank_at_least_four_survivors": [],
+      "candidate_plane_actual_extension_rank_histogram": {
+        "3": 148
+      }
+    }
+  ],
+  "pair_binary_rank_15_certified": true,
+  "scope": "For both ways of killing one helper A-quotient lift, test all B0 perturbations. An arbitrary rank <=14 pair replacement would yield a rank <=12 such tensor after killing two summands in B."
+}

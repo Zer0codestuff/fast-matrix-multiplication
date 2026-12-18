@@ -1,0 +1,279 @@
+{
+  "shape": [
+    39,
+    43,
+    53
+  ],
+  "products": 41867,
+  "linear": 346227,
+  "best": "111-small",
+  "full_costs": {
+    "000-one": {
+      "linear": 350482,
+      "split": [
+        {
+          "A": 113446,
+          "S": 5975
+        },
+        {
+          "A": 91935,
+          "S": 3304
+        },
+        {
+          "A": 131637,
+          "S": 4185
+        }
+      ]
+    },
+    "000-small": {
+      "linear": 350100,
+      "split": [
+        {
+          "A": 113446,
+          "S": 5975
+        },
+        {
+          "A": 91935,
+          "S": 3304
+        },
+        {
+          "A": 131570,
+          "S": 3870
+        }
+      ]
+    },
+    "111-one": {
+      "linear": 346533,
+      "split": [
+        {
+          "A": 112116,
+          "S": 5972
+        },
+        {
+          "A": 91601,
+          "S": 3304
+        },
+        {
+          "A": 129469,
+          "S": 4071
+        }
+      ]
+    },
+    "111-small": {
+      "linear": 346227,
+      "split": [
+        {
+          "A": 112116,
+          "S": 5972
+        },
+        {
+          "A": 91601,
+          "S": 3304
+        },
+        {
+          "A": 129468,
+          "S": 3766
+        }
+      ]
+    },
+    "121-one": {
+      "linear": 346512,
+      "split": [
+        {
+          "A": 112116,
+          "S": 5972
+        },
+        {
+          "A": 91577,
+          "S": 3306
+        },
+        {
+          "A": 129469,
+          "S": 4072
+        }
+      ]
+    },
+    "121-small": {
+      "linear": 346371,
+      "split": [
+        {
+          "A": 112116,
+          "S": 5972
+        },
+        {
+          "A": 91577,
+          "S": 3306
+        },
+        {
+          "A": 129472,
+          "S": 3928
+        }
+      ]
+    },
+    "221-one": {
+      "linear": 346506,
+      "split": [
+        {
+          "A": 112108,
+          "S": 5970
+        },
+        {
+          "A": 91577,
+          "S": 3306
+        },
+        {
+          "A": 129469,
+          "S": 4076
+        }
+      ]
+    },
+    "221-small": {
+      "linear": 346370,
+      "split": [
+        {
+          "A": 112108,
+          "S": 5970
+        },
+        {
+          "A": 91577,
+          "S": 3306
+        },
+        {
+          "A": 129472,
+          "S": 3937
+        }
+      ]
+    },
+    "222-one": {
+      "linear": 346540,
+      "split": [
+        {
+          "A": 112108,
+          "S": 5970
+        },
+        {
+          "A": 91577,
+          "S": 3306
+        },
+        {
+          "A": 129444,
+          "S": 4135
+        }
+      ]
+    },
+    "222-small": {
+      "linear": 346362,
+      "split": [
+        {
+          "A": 112108,
+          "S": 5970
+        },
+        {
+          "A": 91577,
+          "S": 3306
+        },
+        {
+          "A": 129447,
+          "S": 3954
+        }
+      ]
+    }
+  },
+  "based_on_original_source": [
+    {
+      "phase": 0,
+      "outer_direct": 145,
+      "inner_direct": 993,
+      "ordered": "D then S",
+      "kronecker_program_nodes": 47017,
+      "original_phase": 2
+    },
+    {
+      "phase": 1,
+      "outer_direct": 168,
+      "inner_direct": 484,
+      "ordered": "S then D",
+      "kronecker_program_nodes": 22888,
+      "original_phase": 1
+    },
+    {
+      "phase": 2,
+      "outer_direct": 66,
+      "inner_direct": 756,
+      "ordered": "D then S",
+      "kronecker_program_nodes": 20202,
+      "original_phase": 0
+    }
+  ],
+  "dense_output_checks": 6201,
+  "pinned_sha256": "29cd07a7db097600d7b36121559e0a3831a0021a0e5ebc1c660066c1bf9b9605",
+  "modular_paired_weighted_products": 41867,
+  "prime": 1000000007,
+  "main_E20": {
+    "shape": [
+      39,
+      43,
+      44
+    ],
+    "products": 33396,
+    "linear": 252035
+  },
+  "alternate_classical_tail": {
+    "shape": [
+      39,
+      43,
+      9
+    ],
+    "products": 15093,
+    "linear": 14742,
+    "combined_products": 48489,
+    "combined_linear": 266777
+  },
+  "normalized_block_costs": {
+    "1": {
+      "classical": 175695,
+      "rank_optimized": 388094,
+      "classical_tail": 315266
+    },
+    "2": {
+      "classical": 353457,
+      "rank_optimized": 471828,
+      "classical_tail": 412244
+    },
+    "3": {
+      "classical": 531219,
+      "rank_optimized": 555562,
+      "classical_tail": 509222
+    },
+    "4": {
+      "classical": 708981,
+      "rank_optimized": 639296,
+      "classical_tail": 606200
+    },
+    "5": {
+      "classical": 886743,
+      "rank_optimized": 723030,
+      "classical_tail": 703178
+    },
+    "6": {
+      "classical": 1064505,
+      "rank_optimized": 806764,
+      "classical_tail": 800156
+    },
+    "7": {
+      "classical": 1242267,
+      "rank_optimized": 890498,
+      "classical_tail": 897134
+    },
+    "8": {
+      "classical": 1420029,
+      "rank_optimized": 974232,
+      "classical_tail": 994112
+    },
+    "9": {
+      "classical": 1597791,
+      "rank_optimized": 1057966,
+      "classical_tail": 1091090
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "source": "FMM-A175-native314-parity-matroid.json",
+  "results": [
+    {
+      "last_source": null,
+      "packet_columns": 106,
+      "anchor": 13,
+      "literal_constraint_rows": 196,
+      "single_anchor_check_candidates": [
+        40,
+        26,
+        21,
+        45,
+        8,
+        94,
+        7,
+        30,
+        7,
+        47,
+        36,
+        12,
+        33
+      ],
+      "packing_status": "unsat",
+      "packed_checks": null,
+      "packet_mod2_solution": null,
+      "packet_status": "unsat",
+      "packet_binary_rank": 58,
+      "certified_global_parity_lower_bound": 314
+    },
+    {
+      "last_source": "FMM-A157-native314-priced-pool.json",
+      "packet_columns": 106,
+      "anchor": 13,
+      "literal_constraint_rows": 196,
+      "single_anchor_check_candidates": [
+        40,
+        26,
+        21,
+        45,
+        8,
+        94,
+        7,
+        30,
+        7,
+        47,
+        36,
+        12,
+        33
+      ],
+      "packing_status": "unsat",
+      "packed_checks": null,
+      "packet_mod2_solution": null,
+      "packet_status": "unsat",
+      "packet_binary_rank": 58,
+      "certified_global_parity_lower_bound": 314
+    },
+    {
+      "last_source": "FMM-A159-native314-paired-closure-pool.json",
+      "packet_columns": 222,
+      "anchor": 13,
+      "literal_constraint_rows": 209,
+      "single_anchor_check_candidates": [
+        1,
+        29,
+        5,
+        5,
+        35,
+        2,
+        2,
+        2,
+        9,
+        6,
+        35,
+        1,
+        4
+      ],
+      "packing_status": "unsat",
+      "packed_checks": null,
+      "packet_mod2_solution": null,
+      "packet_status": "unknown",
+      "packet_binary_rank": 70
+    }
+  ]
+}

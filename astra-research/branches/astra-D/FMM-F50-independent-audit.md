@@ -1,0 +1,11 @@
+# Replay indipendente F: completamento integrale AlphaTensor 47+3
+
+File verificato: ../astra-F/at50_integer_factors.json SHA-256 18ae02185b9eede6dc3b039ed31f3944d248ddce89c9e0e089fd3c7eb699a029. Verifica esatta indipendente: **4.096/4.096** coefficienti Brent su Z; 50 prodotti non nulli, quattro valutazioni anche su blocchi interi 2×2 non commutativi. Riducendo modulo 2, i primi **47** prodotti sono **gli stessi nell'ordine e in ciascun coefficiente** dei tre fattori AlphaTensor nella voce 4,4,4 dell'archivio F₂; i prodotti 47,48,49 (indici da zero) spariscono tutti perché il primo fattore ha tutte le coordinate pari. L'archivio ha SHA-256 70f09f349d8d2874ef0e0e089459c7320f5aa3eef277df5ffa67f573709db2da. Coefficienti interi ±1,±2; non è ternario come scritto. Conteggio ingenuo senza riuso: 107+106+157=370 addizioni, senza contare i prodotti per costanti.
+
+**Portata:** risultato positivo preciso sul completamento della particolare decomposizione binaria. Non è un record per la semplice moltiplicazione 4×4 su Z: il quadrato del metodo di Strassen usa 49 prodotti. Non prendere 50 come numero minimo di prodotti nel completamento ancorato, finché non è escluso il caso generale di 49 con due addendi invisibili. Nessuna pretesa di primato assoluto.
+
+- [AlphaTensor, articolo primario](https://www.nature.com/articles/s41586-022-05172-4): 47 su F₂ e comparatore intero 49.
+- [Preprint primario Bersenev et al., revisione novembre 2026](https://proofxiv.org/papers/e30bb664-4af4-4072-98ca-7b84c02e631a), Teorema 1.1 e sezione 5: esclude il completamento 47+1 in Z/4 e lascia fuori due o più addendi invisibili con fattori diversi; riporta ricerche tramite flip a ranghi 49–50 non esaustive, non un completamento integrale 47+3. Nelle fonti primarie consultate non ho trovato un precedente esatto per lo stesso completamento; questo non certifica la priorità.
+- [Dumas–Pernet–Sedoglavic, 48 razionale](https://arxiv.org/abs/2506.13242): altro anello (richiede 1/2), altro schema e altro confronto.
+
+Replay dalla directory D: python3 -B audit_F_at50.py (crea audit_F_at50_result.json, usare un'esplicita copia o rimuovere soltanto l'output ricalcolabile se lo si ripete). Il replay non usa il solver F né i suoi dati di precisione, soltanto fattori finali e archivio baseline.

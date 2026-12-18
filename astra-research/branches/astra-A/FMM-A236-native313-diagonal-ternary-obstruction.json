@@ -1,0 +1,113 @@
+{
+  "source": "FMM-A226-native313-eight-even-gauges-EXACT.json",
+  "axes": [
+    7,
+    7,
+    9
+  ],
+  "linear_rank": 20,
+  "equations_considered": 4645,
+  "ternary_diagonal_feasible": false,
+  "certificate": {
+    "nonzero_rhs": "-1",
+    "support": [
+      {
+        "row": {
+          "term": 0,
+          "mode": 2,
+          "entry": 9,
+          "anchor": 1
+        },
+        "weight": "1",
+        "coeffs": [
+          [
+            15,
+            "1"
+          ],
+          [
+            2,
+            "-1"
+          ],
+          [
+            14,
+            "-1"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ],
+        "rhs": 0
+      },
+      {
+        "row": {
+          "term": 0,
+          "mode": 2,
+          "entry": 15,
+          "anchor": 1
+        },
+        "weight": "1",
+        "coeffs": [
+          [
+            16,
+            "1"
+          ],
+          [
+            14,
+            "-1"
+          ]
+        ],
+        "rhs": 0
+      },
+      {
+        "row": {
+          "term": 0,
+          "mode": 2,
+          "entry": 16,
+          "anchor": 1
+        },
+        "weight": "-1",
+        "coeffs": [
+          [
+            16,
+            "1"
+          ],
+          [
+            2,
+            "-1"
+          ],
+          [
+            14,
+            "-1"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ],
+        "rhs": 0
+      },
+      {
+        "row": {
+          "term": 303,
+          "mode": 1,
+          "entry": 1,
+          "anchor": 0
+        },
+        "weight": "1",
+        "coeffs": [
+          [
+            15,
+            "-1"
+          ],
+          [
+            14,
+            "1"
+          ]
+        ],
+        "rhs": -1
+      }
+    ]
+  },
+  "scope": "Obstruction applies to all diagonal global gauges over Q or R, with each individual product freely reweighted across its three forms subject to product coefficient unchanged. Signed permutations around a diagonal matrix are also covered. Non-diagonal projective term-wise gauges are not covered."
+}

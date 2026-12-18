@@ -1,0 +1,92 @@
+{
+  "d": 27,
+  "variant": "e20",
+  "shape": [
+    49,
+    54,
+    53
+  ],
+  "products": 60246,
+  "uniform_circuit": 443770,
+  "best": "222",
+  "linear": 438619,
+  "modes": {
+    "000": {
+      "linear": 443486,
+      "adjoint": {
+        "A": 182845,
+        "S": 4912
+      }
+    },
+    "111": {
+      "linear": 438670,
+      "adjoint": {
+        "A": 181207,
+        "S": 4851
+      }
+    },
+    "221": {
+      "linear": 438623,
+      "adjoint": {
+        "A": 181165,
+        "S": 4882
+      }
+    },
+    "222": {
+      "linear": 438619,
+      "adjoint": {
+        "A": 181156,
+        "S": 4887
+      }
+    }
+  },
+  "dense_output_checks": 7791,
+  "merge_profiles": [
+    [
+      {},
+      {
+        "equal": 2316,
+        "proportion": 0,
+        "zero": 121,
+        "collision": 0
+      },
+      {
+        "equal": 2299,
+        "proportion": 1890,
+        "zero": 121,
+        "collision": 0
+      }
+    ],
+    [
+      {},
+      {
+        "equal": 279,
+        "proportion": 0,
+        "zero": 26,
+        "collision": 0
+      },
+      {
+        "equal": 199,
+        "proportion": 1881,
+        "zero": 26,
+        "collision": 0
+      }
+    ],
+    [
+      {},
+      {
+        "equal": 1115,
+        "proportion": 0,
+        "zero": 54,
+        "collision": 0
+      },
+      {
+        "equal": 1035,
+        "proportion": 1942,
+        "zero": 54,
+        "collision": 0
+      }
+    ]
+  ],
+  "classical_b4_margin_div_16": 258966
+}

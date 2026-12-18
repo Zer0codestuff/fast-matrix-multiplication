@@ -1,0 +1,23 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "rank": 314,
+  "old_mode_pair_counts": [
+    17,
+    9,
+    32
+  ],
+  "candidate_size_counts": {
+    "5": 270,
+    "6": 4626
+  },
+  "peeled_core_counts": {
+    "1": 4896
+  },
+  "distinct_core_checks": [],
+  "full_scheme": null,
+  "rank_proof": "For at most six original ternary vectors, each nonzero minor has absolute determinant <=6^3 <65521, so mod-p span ranks equal rational ranks for peeling. A term outside others in two modes adds one by simultaneous projection."
+}

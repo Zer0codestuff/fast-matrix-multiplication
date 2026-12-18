@@ -1,0 +1,92 @@
+{
+  "m": 96,
+  "square_steiner": "full",
+  "trace_side": 192,
+  "trace_products": 2108856,
+  "trace_direct_per_leg": [
+    3836918,
+    3924458,
+    3974938
+  ],
+  "rebate_products": 164160,
+  "rebate_direct_per_leg": [
+    291072,
+    236352,
+    318432
+  ],
+  "bulk_products": 2273016,
+  "bulk_linear": 14818706,
+  "phase_test": [
+    {
+      "bad": 0,
+      "products": 28,
+      "direct": [
+        8,
+        16,
+        16
+      ],
+      "coefficient_equations": 4096,
+      "nonzero": 32
+    },
+    {
+      "bad": 1,
+      "products": 28,
+      "direct": [
+        16,
+        8,
+        16
+      ],
+      "coefficient_equations": 4096,
+      "nonzero": 32
+    },
+    {
+      "bad": 2,
+      "products": 28,
+      "direct": [
+        16,
+        16,
+        8
+      ],
+      "coefficient_equations": 4096,
+      "nonzero": 32
+    }
+  ],
+  "mask_patterns": {
+    "0": {
+      "inner_terms": 43770,
+      "outer_products": 48,
+      "outer_direct": [
+        55,
+        57,
+        57
+      ]
+    },
+    "1": {
+      "inner_terms": 94,
+      "outer_products": 28,
+      "outer_direct": [
+        8,
+        16,
+        16
+      ]
+    },
+    "2": {
+      "inner_terms": 94,
+      "outer_products": 28,
+      "outer_direct": [
+        16,
+        8,
+        16
+      ]
+    },
+    "4": {
+      "inner_terms": 94,
+      "outer_products": 28,
+      "outer_direct": [
+        16,
+        16,
+        8
+      ]
+    }
+  }
+}

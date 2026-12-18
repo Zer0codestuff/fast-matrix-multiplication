@@ -1,0 +1,203 @@
+{
+  "source_format": [
+    7,
+    7,
+    9
+  ],
+  "source_rank": 314,
+  "results": [
+    {
+      "axis": 0,
+      "shape": [
+        6,
+        7,
+        9
+      ],
+      "vanished": 24,
+      "left": 12,
+      "right": 14,
+      "complementary_pairing": 1,
+      "annihilator": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "old_slots": [
+        16,
+        19,
+        21,
+        23,
+        29,
+        64,
+        89,
+        91,
+        92,
+        93,
+        97,
+        98,
+        110,
+        114,
+        127,
+        130,
+        144,
+        181,
+        183,
+        204,
+        233,
+        237,
+        297,
+        313
+      ],
+      "dual_pairs": [
+        35,
+        14
+      ],
+      "after_merge": 290,
+      "scheme": "FMM-A145-native314-corank1-axis0-scheme.json"
+    },
+    {
+      "axis": 1,
+      "shape": [
+        7,
+        6,
+        9
+      ],
+      "vanished": 36,
+      "left": 20,
+      "right": 21,
+      "complementary_pairing": 1,
+      "annihilator": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "kernel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "old_slots": [
+        4,
+        31,
+        52,
+        88,
+        97,
+        102,
+        106,
+        107,
+        114,
+        116,
+        127,
+        129,
+        130,
+        138,
+        139,
+        165,
+        168,
+        173,
+        182,
+        187,
+        188,
+        194,
+        200,
+        231,
+        233,
+        234,
+        238,
+        242,
+        251,
+        269,
+        270,
+        271,
+        275,
+        279,
+        299,
+        303
+      ],
+      "dual_pairs": [
+        25,
+        35
+      ],
+      "after_merge": 277,
+      "scheme": "FMM-A145-native314-corank1-axis1-scheme.json"
+    },
+    {
+      "axis": 2,
+      "shape": [
+        7,
+        7,
+        8
+      ],
+      "vanished": 14,
+      "left": 5,
+      "right": 10,
+      "complementary_pairing": 1,
+      "annihilator": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "kernel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "old_slots": [
+        22,
+        63,
+        140,
+        150,
+        165,
+        183,
+        194,
+        199,
+        205,
+        214,
+        271,
+        291,
+        302,
+        310
+      ],
+      "dual_pairs": [
+        40,
+        31
+      ],
+      "after_merge": 300,
+      "scheme": "FMM-A145-native314-corank1-axis2-scheme.json"
+    }
+  ],
+  "scope": "Exact corank-one restriction of this fixed scheme, optimizing pairs of vanished slots before any rebase. Integral option restricts pairing to +/-1."
+}

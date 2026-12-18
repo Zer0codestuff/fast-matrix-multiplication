@@ -1,0 +1,305 @@
+{
+  "stage": "quadratic",
+  "gauged_jacobian_shape": [
+    252,
+    221
+  ],
+  "rank": 201,
+  "free": 20,
+  "obstructions": 51,
+  "quotient_dimension": 4,
+  "quotient_equation_rank": 3,
+  "quotient_polynomials": [
+    [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "quotient_gradient_histogram": {
+    "2": 16,
+    "1": 4,
+    "0": 1
+  },
+  "full_gradient_histogram": {
+    "6": 16,
+    "5": 4,
+    "4": 1
+  },
+  "points": [
+    {
+      "point": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "quotient_gradient_rank": 1,
+      "full_kernel_gradient_rank": 5
+    },
+    {
+      "point": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "quotient_gradient_rank": 1,
+      "full_kernel_gradient_rank": 5
+    },
+    {
+      "point": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "quotient_gradient_rank": 2,
+      "full_kernel_gradient_rank": 6
+    },
+    {
+      "point": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "quotient_gradient_rank": 0,
+      "full_kernel_gradient_rank": 4
+    },
+    {
+      "point": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "quotient_gradient_rank": 1,
+      "full_kernel_gradient_rank": 5
+    },
+    {
+      "point": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "quotient_gradient_rank": 1,
+      "full_kernel_gradient_rank": 5
+    }
+  ],
+  "first_order_linear_rank": 4,
+  "variable_order": [
+    "constant",
+    "x0",
+    "x1",
+    "x2",
+    "x3",
+    "x0*x0",
+    "x0*x1",
+    "x0*x2",
+    "x0*x3",
+    "x1*x1",
+    "x1*x2",
+    "x1*x3",
+    "x2*x2",
+    "x2*x3",
+    "x3*x3"
+  ]
+}

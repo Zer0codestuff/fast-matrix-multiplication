@@ -1,0 +1,95 @@
+{
+  "d": 24,
+  "layout": "colour-outer",
+  "inner_side": 48,
+  "bulk_m": 96,
+  "trace_side": 192,
+  "inner_products": 44052,
+  "inner_stage_full_and_zero_diagonal_by_leg": [
+    [
+      91929,
+      91177
+    ],
+    [
+      91929,
+      91177
+    ],
+    [
+      94257,
+      93505
+    ]
+  ],
+  "inner_diagonal_only_forms": [
+    94,
+    94,
+    94
+  ],
+  "mask_patterns": {
+    "0": {
+      "inner_terms": 43770,
+      "outer_products": 48,
+      "outer_direct": [
+        55,
+        57,
+        57
+      ]
+    },
+    "1": {
+      "inner_terms": 94,
+      "outer_products": 42,
+      "outer_direct": [
+        39,
+        53,
+        55
+      ]
+    },
+    "2": {
+      "inner_terms": 94,
+      "outer_products": 42,
+      "outer_direct": [
+        51,
+        40,
+        54
+      ]
+    },
+    "4": {
+      "inner_terms": 94,
+      "outer_products": 42,
+      "outer_direct": [
+        51,
+        53,
+        36
+      ]
+    }
+  },
+  "trace_products": 2112804,
+  "trace_products_seed": 2114496,
+  "trace_direct": [
+    3885452,
+    3973462,
+    4010616
+  ],
+  "rebate_products": 164160,
+  "rebate_direct": [
+    291072,
+    236352,
+    318432
+  ],
+  "bulk_products": 2276964,
+  "bulk_linear": 14955870,
+  "output_phase_weight_options": [
+    {
+      "local": 136614,
+      "one": 136304,
+      "small": 136005,
+      "target": 136005
+    },
+    {
+      "local": 135814,
+      "one": 135506,
+      "small": 135207,
+      "target": 135207
+    }
+  ],
+  "scope": "Inner-first Kronecker stage in stated vertex/colour order; exact syntactic and rational-zero specialization"
+}

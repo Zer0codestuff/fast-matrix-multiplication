@@ -1,0 +1,54 @@
+[
+  {
+    "literal_products": 788,
+    "active_products": 788,
+    "naive_additions_by_input_input_output": [
+      10093,
+      16032,
+      9971
+    ],
+    "naive_additions_total": 36096,
+    "output_support": 77,
+    "tensor_updates": 3299890,
+    "shape": [
+      7,
+      12,
+      11
+    ],
+    "ring": "Q",
+    "brent_equations": 853776,
+    "violations": 0,
+    "clearing_D": 3981312000,
+    "bound_on_abs_cleared_residual": 28554131128320,
+    "backend": "uint64 + exact bound",
+    "file": "7x12x11_m788_Q_orbit_native_a2-final2.txt.gz",
+    "source_layout": "trace",
+    "sha256_uncompressed": "ad973dec99463b6ba6465a7396841ed91f203ca27493b1b80b89b26412d904ea"
+  },
+  {
+    "literal_products": 1246,
+    "active_products": 1246,
+    "naive_additions_by_input_input_output": [
+      18074,
+      28151,
+      17951
+    ],
+    "naive_additions_total": 64176,
+    "output_support": 117,
+    "tensor_updates": 6993319,
+    "shape": [
+      9,
+      14,
+      13
+    ],
+    "ring": "Q",
+    "brent_equations": 2683044,
+    "violations": 0,
+    "clearing_D": 756000000,
+    "bound_on_abs_cleared_residual": 9182930208000,
+    "backend": "uint64 + exact bound",
+    "file": "9x14x13_m1246_Q_orbit_native_a2-final2.txt.gz",
+    "source_layout": "trace",
+    "sha256_uncompressed": "35ad01b4f087d888fc603796ca5f1a3718b670e90c61bcef470a877b7b001697"
+  }
+]

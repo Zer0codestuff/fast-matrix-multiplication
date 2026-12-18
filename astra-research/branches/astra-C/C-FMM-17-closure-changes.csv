@@ -1,0 +1,71 @@
+shape,previous_closure,new_closure,public_snapshot_closure,improvement,direct,via,leaves
+14x16x16,2099,2098,2110,1,True,local_bridge,14x16x16:local_bridge
+16x18x18,2877,2876,2891,1,True,local_bridge,16x18x18:local_bridge
+16x18x20,3288,3287,3300,1,False,2x16x18+16x18x18,2x16x18:avivorly 16x18x18:local_bridge
+16x18x22,3627,3626,3641,1,False,4x16x18+16x18x18,4x16x18:avivorly 16x18x18:local_bridge
+16x18x27,4378,4377,4392,1,False,9x16x18+16x18x18,9x16x18:avivorly 16x18x18:local_bridge
+17x20x20,3754,3753,3771,1,True,local_bridge,17x20x20:local_bridge
+17x20x22,4236,4235,4253,1,False,2x17x20+17x20x20,2x17x20:avivorly 17x20x20:local_bridge
+18x20x20,3823,3822,3838,1,True,local_bridge,18x20x20:local_bridge
+18x20x22,4332,4331,4347,1,False,2x18x20+18x20x20,2x18x20:avivorly 18x20x20:local_bridge
+18x20x26,5159,5158,5174,1,False,6x18x20+18x20x20,6x18x20:solven 18x20x20:local_bridge
+18x20x29,5661,5660,5676,1,False,9x18x20+18x20x20,9x18x20:avivorly 18x20x20:local_bridge
+18x20x32,6262,6261,6277,1,False,12x18x20+18x20x20,12x18x20:avivorly 18x20x20:local_bridge
+18x22x22,4769,4768,4807,1,True,local_bridge,18x22x22:local_bridge
+19x22x22,4877,4876,4894,1,True,local_bridge,19x22x22:local_bridge
+19x22x24,5463,5462,5480,1,False,2x19x22+19x22x22,2x19x22:avivorly 19x22x22:local_bridge
+19x22x26,5959,5958,5976,1,False,4x19x22+19x22x22,4x19x22:avivorly 19x22x22:local_bridge
+19x22x28,6444,6443,6461,1,False,6x19x22+19x22x22,6x19x22:avivorly 19x22x22:local_bridge
+19x22x31,7076,7075,7093,1,False,9x19x22+19x22x22,4x9x19:avivorly 9x18x19:avivorly 19x22x22:local_bridge
+20x22x22,4953,4952,4970,1,True,local_bridge,20x22x22:local_bridge
+20x22x24,5571,5570,5588,1,False,2x20x22+20x22x22,2x20x22:avivorly 20x22x22:local_bridge
+20x22x26,6066,6065,6083,1,False,4x20x22+20x22x22,4x20x22:avivorly 20x22x22:local_bridge
+20x22x28,6563,6562,6580,1,False,6x20x22+20x22x22,6x20x22:avivorly 20x22x22:local_bridge
+20x22x30,7055,7054,7072,1,False,8x20x22+20x22x22,8x20x22:avivorly 20x22x22:local_bridge
+20x22x31,7282,7281,7299,1,False,9x20x22+20x22x22,9x20x22:avivorly 20x22x22:local_bridge
+20x24x24,6083,6082,6126,1,True,local_bridge,20x24x24:local_bridge
+20x24x31,8010,8009,8027,1,False,9x20x24+20x22x24,9x20x24:avivorly 2x20x22:avivorly 20x22x22:local_bridge
+20x26x31,8767,8766,8784,1,False,9x20x26+20x22x26,9x20x26:avivorly 4x20x22:avivorly 20x22x22:local_bridge
+21x24x24,6200,6199,6223,1,True,local_bridge,21x24x24:local_bridge
+21x24x26,6903,6902,6926,1,False,2x21x24+21x24x24,2x21x24:avivorly 21x24x24:local_bridge
+21x24x28,7449,7448,7472,1,False,4x21x24+21x24x24,4x21x24:avivorly 21x24x24:local_bridge
+21x24x30,8000,7999,8023,1,False,6x21x24+21x24x24,6x21x24:digest 21x24x24:local_bridge
+21x26x26,7513,7512,7605,1,True,local_bridge,21x26x26:local_bridge
+22x24x24,6283,6282,6304,1,True,local_bridge,22x24x24:local_bridge
+22x24x26,7019,7018,7040,1,False,2x22x24+22x24x24,2x22x24:avivorly 22x24x24:local_bridge
+22x24x28,7589,7588,7610,1,False,4x22x24+22x24x24,4x22x24:avivorly 22x24x24:local_bridge
+22x24x30,8181,8180,8202,1,False,6x22x24+22x24x24,6x12x22:avivorly 6x12x22:avivorly 22x24x24:local_bridge
+22x24x32,8771,8770,8792,1,False,8x22x24+22x24x24,8x22x24:avivorly 22x24x24:local_bridge
+22x26x26,7613,7612,7662,1,True,local_bridge,22x26x26:local_bridge
+22x26x28,8415,8414,8432,1,False,2x22x26+22x26x26,2x22x26:avivorly 22x26x26:local_bridge
+22x26x30,9059,9058,9078,1,False,4x22x26+22x26x26,2x4x22:digest 4x22x24:avivorly 22x26x26:local_bridge
+22x28x28,9125,9124,9142,1,False,4x22x28+22x24x28,4x22x28:avivorly 4x22x24:avivorly 22x24x24:local_bridge
+22x28x30,9813,9812,9822,1,False,6x22x28+22x24x28,6x22x28:avivorly 4x22x24:avivorly 22x24x24:local_bridge
+22x30x30,10521,10520,10534,1,False,6x22x30+22x24x30,6x22x30:avivorly 6x12x22:avivorly 6x12x22:avivorly 22x24x24:local_bridge
+23x26x26,7739,7738,7766,1,True,local_bridge,23x26x26:local_bridge
+23x26x28,8579,8578,8606,1,False,2x23x26+23x26x26,2x23x26:avivorly 23x26x26:local_bridge
+23x26x30,9244,9243,9271,1,False,4x23x26+23x26x26,4x23x26:avivorly 23x26x26:local_bridge
+23x26x32,9919,9918,9946,1,False,6x23x26+23x26x26,6x23x26:avivorly 23x26x26:local_bridge
+23x28x28,9268,9267,9364,1,True,local_bridge,23x28x28:local_bridge
+24x26x26,7829,7828,7852,1,True,local_bridge,24x26x26:local_bridge
+24x26x28,8704,8703,8727,1,False,2x24x26+24x26x26,2x24x26:avivorly 24x26x26:local_bridge
+24x26x30,9388,9387,9411,1,False,4x24x26+24x26x26,4x24x26:avivorly 24x26x26:local_bridge
+24x26x32,10059,10058,10082,1,False,6x24x26+24x26x26,6x11x24:avivorly 6x15x24:digest 24x26x26:local_bridge
+24x28x28,9375,9374,9429,1,True,local_bridge,24x28x28:local_bridge
+25x28x28,9510,9509,9541,1,True,local_bridge,25x28x28:local_bridge
+25x28x30,10473,10472,10504,1,False,2x25x28+25x28x28,2x25x28:avivorly 25x28x28:local_bridge
+25x28x32,11240,11239,11271,1,False,4x25x28+25x28x28,4x25x28:avivorly 25x28x28:local_bridge
+25x30x30,11271,11270,11393,1,True,local_bridge,25x30x30:local_bridge
+26x28x28,9607,9606,9632,1,True,local_bridge,26x28x28:local_bridge
+26x28x30,10609,10608,10634,1,False,2x26x28+26x28x28,2x26x28:avivorly 26x28x28:local_bridge
+26x28x32,11391,11390,11416,1,False,4x26x28+26x28x28,4x26x28:avivorly 26x28x28:local_bridge
+26x30x30,11385,11384,11443,1,True,local_bridge,26x30x30:local_bridge
+26x30x32,12465,12464,12484,1,False,2x26x30+26x30x30,2x26x30:avivorly 26x30x30:local_bridge
+27x30x30,11529,11528,11559,1,True,local_bridge,27x30x30:local_bridge
+27x30x32,12653,12652,12683,1,False,2x27x30+27x30x30,2x27x30:avivorly 27x30x30:local_bridge
+27x32x32,13538,13537,13657,1,True,local_bridge,27x32x32:local_bridge
+28x30x30,11633,11632,11659,1,True,local_bridge,28x30x30:local_bridge
+28x30x32,12798,12797,12824,1,False,2x28x30+28x30x30,2x28x30:avivorly 28x30x30:local_bridge
+28x32x32,13659,13658,13722,1,True,local_bridge,28x32x32:local_bridge
+29x32x32,13812,13811,13845,1,True,local_bridge,29x32x32:local_bridge
+30x32x32,13923,13922,13951,1,True,local_bridge,30x32x32:local_bridge

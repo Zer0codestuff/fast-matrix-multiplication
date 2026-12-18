@@ -1,0 +1,1082 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:25 (enable_language)"
+    message: |
+      The system is: Darwin - 25.5.0 - arm64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:25 (enable_language)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      ld: library 'c++' not found
+      c++: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:25 (enable_language)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+      
+      The CXX compiler identification is AppleClang, found in:
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/3.31.6/CompilerIdCXX/CMakeCXXCompilerId.o
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:25 (enable_language)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-8G5jiZ"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-8G5jiZ"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-8G5jiZ'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_006de/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_006de.dir/build.make CMakeFiles/cmTC_006de.dir/build
+        Building CXX object CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -v -Wl,-v -MD -MT CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Apple clang version 21.0.0 (clang-2100.1.1.101)
+        Target: arm64-apple-darwin25.5.0
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+        c++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-8G5jiZ -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-8G5jiZ -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/Library/Frameworks -Wno-elaborated-enum-base -std=gnu++17 -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -x c++ /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.5.0
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/local/include"
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include/c++/v1
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks (framework directory)
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/SubFrameworks (framework directory)
+        End of search list.
+        Linking CXX executable cmTC_006de
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_006de.dir/link.txt --verbose=1
+        Apple clang version 21.0.0 (clang-2100.1.1.101)
+        Target: arm64-apple-darwin25.5.0
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_006de -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld PROJECT:ld-1267
+        BUILD 18:30:29 Apr 22 2026
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
+        will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
+        LTO support using: LLVM version 21.0.0 (static support for 30, runtime is 30)
+        TAPI support using: Apple TAPI version 21.0.0 (tapi-2100.0.2.6)
+        Library search paths:
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift
+        Framework search paths:
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_006de
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:113 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:25 (enable_language)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "arm64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:25 (enable_language)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include/c++/v1]
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        end of search list found
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include/c++/v1] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include/c++/v1]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        implicit include dirs: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include/c++/v1;/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include;/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:25 (enable_language)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-8G5jiZ']
+        ignore line: []
+        ignore line: [Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_006de/fast]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_006de.dir/build.make CMakeFiles/cmTC_006de.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -v -Wl -v -MD -MT CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
+        ignore line: [Target: arm64-apple-darwin25.5.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        ignore line: [c++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-8G5jiZ -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-8G5jiZ -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/Library/Frameworks -Wno-elaborated-enum-base -std=gnu++17 -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -x c++ /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.5.0]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include/c++/v1]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/SubFrameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [Linking CXX executable cmTC_006de]
+        ignore line: [/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_006de.dir/link.txt --verbose=1]
+        ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
+        ignore line: [Target: arm64-apple-darwin25.5.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_006de -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [arm64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [26.0.0] ==> ignore
+          arg [26.5] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk] ==> ignore
+          arg [-mllvm] ==> ignore
+          arg [-enable-linkonceodr-outlining] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_006de] ==> ignore
+          arg [-search_paths_first] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_006de.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lc++] ==> lib [c++]
+          arg [-lSystem] ==> lib [System]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        linker tool for 'CXX': /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld
+        Library search paths: [;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift]
+        Framework search paths: [;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks]
+        remove lib [System]
+        remove lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib]
+        collapse library dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift]
+        collapse framework dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks]
+        implicit libs: [c++]
+        implicit objs: []
+        implicit dirs: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift]
+        implicit fwks: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:25 (enable_language)"
+    message: |
+      Running the CXX compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
+      @(#)PROGRAM:ld PROJECT:ld-1267
+      BUILD 18:30:29 Apr 22 2026
+      configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
+      will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
+      LTO support using: LLVM version 21.0.0 (static support for 30, runtime is 30)
+      TAPI support using: Apple TAPI version 21.0.0 (tapi-2100.0.2.6)
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:101 (PROJECT)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      ld: library 'System' not found
+      cc: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:101 (PROJECT)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is AppleClang, found in:
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/3.31.6/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:101 (PROJECT)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-4pW6Jk"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-4pW6Jk"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-4pW6Jk'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a679c/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_a679c.dir/build.make CMakeFiles/cmTC_a679c.dir/build
+        Building C object CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc   -std=gnu99 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -v -Wl,-v -MD -MT CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        Apple clang version 21.0.0 (clang-2100.1.1.101)
+        Target: arm64-apple-darwin25.5.0
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+        cc: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-4pW6Jk -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-4pW6Jk -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/Library/Frameworks -Wno-elaborated-enum-base -std=gnu99 -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -x c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.5.0
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/local/include"
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks (framework directory)
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/SubFrameworks (framework directory)
+        End of search list.
+        Linking C executable cmTC_a679c
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a679c.dir/link.txt --verbose=1
+        Apple clang version 21.0.0 (clang-2100.1.1.101)
+        Target: arm64-apple-darwin25.5.0
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_a679c -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld PROJECT:ld-1267
+        BUILD 18:30:29 Apr 22 2026
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
+        will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
+        LTO support using: LLVM version 21.0.0 (static support for 30, runtime is 30)
+        TAPI support using: Apple TAPI version 21.0.0 (tapi-2100.0.2.6)
+        Library search paths:
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift
+        Framework search paths:
+        	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -o cmTC_a679c
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:113 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:101 (PROJECT)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "arm64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:101 (PROJECT)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        end of search list found
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        implicit include dirs: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include;/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:101 (PROJECT)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-4pW6Jk']
+        ignore line: []
+        ignore line: [Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a679c/fast]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_a679c.dir/build.make CMakeFiles/cmTC_a679c.dir/build]
+        ignore line: [Building C object CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc   -std=gnu99 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -v -Wl -v -MD -MT CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
+        ignore line: [Target: arm64-apple-darwin25.5.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        ignore line: [cc: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-4pW6Jk -target-linker-version 1267 -v -fcoverage-compilation-dir=/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-4pW6Jk -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/Library/Frameworks -Wno-elaborated-enum-base -std=gnu99 -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -x c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.5.0]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/SubFrameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [Linking C executable cmTC_a679c]
+        ignore line: [/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a679c.dir/link.txt --verbose=1]
+        ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
+        ignore line: [Target: arm64-apple-darwin25.5.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_a679c -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [arm64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [26.0.0] ==> ignore
+          arg [26.5] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk] ==> ignore
+          arg [-mllvm] ==> ignore
+          arg [-enable-linkonceodr-outlining] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_a679c] ==> ignore
+          arg [-search_paths_first] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_a679c.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lSystem] ==> lib [System]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        linker tool for 'C': /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld
+        Library search paths: [;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift]
+        Framework search paths: [;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks]
+        remove lib [System]
+        remove lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib]
+        collapse library dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift]
+        collapse framework dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks]
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/swift]
+        implicit fwks: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:101 (PROJECT)"
+    message: |
+      Running the C compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
+      @(#)PROGRAM:ld PROJECT:ld-1267
+      BUILD 18:30:29 Apr 22 2026
+      configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
+      will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
+      LTO support using: LLVM version 21.0.0 (static support for 30, runtime is 30)
+      TAPI support using: Apple TAPI version 21.0.0 (tapi-2100.0.2.6)
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "CMakeLists.txt:151 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-Ofwagw"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-Ofwagw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-Ofwagw'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_e5f9a/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_e5f9a.dir/build.make CMakeFiles/cmTC_e5f9a.dir/build
+        Building C object CMakeFiles/cmTC_e5f9a.dir/src.c.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu99 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -MD -MT CMakeFiles/cmTC_e5f9a.dir/src.c.o -MF CMakeFiles/cmTC_e5f9a.dir/src.c.o.d -o CMakeFiles/cmTC_e5f9a.dir/src.c.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-Ofwagw/src.c
+        Linking C executable cmTC_e5f9a
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e5f9a.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_e5f9a.dir/src.c.o -o cmTC_e5f9a
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "CMakeLists.txt:233 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-fno-stack-protector"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-GPJdAu"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-GPJdAu"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-fno-stack-protector"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-GPJdAu'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3e18c/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_3e18c.dir/build.make CMakeFiles/cmTC_3e18c.dir/build
+        Building CXX object CMakeFiles/cmTC_3e18c.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-fno-stack-protector -fno-stack-protector -MD -MT CMakeFiles/cmTC_3e18c.dir/src.cxx.o -MF CMakeFiles/cmTC_3e18c.dir/src.cxx.o.d -o CMakeFiles/cmTC_3e18c.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-GPJdAu/src.cxx
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-fno-stack-protector 1
+              |                   ^
+        1 warning generated.
+        Linking CXX executable cmTC_3e18c
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3e18c.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_3e18c.dir/src.cxx.o -o cmTC_3e18c
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceRuns.cmake:99 (try_run)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCSourceRuns.cmake:52 (cmake_check_source_runs)"
+      - "cmake/CheckFloatPrecision.cmake:25 (check_c_source_runs)"
+      - "CMakeLists.txt:562 (check_float_precision)"
+    checks:
+      - "Performing Test HAVE__FPU_SETCW"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KU3HIs"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KU3HIs"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: ""
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE__FPU_SETCW_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KU3HIs'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_2fa91/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_2fa91.dir/build.make CMakeFiles/cmTC_2fa91.dir/build
+        Building C object CMakeFiles/cmTC_2fa91.dir/src.c.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc -DHAVE__FPU_SETCW  -std=gnu99 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -MD -MT CMakeFiles/cmTC_2fa91.dir/src.c.o -MF CMakeFiles/cmTC_2fa91.dir/src.c.o.d -o CMakeFiles/cmTC_2fa91.dir/src.c.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KU3HIs/src.c
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KU3HIs/src.c:4:12: fatal error: 'fpu_control.h' file not found
+            4 |   #include <fpu_control.h>
+              |            ^~~~~~~~~~~~~~~
+        1 error generated.
+        make[1]: *** [CMakeFiles/cmTC_2fa91.dir/src.c.o] Error 1
+        make: *** [cmTC_2fa91/fast] Error 2
+        
+      exitCode: 2
+    runResult:
+      variable: "HAVE__FPU_SETCW_EXITCODE"
+      cached: true
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:28 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-Wno-bitfield-constant-conversion"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-6ZXKjn"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-6ZXKjn"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-Wno-bitfield-constant-conversion"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-6ZXKjn'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0248a/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_0248a.dir/build.make CMakeFiles/cmTC_0248a.dir/build
+        Building CXX object CMakeFiles/cmTC_0248a.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-Wno-bitfield-constant-conversion -Wno-bitfield-constant-conversion -MD -MT CMakeFiles/cmTC_0248a.dir/src.cxx.o -MF CMakeFiles/cmTC_0248a.dir/src.cxx.o.d -o CMakeFiles/cmTC_0248a.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-6ZXKjn/src.cxx
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-Wno-bitfield-constant-conversion 1
+              |                   ^
+        1 warning generated.
+        Linking CXX executable cmTC_0248a
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0248a.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_0248a.dir/src.cxx.o -o cmTC_0248a
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:31 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-Wlogical-op"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-sRMZj8"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-sRMZj8"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-Wlogical-op"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-sRMZj8'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_6ab0d/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_6ab0d.dir/build.make CMakeFiles/cmTC_6ab0d.dir/build
+        Building CXX object CMakeFiles/cmTC_6ab0d.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector -Wno-bitfield-constant-conversion  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-Wlogical-op -Wlogical-op -MD -MT CMakeFiles/cmTC_6ab0d.dir/src.cxx.o -MF CMakeFiles/cmTC_6ab0d.dir/src.cxx.o.d -o CMakeFiles/cmTC_6ab0d.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-sRMZj8/src.cxx
+        warning: unknown warning option '-Wlogical-op'; did you mean '-Wlong-long'? [-Wunknown-warning-option]
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-Wlogical-op 1
+              |                   ^
+        2 warnings generated.
+        Linking CXX executable cmTC_6ab0d
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6ab0d.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_6ab0d.dir/src.cxx.o -o cmTC_6ab0d
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:32 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-Wrestrict"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-rrWxrX"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-rrWxrX"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-Wrestrict"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-rrWxrX'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f7ae7/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_f7ae7.dir/build.make CMakeFiles/cmTC_f7ae7.dir/build
+        Building CXX object CMakeFiles/cmTC_f7ae7.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector -Wno-bitfield-constant-conversion  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-Wrestrict -Wrestrict -MD -MT CMakeFiles/cmTC_f7ae7.dir/src.cxx.o -MF CMakeFiles/cmTC_f7ae7.dir/src.cxx.o.d -o CMakeFiles/cmTC_f7ae7.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-rrWxrX/src.cxx
+        warning: unknown warning option '-Wrestrict' [-Wunknown-warning-option]
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-Wrestrict 1
+              |                   ^
+        2 warnings generated.
+        Linking CXX executable cmTC_f7ae7
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f7ae7.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_f7ae7.dir/src.cxx.o -o cmTC_f7ae7
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:33 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-Wnull-dereference"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-wVHSQv"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-wVHSQv"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-Wnull-dereference"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-wVHSQv'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_54e70/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_54e70.dir/build.make CMakeFiles/cmTC_54e70.dir/build
+        Building CXX object CMakeFiles/cmTC_54e70.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector -Wno-bitfield-constant-conversion  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-Wnull-dereference -Wnull-dereference -MD -MT CMakeFiles/cmTC_54e70.dir/src.cxx.o -MF CMakeFiles/cmTC_54e70.dir/src.cxx.o.d -o CMakeFiles/cmTC_54e70.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-wVHSQv/src.cxx
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-Wnull-dereference 1
+              |                   ^
+        1 warning generated.
+        Linking CXX executable cmTC_54e70
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_54e70.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_54e70.dir/src.cxx.o -o cmTC_54e70
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:34 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-Wdouble-promotion"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-VfVFcC"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-VfVFcC"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-Wdouble-promotion"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-VfVFcC'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0273c/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_0273c.dir/build.make CMakeFiles/cmTC_0273c.dir/build
+        Building CXX object CMakeFiles/cmTC_0273c.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-Wdouble-promotion -Wdouble-promotion -MD -MT CMakeFiles/cmTC_0273c.dir/src.cxx.o -MF CMakeFiles/cmTC_0273c.dir/src.cxx.o.d -o CMakeFiles/cmTC_0273c.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-VfVFcC/src.cxx
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-Wdouble-promotion 1
+              |                   ^
+        1 warning generated.
+        Linking CXX executable cmTC_0273c
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0273c.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_0273c.dir/src.cxx.o -o cmTC_0273c
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:35 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-Wshadow"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-msESaH"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-msESaH"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-Wshadow"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-msESaH'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4b4ef/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_4b4ef.dir/build.make CMakeFiles/cmTC_4b4ef.dir/build
+        Building CXX object CMakeFiles/cmTC_4b4ef.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-Wshadow -Wshadow -MD -MT CMakeFiles/cmTC_4b4ef.dir/src.cxx.o -MF CMakeFiles/cmTC_4b4ef.dir/src.cxx.o.d -o CMakeFiles/cmTC_4b4ef.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-msESaH/src.cxx
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-Wshadow 1
+              |                   ^
+        1 warning generated.
+        Linking CXX executable cmTC_4b4ef
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4b4ef.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_4b4ef.dir/src.cxx.o -o cmTC_4b4ef
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:36 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-Wformat=2"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-3uA5UR"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-3uA5UR"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-Wformat=2"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-3uA5UR'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_804fb/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_804fb.dir/build.make CMakeFiles/cmTC_804fb.dir/build
+        Building CXX object CMakeFiles/cmTC_804fb.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-Wformat=2 -Wformat=2 -MD -MT CMakeFiles/cmTC_804fb.dir/src.cxx.o -MF CMakeFiles/cmTC_804fb.dir/src.cxx.o.d -o CMakeFiles/cmTC_804fb.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-3uA5UR/src.cxx
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-Wformat 2
+              |                   ^
+        1 warning generated.
+        Linking CXX executable cmTC_804fb
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_804fb.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_804fb.dir/src.cxx.o -o cmTC_804fb
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:37 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-Wextra-semi"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-sS4WLW"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-sS4WLW"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-Wextra-semi"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-sS4WLW'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_6fac2/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_6fac2.dir/build.make CMakeFiles/cmTC_6fac2.dir/build
+        Building CXX object CMakeFiles/cmTC_6fac2.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-Wextra-semi -Wextra-semi -MD -MT CMakeFiles/cmTC_6fac2.dir/src.cxx.o -MF CMakeFiles/cmTC_6fac2.dir/src.cxx.o.d -o CMakeFiles/cmTC_6fac2.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-sS4WLW/src.cxx
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-Wextra-semi 1
+              |                   ^
+        1 warning generated.
+        Linking CXX executable cmTC_6fac2
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6fac2.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_6fac2.dir/src.cxx.o -o cmTC_6fac2
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCXXCompilerFlag.cmake:55 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:181 (check_cxx_compiler_flag)"
+      - "src/CMakeLists.txt:38 (add_cxx_flag_if_supported)"
+    checks:
+      - "Performing Test HAVE_FLAG_-pedantic"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-hvTWtL"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-hvTWtL"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "HAVE_FLAG_-pedantic"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-hvTWtL'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_82e52/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_82e52.dir/build.make CMakeFiles/cmTC_82e52.dir/build
+        Building CXX object CMakeFiles/cmTC_82e52.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++   -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -DHAVE_FLAG_-pedantic -pedantic -MD -MT CMakeFiles/cmTC_82e52.dir/src.cxx.o -MF CMakeFiles/cmTC_82e52.dir/src.cxx.o.d -o CMakeFiles/cmTC_82e52.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-hvTWtL/src.cxx
+        In file included from <built-in>:548:
+        <command line>:1:19: warning: ISO C99 requires whitespace after the macro name [-Wc99-extensions]
+            1 | #define HAVE_FLAG_-pedantic 1
+              |                   ^
+        1 warning generated.
+        Linking CXX executable cmTC_82e52
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_82e52.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_82e52.dir/src.cxx.o -o cmTC_82e52
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/GenerateExportHeader.cmake:238 (check_compiler_flag)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/GenerateExportHeader.cmake:419 (_test_compiler_hidden_visibility)"
+      - "src/CMakeLists.txt:251 (GENERATE_EXPORT_HEADER)"
+    checks:
+      - "Performing Test COMPILER_HAS_HIDDEN_VISIBILITY"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-ShzLJg"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-ShzLJg"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "COMPILER_HAS_HIDDEN_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-ShzLJg'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_afd65/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_afd65.dir/build.make CMakeFiles/cmTC_afd65.dir/build
+        Building CXX object CMakeFiles/cmTC_afd65.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DCOMPILER_HAS_HIDDEN_VISIBILITY  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -fvisibility=hidden -MD -MT CMakeFiles/cmTC_afd65.dir/src.cxx.o -MF CMakeFiles/cmTC_afd65.dir/src.cxx.o.d -o CMakeFiles/cmTC_afd65.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-ShzLJg/src.cxx
+        Linking CXX executable cmTC_afd65
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_afd65.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_afd65.dir/src.cxx.o -o cmTC_afd65
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckCompilerFlag.cmake:56 (cmake_check_compiler_flag)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/GenerateExportHeader.cmake:239 (check_compiler_flag)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/GenerateExportHeader.cmake:419 (_test_compiler_hidden_visibility)"
+      - "src/CMakeLists.txt:251 (GENERATE_EXPORT_HEADER)"
+    checks:
+      - "Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-ecJpI7"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-ecJpI7"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "COMPILER_HAS_HIDDEN_INLINE_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-ecJpI7'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_c67d2/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_c67d2.dir/build.make CMakeFiles/cmTC_c67d2.dir/build
+        Building CXX object CMakeFiles/cmTC_c67d2.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DCOMPILER_HAS_HIDDEN_INLINE_VISIBILITY  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk   -fvisibility-inlines-hidden -MD -MT CMakeFiles/cmTC_c67d2.dir/src.cxx.o -MF CMakeFiles/cmTC_c67d2.dir/src.cxx.o.d -o CMakeFiles/cmTC_c67d2.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-ecJpI7/src.cxx
+        Linking CXX executable cmTC_c67d2
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c67d2.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_c67d2.dir/src.cxx.o -o cmTC_c67d2
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/CheckSourceCompiles.cmake:89 (cmake_check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/GenerateExportHeader.cmake:206 (check_source_compiles)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/GenerateExportHeader.cmake:263 (_check_cxx_compiler_attribute)"
+      - "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/share/cmake-3.31/Modules/GenerateExportHeader.cmake:420 (_test_compiler_has_deprecated)"
+      - "src/CMakeLists.txt:251 (GENERATE_EXPORT_HEADER)"
+    checks:
+      - "Performing Test COMPILER_HAS_DEPRECATED_ATTR"
+    directories:
+      source: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KrG3UY"
+      binary: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KrG3UY"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -O2"
+      CMAKE_MODULE_PATH: "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cryptominisat-5.11.21/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk"
+    buildResult:
+      variable: "COMPILER_HAS_DEPRECATED_ATTR"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KrG3UY'
+        
+        Run Build Command(s): /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a6851/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_a6851.dir/build.make CMakeFiles/cmTC_a6851.dir/build
+        Building CXX object CMakeFiles/cmTC_a6851.dir/src.cxx.o
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -DCOMPILER_HAS_DEPRECATED_ATTR  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic  -std=gnu++17 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -MD -MT CMakeFiles/cmTC_a6851.dir/src.cxx.o -MF CMakeFiles/cmTC_a6851.dir/src.cxx.o.d -o CMakeFiles/cmTC_a6851.dir/src.cxx.o -c /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KrG3UY/src.cxx
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KrG3UY/src.cxx:2:25: warning: 'somefunc' is deprecated [-Wdeprecated-declarations]
+            2 |     int main() { return somefunc();}
+              |                         ^
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/CMakeFiles/CMakeScratch/TryCompile-KrG3UY/src.cxx:1:16: note: 'somefunc' has been explicitly marked deprecated here
+            1 | __attribute__((__deprecated__)) int somefunc() { return 0; }
+              |                ^
+        1 warning generated.
+        Linking CXX executable cmTC_a6851
+        /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/cmake-vendor/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a6851.dir/link.txt --verbose=1
+        /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -fno-stack-protector -Wno-bitfield-constant-conversion -Wnull-dereference -Wdouble-promotion -Wshadow -Wformat=2 -Wextra-semi -pedantic  -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -O2  CMakeFiles/cmTC_a6851.dir/src.cxx.o -o cmTC_a6851
+        
+      exitCode: 0
+...

@@ -1,0 +1,192 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "results": [
+    {
+      "sources": [
+        314,
+        314
+      ],
+      "fixed_intersection": 230,
+      "mutable_products": 168,
+      "equations": 860,
+      "parity_free_dimension": 41,
+      "target_total_rank": 313,
+      "affine_consequence_steps": [
+        {
+          "rows": 229,
+          "extra_linear_constraints": 11
+        },
+        {
+          "rows": 0,
+          "extra_linear_constraints": 0
+        }
+      ],
+      "integral_recombination_lower_bound": 314,
+      "nonconstant_cost_masks": 0,
+      "status": "unsat",
+      "reason": "weighted complementary parity masks",
+      "members": [
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+        "FMM-A152-native314-pool-1.txt"
+      ]
+    },
+    {
+      "sources": [
+        314,
+        314
+      ],
+      "fixed_intersection": 230,
+      "mutable_products": 168,
+      "equations": 904,
+      "parity_free_dimension": 41,
+      "target_total_rank": 313,
+      "affine_consequence_steps": [
+        {
+          "rows": 220,
+          "extra_linear_constraints": 12
+        },
+        {
+          "rows": 0,
+          "extra_linear_constraints": 0
+        }
+      ],
+      "integral_recombination_lower_bound": 314,
+      "nonconstant_cost_masks": 0,
+      "status": "unsat",
+      "reason": "weighted complementary parity masks",
+      "members": [
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+        "FMM-A152-native314-pool-10.txt"
+      ]
+    },
+    {
+      "sources": [
+        314,
+        314
+      ],
+      "fixed_intersection": 231,
+      "mutable_products": 166,
+      "equations": 881,
+      "parity_free_dimension": 48,
+      "target_total_rank": 313,
+      "affine_consequence_steps": [
+        {
+          "rows": 304,
+          "extra_linear_constraints": 20
+        },
+        {
+          "rows": 0,
+          "extra_linear_constraints": 0
+        }
+      ],
+      "integral_recombination_lower_bound": 314,
+      "nonconstant_cost_masks": 0,
+      "status": "unsat",
+      "reason": "weighted complementary parity masks",
+      "members": [
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+        "FMM-A152-native314-pool-11.txt"
+      ]
+    },
+    {
+      "sources": [
+        314,
+        314
+      ],
+      "fixed_intersection": 231,
+      "mutable_products": 166,
+      "equations": 870,
+      "parity_free_dimension": 44,
+      "target_total_rank": 313,
+      "affine_consequence_steps": [
+        {
+          "rows": 328,
+          "extra_linear_constraints": 16
+        },
+        {
+          "rows": 0,
+          "extra_linear_constraints": 0
+        }
+      ],
+      "integral_recombination_lower_bound": 314,
+      "nonconstant_cost_masks": 0,
+      "status": "unsat",
+      "reason": "weighted complementary parity masks",
+      "members": [
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+        "FMM-A152-native314-pool-12.txt"
+      ]
+    },
+    {
+      "sources": [
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314,
+        314
+      ],
+      "fixed_intersection": 223,
+      "mutable_products": 1125,
+      "equations": 1931,
+      "parity_free_dimension": 859,
+      "target_total_rank": 313,
+      "affine_consequence_steps": [
+        {
+          "rows": 1842,
+          "extra_linear_constraints": 41
+        },
+        {
+          "rows": 1671,
+          "extra_linear_constraints": 7
+        },
+        {
+          "rows": 1671,
+          "extra_linear_constraints": 1
+        },
+        {
+          "rows": 1671,
+          "extra_linear_constraints": 0
+        }
+      ],
+      "integral_recombination_lower_bound": 223,
+      "nonconstant_cost_masks": 1020,
+      "final_parity_dimension": 810,
+      "method": "exact pseudo-Boolean after affine consequences",
+      "status": "unknown",
+      "reason_unknown": "timeout",
+      "members": [
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+        "FMM-A152-native314-pool-1.txt",
+        "FMM-A152-native314-pool-10.txt",
+        "FMM-A152-native314-pool-11.txt",
+        "FMM-A152-native314-pool-12.txt",
+        "FMM-A152-native314-pool-13.txt",
+        "FMM-A152-native314-pool-14.txt",
+        "FMM-A152-native314-pool-2.txt",
+        "FMM-A152-native314-pool-3.txt",
+        "FMM-A152-native314-pool-4.txt",
+        "FMM-A152-native314-pool-5.txt",
+        "FMM-A152-native314-pool-6.txt",
+        "FMM-A152-native314-pool-7.txt",
+        "FMM-A152-native314-pool-8.txt",
+        "FMM-A152-native314-pool-9.txt"
+      ]
+    }
+  ],
+  "explicit_full": null,
+  "scope": "Exact recombination of existing integer products of the listed finite sources, with terms in their common intersection held fixed."
+}

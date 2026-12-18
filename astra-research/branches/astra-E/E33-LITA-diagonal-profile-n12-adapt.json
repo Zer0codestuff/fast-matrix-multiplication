@@ -1,0 +1,126 @@
+{
+  "n": 12,
+  "base_rank": 1080,
+  "profiles": [
+    {
+      "block": "one",
+      "mask": [
+        0
+      ],
+      "products_pre_group": 1058,
+      "products": 1058,
+      "deaths": {
+        "0": 22
+      },
+      "phase_group_savings": []
+    },
+    {
+      "block": "one",
+      "mask": [
+        0,
+        1
+      ],
+      "products_pre_group": 1036,
+      "products": 1032,
+      "deaths": {
+        "0": 22,
+        "1": 22
+      },
+      "phase_group_savings": [
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "block": "one",
+      "mask": [
+        0,
+        1,
+        2
+      ],
+      "products_pre_group": 1014,
+      "products": 1004,
+      "deaths": {
+        "0": 22,
+        "1": 22,
+        "2": 22
+      },
+      "phase_group_savings": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "block": "paired",
+      "mask": [
+        0
+      ],
+      "products_pre_group": 1054,
+      "products": 1054,
+      "deaths": {
+        "0": 26
+      },
+      "phase_group_savings": []
+    },
+    {
+      "block": "paired",
+      "mask": [
+        0,
+        1
+      ],
+      "products_pre_group": 1030,
+      "products": 1025,
+      "deaths": {
+        "0": 26,
+        "1": 26
+      },
+      "phase_group_savings": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "block": "paired",
+      "mask": [
+        0,
+        1,
+        2
+      ],
+      "products_pre_group": 1008,
+      "products": 1001,
+      "deaths": {
+        "0": 26,
+        "1": 26,
+        "2": 26
+      },
+      "phase_group_savings": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  ]
+}

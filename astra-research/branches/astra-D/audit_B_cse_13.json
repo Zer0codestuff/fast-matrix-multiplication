@@ -1,0 +1,110 @@
+[
+  {
+    "source_hash": "44b4b8c815282235e3d2d2606113c54cc7846d6642b4bebc3c36d1cd239e47b9",
+    "scheme": "13x14x14_m1537_Q.txt.gz",
+    "cert": "CSE-13x14x14-mode1-certificate.json",
+    "rank": 1537,
+    "columns": [
+      {
+        "shape": [
+          182,
+          1537
+        ],
+        "requested_adjoint": false,
+        "transposed_certificate": false,
+        "independent_actual_adds": 6944,
+        "independent_actual_scalar_nodes": 1722,
+        "claimed_circuit_adds": 6944,
+        "claimed_scalar_nodes": 1722,
+        "active_nodes": 8848,
+        "all_input_nodes_active": true
+      },
+      {
+        "shape": [
+          196,
+          1537
+        ],
+        "requested_adjoint": false,
+        "transposed_certificate": false,
+        "independent_actual_adds": 7092,
+        "independent_actual_scalar_nodes": 1532,
+        "claimed_circuit_adds": 7092,
+        "claimed_scalar_nodes": 1532,
+        "active_nodes": 8820,
+        "all_input_nodes_active": true
+      },
+      {
+        "shape": [
+          182,
+          1537
+        ],
+        "requested_adjoint": true,
+        "transposed_certificate": false,
+        "independent_actual_adds": 8162,
+        "independent_actual_scalar_nodes": 1502,
+        "claimed_circuit_adds": 8162,
+        "claimed_scalar_nodes": 1502,
+        "active_nodes": 8491,
+        "all_input_nodes_active": true
+      }
+    ],
+    "additions": 22198,
+    "scalars_including_product_weight_nodes": 5512,
+    "total_linear": 27710,
+    "independent_form_rows_verified": 4611
+  },
+  {
+    "source_hash": "44b4b8c815282235e3d2d2606113c54cc7846d6642b4bebc3c36d1cd239e47b9",
+    "scheme": "13x14x14_m1537_Q.txt.gz",
+    "cert": "CSE-13x14x14-mode2-certificate.json",
+    "rank": 1537,
+    "columns": [
+      {
+        "shape": [
+          182,
+          1537
+        ],
+        "requested_adjoint": false,
+        "transposed_certificate": false,
+        "independent_actual_adds": 4875,
+        "independent_actual_scalar_nodes": 1615,
+        "claimed_circuit_adds": 4875,
+        "claimed_scalar_nodes": 1615,
+        "active_nodes": 6672,
+        "all_input_nodes_active": true
+      },
+      {
+        "shape": [
+          196,
+          1537
+        ],
+        "requested_adjoint": false,
+        "transposed_certificate": false,
+        "independent_actual_adds": 4854,
+        "independent_actual_scalar_nodes": 1567,
+        "claimed_circuit_adds": 4854,
+        "claimed_scalar_nodes": 1567,
+        "active_nodes": 6617,
+        "all_input_nodes_active": true
+      },
+      {
+        "shape": [
+          182,
+          1537
+        ],
+        "requested_adjoint": true,
+        "transposed_certificate": false,
+        "independent_actual_adds": 5916,
+        "independent_actual_scalar_nodes": 1496,
+        "claimed_circuit_adds": 5916,
+        "claimed_scalar_nodes": 1496,
+        "active_nodes": 6239,
+        "all_input_nodes_active": true
+      }
+    ],
+    "additions": 15645,
+    "scalars_including_product_weight_nodes": 5434,
+    "total_linear": 21079,
+    "independent_form_rows_verified": 4611
+  }
+]

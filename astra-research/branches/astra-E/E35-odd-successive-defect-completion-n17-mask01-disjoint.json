@@ -1,0 +1,251 @@
+{
+  "N": 17,
+  "d": 8,
+  "shape": [
+    16,
+    16,
+    17
+  ],
+  "original_rank": 2723,
+  "products": 2409,
+  "rank_formula_expectation": 2409,
+  "states": [
+    {
+      "axis": 0,
+      "phase_of_completion": 2,
+      "selected": [
+        [
+          "boundary",
+          [
+            0
+          ],
+          16
+        ],
+        [
+          "cube",
+          [
+            0,
+            1,
+            8
+          ],
+          0
+        ],
+        [
+          "edge",
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          "edge",
+          [
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          "edge",
+          [
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          "edge",
+          [
+            0,
+            3
+          ],
+          1
+        ],
+        [
+          "edge",
+          [
+            0,
+            4
+          ],
+          1
+        ],
+        [
+          "edge",
+          [
+            0,
+            5
+          ],
+          1
+        ],
+        [
+          "edge",
+          [
+            0,
+            6
+          ],
+          1
+        ]
+      ],
+      "selected_rank": 9,
+      "products_after": 2562,
+      "shape": [
+        16,
+        17,
+        17
+      ]
+    },
+    {
+      "axis": 1,
+      "phase_of_completion": 0,
+      "selected": [
+        [
+          "boundary",
+          [
+            2
+          ],
+          15
+        ],
+        [
+          "edge",
+          [
+            2,
+            0
+          ],
+          0
+        ],
+        [
+          "edge",
+          [
+            2,
+            1
+          ],
+          0
+        ],
+        [
+          "edge",
+          [
+            2,
+            3
+          ],
+          0
+        ],
+        [
+          "edge",
+          [
+            2,
+            3
+          ],
+          1
+        ],
+        [
+          "edge",
+          [
+            2,
+            4
+          ],
+          0
+        ],
+        [
+          "edge",
+          [
+            2,
+            5
+          ],
+          0
+        ],
+        [
+          "edge",
+          [
+            2,
+            6
+          ],
+          0
+        ]
+      ],
+      "selected_rank": 8,
+      "products_after": 2409,
+      "shape": [
+        16,
+        16,
+        17
+      ]
+    }
+  ],
+  "anchors": [
+    [
+      2,
+      3
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "drop_profile": [
+    [
+      "boundary",
+      [
+        0
+      ],
+      1
+    ],
+    [
+      "boundary",
+      [
+        2
+      ],
+      1
+    ],
+    [
+      "column",
+      [
+        0
+      ],
+      151
+    ],
+    [
+      "column",
+      [
+        1
+      ],
+      137
+    ],
+    [
+      "column",
+      [
+        1,
+        2
+      ],
+      7
+    ],
+    [
+      "cube",
+      [
+        2
+      ],
+      1
+    ],
+    [
+      "edge",
+      [
+        0
+      ],
+      8
+    ],
+    [
+      "edge",
+      [
+        2
+      ],
+      8
+    ]
+  ],
+  "sha256_uncompressed": "0840bdf4fd579e9a4aeea04d899c178d455c5506b81426346497426184e151e1",
+  "artifact": "16x16x17_m2409_Q_odd_LITA_successive_defect_fill.txt.gz",
+  "runtime_seconds": 1.0535272079869173
+}

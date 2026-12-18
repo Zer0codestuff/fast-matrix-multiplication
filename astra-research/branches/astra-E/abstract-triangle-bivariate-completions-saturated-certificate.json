@@ -1,0 +1,75 @@
+[
+  {
+    "block": 0,
+    "terms": [
+      0,
+      3,
+      4,
+      6
+    ],
+    "polynomial_poles": [
+      "1",
+      "t - 1"
+    ],
+    "groebner_basis": [
+      "t",
+      "s"
+    ],
+    "zero_dimensional": true,
+    "algebraic_candidate_points": [
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "conditions": [
+      {
+        "mode": 0,
+        "omitted_raw_coordinate": 0,
+        "polynomial": "s"
+      },
+      {
+        "mode": 0,
+        "omitted_raw_coordinate": 0,
+        "polynomial": "-s + t"
+      }
+    ]
+  },
+  {
+    "block": 1,
+    "terms": [
+      1,
+      2,
+      5,
+      7
+    ],
+    "polynomial_poles": [
+      "2*s*t**2 - 2*s - t**3 - t**2 + t + 1",
+      "s - 1",
+      "s**2 - 2*s + 1"
+    ],
+    "groebner_basis": [
+      "t",
+      "s"
+    ],
+    "zero_dimensional": true,
+    "algebraic_candidate_points": [
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "conditions": [
+      {
+        "mode": 1,
+        "omitted_raw_coordinate": 4,
+        "polynomial": "t"
+      },
+      {
+        "mode": 1,
+        "omitted_raw_coordinate": 4,
+        "polynomial": "-s + t"
+      }
+    ]
+  }
+]

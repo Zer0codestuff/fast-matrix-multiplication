@@ -1,0 +1,7 @@
+{
+  "smaller_update_log_derivative": "3/2",
+  "larger_update_excess": "(z - 1)**2/(2*(2*z + 1))",
+  "matrix_exponential": "I+xU=e^{tau U}, U^2=2U, tau=log(1+2x)/2",
+  "antinorm": "2/3^{3/4} (2 min(a,b)+max(a,b))^{3/4} max(a,b)^{1/4}",
+  "scope": "only the C10 length guard dynamics; translating dimensions by -1/3 removes the additive -1 before integer ceiling"
+}

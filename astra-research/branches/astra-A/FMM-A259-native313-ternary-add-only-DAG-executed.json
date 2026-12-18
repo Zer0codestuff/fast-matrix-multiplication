@@ -1,0 +1,18 @@
+{
+  "DAG": "FMM-A257-native313-ternary-add-only-DAG.json",
+  "DAG_SHA256": "27ffc7ba5e888df90b3e455a95183f0ee41f6c981aa12a52b4c1e980a883fae2",
+  "results": [
+    {
+      "scheme": "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+      "products": 314,
+      "verified_additions": 1566,
+      "exact_integer_matrix_trials": 96
+    },
+    {
+      "scheme": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+      "products": 313,
+      "verified_additions": 1473,
+      "exact_integer_matrix_trials": 96
+    }
+  ]
+}

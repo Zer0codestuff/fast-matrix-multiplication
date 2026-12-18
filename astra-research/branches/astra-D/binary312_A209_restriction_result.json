@@ -1,0 +1,350 @@
+[
+  {
+    "input": "../astra-A/FMM-A209-local-native-D13-Hensel-EXACT.json",
+    "results": [
+      {
+        "axis": 0,
+        "compatible": 91,
+        "maximum_deaths": 23,
+        "searched": 80,
+        "best_rank": 290,
+        "shape": [
+          6,
+          7,
+          9
+        ],
+        "chosen_u": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "chosen_v": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_deaths": 23,
+        "arbitrary_exact": {
+          "literal_products": 290,
+          "active_products": 290,
+          "naive_additions_by_input_input_output": [
+            1659,
+            1531,
+            1887
+          ],
+          "naive_additions_total": 5077,
+          "output_support": 54,
+          "tensor_updates": 63722,
+          "shape": [
+            6,
+            7,
+            9
+          ],
+          "ring": "Z",
+          "brent_equations": 142884,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 308,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "scheme": "binary312_A209_restriction_result_FMM-A209-local-native-D13-Hensel-EXACT_0_290.json"
+      },
+      {
+        "axis": 1,
+        "compatible": 209,
+        "maximum_deaths": 36,
+        "searched": 80,
+        "best_rank": 277,
+        "shape": [
+          7,
+          6,
+          9
+        ],
+        "chosen_u": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "chosen_v": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "raw_deaths": 36,
+        "arbitrary_exact": {
+          "literal_products": 277,
+          "active_products": 277,
+          "naive_additions_by_input_input_output": [
+            1561,
+            1379,
+            1946
+          ],
+          "naive_additions_total": 4886,
+          "output_support": 63,
+          "tensor_updates": 66749,
+          "shape": [
+            7,
+            6,
+            9
+          ],
+          "ring": "Z",
+          "brent_equations": 142884,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 293,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "scheme": "binary312_A209_restriction_result_FMM-A209-local-native-D13-Hensel-EXACT_1_277.json"
+      },
+      {
+        "axis": 2,
+        "compatible": 303,
+        "maximum_deaths": 14,
+        "searched": 80,
+        "best_rank": 298,
+        "shape": [
+          7,
+          7,
+          8
+        ],
+        "chosen_u": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          1,
+          -1
+        ],
+        "chosen_v": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "raw_deaths": 12,
+        "arbitrary_exact": {
+          "literal_products": 298,
+          "active_products": 298,
+          "naive_additions_by_input_input_output": [
+            1855,
+            1524,
+            2192
+          ],
+          "naive_additions_total": 5571,
+          "output_support": 56,
+          "tensor_updates": 80495,
+          "shape": [
+            7,
+            7,
+            8
+          ],
+          "ring": "Z",
+          "brent_equations": 153664,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 361,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "scheme": "binary312_A209_restriction_result_FMM-A209-local-native-D13-Hensel-EXACT_2_298.json"
+      }
+    ]
+  },
+  {
+    "input": "../astra-A/FMM-A223-native313-nine-even-line-search-EXACT.json",
+    "results": [
+      {
+        "axis": 0,
+        "compatible": 91,
+        "maximum_deaths": 23,
+        "searched": 80,
+        "best_rank": 290,
+        "shape": [
+          6,
+          7,
+          9
+        ],
+        "chosen_u": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "chosen_v": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "raw_deaths": 23,
+        "arbitrary_exact": {
+          "literal_products": 290,
+          "active_products": 290,
+          "naive_additions_by_input_input_output": [
+            1641,
+            1516,
+            1886
+          ],
+          "naive_additions_total": 5043,
+          "output_support": 54,
+          "tensor_updates": 62918,
+          "shape": [
+            6,
+            7,
+            9
+          ],
+          "ring": "Z",
+          "brent_equations": 142884,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 293,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "scheme": "binary312_A209_restriction_result_FMM-A223-native313-nine-even-line-search-EXACT_0_290.json"
+      },
+      {
+        "axis": 1,
+        "compatible": 209,
+        "maximum_deaths": 36,
+        "searched": 80,
+        "best_rank": 277,
+        "shape": [
+          7,
+          6,
+          9
+        ],
+        "chosen_u": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "chosen_v": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "raw_deaths": 36,
+        "arbitrary_exact": {
+          "literal_products": 277,
+          "active_products": 277,
+          "naive_additions_by_input_input_output": [
+            1541,
+            1364,
+            1946
+          ],
+          "naive_additions_total": 4851,
+          "output_support": 63,
+          "tensor_updates": 64868,
+          "shape": [
+            7,
+            6,
+            9
+          ],
+          "ring": "Z",
+          "brent_equations": 142884,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 279,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "scheme": "binary312_A209_restriction_result_FMM-A223-native313-nine-even-line-search-EXACT_1_277.json"
+      },
+      {
+        "axis": 2,
+        "compatible": 303,
+        "maximum_deaths": 14,
+        "searched": 80,
+        "best_rank": 298,
+        "shape": [
+          7,
+          7,
+          8
+        ],
+        "chosen_u": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          1,
+          -1
+        ],
+        "chosen_v": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "raw_deaths": 12,
+        "arbitrary_exact": {
+          "literal_products": 298,
+          "active_products": 298,
+          "naive_additions_by_input_input_output": [
+            1827,
+            1483,
+            2191
+          ],
+          "naive_additions_total": 5501,
+          "output_support": 56,
+          "tensor_updates": 78146,
+          "shape": [
+            7,
+            7,
+            8
+          ],
+          "ring": "Z",
+          "brent_equations": 153664,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 328,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "scheme": "binary312_A209_restriction_result_FMM-A223-native313-nine-even-line-search-EXACT_2_298.json"
+      }
+    ]
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "variants": [
+    {
+      "tail_modes": [
+        "fast",
+        "naive"
+      ],
+      "shape": [
+        39,
+        43,
+        53
+      ],
+      "products": 44667,
+      "linear": 282595,
+      "adjoint": "small",
+      "dense_outputs": 4134
+    },
+    {
+      "tail_modes": [
+        "naive",
+        "fast"
+      ],
+      "shape": [
+        39,
+        43,
+        53
+      ],
+      "products": 44709,
+      "linear": 296196,
+      "adjoint": "small",
+      "dense_outputs": 4134
+    },
+    {
+      "tail_modes": [
+        "naive",
+        "naive"
+      ],
+      "shape": [
+        39,
+        43,
+        53
+      ],
+      "products": 48489,
+      "linear": 266777,
+      "adjoint": "small",
+      "dense_outputs": 4134
+    },
+    {
+      "tail_modes": [
+        "fast",
+        "fast"
+      ],
+      "shape": [
+        39,
+        43,
+        53
+      ],
+      "products": 41867,
+      "linear": 346227,
+      "dense_outputs": 6201
+    },
+    {
+      "tail_modes": [
+        "classical-tail",
+        "classical-tail"
+      ],
+      "shape": [
+        39,
+        43,
+        53
+      ],
+      "products": 48489,
+      "linear": 266777
+    }
+  ],
+  "block_best": {
+    "1": [
+      315266,
+      [
+        "classical-tail",
+        "classical-tail"
+      ]
+    ],
+    "2": [
+      412244,
+      [
+        "classical-tail",
+        "classical-tail"
+      ]
+    ],
+    "3": [
+      505930,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "4": [
+      595264,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "5": [
+      684598,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "6": [
+      773932,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "7": [
+      863266,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "8": [
+      952600,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "9": [
+      1041934,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "10": [
+      1131268,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "11": [
+      1220602,
+      [
+        "fast",
+        "naive"
+      ]
+    ],
+    "12": [
+      1309168,
+      [
+        "fast",
+        "fast"
+      ]
+    ]
+  }
+}

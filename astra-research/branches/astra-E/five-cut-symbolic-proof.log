@@ -1,0 +1,38 @@
+symbolic cut 1 cached scalar entries CacheInfo(hits=0, misses=200, maxsize=None, currsize=200)
+symbolic cut 2 cached scalar entries CacheInfo(hits=0, misses=600, maxsize=None, currsize=600)
+symbolic cut 3 cached scalar entries CacheInfo(hits=2720, misses=1600, maxsize=None, currsize=1600)
+symbolic cut 4 cached scalar entries CacheInfo(hits=5440, misses=3200, maxsize=None, currsize=3200)
+symbolic cut 5 cached scalar entries CacheInfo(hits=16720, misses=5800, maxsize=None, currsize=5800)
+zero stage 1 orbits 49 symbolic coordinates 9520 cumulative orbit counts {0: '42', 1: '7'}
+zero stage 2 orbits 63 symbolic coordinates 11340 cumulative orbit counts {0: '96', 1: '16'}
+zero stage 3 orbits 45 symbolic coordinates 7488 cumulative orbit counts {0: '134', 1: '23'}
+zero stage 4 orbits 68 symbolic coordinates 10260 cumulative orbit counts {0: '193', 1: '32'}
+zero stage 5 orbits 59 symbolic coordinates 8020 cumulative orbit counts {0: '245', 1: '39'}
+{
+  "domain": "all integers m>=7, d=m+6",
+  "rank_upper_bounds": [
+    "(8*m**3 + 180*m**2 + 1309*m + 3114)/3",
+    "(8*m**3 + 180*m**2 + 1282*m + 2952)/3",
+    "(8*m**3 + 180*m**2 + 1261*m + 2838)/3",
+    "(8*m**3 + 180*m**2 + 1234*m + 2661)/3",
+    "(8*m**3 + 180*m**2 + 1213*m + 2505)/3"
+  ],
+  "inverse_denominators": [
+    [
+      "1",
+      []
+    ],
+    [
+      "m + 4",
+      [
+        "-4"
+      ]
+    ]
+  ],
+  "exact_zero_coefficients": 46628,
+  "unique_dead_orbits": 284,
+  "dead_orbits_by_ordinary_slots": {
+    "0": "245",
+    "1": "39"
+  }
+}

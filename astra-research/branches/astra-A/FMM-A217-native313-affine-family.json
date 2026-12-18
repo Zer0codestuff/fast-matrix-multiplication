@@ -1,0 +1,113 @@
+{
+  "left": "FMM-A209-local-native-D13-Hensel-EXACT.json",
+  "right": "FMM-A213-native313-bounded2-cegar-EXACT.json",
+  "basis_delta_divisor": 2,
+  "identity": "A(n)=A209+n*(A213-A209)/2 for all integer n; same tensor as A209",
+  "explicit_midpoint": "FMM-A217-native313-exact-midpoint.json",
+  "polynomial_linear_cancels": true,
+  "polynomial_quadratic_zero": true,
+  "statistics": [
+    {
+      "parameter": "-2/2",
+      "maxabs": 5,
+      "num2": 115,
+      "coefficients": {
+        "-5": 3,
+        "-4": 15,
+        "-3": 10,
+        "-2": 49,
+        "-1": 3219,
+        "0": 48213,
+        "1": 3158,
+        "2": 66,
+        "3": 9,
+        "4": 30,
+        "5": 3
+      }
+    },
+    {
+      "parameter": "-1/2",
+      "maxabs": 4,
+      "num2": 96,
+      "coefficients": {
+        "-4": 3,
+        "-3": 15,
+        "-2": 41,
+        "-1": 3237,
+        "0": 48213,
+        "1": 3178,
+        "2": 55,
+        "3": 30,
+        "4": 3
+      }
+    },
+    {
+      "parameter": "0/2",
+      "maxabs": 3,
+      "num2": 122,
+      "coefficients": {
+        "-3": 3,
+        "-2": 46,
+        "-1": 3229,
+        "0": 48251,
+        "1": 3167,
+        "2": 76,
+        "3": 3
+      }
+    },
+    {
+      "parameter": "1/2",
+      "maxabs": 2,
+      "num2": 83,
+      "coefficients": {
+        "-2": 34,
+        "-1": 3254,
+        "0": 48232,
+        "1": 3206,
+        "2": 49
+      }
+    },
+    {
+      "parameter": "2/2",
+      "maxabs": 2,
+      "num2": 115,
+      "coefficients": {
+        "-2": 51,
+        "-1": 3231,
+        "0": 48258,
+        "1": 3171,
+        "2": 64
+      }
+    },
+    {
+      "parameter": "3/2",
+      "maxabs": 3,
+      "num2": 96,
+      "coefficients": {
+        "-3": 20,
+        "-2": 40,
+        "-1": 3249,
+        "0": 48219,
+        "1": 3173,
+        "2": 56,
+        "3": 18
+      }
+    },
+    {
+      "parameter": "4/2",
+      "maxabs": 4,
+      "num2": 122,
+      "coefficients": {
+        "-4": 20,
+        "-3": 9,
+        "-2": 61,
+        "-1": 3222,
+        "0": 48213,
+        "1": 3161,
+        "2": 61,
+        "3": 10,
+        "4": 18
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# C-FMM-69 · Tutti i rapporti complessi e nessun circuito a quattro
+
+Per la firma 10 coppie + 2 fissi della singola involuzione C65, la famiglia C68 appena chiusa non era limitata al coefficiente unitario per ragioni strutturali. Ora si esclude **ogni coefficiente nonzero, anche complesso**, per qualsiasi aggiunta di un prodotto esterno con tre elementi nel supporto della relazione, se la rimozione di un elemento restituisce una delle tre formule HK11 locali (o una sua immagine per i cambi di base dei vertici che preservano la gradazione). Tutti 360 gli scheletri di supporto sono esclusi a ogni rapporto; non è un limite numerico né una classificazione di tutti gli algoritmi a 11.
+
+## Estensione uniforme
+
+Un prodotto esterno aggiuntivo ottenuto da due prodotti distinti con coefficienti entrambi nonzero ha rango uno soltanto se i due prodotti hanno in comune la direzione A o C. Tali coppie sono esattamente le dieci indicate in C67. Il nuovo vettore sull'altro lato varia come c0 + tau*c1 per tau nonzero. Sull'altro lato la direzione è fissa. Il caso tau=0, o uno dei coefficienti iniziali zero, non ha tre supporti e non può generare il prodotto scalare dispari di rango3.
+
+Per ogni supporto di contrazione S di cardinalità fino a quattro si calcola lo spazio dei covettori che annullano il complemento, prima sui dati fissi, poi con al più una nuova equazione lineare in tau. Si usano vettori polinomiali che soddisfano quell'equazione; le valutazioni e i minori hanno grado al più due. Affinché esistano contemporaneamente il supporto esatto S e il rango richiesto, basta che, per ciascuna condizione, almeno un polinomio-test non si annulli. Si annotano le radici dei MCD per le sole condizioni necessarie alla validità di ciascun taglio. Ai rapporti eccezionali si eliminano **soltanto** i tagli la cui validità non era garantita; riapplicando l'enumerazione esatta il verdetto resta UNSAT in tutti i casi. Non si presume mai che il rango generico sopravviva alla specializzazione.
+
+Nell'enumerazione senza SMT, per ciascun lato U/V si provano le maschere di attività rimanenti. Un tetto rango1 identifica tutte le direzioni attive di un sottoinsieme mediante union-find; un minimo rango2 richiede due classi diverse. L'equivalenza minima indotta dai tetti dà il test esatto per questa rilassazione su qualsiasi campo infinito. Una sola delle due famiglie impossibile basta a escludere il profilo. Le istanze seminate a rapporto1 sono inoltre ricontate nelle due tabelle C68 exact-dsu; entrambe concordano con Z3.
+
+## Quattro supporti
+
+Se il nuovo prodotto avesse un circuito di quattro elementi, sarebbe una combinazione a rango1 di tre vecchi prodotti esterni con tutti i coefficienti nonzero. Con A e C le due matrici di tre colonne, Sylvester impone rank(A)+rank(C)<=4. Si verificano esattamente tutti i 495 tripletti delle tre formule. 487 violano il vincolo di Sylvester; gli otto altri hanno rango2 su entrambi i lati e un minore 2x2 uguale a un monomio nonzero nei coefficienti. Ne segue che nessuna combinazione genuina con tre coefficienti nonzero ha rango1. Questo elimina tutti i circuiti a quattro per questa provenienza, senza usare il secondo taglio misto.
+
+**Riproduzione:** `fmm_involution_hk_parametric.py --start 0 --cases 180 --out FILE_0` e analogo con inizio180. Output `C-FMM-69-HK-all-ratios-{0,1}.json`. L'audit totale dei tripletti è `fmm_involution_hk_four_support.py --out C-FMM-69-HK-no-four-support.json`. Restano altri semi HK, supporti almeno cinque, e altre firme dell'involuzione.

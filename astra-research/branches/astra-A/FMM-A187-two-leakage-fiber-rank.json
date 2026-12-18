@@ -1,0 +1,1125 @@
+{
+  "native_anchors": [
+    54,
+    97,
+    106,
+    107,
+    114,
+    127,
+    128,
+    130,
+    182,
+    233,
+    240,
+    242,
+    279
+  ],
+  "census": "FMM-A186-two-leakage-census.json",
+  "pure_quotient_atoms": 86,
+  "independent_lifts": 4,
+  "tested_leakage_pairs": 24,
+  "result_hist": {
+    "14": 56,
+    "15": 24,
+    "13": 16
+  },
+  "best": 13,
+  "witness": {
+    "index": 5,
+    "lifts": [
+      0,
+      0
+    ],
+    "local_cost": 13,
+    "all_atoms": [
+      [
+        "0x254290080489",
+        "0x10400000000000",
+        "0x6000000001000"
+      ],
+      [
+        "0x10801281009",
+        "0x10400000000000",
+        "0x6000000000020"
+      ],
+      [
+        "0x300ac00056",
+        "0x41000000200",
+        "0x1020"
+      ],
+      [
+        "0x10200081000",
+        "0x18600000000000",
+        "0x20"
+      ],
+      [
+        "0xc00000eddbb",
+        "0x33a00000000000",
+        "0x4300000000008000"
+      ],
+      [
+        "0xc000006cd9b",
+        "0x71f3a00827e00120",
+        "0x4300000000008000"
+      ],
+      [
+        "0x800000081020",
+        "0x3600000000000",
+        "0x10c000000004b"
+      ],
+      [
+        "0x800000081020",
+        "0x71f8fc7000000000",
+        "0x80000000000000"
+      ],
+      [
+        "0x1922448883200",
+        "0x8200000000000",
+        "0xc0000000020"
+      ],
+      [
+        "0x81020",
+        "0xe1e000047e00048",
+        "0x80000800002"
+      ],
+      [
+        "0x81020",
+        "0x3600000000000",
+        "0x43012c000080804b"
+      ],
+      [
+        "0x81020",
+        "0x8200000000000",
+        "0x1200000800022"
+      ],
+      [
+        "0x81020",
+        "0x10400000000000",
+        "0x4386200000808100"
+      ]
+    ],
+    "leaking_atoms": [
+      [
+        "0x254290080489",
+        "0x10400000000000",
+        "0x6000000001000"
+      ],
+      [
+        "0x10801281009",
+        "0x10400000000000",
+        "0x6000000000020"
+      ]
+    ]
+  },
+  "results": [
+    {
+      "rank2_sum": 0,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        }
+      ]
+    },
+    {
+      "rank2_sum": 1,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 2,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 3,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 5,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 5,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        }
+      ]
+    },
+    {
+      "rank2_sum": 4,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        }
+      ]
+    },
+    {
+      "rank2_sum": 5,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 4,
+          "inside_outside_count": 7
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 13,
+          "matrix_rank": 4,
+          "inside_outside_count": 7
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 4,
+          "inside_outside_count": 7
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 13,
+          "matrix_rank": 4,
+          "inside_outside_count": 7
+        }
+      ]
+    },
+    {
+      "rank2_sum": 6,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 4,
+          "inside_outside_count": 7
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 13,
+          "matrix_rank": 4,
+          "inside_outside_count": 7
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 4,
+          "inside_outside_count": 7
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 13,
+          "matrix_rank": 4,
+          "inside_outside_count": 7
+        }
+      ]
+    },
+    {
+      "rank2_sum": 7,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 5,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 5,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 4,
+          "inside_outside_count": 8
+        }
+      ]
+    },
+    {
+      "rank2_sum": 8,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 9,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 13,
+          "matrix_rank": 3,
+          "inside_outside_count": 8
+        }
+      ]
+    },
+    {
+      "rank2_sum": 10,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 13,
+          "matrix_rank": 3,
+          "inside_outside_count": 8
+        }
+      ]
+    },
+    {
+      "rank2_sum": 11,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 4,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 4,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        }
+      ]
+    },
+    {
+      "rank2_sum": 12,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 13,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 3,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 14,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 3,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 15,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 4,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 4,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        }
+      ]
+    },
+    {
+      "rank2_sum": 16,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        }
+      ]
+    },
+    {
+      "rank2_sum": 17,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 3,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 18,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 3,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 19,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 4,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 4,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 20,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        }
+      ]
+    },
+    {
+      "rank2_sum": 21,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 13,
+          "matrix_rank": 3,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 22,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 13,
+          "matrix_rank": 3,
+          "inside_outside_count": 8
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    },
+    {
+      "rank2_sum": 23,
+      "matrices": 8192,
+      "scores": [
+        {
+          "lifts": [
+            0,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 3,
+          "inside_outside_count": 10
+        },
+        {
+          "lifts": [
+            0,
+            1
+          ],
+          "min_cost": 15,
+          "matrix_rank": 4,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            0
+          ],
+          "min_cost": 15,
+          "matrix_rank": 4,
+          "inside_outside_count": 9
+        },
+        {
+          "lifts": [
+            1,
+            1
+          ],
+          "min_cost": 14,
+          "matrix_rank": 3,
+          "inside_outside_count": 9
+        }
+      ]
+    }
+  ],
+  "scope": "Every supported two-leakage pair in rank-two quotient sums, both lifts. Exact independent residual matrix rank and complete DP for inside quotient products; at most two leakages overall."
+}

@@ -1,0 +1,315 @@
+{
+  "native_anchors": [
+    54,
+    97,
+    106,
+    107,
+    114,
+    127,
+    128,
+    130,
+    182,
+    233,
+    240,
+    242,
+    279
+  ],
+  "results": [
+    {
+      "helpers": [
+        38,
+        105,
+        238
+      ],
+      "certified": false,
+      "branches": []
+    },
+    {
+      "helpers": [
+        41,
+        42,
+        43
+      ],
+      "certified": true,
+      "branches": [
+        {
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "initial_eliminated": 2,
+          "second_required": 1,
+          "all_bad_rank_systems": 1,
+          "feasible_bad_systems": [],
+          "soluble": false,
+          "first_relation_masks": [
+            5
+          ],
+          "first_relations_rhs": [
+            "0x20800000000000"
+          ],
+          "second_equation_sets": [
+            [
+              1,
+              2,
+              3,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "initial_eliminated": 2,
+          "second_required": 1,
+          "all_bad_rank_systems": 1,
+          "feasible_bad_systems": [],
+          "soluble": false,
+          "first_relation_masks": [
+            3
+          ],
+          "first_relations_rhs": [
+            "0x20"
+          ],
+          "second_equation_sets": [
+            [
+              1,
+              3,
+              4,
+              5,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "helpers": [
+        45,
+        117,
+        162
+      ],
+      "certified": false,
+      "branches": []
+    },
+    {
+      "helpers": [
+        45,
+        123,
+        162
+      ],
+      "certified": true,
+      "branches": [
+        {
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "initial_eliminated": 2,
+          "second_required": 1,
+          "all_bad_rank_systems": 1,
+          "feasible_bad_systems": [],
+          "soluble": false,
+          "first_relation_masks": [
+            5
+          ],
+          "first_relations_rhs": [
+            "0x800000081020"
+          ],
+          "second_equation_sets": [
+            [
+              3,
+              5
+            ]
+          ]
+        },
+        {
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "initial_eliminated": 1,
+          "second_required": 2,
+          "all_bad_rank_systems": 3,
+          "feasible_bad_systems": [
+            0
+          ],
+          "soluble": true,
+          "first_relation_masks": [
+            3,
+            5,
+            6
+          ],
+          "first_relations_rhs": [
+            "0x6000000001000",
+            "0xc0000000020",
+            "0x60c0000001020"
+          ],
+          "second_equation_sets": [
+            [
+              2
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "helpers": [
+        47,
+        105,
+        119
+      ],
+      "certified": true,
+      "branches": [
+        {
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "initial_eliminated": 2,
+          "second_required": 1,
+          "all_bad_rank_systems": 1,
+          "feasible_bad_systems": [],
+          "soluble": false,
+          "first_relation_masks": [
+            6
+          ],
+          "first_relations_rhs": [
+            "0x800000081020"
+          ],
+          "second_equation_sets": [
+            [
+              2,
+              3,
+              6
+            ]
+          ]
+        },
+        {
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "initial_eliminated": 2,
+          "second_required": 1,
+          "all_bad_rank_systems": 1,
+          "feasible_bad_systems": [],
+          "soluble": false,
+          "first_relation_masks": [
+            3
+          ],
+          "first_relations_rhs": [
+            "0x6000000001000"
+          ],
+          "second_equation_sets": [
+            [
+              1,
+              2,
+              3,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "helpers": [
+        236,
+        238,
+        241
+      ],
+      "certified": false,
+      "branches": []
+    },
+    {
+      "helpers": [
+        238,
+        246,
+        299
+      ],
+      "certified": false,
+      "branches": [
+        {
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "initial_eliminated": 2,
+          "second_required": 1,
+          "all_bad_rank_systems": 1,
+          "feasible_bad_systems": [
+            0
+          ],
+          "soluble": true,
+          "first_relation_masks": [
+            7
+          ],
+          "first_relations_rhs": [
+            "0x1380be8105f"
+          ],
+          "second_equation_sets": [
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "initial_eliminated": 1,
+          "second_required": 2,
+          "all_bad_rank_systems": 3,
+          "feasible_bad_systems": [
+            1
+          ],
+          "soluble": true,
+          "first_relation_masks": [
+            1,
+            4,
+            5
+          ],
+          "first_relations_rhs": [
+            "0x20800000000000",
+            "0x20800000000000",
+            "0x0"
+          ],
+          "second_equation_sets": [
+            [
+              1,
+              2
+            ],
+            [
+              6
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "All first projections in the indicated modes allowed; linear feasibility proves or refutes whether fewer than three elimination directions can remain before a final transverse projection annihilates helpers."
+}

@@ -1,0 +1,52 @@
+{
+  "m": 96,
+  "trace_side": 192,
+  "trace_products": 2108856,
+  "composed_edge_and_rebate_products": 218880,
+  "trace_direct": [
+    3836918,
+    3924458,
+    3974938
+  ],
+  "old_component_rank": 2395520,
+  "old_component_direct_edges": [
+    91200,
+    91200,
+    91200
+  ],
+  "old_component_linear": 15610303,
+  "new_component_rank": 2327736,
+  "new_component_linear": 15128689,
+  "new_component_direct_edges_and_rebate": [
+    382272,
+    327552,
+    409632
+  ],
+  "whole_matrix_native_rank": 2949769,
+  "whole_matrix_hybrid_rank": 2881985,
+  "appended_direct_per_leg_preserving_entire_native_edge_graph": [
+    291072,
+    236352,
+    318432
+  ],
+  "whole_native_linear_upper": 20131109,
+  "whole_matrix_hybrid_linear_upper": 19786295,
+  "whole_matrix_linear_upper_difference": -344814,
+  "whole_circuit_scope": "Keep every native nontriangle gate/cache, omit the 90 per unordered all-ordinary triangle, append direct trace plus rebate after native raw and edge precomputation, change transpose rank by rank difference. Deferred factors involve only the distinguished synthetic vertex, not ordinary terms.",
+  "direct_factor_coordinates": 54817,
+  "read_only_exact_checks": [
+    {
+      "m": 3,
+      "trilinear_trials": 4
+    },
+    {
+      "m": 4,
+      "trilinear_trials": 4
+    },
+    {
+      "m": 5,
+      "trilinear_trials": 4
+    }
+  ],
+  "scope": "Comparison for the pure bulk plus existing edge component, before embedding its raw inputs into whole E32"
+}

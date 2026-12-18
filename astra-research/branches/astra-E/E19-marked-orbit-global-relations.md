@@ -1,0 +1,21 @@
+# E19: two global marked-vertex relations save two products per ordinary label
+
+For each integer d≥13, with m=d−6, the A2 family with E12, C17, E16, the one uniform fixed pivot audited in D, and the two marked families below has the rational tensor-rank upper bound
+
+**`R_Q(<2d−5,2d−1,2d>) ≤ R_LITA(2d)−48d−3`.**
+
+This is not a lower bound or an exponent improvement. All operations here act on the second factor B while leaving the A,C pair matrices fixed. The previous A2+C17+E12+E16 bound was `R_LITA−46d−14`; subtracting `2m+1` gives the displayed expression. A concrete d27 witness is **49×53×54 in 60,247 products**. Original independent check: 19,666,696,644 coefficients, no violation and 3 noncommutative block trials. Uncompressed SHA-256 `bb4686229210dc8c7e6d3c684c374878302756c5ef06d07b190b6e285c72bed5`. The pre-E12 capped Q/Z comparator for that format is 60,712; the witness saves 465 against it.
+
+## Exact symbolic identities and transfer
+
+Mark one ordinary vertex z and let its other ordinary siblings be permuted by `S_(m−1)`. Terms are tagged with their fixed, marked, and anonymized ordinary roles. Each relation is a sum of the A,C pair tensors of these marked orbits. The normalized pivots are boundary slots 8 and 11 at z. The support sizes are 35 and 36 marked orbits, with 697 and 676 nonempty paired-coordinate equality rows; those rows vanish identically in Q(m). All coefficient-function denominators are constant. The scoped C17 boundary replacements use f2 only, and A2 E16 updates only B, so the pair forms used in this proof are the A,C forms after A2+E12, unchanged by the later replacements/merges. Every support tag contains the marker, and neither relation contains the other same-marker pivot or either boundary pivot at a different vertex.
+
+For orientation-aware orbit counting, let a be the number of unmarked ordinary names of the source representative, b the number of unmarked names of the pair coordinate, and h the number of coordinate names fresh relative to the source. Over seven concrete unmarked names, multiply the representative patterns by the stabilizer factor `(m−1−b)_(a+h−b)/(7−a)_h` (and divide by the source rotational symmetry, if present). The falling factorial arises by cancelling `(m−1)_a(m−1−a)_h/(m−1)_b`; all pair-coordinate classes in the claimed domain are covered. Entries of the representative factor forms are evaluated symbolically at formal m. Fitting candidate coefficients from a few specializations is not an acceptance criterion: the complete residual in the rational-function field is tested.
+
+Transport these identities to each z using full ordinary-label symmetry. For every concrete term, replace B by B minus the corresponding sum of pivot-factor multiples. Since only B is modified, and no identity has a coefficient at any other pivot, all 2m desired boundary terms vanish simultaneously. The independent small fixed relation from D has a triangle pivot and no coefficients at the boundary pivots; the marked relations contain a marker so cannot touch that fixed pivot. It subtracts one more term. This is compatible with the locality obstruction E18: each marked relation names all the other vertices collectively through long ordinary-orbit sums, not a local packet confined to z.
+
+## Reproduction
+
+`marked-symbolic-relations.json` holds the raw rational-function coefficients. Recompute the exact checks without fitting with `SYMPY_GROUND_TYPES=flint ../../../.local/env/bin/python -B verify_marked_symbolic.py`. The scouting and fitting program is `certify_marked_symbolic.py`; the finite d27 replay from the prior E16 witness is `replay_marked_pair_kernels.py`; the preceding modular rank scout is `scout_marked_orbit_pair_kernel.py`. The finite replay reconstructs rational coefficients, verifies the full orbit residual independently, expands sign-corrected simultaneous substitutions, then lets `verify_original` verify the full tensor. No publication or uploads.
+
+The independent no-fitting certificate is `marked-symbolic-relations-verification.json`. The two coefficient lists use only +1 and −1. In `marked-family-cap64.json`, the E19 formula improves the scoped prior at twelve widths d=18..29; the d27 instance is 465 lower without the separate final E20 pivot. The final C17 fixed-pivot d27 witness is described in the E20 note separately.

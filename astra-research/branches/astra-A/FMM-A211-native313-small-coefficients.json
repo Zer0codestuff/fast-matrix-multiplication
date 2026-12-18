@@ -1,0 +1,33 @@
+{
+  "source": "FMM-A209-local-native-D13-Hensel-EXACT.json",
+  "native_unchanged": 275,
+  "results": [
+    {
+      "goal": "max-absolute-two, exact previous mod4 residue class",
+      "optional": 122,
+      "required": 6,
+      "feasible": false,
+      "rank": 39,
+      "obstructive_Brent_equations": [
+        8002,
+        55644
+      ],
+      "rhs_parity": 1
+    },
+    {
+      "goal": "ternary, exact previous mod2 support",
+      "sign_bits": 997,
+      "feasible": false,
+      "rank": 335,
+      "obstructive_Brent_equations": [
+        197,
+        238,
+        12104,
+        12145,
+        22751,
+        22792
+      ],
+      "rhs_parity": 1
+    }
+  ]
+}

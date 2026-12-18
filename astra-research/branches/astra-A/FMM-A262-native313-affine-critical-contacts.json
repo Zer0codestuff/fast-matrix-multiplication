@@ -1,0 +1,58 @@
+{
+  "lines": [
+    {
+      "source": "FMM-A226-native313-eight-even-gauges-EXACT.json",
+      "other": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+      "rank": 313,
+      "step": 1,
+      "critical_classes": [],
+      "persistent_changed_contacts": 0
+    },
+    {
+      "source": "FMM-A209-local-native-D13-Hensel-EXACT.json",
+      "other": "FMM-A213-native313-bounded2-cegar-EXACT.json",
+      "rank": 313,
+      "step": 2,
+      "critical_classes": [],
+      "persistent_changed_contacts": 0
+    },
+    {
+      "source": "FMM-A219-exact-lines-midpoint-EXACT.json",
+      "other": "FMM-A221-native313-all-mode-lines-EXACT.json",
+      "rank": 313,
+      "step": 1,
+      "critical_classes": [
+        {
+          "parameter": "1",
+          "integral_parameter": true,
+          "contacts": [
+            [
+              2,
+              97,
+              295
+            ]
+          ],
+          "scheme": "FMM-A262-native313-affine-critical-contacts-line2-param1over1.json"
+        },
+        {
+          "parameter": "2",
+          "integral_parameter": true,
+          "contacts": [
+            [
+              2,
+              210,
+              295
+            ]
+          ],
+          "scheme": "FMM-A262-native313-affine-critical-contacts-line2-param2over1.json"
+        }
+      ],
+      "persistent_changed_contacts": 0
+    }
+  ],
+  "schemes": [
+    "FMM-A262-native313-affine-critical-contacts-line2-param1over1.json",
+    "FMM-A262-native313-affine-critical-contacts-line2-param2over1.json"
+  ],
+  "scope": "All rational new exact same-factor contacts by solving and independently checking degree<=2 wedge equations along each verified affine family. Persistent contacts enumerated separately."
+}

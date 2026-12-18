@@ -1,0 +1,30 @@
+{
+  "d_min": 13,
+  "rank": "R_LITA(2d)-60d-7",
+  "additional_linear": "79*m + 727",
+  "uniform_linear": "-d**3 + 42*d**2 + 976*d + 7*r + 203",
+  "phase_ledgers": {
+    "1": {
+      "('boundary', (0,), 12)": "17",
+      "('boundary', (1,), 8)": "6*m + 38",
+      "('boundary', (1,), 11)": "7*m + 47",
+      "phase_ops": "20*m + 416",
+      "physical_shift_ops": "3*m + 50",
+      "separate_pivot_ops": "13*m + 135",
+      "residual_ops": "4*m + 231",
+      "fixed_arc_spliced": 39,
+      "residual_orbits_by_degree": {
+        "1": 43,
+        "0": 168
+      }
+    },
+    "2": {
+      "('boundary', (1,), 1)": "7*m + 30",
+      "phase_ops": "59*m + 311",
+      "dot_old_adjoint_ops": "24",
+      "weighted_rank_lane_dot_ops": "52*m + 243",
+      "rank_one_output_ops": "7*m + 43",
+      "sum_two_dots": 1
+    }
+  }
+}

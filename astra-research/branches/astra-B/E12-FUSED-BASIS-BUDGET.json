@@ -1,0 +1,100 @@
+{
+  "exact_dense_checks": 10424,
+  "raw_adjusted_cost_checks": [
+    [
+      4,
+      352,
+      20,
+      372
+    ],
+    [
+      5,
+      501,
+      24,
+      525
+    ],
+    [
+      8,
+      1092,
+      36,
+      1128
+    ],
+    [
+      13,
+      2557,
+      56,
+      2613
+    ],
+    [
+      16,
+      3724,
+      68,
+      3792
+    ],
+    [
+      25,
+      8521,
+      104,
+      8625
+    ]
+  ],
+  "per_leg_fused_cost_polynomial": [
+    20,
+    62,
+    8
+  ],
+  "polynomial_coefficients_after_7r": [
+    64,
+    813,
+    -705
+  ],
+  "examples": [
+    {
+      "d": 13,
+      "rank": 7513,
+      "linear": 73271
+    },
+    {
+      "d": 25,
+      "rank": 48461,
+      "linear": 398847
+    },
+    {
+      "d": 40,
+      "rank": 188746,
+      "linear": 1455437
+    },
+    {
+      "d": 67,
+      "rank": 854035,
+      "linear": 6319307
+    },
+    {
+      "d": 100,
+      "rank": 2783886,
+      "linear": 20207797
+    }
+  ],
+  "crossover": {
+    "2": {
+      "d_min": 53,
+      "positive_margin": 14148,
+      "previous": -1287
+    },
+    "3": {
+      "d_min": 22,
+      "positive_margin": 191,
+      "previous": -7254
+    },
+    "4": {
+      "d_min": 16,
+      "positive_margin": 2101,
+      "previous": -4434
+    },
+    "5": {
+      "d_min": 13,
+      "positive_margin": 526,
+      "previous": null
+    }
+  }
+}

@@ -1,0 +1,5 @@
+source terms 15939 sec 3.1
+crop 0 [32, 33, 33] chosen 17 products 15331 sec 3.9
+crop 1 [32, 32, 33] chosen 16 products 14755 sec 4.8
+crop 2 [32, 32, 32] chosen 16 products 14211 sec 5.7
+{'N': 33, 'd': 16, 'shape': [32, 32, 32], 'original_rank': 15939, 'products': 14211, 'rank_formula_expectation': 14211, 'anchors': [(0, 1), (0, 1), (0, 1)], 'fresh_gamma': False, 'drop_profile': [['boundary', (0,), 1], ['boundary', (1,), 1], ['boundary', (2,), 1], ['column', (0,), 528], ['column', (0, 1), 16], ['column', (0, 2), 16], ['column', (1,), 528], ['column', (1, 2), 16], ['column', (2,), 528], ['edge', (0,), 29], ['edge', (1,), 29], ['edge', (2,), 29], ['vert', (0,), 2], ['vert', (1,), 2], ['vert', (2,), 2]], 'sha256_uncompressed': '2c74f7ef4df261e2b699f40af8866ab3507b9db13fd40edf65670860c1097492', 'artifact': '32x32x32_m14211_Q_odd_LITA_successive_defect_fill.txt.gz', 'runtime_seconds': 9.19819283299148}

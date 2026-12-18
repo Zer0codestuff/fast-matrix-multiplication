@@ -1,0 +1,176 @@
+{
+  "cap": 128,
+  "mode": "Q/Z",
+  "all_sources_may_crop_in": true,
+  "include_55_and_formulas": true,
+  "rounds": 11,
+  "result": {
+    "100x100x100": {
+      "rank": 346178,
+      "comparison": {
+        "shape": [
+          100,
+          100,
+          100
+        ],
+        "op": "product",
+        "leaves": [
+          {
+            "shape": [
+              2,
+              2,
+              2
+            ],
+            "source": "MatMulCatalog-cited-Q/Z",
+            "count": 7
+          },
+          {
+            "shape": [
+              50,
+              50,
+              50
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 49454
+          }
+        ]
+      }
+    },
+    "102x102x102": {
+      "rank": 385530,
+      "comparison": {
+        "shape": [
+          102,
+          102,
+          102
+        ],
+        "source": "LITA-pinned-even-Q",
+        "count": 385530
+      }
+    },
+    "104x104x104": {
+      "rank": 385824,
+      "comparison": {
+        "shape": [
+          104,
+          104,
+          104
+        ],
+        "op": "product",
+        "leaves": [
+          {
+            "shape": [
+              4,
+              4,
+              4
+            ],
+            "source": "MatMulCatalog-noncommutative-Q/Z",
+            "count": 48
+          },
+          {
+            "shape": [
+              26,
+              26,
+              26
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 8038
+          }
+        ]
+      }
+    },
+    "108x108x108": {
+      "rank": 430822,
+      "comparison": {
+        "shape": [
+          108,
+          108,
+          108
+        ],
+        "op": "product",
+        "leaves": [
+          {
+            "shape": [
+              2,
+              2,
+              2
+            ],
+            "source": "MatMulCatalog-cited-Q/Z",
+            "count": 7
+          },
+          {
+            "shape": [
+              54,
+              54,
+              54
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 61546
+          }
+        ]
+      }
+    },
+    "112x112x112": {
+      "rank": 471936,
+      "comparison": {
+        "shape": [
+          112,
+          112,
+          112
+        ],
+        "op": "product",
+        "leaves": [
+          {
+            "shape": [
+              4,
+              4,
+              4
+            ],
+            "source": "MatMulCatalog-noncommutative-Q/Z",
+            "count": 48
+          },
+          {
+            "shape": [
+              28,
+              28,
+              28
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 9832
+          }
+        ]
+      }
+    },
+    "128x128x128": {
+      "rank": 680640,
+      "comparison": {
+        "shape": [
+          128,
+          128,
+          128
+        ],
+        "op": "product",
+        "leaves": [
+          {
+            "shape": [
+              4,
+              4,
+              4
+            ],
+            "source": "MatMulCatalog-noncommutative-Q/Z",
+            "count": 48
+          },
+          {
+            "shape": [
+              32,
+              32,
+              32
+            ],
+            "source": "LITA-pinned-even-Q",
+            "count": 14180
+          }
+        ]
+      }
+    }
+  }
+}

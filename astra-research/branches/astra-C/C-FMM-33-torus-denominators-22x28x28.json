@@ -1,0 +1,59 @@
+{
+  "input": "22x28x28_m9116_C22_integral-pencils_Q.txt.gz",
+  "shape": [
+    22,
+    28,
+    28
+  ],
+  "rank": 9116,
+  "denominator": 244914388992,
+  "primes": [
+    2,
+    3,
+    7,
+    13
+  ],
+  "obstructed": {
+    "2": {
+      "term": 176,
+      "loop": [
+        10,
+        0,
+        15
+      ],
+      "coeff": "1/2",
+      "valuation": -1
+    },
+    "3": {
+      "term": 176,
+      "loop": [
+        10,
+        14,
+        15
+      ],
+      "coeff": "-1/24",
+      "valuation": -1
+    },
+    "7": {
+      "term": 8786,
+      "loop": [
+        10,
+        14,
+        14
+      ],
+      "coeff": "-71/168",
+      "valuation": -1
+    },
+    "13": {
+      "term": 8790,
+      "loop": [
+        10,
+        14,
+        14
+      ],
+      "coeff": "-25/312",
+      "valuation": -1
+    }
+  },
+  "others": []
+}

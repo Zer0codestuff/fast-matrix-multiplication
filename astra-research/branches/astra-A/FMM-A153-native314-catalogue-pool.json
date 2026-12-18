@@ -1,0 +1,70 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "results": [
+    {
+      "sources": [
+        314,
+        315
+      ],
+      "fixed_intersection": 6,
+      "mutable_products": 617,
+      "equations": 9160,
+      "parity_free_dimension": 1,
+      "target_total_rank": 313,
+      "method": "exact parity solution enumeration",
+      "examined": 2,
+      "below_target_in_parity": 0,
+      "status": "unsat",
+      "members": [
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m315_ZT.json"
+      ]
+    },
+    {
+      "sources": [
+        314,
+        316
+      ],
+      "fixed_intersection": 0,
+      "mutable_products": 630,
+      "equations": 7944,
+      "parity_free_dimension": 1,
+      "target_total_rank": 313,
+      "method": "exact parity solution enumeration",
+      "examined": 2,
+      "below_target_in_parity": 0,
+      "status": "unsat",
+      "members": [
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+        "../../../.local/ref/FastMatrixMultiplication/schemes/results/ZT/7x7x9_m316_ZT.json"
+      ]
+    },
+    {
+      "sources": [
+        314,
+        315,
+        316
+      ],
+      "fixed_intersection": 0,
+      "mutable_products": 939,
+      "equations": 12882,
+      "parity_free_dimension": 2,
+      "target_total_rank": 313,
+      "method": "exact parity solution enumeration",
+      "examined": 4,
+      "below_target_in_parity": 0,
+      "status": "unsat",
+      "members": [
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+        "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m315_ZT.json",
+        "../../../.local/ref/FastMatrixMultiplication/schemes/results/ZT/7x7x9_m316_ZT.json"
+      ]
+    }
+  ],
+  "explicit_full": null,
+  "scope": "Exact recombination of existing integer products of the listed finite sources, with terms in their common intersection held fixed."
+}

@@ -1,0 +1,67 @@
+{
+  "scheme": "4x4x4_48_201",
+  "rank_cap": 16,
+  "gates_vars": 7309,
+  "clauses": 25671,
+  "frozen_projected_pairs": [
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      43,
+      16
+    ],
+    [
+      14,
+      29
+    ],
+    [
+      10,
+      58
+    ],
+    [
+      59,
+      28
+    ],
+    [
+      57,
+      60
+    ],
+    [
+      15,
+      63
+    ],
+    [
+      18,
+      6
+    ],
+    [
+      41,
+      57
+    ]
+  ],
+  "conflict_budget": 65000,
+  "planted_regression": false,
+  "lex_extras": true,
+  "result": null,
+  "solver_stats": {
+    "restarts": 1965,
+    "conflicts": 65000,
+    "decisions": 101285,
+    "propagations": 10712080
+  },
+  "wall_seconds": 6.206121416995302
+}

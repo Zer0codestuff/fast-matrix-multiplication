@@ -1,0 +1,178 @@
+{
+  "d": 19,
+  "source_rank": 21699,
+  "rank_reduction": 2,
+  "source": "E20-B1-rational-pair-kernel-certification-d19-from1000000007.json",
+  "changes": [
+    {
+      "mode": 1,
+      "pivots": [
+        {
+          "pivot": [
+            "boundary",
+            [
+              1
+            ],
+            8
+          ],
+          "source_index": 21508,
+          "touched": 81,
+          "categories": [
+            [
+              "edge",
+              0,
+              4
+            ],
+            [
+              "edge",
+              1,
+              13
+            ],
+            [
+              "triangle",
+              0,
+              9
+            ],
+            [
+              "triangle",
+              1,
+              39
+            ],
+            [
+              "triangle_cube",
+              0,
+              3
+            ],
+            [
+              "triangle_cube",
+              1,
+              13
+            ]
+          ],
+          "coefficients": [
+            [
+              "-1",
+              17
+            ],
+            [
+              "1",
+              64
+            ]
+          ]
+        },
+        {
+          "pivot": [
+            "boundary",
+            [
+              1
+            ],
+            11
+          ],
+          "source_index": 21511,
+          "touched": 81,
+          "categories": [
+            [
+              "edge",
+              0,
+              4
+            ],
+            [
+              "edge",
+              1,
+              13
+            ],
+            [
+              "triangle",
+              0,
+              9
+            ],
+            [
+              "triangle",
+              1,
+              39
+            ],
+            [
+              "triangle_cube",
+              0,
+              3
+            ],
+            [
+              "triangle_cube",
+              1,
+              13
+            ]
+          ],
+          "coefficients": [
+            [
+              "-1",
+              64
+            ],
+            [
+              "1",
+              17
+            ]
+          ]
+        }
+      ],
+      "lift": null
+    }
+  ],
+  "profile": {
+    "shape": [
+      32,
+      38,
+      37
+    ],
+    "products": 21697,
+    "linear": 164092,
+    "phase": [
+      46879,
+      48285,
+      68928
+    ],
+    "mode": "proportion",
+    "stats": {
+      "tape": "merge",
+      "deleted": 0,
+      "vanish_by_leg": {},
+      "zero_candidates": [
+        0,
+        0,
+        0
+      ],
+      "exact_zero_distinct": [
+        0,
+        0,
+        0
+      ],
+      "merge": [
+        {
+          "equal": 1875,
+          "proportion": 994,
+          "zero": 89,
+          "collision": 0
+        },
+        {
+          "equal": 141,
+          "proportion": 1002,
+          "zero": 18,
+          "collision": 0
+        },
+        {
+          "equal": 946,
+          "proportion": 1078,
+          "zero": 40,
+          "collision": 0
+        }
+      ],
+      "groups": []
+    },
+    "dense_output_checks": 3552,
+    "drop": [
+      [],
+      [],
+      []
+    ],
+    "shear": null
+  }
+}

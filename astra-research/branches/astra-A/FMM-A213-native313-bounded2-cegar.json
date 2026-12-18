@@ -1,0 +1,107 @@
+{
+  "source": "FMM-A209-local-native-D13-Hensel-EXACT.json",
+  "native_unchanged": 275,
+  "affine_free_dimension": 124,
+  "rounds": 6,
+  "free_change_bound": 1,
+  "status": "exact",
+  "mod8_cuts": [
+    {
+      "brent_rows": [
+        8002,
+        55644
+      ],
+      "potential_even_lifts": [
+        14,
+        198,
+        406,
+        1031,
+        1043,
+        1129,
+        1178,
+        1668,
+        1778,
+        1989,
+        2556,
+        2745,
+        2871,
+        3690,
+        4712,
+        4887,
+        5720
+      ],
+      "free_changes": 0
+    },
+    {
+      "brent_rows": [
+        63579
+      ],
+      "potential_even_lifts": [
+        1192,
+        4772,
+        6032
+      ],
+      "free_changes": 1
+    },
+    {
+      "brent_rows": [
+        68,
+        75,
+        4044,
+        4107,
+        55634,
+        55704
+      ],
+      "potential_even_lifts": [
+        259,
+        945,
+        1127,
+        2052,
+        2178,
+        3060,
+        6025,
+        6032
+      ],
+      "free_changes": 1
+    },
+    {
+      "brent_rows": [
+        131041,
+        131055
+      ],
+      "potential_even_lifts": [
+        229,
+        1160,
+        1797,
+        3879,
+        5391,
+        5405,
+        5783,
+        6021
+      ],
+      "free_changes": 1
+    },
+    {
+      "brent_rows": [
+        8006,
+        8013
+      ],
+      "potential_even_lifts": [
+        345,
+        1129,
+        2052,
+        2871,
+        4765,
+        4772
+      ],
+      "free_changes": 1
+    }
+  ],
+  "result": {
+    "path": "FMM-A213-native313-bounded2-cegar-EXACT.json",
+    "nonzero_exact_residual": 0,
+    "free_changes": 1,
+    "exact": true
+  },
+  "scope": "Only fixed binary supports on 38 active products; 275 products exactly frozen. Successful exact candidate is verified directly; incomplete search is not an impossibility."
+}

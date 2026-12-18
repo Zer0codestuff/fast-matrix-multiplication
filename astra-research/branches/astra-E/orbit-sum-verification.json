@@ -1,0 +1,53 @@
+{
+  "orbit_sum_checks": [
+    {
+      "file": "13x14x14_m1537_Q.txt.gz",
+      "certificate": {
+        "term_representatives": 715,
+        "expanded_rank": 1537,
+        "support_triples": 5789199,
+        "coefficient_orbits_touched": 355140,
+        "all_equations": 6492304,
+        "mismatches": 0,
+        "read_and_stabilizer_microseconds": 8728,
+        "orbit_sum_microseconds": 416453
+      }
+    },
+    {
+      "file": "25x30x30_m11271_Q.txt.gz",
+      "certificate": {
+        "term_representatives": 1367,
+        "expanded_rank": 11271,
+        "support_triples": 29740618,
+        "coefficient_orbits_touched": 819510,
+        "all_equations": 506250000,
+        "mismatches": 0,
+        "read_and_stabilizer_microseconds": 58668,
+        "orbit_sum_microseconds": 1562872
+      }
+    },
+    {
+      "file": "27x32x32_m13538_Q.txt.gz",
+      "certificate": {
+        "term_representatives": 1367,
+        "expanded_rank": 13538,
+        "support_triples": 34348967,
+        "coefficient_orbits_touched": 819510,
+        "all_equations": 764411904,
+        "mismatches": 0,
+        "read_and_stabilizer_microseconds": 74861,
+        "orbit_sum_microseconds": 1848562
+      }
+    }
+  ],
+  "negative_controls": [
+    [
+      "wrong-size",
+      "incorrect orbit size"
+    ],
+    [
+      "wrong-weight",
+      "coefficient-orbit sum mismatch"
+    ]
+  ]
+}

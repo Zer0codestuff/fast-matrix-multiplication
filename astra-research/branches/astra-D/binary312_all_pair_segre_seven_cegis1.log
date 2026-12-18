@@ -1,0 +1,21 @@
+before {'axis': 1, 'dim': 63, 'dyads': 302, 'target_rank': 27, 'baseline': 48}
+start 302 63 27 initial clauses 754 plus rank cuts 16
+interim 100 2072 54 Counter({'candidates_cut': 95, 'budget_hit': 5})
+interim 135 2361 63 Counter({'candidates_cut': 115, 'budget_hit': 20})
+interim 182 2740 69 Counter({'candidates_cut': 142, 'budget_hit': 40})
+interim 211 2862 74 Counter({'candidates_cut': 151, 'budget_hit': 60})
+interim 237 2951 77 Counter({'candidates_cut': 157, 'budget_hit': 80})
+interim 260 2996 80 Counter({'candidates_cut': 160, 'budget_hit': 100})
+interim 289 3110 82 Counter({'candidates_cut': 169, 'budget_hit': 120})
+interim 322 3299 91 Counter({'candidates_cut': 182, 'budget_hit': 140})
+interim 344 3329 91 Counter({'candidates_cut': 184, 'budget_hit': 160})
+interim 367 3370 91 Counter({'candidates_cut': 187, 'budget_hit': 180})
+interim 389 3400 91 Counter({'budget_hit': 200, 'candidates_cut': 189})
+interim 416 3502 97 Counter({'budget_hit': 220, 'candidates_cut': 196})
+interim 441 3575 100 Counter({'budget_hit': 240, 'candidates_cut': 201})
+interim 462 3590 100 Counter({'budget_hit': 260, 'candidates_cut': 202})
+interim 482 3590 100 Counter({'budget_hit': 280, 'candidates_cut': 202})
+interim 507 3665 103 Counter({'budget_hit': 300, 'candidates_cut': 207})
+interim 529 3695 109 Counter({'budget_hit': 320, 'candidates_cut': 209})
+interim 552 3740 112 Counter({'budget_hit': 340, 'candidates_cut': 212})
+after {'axis': 1, 'dim': 63, 'dyads': 302, 'target_rank': 27, 'baseline': 48, 'status': None, 'counts': {'candidates_cut': 212, 'budget_hit': 349}, 'iterations': 562}

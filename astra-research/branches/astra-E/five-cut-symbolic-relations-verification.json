@@ -1,0 +1,82 @@
+{
+  "checked": "exact pair identities in Q(m)",
+  "domain": "integer m>=7",
+  "additional_eliminations": 7,
+  "coefficient_orbits_checked": 18337,
+  "denominators": [
+    "1",
+    "m + 5"
+  ],
+  "steps": [
+    [
+      "pair",
+      2,
+      [
+        "edge",
+        [
+          0,
+          3
+        ],
+        5
+      ],
+      9123,
+      3
+    ],
+    [
+      "merge",
+      [
+        "triangle_cube",
+        [
+          0,
+          1,
+          2
+        ],
+        3
+      ],
+      [
+        "triangle_cube",
+        [
+          0,
+          1,
+          3
+        ],
+        3
+      ]
+    ],
+    [
+      "merge",
+      [
+        "triangle",
+        [
+          1,
+          2,
+          0
+        ],
+        3
+      ],
+      [
+        "triangle",
+        [
+          1,
+          3,
+          0
+        ],
+        3
+      ]
+    ],
+    [
+      "pair",
+      0,
+      [
+        "edge",
+        [
+          1,
+          4
+        ],
+        4
+      ],
+      9214,
+      2
+    ]
+  ]
+}

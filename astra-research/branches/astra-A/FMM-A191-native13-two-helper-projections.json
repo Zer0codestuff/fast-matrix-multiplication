@@ -1,0 +1,91 @@
+{
+  "native_anchors": [
+    54,
+    97,
+    106,
+    107,
+    114,
+    127,
+    128,
+    130,
+    182,
+    233,
+    240,
+    242,
+    279
+  ],
+  "depth": 2,
+  "tested": 45150,
+  "total_possible": 45150,
+  "complete": true,
+  "certified": 45149,
+  "certified_mode_count": {
+    "3": 41762,
+    "2": 3342,
+    "1": 45
+  },
+  "certificate_hist": [
+    [
+      0,
+      0,
+      42388
+    ],
+    [
+      0,
+      1,
+      1139
+    ],
+    [
+      0,
+      2,
+      1251
+    ],
+    [
+      0,
+      3,
+      27
+    ],
+    [
+      1,
+      0,
+      44198
+    ],
+    [
+      1,
+      1,
+      288
+    ],
+    [
+      1,
+      2,
+      35
+    ],
+    [
+      2,
+      0,
+      42095
+    ],
+    [
+      2,
+      1,
+      98
+    ],
+    [
+      2,
+      2,
+      495
+    ],
+    [
+      2,
+      3,
+      1
+    ]
+  ],
+  "open_helper_sets": [
+    [
+      83,
+      145
+    ]
+  ],
+  "scope": "For covered helpers, the exact unrestricted binary lower bound equals anchor rank plus number of helpers. A rank-aware projection removes that many terms in an arbitrary candidate decomposition and remaining modes annihilate all actual helpers."
+}

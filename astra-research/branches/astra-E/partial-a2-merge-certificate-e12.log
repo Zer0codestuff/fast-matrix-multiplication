@@ -1,0 +1,241 @@
+symbolic cut 1 cached scalar entries CacheInfo(hits=0, misses=200, maxsize=None, currsize=200)
+symbolic cut 2 cached scalar entries CacheInfo(hits=0, misses=600, maxsize=None, currsize=600)
+symbolic cut 3 cached scalar entries CacheInfo(hits=2720, misses=1600, maxsize=None, currsize=1600)
+symbolic cut 4 cached scalar entries CacheInfo(hits=5440, misses=3200, maxsize=None, currsize=3200)
+symbolic cut 5 cached scalar entries CacheInfo(hits=16720, misses=5800, maxsize=None, currsize=5800)
+{
+  "key": "a2",
+  "e12_augmented": true,
+  "symbolic_coefficients": 2204,
+  "additional_death_count": {
+    "0": 6,
+    "1": 2
+  },
+  "denominators": [
+    "1"
+  ],
+  "steps": [
+    {
+      "src": [
+        "triangle",
+        [
+          2,
+          4,
+          3
+        ],
+        3
+      ],
+      "dst": [
+        "triangle",
+        [
+          3,
+          2,
+          4
+        ],
+        0
+      ],
+      "factor": 1,
+      "valid": true,
+      "ratio": "-1",
+      "factor_ratios": [
+        "1",
+        "-1"
+      ],
+      "both_cancel": false
+    },
+    {
+      "src": [
+        "triangle_cube",
+        [
+          2,
+          4,
+          3
+        ],
+        0
+      ],
+      "dst": [
+        "triangle",
+        [
+          4,
+          3,
+          2
+        ],
+        0
+      ],
+      "factor": 1,
+      "valid": true,
+      "ratio": "1",
+      "factor_ratios": [
+        "-1",
+        "-1"
+      ],
+      "both_cancel": false
+    },
+    {
+      "src": [
+        "triangle",
+        [
+          2,
+          6,
+          3
+        ],
+        3
+      ],
+      "dst": [
+        "triangle",
+        [
+          3,
+          2,
+          6
+        ],
+        0
+      ],
+      "factor": 1,
+      "valid": true,
+      "ratio": "-1",
+      "factor_ratios": [
+        "1",
+        "-1"
+      ],
+      "both_cancel": false
+    },
+    {
+      "src": [
+        "triangle_cube",
+        [
+          2,
+          6,
+          3
+        ],
+        0
+      ],
+      "dst": [
+        "triangle",
+        [
+          6,
+          3,
+          2
+        ],
+        0
+      ],
+      "factor": 1,
+      "valid": true,
+      "ratio": "1",
+      "factor_ratios": [
+        "-1",
+        "-1"
+      ],
+      "both_cancel": false
+    },
+    {
+      "src": [
+        "triangle",
+        [
+          2,
+          5,
+          3
+        ],
+        3
+      ],
+      "dst": [
+        "triangle",
+        [
+          3,
+          2,
+          5
+        ],
+        0
+      ],
+      "factor": 1,
+      "valid": true,
+      "ratio": "-1",
+      "factor_ratios": [
+        "1",
+        "-1"
+      ],
+      "both_cancel": false
+    },
+    {
+      "src": [
+        "edge",
+        [
+          1,
+          2
+        ],
+        11
+      ],
+      "dst": [
+        "edge",
+        [
+          2,
+          1
+        ],
+        5
+      ],
+      "factor": 1,
+      "valid": true,
+      "ratio": "1",
+      "factor_ratios": [
+        "1",
+        "1"
+      ],
+      "both_cancel": false
+    },
+    {
+      "src": [
+        "triangle",
+        [
+          2,
+          -1,
+          3
+        ],
+        3
+      ],
+      "dst": [
+        "triangle",
+        [
+          3,
+          2,
+          -1
+        ],
+        0
+      ],
+      "factor": 1,
+      "valid": true,
+      "ratio": "-1",
+      "factor_ratios": [
+        "1",
+        "-1"
+      ],
+      "both_cancel": false
+    },
+    {
+      "src": [
+        "triangle_cube",
+        [
+          -1,
+          3,
+          2
+        ],
+        0
+      ],
+      "dst": [
+        "triangle",
+        [
+          -1,
+          3,
+          2
+        ],
+        0
+      ],
+      "factor": 1,
+      "valid": true,
+      "ratio": "1",
+      "factor_ratios": [
+        "-1",
+        "-1"
+      ],
+      "both_cancel": false
+    }
+  ]
+}

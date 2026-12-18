@@ -1,0 +1,133 @@
+{
+  "category": "Exact local additive-compiler upper bounds; no rank change and no observed performance claim.",
+  "private_rectangular": [
+    {
+      "shape": "13x14x14",
+      "products": 1537,
+      "add_sub": 12683,
+      "trace_scalars": 1502,
+      "product_scalars": 106,
+      "linear_total": 14291,
+      "signed_pair": 27710,
+      "saving_percent": 48.43,
+      "certificate": "REG256-REG4096-JOINT-PORTFOLIO-GAUGE-13x14x14.json",
+      "audit": "python3 -B audit_lita_gauge.py REG256-REG4096-JOINT-PORTFOLIO-GAUGE-13x14x14.json"
+    },
+    {
+      "shape": "14x16x16",
+      "products": 2099,
+      "add_sub": 16710,
+      "trace_scalars": 1758,
+      "product_scalars": 449,
+      "linear_total": 18917,
+      "signed_pair": 35525,
+      "saving_percent": 46.75,
+      "certificate": "REG256-REG4096-BLOCK-MERGE-SHIFT-DAG-GAUGE-14x16x16.json",
+      "audit": "python3 -B audit_lita_gauge.py REG256-REG4096-BLOCK-MERGE-SHIFT-DAG-GAUGE-14x16x16.json"
+    },
+    {
+      "shape": "17x20x20",
+      "products": 3754,
+      "add_sub": 28587,
+      "trace_scalars": 2323,
+      "product_scalars": 229,
+      "linear_total": 31139,
+      "signed_pair": 57326,
+      "saving_percent": 45.68,
+      "certificate": "REG4096-BLOCK-MERGE-DAG-GAUGE-17x20x20.json",
+      "audit": "python3 -B audit_lita_gauge.py REG4096-BLOCK-MERGE-DAG-GAUGE-17x20x20.json"
+    },
+    {
+      "shape": "21x26x26",
+      "products": 7513,
+      "add_sub": 53490,
+      "trace_scalars": 2973,
+      "product_scalars": 321,
+      "linear_total": 56784,
+      "signed_pair": 101784,
+      "saving_percent": 44.21,
+      "certificate": "REG512-E12-MIX-010-21x26x26.json",
+      "audit": "python3 -B audit_lita_gauge.py REG512-E12-MIX-010-21x26x26.json"
+    }
+  ],
+  "public_rank48_4x4": {
+    "baseline_linear": 201,
+    "new_world_record": false,
+    "fixed_DAG_scale_lower_bound": 4,
+    "certificate": "gauge-obstruction.json"
+  },
+  "parametric_sub_seven": {
+    "E12": {
+      "range": "d>=13",
+      "linear": "7r-d^3+42d^2+666d-136",
+      "proof": "E12-CUBIC-SAVING.md",
+      "examples": [
+        "E12-CONCRETE-CIRCUIT-d13.json",
+        "E12-CONCRETE-CIRCUIT-d25.json"
+      ]
+    },
+    "E20": {
+      "range": "d>=13",
+      "linear": "7r-d^3+42d^2+796d-41",
+      "proof": "E20-SUB-SEVEN-CIRCUIT.md",
+      "examples": [
+        "E12-CONCRETE-CIRCUIT-d13-e20.json",
+        "E12-CONCRETE-CIRCUIT-d24-e20.json",
+        "E12-CONCRETE-CIRCUIT-d27-e20.json"
+      ]
+    }
+  },
+  "boundary_completion_Q": {
+    "domain": "d>=13",
+    "shape": "(2d-6,2d,2d-1)",
+    "products": "R_LITA(2d)-60d-3",
+    "uniform_linear": "7r-d^3+42d^2+897d-78",
+    "proof": "E20-BOUNDARY-COMPLETION.md",
+    "symbolic": "E20-BOUNDARY-COMPLETION-QM.json",
+    "five_native_witness_audit": "E20-BOUNDARY-COMPLETION-ALL-COEFFICIENTS.jsonl",
+    "independent_equations": 41341004480,
+    "noncommutative_block_checks": 15,
+    "closure_cap64": 5,
+    "closure_cap128": 33,
+    "closure_cap128_sum_saved": 1474,
+    "closure_scope": "Pinned D Q/Z + original user + prior C/E rational catalogs including local drafts and parametric constructions",
+    "combined_sparse_E_pivots": {
+      "products": "R_LITA(2d)-60d-5",
+      "uniform_linear": "7r-d^3+42d^2+907d-93",
+      "proof": "B60-E-SPARSE-UNIFORM-COST.json"
+    },
+    "combined_dense_E_pivots_concrete": {
+      "shape": [
+        32,
+        38,
+        37
+      ],
+      "products": 21695,
+      "linear": 164248,
+      "catalog": "32x38x37_m21695_Q_B60_Epair-compiled-lift-fold.txt.gz",
+      "linear_ledger": "B60-E-PAIR-COMPILED-d19-cumulative4-uniform-fold-physical-full-pullback-auxiliary.json",
+      "independent_coefficient_audit": "B60-E-PAIR-COMPILED-d19-cumulative4-lift-fold-verifier.json"
+    },
+    "combined_dense_E_pivots_uniform": {
+      "products": "R_LITA(2d)-60d-7",
+      "uniform_linear": "7r-d^3+42d^2+925d+506",
+      "ledger": "B60-E-PHYSICAL-UNIFORM-COST-AUX.json",
+      "domain": "d>=13",
+      "symbolic_physical_shift": "B60-E-PHYSICAL-SHIFT-QM.json"
+    },
+    "combined_dense_E_pivots_closure_cap128": {
+      "forms": 33,
+      "summed_saved": 1606,
+      "scope_certificate": "E20-BOUNDARY-COMPLETION-RANK-CLOSURE-128-plus4.json"
+    }
+  },
+  "scalar_arithmetic_scope": {
+    "cap": 256,
+    "shapes_checked": 2829056,
+    "improved": 74,
+    "best_normalized_scalar_saving": 128052,
+    "heterogeneous_rectangular_leaf_scope": "physical splits+crops; anisotropic classical tiles with sides 2..12 and aspect at most 2, all feasible isotropic sides; pinned literature base seeds and same grammar both runs",
+    "ledger": "ARITHMETIC-CROP-SPLIT-B60-ANISOTROPIC-N256.json.gz",
+    "public_runtime_claim": false
+  }
+}

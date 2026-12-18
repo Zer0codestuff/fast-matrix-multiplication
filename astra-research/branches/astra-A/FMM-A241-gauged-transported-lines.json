@@ -1,0 +1,25 @@
+{
+  "source": "FMM-A223-native313-nine-even-line-search-EXACT.json",
+  "target": "FMM-A226-native313-eight-even-gauges-EXACT.json",
+  "tangents": "FMM-A223-native313-nine-even-line-search.json",
+  "dirty_positions": [
+    3627,
+    3628,
+    3660,
+    3661
+  ],
+  "tests": {
+    "directions": 40,
+    "directions_meeting_dirty": 4,
+    "tested_affine_feasible": 32,
+    "exact_multiple_directions": 0,
+    "maximum_attempted_blending_degree": 2
+  },
+  "nearest_nonlinear_misses": 32,
+  "best": [
+    2,
+    4,
+    736
+  ],
+  "exact_improvement": null
+}

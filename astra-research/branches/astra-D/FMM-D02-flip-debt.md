@@ -1,0 +1,19 @@
+# D02 — Debito di almeno 40 flip ordinari senza cancellazione 3-adica
+
+Corollario D01 per il Wells 313. Chiamiamo tre debiti le dimensioni 10 (VW), 16 (WU), 14 (UV) delle fibre bersaglio modulo lo span delle coppie iniziali su F₃. Una sequenza di flip ordinari a due termini, a rango fisso, fino a un algoritmo su Z_(3) deve estinguere tutti e tre i debiti, anche se il flusso reinterpreta l'intera gamba libera di ciascuna coppia.
+
+In un flip che condivide U, dopo aver scelto vettori primitivi e assorbito i pesi scalarmente, vengono sostituiti V₁ con V₁+tV₂ e W₂ con W₂−t(w₁/w₂)W₁ (gli altri vettori immutati). Ridurre le **direzioni** modulo 3 dopo la primitivizzazione. Una somma razionale di due primitivi ha direzione ridotta nella loro combinazione lineare su F₃, salvo il caso in cui entrambi i termini abbiano la stessa valutazione e si cancellino a tutto vettore modulo 3. Se le valutazioni sono diverse, sopravvive la direzione del termine dominante, anche se t aveva un polo.
+
+- Senza nessuna cancellazione vettoriale, gli span di UV e UW non si allargano, perché condividono U; per VW, le due nuove coppie stanno nello span di quelle vecchie più l'unico prodotto incrociato V₂⊗W₁. Quindi un flip regolare apporta al massimo **una** dimensione nuova al proprio debito e zero agli altri.
+- Se si cancella una sola delle due gambe, il prodotto incrociato è già nello span precedente: la cancellazione di V₁+tV₂ implica che le due vecchie V ridotte sono proporzionali; analogamente per W. Può arrivare una dimensione nuova nella coppia VW, e una nella coppia della gamba singolare con U. Totale ≤2.
+- Se si cancellano entrambe, si possono introdurre al massimo due dimensioni in VW e una in ciascuna delle altre due coppie, totale ≤4. Se una nuova gamba è esattamente zero, il termine sparisce invece di introdurre nuove direzioni; è sufficiente la medesima maggiorazione.
+
+La contabilità si fa sullo span cumulativo **unione di tutte** le coppie visitate, che contiene lo span finale: non si sommano differenze negative o non monotone fra due iterati. Con F₀, F₁, F₂ numero di flip con zero, una o due cancellazioni rispettivamente, occorre
+
+    F₀ + 2 F₁ + 4 F₂ ≥ 40.
+
+In particolare, un percorso interamente regolare richiede ≥40 flip (≥10 che condividono U, ≥16 che condividono V, ≥14 che condividono W). È più forte del conteggio grezzo di 10 flip, ma solo con la dichiarata restrizione. Un percorso con cambi di base non scomposti in flip regolari o con altre mosse non è escluso da questo corollario. I cambi ordinari di scala dei fattori non incrementano lo span. Questa è una barriera sulla conduzione della ricerca, non un nuovo record di rango.
+
+Il contabile D02 enumera tutte le coppie che condividono una direzione esatta all'origine, per capire se il cammino possa subito utilizzare cancellazioni. Data una coppia che condivide U e un orientamento, V può cancellarsi se e solo se V₁/V₂ sono proporzionali a modulo 3 (t fissato modulo 3 e unità). W può cancellarsi se e solo se W₂/W₁ sono proporzionali a modulo 3 (t(w₁/w₂) fissato modulo 3 e unità). Per una doppia cancellazione occorre inoltre che w₁/w₂ sia 3-unità e che i due vincoli su t coincidano. Il risultato enumera capacità iniziali, non proibizioni sui passi successivi.
+
+**Origine Wells, censimento completo:** 45 coppie di partenza con una direzione condivisa (15 U, 7 V, 23 W). 43 ammettono solo flip regolari; due, una U e una W, possono cancellare una sola gamba. Nessuna può cancellarne due. Vale anche invertendo l'orientamento della coppia: la concordanza a 3 per una gamba è simmetrica; non esiste proprio alcuna coppia di partenza con entrambe le altre direzioni proporzionali modulo 3. Pertanto in assoluto servono **almeno 11 flip ordinari** per arrivare a Z_(3): con dieci il credito massimo sarebbe 2+9·4=38<40. Replay: python3 -B flip_debt.py (scrive flip_debt_initial.json; spostare l'output precedente se si replica).

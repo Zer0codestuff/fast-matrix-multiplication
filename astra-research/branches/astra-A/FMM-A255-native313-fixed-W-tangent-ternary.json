@@ -1,0 +1,124 @@
+{
+  "source": "FMM-A226-native313-eight-even-gauges-EXACT.json",
+  "tangent": "FMM-A254-native313-four-even-fixed-W-tangent.json",
+  "tangent_dim": 55,
+  "pivot_coefficients": [
+    104,
+    162,
+    255,
+    258,
+    299,
+    405,
+    447,
+    550,
+    593,
+    643,
+    689,
+    761,
+    836,
+    915,
+    984,
+    1039,
+    1090,
+    1209,
+    1230,
+    1307,
+    1328,
+    1387,
+    1388,
+    1426,
+    1474,
+    1566,
+    1601,
+    1622,
+    1677,
+    1718,
+    1816,
+    1928,
+    2051,
+    2493,
+    2881,
+    2945,
+    3694,
+    54,
+    101,
+    103,
+    353,
+    1143,
+    1229,
+    1779,
+    1864,
+    2060,
+    2539,
+    15,
+    211,
+    1386,
+    10,
+    797,
+    3006,
+    3518,
+    944
+  ],
+  "target_even": 0,
+  "scope": "Full rational fixed-W tangent affine slice, not all nonlinear deformations; UNSAT in this slice is not a global ternary rank obstruction.",
+  "candidate_supports": 810,
+  "linear_feasibility": "sat",
+  "status": "exact",
+  "history": [
+    {
+      "iteration": 0,
+      "nonzero_residual": 1080,
+      "learned": [
+        12236,
+        12279,
+        12284,
+        12425
+      ]
+    },
+    {
+      "iteration": 1,
+      "nonzero_residual": 1032,
+      "learned": [
+        16675,
+        16682,
+        16864,
+        16871
+      ]
+    },
+    {
+      "iteration": 2,
+      "nonzero_residual": 916,
+      "learned": [
+        39695,
+        39765,
+        39835,
+        40329
+      ]
+    },
+    {
+      "iteration": 3,
+      "nonzero_residual": 18,
+      "learned": [
+        130979,
+        130982,
+        133058,
+        133061
+      ]
+    },
+    {
+      "iteration": 4,
+      "nonzero_residual": 310,
+      "learned": [
+        43804,
+        44231,
+        44301,
+        44371
+      ]
+    }
+  ],
+  "exact_result": {
+    "path": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+    "ternary": true,
+    "even": 0
+  }
+}

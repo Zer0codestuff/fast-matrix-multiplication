@@ -1,0 +1,620 @@
+{
+  "d": 22,
+  "source_rank": 1060,
+  "rank_reduction": -32069,
+  "source": "E20-B1-symbolic-compatibility.json",
+  "changes": [
+    {
+      "mode": 1,
+      "pivots": [
+        {
+          "pivot": [
+            "boundary",
+            [
+              0
+            ],
+            12
+          ],
+          "source_index": 32884,
+          "touched": 28919,
+          "categories": [
+            [
+              "boundary",
+              0,
+              79
+            ],
+            [
+              "boundary",
+              1,
+              256
+            ],
+            [
+              "center",
+              0,
+              6
+            ],
+            [
+              "edge",
+              0,
+              32
+            ],
+            [
+              "edge",
+              1,
+              448
+            ],
+            [
+              "edge",
+              2,
+              720
+            ],
+            [
+              "triangle",
+              0,
+              242
+            ],
+            [
+              "triangle",
+              1,
+              3472
+            ],
+            [
+              "triangle",
+              2,
+              10080
+            ],
+            [
+              "triangle",
+              3,
+              6720
+            ],
+            [
+              "triangle_cube",
+              0,
+              80
+            ],
+            [
+              "triangle_cube",
+              1,
+              1184
+            ],
+            [
+              "triangle_cube",
+              2,
+              3360
+            ],
+            [
+              "triangle_cube",
+              3,
+              2240
+            ]
+          ],
+          "coefficients": [
+            [
+              "-400/21",
+              1
+            ],
+            [
+              "-11",
+              42
+            ],
+            [
+              "-3",
+              42
+            ],
+            [
+              "-2",
+              17
+            ],
+            [
+              "-1",
+              20700
+            ],
+            [
+              "1",
+              7777
+            ],
+            [
+              "2",
+              339
+            ],
+            [
+              "400/21",
+              1
+            ]
+          ]
+        },
+        {
+          "pivot": [
+            "boundary",
+            [
+              1
+            ],
+            8
+          ],
+          "source_index": 32906,
+          "touched": 96,
+          "categories": [
+            [
+              "edge",
+              0,
+              4
+            ],
+            [
+              "edge",
+              1,
+              16
+            ],
+            [
+              "triangle",
+              0,
+              9
+            ],
+            [
+              "triangle",
+              1,
+              48
+            ],
+            [
+              "triangle_cube",
+              0,
+              3
+            ],
+            [
+              "triangle_cube",
+              1,
+              16
+            ]
+          ],
+          "coefficients": [
+            [
+              "-1",
+              20
+            ],
+            [
+              "1",
+              76
+            ]
+          ]
+        },
+        {
+          "pivot": [
+            "boundary",
+            [
+              1
+            ],
+            11
+          ],
+          "source_index": 32909,
+          "touched": 96,
+          "categories": [
+            [
+              "edge",
+              0,
+              4
+            ],
+            [
+              "edge",
+              1,
+              16
+            ],
+            [
+              "triangle",
+              0,
+              9
+            ],
+            [
+              "triangle",
+              1,
+              48
+            ],
+            [
+              "triangle_cube",
+              0,
+              3
+            ],
+            [
+              "triangle_cube",
+              1,
+              16
+            ]
+          ],
+          "coefficients": [
+            [
+              "-1",
+              76
+            ],
+            [
+              "1",
+              20
+            ]
+          ]
+        }
+      ],
+      "lift": null,
+      "fold": {
+        "patched": 856,
+        "shared_roots": 75,
+        "groups": {
+          "40": 1,
+          "39": 1,
+          "38": 2,
+          "34": 1,
+          "32": 6,
+          "27": 1,
+          "24": 1,
+          "19": 2,
+          "18": 1,
+          "16": 16,
+          "11": 1,
+          "10": 1,
+          "9": 1,
+          "6": 2,
+          "4": 5,
+          "3": 2,
+          "2": 13,
+          "1": 18
+        },
+        "levels": {
+          "1": 334,
+          "3": 35,
+          "2": 478,
+          "0": 9
+        },
+        "paths_considered": 4581,
+        "new_tape_nodes": 1485
+      },
+      "beta": {
+        "physical_support": 86,
+        "absorbed_entirely": 28190,
+        "residual_by_degree": {
+          "0": 168,
+          "1": 688
+        },
+        "residual_terms": 856,
+        "source": "B60-E-PHYSICAL-SHIFT-QM.json"
+      }
+    },
+    {
+      "mode": 2,
+      "pivots": [
+        {
+          "pivot": [
+            "boundary",
+            [
+              1
+            ],
+            1
+          ],
+          "source_index": 32899,
+          "touched": 19954,
+          "categories": [
+            [
+              "boundary",
+              0,
+              52
+            ],
+            [
+              "boundary",
+              1,
+              288
+            ],
+            [
+              "center",
+              0,
+              6
+            ],
+            [
+              "edge",
+              0,
+              24
+            ],
+            [
+              "edge",
+              1,
+              384
+            ],
+            [
+              "edge",
+              2,
+              960
+            ],
+            [
+              "triangle",
+              0,
+              48
+            ],
+            [
+              "triangle",
+              1,
+              1152
+            ],
+            [
+              "triangle",
+              2,
+              5760
+            ],
+            [
+              "triangle",
+              3,
+              6720
+            ],
+            [
+              "triangle_cube",
+              0,
+              16
+            ],
+            [
+              "triangle_cube",
+              1,
+              384
+            ],
+            [
+              "triangle_cube",
+              2,
+              1920
+            ],
+            [
+              "triangle_cube",
+              3,
+              2240
+            ]
+          ],
+          "coefficients": [
+            [
+              "-400/7",
+              1
+            ],
+            [
+              "-11",
+              38
+            ],
+            [
+              "-3",
+              57
+            ],
+            [
+              "-1",
+              14477
+            ],
+            [
+              "1",
+              4677
+            ],
+            [
+              "3",
+              703
+            ],
+            [
+              "400/7",
+              1
+            ]
+          ]
+        }
+      ],
+      "lift": null,
+      "fold": {
+        "patched": 1060,
+        "shared_roots": 87,
+        "groups": {
+          "190": 1,
+          "75": 1,
+          "74": 1,
+          "41": 1,
+          "40": 4,
+          "39": 1,
+          "38": 2,
+          "37": 3,
+          "36": 2,
+          "21": 1,
+          "20": 1,
+          "18": 2,
+          "17": 1,
+          "16": 1,
+          "5": 2,
+          "3": 1,
+          "2": 37,
+          "1": 25
+        },
+        "levels": {
+          "1": 697,
+          "2": 326,
+          "3": 14,
+          "0": 23
+        },
+        "paths_considered": 5768,
+        "new_tape_nodes": 1497
+      },
+      "beta": {
+        "scale_factor": "0",
+        "physical_support": 20,
+        "adjoint_pivot_support": 142,
+        "residual_terms": 1060,
+        "uses_auxiliary_coordinate": true
+      }
+    }
+  ],
+  "profile": {
+    "shape": [
+      38,
+      44,
+      43
+    ],
+    "products": 33129,
+    "linear": 246218,
+    "best": "111-target",
+    "dense_output_checks": 4902,
+    "phase": [
+      70357,
+      71879,
+      103982
+    ],
+    "modes": {
+      "000-one": {
+        "linear": 251085,
+        "output_before_pullback": 105649,
+        "output_after_pullback": 105829,
+        "pullback_gates": 180,
+        "phase": [
+          73020,
+          72236,
+          105829
+        ]
+      },
+      "000-small": {
+        "linear": 250837,
+        "output_before_pullback": 105401,
+        "output_after_pullback": 105581,
+        "pullback_gates": 180,
+        "phase": [
+          73020,
+          72236,
+          105581
+        ]
+      },
+      "000-target": {
+        "linear": 250836,
+        "output_before_pullback": 105400,
+        "output_after_pullback": 105580,
+        "pullback_gates": 180,
+        "phase": [
+          73020,
+          72236,
+          105580
+        ]
+      },
+      "111-one": {
+        "linear": 246302,
+        "output_before_pullback": 103886,
+        "output_after_pullback": 104066,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          71879,
+          104066
+        ]
+      },
+      "111-small": {
+        "linear": 246219,
+        "output_before_pullback": 103803,
+        "output_after_pullback": 103983,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          71879,
+          103983
+        ]
+      },
+      "111-target": {
+        "linear": 246218,
+        "output_before_pullback": 103802,
+        "output_after_pullback": 103982,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          71879,
+          103982
+        ]
+      },
+      "101-one": {
+        "linear": 246661,
+        "output_before_pullback": 103888,
+        "output_after_pullback": 104068,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          72236,
+          104068
+        ]
+      },
+      "101-small": {
+        "linear": 246453,
+        "output_before_pullback": 103680,
+        "output_after_pullback": 103860,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          72236,
+          103860
+        ]
+      },
+      "101-target": {
+        "linear": 246452,
+        "output_before_pullback": 103679,
+        "output_after_pullback": 103859,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          72236,
+          103859
+        ]
+      },
+      "110-one": {
+        "linear": 248052,
+        "output_before_pullback": 105636,
+        "output_after_pullback": 105816,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          71879,
+          105816
+        ]
+      },
+      "110-small": {
+        "linear": 247972,
+        "output_before_pullback": 105556,
+        "output_after_pullback": 105736,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          71879,
+          105736
+        ]
+      },
+      "110-target": {
+        "linear": 247971,
+        "output_before_pullback": 105555,
+        "output_after_pullback": 105735,
+        "pullback_gates": 180,
+        "phase": [
+          70357,
+          71879,
+          105735
+        ]
+      },
+      "011-one": {
+        "linear": 248955,
+        "output_before_pullback": 103876,
+        "output_after_pullback": 104056,
+        "pullback_gates": 180,
+        "phase": [
+          73020,
+          71879,
+          104056
+        ]
+      },
+      "011-small": {
+        "linear": 248867,
+        "output_before_pullback": 103788,
+        "output_after_pullback": 103968,
+        "pullback_gates": 180,
+        "phase": [
+          73020,
+          71879,
+          103968
+        ]
+      },
+      "011-target": {
+        "linear": 248866,
+        "output_before_pullback": 103787,
+        "output_after_pullback": 103967,
+        "pullback_gates": 180,
+        "phase": [
+          73020,
+          71879,
+          103967
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+CMake Warning (dev) at CMakeLists.txt:25 (enable_language):
+  project() should be called prior to this enable_language() call.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- The CXX compiler identification is AppleClang 21.0.0.21000101
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- LIB directory is ''
+-- BIN directory is ''
+-- Doing a Release build
+-- The C compiler identification is AppleClang 21.0.0.21000101
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Could NOT find tbuddy (missing: tbuddy_DIR)
+-- tbuddy not found, not compiling with tbuddy-based GJ FRAT proofs
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- build type is Release
+-- Performing Test HAVE_FLAG_-fno-stack-protector
+-- Performing Test HAVE_FLAG_-fno-stack-protector - Success
+-- Compiling for dynamic library use
+-- GIT hash found: 60fb958acb8a0c170a8db82f0a394b0b402a00ac
+-- PROJECT_VERSION: 5.11.21
+-- PROJECT_VERSION_MAJOR: 5
+-- PROJECT_VERSION_MINOR: 11
+-- PROJECT_VERSION_PATCH: 21
+-- Not compiling detailed statistics. The system is faster without them
+-- Not on Linux, not creating manpage
+-- Found ZLIB: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk/usr/lib/libz.tbd (found version "1.2.12")
+-- OK, Found ZLIB!
+-- Performing Test HAVE__FPU_SETCW
+-- Performing Test HAVE__FPU_SETCW - Failed
+-- All defines at startup:  -DRDB0_ONLY_FEATURES -DNDEBUG -D_FORTIFY_SOURCE=0 -DUSE_ZLIB
+-- Performing Test HAVE_FLAG_-Wno-bitfield-constant-conversion
+-- Performing Test HAVE_FLAG_-Wno-bitfield-constant-conversion - Success
+-- Performing Test HAVE_FLAG_-Wlogical-op
+-- Performing Test HAVE_FLAG_-Wlogical-op - Failed
+-- Performing Test HAVE_FLAG_-Wrestrict
+-- Performing Test HAVE_FLAG_-Wrestrict - Failed
+-- Performing Test HAVE_FLAG_-Wnull-dereference
+-- Performing Test HAVE_FLAG_-Wnull-dereference - Success
+-- Performing Test HAVE_FLAG_-Wdouble-promotion
+-- Performing Test HAVE_FLAG_-Wdouble-promotion - Success
+-- Performing Test HAVE_FLAG_-Wshadow
+-- Performing Test HAVE_FLAG_-Wshadow - Success
+-- Performing Test HAVE_FLAG_-Wformat=2
+-- Performing Test HAVE_FLAG_-Wformat=2 - Success
+-- Performing Test HAVE_FLAG_-Wextra-semi
+-- Performing Test HAVE_FLAG_-Wextra-semi - Success
+-- Performing Test HAVE_FLAG_-pedantic
+-- Performing Test HAVE_FLAG_-pedantic - Success
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+CMake Warning at CMakeLists.txt:714 (message):
+  Testing is disabled
+
+
+-- Configuring done (11.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: /Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build

@@ -1,0 +1,41 @@
+{
+  "sum_formal_no_m_denominator": true,
+  "domains": "integer d>=6; mark identities used only for m>=1",
+  "rank_bound": "R(2d)-48d-3",
+  "steps": [
+    {
+      "pivot": [
+        "boundary",
+        [
+          6
+        ],
+        8
+      ],
+      "checked_coordinate_orbits": 697,
+      "support": 35,
+      "all_fixed_pivot_conflicts": false,
+      "dead_tag_intersection": false,
+      "coefficient_values": {
+        "-1": 25,
+        "1": 10
+      }
+    },
+    {
+      "pivot": [
+        "boundary",
+        [
+          6
+        ],
+        11
+      ],
+      "checked_coordinate_orbits": 676,
+      "support": 36,
+      "all_fixed_pivot_conflicts": false,
+      "dead_tag_intersection": false,
+      "coefficient_values": {
+        "1": 28,
+        "-1": 8
+      }
+    }
+  ]
+}

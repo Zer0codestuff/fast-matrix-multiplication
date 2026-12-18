@@ -1,0 +1,147 @@
+[
+  {
+    "source": "4x4x4_48_201",
+    "involution_class_test_id": 5,
+    "rank_budget": 16,
+    "fixed_count": 8,
+    "quotient_dims": [
+      4,
+      4,
+      4
+    ],
+    "fixed_quotient_rank_lower": 4,
+    "min_factors_estimated": [
+      2,
+      2,
+      2
+    ],
+    "result": null,
+    "solver_stats": {
+      "restarts": 4247,
+      "conflicts": 100004,
+      "decisions": 200589,
+      "propagations": 14411599
+    },
+    "variables": 8473,
+    "clauses": 29051,
+    "coordinate_orbits": 288,
+    "seconds": 17.81715379099478,
+    "quotient_decomposition": "naive8"
+  },
+  {
+    "source": "4x4x4_48_201",
+    "involution_class_test_id": 5,
+    "rank_budget": 15,
+    "fixed_count": 7,
+    "quotient_dims": [
+      4,
+      4,
+      4
+    ],
+    "fixed_quotient_rank_lower": 4,
+    "min_factors_estimated": [
+      2,
+      2,
+      2
+    ],
+    "result": null,
+    "solver_stats": {
+      "restarts": 5003,
+      "conflicts": 100000,
+      "decisions": 205448,
+      "propagations": 11959319
+    },
+    "variables": 7915,
+    "clauses": 27128,
+    "coordinate_orbits": 288,
+    "seconds": 21.854244084010134,
+    "quotient_decomposition": "Strassen7"
+  },
+  {
+    "source": "4x4x4_48_201",
+    "involution_class_test_id": 5,
+    "rank_budget": 16,
+    "fixed_count": 8,
+    "quotient_dims": [
+      4,
+      4,
+      4
+    ],
+    "fixed_quotient_rank_lower": 4,
+    "min_factors_estimated": [
+      2,
+      2,
+      2
+    ],
+    "result": null,
+    "solver_stats": {
+      "restarts": 4269,
+      "conflicts": 100001,
+      "decisions": 198739,
+      "propagations": 10445801
+    },
+    "variables": 8473,
+    "clauses": 29043,
+    "coordinate_orbits": 288,
+    "seconds": 15.813359291001689,
+    "quotient_decomposition": "Strassen7+kernel0"
+  },
+  {
+    "source": "4x4x4_48_201",
+    "involution_class_test_id": 5,
+    "rank_budget": 16,
+    "fixed_count": 8,
+    "quotient_dims": [
+      4,
+      4,
+      4
+    ],
+    "fixed_quotient_rank_lower": 4,
+    "min_factors_estimated": [
+      2,
+      2,
+      2
+    ],
+    "result": null,
+    "solver_stats": {
+      "restarts": 4273,
+      "conflicts": 100001,
+      "decisions": 200581,
+      "propagations": 13624239
+    },
+    "variables": 8473,
+    "clauses": 29043,
+    "coordinate_orbits": 288,
+    "seconds": 17.927762000006624,
+    "quotient_decomposition": "Strassen7+kernel1"
+  },
+  {
+    "source": "4x4x4_48_201",
+    "involution_class_test_id": 5,
+    "rank_budget": 16,
+    "fixed_count": 8,
+    "quotient_dims": [
+      4,
+      4,
+      4
+    ],
+    "fixed_quotient_rank_lower": 4,
+    "min_factors_estimated": [
+      2,
+      2,
+      2
+    ],
+    "result": null,
+    "solver_stats": {
+      "restarts": 4124,
+      "conflicts": 100001,
+      "decisions": 189784,
+      "propagations": 12224071
+    },
+    "variables": 8473,
+    "clauses": 29043,
+    "coordinate_orbits": 288,
+    "seconds": 19.027917083003558,
+    "quotient_decomposition": "Strassen7+kernel2"
+  }
+]

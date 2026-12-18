@@ -1,0 +1,112 @@
+{
+  "d": 21,
+  "variant": "e12-c17",
+  "shape": [
+    37,
+    42,
+    42
+  ],
+  "products": 29392,
+  "uniform_circuit": 222379,
+  "best": "222",
+  "linear": 218361,
+  "modes": {
+    "000": {
+      "linear": 222122,
+      "adjoint": {
+        "A": 91016,
+        "S": 3116
+      },
+      "source_linear": [
+        65554,
+        62436
+      ]
+    },
+    "111": {
+      "linear": 218412,
+      "adjoint": {
+        "A": 89841,
+        "S": 3067
+      },
+      "source_linear": [
+        63355,
+        62149
+      ]
+    },
+    "221": {
+      "linear": 218363,
+      "adjoint": {
+        "A": 89810,
+        "S": 3096
+      },
+      "source_linear": [
+        63345,
+        62112
+      ]
+    },
+    "222": {
+      "linear": 218361,
+      "adjoint": {
+        "A": 89805,
+        "S": 3099
+      },
+      "source_linear": [
+        63345,
+        62112
+      ]
+    }
+  },
+  "dense_output_checks": 4662,
+  "merge_profiles": [
+    [
+      {},
+      {
+        "equal": 1862,
+        "proportion": 0,
+        "zero": 100,
+        "collision": 0
+      },
+      {
+        "equal": 1842,
+        "proportion": 1276,
+        "zero": 100,
+        "collision": 0
+      }
+    ],
+    [
+      {},
+      {
+        "equal": 206,
+        "proportion": 0,
+        "zero": 20,
+        "collision": 0
+      },
+      {
+        "equal": 146,
+        "proportion": 1142,
+        "zero": 20,
+        "collision": 0
+      }
+    ],
+    [
+      {},
+      {
+        "equal": 867,
+        "proportion": 0,
+        "zero": 43,
+        "collision": 0
+      },
+      {
+        "equal": 806,
+        "proportion": 1270,
+        "zero": 43,
+        "collision": 0
+      }
+    ]
+  ],
+  "classical_margin_normalized": {
+    "2": -47019,
+    "3": 24733,
+    "4": 96485
+  }
+}

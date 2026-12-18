@@ -1,0 +1,108 @@
+{
+  "shape": [
+    49,
+    54,
+    53
+  ],
+  "products": 60246,
+  "mode_results": [
+    {
+      "mode": 0,
+      "original_additions": 1589454,
+      "rebased_additions": 1075570,
+      "shared_precompute_additions": 4263,
+      "gain": 509621,
+      "original_scalar_muls": 530012,
+      "rebased_scalar_muls": 219713,
+      "aggregate_count": 213,
+      "by_active": [
+        {
+          "active": 0,
+          "old": 46045,
+          "new": 11444
+        },
+        {
+          "active": 1,
+          "old": 369369,
+          "new": 144606
+        },
+        {
+          "active": 2,
+          "old": 732480,
+          "new": 477960
+        },
+        {
+          "active": 3,
+          "old": 441560,
+          "new": 441560
+        }
+      ]
+    },
+    {
+      "mode": 1,
+      "original_additions": 2406291,
+      "rebased_additions": 1399420,
+      "shared_precompute_additions": 4343,
+      "gain": 1002528,
+      "original_scalar_muls": 1308121,
+      "rebased_scalar_muls": 508027,
+      "aggregate_count": 217,
+      "by_active": [
+        {
+          "active": 0,
+          "old": 51064,
+          "new": 17438
+        },
+        {
+          "active": 1,
+          "old": 576807,
+          "new": 236082
+        },
+        {
+          "active": 2,
+          "old": 1336860,
+          "new": 704340
+        },
+        {
+          "active": 3,
+          "old": 441560,
+          "new": 441560
+        }
+      ]
+    },
+    {
+      "mode": 2,
+      "original_additions": 1563022,
+      "rebased_additions": 1059097,
+      "shared_precompute_additions": 4223,
+      "gain": 499702,
+      "original_scalar_muls": 524632,
+      "rebased_scalar_muls": 211931,
+      "aggregate_count": 211,
+      "by_active": [
+        {
+          "active": 0,
+          "old": 43952,
+          "new": 10532
+        },
+        {
+          "active": 1,
+          "old": 354690,
+          "new": 137865
+        },
+        {
+          "active": 2,
+          "old": 722820,
+          "new": 469140
+        },
+        {
+          "active": 3,
+          "old": 441560,
+          "new": 441560
+        }
+      ]
+    }
+  ],
+  "independent_noncommuting_check": "each linear form exact at one deterministic shared integer vector and equality fibre counts exact",
+  "seconds": 8.4
+}

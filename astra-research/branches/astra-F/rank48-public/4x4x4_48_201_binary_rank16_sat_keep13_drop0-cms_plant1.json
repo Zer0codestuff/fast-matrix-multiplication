@@ -1,0 +1,157 @@
+{
+  "scheme": "4x4x4_48_201",
+  "rank_cap": 16,
+  "gates_vars": 2840,
+  "clauses": 8064,
+  "native_xor_clauses": 512,
+  "frozen_projected_pairs": [
+    [
+      2,
+      3
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      43,
+      16
+    ],
+    [
+      14,
+      29
+    ],
+    [
+      10,
+      58
+    ],
+    [
+      59,
+      28
+    ],
+    [
+      57,
+      60
+    ],
+    [
+      15,
+      63
+    ],
+    [
+      18,
+      6
+    ],
+    [
+      41,
+      57
+    ]
+  ],
+  "conflict_budget": 30000,
+  "planted_regression": true,
+  "lex_extras": false,
+  "slice_rank_cuts": false,
+  "first_eight_light_slice_original_mask": null,
+  "rank8_C_pencil_direct_split": false,
+  "pencil_old_C": false,
+  "stabilizer_first_pair_breaker": false,
+  "even_total_in_each_factor_mode": false,
+  "factors": [
+    [
+      9,
+      13,
+      14
+    ],
+    [
+      23,
+      23,
+      89
+    ],
+    [
+      18,
+      54,
+      167
+    ],
+    [
+      45,
+      69,
+      230
+    ],
+    [
+      67,
+      50,
+      246
+    ],
+    [
+      172,
+      64,
+      126
+    ],
+    [
+      57,
+      117,
+      160
+    ],
+    [
+      40,
+      233,
+      142
+    ],
+    [
+      237,
+      115,
+      214
+    ],
+    [
+      228,
+      241,
+      252
+    ],
+    [
+      60,
+      253,
+      104
+    ],
+    [
+      72,
+      25,
+      239
+    ],
+    [
+      167,
+      231,
+      38
+    ],
+    [
+      208,
+      243,
+      88
+    ],
+    [
+      37,
+      61,
+      88
+    ],
+    [
+      176,
+      59,
+      139
+    ]
+  ],
+  "result": true,
+  "solver_stats": {
+    "returncode": 10
+  },
+  "wall_seconds": 0.039708124997559935
+}

@@ -1,0 +1,61 @@
+{
+  "exact": {
+    "literal_products": 50,
+    "active_products": 50,
+    "naive_additions_by_input_input_output": [
+      107,
+      106,
+      157
+    ],
+    "naive_additions_total": 370,
+    "output_support": 16,
+    "tensor_updates": 1323,
+    "shape": [
+      4,
+      4,
+      4
+    ],
+    "ring": "Z",
+    "brent_equations": 4096,
+    "violations": 0,
+    "clearing_D": 1,
+    "bound_on_abs_cleared_residual": 71,
+    "backend": "arbitrary integer sparse slices"
+  },
+  "coefficients": [
+    [
+      -2,
+      8
+    ],
+    [
+      -1,
+      157
+    ],
+    [
+      1,
+      305
+    ],
+    [
+      2,
+      16
+    ]
+  ],
+  "ternary_as_recorded": false,
+  "artifact_sha256": "18ae02185b9eede6dc3b039ed31f3944d248ddce89c9e0e089fd3c7eb699a029",
+  "archive_sha256": "70f09f349d8d2874ef0e0e089459c7320f5aa3eef277df5ffa67f573709db2da",
+  "identified_baseline": "AlphaTensor archive key 4,4,4; exact term order",
+  "first47_mod2_entrywise_equal": true,
+  "remaining_even_factors_by_product": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "noncommuting_integer_block_checks": 4,
+  "scope": "explicit 50-product integer scheme and that anchored completion only"
+}

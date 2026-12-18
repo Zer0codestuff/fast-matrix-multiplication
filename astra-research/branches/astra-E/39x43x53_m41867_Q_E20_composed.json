@@ -1,0 +1,34 @@
+{
+  "shape": [
+    39,
+    43,
+    53
+  ],
+  "rank": 41867,
+  "file": "39x43x53_m41867_Q_E20_composed.txt.gz",
+  "construction": "39x43x44 E20 d22 + output width 9. Width-9 leaf is cyclic relabeling of 9x39x43 = 3x3x6 \u2297 3x13x7 + output width 1 naive.",
+  "source_input": "39x44x43_m33396_Q_orbit_native_a2-final2.txt.gz",
+  "supplied_leaves": [
+    {
+      "source": "Smirnov 2013",
+      "catalogued_file": "known/section6/3x3x6-r40-smirnov13-d246191.json",
+      "shape": [
+        3,
+        3,
+        6
+      ],
+      "rank": 40
+    },
+    {
+      "source": "Aviv Orly",
+      "shape": [
+        3,
+        7,
+        13
+      ],
+      "rank": 203,
+      "repo": "dronperminov/FastMatrixMultiplication public mirror",
+      "local_primary_checksum": "b5f81ebbbc2156a359c2fa62d3ba8eb5b6a82e32707d58feea86118e039adb48"
+    }
+  ]
+}

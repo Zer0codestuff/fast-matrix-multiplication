@@ -1,0 +1,45 @@
+{
+  "d_min": 13,
+  "inner_square_n": "2*d",
+  "ordinary_count": "d-6",
+  "checked_coefficient_orbits": 15204,
+  "per_leg_diagonal_only": "22+4*(d-6) = 2*n-2",
+  "mutually_disjoint_masks": true,
+  "threshold_scope": "At least the pinned diagonal-only terms; any additional vanishing can only improve this bound.",
+  "outer_factor": "Rank48 on all other inner terms, rank28 on a term with a masked leg",
+  "fused_trace_rank_upper": "48*R_LITA(n)-120*n+120",
+  "whole_bulk_m": "2*n",
+  "bulk_rank_upper": "2*m^3+54*m^2+58*m+312",
+  "masks": [
+    [
+      0,
+      0,
+      22
+    ],
+    [
+      0,
+      1,
+      4
+    ],
+    [
+      1,
+      0,
+      22
+    ],
+    [
+      1,
+      1,
+      4
+    ],
+    [
+      2,
+      0,
+      22
+    ],
+    [
+      2,
+      1,
+      4
+    ]
+  ]
+}

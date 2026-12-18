@@ -1,0 +1,2264 @@
+{
+  "cap": 64,
+  "scope": "dated strict noncommutative Q/Z catalogues plus local preexisting Q work and E12\u2013E16 (including C17), before and after E20 only; split/product/permutation/crop; padded leaf allowance",
+  "count": 45760,
+  "improved": 24,
+  "direct_improved": 12,
+  "not_original_E20_shape": 12,
+  "lowest_exponents_before_after": [
+    {
+      "shape": [
+        32,
+        32,
+        32
+      ],
+      "products": 14180,
+      "cyclic_tensor_power_exponent": 2.7583139824253755
+    },
+    {
+      "shape": [
+        32,
+        32,
+        32
+      ],
+      "products": 14180,
+      "cyclic_tensor_power_exponent": 2.7583139824253755
+    }
+  ],
+  "lowest_exponents_largest_axis_ge20_before_after": [
+    {
+      "shape": [
+        32,
+        32,
+        32
+      ],
+      "products": 14180,
+      "cyclic_tensor_power_exponent": 2.7583139824253755
+    },
+    {
+      "shape": [
+        32,
+        32,
+        32
+      ],
+      "products": 14180,
+      "cyclic_tensor_power_exponent": 2.7583139824253755
+    }
+  ],
+  "improvements": [
+    {
+      "shape": [
+        53,
+        57,
+        58
+      ],
+      "prior": 74114,
+      "with_E20": 74066,
+      "savings": 48,
+      "direct_seed": 74066,
+      "percent": 0.064765,
+      "sizes": 175218,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          53,
+          57,
+          58
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 74066
+      }
+    },
+    {
+      "shape": [
+        51,
+        55,
+        56
+      ],
+      "prior": 66966,
+      "with_E20": 66920,
+      "savings": 46,
+      "direct_seed": 66920,
+      "percent": 0.068692,
+      "sizes": 157080,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          51,
+          55,
+          56
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 66920
+      }
+    },
+    {
+      "shape": [
+        49,
+        53,
+        54
+      ],
+      "prior": 60290,
+      "with_E20": 60246,
+      "savings": 44,
+      "direct_seed": 60246,
+      "percent": 0.072981,
+      "sizes": 140238,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          49,
+          53,
+          54
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 60246
+      }
+    },
+    {
+      "shape": [
+        49,
+        53,
+        63
+      ],
+      "prior": 73398,
+      "with_E20": 73354,
+      "savings": 44,
+      "direct_seed": null,
+      "percent": 0.059947,
+      "sizes": 163611,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          49,
+          53,
+          63
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              49,
+              53
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  9,
+                  18,
+                  53
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      17,
+                      18
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 1564
+                  },
+                  {
+                    "shape": [
+                      9,
+                      18,
+                      36
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          9,
+                          9,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          }
+                        ]
+                      },
+                      {
+                        "shape": [
+                          9,
+                          9,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  9,
+                  31,
+                  53
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      17,
+                      31
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 2732
+                  },
+                  {
+                    "shape": [
+                      9,
+                      31,
+                      36
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          9,
+                          12,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              4,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 54
+                          }
+                        ]
+                      },
+                      {
+                        "shape": [
+                          9,
+                          19,
+                          36
+                        ],
+                        "op": "split",
+                        "leaves": [
+                          {
+                            "shape": [
+                              9,
+                              18,
+                              19
+                            ],
+                            "source": "Orly-Q/Z",
+                            "count": 1726
+                          },
+                          {
+                            "shape": [
+                              9,
+                              18,
+                              19
+                            ],
+                            "source": "Orly-Q/Z",
+                            "count": 1726
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              49,
+              53,
+              54
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 60246
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        47,
+        51,
+        52
+      ],
+      "prior": 54070,
+      "with_E20": 54028,
+      "savings": 42,
+      "direct_seed": 54028,
+      "percent": 0.077677,
+      "sizes": 124644,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          47,
+          51,
+          52
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 54028
+      }
+    },
+    {
+      "shape": [
+        47,
+        51,
+        61
+      ],
+      "prior": 66142,
+      "with_E20": 66100,
+      "savings": 42,
+      "direct_seed": null,
+      "percent": 0.0635,
+      "sizes": 146217,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          47,
+          51,
+          61
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              47,
+              51
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  9,
+                  15,
+                  47
+                ],
+                "op": "crop",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      15,
+                      48
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          5,
+                          8
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 90
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  9,
+                  36,
+                  47
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      }
+                    ]
+                  },
+                  {
+                    "shape": [
+                      9,
+                      36,
+                      38
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          9,
+                          9,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          }
+                        ]
+                      },
+                      {
+                        "shape": [
+                          9,
+                          29,
+                          36
+                        ],
+                        "op": "split",
+                        "leaves": [
+                          {
+                            "shape": [
+                              9,
+                              9,
+                              36
+                            ],
+                            "op": "product",
+                            "leaves": [
+                              {
+                                "shape": [
+                                  3,
+                                  3,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 40
+                              },
+                              {
+                                "shape": [
+                                  3,
+                                  3,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 40
+                              }
+                            ]
+                          },
+                          {
+                            "shape": [
+                              9,
+                              20,
+                              36
+                            ],
+                            "op": "product",
+                            "leaves": [
+                              {
+                                "shape": [
+                                  3,
+                                  4,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 54
+                              },
+                              {
+                                "shape": [
+                                  3,
+                                  5,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 68
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              47,
+              51,
+              52
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 54028
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        45,
+        49,
+        50
+      ],
+      "prior": 48290,
+      "with_E20": 48250,
+      "savings": 40,
+      "direct_seed": 48250,
+      "percent": 0.082833,
+      "sizes": 110250,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          45,
+          49,
+          50
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 48250
+      }
+    },
+    {
+      "shape": [
+        45,
+        49,
+        59
+      ],
+      "prior": 59374,
+      "with_E20": 59334,
+      "savings": 40,
+      "direct_seed": null,
+      "percent": 0.06737,
+      "sizes": 130095,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          45,
+          49,
+          59
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              45,
+              49
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  9,
+                  9,
+                  49
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      13
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 672
+                  },
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  9,
+                  36,
+                  49
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      }
+                    ]
+                  },
+                  {
+                    "shape": [
+                      9,
+                      36,
+                      40
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          9,
+                          9,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          }
+                        ]
+                      },
+                      {
+                        "shape": [
+                          9,
+                          31,
+                          36
+                        ],
+                        "op": "split",
+                        "leaves": [
+                          {
+                            "shape": [
+                              9,
+                              12,
+                              36
+                            ],
+                            "op": "product",
+                            "leaves": [
+                              {
+                                "shape": [
+                                  3,
+                                  3,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 40
+                              },
+                              {
+                                "shape": [
+                                  3,
+                                  4,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 54
+                              }
+                            ]
+                          },
+                          {
+                            "shape": [
+                              9,
+                              19,
+                              36
+                            ],
+                            "op": "split",
+                            "leaves": [
+                              {
+                                "shape": [
+                                  9,
+                                  18,
+                                  19
+                                ],
+                                "source": "Orly-Q/Z",
+                                "count": 1726
+                              },
+                              {
+                                "shape": [
+                                  9,
+                                  18,
+                                  19
+                                ],
+                                "source": "Orly-Q/Z",
+                                "count": 1726
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              45,
+              49,
+              50
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 48250
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        43,
+        47,
+        48
+      ],
+      "prior": 42934,
+      "with_E20": 42896,
+      "savings": 38,
+      "direct_seed": 42896,
+      "percent": 0.088508,
+      "sizes": 97008,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          43,
+          47,
+          48
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 42896
+      }
+    },
+    {
+      "shape": [
+        43,
+        47,
+        57
+      ],
+      "prior": 53207,
+      "with_E20": 53169,
+      "savings": 38,
+      "direct_seed": null,
+      "percent": 0.071419,
+      "sizes": 115197,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          43,
+          47,
+          57
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              43,
+              47
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  9,
+                  11,
+                  43
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      7,
+                      9,
+                      11
+                    ],
+                    "source": "MatMulCatalog-noncommutative-Q/Z",
+                    "count": 478
+                  },
+                  {
+                    "shape": [
+                      9,
+                      11,
+                      36
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          2,
+                          9,
+                          36
+                        ],
+                        "op": "split",
+                        "leaves": [
+                          {
+                            "shape": [
+                              2,
+                              9,
+                              16
+                            ],
+                            "source": "Orly-Q/Z",
+                            "count": 213
+                          },
+                          {
+                            "shape": [
+                              2,
+                              9,
+                              20
+                            ],
+                            "source": "Orly-Q/Z",
+                            "count": 266
+                          }
+                        ]
+                      },
+                      {
+                        "shape": [
+                          9,
+                          9,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  9,
+                  36,
+                  43
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      }
+                    ]
+                  },
+                  {
+                    "shape": [
+                      9,
+                      34,
+                      36
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          9,
+                          9,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          }
+                        ]
+                      },
+                      {
+                        "shape": [
+                          9,
+                          25,
+                          36
+                        ],
+                        "op": "split",
+                        "leaves": [
+                          {
+                            "shape": [
+                              9,
+                              9,
+                              36
+                            ],
+                            "op": "product",
+                            "leaves": [
+                              {
+                                "shape": [
+                                  3,
+                                  3,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 40
+                              },
+                              {
+                                "shape": [
+                                  3,
+                                  3,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 40
+                              }
+                            ]
+                          },
+                          {
+                            "shape": [
+                              9,
+                              16,
+                              36
+                            ],
+                            "op": "product",
+                            "leaves": [
+                              {
+                                "shape": [
+                                  3,
+                                  4,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 54
+                              },
+                              {
+                                "shape": [
+                                  3,
+                                  4,
+                                  6
+                                ],
+                                "source": "MatMulCatalog-noncommutative-Q/Z",
+                                "count": 54
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              43,
+              47,
+              48
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 42896
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        41,
+        45,
+        46
+      ],
+      "prior": 37986,
+      "with_E20": 37950,
+      "savings": 36,
+      "direct_seed": 37950,
+      "percent": 0.094772,
+      "sizes": 84870,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          41,
+          45,
+          46
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 37950
+      }
+    },
+    {
+      "shape": [
+        41,
+        45,
+        55
+      ],
+      "prior": 47306,
+      "with_E20": 47270,
+      "savings": 36,
+      "direct_seed": null,
+      "percent": 0.0761,
+      "sizes": 101475,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          41,
+          45,
+          55
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              41,
+              45
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  9,
+                  9,
+                  41
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      5,
+                      9,
+                      9
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 288
+                  },
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  9,
+                  36,
+                  41
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      }
+                    ]
+                  },
+                  {
+                    "shape": [
+                      9,
+                      32,
+                      36
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          9,
+                          12,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              4,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 54
+                          }
+                        ]
+                      },
+                      {
+                        "shape": [
+                          9,
+                          20,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              4,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 54
+                          },
+                          {
+                            "shape": [
+                              3,
+                              5,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 68
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              41,
+              45,
+              46
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 37950
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        39,
+        43,
+        44
+      ],
+      "prior": 33430,
+      "with_E20": 33396,
+      "savings": 34,
+      "direct_seed": 33396,
+      "percent": 0.101705,
+      "sizes": 73788,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          39,
+          43,
+          44
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 33396
+      }
+    },
+    {
+      "shape": [
+        39,
+        43,
+        53
+      ],
+      "prior": 41901,
+      "with_E20": 41867,
+      "savings": 34,
+      "direct_seed": null,
+      "percent": 0.081144,
+      "sizes": 88881,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          39,
+          43,
+          53
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              39,
+              43
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  1,
+                  9,
+                  39
+                ],
+                "source": "naive",
+                "count": 351
+              },
+              {
+                "shape": [
+                  9,
+                  39,
+                  42
+                ],
+                "op": "product",
+                "leaves": [
+                  {
+                    "shape": [
+                      3,
+                      3,
+                      6
+                    ],
+                    "source": "MatMulCatalog-noncommutative-Q/Z",
+                    "count": 40
+                  },
+                  {
+                    "shape": [
+                      3,
+                      7,
+                      13
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 203
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              39,
+              43,
+              44
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 33396
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        37,
+        41,
+        42
+      ],
+      "prior": 29250,
+      "with_E20": 29218,
+      "savings": 32,
+      "direct_seed": 29218,
+      "percent": 0.109402,
+      "sizes": 63714,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          37,
+          41,
+          42
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 29218
+      }
+    },
+    {
+      "shape": [
+        37,
+        41,
+        51
+      ],
+      "prior": 36971,
+      "with_E20": 36939,
+      "savings": 32,
+      "direct_seed": null,
+      "percent": 0.086554,
+      "sizes": 77367,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          37,
+          41,
+          51
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              37,
+              41
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  9,
+                  18,
+                  41
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      18,
+                      18
+                    ],
+                    "source": "MatMulCatalog-noncommutative-Q/Z",
+                    "count": 1600
+                  },
+                  {
+                    "shape": [
+                      9,
+                      18,
+                      23
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 2118
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  9,
+                  19,
+                  41
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      17,
+                      19
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 1681
+                  },
+                  {
+                    "shape": [
+                      9,
+                      19,
+                      24
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 2322
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              37,
+              41,
+              42
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 29218
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        37,
+        41,
+        60
+      ],
+      "prior": 43250,
+      "with_E20": 43218,
+      "savings": 32,
+      "direct_seed": null,
+      "percent": 0.073988,
+      "sizes": 91020,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          37,
+          41,
+          60
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              18,
+              37,
+              41
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  5,
+                  18,
+                  37
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      5,
+                      5,
+                      18
+                    ],
+                    "source": "MatMulCatalog-noncommutative-Q/Z",
+                    "count": 314
+                  },
+                  {
+                    "shape": [
+                      5,
+                      18,
+                      32
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 1838
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  18,
+                  36,
+                  37
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      1,
+                      18,
+                      36
+                    ],
+                    "source": "naive",
+                    "count": 648
+                  },
+                  {
+                    "shape": [
+                      18,
+                      36,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          2,
+                          2,
+                          2
+                        ],
+                        "source": "MatMulCatalog-cited-Q/Z",
+                        "count": 7
+                      },
+                      {
+                        "shape": [
+                          9,
+                          18,
+                          18
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 1600
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              37,
+              41,
+              42
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 29218
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        35,
+        39,
+        40
+      ],
+      "prior": 25430,
+      "with_E20": 25400,
+      "savings": 30,
+      "direct_seed": 25400,
+      "percent": 0.117971,
+      "sizes": 54600,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          35,
+          39,
+          40
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 25400
+      }
+    },
+    {
+      "shape": [
+        35,
+        39,
+        58
+      ],
+      "prior": 38013,
+      "with_E20": 37983,
+      "savings": 30,
+      "direct_seed": null,
+      "percent": 0.07892,
+      "sizes": 79170,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          35,
+          39,
+          58
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              18,
+              35,
+              39
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  3,
+                  18,
+                  35
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      3,
+                      3,
+                      18
+                    ],
+                    "source": "MatMulCatalog-noncommutative-Q/Z",
+                    "count": 120
+                  },
+                  {
+                    "shape": [
+                      3,
+                      18,
+                      32
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          4,
+                          18
+                        ],
+                        "source": "Orly-Q/Z",
+                        "count": 160
+                      },
+                      {
+                        "shape": [
+                          3,
+                          18,
+                          28
+                        ],
+                        "source": "Orly-Q/Z",
+                        "count": 1103
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  18,
+                  35,
+                  36
+                ],
+                "op": "crop",
+                "leaves": [
+                  {
+                    "shape": [
+                      18,
+                      36,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          2,
+                          2,
+                          2
+                        ],
+                        "source": "MatMulCatalog-cited-Q/Z",
+                        "count": 7
+                      },
+                      {
+                        "shape": [
+                          9,
+                          18,
+                          18
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 1600
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              35,
+              39,
+              40
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 25400
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        33,
+        37,
+        38
+      ],
+      "prior": 21954,
+      "with_E20": 21926,
+      "savings": 28,
+      "direct_seed": 21926,
+      "percent": 0.127539,
+      "sizes": 46398,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          33,
+          37,
+          38
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 21926
+      }
+    },
+    {
+      "shape": [
+        33,
+        37,
+        47
+      ],
+      "prior": 28117,
+      "with_E20": 28089,
+      "savings": 28,
+      "direct_seed": null,
+      "percent": 0.099584,
+      "sizes": 57387,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          33,
+          37,
+          47
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              33,
+              37
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  9,
+                  9,
+                  37
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      1,
+                      9,
+                      9
+                    ],
+                    "source": "naive",
+                    "count": 81
+                  },
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  9,
+                  24,
+                  37
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      18,
+                      24
+                    ],
+                    "source": "MatMulCatalog-noncommutative-Q/Z",
+                    "count": 2160
+                  },
+                  {
+                    "shape": [
+                      9,
+                      19,
+                      24
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 2322
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              33,
+              37,
+              38
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 21926
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        31,
+        35,
+        36
+      ],
+      "prior": 18806,
+      "with_E20": 18780,
+      "savings": 26,
+      "direct_seed": 18780,
+      "percent": 0.138254,
+      "sizes": 39060,
+      "new_operations": {},
+      "provenance": {
+        "shape": [
+          31,
+          35,
+          36
+        ],
+        "source": "E20-closed-Q-family",
+        "count": 18780
+      }
+    },
+    {
+      "shape": [
+        35,
+        39,
+        49
+      ],
+      "prior": 32350,
+      "with_E20": 32324,
+      "savings": 26,
+      "direct_seed": null,
+      "percent": 0.080371,
+      "sizes": 66885,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          35,
+          39,
+          49
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              9,
+              35,
+              39
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  9,
+                  9,
+                  35
+                ],
+                "op": "crop",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      9,
+                      36
+                    ],
+                    "op": "product",
+                    "leaves": [
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      },
+                      {
+                        "shape": [
+                          3,
+                          3,
+                          6
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 40
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "shape": [
+                  9,
+                  30,
+                  35
+                ],
+                "op": "split",
+                "leaves": [
+                  {
+                    "shape": [
+                      9,
+                      12,
+                      35
+                    ],
+                    "op": "crop",
+                    "leaves": [
+                      {
+                        "shape": [
+                          9,
+                          12,
+                          36
+                        ],
+                        "op": "product",
+                        "leaves": [
+                          {
+                            "shape": [
+                              3,
+                              3,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 40
+                          },
+                          {
+                            "shape": [
+                              3,
+                              4,
+                              6
+                            ],
+                            "source": "MatMulCatalog-noncommutative-Q/Z",
+                            "count": 54
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "shape": [
+                      9,
+                      18,
+                      35
+                    ],
+                    "op": "split",
+                    "leaves": [
+                      {
+                        "shape": [
+                          9,
+                          17,
+                          18
+                        ],
+                        "source": "Orly-Q/Z",
+                        "count": 1564
+                      },
+                      {
+                        "shape": [
+                          9,
+                          18,
+                          18
+                        ],
+                        "source": "MatMulCatalog-noncommutative-Q/Z",
+                        "count": 1600
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              35,
+              39,
+              40
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 25400
+          }
+        ]
+      }
+    },
+    {
+      "shape": [
+        39,
+        43,
+        50
+      ],
+      "prior": 39208,
+      "with_E20": 39190,
+      "savings": 18,
+      "direct_seed": null,
+      "percent": 0.045909,
+      "sizes": 83850,
+      "new_operations": {
+        "split": 1
+      },
+      "provenance": {
+        "shape": [
+          39,
+          43,
+          50
+        ],
+        "op": "split",
+        "leaves": [
+          {
+            "shape": [
+              6,
+              39,
+              43
+            ],
+            "op": "split",
+            "leaves": [
+              {
+                "shape": [
+                  1,
+                  6,
+                  39
+                ],
+                "source": "naive",
+                "count": 234
+              },
+              {
+                "shape": [
+                  6,
+                  39,
+                  42
+                ],
+                "op": "product",
+                "leaves": [
+                  {
+                    "shape": [
+                      3,
+                      3,
+                      6
+                    ],
+                    "source": "MatMulCatalog-noncommutative-Q/Z",
+                    "count": 40
+                  },
+                  {
+                    "shape": [
+                      2,
+                      7,
+                      13
+                    ],
+                    "source": "Orly-Q/Z",
+                    "count": 139
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "shape": [
+              39,
+              43,
+              44
+            ],
+            "source": "E20-closed-Q-family",
+            "count": 33396
+          }
+        ]
+      }
+    }
+  ],
+  "through_split_or_product": 12,
+  "through_product": 0
+}

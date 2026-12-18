@@ -1,0 +1,409 @@
+{
+  "baselines": [
+    "../astra-A/FMM-A209-local-native-D13-Hensel-EXACT.json",
+    "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+    "FMM-D13-313-35-dirty-Paradigma.json",
+    "FMM-D19-local-561-at--32.json",
+    "FMM-D19-local-561-at--8.json",
+    "../astra-C/7x7x9_m313_public_input_Q.txt.gz",
+    "../astra-C/7x7x9_m313_A36_input_Q.txt.gz",
+    "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m315_ZT.json",
+    "../../../.local/ref/FastMatrixMultiplication/schemes/known/alpha_tensor/7x7x9_m318_Z.json"
+  ],
+  "binary_counts": [
+    313,
+    314,
+    313,
+    313,
+    313,
+    313,
+    313,
+    315,
+    318
+  ],
+  "static_base": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "test_sources": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    8
+  ],
+  "cycles": true,
+  "count": 1878,
+  "tally": [
+    [
+      313,
+      313,
+      1878
+    ]
+  ],
+  "best": [
+    {
+      "source": 0,
+      "transform": null,
+      "lo": 313,
+      "best": 313,
+      "max_dim": 4,
+      "components": 16,
+      "column_count": 409,
+      "rank_projected": 390
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 11,
+      "components": 10,
+      "column_count": 601,
+      "rank_projected": 581
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 11,
+      "components": 10,
+      "column_count": 616,
+      "rank_projected": 596
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 11,
+      "components": 10,
+      "column_count": 617,
+      "rank_projected": 597
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 11,
+      "components": 10,
+      "column_count": 601,
+      "rank_projected": 581
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        0,
+        5,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 12,
+      "components": 9,
+      "column_count": 601,
+      "rank_projected": 581
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        0,
+        6,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 12,
+      "components": 10,
+      "column_count": 581,
+      "rank_projected": 560
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 19,
+      "components": 2,
+      "column_count": 689,
+      "rank_projected": 669
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 16,
+      "components": 5,
+      "column_count": 667,
+      "rank_projected": 647
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        1,
+        3,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 17,
+      "components": 4,
+      "column_count": 691,
+      "rank_projected": 671
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        1,
+        4,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 18,
+      "components": 3,
+      "column_count": 690,
+      "rank_projected": 670
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        1,
+        5,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 16,
+      "components": 5,
+      "column_count": 675,
+      "rank_projected": 655
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        1,
+        6,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 18,
+      "components": 3,
+      "column_count": 678,
+      "rank_projected": 658
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 17,
+      "components": 4,
+      "column_count": 664,
+      "rank_projected": 644
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 14,
+      "components": 7,
+      "column_count": 598,
+      "rank_projected": 578
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 15,
+      "components": 6,
+      "column_count": 630,
+      "rank_projected": 610
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        2,
+        4,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 14,
+      "components": 7,
+      "column_count": 599,
+      "rank_projected": 579
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        2,
+        5,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 13,
+      "components": 9,
+      "column_count": 586,
+      "rank_projected": 565
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        2,
+        6,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 14,
+      "components": 7,
+      "column_count": 614,
+      "rank_projected": 594
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 18,
+      "components": 3,
+      "column_count": 655,
+      "rank_projected": 635
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 16,
+      "components": 5,
+      "column_count": 614,
+      "rank_projected": 594
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 16,
+      "components": 5,
+      "column_count": 624,
+      "rank_projected": 604
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 15,
+      "components": 7,
+      "column_count": 612,
+      "rank_projected": 591
+    },
+    {
+      "source": 0,
+      "transform": [
+        0,
+        3,
+        5,
+        1
+      ],
+      "lo": 313,
+      "best": 313,
+      "max_dim": 16,
+      "components": 5,
+      "column_count": 599,
+      "rank_projected": 579
+    }
+  ],
+  "unknown_large_components": [],
+  "verified_binary_candidates": []
+}

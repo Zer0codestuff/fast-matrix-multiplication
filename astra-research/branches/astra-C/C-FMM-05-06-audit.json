@@ -1,0 +1,402 @@
+{
+  "modulus": 65521,
+  "separator": [
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        4
+      ],
+      "seed": 0,
+      "verified_blocks": 144,
+      "calls_at_each_specialization": 7,
+      "interpolation_points": 15
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        4
+      ],
+      "seed": 1,
+      "verified_blocks": 144,
+      "calls_at_each_specialization": 7,
+      "interpolation_points": 15
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        4
+      ],
+      "seed": 2,
+      "verified_blocks": 144,
+      "calls_at_each_specialization": 7,
+      "interpolation_points": 15
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        4
+      ],
+      "seed": 3,
+      "verified_blocks": 144,
+      "calls_at_each_specialization": 7,
+      "interpolation_points": 15
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        2,
+        2
+      ],
+      "seed": 0,
+      "verified_blocks": 144,
+      "calls_at_each_specialization": 9,
+      "interpolation_points": 11
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        2,
+        2
+      ],
+      "seed": 1,
+      "verified_blocks": 144,
+      "calls_at_each_specialization": 9,
+      "interpolation_points": 11
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        2,
+        2
+      ],
+      "seed": 2,
+      "verified_blocks": 144,
+      "calls_at_each_specialization": 9,
+      "interpolation_points": 11
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        2,
+        2
+      ],
+      "seed": 3,
+      "verified_blocks": 144,
+      "calls_at_each_specialization": 9,
+      "interpolation_points": 11
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        2,
+        3
+      ],
+      "seed": 0,
+      "verified_blocks": 216,
+      "calls_at_each_specialization": 15,
+      "interpolation_points": 15
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        2,
+        3
+      ],
+      "seed": 1,
+      "verified_blocks": 216,
+      "calls_at_each_specialization": 15,
+      "interpolation_points": 15
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        2,
+        3
+      ],
+      "seed": 2,
+      "verified_blocks": 216,
+      "calls_at_each_specialization": 15,
+      "interpolation_points": 15
+    },
+    {
+      "M": 4,
+      "L": 9,
+      "axes": [
+        2,
+        3
+      ],
+      "seed": 3,
+      "verified_blocks": 216,
+      "calls_at_each_specialization": 15,
+      "interpolation_points": 15
+    },
+    {
+      "M": 3,
+      "L": 3,
+      "axes": [
+        2,
+        2
+      ],
+      "seed": 0,
+      "verified_blocks": 36,
+      "calls_at_each_specialization": 9,
+      "interpolation_points": 11
+    },
+    {
+      "M": 3,
+      "L": 3,
+      "axes": [
+        2,
+        2
+      ],
+      "seed": 1,
+      "verified_blocks": 36,
+      "calls_at_each_specialization": 9,
+      "interpolation_points": 11
+    },
+    {
+      "M": 3,
+      "L": 3,
+      "axes": [
+        2,
+        2
+      ],
+      "seed": 2,
+      "verified_blocks": 36,
+      "calls_at_each_specialization": 9,
+      "interpolation_points": 11
+    },
+    {
+      "M": 3,
+      "L": 3,
+      "axes": [
+        2,
+        2
+      ],
+      "seed": 3,
+      "verified_blocks": 36,
+      "calls_at_each_specialization": 9,
+      "interpolation_points": 11
+    },
+    {
+      "M": 1,
+      "L": 9,
+      "axes": [],
+      "seed": 0,
+      "verified_blocks": 9,
+      "calls_at_each_specialization": 1,
+      "interpolation_points": 3
+    },
+    {
+      "M": 1,
+      "L": 9,
+      "axes": [],
+      "seed": 1,
+      "verified_blocks": 9,
+      "calls_at_each_specialization": 1,
+      "interpolation_points": 3
+    },
+    {
+      "M": 1,
+      "L": 9,
+      "axes": [],
+      "seed": 2,
+      "verified_blocks": 9,
+      "calls_at_each_specialization": 1,
+      "interpolation_points": 3
+    },
+    {
+      "M": 1,
+      "L": 9,
+      "axes": [],
+      "seed": 3,
+      "verified_blocks": 9,
+      "calls_at_each_specialization": 1,
+      "interpolation_points": 3
+    }
+  ],
+  "stacked_cases": 2646,
+  "bounds": [
+    {
+      "c": 2,
+      "d": 8,
+      "h": 2,
+      "recipes": [
+        {
+          "kind": "ordinary",
+          "source_calls_bits": 30,
+          "base_width_bits": 29,
+          "scale_bits": 35,
+          "log2_K": 34.30668519460479,
+          "log2_R": 25.26826074618665,
+          "upper_exponent": 4.036684638668424
+        },
+        {
+          "kind": "grouped",
+          "source_calls_bits": 11,
+          "base_width_bits": 29,
+          "scale_bits": 16,
+          "log2_K": 15.287063020664341,
+          "log2_R": 25.26826074618665,
+          "upper_exponent": 4.036684638668424
+        },
+        {
+          "kind": "grid",
+          "source_calls_bits": 12,
+          "base_width_bits": 29,
+          "scale_bits": 12,
+          "log2_K": 11.452756029032495,
+          "log2_R": 25.26826074618665,
+          "upper_exponent": 4.262895775543675
+        }
+      ]
+    },
+    {
+      "c": 4,
+      "d": 64,
+      "h": 10,
+      "recipes": [
+        {
+          "kind": "ordinary",
+          "source_calls_bits": 327,
+          "base_width_bits": 326,
+          "scale_bits": 334,
+          "log2_K": 333.64496749713487,
+          "log2_R": 138.09755548198092,
+          "upper_exponent": 2.8240905397553364
+        },
+        {
+          "kind": "grouped",
+          "source_calls_bits": 76,
+          "base_width_bits": 326,
+          "scale_bits": 83,
+          "log2_K": 82.87673324929973,
+          "log2_R": 138.09755548198092,
+          "upper_exponent": 2.8240905397553364
+        },
+        {
+          "kind": "grid",
+          "source_calls_bits": 79,
+          "base_width_bits": 326,
+          "scale_bits": 30,
+          "log2_K": 29.166324328400062,
+          "log2_R": 138.0975673532101,
+          "upper_exponent": 2.954432926080909
+        }
+      ]
+    },
+    {
+      "c": 8,
+      "d": 512,
+      "h": 51,
+      "recipes": [
+        {
+          "kind": "ordinary",
+          "source_calls_bits": 3395,
+          "base_width_bits": 3394,
+          "scale_bits": 3406,
+          "log2_K": 3405.062175072442,
+          "log2_R": 642.9516087546565,
+          "upper_exponent": 2.4679443449973717
+        },
+        {
+          "kind": "grouped",
+          "source_calls_bits": 472,
+          "base_width_bits": 3394,
+          "scale_bits": 483,
+          "log2_K": 482.3913237426303,
+          "log2_R": 642.9516087546565,
+          "upper_exponent": 2.4679443449973717
+        },
+        {
+          "kind": "grid",
+          "source_calls_bits": 479,
+          "base_width_bits": 3394,
+          "scale_bits": 74,
+          "log2_K": 73.4369898260535,
+          "log2_R": 642.9516087546565,
+          "upper_exponent": 2.5332680792070903
+        }
+      ]
+    },
+    {
+      "c": 16,
+      "d": 4096,
+      "h": 227,
+      "recipes": [
+        {
+          "kind": "ordinary",
+          "source_calls_bits": 34151,
+          "base_width_bits": 34150,
+          "scale_bits": 34165,
+          "log2_K": 34164.211824620455,
+          "log2_R": 2763.253372040488,
+          "upper_exponent": 2.341563616004342
+        },
+        {
+          "kind": "grouped",
+          "source_calls_bits": 2522,
+          "base_width_bits": 34150,
+          "scale_bits": 2536,
+          "log2_K": 2535.4243590253254,
+          "log2_R": 2763.253372040488,
+          "upper_exponent": 2.341563616004342
+        },
+        {
+          "kind": "grid",
+          "source_calls_bits": 2537,
+          "base_width_bits": 34150,
+          "scale_bits": 177,
+          "log2_K": 176.13758987677747,
+          "log2_R": 2763.253372040488,
+          "upper_exponent": 2.3741339191515847
+        }
+      ]
+    },
+    {
+      "c": 24,
+      "d": 13824,
+      "h": 531,
+      "recipes": [
+        {
+          "kind": "ordinary",
+          "source_calls_bits": 129948,
+          "base_width_bits": 129947,
+          "scale_bits": 129963,
+          "log2_K": 129962.44786694877,
+          "log2_R": 6362.129489654995,
+          "upper_exponent": 2.3069239823186565
+        },
+        {
+          "kind": "grouped",
+          "source_calls_bits": 6486,
+          "base_width_bits": 129947,
+          "scale_bits": 6501,
+          "log2_K": 6500.887205597945,
+          "log2_R": 6362.129489654995,
+          "upper_exponent": 2.3069239823186565
+        },
+        {
+          "kind": "grid",
+          "source_calls_bits": 6509,
+          "base_width_bits": 129947,
+          "scale_bits": 292,
+          "log2_K": 291.1143356591054,
+          "log2_R": 6362.129489654995,
+          "upper_exponent": 2.32861483287811
+        }
+      ]
+    }
+  ]
+}

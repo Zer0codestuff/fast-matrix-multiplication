@@ -1,0 +1,13 @@
+{'domain': 'integer d>=6', 'mode': 'E-A2+C17+E12', 'checked_pair_coefficients': 2204, 'eliminated_orbits': {0: 6, 1: 2}, 'bound': 'R(2d)-46d-14', 'merges': [{'src': ('triangle', (2, 4, 3), 3), 'dst': ('triangle', (3, 2, 4), 0), 'ratio': -1}, {'src': ('triangle_cube', (2, 4, 3), 0), 'dst': ('triangle', (4, 3, 2), 0), 'ratio': 1}, {'src': ('triangle', (2, 6, 3), 3), 'dst': ('triangle', (3, 2, 6), 0), 'ratio': -1}, {'src': ('triangle_cube', (2, 6, 3), 0), 'dst': ('triangle', (6, 3, 2), 0), 'ratio': 1}, {'src': ('triangle', (2, 5, 3), 3), 'dst': ('triangle', (3, 2, 5), 0), 'ratio': -1}, {'src': ('edge', (1, 2), 11), 'dst': ('edge', (2, 1), 5), 'ratio': 1}, {'src': ('triangle', (2, -1, 3), 3), 'dst': ('triangle', (3, 2, -1), 0), 'ratio': -1}, {'src': ('triangle_cube', (-1, 3, 2), 0), 'dst': ('triangle', (-1, 3, 2), 0), 'ratio': 1}], 'disjoint_from_C17': True}
+{'pivot': ('C17', (), 1), 'pole_factors': ['m + 4', 'm + 5'], 'disjoint_pivots': [('C17', (), 1), ('boundary', (6,), 8), ('boundary', (6,), 11), ('triangle', (-1, 0, 2), 3)], 'zero_prior_kills_intersection': True, 'e16_retained_overlap': [('triangle', (2, -1, 3), 3), ('triangle', (2, 4, 3), 3), ('triangle', (2, 5, 3), 3), ('triangle', (2, 6, 3), 3), ('triangle_cube', (-1, 3, 2), 0), ('triangle_cube', (2, 4, 3), 0), ('triangle_cube', (2, 6, 3), 0)], 'e16_removed_overlap': [], 'dense_support_after_merges': 436}
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_E20_dense_drop.py", line 115, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_E20_dense_drop.py", line 63, in main
+    q0=direct(m,dn,p)
+       ^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_E20_dense_drop.py", line 113, in direct
+    assert not any(Z.values()), (m,sum(bool(v) for v in Z.values()),next(((k,str(v)) for k,v in Z.items() if v),None))
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: (0, 639, (((0, 1), (0, 1), (0, 1), (0, 1)), '-9/2'))

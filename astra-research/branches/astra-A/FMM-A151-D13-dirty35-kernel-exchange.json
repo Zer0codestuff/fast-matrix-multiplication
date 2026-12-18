@@ -1,0 +1,421 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "ids": [
+    3,
+    49,
+    65,
+    71,
+    96,
+    131,
+    202,
+    278,
+    283,
+    10,
+    22,
+    30,
+    47,
+    54,
+    97,
+    110,
+    117,
+    128,
+    140,
+    146,
+    147,
+    158,
+    181,
+    183,
+    192,
+    200,
+    201,
+    222,
+    253,
+    255,
+    260,
+    286,
+    287,
+    291,
+    306
+  ],
+  "results": [
+    {
+      "axis": 0,
+      "any_exact_affine": false
+    },
+    {
+      "axis": 1,
+      "any_exact_affine": true,
+      "start_matrix_rank_sum": 161,
+      "end_matrix_rank_sum": 109,
+      "unchanged_mode_factor_count": 35,
+      "history": [
+        {
+          "step": 1,
+          "repair_slot": 4,
+          "affected": [
+            4,
+            5,
+            9,
+            16
+          ],
+          "improved": 8,
+          "ranks": 153,
+          "rank1": 4,
+          "rank0": 1
+        },
+        {
+          "step": 2,
+          "repair_slot": 1,
+          "affected": [
+            1,
+            2,
+            5,
+            6,
+            8,
+            9,
+            16,
+            24,
+            25,
+            34
+          ],
+          "improved": 5,
+          "ranks": 148,
+          "rank1": 5,
+          "rank0": 1
+        },
+        {
+          "step": 3,
+          "repair_slot": 6,
+          "affected": [
+            6,
+            7,
+            8,
+            16,
+            25,
+            34
+          ],
+          "improved": 8,
+          "ranks": 140,
+          "rank1": 6,
+          "rank0": 1
+        },
+        {
+          "step": 4,
+          "repair_slot": 34,
+          "affected": [
+            8,
+            17,
+            34
+          ],
+          "improved": 9,
+          "ranks": 131,
+          "rank1": 6,
+          "rank0": 2
+        },
+        {
+          "step": 5,
+          "repair_slot": 29,
+          "affected": [
+            9,
+            11,
+            29
+          ],
+          "improved": 5,
+          "ranks": 126,
+          "rank1": 6,
+          "rank0": 3
+        },
+        {
+          "step": 6,
+          "repair_slot": 33,
+          "affected": [
+            21,
+            28,
+            31,
+            33
+          ],
+          "improved": 5,
+          "ranks": 121,
+          "rank1": 9,
+          "rank0": 3
+        },
+        {
+          "step": 7,
+          "repair_slot": 27,
+          "affected": [
+            9,
+            10,
+            11,
+            17,
+            27
+          ],
+          "improved": 4,
+          "ranks": 117,
+          "rank1": 9,
+          "rank0": 4
+        },
+        {
+          "step": 8,
+          "repair_slot": 0,
+          "affected": [
+            0,
+            3,
+            8,
+            9,
+            16,
+            17,
+            24,
+            25
+          ],
+          "improved": 3,
+          "ranks": 114,
+          "rank1": 9,
+          "rank0": 5
+        },
+        {
+          "step": 9,
+          "repair_slot": 32,
+          "affected": [
+            9,
+            11,
+            22,
+            32
+          ],
+          "improved": 3,
+          "ranks": 111,
+          "rank1": 9,
+          "rank0": 6
+        },
+        {
+          "step": 10,
+          "repair_slot": 26,
+          "affected": [
+            12,
+            13,
+            23,
+            26
+          ],
+          "improved": 2,
+          "ranks": 109,
+          "rank1": 11,
+          "rank0": 6
+        }
+      ],
+      "rank_histogram": {
+        "0": 6,
+        "1": 11,
+        "6": 4,
+        "5": 1,
+        "9": 3,
+        "4": 3,
+        "2": 4,
+        "8": 1,
+        "7": 2
+      }
+    },
+    {
+      "axis": 2,
+      "any_exact_affine": true,
+      "start_matrix_rank_sum": 141,
+      "end_matrix_rank_sum": 98,
+      "unchanged_mode_factor_count": 35,
+      "history": [
+        {
+          "step": 1,
+          "repair_slot": 1,
+          "affected": [
+            0,
+            1,
+            18,
+            20
+          ],
+          "improved": 6,
+          "ranks": 135,
+          "rank1": 3,
+          "rank0": 0
+        },
+        {
+          "step": 2,
+          "repair_slot": 4,
+          "affected": [
+            4,
+            6,
+            14,
+            27
+          ],
+          "improved": 5,
+          "ranks": 130,
+          "rank1": 3,
+          "rank0": 1
+        },
+        {
+          "step": 3,
+          "repair_slot": 16,
+          "affected": [
+            9,
+            16
+          ],
+          "improved": 4,
+          "ranks": 126,
+          "rank1": 3,
+          "rank0": 2
+        },
+        {
+          "step": 4,
+          "repair_slot": 6,
+          "affected": [
+            6,
+            7,
+            10
+          ],
+          "improved": 4,
+          "ranks": 122,
+          "rank1": 3,
+          "rank0": 3
+        },
+        {
+          "step": 5,
+          "repair_slot": 7,
+          "affected": [
+            5,
+            7,
+            10,
+            14,
+            27
+          ],
+          "improved": 6,
+          "ranks": 116,
+          "rank1": 3,
+          "rank0": 4
+        },
+        {
+          "step": 6,
+          "repair_slot": 8,
+          "affected": [
+            3,
+            5,
+            8,
+            10,
+            17,
+            22,
+            24,
+            27
+          ],
+          "improved": 5,
+          "ranks": 111,
+          "rank1": 5,
+          "rank0": 4
+        },
+        {
+          "step": 7,
+          "repair_slot": 3,
+          "affected": [
+            2,
+            3,
+            20
+          ],
+          "improved": 4,
+          "ranks": 107,
+          "rank1": 5,
+          "rank0": 5
+        },
+        {
+          "step": 8,
+          "repair_slot": 31,
+          "affected": [
+            12,
+            13,
+            15,
+            21,
+            28,
+            31,
+            33
+          ],
+          "improved": 4,
+          "ranks": 103,
+          "rank1": 9,
+          "rank0": 5
+        },
+        {
+          "step": 9,
+          "repair_slot": 34,
+          "affected": [
+            10,
+            25,
+            27,
+            34
+          ],
+          "improved": 2,
+          "ranks": 101,
+          "rank1": 10,
+          "rank0": 5
+        },
+        {
+          "step": 10,
+          "repair_slot": 5,
+          "affected": [
+            5,
+            7,
+            10,
+            14,
+            27
+          ],
+          "improved": 1,
+          "ranks": 100,
+          "rank1": 11,
+          "rank0": 4
+        },
+        {
+          "step": 11,
+          "repair_slot": 13,
+          "affected": [
+            12,
+            13,
+            21,
+            31
+          ],
+          "improved": 1,
+          "ranks": 99,
+          "rank1": 11,
+          "rank0": 4
+        },
+        {
+          "step": 12,
+          "repair_slot": 32,
+          "affected": [
+            20,
+            22,
+            32
+          ],
+          "improved": 1,
+          "ranks": 98,
+          "rank1": 12,
+          "rank0": 4
+        }
+      ],
+      "rank_histogram": {
+        "3": 4,
+        "1": 12,
+        "4": 3,
+        "0": 4,
+        "5": 3,
+        "7": 2,
+        "2": 4,
+        "9": 1,
+        "6": 1,
+        "10": 1
+      }
+    }
+  ],
+  "source_residual": [
+    1616,
+    339,
+    6
+  ],
+  "exact_dirty_rank_upper": 98,
+  "explicit_dirty_tensor": "FMM-A151-D13-dirty35-kernel-exchange-exact-dirty-tensor.json"
+}

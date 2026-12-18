@@ -1,0 +1,45 @@
+{
+  "stage": "quadratic",
+  "gauged_jacobian_shape": [
+    252,
+    221
+  ],
+  "rank": 201,
+  "free": 20,
+  "obstructions": 51,
+  "terms": 13,
+  "eliminations": [
+    {
+      "stage": "pure_linear",
+      "log": [
+        {
+          "free": 20,
+          "linear_rank": 4,
+          "contradiction": false
+        },
+        {
+          "free": 16,
+          "linear_rank": 0,
+          "contradiction": false
+        }
+      ]
+    },
+    {
+      "stage": "macaulay_3",
+      "log": {
+        "degree": 3,
+        "rows": 867,
+        "cols": 953,
+        "linear_equations": 0
+      },
+      "linear": [
+        {
+          "free": 16,
+          "linear_rank": 0,
+          "contradiction": false
+        }
+      ]
+    }
+  ],
+  "remaining_free": 16
+}

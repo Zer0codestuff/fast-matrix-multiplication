@@ -1,0 +1,38 @@
+{
+  "source": "FMM-A226-native313-eight-even-gauges-EXACT.json",
+  "results": [
+    {
+      "base_kind": "unimodular",
+      "base_counts": [
+        481,
+        500,
+        500
+      ],
+      "status": 1,
+      "numeric_t": null,
+      "exact_positive_marginals": false,
+      "mode_difference_ranks": [
+        312,
+        312,
+        312
+      ]
+    },
+    {
+      "base_kind": "mod2",
+      "base_counts": [
+        2000,
+        1080,
+        720
+      ],
+      "status": 1,
+      "numeric_t": null,
+      "exact_positive_marginals": false,
+      "mode_difference_ranks": [
+        312,
+        312,
+        312
+      ]
+    }
+  ],
+  "scope": "Positive common normalized marginals on finite factor-basis samples. If the differences span each full zero-sum subspace, a valuation-compatible rational gauge must have constant raw-factor minimum valuations per mode. Unimodular bases certify all primes; mod2 bases certify only p=2."
+}

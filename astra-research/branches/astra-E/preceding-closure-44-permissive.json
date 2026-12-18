@@ -1,0 +1,227 @@
+{
+  "max_dimension": 44,
+  "permissive_allow_unclassified_filename_bounds": true,
+  "source_sizes": {
+    "perminov": 680,
+    "digest": 5456,
+    "solven": 5456,
+    "gsidebottom": 701,
+    "heht24-cyber": 58,
+    "avivorly": 3449,
+    "aviv-stack": 982,
+    "zortex": 438,
+    "lille": 5426,
+    "wells": 1,
+    "sidebottom-explicit": 680,
+    "cited-characteristic-zero": 1502,
+    "LITA-even-rational-formula": 19,
+    "FMM-existing-parametric-first-two-cuts": 38,
+    "FMM-existing-exact": 55
+  },
+  "results": [
+    {
+      "format": [
+        29,
+        34,
+        34
+      ],
+      "ours": 16085,
+      "prior_closure": 16286,
+      "difference": 201,
+      "direct_primary_catalogs": {
+        "perminov": null,
+        "digest": null,
+        "solven": null,
+        "lille": null
+      },
+      "direct_from_any_input": {},
+      "comparison": {
+        "shape": [
+          29,
+          34,
+          34
+        ],
+        "op": "+",
+        "leaves": [
+          {
+            "shape": [
+              4,
+              29,
+              34
+            ],
+            "op": "+",
+            "leaves": [
+              {
+                "shape": [
+                  2,
+                  4,
+                  29
+                ],
+                "source": "digest"
+              },
+              {
+                "shape": [
+                  4,
+                  29,
+                  32
+                ],
+                "source": "avivorly"
+              }
+            ]
+          },
+          {
+            "shape": [
+              29,
+              30,
+              34
+            ],
+            "op": "+",
+            "leaves": [
+              {
+                "shape": [
+                  4,
+                  29,
+                  30
+                ],
+                "source": "avivorly"
+              },
+              {
+                "shape": [
+                  29,
+                  30,
+                  30
+                ],
+                "source": "FMM-existing-parametric-first-two-cuts"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "format": [
+        31,
+        36,
+        36
+      ],
+      "ours": 18928,
+      "prior_closure": 19207,
+      "difference": 279,
+      "direct_primary_catalogs": {
+        "perminov": null,
+        "digest": null,
+        "solven": null,
+        "lille": null
+      },
+      "direct_from_any_input": {},
+      "comparison": {
+        "shape": [
+          31,
+          36,
+          36
+        ],
+        "op": "+",
+        "leaves": [
+          {
+            "shape": [
+              4,
+              31,
+              36
+            ],
+            "op": "+",
+            "leaves": [
+              {
+                "shape": [
+                  4,
+                  4,
+                  31
+                ],
+                "source": "digest"
+              },
+              {
+                "shape": [
+                  4,
+                  31,
+                  32
+                ],
+                "source": "avivorly"
+              }
+            ]
+          },
+          {
+            "shape": [
+              31,
+              32,
+              36
+            ],
+            "op": "+",
+            "leaves": [
+              {
+                "shape": [
+                  4,
+                  31,
+                  32
+                ],
+                "source": "avivorly"
+              },
+              {
+                "shape": [
+                  31,
+                  32,
+                  32
+                ],
+                "source": "FMM-existing-parametric-first-two-cuts"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "format": [
+        33,
+        38,
+        38
+      ],
+      "ours": 22083,
+      "prior_closure": 22537,
+      "difference": 454,
+      "direct_primary_catalogs": {
+        "perminov": null,
+        "digest": null,
+        "solven": null,
+        "lille": null
+      },
+      "direct_from_any_input": {},
+      "comparison": {
+        "shape": [
+          33,
+          38,
+          38
+        ],
+        "crop_from": {
+          "shape": [
+            34,
+            38,
+            38
+          ],
+          "crop_from": {
+            "shape": [
+              35,
+              38,
+              38
+            ],
+            "crop_from": {
+              "shape": [
+                36,
+                38,
+                38
+              ],
+              "source": "FMM-existing-parametric-first-two-cuts"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+native r 0 stats {'span': 1} sample []
+native r 1 stats {'span': 17} sample []
+native r 2 stats {'span': 136} sample []
+native r 3 stats {'span': 680} sample []
+native r 4 stats {'span': 2341, 'commutator': 34, 'saturated pencil': 5} sample []
+native r 5 stats {'span': 5526, 'commutator': 561, 'saturated pencil': 91, 'unclosed': 10} sample [((0, 1, 2, 3, 9), [8, 9, 8]), ((0, 1, 2, 7, 9), [8, 9, 8]), ((0, 1, 2, 9, 10), [8, 9, 8])]
+native r 6 stats {'span': 7444, 'commutator': 3921, 'saturated pencil': 826, 'unclosed': 185} sample [((0, 1, 2, 3, 4, 9), [9, 10, 9]), ((0, 1, 2, 3, 5, 9), [9, 10, 9]), ((0, 1, 2, 3, 7, 10), [10, 9, 8])]

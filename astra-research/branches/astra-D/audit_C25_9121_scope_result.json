@@ -1,0 +1,82 @@
+[
+  {
+    "model": "external-only",
+    "rank": 9146,
+    "improvement": 25,
+    "tree": {
+      "shape": [
+        22,
+        28,
+        28
+      ],
+      "op": "split",
+      "leaves": [
+        {
+          "shape": [
+            4,
+            22,
+            28
+          ],
+          "source": "Orly-Q/Z",
+          "count": 1536
+        },
+        {
+          "shape": [
+            22,
+            24,
+            28
+          ],
+          "op": "split",
+          "leaves": [
+            {
+              "shape": [
+                4,
+                22,
+                24
+              ],
+              "source": "Orly-Q/Z",
+              "count": 1306
+            },
+            {
+              "shape": [
+                22,
+                24,
+                24
+              ],
+              "source": "Sidebottom-Q/Z",
+              "count": 6304
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "model": "previous FMM",
+    "rank": 9125,
+    "improvement": 4,
+    "tree": {
+      "shape": [
+        22,
+        28,
+        28
+      ],
+      "source": "user-55-independent-exact",
+      "count": 9125
+    }
+  },
+  {
+    "model": "previous confirmed C/E",
+    "rank": 9124,
+    "improvement": 3,
+    "tree": {
+      "shape": [
+        22,
+        28,
+        28
+      ],
+      "source": "C 9124 known",
+      "count": 9124
+    }
+  }
+]

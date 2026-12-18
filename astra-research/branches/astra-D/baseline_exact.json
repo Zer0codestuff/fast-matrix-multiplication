@@ -1,0 +1,106 @@
+[
+  {
+    "literal_products": 313,
+    "active_products": 313,
+    "naive_additions_by_input_input_output": [
+      3452,
+      3080,
+      2702
+    ],
+    "naive_additions_total": 9234,
+    "output_support": 63,
+    "tensor_updates": 300116,
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "ring": "Q",
+    "brent_equations": 194481,
+    "violations": 0,
+    "clearing_D": 9,
+    "bound_on_abs_cleared_residual": 20041,
+    "backend": "uint64 + exact bound",
+    "file": "7x7x9_m313_Q.json",
+    "source_layout": "trace",
+    "sha256_uncompressed": "4bdc625fef884f2482ab077787e9ebb4f5cba2eee77f1631fd43a18e9d92ef9a"
+  },
+  {
+    "literal_products": 313,
+    "active_products": 313,
+    "naive_additions_by_input_input_output": [
+      1879,
+      1632,
+      2228
+    ],
+    "naive_additions_total": 5739,
+    "output_support": 63,
+    "tensor_updates": 76361,
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "ring": "Z/2Z",
+    "brent_equations": 194481,
+    "violations": 0,
+    "clearing_D": 1,
+    "bound_on_abs_cleared_residual": null,
+    "backend": "arbitrary integer sparse slices",
+    "file": "7x7x9_m313_Z2.json",
+    "source_layout": "trace",
+    "sha256_uncompressed": "16001e4c679f8e2546ba433eb64babcc7be41442393986c1d7c6a4cecda5bfcd"
+  },
+  {
+    "literal_products": 482,
+    "active_products": 482,
+    "naive_additions_by_input_input_output": [
+      2787,
+      2406,
+      2456
+    ],
+    "naive_additions_total": 7649,
+    "output_support": 81,
+    "tensor_updates": 71655,
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "ring": "Z/2Z",
+    "brent_equations": 531441,
+    "violations": 0,
+    "clearing_D": 1,
+    "bound_on_abs_cleared_residual": null,
+    "backend": "arbitrary integer sparse slices",
+    "file": "9x9x9_m482_Z2.json",
+    "source_layout": "trace",
+    "sha256_uncompressed": "289e0118155272c16ebef7efa9f757cacabebac55d4849bfe51f69e53de6247a"
+  },
+  {
+    "literal_products": 1537,
+    "active_products": 1537,
+    "naive_additions_by_input_input_output": [
+      27245,
+      30133,
+      30445
+    ],
+    "naive_additions_total": 87823,
+    "output_support": 182,
+    "tensor_updates": 12523085,
+    "shape": [
+      13,
+      14,
+      14
+    ],
+    "ring": "Q",
+    "brent_equations": 6492304,
+    "violations": 0,
+    "clearing_D": 37800000,
+    "bound_on_abs_cleared_residual": 388506336000,
+    "backend": "uint64 + exact bound",
+    "file": "13x14x14_m1537_Q.txt.gz",
+    "source_layout": "trace",
+    "sha256_uncompressed": "44b4b8c815282235e3d2d2606113c54cc7846d6642b4bebc3c36d1cd239e47b9"
+  }
+]

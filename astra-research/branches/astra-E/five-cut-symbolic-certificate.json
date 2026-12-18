@@ -1,0 +1,28 @@
+{
+  "domain": "all integers m>=7, d=m+6",
+  "rank_upper_bounds": [
+    "(8*m**3 + 180*m**2 + 1309*m + 3114)/3",
+    "(8*m**3 + 180*m**2 + 1282*m + 2952)/3",
+    "(8*m**3 + 180*m**2 + 1261*m + 2838)/3",
+    "(8*m**3 + 180*m**2 + 1234*m + 2661)/3",
+    "(8*m**3 + 180*m**2 + 1213*m + 2505)/3"
+  ],
+  "inverse_denominators": [
+    [
+      "1",
+      []
+    ],
+    [
+      "m + 4",
+      [
+        "-4"
+      ]
+    ]
+  ],
+  "exact_zero_coefficients": 46628,
+  "unique_dead_orbits": 284,
+  "dead_orbits_by_ordinary_slots": {
+    "0": "245",
+    "1": "39"
+  }
+}

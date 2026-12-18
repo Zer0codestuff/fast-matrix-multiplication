@@ -1,0 +1,90 @@
+{
+  "shape": [
+    39,
+    43,
+    53
+  ],
+  "products": 41867,
+  "linear": 350100,
+  "phase_cost": [
+    {
+      "A": 113446,
+      "S": 5975
+    },
+    {
+      "A": 91935,
+      "S": 3304
+    },
+    {
+      "A": 131570,
+      "S": 3870
+    }
+  ],
+  "output_mode": "small",
+  "kronecker_plan": [
+    {
+      "phase": 0,
+      "outer_direct": 145,
+      "inner_direct": 993,
+      "ordered": "D then S",
+      "kronecker_program_nodes": 47017,
+      "original_phase": 2
+    },
+    {
+      "phase": 1,
+      "outer_direct": 168,
+      "inner_direct": 484,
+      "ordered": "S then D",
+      "kronecker_program_nodes": 22888,
+      "original_phase": 1
+    },
+    {
+      "phase": 2,
+      "outer_direct": 66,
+      "inner_direct": 756,
+      "ordered": "D then S",
+      "kronecker_program_nodes": 20202,
+      "original_phase": 0
+    }
+  ],
+  "adjoint_plan": {
+    "route": "adjoint S then D",
+    "outer_weighted_adjoint": 106,
+    "inner_weighted_adjoint": 905
+  },
+  "output_candidates": [
+    [
+      "one",
+      135822,
+      {
+        "A": 131637,
+        "S": 4185
+      }
+    ],
+    [
+      "small",
+      135440,
+      {
+        "A": 131570,
+        "S": 3870
+      }
+    ],
+    [
+      "factored-leaf-adjoints",
+      137622,
+      {
+        "A": 131637,
+        "S": 5985
+      }
+    ]
+  ],
+  "exact_dense_checks": 4134,
+  "pinned_sha256": "29cd07a7db097600d7b36121559e0a3831a0021a0e5ebc1c660066c1bf9b9605",
+  "modular_paired_weighted_products": 41867,
+  "prime": 1000000007,
+  "block_margin": {
+    "2": -122244,
+    "3": -28216,
+    "4": 65812
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": "FMM-A223-native313-nine-even-line-search-EXACT.json",
+  "unchanged_native": 275,
+  "even_image_dimension": 40,
+  "current_even": 8,
+  "minimum_even_mod4": 7,
+  "objective_independent_constant": 4,
+  "objective_distinct_masks": 78,
+  "states": [
+    {
+      "bound": 4,
+      "status": "unsat"
+    },
+    {
+      "bound": 5,
+      "status": "unsat"
+    },
+    {
+      "bound": 6,
+      "status": "unsat"
+    },
+    {
+      "bound": 7,
+      "status": "sat"
+    }
+  ],
+  "particular": {
+    "mod8_possible_for_particular": true,
+    "residual_nonzero": 0,
+    "path": "FMM-A225-native313-minimum-even-mod4-EXACT.json"
+  },
+  "scope": "Exact minimization over all mod4 lifts of the fixed binary support for the 38 active products. Odd signs unrestricted. The 275 native products remain fixed in Z."
+}

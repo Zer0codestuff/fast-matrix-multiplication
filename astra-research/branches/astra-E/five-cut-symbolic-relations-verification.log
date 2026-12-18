@@ -1,0 +1,91 @@
+symbolic cut 1 cached scalar entries CacheInfo(hits=0, misses=200, maxsize=None, currsize=200)
+symbolic cut 2 cached scalar entries CacheInfo(hits=0, misses=600, maxsize=None, currsize=600)
+symbolic cut 3 cached scalar entries CacheInfo(hits=2720, misses=1600, maxsize=None, currsize=1600)
+symbolic cut 4 cached scalar entries CacheInfo(hits=5440, misses=3200, maxsize=None, currsize=3200)
+symbolic cut 5 cached scalar entries CacheInfo(hits=16720, misses=5800, maxsize=None, currsize=5800)
+pair exact ['pair', 2, ('edge', (0, 3), 5), 9123, 3]
+merge verified ('triangle_cube', (0, 1, 2), 3) ('triangle_cube', (0, 1, 3), 3)
+merge verified ('triangle', (1, 2, 0), 3) ('triangle', (1, 3, 0), 3)
+pair exact ['pair', 0, ('edge', (1, 4), 4), 9214, 2]
+{
+  "checked": "exact pair identities in Q(m)",
+  "domain": "integer m>=7",
+  "additional_eliminations": 7,
+  "coefficient_orbits_checked": 18337,
+  "denominators": [
+    "1",
+    "m + 5"
+  ],
+  "steps": [
+    [
+      "pair",
+      2,
+      [
+        "edge",
+        [
+          0,
+          3
+        ],
+        5
+      ],
+      9123,
+      3
+    ],
+    [
+      "merge",
+      [
+        "triangle_cube",
+        [
+          0,
+          1,
+          2
+        ],
+        3
+      ],
+      [
+        "triangle_cube",
+        [
+          0,
+          1,
+          3
+        ],
+        3
+      ]
+    ],
+    [
+      "merge",
+      [
+        "triangle",
+        [
+          1,
+          2,
+          0
+        ],
+        3
+      ],
+      [
+        "triangle",
+        [
+          1,
+          3,
+          0
+        ],
+        3
+      ]
+    ],
+    [
+      "pair",
+      0,
+      [
+        "edge",
+        [
+          1,
+          4
+        ],
+        4
+      ],
+      9214,
+      2
+    ]
+  ]
+}

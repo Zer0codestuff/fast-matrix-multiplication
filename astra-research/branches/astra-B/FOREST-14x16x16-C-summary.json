@@ -1,0 +1,55 @@
+{
+  "format": [
+    14,
+    16,
+    16
+  ],
+  "rank": 2098,
+  "source": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+  "weight_scalings": 931,
+  "same_tensor_verified_by_form_equality": true,
+  "sign_negation_free": true,
+  "results": {
+    "additions": 16962,
+    "scalars": 5044,
+    "total_linear": 22006,
+    "slots": [
+      {
+        "additions": 4896,
+        "scalars": 1400,
+        "ops": 6296,
+        "forest_head_adds": 1818,
+        "independent_tree_cost": 17888,
+        "orientation": "direct",
+        "matrix_source_additions": 4896,
+        "matrix_source_scalars": 1400,
+        "circuit_additions": 4896,
+        "circuit_ops": 6296
+      },
+      {
+        "additions": 5306,
+        "scalars": 1354,
+        "ops": 6660,
+        "forest_head_adds": 1828,
+        "independent_tree_cost": 19563,
+        "orientation": "direct",
+        "matrix_source_additions": 5306,
+        "matrix_source_scalars": 1354,
+        "circuit_additions": 5306,
+        "circuit_ops": 6660
+      },
+      {
+        "additions": 4886,
+        "scalars": 1359,
+        "ops": 6245,
+        "forest_head_adds": 1819,
+        "independent_tree_cost": 17899,
+        "orientation": "direct",
+        "matrix_source_additions": 4886,
+        "matrix_source_scalars": 1359,
+        "circuit_additions": 6760,
+        "circuit_ops": 8119
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+0 (20, 12, 3, '1') {'jacobian_rank': 853, 'nullity_upper': 83, 'elementary_span': 82, 'excess': 1, 'tangent_witnesses': [{'exact_rational_lift': True, 'support': 3, 'residual': [0, 0, 0]}], 'flip': (20, 12, 3, '1')} seconds 1.6
+1 (10, 11, 1, '1') {'jacobian_rank': 853, 'nullity_upper': 83, 'elementary_span': 82, 'excess': 1, 'tangent_witnesses': [{'exact_rational_lift': True, 'support': 3, 'residual': [0, 0, 0]}], 'flip': (10, 11, 1, '1')} seconds 3.3
+2 (1, 2, 3, '-1') {'jacobian_rank': 851, 'nullity_upper': 85, 'elementary_span': 84, 'excess': 1, 'tangent_witnesses': [{'exact_rational_lift': True, 'support': 45, 'residual': [0, 8, 0]}], 'flip': (1, 2, 3, '-1')} seconds 4.9
+3 (4, 23, 2, '-1') {'jacobian_rank': 852, 'nullity_upper': 84, 'elementary_span': 84, 'excess': 0, 'flip': (4, 23, 2, '-1')} seconds 6.0
+4 (14, 13, 1, '1') {'jacobian_rank': 853, 'nullity_upper': 83, 'elementary_span': 82, 'excess': 1, 'tangent_witnesses': [{'exact_rational_lift': True, 'support': 3, 'residual': [0, 0, 0]}], 'flip': (14, 13, 1, '1')} seconds 7.7
+5 (13, 14, 1, '1') {'jacobian_rank': 852, 'nullity_upper': 84, 'elementary_span': 84, 'excess': 0, 'flip': (13, 14, 1, '1')} seconds 8.8
+6 (6, 22, 3, '-1') {'jacobian_rank': 853, 'nullity_upper': 83, 'elementary_span': 82, 'excess': 1, 'tangent_witnesses': [{'exact_rational_lift': True, 'support': 3, 'residual': [0, 0, 0]}], 'flip': (6, 22, 3, '-1')} seconds 10.8
+7 (2, 1, 3, '1') {'jacobian_rank': 853, 'nullity_upper': 83, 'elementary_span': 80, 'excess': 3, 'tangent_witnesses': [{'exact_rational_lift': True, 'support': 3, 'residual': [0, 0, 0]}, {'exact_rational_lift': True, 'support': 3, 'residual': [0, 0, 0]}, {'exact_rational_lift': True, 'support': 36, 'residual': [0, 4, 0]}], 'flip': (2, 1, 3, '1')} seconds 12.9
+8 (3, 17, 3, '1') {'jacobian_rank': 853, 'nullity_upper': 83, 'elementary_span': 82, 'excess': 1, 'tangent_witnesses': [{'exact_rational_lift': True, 'support': 3, 'residual': [0, 0, 0]}], 'flip': (3, 17, 3, '1')} seconds 15.1
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/edge_pair_fibre_neighbor_scout.py", line 121, in <module>
+    if __name__=='__main__':run(int(__import__('sys').argv[1]),int(__import__('sys').argv[2]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/edge_pair_fibre_neighbor_scout.py", line 116, in run
+    d,W=analyze(T);d['flip']=path;out.append(d)
+        ^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/edge_pair_fibre_neighbor_scout.py", line 88, in analyze
+    J=jac(T);H=nmod_mat(J.tolist(),P);r=H.rank();d=J.shape[1]-r;G=elementary(T);g=nmod_mat(G.tolist(),P).rank();assert g<=d
+                                                                                                                       ^^^^
+AssertionError

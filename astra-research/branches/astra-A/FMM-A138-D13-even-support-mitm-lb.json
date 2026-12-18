@@ -1,0 +1,34 @@
+{
+  "source_ast": "FMM-A135-D13-parity-support-min-lb.json",
+  "verified_relaxed_lower_bound": 5,
+  "checks": [
+    {
+      "seed": 55019,
+      "actual_small_equation_bits": [
+        800,
+        801,
+        802,
+        803,
+        804,
+        805,
+        806,
+        807,
+        808,
+        809,
+        810,
+        811
+      ],
+      "nonzero_syndrome_columns": 7239,
+      "stdout": [
+        "pairs 26006502 1016",
+        "unsat 1 1 0",
+        "unsat 2 1 1",
+        "unsat 3 155 154",
+        "unsat 4 59331 59176",
+        "timeout 5 44449792 44428945",
+        "lower 5 36001"
+      ]
+    }
+  ],
+  "scope": "Any true correction must satisfy this linear 64-bit projection of all source parity certificates. No solution in the projection is a rigorous lower bound for the full system."
+}

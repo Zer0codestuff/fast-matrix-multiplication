@@ -1,0 +1,2576 @@
+{
+  "14x16x16": {
+    "original_rank": 2099,
+    "new_rank": 2098,
+    "old_source": "14x16x16_m2099_Q.txt.gz",
+    "new_source": "14x16x16_m2098_triangle_bridge_Q.txt.gz",
+    "new_sha256": "5f51d48414e118a937e048bbd0c10ce530bc8cac0bdaffe8908ba05d703f0264",
+    "lost_indices": [
+      1945,
+      1949,
+      1950,
+      1951,
+      1956
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 2096,
+            "parents": [
+              1949,
+              1947
+            ],
+            "coeffs": [
+              "1",
+              "-2"
+            ]
+          },
+          {
+            "new_index": 2097,
+            "parents": [
+              "new:2096",
+              1945
+            ],
+            "coeffs": [
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 2096
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 2094,
+            "parents": [
+              1945,
+              1949
+            ],
+            "coeffs": [
+              "-24",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 2095,
+            "parents": [
+              1950,
+              1956
+            ],
+            "coeffs": [
+              "3",
+              "-2"
+            ]
+          },
+          {
+            "new_index": 2096,
+            "parents": [
+              1945,
+              1950
+            ],
+            "coeffs": [
+              "-8",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 2095
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 2098
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "16x18x18": {
+    "original_rank": 2877,
+    "new_rank": 2876,
+    "old_source": "16x18x18_m2877_Q.txt.gz",
+    "new_source": "16x18x18_m2876_triangle_bridge_Q.txt.gz",
+    "new_sha256": "2ee610150ce3f47a62aaa9c3322e8e7fee3a071a686a6f729a975b8f61a91335",
+    "lost_indices": [
+      2697,
+      2701,
+      2702,
+      2703,
+      2708
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 2874,
+            "parents": [
+              2701,
+              2699
+            ],
+            "coeffs": [
+              "1",
+              "-18"
+            ]
+          },
+          {
+            "new_index": 2875,
+            "parents": [
+              "new:2874",
+              2697
+            ],
+            "coeffs": [
+              "1/9",
+              "1/9"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 2874
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 2872,
+            "parents": [
+              2697,
+              2701
+            ],
+            "coeffs": [
+              "-28",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 2873,
+            "parents": [
+              2702,
+              2708
+            ],
+            "coeffs": [
+              "2",
+              "-9"
+            ]
+          },
+          {
+            "new_index": 2874,
+            "parents": [
+              2697,
+              2702
+            ],
+            "coeffs": [
+              "-252",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 2873
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 2876
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "17x20x20": {
+    "original_rank": 3754,
+    "new_rank": 3753,
+    "old_source": "17x20x20_m3754_Q.txt.gz",
+    "new_source": "17x20x20_m3753_triangle_bridge_Q.txt.gz",
+    "new_sha256": "1667663b19878916f9610128f5f739c5d412ba808a221864a79a8c4ecb736f0c",
+    "lost_indices": [
+      3548,
+      3552,
+      3553,
+      3554,
+      3559
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 3751,
+            "parents": [
+              3552,
+              3550
+            ],
+            "coeffs": [
+              "1",
+              "-10"
+            ]
+          },
+          {
+            "new_index": 3752,
+            "parents": [
+              "new:3751",
+              3548
+            ],
+            "coeffs": [
+              "1/5",
+              "1/5"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 3751
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 3749,
+            "parents": [
+              3548,
+              3552
+            ],
+            "coeffs": [
+              "-32",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 3750,
+            "parents": [
+              3553,
+              3559
+            ],
+            "coeffs": [
+              "1/2",
+              "-5/2"
+            ]
+          },
+          {
+            "new_index": 3751,
+            "parents": [
+              3548,
+              3553
+            ],
+            "coeffs": [
+              "-160",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 3750
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 3753
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "18x20x20": {
+    "original_rank": 3823,
+    "new_rank": 3822,
+    "old_source": "18x20x20_m3823_Q.txt.gz",
+    "new_source": "18x20x20_m3822_triangle_bridge_Q.txt.gz",
+    "new_sha256": "2ae914a724e75f2db0720c50d5c017a8f3798a2a2800b1f7f31591a9a2feac4a",
+    "lost_indices": [
+      3617,
+      3621,
+      3622,
+      3623,
+      3628
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 3820,
+            "parents": [
+              3621,
+              3619
+            ],
+            "coeffs": [
+              "1",
+              "-10"
+            ]
+          },
+          {
+            "new_index": 3821,
+            "parents": [
+              "new:3820",
+              3617
+            ],
+            "coeffs": [
+              "1/5",
+              "1/5"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 3820
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 3818,
+            "parents": [
+              3617,
+              3621
+            ],
+            "coeffs": [
+              "-32",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 3819,
+            "parents": [
+              3622,
+              3628
+            ],
+            "coeffs": [
+              "1/2",
+              "-5/2"
+            ]
+          },
+          {
+            "new_index": 3820,
+            "parents": [
+              3617,
+              3622
+            ],
+            "coeffs": [
+              "-160",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 3819
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 3822
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "18x22x22": {
+    "original_rank": 4769,
+    "new_rank": 4768,
+    "old_source": "18x22x22_m4769_Q.txt.gz",
+    "new_source": "18x22x22_m4768_triangle_bridge_Q.txt.gz",
+    "new_sha256": "504392b6d5e5e6c6eaeb4198c806d29b18a29dba1d5f169aed97d035c832f3eb",
+    "lost_indices": [
+      4545,
+      4549,
+      4550,
+      4551,
+      4556
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 4766,
+            "parents": [
+              4549,
+              4547
+            ],
+            "coeffs": [
+              "1",
+              "-22"
+            ]
+          },
+          {
+            "new_index": 4767,
+            "parents": [
+              "new:4766",
+              4545
+            ],
+            "coeffs": [
+              "1/11",
+              "1/11"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 4766
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 4764,
+            "parents": [
+              4545,
+              4549
+            ],
+            "coeffs": [
+              "-36",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 4765,
+            "parents": [
+              4550,
+              4556
+            ],
+            "coeffs": [
+              "6",
+              "-11"
+            ]
+          },
+          {
+            "new_index": 4766,
+            "parents": [
+              4545,
+              4550
+            ],
+            "coeffs": [
+              "-132",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 4765
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 4768
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "19x22x22": {
+    "original_rank": 4877,
+    "new_rank": 4876,
+    "old_source": "19x22x22_m4877_Q.txt.gz",
+    "new_source": "19x22x22_m4876_triangle_bridge_Q.txt.gz",
+    "new_sha256": "1198089de703a6c108ae19cb4e4fe35320cfb9c8a8132ae7e3b3ade312ba8f75",
+    "lost_indices": [
+      4645,
+      4649,
+      4650,
+      4651,
+      4656
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 4874,
+            "parents": [
+              4649,
+              4647
+            ],
+            "coeffs": [
+              "1",
+              "-22"
+            ]
+          },
+          {
+            "new_index": 4875,
+            "parents": [
+              "new:4874",
+              4645
+            ],
+            "coeffs": [
+              "1/11",
+              "1/11"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 4874
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 4872,
+            "parents": [
+              4645,
+              4649
+            ],
+            "coeffs": [
+              "-36",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 4873,
+            "parents": [
+              4650,
+              4656
+            ],
+            "coeffs": [
+              "6",
+              "-11"
+            ]
+          },
+          {
+            "new_index": 4874,
+            "parents": [
+              4645,
+              4650
+            ],
+            "coeffs": [
+              "-132",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 4873
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 4876
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "20x22x22": {
+    "original_rank": 4953,
+    "new_rank": 4952,
+    "old_source": "20x22x22_m4953_Q.txt.gz",
+    "new_source": "20x22x22_m4952_triangle_bridge_Q.txt.gz",
+    "new_sha256": "0709167109dc7e3fc186ac63d762bbf422d55cfe5943fba80c0fec369c99e9a2",
+    "lost_indices": [
+      4721,
+      4725,
+      4726,
+      4727,
+      4732
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 4950,
+            "parents": [
+              4725,
+              4723
+            ],
+            "coeffs": [
+              "1",
+              "-22"
+            ]
+          },
+          {
+            "new_index": 4951,
+            "parents": [
+              "new:4950",
+              4721
+            ],
+            "coeffs": [
+              "1/11",
+              "1/11"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 4950
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 4948,
+            "parents": [
+              4721,
+              4725
+            ],
+            "coeffs": [
+              "-36",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 4949,
+            "parents": [
+              4726,
+              4732
+            ],
+            "coeffs": [
+              "6",
+              "-11"
+            ]
+          },
+          {
+            "new_index": 4950,
+            "parents": [
+              4721,
+              4726
+            ],
+            "coeffs": [
+              "-132",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 4949
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 4952
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "20x24x24": {
+    "original_rank": 6083,
+    "new_rank": 6082,
+    "old_source": "20x24x24_m6083_Q.txt.gz",
+    "new_source": "20x24x24_m6082_triangle_bridge_Q.txt.gz",
+    "new_sha256": "87a41bdbe0cdc0e638b306b8facc5a4f652df7f169e2458c11512338b6800d00",
+    "lost_indices": [
+      5833,
+      5837,
+      5838,
+      5839,
+      5844
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 6080,
+            "parents": [
+              5837,
+              5835
+            ],
+            "coeffs": [
+              "1",
+              "-6"
+            ]
+          },
+          {
+            "new_index": 6081,
+            "parents": [
+              "new:6080",
+              5833
+            ],
+            "coeffs": [
+              "1/3",
+              "1/3"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 6080
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 6078,
+            "parents": [
+              5833,
+              5837
+            ],
+            "coeffs": [
+              "-40",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 6079,
+            "parents": [
+              5838,
+              5844
+            ],
+            "coeffs": [
+              "1",
+              "-24"
+            ]
+          },
+          {
+            "new_index": 6080,
+            "parents": [
+              5833,
+              5838
+            ],
+            "coeffs": [
+              "-120",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 6079
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 6082
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "21x24x24": {
+    "original_rank": 6200,
+    "new_rank": 6199,
+    "old_source": "21x24x24_m6200_Q.txt.gz",
+    "new_source": "21x24x24_m6199_triangle_bridge_Q.txt.gz",
+    "new_sha256": "d6da4e43383caf907d45a4481e1a48382c6bcc9fa88c5b7103b3083b20888029",
+    "lost_indices": [
+      5942,
+      5946,
+      5947,
+      5948,
+      5953
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 6197,
+            "parents": [
+              5946,
+              5944
+            ],
+            "coeffs": [
+              "1",
+              "-6"
+            ]
+          },
+          {
+            "new_index": 6198,
+            "parents": [
+              "new:6197",
+              5942
+            ],
+            "coeffs": [
+              "1/3",
+              "1/3"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 6197
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 6195,
+            "parents": [
+              5942,
+              5946
+            ],
+            "coeffs": [
+              "-40",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 6196,
+            "parents": [
+              5947,
+              5953
+            ],
+            "coeffs": [
+              "1",
+              "-24"
+            ]
+          },
+          {
+            "new_index": 6197,
+            "parents": [
+              5942,
+              5947
+            ],
+            "coeffs": [
+              "-120",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 6196
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 6199
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "21x26x26": {
+    "original_rank": 7513,
+    "new_rank": 7512,
+    "old_source": "21x26x26_m7513_Q.txt.gz",
+    "new_source": "21x26x26_m7512_triangle_bridge_Q.txt.gz",
+    "new_sha256": "d8a598f2e3a541180cea5153238d9b6d6b99e7891d416ae326804bf93bd29e9a",
+    "lost_indices": [
+      7237,
+      7241,
+      7242,
+      7243,
+      7248
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 7510,
+            "parents": [
+              7241,
+              7239
+            ],
+            "coeffs": [
+              "1",
+              "-26"
+            ]
+          },
+          {
+            "new_index": 7511,
+            "parents": [
+              "new:7510",
+              7237
+            ],
+            "coeffs": [
+              "1/13",
+              "1/13"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 7510
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 7508,
+            "parents": [
+              7237,
+              7241
+            ],
+            "coeffs": [
+              "-44",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 7509,
+            "parents": [
+              7242,
+              7248
+            ],
+            "coeffs": [
+              "2",
+              "-13"
+            ]
+          },
+          {
+            "new_index": 7510,
+            "parents": [
+              7237,
+              7242
+            ],
+            "coeffs": [
+              "-572",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 7509
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 7512
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "22x24x24": {
+    "original_rank": 6283,
+    "new_rank": 6282,
+    "old_source": "22x24x24_m6283_Q.txt.gz",
+    "new_source": "22x24x24_m6282_triangle_bridge_Q.txt.gz",
+    "new_sha256": "7a259f52118c3706417821aa0de93d339ad93517ddb73536e9a689b738431881",
+    "lost_indices": [
+      6025,
+      6029,
+      6030,
+      6031,
+      6036
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 6280,
+            "parents": [
+              6029,
+              6027
+            ],
+            "coeffs": [
+              "1",
+              "-6"
+            ]
+          },
+          {
+            "new_index": 6281,
+            "parents": [
+              "new:6280",
+              6025
+            ],
+            "coeffs": [
+              "1/3",
+              "1/3"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 6280
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 6278,
+            "parents": [
+              6025,
+              6029
+            ],
+            "coeffs": [
+              "-40",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 6279,
+            "parents": [
+              6030,
+              6036
+            ],
+            "coeffs": [
+              "1",
+              "-24"
+            ]
+          },
+          {
+            "new_index": 6280,
+            "parents": [
+              6025,
+              6030
+            ],
+            "coeffs": [
+              "-120",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 6279
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 6282
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "22x26x26": {
+    "original_rank": 7613,
+    "new_rank": 7612,
+    "old_source": "22x26x26_m7613_Q.txt.gz",
+    "new_source": "22x26x26_m7612_triangle_bridge_Q.txt.gz",
+    "new_sha256": "023b6e3377ef9c390d1bf918b38a5b5984cf7168dcd9b97bc7a62310c903ebb6",
+    "lost_indices": [
+      7337,
+      7341,
+      7342,
+      7343,
+      7348
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 7610,
+            "parents": [
+              7341,
+              7339
+            ],
+            "coeffs": [
+              "1",
+              "-26"
+            ]
+          },
+          {
+            "new_index": 7611,
+            "parents": [
+              "new:7610",
+              7337
+            ],
+            "coeffs": [
+              "1/13",
+              "1/13"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 7610
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 7608,
+            "parents": [
+              7337,
+              7341
+            ],
+            "coeffs": [
+              "-44",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 7609,
+            "parents": [
+              7342,
+              7348
+            ],
+            "coeffs": [
+              "2",
+              "-13"
+            ]
+          },
+          {
+            "new_index": 7610,
+            "parents": [
+              7337,
+              7342
+            ],
+            "coeffs": [
+              "-572",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 7609
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 7612
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "23x26x26": {
+    "original_rank": 7739,
+    "new_rank": 7738,
+    "old_source": "23x26x26_m7739_Q.txt.gz",
+    "new_source": "23x26x26_m7738_triangle_bridge_Q.txt.gz",
+    "new_sha256": "a5af059a5c9e2dabca7bd242c96a158806e69905713d57ded94188fb9a1576e4",
+    "lost_indices": [
+      7455,
+      7459,
+      7460,
+      7461,
+      7466
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 7736,
+            "parents": [
+              7459,
+              7457
+            ],
+            "coeffs": [
+              "1",
+              "-26"
+            ]
+          },
+          {
+            "new_index": 7737,
+            "parents": [
+              "new:7736",
+              7455
+            ],
+            "coeffs": [
+              "1/13",
+              "1/13"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 7736
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 7734,
+            "parents": [
+              7455,
+              7459
+            ],
+            "coeffs": [
+              "-44",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 7735,
+            "parents": [
+              7460,
+              7466
+            ],
+            "coeffs": [
+              "2",
+              "-13"
+            ]
+          },
+          {
+            "new_index": 7736,
+            "parents": [
+              7455,
+              7460
+            ],
+            "coeffs": [
+              "-572",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 7735
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 7738
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "23x28x28": {
+    "original_rank": 9268,
+    "new_rank": 9267,
+    "old_source": "23x28x28_m9268_Q.txt.gz",
+    "new_source": "23x28x28_m9267_triangle_bridge_Q.txt.gz",
+    "new_sha256": "b9e7f7bd9a93b34d3d4ebc0d1e9d61538e3dd68a05a394c88d52fd3c76d8537b",
+    "lost_indices": [
+      8966,
+      8970,
+      8971,
+      8972,
+      8977
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 9265,
+            "parents": [
+              8970,
+              8968
+            ],
+            "coeffs": [
+              "1",
+              "-14"
+            ]
+          },
+          {
+            "new_index": 9266,
+            "parents": [
+              "new:9265",
+              8966
+            ],
+            "coeffs": [
+              "1/7",
+              "1/7"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 9265
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 9263,
+            "parents": [
+              8966,
+              8970
+            ],
+            "coeffs": [
+              "-48",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 9264,
+            "parents": [
+              8971,
+              8977
+            ],
+            "coeffs": [
+              "3/16",
+              "-7/16"
+            ]
+          },
+          {
+            "new_index": 9265,
+            "parents": [
+              8966,
+              8971
+            ],
+            "coeffs": [
+              "-112",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 9264
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 9267
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "24x26x26": {
+    "original_rank": 7829,
+    "new_rank": 7828,
+    "old_source": "24x26x26_m7829_Q.txt.gz",
+    "new_source": "24x26x26_m7828_triangle_bridge_Q.txt.gz",
+    "new_sha256": "0cd63e03159982404293b21de956d3130de42eb3be3871ff53e40b5b50f18bed",
+    "lost_indices": [
+      7545,
+      7549,
+      7550,
+      7551,
+      7556
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 7826,
+            "parents": [
+              7549,
+              7547
+            ],
+            "coeffs": [
+              "1",
+              "-26"
+            ]
+          },
+          {
+            "new_index": 7827,
+            "parents": [
+              "new:7826",
+              7545
+            ],
+            "coeffs": [
+              "1/13",
+              "1/13"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 7826
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 7824,
+            "parents": [
+              7545,
+              7549
+            ],
+            "coeffs": [
+              "-44",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 7825,
+            "parents": [
+              7550,
+              7556
+            ],
+            "coeffs": [
+              "2",
+              "-13"
+            ]
+          },
+          {
+            "new_index": 7826,
+            "parents": [
+              7545,
+              7550
+            ],
+            "coeffs": [
+              "-572",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 7825
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 7828
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "24x28x28": {
+    "original_rank": 9375,
+    "new_rank": 9374,
+    "old_source": "24x28x28_m9375_Q.txt.gz",
+    "new_source": "24x28x28_m9374_triangle_bridge_Q.txt.gz",
+    "new_sha256": "515b5bc0f5d72b596e6728f28b6690e740115a2844da77066e00453fe2f3cf18",
+    "lost_indices": [
+      9073,
+      9077,
+      9078,
+      9079,
+      9084
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 9372,
+            "parents": [
+              9077,
+              9075
+            ],
+            "coeffs": [
+              "1",
+              "-14"
+            ]
+          },
+          {
+            "new_index": 9373,
+            "parents": [
+              "new:9372",
+              9073
+            ],
+            "coeffs": [
+              "1/7",
+              "1/7"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 9372
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 9370,
+            "parents": [
+              9073,
+              9077
+            ],
+            "coeffs": [
+              "-48",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 9371,
+            "parents": [
+              9078,
+              9084
+            ],
+            "coeffs": [
+              "3/16",
+              "-7/16"
+            ]
+          },
+          {
+            "new_index": 9372,
+            "parents": [
+              9073,
+              9078
+            ],
+            "coeffs": [
+              "-112",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 9371
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 9374
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "25x28x28": {
+    "original_rank": 9510,
+    "new_rank": 9509,
+    "old_source": "25x28x28_m9510_Q.txt.gz",
+    "new_source": "25x28x28_m9509_triangle_bridge_Q.txt.gz",
+    "new_sha256": "d7ab4653012f6e983130ea19d93d4aba644b356aa9f026be26ca395513a02eac",
+    "lost_indices": [
+      9200,
+      9204,
+      9205,
+      9206,
+      9211
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 9507,
+            "parents": [
+              9204,
+              9202
+            ],
+            "coeffs": [
+              "1",
+              "-14"
+            ]
+          },
+          {
+            "new_index": 9508,
+            "parents": [
+              "new:9507",
+              9200
+            ],
+            "coeffs": [
+              "1/7",
+              "1/7"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 9507
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 9505,
+            "parents": [
+              9200,
+              9204
+            ],
+            "coeffs": [
+              "-48",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 9506,
+            "parents": [
+              9205,
+              9211
+            ],
+            "coeffs": [
+              "3/16",
+              "-7/16"
+            ]
+          },
+          {
+            "new_index": 9507,
+            "parents": [
+              9200,
+              9205
+            ],
+            "coeffs": [
+              "-112",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 9506
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 9509
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "25x30x30": {
+    "original_rank": 11271,
+    "new_rank": 11270,
+    "old_source": "25x30x30_m11271_Q.txt.gz",
+    "new_source": "25x30x30_m11270_triangle_bridge_Q.txt.gz",
+    "new_sha256": "66ac05b53325f96a4b18aba78ca37e171fe950cf7cbda3a960837dfb10a6c9f1",
+    "lost_indices": [
+      10943,
+      10947,
+      10948,
+      10949,
+      10954
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 11268,
+            "parents": [
+              10947,
+              10945
+            ],
+            "coeffs": [
+              "1",
+              "-30"
+            ]
+          },
+          {
+            "new_index": 11269,
+            "parents": [
+              "new:11268",
+              10943
+            ],
+            "coeffs": [
+              "1/15",
+              "1/15"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 11268
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 11266,
+            "parents": [
+              10943,
+              10947
+            ],
+            "coeffs": [
+              "-52",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 11267,
+            "parents": [
+              10948,
+              10954
+            ],
+            "coeffs": [
+              "2",
+              "-15"
+            ]
+          },
+          {
+            "new_index": 11268,
+            "parents": [
+              10943,
+              10948
+            ],
+            "coeffs": [
+              "-780",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 11267
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 11270
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "26x28x28": {
+    "original_rank": 9607,
+    "new_rank": 9606,
+    "old_source": "26x28x28_m9607_Q.txt.gz",
+    "new_source": "26x28x28_m9606_triangle_bridge_Q.txt.gz",
+    "new_sha256": "e73a3f820572a8ba0bdd143a09aeb0d88e3a5987d8f265d9eea67e6e9241cd63",
+    "lost_indices": [
+      9297,
+      9301,
+      9302,
+      9303,
+      9308
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 9604,
+            "parents": [
+              9301,
+              9299
+            ],
+            "coeffs": [
+              "1",
+              "-14"
+            ]
+          },
+          {
+            "new_index": 9605,
+            "parents": [
+              "new:9604",
+              9297
+            ],
+            "coeffs": [
+              "1/7",
+              "1/7"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 9604
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 9602,
+            "parents": [
+              9297,
+              9301
+            ],
+            "coeffs": [
+              "-48",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 9603,
+            "parents": [
+              9302,
+              9308
+            ],
+            "coeffs": [
+              "3/16",
+              "-7/16"
+            ]
+          },
+          {
+            "new_index": 9604,
+            "parents": [
+              9297,
+              9302
+            ],
+            "coeffs": [
+              "-112",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 9603
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 9606
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "26x30x30": {
+    "original_rank": 11385,
+    "new_rank": 11384,
+    "old_source": "26x30x30_m11385_Q.txt.gz",
+    "new_source": "26x30x30_m11384_triangle_bridge_Q.txt.gz",
+    "new_sha256": "63038792c68cf003718f4cc95cfffe044e16a20d6e2ded809cb48ae6f527c3ac",
+    "lost_indices": [
+      11057,
+      11061,
+      11062,
+      11063,
+      11068
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 11382,
+            "parents": [
+              11061,
+              11059
+            ],
+            "coeffs": [
+              "1",
+              "-30"
+            ]
+          },
+          {
+            "new_index": 11383,
+            "parents": [
+              "new:11382",
+              11057
+            ],
+            "coeffs": [
+              "1/15",
+              "1/15"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 11382
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 11380,
+            "parents": [
+              11057,
+              11061
+            ],
+            "coeffs": [
+              "-52",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 11381,
+            "parents": [
+              11062,
+              11068
+            ],
+            "coeffs": [
+              "2",
+              "-15"
+            ]
+          },
+          {
+            "new_index": 11382,
+            "parents": [
+              11057,
+              11062
+            ],
+            "coeffs": [
+              "-780",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 11381
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 11384
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "27x30x30": {
+    "original_rank": 11529,
+    "new_rank": 11528,
+    "old_source": "27x30x30_m11529_Q.txt.gz",
+    "new_source": "27x30x30_m11528_triangle_bridge_Q.txt.gz",
+    "new_sha256": "ff1c3a611ccb0d734610b1b69306ab8e7ba56bea22737eff14ee629aa21abaa3",
+    "lost_indices": [
+      11193,
+      11197,
+      11198,
+      11199,
+      11204
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 11526,
+            "parents": [
+              11197,
+              11195
+            ],
+            "coeffs": [
+              "1",
+              "-30"
+            ]
+          },
+          {
+            "new_index": 11527,
+            "parents": [
+              "new:11526",
+              11193
+            ],
+            "coeffs": [
+              "1/15",
+              "1/15"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 11526
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 11524,
+            "parents": [
+              11193,
+              11197
+            ],
+            "coeffs": [
+              "-52",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 11525,
+            "parents": [
+              11198,
+              11204
+            ],
+            "coeffs": [
+              "2",
+              "-15"
+            ]
+          },
+          {
+            "new_index": 11526,
+            "parents": [
+              11193,
+              11198
+            ],
+            "coeffs": [
+              "-780",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 11525
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 11528
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "27x32x32": {
+    "original_rank": 13538,
+    "new_rank": 13537,
+    "old_source": "27x32x32_m13538_Q.txt.gz",
+    "new_source": "27x32x32_m13537_triangle_bridge_Q.txt.gz",
+    "new_sha256": "6a818e1b8b23d71781be9c00e37c252020fe85c724830413ccaa41c9c377bc1e",
+    "lost_indices": [
+      13184,
+      13188,
+      13189,
+      13190,
+      13195
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 13535,
+            "parents": [
+              13188,
+              13186
+            ],
+            "coeffs": [
+              "1",
+              "-4"
+            ]
+          },
+          {
+            "new_index": 13536,
+            "parents": [
+              "new:13535",
+              13184
+            ],
+            "coeffs": [
+              "1/2",
+              "1/2"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 13535
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 13533,
+            "parents": [
+              13184,
+              13188
+            ],
+            "coeffs": [
+              "-56",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 13534,
+            "parents": [
+              13189,
+              13195
+            ],
+            "coeffs": [
+              "1",
+              "-2"
+            ]
+          },
+          {
+            "new_index": 13535,
+            "parents": [
+              13184,
+              13189
+            ],
+            "coeffs": [
+              "-56",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 13534
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 13537
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "28x30x30": {
+    "original_rank": 11633,
+    "new_rank": 11632,
+    "old_source": "28x30x30_m11633_Q.txt.gz",
+    "new_source": "28x30x30_m11632_triangle_bridge_Q.txt.gz",
+    "new_sha256": "782ae2ccbb8340807650fd386c671087b5aa9b4de8b612a2425adfb60dd971bf",
+    "lost_indices": [
+      11297,
+      11301,
+      11302,
+      11303,
+      11308
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 11630,
+            "parents": [
+              11301,
+              11299
+            ],
+            "coeffs": [
+              "1",
+              "-30"
+            ]
+          },
+          {
+            "new_index": 11631,
+            "parents": [
+              "new:11630",
+              11297
+            ],
+            "coeffs": [
+              "1/15",
+              "1/15"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 11630
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 11628,
+            "parents": [
+              11297,
+              11301
+            ],
+            "coeffs": [
+              "-52",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 11629,
+            "parents": [
+              11302,
+              11308
+            ],
+            "coeffs": [
+              "2",
+              "-15"
+            ]
+          },
+          {
+            "new_index": 11630,
+            "parents": [
+              11297,
+              11302
+            ],
+            "coeffs": [
+              "-780",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 11629
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 11632
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "28x32x32": {
+    "original_rank": 13659,
+    "new_rank": 13658,
+    "old_source": "28x32x32_m13659_Q.txt.gz",
+    "new_source": "28x32x32_m13658_triangle_bridge_Q.txt.gz",
+    "new_sha256": "82e87aa665a00d236c630e553f0dfabb35a7824188a90251891cbacca0233b55",
+    "lost_indices": [
+      13305,
+      13309,
+      13310,
+      13311,
+      13316
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 13656,
+            "parents": [
+              13309,
+              13307
+            ],
+            "coeffs": [
+              "1",
+              "-4"
+            ]
+          },
+          {
+            "new_index": 13657,
+            "parents": [
+              "new:13656",
+              13305
+            ],
+            "coeffs": [
+              "1/2",
+              "1/2"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 13656
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 13654,
+            "parents": [
+              13305,
+              13309
+            ],
+            "coeffs": [
+              "-56",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 13655,
+            "parents": [
+              13310,
+              13316
+            ],
+            "coeffs": [
+              "1",
+              "-2"
+            ]
+          },
+          {
+            "new_index": 13656,
+            "parents": [
+              13305,
+              13310
+            ],
+            "coeffs": [
+              "-56",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 13655
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 13658
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "29x32x32": {
+    "original_rank": 13812,
+    "new_rank": 13811,
+    "old_source": "29x32x32_m13812_Q.txt.gz",
+    "new_source": "29x32x32_m13811_triangle_bridge_Q.txt.gz",
+    "new_sha256": "3e64714cd68d11a2b02f94969ac5eab2adf0b9569e0e8542f4a5ac812fc036b6",
+    "lost_indices": [
+      13450,
+      13454,
+      13455,
+      13456,
+      13461
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 13809,
+            "parents": [
+              13454,
+              13452
+            ],
+            "coeffs": [
+              "1",
+              "-4"
+            ]
+          },
+          {
+            "new_index": 13810,
+            "parents": [
+              "new:13809",
+              13450
+            ],
+            "coeffs": [
+              "1/2",
+              "1/2"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 13809
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 13807,
+            "parents": [
+              13450,
+              13454
+            ],
+            "coeffs": [
+              "-56",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 13808,
+            "parents": [
+              13455,
+              13461
+            ],
+            "coeffs": [
+              "1",
+              "-2"
+            ]
+          },
+          {
+            "new_index": 13809,
+            "parents": [
+              13450,
+              13455
+            ],
+            "coeffs": [
+              "-56",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 13808
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 13811
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  },
+  "30x32x32": {
+    "original_rank": 13923,
+    "new_rank": 13922,
+    "old_source": "30x32x32_m13923_Q.txt.gz",
+    "new_source": "30x32x32_m13922_triangle_bridge_Q.txt.gz",
+    "new_sha256": "3aa98942ba57c8e6c7d54a99ae411a0ead8195a98046d7194a0dea77a9031630",
+    "lost_indices": [
+      13561,
+      13565,
+      13566,
+      13567,
+      13572
+    ],
+    "number_removed": 5,
+    "number_added": 4,
+    "novel_counts": [
+      2,
+      3,
+      0
+    ],
+    "recipes": [
+      {
+        "novel_recipes": [
+          {
+            "new_index": 13920,
+            "parents": [
+              13565,
+              13563
+            ],
+            "coeffs": [
+              "1",
+              "-4"
+            ]
+          },
+          {
+            "new_index": 13921,
+            "parents": [
+              "new:13920",
+              13561
+            ],
+            "coeffs": [
+              "1/2",
+              "1/2"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 13920
+      },
+      {
+        "novel_recipes": [
+          {
+            "new_index": 13918,
+            "parents": [
+              13561,
+              13565
+            ],
+            "coeffs": [
+              "-56",
+              "-1"
+            ]
+          },
+          {
+            "new_index": 13919,
+            "parents": [
+              13566,
+              13572
+            ],
+            "coeffs": [
+              "1",
+              "-2"
+            ]
+          },
+          {
+            "new_index": 13920,
+            "parents": [
+              13561,
+              13566
+            ],
+            "coeffs": [
+              "-56",
+              "-1"
+            ]
+          }
+        ],
+        "missing": [],
+        "proportional_or_duplicate": 13919
+      },
+      {
+        "novel_recipes": [],
+        "missing": [],
+        "proportional_or_duplicate": 13922
+      }
+    ],
+    "missing": 0,
+    "additions_overhead": 4,
+    "scaling_overhead": 9,
+    "linear_overhead": 13
+  }
+}

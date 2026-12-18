@@ -1,0 +1,17 @@
+# FMM-F36. Risultati locali nella fibra residua dura 11³ dei cinque rilasci
+
+La fibra si riferisce ai rilasci `[0,1,2,20,28]`; per il problema binario principale è ancora in [21,22] (F34). Nessuno dei risultati locali qui sotto decide il rango globale di quella fibra.
+
+## Additività completa nell'interfaccia dei difetti 2³
+
+Gli spazi generati dai cinque fattori originari in ciascun modo hanno dimensione cinque; il loro tensore G è quindi diagonalizzato a cinque prodotti. L'intersezione di ciascuno di questi spazi con lo spazio nativo ha dimensione due: sono le differenze delle due coppie che hanno lo stesso fattore nel quoziente esterno. **Per ciascuno dei 256 tensori H supportati sul prodotto di questi tre spazi di intersezione 2×2×2, rank(G+H)=5+rank(H) su F₂.** I 27 H di rango 1, 162 di rango 2 e 66 di rango 3 sono certificati rispettivamente da un pencil di dimensione 5 con zero/una/due direzioni extra. Il caso H=0 è quello diagonale noto. Questo non si estende automaticamente a H sul cubo nativo completo.
+
+## Sostituzioni di piccola portata vicino al seed rank22
+
+Prendiamo i cinque prodotti rilasciati insieme ai 17 del seed 0 dalla popolazione intera F21 ridotta mod2. Una compressione locale a rank21 deve cambiare tutti i cinque rilasci (F33/F34) e **almeno otto dei 17 termini nativi** in questo seed. Ciò segue dal controllo esatto di tutti i sottoinsiemi formati dai cinque più r termini nativi con r≤7. Per r≤6 bastano rango di flattening e dizionario di pencil con slack al massimo uno. Per r=7, 17 sottoinsiemi a slack due (nelle rispettive massime flattening) restano dopo i primi tagli, e sono tutti esclusi dal dizionario a due direzioni. I log `residual_release5_subset_pencil_fast_201_0_8.log` (righe `summary 0` fino a `summary 7`) e `residual_release5_subset_slack2_201_0_7.log` sono il replay. Non si presume che un altro seed abbia la stessa rigidità.
+
+**Dizionario esatto.** Se il pencil W di dimensione d è generato da ≤d+k dyad, lo span H dei dyad contiene W e la sua immagine nel quoziente ha dimensione ≤k. Per k=0, basta enumerare i dyad in W. Per k=1, tutti i bucket (classi modulo W) con almeno due dyad si ricostruiscono esattamente dalle matrici nonzero di rango ≤2 di W, perché la differenza di due dyad ha rango al massimo 2. Ogni differenza di rango due ha sei split ordinati, e ogni differenza di rango uno si scinde condividendo A o B. Un bucket con un solo dyad non può bastare quando i dyad in W non generano W. Per k=2, si esaminano i piani di sindromi con almeno due bucket di cardinalità ≥2 usando le loro somme e ricostruendo l'eventuale singleton. Nei casi con esattamente un bucket pesante, le due classi singleton sommano a esso, quindi si enumerano gli split di tutte le matrici di rango ≤2 del suo coset. Se tre bucket singleton potessero bastare, il tester non conclude; nessuno dei 17 casi r=7, né i casi del blocco precedente, dipende da tale scappatoia.
+
+## Ricerca positiva
+
+80 semi rank22 verificati esattamente nella forma 11³. I primi giri flip ordinari e quelli con riduzione lineare multilaterale non hanno ottenuto rank21. La ricerca costo variabile sui 13 prodotti del core 6³ seleziona 14 famiglie di triple proiettate, ottenute dall'orbita binaria rank17. I tre bordi hanno tutti i lower bound di modo (1,1,1), insufficienti da soli. La regressione SAT con 9 extra riesce e verifica il target rank22 esattamente; i tentativi con 8 extra sono limitati e vanno interpretati soltanto secondo i rispettivi output, non come esclusioni.

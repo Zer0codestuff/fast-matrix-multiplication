@@ -1,0 +1,53 @@
+{
+  "format": [
+    7,
+    7,
+    9
+  ],
+  "input_candidates": [
+    "../../../.local/ref/FastMatrixMultiplication/schemes/known/MerlijnW70_fmm_schemes/7x7x9_m314_ZT.json",
+    "FMM-A152-native314-pool-1.txt",
+    "FMM-A152-native314-pool-10.txt",
+    "FMM-A152-native314-pool-11.txt",
+    "FMM-A152-native314-pool-12.txt",
+    "FMM-A152-native314-pool-13.txt",
+    "FMM-A152-native314-pool-14.txt",
+    "FMM-A152-native314-pool-2.txt",
+    "FMM-A152-native314-pool-3.txt",
+    "FMM-A152-native314-pool-4.txt",
+    "FMM-A152-native314-pool-5.txt",
+    "FMM-A152-native314-pool-6.txt",
+    "FMM-A152-native314-pool-7.txt",
+    "FMM-A152-native314-pool-8.txt",
+    "FMM-A152-native314-pool-9.txt"
+  ],
+  "results": [
+    {
+      "native_sources": 1,
+      "native_primitive_directions": 314,
+      "d13_primitive_directions": 313,
+      "exact_shared_primitive_directions": 0,
+      "native_rational_rank": 314,
+      "combined_rational_rank": 626,
+      "native_distinct_coordinate_rows": 3086,
+      "combined_distinct_coordinate_rows": 18572,
+      "d13_quotient_nullity": 1,
+      "only_residual_relation_is_full_d13": true,
+      "nonintegral_d13_weights": 35
+    },
+    {
+      "native_sources": 15,
+      "native_primitive_directions": 1348,
+      "d13_primitive_directions": 313,
+      "exact_shared_primitive_directions": 0,
+      "native_rational_rank": 521,
+      "combined_rational_rank": 832,
+      "native_distinct_coordinate_rows": 4275,
+      "combined_distinct_coordinate_rows": 20758,
+      "d13_quotient_nullity": 2,
+      "only_residual_relation_is_full_d13": false,
+      "nonintegral_d13_weights": 35
+    }
+  ],
+  "scope": "Exact rational column ranks of primitive rank-one product tensors. Any single quotient kernel line is the known full D13 coefficient vector; arbitrary integer rescaling of its supports cannot partially blend them."
+}

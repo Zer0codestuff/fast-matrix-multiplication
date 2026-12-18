@@ -1,0 +1,7697 @@
+[
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      0,
+      1
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      0,
+      2
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      0,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            4,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 31,
+          "failed_collinearity": 1,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      0,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      0,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      0,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            4
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      0,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": true,
+          "forbidden_pins": [
+            4,
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 0,
+          "failed_collinearity": 0,
+          "tested_mask_count": 1,
+          "support": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            8
+          ],
+          "line_classes": [
+            1,
+            2,
+            8,
+            68,
+            256
+          ]
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            8
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      0,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": true,
+          "forbidden_pins": [
+            4,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 0,
+          "failed_collinearity": 0,
+          "tested_mask_count": 1,
+          "support": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "line_classes": [
+            1,
+            2,
+            8,
+            68,
+            160
+          ]
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      1,
+      2
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      1,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      1,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            4,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            4,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      1,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      1,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            4
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      1,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 123,
+          "failed_collinearity": 5,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            8
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      1,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      2,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      2,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 961,
+          "failed_collinearity": 63,
+          "tested_mask_count": 1024
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      2,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      2,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      2,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 121,
+          "failed_collinearity": 7,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            8
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 472,
+          "failed_collinearity": 40,
+          "tested_mask_count": 512
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      2,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 236,
+          "failed_collinearity": 20,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 472,
+          "failed_collinearity": 40,
+          "tested_mask_count": 512
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      3,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      3,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      3,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      3,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      3,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      4,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4,
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      4,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 512,
+          "failed_collinearity": 0,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      4,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      4,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": true,
+          "forbidden_pins": [
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 0,
+          "failed_collinearity": 0,
+          "tested_mask_count": 1,
+          "support": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "line_classes": [
+            4,
+            17,
+            72,
+            162
+          ]
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      5,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      5,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 62,
+          "failed_collinearity": 2,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      5,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 122,
+          "failed_collinearity": 6,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      7,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            8
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      7,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": true,
+          "forbidden_pins": [
+            3,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 0,
+          "failed_collinearity": 0,
+          "tested_mask_count": 1,
+          "support": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "line_classes": [
+            2,
+            4,
+            16,
+            33,
+            192
+          ]
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 240,
+          "failed_collinearity": 16,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      6,
+      9,
+      11
+    ],
+    "fix": [
+      8,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      1
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      2
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 31,
+          "failed_collinearity": 1,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            4,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            4
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": true,
+          "forbidden_pins": [
+            4,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 0,
+          "failed_collinearity": 0,
+          "tested_mask_count": 1,
+          "support": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "line_classes": [
+            1,
+            2,
+            8,
+            68,
+            160
+          ]
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      2
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 245,
+          "failed_collinearity": 11,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 961,
+          "failed_collinearity": 63,
+          "tested_mask_count": 1024
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 243,
+          "failed_collinearity": 13,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 491,
+          "failed_collinearity": 21,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 512,
+          "failed_collinearity": 0,
+          "tested_mask_count": 512
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": true,
+          "forbidden_pins": [
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 0,
+          "failed_collinearity": 0,
+          "tested_mask_count": 1,
+          "support": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "line_classes": [
+            4,
+            17,
+            72,
+            162
+          ]
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 123,
+          "failed_collinearity": 5,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      6,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      6,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_ZT.json",
+    "side": "X",
+    "support": [
+      8,
+      10,
+      11
+    ],
+    "fix": [
+      7,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 2,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": true,
+          "forbidden_pins": [
+            3,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 0,
+          "failed_collinearity": 0,
+          "tested_mask_count": 1,
+          "support": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "line_classes": [
+            2,
+            4,
+            16,
+            33,
+            192
+          ]
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      0,
+      2
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 243,
+          "failed_collinearity": 13,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      0,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            5,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      0,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            3,
+            6
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            5,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      0,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4,
+            6
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      0,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            5,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      0,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      0,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      0,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 243,
+          "failed_collinearity": 13,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      2,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      2,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      2,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            4,
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      2,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            4,
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      2,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      2,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      2,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      3,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      3,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      3,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      3,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            4,
+            5,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      3,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      3,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            4,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      4,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      4,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      4,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      4,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      4,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      5,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      5,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            4,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      5,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            4,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      5,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      6,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      6,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      6,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      8,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      8,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            6,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      1,
+      7,
+      11
+    ],
+    "fix": [
+      9,
+      10
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            4,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      1
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 243,
+          "failed_collinearity": 13,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            4,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            3,
+            6
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4,
+            6
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 243,
+          "failed_collinearity": 13,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            4,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            4,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      1,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            3,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            4,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            4,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            6
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            3,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            4,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            3,
+            4,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      6,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            5,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      6,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      6,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            4,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      7,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      7,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            4,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "X",
+    "support": [
+      2,
+      10,
+      11
+    ],
+    "fix": [
+      8,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      2
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 243,
+          "failed_collinearity": 13,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            4,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            6,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            3,
+            6
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            4,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            6,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 243,
+          "failed_collinearity": 13,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      0,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            2,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 16,
+          "failed_collinearity": 0,
+          "tested_mask_count": 16
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            3,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 128,
+          "failed_collinearity": 0,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      3
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            4,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            2,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            4,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      2,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            6,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      4
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            4,
+            6,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            4,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            4,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      3,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      5
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            6,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            4,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            6,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            3,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            7,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            4,
+            5,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      4,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      6
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 1,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            3,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      5,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            3,
+            4
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 256,
+          "failed_collinearity": 0,
+          "tested_mask_count": 256
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      6,
+      7
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            5,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      6,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      6,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 8,
+          "failed_collinearity": 0,
+          "tested_mask_count": 8
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 64,
+          "failed_collinearity": 0,
+          "tested_mask_count": 64
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      7,
+      8
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            6,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      7,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "limit": 4,
+      "dsu": [
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 32,
+          "failed_collinearity": 0,
+          "tested_mask_count": 32
+        },
+        {
+          "possible": false,
+          "forbidden_pins": [
+            1,
+            4,
+            9
+          ],
+          "conflicting_rank_bounds": 0,
+          "failed_cardinality": 124,
+          "failed_collinearity": 4,
+          "tested_mask_count": 128
+        }
+      ]
+    }
+  },
+  {
+    "src": "2x2x3_m11_cr17_f6_cn26_ZT_reduced.json",
+    "side": "Z",
+    "support": [
+      1,
+      10,
+      11
+    ],
+    "fix": [
+      8,
+      9
+    ],
+    "result": {
+      "generic": "unsat",
+      "exception_count": 0,
+      "special_u": [],
+      "reason": "even space has rank<6 identically",
+      "limit": 4
+    }
+  }
+]

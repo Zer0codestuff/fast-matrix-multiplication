@@ -1,0 +1,510 @@
+{
+  "d": 19,
+  "source_rank": 21699,
+  "rank_reduction": 4,
+  "source": "E20-B1-rational-pair-kernel-certification-d19-from1000000007.json",
+  "changes": [
+    {
+      "mode": 1,
+      "pivots": [
+        {
+          "pivot": [
+            "boundary",
+            [
+              0
+            ],
+            12
+          ],
+          "source_index": 21486,
+          "touched": 18574,
+          "categories": [
+            [
+              "boundary",
+              0,
+              79
+            ],
+            [
+              "boundary",
+              1,
+              208
+            ],
+            [
+              "center",
+              0,
+              6
+            ],
+            [
+              "edge",
+              0,
+              32
+            ],
+            [
+              "edge",
+              1,
+              364
+            ],
+            [
+              "edge",
+              2,
+              468
+            ],
+            [
+              "triangle",
+              0,
+              242
+            ],
+            [
+              "triangle",
+              1,
+              2821
+            ],
+            [
+              "triangle",
+              2,
+              6552
+            ],
+            [
+              "triangle",
+              3,
+              3432
+            ],
+            [
+              "triangle_cube",
+              0,
+              80
+            ],
+            [
+              "triangle_cube",
+              1,
+              962
+            ],
+            [
+              "triangle_cube",
+              2,
+              2184
+            ],
+            [
+              "triangle_cube",
+              3,
+              1144
+            ]
+          ],
+          "coefficients": [
+            [
+              "-289/18",
+              1
+            ],
+            [
+              "-19/2",
+              36
+            ],
+            [
+              "-3",
+              36
+            ],
+            [
+              "-2",
+              14
+            ],
+            [
+              "-1",
+              13206
+            ],
+            [
+              "1",
+              5043
+            ],
+            [
+              "2",
+              237
+            ],
+            [
+              "289/18",
+              1
+            ]
+          ]
+        },
+        {
+          "pivot": [
+            "boundary",
+            [
+              1
+            ],
+            8
+          ],
+          "source_index": 21508,
+          "touched": 81,
+          "categories": [
+            [
+              "edge",
+              0,
+              4
+            ],
+            [
+              "edge",
+              1,
+              13
+            ],
+            [
+              "triangle",
+              0,
+              9
+            ],
+            [
+              "triangle",
+              1,
+              39
+            ],
+            [
+              "triangle_cube",
+              0,
+              3
+            ],
+            [
+              "triangle_cube",
+              1,
+              13
+            ]
+          ],
+          "coefficients": [
+            [
+              "-1",
+              17
+            ],
+            [
+              "1",
+              64
+            ]
+          ]
+        },
+        {
+          "pivot": [
+            "boundary",
+            [
+              1
+            ],
+            11
+          ],
+          "source_index": 21511,
+          "touched": 81,
+          "categories": [
+            [
+              "edge",
+              0,
+              4
+            ],
+            [
+              "edge",
+              1,
+              13
+            ],
+            [
+              "triangle",
+              0,
+              9
+            ],
+            [
+              "triangle",
+              1,
+              39
+            ],
+            [
+              "triangle_cube",
+              0,
+              3
+            ],
+            [
+              "triangle_cube",
+              1,
+              13
+            ]
+          ],
+          "coefficients": [
+            [
+              "-1",
+              64
+            ],
+            [
+              "1",
+              17
+            ]
+          ]
+        }
+      ],
+      "lift": null,
+      "fold": {
+        "patched": 14936,
+        "shared_roots": 891,
+        "groups": {
+          "151": 1,
+          "92": 1,
+          "65": 1,
+          "52": 1,
+          "36": 2,
+          "34": 10,
+          "33": 26,
+          "32": 60,
+          "29": 13,
+          "26": 79,
+          "24": 286,
+          "19": 7,
+          "18": 4,
+          "13": 72,
+          "12": 26,
+          "10": 1,
+          "6": 4,
+          "4": 11,
+          "3": 1,
+          "2": 272,
+          "1": 13
+        },
+        "levels": {
+          "1": 5500,
+          "2": 8839,
+          "3": 64,
+          "0": 533
+        },
+        "paths_considered": 73664,
+        "new_tape_nodes": 24276
+      },
+      "beta": {
+        "beta_shift": [
+          "1/3",
+          "0",
+          "0"
+        ],
+        "restore": "rc",
+        "beta_columns": 13,
+        "restored_nodes": 160,
+        "pure_matched": 4576,
+        "pure_residual": 0,
+        "updates_absorbed": 4576,
+        "residual_terms": 14936
+      }
+    },
+    {
+      "mode": 2,
+      "pivots": [
+        {
+          "pivot": [
+            "boundary",
+            [
+              1
+            ],
+            1
+          ],
+          "source_index": 21501,
+          "touched": 12132,
+          "categories": [
+            [
+              "boundary",
+              0,
+              52
+            ],
+            [
+              "boundary",
+              1,
+              234
+            ],
+            [
+              "center",
+              0,
+              6
+            ],
+            [
+              "edge",
+              0,
+              24
+            ],
+            [
+              "edge",
+              1,
+              312
+            ],
+            [
+              "edge",
+              2,
+              624
+            ],
+            [
+              "triangle",
+              0,
+              48
+            ],
+            [
+              "triangle",
+              1,
+              936
+            ],
+            [
+              "triangle",
+              2,
+              3744
+            ],
+            [
+              "triangle",
+              3,
+              3432
+            ],
+            [
+              "triangle_cube",
+              0,
+              16
+            ],
+            [
+              "triangle_cube",
+              1,
+              312
+            ],
+            [
+              "triangle_cube",
+              2,
+              1248
+            ],
+            [
+              "triangle_cube",
+              3,
+              1144
+            ]
+          ],
+          "coefficients": [
+            [
+              "-289/6",
+              1
+            ],
+            [
+              "-19/2",
+              32
+            ],
+            [
+              "-3",
+              48
+            ],
+            [
+              "-1",
+              8735
+            ],
+            [
+              "1",
+              2819
+            ],
+            [
+              "3",
+              496
+            ],
+            [
+              "289/6",
+              1
+            ]
+          ]
+        }
+      ],
+      "lift": null,
+      "fold": {
+        "patched": 14368,
+        "shared_roots": 805,
+        "groups": {
+          "871": 1,
+          "148": 1,
+          "128": 1,
+          "78": 1,
+          "52": 18,
+          "48": 78,
+          "34": 13,
+          "32": 1,
+          "30": 15,
+          "29": 26,
+          "28": 52,
+          "26": 33,
+          "24": 130,
+          "16": 2,
+          "15": 4,
+          "13": 14,
+          "12": 26,
+          "2": 376,
+          "1": 13
+        },
+        "levels": {
+          "1": 6534,
+          "2": 7248,
+          "0": 584,
+          "3": 2
+        },
+        "paths_considered": 71794,
+        "new_tape_nodes": 21847
+      },
+      "beta": {
+        "beta_shift": [
+          "1/3"
+        ],
+        "restore": "rc",
+        "beta_columns": 13,
+        "restored_nodes": 152,
+        "pure_matched": 4576,
+        "pure_residual": 0,
+        "updates_absorbed": 4576,
+        "residual_terms": 14368
+      }
+    }
+  ],
+  "profile": {
+    "archive": "32x38x37_m21695_Q_B60_Epair-compiled-fold-betarc.txt.gz",
+    "sha256_uncompressed": "33d7414654ededcf119538cd0c5061c51cdb9a0a71f557ca2021be37fbd70e8f",
+    "shape": [
+      32,
+      38,
+      37
+    ],
+    "products": 21695,
+    "linear": 166952,
+    "phase": [
+      46879,
+      49730,
+      70343
+    ],
+    "mode": "proportion",
+    "stats": {
+      "tape": "merge",
+      "deleted": 0,
+      "vanish_by_leg": {},
+      "zero_candidates": [
+        0,
+        0,
+        0
+      ],
+      "exact_zero_distinct": [
+        0,
+        0,
+        0
+      ],
+      "merge": [
+        {
+          "equal": 1874,
+          "proportion": 994,
+          "zero": 89,
+          "collision": 0
+        },
+        {
+          "equal": 167,
+          "proportion": 1013,
+          "zero": 18,
+          "collision": 0
+        },
+        {
+          "equal": 997,
+          "proportion": 1112,
+          "zero": 40,
+          "collision": 0
+        }
+      ],
+      "groups": []
+    },
+    "dense_output_checks": 3552,
+    "drop": [
+      [],
+      [],
+      []
+    ],
+    "shear": null
+  }
+}

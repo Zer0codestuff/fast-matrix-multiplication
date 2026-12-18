@@ -1,0 +1,231 @@
+{
+  "exact_parameter_condition": "s=1\u2212t/4=\u00b13^k (terms 3 and 96 include s/9 and 1/s)",
+  "possible_integer_penalty_formula": "terms 3,96,207,278,283: max(2,2\u2212k),max(2,k),max(0,k\u22121),max(2,k,2\u2212k),max(0,2\u2212k)",
+  "witnesses": [
+    {
+      "term": 3,
+      "scaled_Laurent_content": [
+        0,
+        1,
+        1
+      ],
+      "num_primitive_coefficients": 34,
+      "examples": {
+        "0": "-4*s**2 + 12*s",
+        "1": "-s",
+        "2": "s**2"
+      }
+    },
+    {
+      "term": 96,
+      "scaled_Laurent_content": [
+        9,
+        1,
+        0
+      ],
+      "num_primitive_coefficients": 28,
+      "examples": {
+        "0": "9",
+        "1": "-s",
+        "2": "20*s - 72"
+      }
+    },
+    {
+      "term": 207,
+      "scaled_Laurent_content": [
+        27,
+        9,
+        0
+      ],
+      "num_primitive_coefficients": 18,
+      "examples": {
+        "0": "-27",
+        "1": "-9*s",
+        "2": "36*s"
+      }
+    },
+    {
+      "term": 278,
+      "scaled_Laurent_content": [
+        9,
+        1,
+        1
+      ],
+      "num_primitive_coefficients": 102,
+      "examples": {
+        "0": "9",
+        "1": "-s",
+        "2": "-s**2"
+      }
+    },
+    {
+      "term": 283,
+      "scaled_Laurent_content": [
+        0,
+        9,
+        1
+      ],
+      "num_primitive_coefficients": 26,
+      "examples": {
+        "0": "-8*s**2 + 72*s",
+        "1": "9*s",
+        "2": "s**2"
+      }
+    }
+  ],
+  "exact_minimum": [
+    5,
+    4,
+    7
+  ],
+  "substitutions": [
+    {
+      "k": 1,
+      "sign": -1,
+      "t": "16",
+      "local_exponents": [
+        2,
+        2,
+        0,
+        2,
+        1
+      ],
+      "verified": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          3404,
+          3066,
+          2695
+        ],
+        "naive_additions_total": 9165,
+        "output_support": 63,
+        "tensor_updates": 291017,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "Z[1/3]",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 9,
+        "bound_on_abs_cleared_residual": 20532,
+        "backend": "uint64 + exact bound"
+      },
+      "sha": "e111662907c0c0315ace98d9029ba52c8788a99c2a90ac1ad2af2b67598d296b",
+      "file": "FMM-D19-local-561-at-16.json"
+    },
+    {
+      "k": 1,
+      "sign": 1,
+      "t": "-8",
+      "local_exponents": [
+        2,
+        2,
+        0,
+        2,
+        1
+      ],
+      "verified": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          3404,
+          3063,
+          2695
+        ],
+        "naive_additions_total": 9162,
+        "output_support": 63,
+        "tensor_updates": 290441,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "Z[1/3]",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 9,
+        "bound_on_abs_cleared_residual": 20078,
+        "backend": "uint64 + exact bound"
+      },
+      "sha": "2f1faee9fc05b1db3408fa4396e4a12c24e2f5c0570b42f6b1c3b0feaea5b4bf",
+      "file": "FMM-D19-local-561-at--8.json"
+    },
+    {
+      "k": 2,
+      "sign": -1,
+      "t": "40",
+      "local_exponents": [
+        2,
+        2,
+        1,
+        2,
+        0
+      ],
+      "verified": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          3404,
+          3066,
+          2695
+        ],
+        "naive_additions_total": 9165,
+        "output_support": 63,
+        "tensor_updates": 291017,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "Z[1/3]",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 9,
+        "bound_on_abs_cleared_residual": 20668,
+        "backend": "uint64 + exact bound"
+      },
+      "sha": "9132d5fb867144c62cf1a6c26cab18e1a02cfe107b16bea06108a95f008fe935",
+      "file": "FMM-D19-local-561-at-40.json"
+    },
+    {
+      "k": 2,
+      "sign": 1,
+      "t": "-32",
+      "local_exponents": [
+        2,
+        2,
+        1,
+        2,
+        0
+      ],
+      "verified": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          3394,
+          3066,
+          2695
+        ],
+        "naive_additions_total": 9155,
+        "output_support": 63,
+        "tensor_updates": 290277,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "Z[1/3]",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 9,
+        "bound_on_abs_cleared_residual": 20252,
+        "backend": "uint64 + exact bound"
+      },
+      "sha": "6b44aabebd28e11df4c7c8e3f146275b8ce66f3414a6f1ce9d3aa9a8bd459953",
+      "file": "FMM-D19-local-561-at--32.json"
+    }
+  ]
+}

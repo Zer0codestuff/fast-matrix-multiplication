@@ -1,0 +1,76 @@
+{
+  "verifications": [
+    {
+      "file": "13x14x14_m1537_Q.txt.gz",
+      "orbit": {
+        "symmetry_generators_checked": 2,
+        "equations": 1553952,
+        "all_equations": 6492304,
+        "first_mode_representatives": 94,
+        "raw_updates_on_representatives": 5567106,
+        "mismatches": 0,
+        "parse_microseconds": 7392,
+        "symmetry_microseconds": 16068,
+        "equation_microseconds": 221928
+      },
+      "full": {
+        "equations": 6492304,
+        "mismatches": 0,
+        "parse_microseconds": 13148,
+        "equation_microseconds": 27601
+      }
+    },
+    {
+      "file": "25x30x30_m11271_Q.txt.gz",
+      "orbit": {
+        "symmetry_generators_checked": 8,
+        "equations": 4903728,
+        "all_equations": 506250000,
+        "first_mode_representatives": 130,
+        "raw_updates_on_representatives": 21694899,
+        "mismatches": 0,
+        "parse_microseconds": 93274,
+        "symmetry_microseconds": 606166,
+        "equation_microseconds": 806620
+      },
+      "full": {
+        "equations": 506250000,
+        "mismatches": 0,
+        "parse_microseconds": 92526,
+        "equation_microseconds": 1391163
+      }
+    },
+    {
+      "file": "27x32x32_m13538_Q.txt.gz",
+      "orbit": {
+        "symmetry_generators_checked": 9,
+        "equations": 4903728,
+        "all_equations": 764411904,
+        "first_mode_representatives": 130,
+        "raw_updates_on_representatives": 24308365,
+        "mismatches": 0,
+        "parse_microseconds": 107743,
+        "symmetry_microseconds": 643085,
+        "equation_microseconds": 721152
+      },
+      "full": {
+        "equations": 764411904,
+        "mismatches": 0,
+        "parse_microseconds": 71065,
+        "equation_microseconds": 1156596
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "category": "non-equivariant",
+      "expected_rejection": "weighted symmetry confirmation failed",
+      "row": 17
+    },
+    {
+      "category": "equivariant-but-wrong",
+      "expected_rejection": "coefficient mismatch on representative orbit",
+      "row": 1
+    }
+  ]
+}
