@@ -8,7 +8,9 @@ Flywheel writes are needed to reproduce any of the results.
 
 - [Choosing Strassen signs](astra-research/branches/neon-continuation/SIGNING.md)
   bounds the optimal first-order base between $2+2\sqrt2$ and $4.964$.
-  One signed tree works simultaneously for every input and depth.
+  A [deterministic construction](astra-research/branches/neon-continuation/DETERMINISTIC.md)
+  prepares one infinite tree for all inputs and depths with polylogarithmic
+  preparation through any given matrix size.
   The proof reduces the infimum to four scalar tests on unsigned supports.
   Run `python3 -B signing.py` from the linked directory for the exact local checks.
 - [Adversarial Strassen error](astra-research/branches/neon-continuation/ADVERSARIAL.md):

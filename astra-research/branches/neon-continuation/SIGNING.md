@@ -308,5 +308,5 @@ in logarithmic variables, splitting each joint bound into two side
 bounds with a free reciprocal scale per triple.
 
 The replay checks the finite inequalities. The concentration and
-all-depth arguments are mathematical proofs. This is an existence
-result for a signed schedule, not an explicit listing of one.
+all-depth arguments are mathematical proofs. A [separate deterministic construction](DETERMINISTIC.md) gives
+an explicit algorithm for choosing the signs by integer comparisons.
