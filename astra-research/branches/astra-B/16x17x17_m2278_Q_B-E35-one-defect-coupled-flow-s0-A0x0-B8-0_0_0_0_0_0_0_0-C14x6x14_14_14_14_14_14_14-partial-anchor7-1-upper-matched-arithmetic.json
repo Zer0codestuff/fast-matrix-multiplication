@@ -1,0 +1,116 @@
+{
+  "source_certificate": "16x17x17_m2278_Q_B-E35-one-defect-coupled-flow-s0-A0x0-B8-0_0_0_0_0_0_0_0-C14x6x14_14_14_14_14_14_14-partial-anchor7-1-upper-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "results": [
+    {
+      "mode": "same_masks_no_gauge",
+      "rank": 2426,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 6377,
+          "scalings": 441,
+          "inputs_reached": 272,
+          "transpose": 0,
+          "linear": 6818
+        },
+        {
+          "phase": 1,
+          "additions": 6273,
+          "scalings": 449,
+          "inputs_reached": 281,
+          "transpose": 0,
+          "linear": 6722
+        },
+        {
+          "phase": 2,
+          "additions": 4970,
+          "scalings": 587,
+          "inputs_reached": 160,
+          "transpose": 2266,
+          "linear": 7823
+        }
+      ],
+      "linear": 21363,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2426,
+        "nonzeros": 152061,
+        "hole_coordinates": [
+          -1,
+          281,
+          146
+        ],
+        "denominator": 1360800,
+        "bound": 19351440768,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2278_Q_B-E35-one-defect-coupled-flow-s0-A0x0-B8-0_0_0_0_0_0_0_0-C14x6x14_14_14_14_14_14_14-partial-anchor7-1-upper-same_masks_no_gauge.txt.gz",
+      "sha256_uncompressed": "d8a87d6f345a0628f33a0bb7b7a7b0a5a431cfc8a48ba6a5a6e432b7a87ecb19"
+    },
+    {
+      "mode": "structured_gauge",
+      "rank": 2278,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 6292,
+          "scalings": 423,
+          "inputs_reached": 272,
+          "transpose": 0,
+          "linear": 6715
+        },
+        {
+          "phase": 1,
+          "additions": 6231,
+          "scalings": 382,
+          "inputs_reached": 281,
+          "transpose": 0,
+          "linear": 6613
+        },
+        {
+          "phase": 2,
+          "additions": 5599,
+          "scalings": 615,
+          "inputs_reached": 160,
+          "transpose": 2118,
+          "linear": 8332
+        }
+      ],
+      "linear": 21660,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2278,
+        "nonzeros": 187402,
+        "hole_coordinates": [
+          -1,
+          281,
+          146
+        ],
+        "denominator": 1360800,
+        "bound": 35683084245,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2278_Q_B-E35-one-defect-coupled-flow-s0-A0x0-B8-0_0_0_0_0_0_0_0-C14x6x14_14_14_14_14_14_14-partial-anchor7-1-upper-structured_gauge.txt.gz",
+      "sha256_uncompressed": "e9ace5f8007f09aac61af800d6f89e315ae1a132724e0a9cc6267cd52f6e8df8"
+    }
+  ],
+  "scope": "matched same projected tensor and structured native E35 DAG, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 8.199923832988134
+}

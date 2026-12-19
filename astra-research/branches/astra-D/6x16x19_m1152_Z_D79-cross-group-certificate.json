@@ -1,0 +1,90 @@
+{
+  "shape": [
+    6,
+    16,
+    19
+  ],
+  "orientation": [
+    6,
+    16,
+    19
+  ],
+  "prior": 1158,
+  "same_no_cross_group": 1158,
+  "rank": 1152,
+  "leaf_histogram": [
+    [
+      [
+        3,
+        4,
+        4
+      ],
+      3,
+      38
+    ],
+    [
+      [
+        3,
+        4,
+        5
+      ],
+      6,
+      47
+    ],
+    [
+      [
+        3,
+        4,
+        6
+      ],
+      14,
+      54
+    ]
+  ],
+  "active": 1152,
+  "leaves": [
+    {
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "provenance": ".local/ref/FastMatrixMultiplication/schemes/results/serendipitous_base/3x4x4_m38_3c806ca89e5ee554df046647e73ec4083d9786cc_Z.json",
+      "sha256": "df184b8cc119fe05629e2b2b74a3eeaa0cfe86a102339d041ff7c2fd8863a7ee",
+      "rank": 38,
+      "copies": 3
+    },
+    {
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "provenance": ".local/ref/FastMatrixMultiplication/schemes/results/ZT/3x4x5_m47_ZT.json",
+      "sha256": "a4f33d77971c9a5ab69e3a4ef273b3ad11a025cb59f94b6d1dfb29aec83d6eee",
+      "rank": 47,
+      "copies": 6
+    },
+    {
+      "shape": [
+        3,
+        4,
+        6
+      ],
+      "provenance": ".local/ref/FastMatrixMultiplication/schemes/results/ZT/3x4x6_m54_ZT.json",
+      "sha256": "f8f8a57acee8f0c0474f9fbfa1ad04a6ffff80c485f37bf80c95c7c78d35090e",
+      "rank": 54,
+      "copies": 14
+    }
+  ],
+  "artifact": "6x16x19_m1152_Z_D79-cross-group.txt.gz",
+  "outer_det": [
+    "-1",
+    "-1",
+    "1"
+  ],
+  "sha256_uncompressed": "9fdb6532f04fe91530a4fece0b74ad9a8c02af59a68e8466811ddcffba7b3622",
+  "exact_outer_coefficients": 3136,
+  "modified_high_coefficients": 1600,
+  "integer_Hermite_factorization": true
+}

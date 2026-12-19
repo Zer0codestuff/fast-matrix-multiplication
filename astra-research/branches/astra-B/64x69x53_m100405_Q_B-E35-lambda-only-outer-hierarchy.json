@@ -1,0 +1,408 @@
+{
+  "shape": [
+    64,
+    69,
+    53
+  ],
+  "rank": 100405,
+  "prior": 100427,
+  "saving": 22,
+  "widths": [
+    [
+      34,
+      30
+    ],
+    [
+      35,
+      34
+    ],
+    [
+      35,
+      18
+    ]
+  ],
+  "source": "Winograd",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        34,
+        35,
+        35
+      ],
+      "shape_in_archive": [
+        34,
+        35,
+        35
+      ],
+      "rank": 18056,
+      "source": "34x35x35_m18056_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "99c6b0d1746bf2479c6cecdc01f41c1acc47a35270d4f5857b3a8bfd715dd69f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        34,
+        34,
+        35
+      ],
+      "shape_in_archive": [
+        34,
+        34,
+        35
+      ],
+      "rank": 17409,
+      "source": "34x34x35_m17409_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "0e74ca58b3b1b6b3d08479baab3fd02ced8c57a1503a8ce2b87c073acb037af6",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        34,
+        34,
+        18
+      ],
+      "shape_in_archive": [
+        18,
+        34,
+        34
+      ],
+      "rank": 10562,
+      "source": "18x34x34_m10562_Q_B-C-lower76-anchor-public-E49.txt.gz",
+      "source_hash": "76586e04b26dadda06cfaa40abd49213a0792a087fb17353ce17c7245f054342",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        30,
+        34,
+        35
+      ],
+      "shape_in_archive": [
+        30,
+        34,
+        35
+      ],
+      "rank": 16954,
+      "source": "30x34x35_m16954_Q_E38_B_E_combined.txt.gz",
+      "source_hash": "6625ea3339bf30f08fa0ae12496bce2415c3968d19f033568c4e392432a7cc40",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        30,
+        35,
+        18
+      ],
+      "shape_in_archive": [
+        18,
+        30,
+        35
+      ],
+      "rank": 9764,
+      "source": "18x30x35_m9764_Q_B-C-lower76-lambda-E49-unequal.txt.gz",
+      "source_hash": "42c28e6a16aa3369cb1fde628729aedfdcc89fb1dd669a90c136b1a2155bd1cc",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        34,
+        35,
+        35
+      ],
+      "shape_in_archive": [
+        34,
+        35,
+        35
+      ],
+      "rank": 17896,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/34x35x35_m17896_Q_B-E35-C-full-paired-chart-B-E35-LAMBDA-GENERAL-d17-q17-w4-mask.txt.gz",
+      "source_hash": "b8c5df36bb1c3c4cb384183b617d2e70bcc712b548d95462a20af2c11fc6f4c5",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [],
+        "2": [
+          642,
+          643,
+          644,
+          645,
+          676,
+          677,
+          678,
+          679,
+          710,
+          711,
+          712,
+          713,
+          744,
+          745,
+          746,
+          747,
+          778,
+          779,
+          780,
+          781,
+          812,
+          813,
+          814,
+          815,
+          846,
+          847,
+          848,
+          849,
+          880,
+          881,
+          882,
+          883,
+          914,
+          915,
+          916,
+          917,
+          948,
+          949,
+          950,
+          951,
+          982,
+          983,
+          984,
+          985,
+          1016,
+          1017,
+          1018,
+          1019,
+          1050,
+          1051,
+          1052,
+          1053,
+          1084,
+          1085,
+          1086,
+          1087,
+          1118,
+          1119,
+          1120,
+          1121,
+          1152,
+          1153,
+          1154,
+          1155,
+          1186,
+          1187,
+          1188,
+          1189
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          34,
+          35,
+          35
+        ],
+        "rank": 17896,
+        "nonzeros": 2810247,
+        "hole_coordinates": [
+          -1,
+          -1,
+          642
+        ],
+        "denominator": 22623300000,
+        "bound": 2761861087245030,
+        "equations": 1734722500,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        30,
+        35,
+        18
+      ],
+      "shape_in_archive": [
+        18,
+        30,
+        35
+      ],
+      "rank": 9764,
+      "source": "18x30x35_m9764_Q_B-C-lower76-lambda-E49-unequal.txt.gz",
+      "source_hash": "42c28e6a16aa3369cb1fde628729aedfdcc89fb1dd669a90c136b1a2155bd1cc",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 10176,
+  "seconds": 11.533783207996748,
+  "exact_inventory": "B-E35-LAMBDA-ONLY-100405-EXACT-INVENTORY.json",
+  "normal_exact_verification": [
+    {
+      "archive": "34x35x35_m18056_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "shape": [
+        34,
+        35,
+        35
+      ],
+      "rank": 18056,
+      "nonzeros": 1728293,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 22623300000,
+      "bound": 3083503993233630,
+      "equations": 1734722500,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "34x34x35_m17409_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "shape": [
+        34,
+        34,
+        35
+      ],
+      "rank": 17409,
+      "nonzeros": 1649750,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 22623300000,
+      "bound": 3044539391796330,
+      "equations": 1637011600,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "18x34x34_m10562_Q_B-C-lower76-anchor-public-E49.txt.gz",
+      "shape": [
+        18,
+        34,
+        34
+      ],
+      "rank": 10562,
+      "nonzeros": 2931267,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 68587520,
+      "equations": 432972864,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "30x34x35_m16954_Q_E38_B_E_combined.txt.gz",
+      "shape": [
+        30,
+        34,
+        35
+      ],
+      "rank": 16954,
+      "nonzeros": 1494433,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 22623300000,
+      "bound": 2927827428863695,
+      "equations": 1274490000,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "18x30x35_m9764_Q_B-C-lower76-lambda-E49-unequal.txt.gz",
+      "shape": [
+        18,
+        30,
+        35
+      ],
+      "rank": 9764,
+      "nonzeros": 2677861,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 56078336,
+      "equations": 357210000,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "18x30x35_m9764_Q_B-C-lower76-lambda-E49-unequal.txt.gz",
+      "shape": [
+        18,
+        30,
+        35
+      ],
+      "rank": 9764,
+      "nonzeros": 2677861,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 56078336,
+      "equations": 357210000,
+      "violations": 0,
+      "block_trials": 3
+    }
+  ],
+  "old_portfolio": null
+}

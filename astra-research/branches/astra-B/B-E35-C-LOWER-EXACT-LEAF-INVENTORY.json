@@ -1,0 +1,503 @@
+[
+  {
+    "sorted_shape": [
+      72,
+      87,
+      89
+    ],
+    "old": 220616,
+    "new": 220612,
+    "gain": 4,
+    "outer": "Strassen",
+    "shape": [
+      72,
+      89,
+      87
+    ],
+    "widths": [
+      [
+        28,
+        44
+      ],
+      [
+        44,
+        45
+      ],
+      [
+        45,
+        42
+      ]
+    ],
+    "repairs": [
+      {
+        "j": 0,
+        "leaf": [
+          44,
+          45,
+          45
+        ],
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "high_mask_widths": [
+          3,
+          16
+        ],
+        "prior": 36566,
+        "rank": 36116,
+        "stem": "44x45x45_m36116_Q_B-E35-one-defect-triple-staircase-s0-A0x0-B3-0_0_0-C16x2x8"
+      }
+    ],
+    "other": [
+      [
+        [
+          44,
+          44,
+          45
+        ],
+        35509,
+        []
+      ],
+      [
+        [
+          28,
+          44,
+          42
+        ],
+        25143,
+        []
+      ],
+      [
+        [
+          44,
+          45,
+          45
+        ],
+        36566,
+        []
+      ],
+      [
+        [
+          28,
+          45,
+          42
+        ],
+        25635,
+        []
+      ],
+      [
+        [
+          44,
+          44,
+          42
+        ],
+        34103,
+        []
+      ],
+      [
+        [
+          28,
+          45,
+          45
+        ],
+        27540,
+        []
+      ]
+    ],
+    "missing": [
+      [
+        [
+          28,
+          42,
+          44
+        ],
+        25143
+      ],
+      [
+        [
+          28,
+          42,
+          45
+        ],
+        25635
+      ],
+      [
+        [
+          28,
+          45,
+          45
+        ],
+        27540
+      ],
+      [
+        [
+          42,
+          44,
+          44
+        ],
+        34103
+      ],
+      [
+        [
+          44,
+          44,
+          45
+        ],
+        35509
+      ],
+      [
+        [
+          44,
+          45,
+          45
+        ],
+        36566
+      ]
+    ]
+  },
+  {
+    "sorted_shape": [
+      45,
+      57,
+      61
+    ],
+    "old": 69784,
+    "new": 69780,
+    "gain": 4,
+    "outer": "Winograd",
+    "widths": [
+      [
+        30,
+        15
+      ],
+      [
+        31,
+        30
+      ],
+      [
+        31,
+        26
+      ]
+    ],
+    "shape": [
+      45,
+      61,
+      57
+    ],
+    "repairs": [
+      {
+        "j": 5,
+        "leaf": [
+          30,
+          31,
+          31
+        ],
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "rank": 12583,
+        "stem": "30x31x31_m12583_Q_B-compressed-common-leg-from12587"
+      }
+    ],
+    "other": [
+      [
+        [
+          30,
+          31,
+          31
+        ],
+        12892,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/30x31x31_m12892_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          30,
+          30,
+          31
+        ],
+        12381,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/30x30x31_m12381_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          30,
+          30,
+          26
+        ],
+        11384,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/26x30x30_m11384_triangle_bridge_Q.txt.gz"
+        ]
+      ],
+      [
+        [
+          15,
+          30,
+          31
+        ],
+        7426,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/15x30x31_m7426_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ],
+      [
+        [
+          15,
+          31,
+          26
+        ],
+        6557,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/15x26x31_m6557_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ],
+      [
+        [
+          15,
+          31,
+          26
+        ],
+        6557,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/15x26x31_m6557_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ]
+    ]
+  },
+  {
+    "sorted_shape": [
+      65,
+      76,
+      81
+    ],
+    "old": 164221,
+    "new": 164219,
+    "gain": 2,
+    "outer": "Winograd",
+    "widths": [
+      [
+        40,
+        36
+      ],
+      [
+        41,
+        40
+      ],
+      [
+        41,
+        24
+      ]
+    ],
+    "shape": [
+      76,
+      81,
+      65
+    ],
+    "repairs": [
+      {
+        "j": 5,
+        "leaf": [
+          40,
+          41,
+          41
+        ],
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "rank": 27974,
+        "stem": "40x41x41_m27974_Q_B-compressed-common-leg-from27976"
+      }
+    ],
+    "other": [
+      [
+        [
+          40,
+          41,
+          41
+        ],
+        28122,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/40x41x41_m28122_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          40,
+          40,
+          41
+        ],
+        27241,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/40x40x41_m27241_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          40,
+          40,
+          24
+        ],
+        19374,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/24x40x40_m19374_Q_B-C-lower76-E49-unbalanced.txt.gz"
+        ]
+      ],
+      [
+        [
+          36,
+          40,
+          41
+        ],
+        26714,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/36x40x41_m26714_Q_E38_B_E_combined.txt.gz"
+        ]
+      ],
+      [
+        [
+          36,
+          41,
+          24
+        ],
+        17397,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/24x36x41_m17397_Q_B-C-lower76-E45-strassen.txt.gz"
+        ]
+      ],
+      [
+        [
+          36,
+          41,
+          24
+        ],
+        17397,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/24x36x41_m17397_Q_B-C-lower76-E45-strassen.txt.gz"
+        ]
+      ]
+    ]
+  },
+  {
+    "shape": [
+      63,
+      65,
+      65
+    ],
+    "old": 103452,
+    "new": 103451,
+    "gain": 1,
+    "outer": "Winograd",
+    "widths": [
+      [
+        32,
+        31
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        33,
+        32
+      ]
+    ],
+    "repairs": [
+      {
+        "j": 5,
+        "leaf": [
+          32,
+          33,
+          33
+        ],
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "high_mask_widths": [
+          1,
+          1
+        ],
+        "A_width": 1,
+        "rank": 15295,
+        "stem": "32x33x33_m15295_Q_B-compressed-common-leg-from15296"
+      }
+    ],
+    "other": [
+      [
+        [
+          32,
+          32,
+          33
+        ],
+        14753,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          32,
+          33,
+          33
+        ],
+        15330,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x33x33_m15330_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          32,
+          33,
+          32
+        ],
+        14753,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          31,
+          33,
+          33
+        ],
+        15184,
+        []
+      ],
+      [
+        [
+          31,
+          32,
+          32
+        ],
+        14068,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/schemes/31x32x32_m14068_Q.txt.gz"
+        ]
+      ],
+      [
+        [
+          31,
+          32,
+          32
+        ],
+        14068,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/schemes/31x32x32_m14068_Q.txt.gz"
+        ]
+      ]
+    ]
+  }
+]

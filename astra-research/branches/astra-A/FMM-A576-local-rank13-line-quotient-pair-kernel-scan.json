@@ -1,0 +1,30 @@
+{
+  "source": "FMM-A544-exact-rank15-minimum-escape-family.json",
+  "extras": [
+    "FMM-A570-recovered-A568-E14-rank15-six-bridge-completion.json",
+    "FMM-A575-recovered-E14-private-dependence-axis0.json",
+    "FMM-A575-recovered-E14-private-dependence-axis2.json"
+  ],
+  "seeds": 253,
+  "best": {
+    "1": 14,
+    "2": 14,
+    "3": 14
+  },
+  "counts": [
+    [
+      14,
+      14,
+      14,
+      3795
+    ],
+    [
+      15,
+      15,
+      15,
+      125488
+    ]
+  ],
+  "witnesses": [],
+  "scope": "Every line in each listed binary seed, both inherited pair axes after projection, exactly recovers any \u226413 witness via pair span. A negative is only a fact about this finite list and inherited dyads."
+}

@@ -1,0 +1,13 @@
+# C-FMM-195 · Rango ordinario esatto del sottotensore T₁ di Ballard: 11
+
+Il sottotensore T₁ del taglio in Remark 5.5 di https://arxiv.org/abs/1801.00843 (due cubi e le prime tre orbite della formula standard ciclica S2fix, eq. 12–16) ha **rango 11 in caratteristica zero anche senza imporre simmetria ciclica**. T₂, il complemento, ha border rank esatto 12 mediante C188/C190. Il taglio esatto di Ballard non può dunque essere abbreviato indipendentemente; non esclude un riaccoppiamento, un altro taglio o un rank22 generale. Non dimostriamo qui border rank11 di T₁.
+
+## Certificato di sostituzione
+
+T₁ ha supporto dimensione8 in ogni modo, e 11 termini noti. Nella stessa base razionale 8D dei tre modi, registrata in C195, prendi una retta del primo modo con coordinata di indice 2 (zero-based) nonzero. Normalizza tale coordinata a 1 e proietta al quoziente dimensione7 con le altre sette coordinate: rimane una matrice Koszul p=3 affine in sette parametri, che esprime il tensore 7×8×8 proiettato. Un tensore semplice contribuisce rango al più C(6,3)=20 a questa matrice.
+
+C194 trova un minore 181×181 di pivot costanti nonnulli del Koszul. La routine di audit C195 riassembla **indipendentemente** il tensore e il solo minore selezionato, verifica che tutte le coordinate delle forme note sono esatte e integrali nella base prescritta (senza troncamenti), ricalcola con frazioni esatte tutti i 181 pivot su polinomi in sette variabili e trova **determinante 1**. Le righe/colonne sono esplicite nel JSON. Quindi per ogni retta di quel chart il tensore proiettato ha rango Koszul almeno181.
+
+Se esistesse una decomposizione di T₁ con ≤10 prodotti, alcune prime forme devono avere tale coordinata nonzero, altrimenti il supporto di primo modo sarebbe contenuto in un iperpiano. Scegli una di queste forme e proietta lungo di essa: quel prodotto scompare, restano ≤9 prodotti, quindi il rango Koszul sarebbe ≤9·20=180, in contraddizione. Per passare da una rappresentazione nell'ambiente 9D al supporto 8D si proietta nei tre modi; non si perde validità né aumenta il numero dei prodotti. L'argomento è esatto, vale per decomposizioni su C e dunque su Q/R, ma seleziona un fattore di una decomposizione effettiva, non prova una disuguaglianza sul border rank di T₁.
+
+**Riproduzione:** `fmm_Ballard_T1_substitution_uniform_charts.py` genera C-FMM-194-T1-Koszul-substitution-constant-charts.json; `fmm_Ballard_T1_substitution_chart_audit.py` verifica il solo chart necessario e genera C-FMM-195-T1-Koszul-substitution-independent-audit.json. C192 è la più debole prova ciclica precedente, indipendente. La ricerca numerica C191 sullo stesso bersaglio è stata fermata dopo il certificato.

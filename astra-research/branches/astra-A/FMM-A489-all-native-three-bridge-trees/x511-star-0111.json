@@ -1,0 +1,52 @@
+{
+  "source": "FMM-A467-local-mm-core-physical-gauge-orbits.json",
+  "output_x": 511,
+  "selectors": [
+    0,
+    1,
+    1,
+    1
+  ],
+  "omitted_pairs": [
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      5,
+      13
+    ]
+  ],
+  "shape": "star",
+  "overlap": [
+    11,
+    11,
+    11,
+    11,
+    19,
+    19,
+    11,
+    19,
+    19,
+    11,
+    19,
+    19
+  ],
+  "cnf_sha256": "a574ff7b995619c02e5612c0f81b9db376f31688d5f15f000e4a29674087d662",
+  "variables": 15749,
+  "clauses": 31845,
+  "xor_clauses": 9961,
+  "status": "unsat",
+  "scheme": null,
+  "literal_only": false,
+  "free_tails": false,
+  "scope": "Tries exactly 3 independent bridges on minimum-incidence tree. For each core the 14 diagonal dyads may be any independently chosen subset of the 16 canonical-native rank-one dyads for the common output line; off-block tails in both private modes remain free with exactly one diagonal contact each. Each bridge endpoint can independently use either of the remaining WU dyads. Outer spaces are actual 27-dimensional shared V. SAT witnesses independently reexpand all 15,552 coefficients; UNSAT scopes only this native-diagonal family."
+}

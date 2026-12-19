@@ -1,0 +1,18 @@
+# FMM-F38. Estensione ai sette/otto rilasci e chart intero del nucleo duro a cinque
+
+## Ancora un lower bound condizionato, non l'impossibilità globale del rango 48
+
+Seguendo F33–F35, sia (s) il numero di prodotti DPS201 rilasciati. Per (s=7) ci sono 38.976 nuclei senza peeling, in 44 orbite; per (s=8) ce ne sono 197.052, in 223 orbite. Quelli con dimensioni esterne totali (2s) sono esattamente **2.880** (3 orbite) e **8.064** (18 orbite). Tutti questi nuclei estremali sono ora dimostrati additivi. Il rango residuo binario è quindi rispettivamente 24 e25, non 23 e24 come richiederebbe un 48 ambientale con i prodotti tenuti fissi. La riduzione vale anche per le decomposizioni intere/2-locali in questi chart; non chiude gli altri nuclei.
+
+Per l'unione matroidale di F33, proviamo (e+d+sum_idim U_ige 2s). Il censimento non enumera un prodotto cartesiano enorme: ciascun sottospazio è rappresentato dal suo annullatore RREF, e si raggruppa per dimensione, maschera delle ancore che escono e lower bound dal rango delle contrazioni (massimo individuale o media nell'intero annullatore). Il raggruppamento non trasforma in esatto un rango solo stimato. Tutti i casi lasciati sono ulteriormente chiusi:
+
+- (s=7): per ciascuna orbita resta l'origine (sottospazi tutti zero). Il rango del tensore esterno è esattamente sette, con dizionario del pencil a zero/una direzioni extra. Zero casi lasciati.
+- (s=8): i ranghi dei 18 tensori esterni sono esattamente otto (flattening oppure dizionario del pencil con al più una direzione extra), risolvendo **2.126** politiche in cui almeno un asse è zero e quindi il blocco da quozientare è zero. Nelle altre **10** politiche gli assi sono forzati ad essere esattamente gli span delle quattro etichette interne, senza gradi di libertà: la stessa maschera di quattro termini è esterna in tutti e tre i modi. Proiettare sulle etichette esterne uccide il blocco interno e dà un tensore di rango quattro, verificato con flattening/pencil. Questo chiude anche tutte le politiche non nulle.
+
+Conteggio complessivo, includendo i peeling ai nuclei precedentemente chiusi: **3.186.560 su 3.365.856** scelte di sette e **8.631.904 su 10.518.300** scelte di otto escluse. Restano rispettivamente **179.296** e **1.886.396** scelte non decise. File: `rank48-public/residual_frozen_anchor_fast_peeling_201_{7,8}.log`, `residual_outer_matroid_contractions_fast_201_{7,8}.log`, `residual_large_release_outer_origin_dictionary_201.log`, `residual_large_release_matroid_finish_201.json`.
+
+## Fibra intera a cinque: strumenti per un esito positivo
+
+Per il nucleo duro `[0,1,2,20,28]` di F34 ho ricostruito la **saturazione integrale 11³**, non soltanto un modello modulo 2. Immersioni/retrazioni intere e target esatto (605 coefficienti nonzero, massimo assoluto 14) sono nel JSON `4x4x4_48_201_release5_hard_integral_chart.json`. Le 4.096 equazioni ambientali sono riprodotte e la forma binaria della nuova saturazione è confrontata mediante un cambio di coordinate esatto con il chart binario precedente. Proiettare una decomposizione intera nella saturazione e re-immergerla preserva quindi il costo.
+
+`residual_release5_exact_integral_sat.py` verifica la parte mod2 completa più congruenze mod4 selezionabili. Il modello regredisce con la decomposizione intera già nota da 22 termini. Il rank21 resta una ricerca, non è ancora dato da un certificato. Il ramo locale F36 è esteso: il seed 22 non si comprime cambiando tutti i cinque rilasciati e fino a **nove** nativi, cioè servirebbe cambiare almeno **15 su 22** termini. I 24 ultimi pencil con slack3 sono risolti da quozienti di dimensione tre con almeno una classe pesante (`residual_release5_subset_slack3_finish_201.log` e `..._resume_201.log`).

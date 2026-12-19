@@ -1,0 +1,11 @@
+encoding [7, 7, 7] 107311 268571 25228 {'slice': 381, 'line': 300} directions [127, 127, 127]
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_7_n13_amalgam_opt7.py", line 143, in <module>
+    a.add_argument('--disjoint',action='store_true');a.add_argument('--opt7',type=int,default=5);main(a.parse_args())
+                                                                                                 ~~~~^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_7_n13_amalgam_opt7.py", line 66, in main
+    cat=exact_catalog(V+[(1,1,1)]) if args.opt7 else None
+        ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_7_n13_amalgam_opt7.py", line 33, in exact_catalog
+    raise AssertionError('no certified GL4^3 orbit of inner M2 found')
+AssertionError: no certified GL4^3 orbit of inner M2 found

@@ -1,0 +1,178 @@
+{
+  "records": [
+    {
+      "source": "Z/3x3x9_m63_Z.json",
+      "shape": [
+        3,
+        3,
+        9
+      ],
+      "exact_Brent": 6561,
+      "modular": [
+        {
+          "prime": 251,
+          "pairs": [
+            63,
+            63,
+            63
+          ],
+          "jacobian_nonzeros": 277731,
+          "jacobian_rank": 3683,
+          "tangent_dimension_upper": 286,
+          "gauge_dimension_lower": 222,
+          "possible_excess": 64,
+          "variables": 3969,
+          "target_size": 6561,
+          "gauge_generators": 225
+        },
+        {
+          "prime": 65521,
+          "pairs": [
+            63,
+            63,
+            63
+          ],
+          "jacobian_nonzeros": 277731,
+          "jacobian_rank": 3683,
+          "tangent_dimension_upper": 286,
+          "gauge_dimension_lower": 222,
+          "possible_excess": 64,
+          "variables": 3969,
+          "target_size": 6561,
+          "gauge_generators": 225
+        }
+      ]
+    },
+    {
+      "source": "ZT/3x3x9_m63_ZT.json",
+      "shape": [
+        3,
+        3,
+        9
+      ],
+      "exact_Brent": 6561,
+      "modular": [
+        {
+          "prime": 251,
+          "pairs": [
+            63,
+            63,
+            63
+          ],
+          "jacobian_nonzeros": 41121,
+          "jacobian_rank": 3683,
+          "tangent_dimension_upper": 286,
+          "gauge_dimension_lower": 222,
+          "possible_excess": 64,
+          "variables": 3969,
+          "target_size": 6561,
+          "gauge_generators": 225
+        },
+        {
+          "prime": 65521,
+          "pairs": [
+            63,
+            63,
+            63
+          ],
+          "jacobian_nonzeros": 41121,
+          "jacobian_rank": 3683,
+          "tangent_dimension_upper": 286,
+          "gauge_dimension_lower": 222,
+          "possible_excess": 64,
+          "variables": 3969,
+          "target_size": 6561,
+          "gauge_generators": 225
+        }
+      ]
+    },
+    {
+      "source": "naive_addition_reduced_ZT/3x3x9_m63_c411_ZT.json",
+      "shape": [
+        3,
+        3,
+        9
+      ],
+      "exact_Brent": 6561,
+      "modular": [
+        {
+          "prime": 251,
+          "pairs": [
+            63,
+            63,
+            63
+          ],
+          "jacobian_nonzeros": 31797,
+          "jacobian_rank": 3682,
+          "tangent_dimension_upper": 287,
+          "gauge_dimension_lower": 222,
+          "possible_excess": 65,
+          "variables": 3969,
+          "target_size": 6561,
+          "gauge_generators": 225
+        },
+        {
+          "prime": 65521,
+          "pairs": [
+            63,
+            63,
+            63
+          ],
+          "jacobian_nonzeros": 31797,
+          "jacobian_rank": 3682,
+          "tangent_dimension_upper": 287,
+          "gauge_dimension_lower": 222,
+          "possible_excess": 65,
+          "variables": 3969,
+          "target_size": 6561,
+          "gauge_generators": 225
+        }
+      ]
+    },
+    {
+      "source": "serendipitous_base/3x3x9_m63_25e8ce39faa5244eae1a7b30edf19ae8cee77598_ZT.json",
+      "shape": [
+        3,
+        3,
+        9
+      ],
+      "exact_Brent": 6561,
+      "modular": [
+        {
+          "prime": 251,
+          "pairs": [
+            63,
+            63,
+            63
+          ],
+          "jacobian_nonzeros": 40491,
+          "jacobian_rank": 3683,
+          "tangent_dimension_upper": 286,
+          "gauge_dimension_lower": 222,
+          "possible_excess": 64,
+          "variables": 3969,
+          "target_size": 6561,
+          "gauge_generators": 225
+        },
+        {
+          "prime": 65521,
+          "pairs": [
+            63,
+            63,
+            63
+          ],
+          "jacobian_nonzeros": 40491,
+          "jacobian_rank": 3683,
+          "tangent_dimension_upper": 286,
+          "gauge_dimension_lower": 222,
+          "possible_excess": 64,
+          "variables": 3969,
+          "target_size": 6561,
+          "gauge_generators": 225
+        }
+      ]
+    }
+  ],
+  "scope": "Full nonzero modular pair ranks prove exact rational dyad independence. For tangent rank, lower bound on rational Jacobian rank from modular rank and lower bound on its exact gauge directions from independent rational isotropy/rescaling generators. Equality certifies no extra first-order directions modulo gauge, not a global rank lower.",
+  "seconds": 580.064780124987
+}

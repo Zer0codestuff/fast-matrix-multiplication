@@ -1,0 +1,116 @@
+{
+  "source_certificate": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-certificate.json",
+  "shape": [
+    32,
+    33,
+    33
+  ],
+  "results": [
+    {
+      "mode": "same_masks_no_gauge",
+      "rank": 14834,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 35069,
+          "scalings": 1105,
+          "inputs_reached": 1056,
+          "transpose": 0,
+          "linear": 36174
+        },
+        {
+          "phase": 1,
+          "additions": 34605,
+          "scalings": 1129,
+          "inputs_reached": 1073,
+          "transpose": 0,
+          "linear": 35734
+        },
+        {
+          "phase": 2,
+          "additions": 26498,
+          "scalings": 1531,
+          "inputs_reached": 576,
+          "transpose": 14258,
+          "linear": 42287
+        }
+      ],
+      "linear": 114195,
+      "verified_exact": {
+        "shape": [
+          32,
+          33,
+          33
+        ],
+        "rank": 14834,
+        "nonzeros": 1184739,
+        "hole_coordinates": [
+          -1,
+          1073,
+          546
+        ],
+        "denominator": 4817289568,
+        "bound": 520570463327040,
+        "equations": 1214383104,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-same_masks_no_gauge.txt.gz",
+      "sha256_uncompressed": "1bac1059fc8d1e382e97d72a24f86ad0ab415b5055a24f9293e0b35d47d457d7"
+    },
+    {
+      "mode": "structured_gauge",
+      "rank": 12831,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 32814,
+          "scalings": 895,
+          "inputs_reached": 1056,
+          "transpose": 0,
+          "linear": 33709
+        },
+        {
+          "phase": 1,
+          "additions": 32067,
+          "scalings": 763,
+          "inputs_reached": 1073,
+          "transpose": 0,
+          "linear": 32830
+        },
+        {
+          "phase": 2,
+          "additions": 27788,
+          "scalings": 1554,
+          "inputs_reached": 576,
+          "transpose": 12255,
+          "linear": 41597
+        }
+      ],
+      "linear": 108136,
+      "verified_exact": {
+        "shape": [
+          32,
+          33,
+          33
+        ],
+        "rank": 12831,
+        "nonzeros": 1589967,
+        "hole_coordinates": [
+          -1,
+          1073,
+          546
+        ],
+        "denominator": 4817289568,
+        "bound": 438143427131935,
+        "equations": 1214383104,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-structured_gauge.txt.gz",
+      "sha256_uncompressed": "9bf3d8fceb010b585619482494863598af2ab4d311bde05d8fce46d7adc7423e"
+    }
+  ],
+  "scope": "matched same projected tensor and structured native E35 DAG, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 112.05495662501198
+}

@@ -1,0 +1,585 @@
+{
+  "shape": [
+    13,
+    16,
+    16
+  ],
+  "rank": 1984,
+  "count_upper": 1984,
+  "prior": 2022,
+  "artifact": "13x16x16_m1984_Q_E48-gauged-outer.txt.gz",
+  "sha256_uncompressed": "c3ad9bc7b8692e449f165879acba25c22b0ebdc6a9e6fbea12dc1d73b2615f19",
+  "outer": {
+    "shape": [
+      4,
+      4,
+      4
+    ],
+    "rank": 48,
+    "source": "Dumas-Pernet-Sedoglavic 2025",
+    "file": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json",
+    "checks": 64
+  },
+  "flags": [
+    0,
+    0,
+    0
+  ],
+  "permutation": [
+    2,
+    0,
+    1
+  ],
+  "outer_Q_exact": 64,
+  "partitions": [
+    [
+      4,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4
+    ]
+  ],
+  "leaves": [
+    {
+      "term": 0,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 1,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 2,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 3,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 4,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 5,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 6,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 7,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 8,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 9,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 10,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 11,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 12,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 13,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 14,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 15,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 16,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 17,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 18,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 19,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 20,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 21,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 22,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 23,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 24,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 25,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 26,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 27,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 28,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 29,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 30,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 31,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 32,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 33,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 34,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 35,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 36,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 37,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 38,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 39,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 40,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 41,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 42,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 43,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 44,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    },
+    {
+      "term": 45,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 46,
+      "effective_shape": [
+        3,
+        4,
+        4
+      ],
+      "leaf_rank": 38,
+      "active": 38,
+      "source": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+    },
+    {
+      "term": 47,
+      "effective_shape": [
+        4,
+        4,
+        4
+      ],
+      "leaf_rank": 48,
+      "active": 48,
+      "source": "known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json"
+    }
+  ],
+  "elapsed": 2.3046919589978643
+}

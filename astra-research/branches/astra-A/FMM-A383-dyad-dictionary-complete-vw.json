@@ -1,0 +1,2537 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "pair": "vw",
+  "dictionary": 391,
+  "rank": 331,
+  "nullity": 60,
+  "sources": [
+    {
+      "file": "../astra-D/binary312_A255_fixedW_catalogue_frontier_result.json",
+      "schemes": 719,
+      "new_dyads": 40
+    },
+    {
+      "file": "../astra-D/binary312_A255_fixedW_catalogue_five_actual_A255_result.json",
+      "schemes": 214,
+      "new_dyads": 6
+    },
+    {
+      "file": "../astra-D/binary312_A255_exact_ternary_group_rebase_baseline_all_result_scheme.json",
+      "schemes": 1,
+      "new_dyads": 17
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-00.json",
+      "schemes": 1,
+      "new_dyads": 1
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-01.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-02.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-03.json",
+      "schemes": 1,
+      "new_dyads": 3
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-04.json",
+      "schemes": 1,
+      "new_dyads": 3
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-05.json",
+      "schemes": 1,
+      "new_dyads": 1
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-06.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-07.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-08.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-09.json",
+      "schemes": 1,
+      "new_dyads": 2
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-10.json",
+      "schemes": 1,
+      "new_dyads": 3
+    },
+    {
+      "file": "FMM-A275-native313-alternate-axis-line-contact-seeds-seed-11.json",
+      "schemes": 1,
+      "new_dyads": 2
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-026-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-037-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-041-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-042-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-051-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-053-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-054-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-104-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-116-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-122-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    },
+    {
+      "file": "FMM-A340-D32-wide-support-207-ternary-lift-TERNARY-EXACT-0.json",
+      "schemes": 1,
+      "new_dyads": 0
+    }
+  ],
+  "stats": {
+    "flattening": 258,
+    "open": 6,
+    "sat-unsat": 6
+  },
+  "components": [
+    {
+      "cols": 24,
+      "nullity": 8,
+      "baseline": 6,
+      "output_rank": 3,
+      "method": "open",
+      "component": 388,
+      "zero_bound": 22,
+      "solver": "unsat",
+      "solver_timeout_s": 9
+    },
+    {
+      "cols": 12,
+      "nullity": 6,
+      "baseline": 4,
+      "output_rank": 3,
+      "method": "open",
+      "component": 365,
+      "zero_bound": 12,
+      "solver": "unsat",
+      "solver_timeout_s": 9
+    },
+    {
+      "cols": 12,
+      "nullity": 6,
+      "baseline": 4,
+      "output_rank": 3,
+      "method": "open",
+      "component": 367,
+      "zero_bound": 12,
+      "solver": "unsat",
+      "solver_timeout_s": 9
+    },
+    {
+      "cols": 10,
+      "nullity": 5,
+      "baseline": 4,
+      "output_rank": 3,
+      "method": "open",
+      "component": 368,
+      "zero_bound": 9,
+      "solver": "unsat",
+      "solver_timeout_s": 9
+    },
+    {
+      "cols": 8,
+      "nullity": 3,
+      "baseline": 4,
+      "output_rank": 3,
+      "method": "open",
+      "component": 355,
+      "zero_bound": 6,
+      "solver": "unsat",
+      "solver_timeout_s": 9
+    },
+    {
+      "cols": 7,
+      "nullity": 3,
+      "baseline": 4,
+      "output_rank": 4,
+      "method": "flattening",
+      "component": 374,
+      "zero_bound": null
+    },
+    {
+      "cols": 7,
+      "nullity": 2,
+      "baseline": 3,
+      "output_rank": 1,
+      "method": "open",
+      "component": 390,
+      "zero_bound": 5,
+      "solver": "unsat",
+      "solver_timeout_s": 9
+    },
+    {
+      "cols": 5,
+      "nullity": 2,
+      "baseline": 3,
+      "output_rank": 3,
+      "method": "flattening",
+      "component": 370,
+      "zero_bound": null
+    },
+    {
+      "cols": 5,
+      "nullity": 2,
+      "baseline": 3,
+      "output_rank": 3,
+      "method": "flattening",
+      "component": 383,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 313,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 316,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 317,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 319,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 320,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 323,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 324,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 325,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 326,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 327,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 328,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 329,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 330,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 331,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 332,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 335,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 337,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 338,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 340,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 342,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 343,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 350,
+      "zero_bound": null
+    },
+    {
+      "cols": 3,
+      "nullity": 1,
+      "baseline": 2,
+      "output_rank": 2,
+      "method": "flattening",
+      "component": 369,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 0,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 1,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 2,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 3,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 4,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 5,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 6,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 7,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 8,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 9,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 10,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 11,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 12,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 13,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 14,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 15,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 16,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 17,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 18,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 19,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 20,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 23,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 24,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 25,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 26,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 27,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 28,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 29,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 30,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 31,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 32,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 33,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 34,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 35,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 36,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 37,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 38,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 40,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 41,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 43,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 44,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 45,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 46,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 47,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 48,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 49,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 51,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 52,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 55,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 56,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 58,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 60,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 61,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 62,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 63,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 67,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 69,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 71,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 72,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 73,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 75,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 76,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 78,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 80,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 81,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 82,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 84,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 86,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 88,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 89,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 90,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 91,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 92,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 93,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 94,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 95,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 96,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 98,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 99,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 100,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 101,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 102,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 103,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 104,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 105,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 106,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 107,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 108,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 109,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 110,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 111,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 112,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 113,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 114,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 115,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 116,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 117,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 118,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 119,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 120,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 121,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 122,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 123,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 124,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 125,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 126,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 127,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 129,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 130,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 134,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 135,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 136,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 137,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 141,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 143,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 144,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 145,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 146,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 147,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 149,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 151,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 153,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 154,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 155,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 159,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 161,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 162,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 163,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 164,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 165,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 166,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 167,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 168,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 169,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 170,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 171,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 172,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 173,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 174,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 175,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 176,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 179,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 180,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 181,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 182,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 183,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 184,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 185,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 186,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 189,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 190,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 191,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 192,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 193,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 194,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 195,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 196,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 197,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 198,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 199,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 200,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 201,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 202,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 203,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 204,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 205,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 206,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 207,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 208,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 211,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 212,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 213,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 214,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 215,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 217,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 218,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 219,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 220,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 221,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 223,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 225,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 226,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 227,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 228,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 232,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 234,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 236,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 237,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 238,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 240,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 241,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 244,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 245,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 246,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 247,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 251,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 253,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 255,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 256,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 257,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 258,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 259,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 263,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 265,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 266,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 267,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 268,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 269,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 270,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 271,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 273,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 275,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 278,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 280,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 282,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 283,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 284,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 285,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 286,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 287,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 288,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 290,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 291,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 294,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 296,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 297,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 302,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 303,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 306,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 309,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 311,
+      "zero_bound": null
+    },
+    {
+      "cols": 1,
+      "nullity": 0,
+      "baseline": 1,
+      "output_rank": 1,
+      "method": "flattening",
+      "component": 312,
+      "zero_bound": null
+    }
+  ],
+  "witness": null,
+  "elapsed": 1.2238539579848293,
+  "scope": "Finite dyad dictionary exact column-space covering. Fundamental circuits split the column matroid into direct-sum components. Linear coordinate compression of shared output words loses no solution; the same kernel row can take only one output word. Each solved component admits the displayed exact lower bound, but open and unknown components are not ruled out."
+}

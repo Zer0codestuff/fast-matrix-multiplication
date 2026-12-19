@@ -1,0 +1,108 @@
+{
+  "DAG_source": "FMM-A346-ranked-ternary313-additive-portfolio.json",
+  "DAG_SHA256": "35acc88d4f35e0be49ab1be5b276057dd7f7038193bbfb6c413c23b79094c2b0",
+  "compiled": [
+    {
+      "scheme": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+      "sha": "3d628b407fbbae4dc43d768b86972fe7025342fc3dbd6e45d110894dcaff4eef",
+      "exact_coefficient_count": 54775,
+      "by_stage": [
+        398,
+        454,
+        615
+      ],
+      "addition_gates": 1467,
+      "verify": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          1338,
+          1592,
+          1795
+        ],
+        "naive_additions_total": 4725,
+        "output_support": 63,
+        "tensor_updates": 44937,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "ZT",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 1,
+        "bound_on_abs_cleared_residual": 314,
+        "backend": "arbitrary integer sparse slices"
+      }
+    },
+    {
+      "scheme": "FMM-A340-D32-wide-support-053-ternary-lift-TERNARY-EXACT-0.json",
+      "sha": "a1d6ad045656682b8df0e1d8c522da5d04aa5baad73ae52918177142640ef36f",
+      "exact_coefficient_count": 54775,
+      "by_stage": [
+        392,
+        460,
+        615
+      ],
+      "addition_gates": 1467,
+      "verify": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          1334,
+          1576,
+          1795
+        ],
+        "naive_additions_total": 4705,
+        "output_support": 63,
+        "tensor_updates": 43833,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "ZT",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 1,
+        "bound_on_abs_cleared_residual": 314,
+        "backend": "arbitrary integer sparse slices"
+      }
+    },
+    {
+      "scheme": "../astra-D/binary312_A255_exact_disjoint_arithmetic_pack_pilot_result_m313_direct4668.json",
+      "sha": "44a578ca0982af0d667b9a1767efe4639c5e444355ee415d967e956a24ef648d",
+      "exact_coefficient_count": 54775,
+      "by_stage": [
+        394,
+        452,
+        615
+      ],
+      "addition_gates": 1461,
+      "verify": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          1315,
+          1558,
+          1795
+        ],
+        "naive_additions_total": 4668,
+        "output_support": 63,
+        "tensor_updates": 43195,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "ZT",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 1,
+        "bound_on_abs_cleared_residual": 314,
+        "backend": "arbitrary integer sparse slices"
+      }
+    }
+  ]
+}

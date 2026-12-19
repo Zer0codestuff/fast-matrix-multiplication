@@ -1,0 +1,117 @@
+{
+  "shape": [
+    65,
+    65,
+    65
+  ],
+  "rank": 106188,
+  "count_upper": 106188,
+  "prior": 106627,
+  "artifact": "65x65x65_m106188_Q_E45-adaptive-outer.txt.gz",
+  "sha256_uncompressed": "4408d1d797724d807f736e44e578a17a59d919a988250b8d38e72d87a850a1e3",
+  "outer": {
+    "shape": [
+      2,
+      2,
+      2
+    ],
+    "rank": 7,
+    "source": "unknown",
+    "file": "derived/section2/2x2x2-r7-derived-e90d233.json",
+    "checks": 8
+  },
+  "partitions": [
+    [
+      33,
+      32
+    ],
+    [
+      32,
+      33
+    ],
+    [
+      33,
+      32
+    ]
+  ],
+  "leaves": [
+    {
+      "term": 0,
+      "effective_shape": [
+        32,
+        32,
+        33
+      ],
+      "leaf_rank": 14753,
+      "active": 14753,
+      "source": "32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz"
+    },
+    {
+      "term": 1,
+      "effective_shape": [
+        32,
+        33,
+        33
+      ],
+      "leaf_rank": 15330,
+      "active": 15330,
+      "source": "32x33x33_m15330_Q_odd_LITA_successive_defect_fill.txt.gz"
+    },
+    {
+      "term": 2,
+      "effective_shape": [
+        33,
+        33,
+        33
+      ],
+      "leaf_rank": 15939,
+      "active": 15939,
+      "source": "33x33x33_m15939_Q_odd_LITA_extension.txt.gz"
+    },
+    {
+      "term": 3,
+      "effective_shape": [
+        33,
+        33,
+        32
+      ],
+      "leaf_rank": 15330,
+      "active": 15330,
+      "source": "32x33x33_m15330_Q_odd_LITA_successive_defect_fill.txt.gz"
+    },
+    {
+      "term": 4,
+      "effective_shape": [
+        33,
+        32,
+        32
+      ],
+      "leaf_rank": 14753,
+      "active": 14753,
+      "source": "32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz"
+    },
+    {
+      "term": 5,
+      "effective_shape": [
+        33,
+        32,
+        33
+      ],
+      "leaf_rank": 15330,
+      "active": 15330,
+      "source": "32x33x33_m15330_Q_odd_LITA_successive_defect_fill.txt.gz"
+    },
+    {
+      "term": 6,
+      "effective_shape": [
+        32,
+        33,
+        32
+      ],
+      "leaf_rank": 14753,
+      "active": 14753,
+      "source": "32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz"
+    }
+  ],
+  "elapsed": 29.239671125018504
+}

@@ -1,0 +1,72 @@
+"""Small residual ideals after uniform Koszul pivots for remaining Ballard nonuplets."""
+import sys,argparse,math
+from pathlib import Path
+from itertools import product,combinations
+from fractions import Fraction
+from sympy import symbols,Poly, groebner, Matrix
+from fmm_ballard_standard_cyclic_two_fixed import seed
+import numpy as np
+import json
+P=argparse.ArgumentParser()
+P.add_argument('--out',required=True);P.add_argument('--source',required=True)
+P.add_argument('--uniform',required=True);P.add_argument('--unit')
+P.add_argument('--max-input',type=int,default=30);P.add_argument('--tries',type=int,default=3)
+P.add_argument('--max-degree',type=int,default=4);P.add_argument('--max-dim',type=int,default=7)
+a=P.parse_args()
+sys.argv=[__file__,'--source',a.source,'--out',a.out,'--max-dim',str(a.max_dim)]
+from fmm_Ballard_eight_uniform import make,matrix,cases,charts,mrank,axpy
+sys.argv=[__file__,'--out',a.out,'--cases','0','--candidates','unused']
+from fmm_Ballard_split_reallocation_unit import solve as solve_unit
+J=json.loads(Path(a.uniform).read_text());Zpre=json.loads(Path(a.unit).read_text()) if a.unit else {}
+D={}
+X=[(id0,z) for id0,z in J.items() if z and not any('certificate'in r for r in z) and
+      not any('unit_certificate'in r for r in Zpre.get(id0,[]))]
+def order(A):
+    return min((d['limit']-d.get('unit_pivots',d['pivots']),len(d['K'])*len(d['V']),d['limit']) for d in A) if A else (100,100,100)
+X.sort(key=lambda t:order(t[1]+Zpre.get(t[0],[])))
+def compute(R,defect,pivs,maxdeg):
+    D={};X=[i for i,R0 in enumerate(R) if R0]
+    def add(t,idx):
+        if not t:return
+        deg=max(sum(e) for e in t)
+        if deg>maxdeg:return
+        q=t[max(t)];key=tuple(sorted((e,c/q) for e,c in t.items()))
+        if key not in D:D[key]=[idx,str(q)]
+    if defect==1:
+        for i in X:
+            for j,q in R[i].items():add(q,[i,j])
+    else:
+        for i,j in combinations(X,2):
+            A,B=R[i],R[j]
+            for k,l in combinations(sorted(A.keys()|B.keys()),2):
+                t=axpy({},A.get(k,{}),B.get(l,{}))
+                t=axpy(t,{q:-v for q,v in A.get(l,{}).items()},B.get(k,{}))
+                add(t,[i,j,k,l])
+    return D
+def expr(Q,x):
+    return sum(v*math.prod(p**k for p,k in zip(x,e) if k) for e,v in Q)
+for ix,Z in X[:a.max_input]:
+    O=[]
+    ids,goal=cases[int(ix)]
+    R=sorted(Z+Zpre.get(ix,[]),key=lambda d:(d['limit']-d.get('unit_pivots',d['pivots']),len(d['K'])*len(d['V']),d['limit']))
+    seen=set()
+    for r in R:
+        k,m,p,K,V,limit=[r[q] for q in ('kind','mode','p','K','V','limit')]
+        sig=m,k,tuple(K),tuple(V)
+        if sig in seen:continue
+        seen.add(sig)
+        if len(seen)>a.tries:break
+        T,B=make(ids,m,k)
+        ops,szz,R0,C,Z=max((solve_unit(*matrix(T,K,V,False,p),seed=285+i,limit=limit,variant=i%3,method=1) for i in range(3)),key=lambda t:t[1])
+        rr=dict(ids=ids,mode=m,kind=k,kept=V,chart=K,uniform_rank=szz,upper_rank=limit-1,span_deficit=limit-szz)
+        if szz==limit:rr.update(unit_certificate=ops,basis=B)
+        elif szz>=limit-2:
+            EE=compute(R0,limit-szz,ops,a.max_degree);x=symbols('a:'+str(len(Z)))
+            short=sorted(EE,key=lambda q:(max(sum(e) for e,_ in q),len(q),q))[:150]
+            G=groebner([expr(e,x) for e in short],*x,domain='QQ')
+            dd=[str(g) for g in G];rr.update(equations=len(EE),groebner=dd)
+            if dd==['1'] or (len(dd)==len(x) and all(Poly(g,*x).total_degree()==1 for g in G)):rr.update(unit_certificate=ops,basis=B,minor_equations={str(expr(e,x)):EE[e] for e in short})
+        O.append(rr)
+        print(ix,{k:v for k,v in rr.items() if k not in ('unit_certificate','basis','minor_equations')},flush=True)
+        if 'unit_certificate'in rr:break
+    D[ix]=O;Path(a.out).write_text(json.dumps(D,default=str,indent=2))

@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 from sympy import Matrix,expand,groebner,symbols,QQ,factor_list,Poly,linsolve,sympify
 from fmm_involution_hk_circuit import dense_source
-from fmm_involution_hk_segre import go
+from fmm_involution_hk_segre import go,go_arrays
 
 def normalize(a):
     s=next(x for x in a if x!=0)
@@ -37,15 +37,20 @@ def linear_branch(G,var):
     if not var:
         yield (),()
         return
-    for g in G:
-        if Poly(g,*var,domain=QQ).total_degree()>1:
-            factors=factor_list(g)[1]
-            todo=[f for f,m in factors]
-            assert len(todo)>=2 or (len(todo)==1 and factors[0][1]>=2),(G,g,todo)
-            for f in todo:
-                N=list(groebner(G+[f],var,order='grevlex',domain=QQ))
-                yield from linear_branch(N,var)
-            return
+    polys=[g for g in G if Poly(g,*var,domain=QQ).total_degree()>1]
+    branches=[]
+    for g in polys:
+        factors=factor_list(g)[1]
+        todo=[f for f,m in factors]
+        if len(todo)>=2 or (len(todo)==1 and factors[0][1]>=2):
+            branches.append((g,todo))
+    if polys:
+        assert branches,('no rational factor to branch',G)
+        g,todo=min(branches,key=lambda m:(len(m[1]),max(Poly(q,*var).total_degree() for q in m[1])))
+        for f in todo:
+            N=list(groebner(G+[f],var,order='grevlex',domain=QQ))
+            yield from linear_branch(N,var)
+        return
     l=list(linsolve(G,*var)) if G else [var]
     assert len(l)==1
     yield l[0],G
@@ -59,11 +64,10 @@ def affspan(v):
 def is_inside(A,B):
     return A.col_join(B).rank()==B.rows
 
-def verify(path,stored):
-    A,Y,C,_=dense_source(path)
+def verify_arrays(title,A,Y,C,stored):
     W=Matrix(np.einsum('ia,ic->aci',A,C).reshape(36,11).tolist())
     W0=W.T.nullspace()
-    generated=go(path);assert generated==stored
+    generated=go_arrays(A,Y,C);assert generated==stored
     x=symbols('x0:6');z=symbols('z0:6');out=[];rect=[]
     for chart in stored:
         i,j=chart['i'],chart['j'];var=x[i+1:]+z[j+1:]
@@ -98,7 +102,9 @@ def verify(path,stored):
             costs.append([str(s) for s in co])
         ans.append(dict(A=[list(map(str,row)) for row in L.tolist()],C=[list(map(str,row)) for row in R.tolist()],
                         coeffs=costs,basis_supports=[[i for i,y in enumerate(row) if y!='0'] for row in costs]))
-    return dict(src=Path(path).name,rectangles=ans,charts=final)
+    return dict(src=title,rectangles=ans,charts=final)
+
+def verify(path,stored):return verify_arrays(Path(path).name,*dense_source(path)[:3],stored)
 
 if __name__=='__main__':
     P=argparse.ArgumentParser();P.add_argument('--out',required=True);P.add_argument('--infile',default='C-FMM-70-HK-projective-Segre-charts.json');a=P.parse_args()

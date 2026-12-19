@@ -1,0 +1,3501 @@
+[
+  {
+    "ids": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12
+    ],
+    "dims": [
+      7,
+      6,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 7,
+        "minor_size": 2,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1",
+              "a2 + 1",
+              "a3 + 1",
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 1,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 6,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "-1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": true
+  },
+  {
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      13
+    ],
+    "dims": [
+      7,
+      5,
+      5
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 5,
+        "target_dim": 7,
+        "minor_size": 2,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1 - 1",
+              "a2 - 1",
+              "a3 + 1",
+              "a4 + 1",
+              "a5 + 1",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3",
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 3,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 6,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "-1",
+            "-1",
+            "-1",
+            "1",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": true
+  },
+  {
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      13
+    ],
+    "dims": [
+      6,
+      5,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3 + 1",
+              "a4",
+              "a5 - 1"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      10,
+      11,
+      13
+    ],
+    "dims": [
+      7,
+      5,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 7,
+        "minor_size": 2,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1 + a5",
+              "a2 + a5",
+              "a3 + 1",
+              "a4 - a5",
+              "a6"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3",
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 6,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "-1",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1",
+            "-1",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "exclude": true
+  },
+  {
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      13
+    ],
+    "dims": [
+      6,
+      5,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13
+    ],
+    "dims": [
+      7,
+      7,
+      7
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 7,
+        "minor_size": 2,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1",
+              "a2 + 1",
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 1,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 6,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "-1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": true
+  },
+  {
+    "ids": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13
+    ],
+    "dims": [
+      7,
+      7,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 7,
+        "minor_size": 2,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1",
+              "a2 + 1",
+              "a3",
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 1,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 6,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "-1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": true
+  },
+  {
+    "ids": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      11,
+      12,
+      13
+    ],
+    "dims": [
+      6,
+      5,
+      5
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - a4",
+              "a3 - a4"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 4
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      13
+    ],
+    "dims": [
+      6,
+      4,
+      5
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3 - a4"
+            ],
+            "dims_upper": 5
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      12,
+      13
+    ],
+    "dims": [
+      6,
+      6,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1 - a2",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "mode": 1,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 2,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1",
+              "a2",
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 5
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3 - a5"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      11,
+      12,
+      13
+    ],
+    "dims": [
+      6,
+      5,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1 + a5",
+              "a2 + a5",
+              "a3 - a5",
+              "a4 - a5"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1",
+            "-1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3 + 1",
+              "a4 + 1",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5 - 1"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13
+    ],
+    "dims": [
+      5,
+      5,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3",
+              "a4",
+              "a5 - 1"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      13
+    ],
+    "dims": [
+      5,
+      5,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3 - a5 + 1",
+              "a4 - a5 + 1"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a5"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      11,
+      14
+    ],
+    "dims": [
+      7,
+      6,
+      7
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 7,
+        "minor_size": 2,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1",
+              "a2 + 1",
+              "a4"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 1,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 6,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "-1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "exclude": true
+  },
+  {
+    "ids": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14
+    ],
+    "dims": [
+      7,
+      6,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 7,
+        "minor_size": 2,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1",
+              "a2 + 1",
+              "a3",
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 1,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 6,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "-1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": true
+  },
+  {
+    "ids": [
+      3,
+      4,
+      7,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "dims": [
+      6,
+      6,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1"
+            ],
+            "dims_upper": 5
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2",
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "mode": 1,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4 - a5"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      1,
+      2,
+      3,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "dims": [
+      6,
+      6,
+      6
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1 - 1"
+            ],
+            "dims_upper": 5
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2",
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 3,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "mode": 1,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2"
+            ],
+            "dims_upper": 5
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 5
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a5"
+            ],
+            "dims_upper": 2
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5 - 1"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4 - 1",
+              "a5 + 1"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": false
+  },
+  {
+    "ids": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "dims": [
+      6,
+      6,
+      7
+    ],
+    "goal": 7,
+    "checks": [
+      {
+        "mode": 0,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1",
+              "a2"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2",
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 3
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "mode": 1,
+        "span": 6,
+        "target_dim": 6,
+        "minor_size": 3,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 6
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1"
+            ],
+            "dims_upper": 4
+          },
+          {
+            "chart": 2,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a3",
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 3,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a4",
+              "a5"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 5,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "mode": 2,
+        "span": 6,
+        "target_dim": 7,
+        "minor_size": 2,
+        "lowrank_loci": [
+          {
+            "chart": 0,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a1 - 1",
+              "a2 - 1",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 3
+          },
+          {
+            "chart": 1,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a2 - 1",
+              "a3",
+              "a4",
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 2,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 3,
+            "status": "empty",
+            "linear": [],
+            "dims_upper": 0
+          },
+          {
+            "chart": 4,
+            "status": "nonempty-upperbound",
+            "linear": [
+              "a5",
+              "a6"
+            ],
+            "dims_upper": 1
+          },
+          {
+            "chart": 5,
+            "status": "nonempty-upperbound",
+            "linear": [],
+            "dims_upper": 2
+          },
+          {
+            "chart": 6,
+            "status": "point",
+            "linear": [],
+            "dims_upper": 0
+          }
+        ],
+        "span_basis": [
+          [
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "exclude": true
+  }
+]

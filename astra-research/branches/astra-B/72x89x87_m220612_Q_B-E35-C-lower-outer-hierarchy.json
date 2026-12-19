@@ -1,0 +1,252 @@
+{
+  "shape": [
+    72,
+    89,
+    87
+  ],
+  "rank": 220612,
+  "prior": 220616,
+  "saving": 4,
+  "widths": [
+    [
+      28,
+      44
+    ],
+    [
+      44,
+      45
+    ],
+    [
+      45,
+      42
+    ]
+  ],
+  "source": "Strassen",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        44,
+        45,
+        45
+      ],
+      "shape_in_archive": [
+        44,
+        45,
+        45
+      ],
+      "rank": 36116,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/44x45x45_m36116_Q_B-E35-one-defect-triple-staircase-s0-A0x0-B3-0_0_0-C16x2x8.txt.gz",
+      "source_hash": "ffabd669fa4bf855587a6f13c0660476cdafb347350cb2e89c944821b2f3af05",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [
+          2022,
+          2023,
+          2024
+        ],
+        "2": [
+          1884,
+          1885,
+          1886,
+          1887,
+          1888,
+          1889,
+          1890,
+          1891,
+          1928,
+          1929,
+          1930,
+          1931,
+          1932,
+          1933,
+          1934,
+          1935,
+          1964,
+          1965,
+          1966,
+          1967,
+          1968,
+          1969,
+          1970,
+          1971,
+          1972,
+          1973,
+          1974,
+          1975,
+          1976,
+          1977,
+          1978,
+          1979
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          44,
+          45,
+          45
+        ],
+        "rank": 36116,
+        "nonzeros": 4075407,
+        "hole_coordinates": [
+          -1,
+          2022,
+          1884
+        ],
+        "denominator": 88950400000,
+        "bound": 27433418565258880,
+        "equations": 7938810000,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        44,
+        44,
+        45
+      ],
+      "shape_in_archive": [
+        44,
+        44,
+        45
+      ],
+      "rank": 35509,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/44x44x45_m35509_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "f23fe9747c333188a46797fea7a124c5ad4ffd1f34289a3816e3a68814329a8e",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        28,
+        44,
+        42
+      ],
+      "shape_in_archive": [
+        28,
+        42,
+        44
+      ],
+      "rank": 25143,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/28x42x44_m25143_Q_B-HK-E35-leaf.txt.gz",
+      "source_hash": "7f7f16207caea9ca4b8c798dfa0ef803808cb03e3fff27d168cf686ba447eb87",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        44,
+        45,
+        45
+      ],
+      "shape_in_archive": [
+        44,
+        45,
+        45
+      ],
+      "rank": 36566,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/44x45x45_m36566_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "e4abd494f15e24a9491b3477019071005a9182da2f4854a1ff817b759f350649",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        28,
+        45,
+        42
+      ],
+      "shape_in_archive": [
+        28,
+        42,
+        45
+      ],
+      "rank": 25635,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/28x42x45_m25635_Q_B-HK-E35-leaf.txt.gz",
+      "source_hash": "7a3546e4a4af993e493e62a207c01229ab6bd10b316a9dfe127573d88b01b895",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        44,
+        44,
+        42
+      ],
+      "shape_in_archive": [
+        42,
+        44,
+        44
+      ],
+      "rank": 34103,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/42x44x44_m34103_Q_B-primary-even-sparse.txt.gz",
+      "source_hash": "41f86a970b2e9ab7be443508e60a4e62cab702519dcc3647fb35a604aa2f8c6a",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        28,
+        45,
+        45
+      ],
+      "shape_in_archive": [
+        28,
+        45,
+        45
+      ],
+      "rank": 27540,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/28x45x45_m27540_Q_B-HK-E35-leaf.txt.gz",
+      "source_hash": "0d9ae0caabaf7b72c80cc4e83a90324e2eeb951a111c7bc152b7f2b07da47c0a",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 18792,
+  "seconds": 82.2634404580167
+}

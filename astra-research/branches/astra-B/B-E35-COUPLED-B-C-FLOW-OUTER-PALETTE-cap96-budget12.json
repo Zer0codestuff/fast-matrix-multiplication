@@ -1,0 +1,2283 @@
+{
+  "placements": 15907,
+  "formats": 11121,
+  "same_stencil_local_gains": 208,
+  "strict": 1,
+  "wins": [
+    {
+      "sorted_shape": [
+        65,
+        76,
+        81
+      ],
+      "old": 164271,
+      "new": 164255,
+      "gain": 16,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          36
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          24
+        ]
+      ],
+      "shape": [
+        76,
+        81,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 4,
+          "C_extra_widths": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "C_narrow_width": 1,
+          "flow_assignment": [
+            [
+              "C",
+              1,
+              null,
+              2
+            ],
+            [
+              "C",
+              2,
+              null,
+              2
+            ],
+            [
+              "C",
+              3,
+              null,
+              2
+            ],
+            [
+              "C",
+              4,
+              null,
+              2
+            ],
+            [
+              "C",
+              5,
+              null,
+              2
+            ],
+            [
+              "C",
+              6,
+              null,
+              2
+            ],
+            [
+              "C",
+              7,
+              null,
+              2
+            ],
+            [
+              "C",
+              8,
+              null,
+              2
+            ],
+            [
+              "C",
+              9,
+              null,
+              2
+            ],
+            [
+              "C",
+              10,
+              null,
+              2
+            ],
+            [
+              "C",
+              11,
+              null,
+              2
+            ],
+            [
+              "C",
+              12,
+              null,
+              2
+            ],
+            [
+              "C",
+              13,
+              null,
+              2
+            ],
+            [
+              "C",
+              14,
+              null,
+              2
+            ],
+            [
+              "C",
+              15,
+              null,
+              2
+            ],
+            [
+              "C",
+              16,
+              null,
+              2
+            ]
+          ],
+          "rank": 28010,
+          "reference": 28026
+        }
+      ]
+    }
+  ],
+  "all_same_stencil_old_updates": [
+    [
+      [
+        79,
+        87,
+        90
+      ],
+      239237,
+      {
+        "outer": "Winograd",
+        "widths": [
+          [
+            34,
+            45
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            45
+          ]
+        ],
+        "shape": [
+          79,
+          87,
+          90
+        ]
+      }
+    ],
+    [
+      [
+        81,
+        91,
+        94
+      ],
+      268501,
+      {
+        "outer": "Winograd",
+        "widths": [
+          [
+            47,
+            47
+          ],
+          [
+            35,
+            46
+          ],
+          [
+            47,
+            44
+          ]
+        ],
+        "shape": [
+          94,
+          81,
+          91
+        ]
+      }
+    ],
+    [
+      [
+        37,
+        55,
+        70
+      ],
+      63610,
+      {
+        "outer": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+        "widths": [
+          [
+            19,
+            18
+          ],
+          [
+            18,
+            18,
+            19
+          ],
+          [
+            17,
+            17,
+            18,
+            18
+          ]
+        ],
+        "shape": [
+          37,
+          55,
+          70
+        ]
+      }
+    ],
+    [
+      [
+        41,
+        62,
+        77
+      ],
+      85074,
+      {
+        "outer": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+        "widths": [
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            21,
+            20
+          ],
+          [
+            19,
+            19,
+            20,
+            19
+          ]
+        ],
+        "shape": [
+          41,
+          62,
+          77
+        ]
+      }
+    ],
+    [
+      [
+        45,
+        65,
+        90
+      ],
+      108712,
+      {
+        "outer": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+        "widths": [
+          [
+            23,
+            22
+          ],
+          [
+            21,
+            22,
+            22
+          ],
+          [
+            23,
+            22,
+            23,
+            22
+          ]
+        ],
+        "shape": [
+          45,
+          65,
+          90
+        ]
+      }
+    ],
+    [
+      [
+        45,
+        69,
+        87
+      ],
+      111290,
+      {
+        "outer": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+        "widths": [
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            23,
+            23
+          ],
+          [
+            22,
+            21,
+            22,
+            22
+          ]
+        ],
+        "shape": [
+          45,
+          69,
+          87
+        ]
+      }
+    ],
+    [
+      [
+        67,
+        85,
+        92
+      ],
+      207702,
+      {
+        "outer": "derived/section4/4x3x4-r38-derived-6d4d909.json",
+        "widths": [
+          [
+            23,
+            23,
+            23,
+            23
+          ],
+          [
+            22,
+            23,
+            22
+          ],
+          [
+            21,
+            21,
+            21,
+            22
+          ]
+        ],
+        "shape": [
+          92,
+          67,
+          85
+        ]
+      }
+    ]
+  ],
+  "verified_sources": [
+    {
+      "file": "Strassen",
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "checks": 762,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            26,
+            20,
+            24
+          ],
+          7174,
+          7173,
+          6730
+        ]
+      ]
+    },
+    {
+      "file": "Winograd",
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "checks": 810,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            76,
+            81,
+            65
+          ],
+          164271,
+          164255,
+          164271
+        ],
+        [
+          [
+            34,
+            32,
+            28
+          ],
+          15581,
+          15580,
+          14888
+        ]
+      ]
+    },
+    {
+      "file": "known/section3/2x3x3-r16-perminov_ZT-fa9f6d8.json",
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "checks": 394,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            35,
+            46,
+            51
+          ],
+          45918,
+          45916,
+          39132
+        ],
+        [
+          [
+            41,
+            58,
+            62
+          ],
+          76563,
+          76560,
+          63689
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section3/2x3x3-r16-perminov_serbase_ZT-aa082c6.json",
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "checks": 394,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            33,
+            41,
+            45
+          ],
+          33286,
+          33283,
+          29564
+        ],
+        [
+          [
+            46,
+            74,
+            73
+          ],
+          122637,
+          122633,
+          101210
+        ]
+      ]
+    },
+    {
+      "file": "known/section3/3x3x3-r23-perminov_cr58_cn122_ZT_reduced-1508042.json",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "checks": 394,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            46,
+            46,
+            44
+          ],
+          48874,
+          48873,
+          38689
+        ],
+        [
+          [
+            50,
+            49,
+            55
+          ],
+          66820,
+          66817,
+          56428
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section3/3x3x3-r24-metaflip-a9a757a.json",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "checks": 396,
+      "local_better": 6,
+      "sample": [
+        [
+          [
+            49,
+            43,
+            48
+          ],
+          54447,
+          54446,
+          44498
+        ],
+        [
+          [
+            45,
+            47,
+            41
+          ],
+          49199,
+          49196,
+          38572
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "checks": 297,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            30,
+            44,
+            57
+          ],
+          40261,
+          40258,
+          36259
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x4x4-r26-perminov_ZT-a4ed740.json",
+      "shape": [
+        2,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            26,
+            37,
+            46
+          ],
+          24811,
+          24805,
+          22355
+        ],
+        [
+          [
+            28,
+            54,
+            48
+          ],
+          39125,
+          39121,
+          34032
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json",
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            32,
+            43,
+            48
+          ],
+          36384,
+          36382,
+          31364
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/3x4x4-r38-perminov_cr133_cn194_ZT_reduced-2fc8244.json",
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 7,
+      "sample": [
+        [
+          [
+            31,
+            50,
+            43
+          ],
+          35394,
+          35392,
+          32420
+        ],
+        [
+          [
+            36,
+            41,
+            51
+          ],
+          40382,
+          40380,
+          35091
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section4/3x4x4-r38-perminov_serbase_Z-0e2e6fd.json",
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            44,
+            58,
+            57
+          ],
+          83011,
+          83010,
+          65004
+        ],
+        [
+          [
+            56,
+            74,
+            72
+          ],
+          157393,
+          157390,
+          123031
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x3x5-r25-perminov_cr71_cn110_ZT_reduced-b1adc63.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 5,
+      "sample": [
+        [
+          [
+            24,
+            32,
+            55
+          ],
+          23742,
+          23740,
+          20979
+        ],
+        [
+          [
+            26,
+            38,
+            65
+          ],
+          35703,
+          35701,
+          31292
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            34,
+            50,
+            84
+          ],
+          77353,
+          77350,
+          65991
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section5/2x3x5-r26-perminov_serbase_ZT-84e79b0.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            24,
+            42,
+            70
+          ],
+          39896,
+          39895,
+          33708
+        ],
+        [
+          [
+            32,
+            56,
+            86
+          ],
+          78114,
+          78110,
+          71115
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            20,
+            35,
+            54
+          ],
+          24328,
+          24327,
+          19294
+        ],
+        [
+          [
+            32,
+            53,
+            82
+          ],
+          76073,
+          76072,
+          64498
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section5/2x3x5-r27-perminov_serbase_ZT-a7593c2.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 179,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            20,
+            33,
+            57
+          ],
+          23938,
+          23937,
+          19573
+        ],
+        [
+          [
+            35,
+            49,
+            88
+          ],
+          80890,
+          80887,
+          69185
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            28,
+            58,
+            64
+          ],
+          56569,
+          56568,
+          48418
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section5/2x4x5-r34-perminov_serbase_ZT-7b7c52e.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            28,
+            65,
+            78
+          ],
+          75584,
+          75583,
+          66776
+        ],
+        [
+          [
+            30,
+            54,
+            80
+          ],
+          71362,
+          71356,
+          59668
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x5x5-r40-perminov_ZT-8aea8c8.json",
+      "shape": [
+        2,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            23,
+            51,
+            54
+          ],
+          35662,
+          35660,
+          30551
+        ],
+        [
+          [
+            31,
+            71,
+            80
+          ],
+          88649,
+          88647,
+          80792
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x3x5-r36-perminov_c178_ZT-7a05540.json",
+      "shape": [
+        3,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 7,
+      "sample": [
+        [
+          [
+            32,
+            33,
+            58
+          ],
+          33139,
+          33135,
+          28647
+        ],
+        [
+          [
+            34,
+            32,
+            58
+          ],
+          34187,
+          34185,
+          29929
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x3x5-r38-perminov_ZT-515fa88.json",
+      "shape": [
+        3,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            31,
+            36,
+            57
+          ],
+          37447,
+          37445,
+          30465
+        ],
+        [
+          [
+            35,
+            37,
+            49
+          ],
+          36601,
+          36600,
+          29385
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x4x5-r47-perminov_c277_ZT-81f2a2f.json",
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            40,
+            48,
+            68
+          ],
+          67450,
+          67448,
+          59058
+        ],
+        [
+          [
+            37,
+            57,
+            60
+          ],
+          66475,
+          66473,
+          56446
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x4x5-r47-alphatensor_Z-6bc7fbe.json",
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            38,
+            56,
+            72
+          ],
+          76918,
+          76916,
+          67524
+        ],
+        [
+          [
+            49,
+            73,
+            91
+          ],
+          145505,
+          145504,
+          133716
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section5/3x4x5-r47-perminov_serbase_ZT-cd2994f.json",
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            37,
+            47,
+            51
+          ],
+          50653,
+          50652,
+          41827
+        ],
+        [
+          [
+            39,
+            45,
+            49
+          ],
+          46815,
+          46813,
+          39582
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x5x5-r58-perminov_cr221_cn357_ZT_reduced-f890d6a.json",
+      "shape": [
+        3,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 6,
+      "sample": [
+        [
+          [
+            37,
+            57,
+            69
+          ],
+          75375,
+          75374,
+          65471
+        ],
+        [
+          [
+            45,
+            62,
+            68
+          ],
+          92518,
+          92517,
+          80785
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/4x4x5-r61-perminov_cr233_fv93_cn452_ZT_reduced-efdf6db.json",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 6,
+      "sample": [
+        [
+          [
+            49,
+            53,
+            71
+          ],
+          94716,
+          94715,
+          80068
+        ],
+        [
+          [
+            63,
+            59,
+            72
+          ],
+          130403,
+          130398,
+          111375
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/4x5x5-r76-perminov_cr299_fv112_cn530_ZT_reduced-f05fe5a.json",
+      "shape": [
+        4,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 7,
+      "sample": [
+        [
+          [
+            51,
+            68,
+            66
+          ],
+          114216,
+          114214,
+          97163
+        ],
+        [
+          [
+            55,
+            78,
+            78
+          ],
+          160482,
+          160480,
+          131289
+        ]
+      ]
+    },
+    {
+      "file": "constructed/section5/2x3x5-r25-hk71-7eef941.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            31,
+            44,
+            76
+          ],
+          53886,
+          53884,
+          49344
+        ],
+        [
+          [
+            35,
+            47,
+            85
+          ],
+          70316,
+          70314,
+          64779
+        ]
+      ]
+    },
+    {
+      "file": "constructed/section5/2x4x5-r33-hk71-f4a9409.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            28,
+            64,
+            81
+          ],
+          72063,
+          72062,
+          67926
+        ],
+        [
+          [
+            30,
+            56,
+            81
+          ],
+          70164,
+          70158,
+          63115
+        ]
+      ]
+    },
+    {
+      "file": "derived/section3/3x2x2-r11-derived-25591b8.json",
+      "shape": [
+        3,
+        2,
+        2
+      ],
+      "checks": 402,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            63,
+            35,
+            39
+          ],
+          42907,
+          42906,
+          40314
+        ],
+        [
+          [
+            80,
+            46,
+            48
+          ],
+          84060,
+          84056,
+          76567
+        ]
+      ]
+    },
+    {
+      "file": "derived/section3/2x2x3-r11-derived-29e94cf.json",
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "checks": 401,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            20,
+            24,
+            36
+          ],
+          10391,
+          10390,
+          9080
+        ],
+        [
+          [
+            38,
+            34,
+            46
+          ],
+          31545,
+          31542,
+          28128
+        ]
+      ]
+    },
+    {
+      "file": "derived/section3/3x3x3-r24-derived-3e0f875.json",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "checks": 396,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            35,
+            41,
+            43
+          ],
+          34906,
+          34904,
+          29089
+        ],
+        [
+          [
+            67,
+            62,
+            60
+          ],
+          120602,
+          120599,
+          100948
+        ]
+      ]
+    },
+    {
+      "file": "derived/section4/2x2x4-r14-derived-5d6c2d0.json",
+      "shape": [
+        2,
+        2,
+        4
+      ],
+      "checks": 264,
+      "local_better": 0,
+      "sample": []
+    },
+    {
+      "file": "derived/section4/4x3x3-r29-derived-c2e4c26.json",
+      "shape": [
+        4,
+        3,
+        3
+      ],
+      "checks": 263,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            56,
+            35,
+            41
+          ],
+          42531,
+          42530,
+          38159
+        ]
+      ]
+    },
+    {
+      "file": "derived/section4/3x4x4-r40-derived-2269063.json",
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            42,
+            55,
+            47
+          ],
+          59248,
+          59246,
+          48716
+        ],
+        [
+          [
+            65,
+            83,
+            82
+          ],
+          199971,
+          199968,
+          177359
+        ]
+      ]
+    },
+    {
+      "file": "derived/section4/4x3x4-r38-derived-6d4d909.json",
+      "shape": [
+        4,
+        3,
+        4
+      ],
+      "checks": 252,
+      "local_better": 12,
+      "sample": [
+        [
+          [
+            37,
+            36,
+            47
+          ],
+          33634,
+          33633,
+          28447
+        ],
+        [
+          [
+            49,
+            41,
+            55
+          ],
+          56073,
+          56071,
+          50788
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/2x2x5-r18-derived-bb6b13c.json",
+      "shape": [
+        2,
+        2,
+        5
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            26,
+            24,
+            52
+          ],
+          18937,
+          18936,
+          15656
+        ],
+        [
+          [
+            30,
+            26,
+            62
+          ],
+          26981,
+          26979,
+          23817
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/5x2x2-r18-derived-41eb8d8.json",
+      "shape": [
+        5,
+        2,
+        2
+      ],
+      "checks": 180,
+      "local_better": 0,
+      "sample": []
+    },
+    {
+      "file": "derived/section5/3x2x5-r25-derived-0f6e582.json",
+      "shape": [
+        3,
+        2,
+        5
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            40,
+            30,
+            57
+          ],
+          36812,
+          36809,
+          32782
+        ],
+        [
+          [
+            56,
+            32,
+            88
+          ],
+          75493,
+          75490,
+          72412
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/3x3x5-r36-derived-3ed22c2.json",
+      "shape": [
+        3,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            32,
+            32,
+            57
+          ],
+          32177,
+          32175,
+          27232
+        ],
+        [
+          [
+            36,
+            42,
+            66
+          ],
+          52079,
+          52077,
+          45520
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/4x3x5-r47-derived-6d6295f.json",
+      "shape": [
+        4,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 8,
+      "sample": [
+        [
+          [
+            37,
+            33,
+            57
+          ],
+          38032,
+          38030,
+          33249
+        ],
+        [
+          [
+            46,
+            32,
+            56
+          ],
+          45225,
+          45224,
+          38672
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/3x5x4-r49-derived-e9fd7b8.json",
+      "shape": [
+        3,
+        5,
+        4
+      ],
+      "checks": 180,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            34,
+            65,
+            54
+          ],
+          64460,
+          64458,
+          54597
+        ],
+        [
+          [
+            41,
+            61,
+            53
+          ],
+          69927,
+          69926,
+          59765
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/4x4x5-r61-derived-b15b967.json",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 9,
+      "sample": [
+        [
+          [
+            40,
+            47,
+            57
+          ],
+          59831,
+          59830,
+          49096
+        ],
+        [
+          [
+            42,
+            44,
+            52
+          ],
+          53381,
+          53380,
+          42248
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/4x5x4-r64-derived-5e0856b.json",
+      "shape": [
+        4,
+        5,
+        4
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            48,
+            50,
+            47
+          ],
+          66729,
+          66727,
+          47006
+        ],
+        [
+          [
+            52,
+            57,
+            50
+          ],
+          83912,
+          83908,
+          62501
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/5x4x5-r76-derived-4f9f1a2.json",
+      "shape": [
+        5,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 5,
+      "sample": [
+        [
+          [
+            54,
+            42,
+            60
+          ],
+          71239,
+          71237,
+          60306
+        ],
+        [
+          [
+            66,
+            56,
+            64
+          ],
+          117759,
+          117757,
+          98204
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/5x3x5-r58-derived-72507fc.json",
+      "shape": [
+        5,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            49,
+            38,
+            58
+          ],
+          56141,
+          56139,
+          50092
+        ],
+        [
+          [
+            68,
+            46,
+            75
+          ],
+          114401,
+          114400,
+          97590
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/5x5x3-r58-derived-e1f0adb.json",
+      "shape": [
+        5,
+        5,
+        3
+      ],
+      "checks": 180,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            73,
+            76,
+            48
+          ],
+          128506,
+          128504,
+          107047
+        ],
+        [
+          [
+            82,
+            87,
+            52
+          ],
+          169174,
+          169172,
+          148048
+        ]
+      ]
+    },
+    {
+      "file": "known/section3/2x2x3-r11-perminov_cr20_cn20_ZT_reduced-b7f24e6.json",
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "checks": 397,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            23,
+            20,
+            36
+          ],
+          9960,
+          9958,
+          8910
+        ]
+      ]
+    },
+    {
+      "file": "known/section3/2x2x3-r11-flips_mod0-3b5c46a.json",
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "checks": 403,
+      "local_better": 0,
+      "sample": []
+    },
+    {
+      "file": "known/section4/2x2x4-r14-perminov_cr31_cn36_ZT_reduced-588d405.json",
+      "shape": [
+        2,
+        2,
+        4
+      ],
+      "checks": 264,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            24,
+            30,
+            54
+          ],
+          21179,
+          21177,
+          19220
+        ],
+        [
+          [
+            39,
+            43,
+            84
+          ],
+          67632,
+          67631,
+          61580
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x3x4-r21-perminov_ZT-391d337.json",
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "checks": 264,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            24,
+            35,
+            40
+          ],
+          20249,
+          20248,
+          16844
+        ],
+        [
+          [
+            26,
+            36,
+            52
+          ],
+          28129,
+          28127,
+          23212
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x3x4-r22-perminov_ZT-c703f26.json",
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "checks": 264,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            32,
+            44,
+            59
+          ],
+          46210,
+          46207,
+          39657
+        ],
+        [
+          [
+            39,
+            55,
+            77
+          ],
+          85705,
+          85703,
+          73776
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/3x3x4-r29-perminov_cr92_cn134_ZT_reduced-199f3fe.json",
+      "shape": [
+        3,
+        3,
+        4
+      ],
+      "checks": 263,
+      "local_better": 5,
+      "sample": [
+        [
+          [
+            32,
+            36,
+            45
+          ],
+          28475,
+          28473,
+          24778
+        ],
+        [
+          [
+            29,
+            35,
+            45
+          ],
+          25437,
+          25436,
+          22481
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/4x3x3-r29-kauers_2026-367ebc4.json",
+      "shape": [
+        4,
+        3,
+        3
+      ],
+      "checks": 264,
+      "local_better": 4,
+      "sample": [
+        [
+          [
+            38,
+            35,
+            36
+          ],
+          28315,
+          28313,
+          21298
+        ],
+        [
+          [
+            60,
+            48,
+            41
+          ],
+          60421,
+          60419,
+          53400
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/3x3x4-r31-perminov_ZT-978539b.json",
+      "shape": [
+        3,
+        3,
+        4
+      ],
+      "checks": 264,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            28,
+            37,
+            44
+          ],
+          27120,
+          27117,
+          22830
+        ],
+        [
+          [
+            50,
+            54,
+            70
+          ],
+          93602,
+          93598,
+          81181
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x2x5-r18-perminov_cr33_cn38_ZT_reduced-7c6a80d.json",
+      "shape": [
+        2,
+        2,
+        5
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            31,
+            28,
+            76
+          ],
+          35866,
+          35864,
+          31824
+        ],
+        [
+          [
+            30,
+            28,
+            82
+          ],
+          37169,
+          37166,
+          32426
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x2x5-r18-kauers_2026-7ee3a60.json",
+      "shape": [
+        2,
+        2,
+        5
+      ],
+      "checks": 180,
+      "local_better": 0,
+      "sample": []
+    },
+    {
+      "file": "known/section5/2x4x5-r33-perminov_cr112_cn184_ZT_reduced-34a2521.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 2,
+      "sample": [
+        [
+          [
+            28,
+            45,
+            69
+          ],
+          46222,
+          46221,
+          42000
+        ],
+        [
+          [
+            38,
+            62,
+            84
+          ],
+          95764,
+          95761,
+          86432
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x4x5-r33-flips_mod0-1041658.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 5,
+      "sample": [
+        [
+          [
+            24,
+            48,
+            50
+          ],
+          37016,
+          37012,
+          27236
+        ],
+        [
+          [
+            30,
+            50,
+            65
+          ],
+          55545,
+          55539,
+          46192
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x4x5-r48-perminov_ZT-cd8003c.json",
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            54,
+            73,
+            81
+          ],
+          150760,
+          150759,
+          129564
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x5x5-r60-perminov_ZT-18f0836.json",
+      "shape": [
+        3,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 3,
+      "sample": [
+        [
+          [
+            30,
+            58,
+            60
+          ],
+          61874,
+          61873,
+          47012
+        ],
+        [
+          [
+            45,
+            71,
+            76
+          ],
+          130777,
+          130775,
+          101569
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x5x5-r61-perminov_ZT-1094d9c.json",
+      "shape": [
+        3,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 1,
+      "sample": [
+        [
+          [
+            38,
+            59,
+            64
+          ],
+          81892,
+          81891,
+          63425
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/4x4x5-r62-flips_mod0-b82c826.json",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 5,
+      "sample": [
+        [
+          [
+            48,
+            40,
+            62
+          ],
+          66007,
+          66006,
+          54418
+        ],
+        [
+          [
+            52,
+            53,
+            69
+          ],
+          101135,
+          101134,
+          79576
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/4x4x5-r63-alphatensor_Z-87acaaf.json",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 5,
+      "sample": [
+        [
+          [
+            41,
+            44,
+            58
+          ],
+          58280,
+          58279,
+          47545
+        ],
+        [
+          [
+            47,
+            47,
+            48
+          ],
+          59894,
+          59893,
+          43884
+        ]
+      ]
+    }
+  ],
+  "excluded": [],
+  "seconds": 95.23821212499752,
+  "scope": "matched same exact stencils/widths, prior triple staircase, including its 103 recursive gains; new exact joint physical B/C flow reassigns contested positions under shared bases"
+}

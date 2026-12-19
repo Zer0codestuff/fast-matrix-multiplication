@@ -1,0 +1,221 @@
+{
+  "shape": [
+    63,
+    65,
+    65
+  ],
+  "rank": 103452,
+  "prior": 103454,
+  "saving": 2,
+  "widths": [
+    [
+      32,
+      31
+    ],
+    [
+      32,
+      33
+    ],
+    [
+      33,
+      32
+    ]
+  ],
+  "source": "Winograd",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        32,
+        32,
+        33
+      ],
+      "shape_in_archive": [
+        32,
+        32,
+        33
+      ],
+      "rank": 14753,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "2eb7f2511ea310fe86c4352f8bce353c0a76b574b0fbee70bcae66c8966002d9",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        32,
+        33,
+        33
+      ],
+      "shape_in_archive": [
+        32,
+        33,
+        33
+      ],
+      "rank": 15330,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x33x33_m15330_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "37b22f1ebe42ddb170335164bf510e55c6a579a4ea94cc7dc792e8ef71b0d7cf",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        32,
+        33,
+        32
+      ],
+      "shape_in_archive": [
+        32,
+        32,
+        33
+      ],
+      "rank": 14753,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "2eb7f2511ea310fe86c4352f8bce353c0a76b574b0fbee70bcae66c8966002d9",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        31,
+        33,
+        33
+      ],
+      "shape_in_archive": [
+        31,
+        33,
+        33
+      ],
+      "rank": 15184,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/31x33x33_m15184_Q_B-E51-synthetic-C-ghost-3-final-structured.txt.gz",
+      "source_hash": "f036af3e7d523d5732b92afd21b1e2d02674b3679479589568625b96241dd99c",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        31,
+        32,
+        32
+      ],
+      "shape_in_archive": [
+        31,
+        32,
+        32
+      ],
+      "rank": 14068,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/schemes/31x32x32_m14068_Q.txt.gz",
+      "source_hash": "6b3a31b8d4ca1060136d1ece594c61ff759d81bd8f48f5a75a9740c7b15e57c7",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        32,
+        33,
+        33
+      ],
+      "shape_in_archive": [
+        32,
+        33,
+        33
+      ],
+      "rank": 15296,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/32x33x33_m15296_Q_B-E35-one-defect-three-bands-A1-B1-C1.txt.gz",
+      "source_hash": "c4303b4f6f37e23f3140476911269ce9d648419bbeeaf8e48bd466a9fa4767fe",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [
+          1055
+        ],
+        "1": [
+          1088
+        ],
+        "2": [
+          1055
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          32,
+          33,
+          33
+        ],
+        "rank": 15296,
+        "nonzeros": 1567451,
+        "hole_coordinates": [
+          1055,
+          1088,
+          1055
+        ],
+        "denominator": 4817289568,
+        "bound": 522390337330015,
+        "equations": 1214383104,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        31,
+        32,
+        32
+      ],
+      "shape_in_archive": [
+        31,
+        32,
+        32
+      ],
+      "rank": 14068,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/schemes/31x32x32_m14068_Q.txt.gz",
+      "source_hash": "6b3a31b8d4ca1060136d1ece594c61ff759d81bd8f48f5a75a9740c7b15e57c7",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 12285,
+  "seconds": 33.11377195798559
+}

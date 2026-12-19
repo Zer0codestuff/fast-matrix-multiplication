@@ -1,0 +1,454 @@
+{
+  "source_and_small_composition": {
+    "9x14x18_m1358_Q_B-pinned-band-leaf.txt.gz": {
+      "shape": [
+        9,
+        14,
+        18
+      ],
+      "rank": 1358,
+      "source": "9x14x18_r1358-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r15/9x14x18-r1358.json",
+      "source_sha256": "9b09d76c605142f3c6ec2962feeeea982c1a724d29c6e13c028b09fe0438aeff",
+      "archive": "9x14x18_m1358_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "1de4bd26d0a7621500a0d05b991efaaa56dd2e01ae2f29b05a36cf32b4ab6367"
+    },
+    "9x16x18_m1501_Q_B-pinned-band-leaf.txt.gz": {
+      "shape": [
+        9,
+        16,
+        18
+      ],
+      "rank": 1501,
+      "source": "9x16x18_r1501-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r15/9x16x18-r1501.json",
+      "source_sha256": "3855667da545cc8edcee9fb7143ab1793ca5209d9b5ac8fad6b93a29cd22fd5e",
+      "archive": "9x16x18_m1501_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "3f444c758f48feff565e81ed7b8cec6e072488fcd773953f29eaa1df98c51cdc"
+    },
+    "9x17x18_m1564_Q_B-pinned-band-leaf.txt.gz": {
+      "shape": [
+        9,
+        17,
+        18
+      ],
+      "rank": 1564,
+      "source": "9x17x18_r1564-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r15/9x17x18-r1564.json",
+      "source_sha256": "2954f07124d772897b6e048dc37cb08a9f0fb35b57557f290011dcab44daf3e0",
+      "archive": "9x17x18_m1564_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "418a1d6670ce51e6582aa90e858c37bc52b7aa153eaf6a1f6e5545511993e1f7"
+    },
+    "9x14x17_m1305_Q_B-pinned-band-leaf.txt.gz": {
+      "shape": [
+        9,
+        14,
+        17
+      ],
+      "rank": 1305,
+      "source": "9x14x17_r1305-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r19/9x14x17-r1305.json",
+      "source_sha256": "0200ec38414d64627f1ee70a99f95ad93bac1e42d539cb8d25f7d6b06b17d85b",
+      "archive": "9x14x17_m1305_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "950c103b20625f436c5e1913d12d1050189348726dbd7b5aa85bf67ed3aaf9f1"
+    },
+    "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz": {
+      "shape": [
+        9,
+        18,
+        18
+      ],
+      "archive": "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz",
+      "rank": 1600,
+      "sha256_uncompressed": "d3d087469fe752fee5fae8e7fdd23c62f0e3e6f291ed95f80949f3bf1a5b938a",
+      "subleaf_exact_equations": 2916
+    }
+  },
+  "nested": [
+    {
+      "shape": [
+        18,
+        34,
+        34
+      ],
+      "archive": "18x34x34_m10562_Q_B-C-lower76-anchor-public-E49.txt.gz",
+      "rank": 10562,
+      "sha256_uncompressed": "76586e04b26dadda06cfaa40abd49213a0792a087fb17353ce17c7245f054342",
+      "outer_exact_entries": 64,
+      "partitions": [
+        [
+          9,
+          9
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          18,
+          16
+        ]
+      ],
+      "nominal": 10562,
+      "leaves": [
+        {
+          "term": 0,
+          "source": "../astra-E/16x16x9_m1380_Q_F21-inner.txt.gz",
+          "shape": [
+            9,
+            16,
+            16
+          ],
+          "count": 1380,
+          "live": 1380
+        },
+        {
+          "term": 1,
+          "source": "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz",
+          "shape": [
+            9,
+            18,
+            18
+          ],
+          "count": 1600,
+          "live": 1600
+        },
+        {
+          "term": 2,
+          "source": "../astra-E/16x16x9_m1380_Q_F21-inner.txt.gz",
+          "shape": [
+            9,
+            16,
+            16
+          ],
+          "count": 1380,
+          "live": 1380
+        },
+        {
+          "term": 3,
+          "source": "9x16x18_m1501_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            9,
+            18,
+            16
+          ],
+          "count": 1501,
+          "live": 1501
+        },
+        {
+          "term": 4,
+          "source": "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz",
+          "shape": [
+            9,
+            18,
+            18
+          ],
+          "count": 1600,
+          "live": 1600
+        },
+        {
+          "term": 5,
+          "source": "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz",
+          "shape": [
+            9,
+            18,
+            18
+          ],
+          "count": 1600,
+          "live": 1600
+        },
+        {
+          "term": 6,
+          "source": "9x16x18_m1501_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            9,
+            16,
+            18
+          ],
+          "count": 1501,
+          "live": 1501
+        }
+      ],
+      "outer_source": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+      "outer_gauge_flags": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "shape": [
+        18,
+        32,
+        35
+      ],
+      "archive": "18x32x35_m10332_Q_B-C-lower76-anchor-public-E49.txt.gz",
+      "rank": 10332,
+      "sha256_uncompressed": "c568be26b49cceb39f838beabd95433ac26fd05a56b4284f8fc8f99384e26883",
+      "outer_exact_entries": 64,
+      "partitions": [
+        [
+          9,
+          9
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          18,
+          17
+        ]
+      ],
+      "nominal": 10332,
+      "leaves": [
+        {
+          "term": 0,
+          "source": "9x14x17_m1305_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            9,
+            14,
+            17
+          ],
+          "count": 1305,
+          "live": 1305
+        },
+        {
+          "term": 1,
+          "source": "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz",
+          "shape": [
+            9,
+            18,
+            18
+          ],
+          "count": 1600,
+          "live": 1600
+        },
+        {
+          "term": 2,
+          "source": "9x14x17_m1305_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            9,
+            14,
+            17
+          ],
+          "count": 1305,
+          "live": 1305
+        },
+        {
+          "term": 3,
+          "source": "9x17x18_m1564_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            9,
+            18,
+            17
+          ],
+          "count": 1564,
+          "live": 1564
+        },
+        {
+          "term": 4,
+          "source": "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz",
+          "shape": [
+            9,
+            18,
+            18
+          ],
+          "count": 1600,
+          "live": 1600
+        },
+        {
+          "term": 5,
+          "source": "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz",
+          "shape": [
+            9,
+            18,
+            18
+          ],
+          "count": 1600,
+          "live": 1600
+        },
+        {
+          "term": 6,
+          "source": "9x14x18_m1358_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            9,
+            14,
+            18
+          ],
+          "count": 1358,
+          "live": 1358
+        }
+      ],
+      "outer_source": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+      "outer_gauge_flags": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "archive": "9x14x18_m1358_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        9,
+        14,
+        18
+      ],
+      "rank": 1358,
+      "nonzeros": 184402,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 8192,
+      "bound": 24256512,
+      "equations": 5143824,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "9x16x18_m1501_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        9,
+        16,
+        18
+      ],
+      "rank": 1501,
+      "nonzeros": 254859,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 18812928,
+      "equations": 6718464,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "9x17x18_m1564_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        9,
+        17,
+        18
+      ],
+      "rank": 1564,
+      "nonzeros": 283157,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 19156992,
+      "equations": 7584516,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "9x14x17_m1305_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        9,
+        14,
+        17
+      ],
+      "rank": 1305,
+      "nonzeros": 146510,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 57372672,
+      "equations": 4588164,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "../astra-E/16x16x9_m1380_Q_F21-inner.txt.gz",
+      "shape": [
+        16,
+        16,
+        9
+      ],
+      "rank": 1380,
+      "nonzeros": 31128,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 1,
+      "bound": 1381,
+      "equations": 5308416,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "9x18x18_m1600_Q_B-C-lower76-anchor-E49-9x18x18.txt.gz",
+      "shape": [
+        9,
+        18,
+        18
+      ],
+      "rank": 1600,
+      "nonzeros": 294912,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 6557696,
+      "equations": 8503056,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "18x34x34_m10562_Q_B-C-lower76-anchor-public-E49.txt.gz",
+      "shape": [
+        18,
+        34,
+        34
+      ],
+      "rank": 10562,
+      "nonzeros": 2931267,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 68587520,
+      "equations": 432972864,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "18x32x35_m10332_Q_B-C-lower76-anchor-public-E49.txt.gz",
+      "shape": [
+        18,
+        32,
+        35
+      ],
+      "rank": 10332,
+      "nonzeros": 3199477,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 8192,
+      "bound": 331358208,
+      "equations": 406425600,
+      "violations": 0,
+      "block_trials": 3
+    }
+  ],
+  "seconds": 162.89578612500918
+}

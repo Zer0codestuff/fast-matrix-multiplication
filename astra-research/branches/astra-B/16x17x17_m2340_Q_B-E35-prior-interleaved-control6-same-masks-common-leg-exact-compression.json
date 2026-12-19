@@ -1,0 +1,122 @@
+{
+  "source": "16x17x17_m2340_Q_B-E35-prior-interleaved-control6-same-masks.txt.gz",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "original": 2340,
+  "rank": 2338,
+  "stats": [
+    {
+      "round": 0,
+      "leg": 0,
+      "attempts": 67,
+      "matched_products": 152,
+      "biggest": 4,
+      "rank_before": 2340,
+      "rank_after": 2340,
+      "merged_classes": []
+    },
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 90,
+      "matched_products": 259,
+      "biggest": 8,
+      "rank_before": 2340,
+      "rank_after": 2339,
+      "merged_classes": [
+        [
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "leg": 2,
+      "attempts": 218,
+      "matched_products": 489,
+      "biggest": 8,
+      "rank_before": 2339,
+      "rank_after": 2338,
+      "merged_classes": [
+        [
+          8,
+          7,
+          1
+        ]
+      ]
+    },
+    {
+      "round": 1,
+      "leg": 0,
+      "attempts": 66,
+      "matched_products": 150,
+      "biggest": 4,
+      "rank_before": 2338,
+      "rank_after": 2338,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 1,
+      "attempts": 90,
+      "matched_products": 258,
+      "biggest": 8,
+      "rank_before": 2338,
+      "rank_after": 2338,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 2,
+      "attempts": 218,
+      "matched_products": 488,
+      "biggest": 8,
+      "rank_before": 2338,
+      "rank_after": 2338,
+      "merged_classes": []
+    }
+  ],
+  "successes": [
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 90,
+      "matched_products": 259,
+      "biggest": 8,
+      "rank_before": 2340,
+      "rank_after": 2339,
+      "merged_classes": [
+        [
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "leg": 2,
+      "attempts": 218,
+      "matched_products": 489,
+      "biggest": 8,
+      "rank_before": 2339,
+      "rank_after": 2338,
+      "merged_classes": [
+        [
+          8,
+          7,
+          1
+        ]
+      ]
+    }
+  ],
+  "seconds": 3.180354958982207,
+  "scope": "complete exact common-single-leg cohort rank compression for up to named cyclic passes; fixed tensor projection, not full rank optimization",
+  "archive": "16x17x17_m2338_Q_B-compressed-common-leg-from2340.txt.gz",
+  "sha256_uncompressed": "a76771fb634d2ca4e9810326537265cbc5b6f4f7ae97a11be6b020d7b2520778"
+}

@@ -1,0 +1,87 @@
+{
+  "source": "FMM-A392-saturated-affine-coset-pilot-uv.json",
+  "pair": "uv",
+  "base_dyads": 914,
+  "base_rank": 389,
+  "summary": {
+    "exported": 3
+  },
+  "tests": 0,
+  "runs": [
+    {
+      "candidate": 1,
+      "new_dyads": 50,
+      "merged_old_components": 3,
+      "merged_component_ids": [
+        274,
+        537,
+        861
+      ],
+      "other_flattenings": [
+        13,
+        10
+      ],
+      "slots": 17,
+      "target_rank": 9,
+      "quotient_dim": 7,
+      "raw_cores": 1581,
+      "minimal_cores": 93,
+      "core_skips": {},
+      "extensions_tried": 0,
+      "unique_flags": 0,
+      "status": "exported",
+      "elapsed": 0.034835209022276103
+    },
+    {
+      "candidate": 12,
+      "new_dyads": 54,
+      "merged_old_components": 3,
+      "merged_component_ids": [
+        259,
+        274,
+        315
+      ],
+      "other_flattenings": [
+        13,
+        10
+      ],
+      "slots": 17,
+      "target_rank": 9,
+      "quotient_dim": 7,
+      "raw_cores": 3689,
+      "minimal_cores": 217,
+      "core_skips": {},
+      "extensions_tried": 0,
+      "unique_flags": 0,
+      "status": "exported",
+      "elapsed": 0.03310566701111384
+    },
+    {
+      "candidate": 13,
+      "new_dyads": 34,
+      "merged_old_components": 3,
+      "merged_component_ids": [
+        274,
+        537,
+        861
+      ],
+      "other_flattenings": [
+        13,
+        10
+      ],
+      "slots": 17,
+      "target_rank": 9,
+      "quotient_dim": 7,
+      "raw_cores": 765,
+      "minimal_cores": 45,
+      "core_skips": {},
+      "extensions_tried": 0,
+      "unique_flags": 0,
+      "status": "exported",
+      "elapsed": 0.01987970800837502
+    }
+  ],
+  "witness": null,
+  "elapsed": 1.0005631660169456,
+  "scope": "One saturated nonzero coset at a time. If an external rank-one anchor shares an axis with every exterior dyad used, replace those dyads by their differences to the anchor in S, because weights outside S sum to zero. A non-absorbable set has a size<=4 core, constructed from two disjoint bipartite edges and witnesses rejecting both cross-anchors. Dependent cores cannot occur in an independent cover. Only quotient flags containing a surviving core can support a strict improvement, enumerated exactly except explicit cutoffs."
+}

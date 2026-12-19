@@ -1,0 +1,757 @@
+{
+  "shape": [
+    18,
+    33,
+    33
+  ],
+  "original": "18x33x33_m12614_Q_E51_single_defect_A_row_fill-portfolio-reverse-gap-cube-pivots-B-structured-two-exterior.txt.gz",
+  "new": "18x33x33_m12600_Q_B-E51-pi-Gamma-column-aggregate.txt.gz",
+  "source_rank": 12614,
+  "rank": 12600,
+  "sha256_uncompressed": "31e2883413d284d113c4178061344a0dcbf8d605a893cda003b716fef8119494",
+  "groups": [
+    {
+      "h": 1,
+      "pivot": 12267,
+      "pivot_tag": [
+        "column",
+        [
+          1,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12251,
+          [
+            "column",
+            [
+              1,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12267,
+          [
+            "column",
+            [
+              1,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12271,
+          [
+            "column",
+            [
+              1,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 2,
+      "pivot": 12289,
+      "pivot_tag": [
+        "column",
+        [
+          2,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12273,
+          [
+            "column",
+            [
+              2,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12289,
+          [
+            "column",
+            [
+              2,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12293,
+          [
+            "column",
+            [
+              2,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 3,
+      "pivot": 12311,
+      "pivot_tag": [
+        "column",
+        [
+          3,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12295,
+          [
+            "column",
+            [
+              3,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12311,
+          [
+            "column",
+            [
+              3,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12315,
+          [
+            "column",
+            [
+              3,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 4,
+      "pivot": 12333,
+      "pivot_tag": [
+        "column",
+        [
+          4,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12317,
+          [
+            "column",
+            [
+              4,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12333,
+          [
+            "column",
+            [
+              4,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12337,
+          [
+            "column",
+            [
+              4,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 5,
+      "pivot": 12355,
+      "pivot_tag": [
+        "column",
+        [
+          5,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12339,
+          [
+            "column",
+            [
+              5,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12355,
+          [
+            "column",
+            [
+              5,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12359,
+          [
+            "column",
+            [
+              5,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 6,
+      "pivot": 12377,
+      "pivot_tag": [
+        "column",
+        [
+          6,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12361,
+          [
+            "column",
+            [
+              6,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12377,
+          [
+            "column",
+            [
+              6,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12381,
+          [
+            "column",
+            [
+              6,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 7,
+      "pivot": 12399,
+      "pivot_tag": [
+        "column",
+        [
+          7,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12383,
+          [
+            "column",
+            [
+              7,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12399,
+          [
+            "column",
+            [
+              7,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12403,
+          [
+            "column",
+            [
+              7,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 8,
+      "pivot": 12421,
+      "pivot_tag": [
+        "column",
+        [
+          8,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12405,
+          [
+            "column",
+            [
+              8,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12421,
+          [
+            "column",
+            [
+              8,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12425,
+          [
+            "column",
+            [
+              8,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 9,
+      "pivot": 12443,
+      "pivot_tag": [
+        "column",
+        [
+          9,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12427,
+          [
+            "column",
+            [
+              9,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12443,
+          [
+            "column",
+            [
+              9,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12447,
+          [
+            "column",
+            [
+              9,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 10,
+      "pivot": 12465,
+      "pivot_tag": [
+        "column",
+        [
+          10,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12449,
+          [
+            "column",
+            [
+              10,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12465,
+          [
+            "column",
+            [
+              10,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12469,
+          [
+            "column",
+            [
+              10,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 11,
+      "pivot": 12487,
+      "pivot_tag": [
+        "column",
+        [
+          11,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12471,
+          [
+            "column",
+            [
+              11,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12487,
+          [
+            "column",
+            [
+              11,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12491,
+          [
+            "column",
+            [
+              11,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 12,
+      "pivot": 12509,
+      "pivot_tag": [
+        "column",
+        [
+          12,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12493,
+          [
+            "column",
+            [
+              12,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12509,
+          [
+            "column",
+            [
+              12,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12513,
+          [
+            "column",
+            [
+              12,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 13,
+      "pivot": 12531,
+      "pivot_tag": [
+        "column",
+        [
+          13,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12515,
+          [
+            "column",
+            [
+              13,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12531,
+          [
+            "column",
+            [
+              13,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12535,
+          [
+            "column",
+            [
+              13,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    },
+    {
+      "h": 14,
+      "pivot": 12553,
+      "pivot_tag": [
+        "column",
+        [
+          14,
+          15
+        ],
+        5
+      ],
+      "support": [
+        [
+          12537,
+          [
+            "column",
+            [
+              14,
+              0
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12553,
+          [
+            "column",
+            [
+              14,
+              15
+            ],
+            5
+          ],
+          "1"
+        ],
+        [
+          12557,
+          [
+            "column",
+            [
+              14,
+              16
+            ],
+            5
+          ],
+          "-1"
+        ]
+      ],
+      "C_exact_pair_coefficient_checks": 4,
+      "rank_before": 3,
+      "rank_after": 2
+    }
+  ],
+  "elapsed": 1.2711534170084633
+}

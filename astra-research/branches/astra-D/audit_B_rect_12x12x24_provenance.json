@@ -1,0 +1,33 @@
+{
+  "cap": 96,
+  "mode": "Q/Z",
+  "all_sources_may_crop_in": true,
+  "include_55_and_formulas": true,
+  "rounds": 8,
+  "result": {
+    "12x12x24": {
+      "rank": 1920,
+      "comparison": {
+        "shape": [
+          12,
+          12,
+          24
+        ],
+        "source": "MatMulCatalog-noncommutative-Q/Z",
+        "count": 1920
+      }
+    },
+    "12x12x12": {
+      "rank": 1038,
+      "comparison": {
+        "shape": [
+          12,
+          12,
+          12
+        ],
+        "source": "Orly-Q/Z",
+        "count": 1038
+      }
+    }
+  }
+}

@@ -1,0 +1,239 @@
+[
+  {
+    "name": "FMM-D32-A255-five-bridge-alt0.json",
+    "alt": 0,
+    "sha": "2f4a74eea9d7d5100a989bf0cc4e636fba534f9eb24034e5f91291c54d7016b1",
+    "slot_ids": [
+      64,
+      65,
+      210,
+      295,
+      305
+    ],
+    "phase_bound": [
+      2,
+      2,
+      101
+    ],
+    "rankdet": 1,
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ]
+    ],
+    "count_tried": 18,
+    "verification": {
+      "literal_products": 313,
+      "active_products": 313,
+      "naive_additions_by_input_input_output": [
+        1346,
+        1592,
+        1795
+      ],
+      "naive_additions_total": 4733,
+      "output_support": 63,
+      "tensor_updates": 44953,
+      "shape": [
+        7,
+        7,
+        9
+      ],
+      "ring": "Z",
+      "brent_equations": 194481,
+      "violations": 0,
+      "clearing_D": 1,
+      "bound_on_abs_cleared_residual": 315,
+      "backend": "arbitrary integer sparse slices"
+    }
+  },
+  {
+    "name": "FMM-D32-A255-five-bridge-alt1.json",
+    "alt": 1,
+    "sha": "8aa6c64c9b495adbada540f65c785dd7d288e3c2154c7a8d9aac6f3c0393e993",
+    "slot_ids": [
+      64,
+      65,
+      210,
+      295,
+      305
+    ],
+    "phase_bound": [
+      2,
+      2,
+      107
+    ],
+    "rankdet": 1,
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ]
+    ],
+    "count_tried": 12,
+    "verification": {
+      "literal_products": 313,
+      "active_products": 313,
+      "naive_additions_by_input_input_output": [
+        1348,
+        1596,
+        1795
+      ],
+      "naive_additions_total": 4739,
+      "output_support": 63,
+      "tensor_updates": 45097,
+      "shape": [
+        7,
+        7,
+        9
+      ],
+      "ring": "Z",
+      "brent_equations": 194481,
+      "violations": 0,
+      "clearing_D": 1,
+      "bound_on_abs_cleared_residual": 315,
+      "backend": "arbitrary integer sparse slices"
+    }
+  },
+  {
+    "name": "FMM-D32-A255-five-bridge-alt2.json",
+    "alt": 2,
+    "sha": "f0c1b547787e15b9f56ffb420e2cab35658e4bee15ab5874b614d6348196734e",
+    "slot_ids": [
+      64,
+      65,
+      210,
+      295,
+      305
+    ],
+    "phase_bound": [
+      2,
+      2,
+      93
+    ],
+    "rankdet": -1,
+    "matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ]
+    ],
+    "count_tried": 12,
+    "verification": {
+      "literal_products": 313,
+      "active_products": 313,
+      "naive_additions_by_input_input_output": [
+        1340,
+        1590,
+        1795
+      ],
+      "naive_additions_total": 4725,
+      "output_support": 63,
+      "tensor_updates": 44905,
+      "shape": [
+        7,
+        7,
+        9
+      ],
+      "ring": "Z",
+      "brent_equations": 194481,
+      "violations": 0,
+      "clearing_D": 1,
+      "bound_on_abs_cleared_residual": 315,
+      "backend": "arbitrary integer sparse slices"
+    }
+  }
+]

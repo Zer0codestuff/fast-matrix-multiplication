@@ -1,0 +1,14 @@
+preparing 99 directions at support cap 20000
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_E51_synthetic_C_A_exchange.py", line 215, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]),tuple(map(int,sys.argv[2].split(','))),int(sys.argv[3]),sys.argv[4] if len(sys.argv)>4 else None)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_E51_synthetic_C_A_exchange.py", line 80, in run
+    return pair_scan_fast(n,K,h,variant,g,pids,support,guard,A,V1,df,RA,FA0,primes[0],tags,zero,start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_E51_synthetic_C_A_exchange.py", line 128, in pair_scan_fast
+    split=subprocess.run([str(HERE/'E51_pair_pivot_probe.run'),b0],input='\n'.join(cases())+'\n',text=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E51_pair_pivot_probe.run', '1000000']' died with <Signals.SIGTERM: 15>.

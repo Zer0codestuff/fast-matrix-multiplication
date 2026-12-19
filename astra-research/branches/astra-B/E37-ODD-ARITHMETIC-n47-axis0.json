@@ -1,0 +1,161 @@
+{
+  "N": 47,
+  "mask": [
+    0,
+    1
+  ],
+  "source": "46x46x47_m40205_Q_odd_LITA_successive_defect_fill.txt.gz",
+  "projection": [
+    0,
+    23,
+    26
+  ],
+  "rank": 40086,
+  "linear": 309054,
+  "shape": [
+    45,
+    46,
+    47
+  ],
+  "exact_output_checks": 6345,
+  "plans": [
+    {
+      "fused": false,
+      "terminal_gauge": [
+        false,
+        false,
+        false
+      ],
+      "linears": 309623,
+      "direct": [
+        89278,
+        91969,
+        90405
+      ],
+      "output_counts": {
+        "S": 3653,
+        "A": 124723
+      }
+    },
+    {
+      "fused": false,
+      "terminal_gauge": [
+        true,
+        true,
+        false
+      ],
+      "linears": 309054,
+      "direct": [
+        88882,
+        91586,
+        90615
+      ],
+      "output_counts": {
+        "A": 124818,
+        "S": 3768
+      }
+    },
+    {
+      "fused": false,
+      "terminal_gauge": [
+        true,
+        true,
+        true
+      ],
+      "linears": 309054,
+      "direct": [
+        88882,
+        91586,
+        90615
+      ],
+      "output_counts": {
+        "A": 124818,
+        "S": 3768
+      }
+    },
+    {
+      "fused": true,
+      "terminal_gauge": [
+        false,
+        false,
+        false
+      ],
+      "linears": 310484,
+      "direct": [
+        89387,
+        92608,
+        90518
+      ],
+      "output_counts": {
+        "S": 3676,
+        "A": 124813
+      }
+    },
+    {
+      "fused": true,
+      "terminal_gauge": [
+        true,
+        true,
+        false
+      ],
+      "linears": 309809,
+      "direct": [
+        88991,
+        92225,
+        90622
+      ],
+      "output_counts": {
+        "A": 124823,
+        "S": 3770
+      }
+    },
+    {
+      "fused": true,
+      "terminal_gauge": [
+        true,
+        true,
+        true
+      ],
+      "linears": 309809,
+      "direct": [
+        88991,
+        92225,
+        90622
+      ],
+      "output_counts": {
+        "A": 124823,
+        "S": 3770
+      }
+    }
+  ],
+  "selected_gauges": [
+    true,
+    true,
+    false
+  ],
+  "selected_fused": false,
+  "parent_exact_archive": "45x46x47_m40086_Q_odd_LITA_E37-shear.txt.gz",
+  "parent_sha256": "04eb2359fa6ae49dfbc2af5ba41df1e02bff7adaac3503a4231e1f2a1e2df1af",
+  "vanished_counts": [
+    [
+      [
+        0
+      ],
+      70
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      1
+    ],
+    [
+      [
+        2
+      ],
+      48
+    ]
+  ],
+  "seconds": 19.575466958020115
+}

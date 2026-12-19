@@ -1,0 +1,130 @@
+{
+  "schemes": [
+    {
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/known/tensor/3x3x8_tensor.mpl",
+      "rank_basis": 55,
+      "required_low_rank_cut": 4,
+      "outer_kernel_size_hist": [
+        [
+          2,
+          442
+        ],
+        [
+          3,
+          58
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "enumerated": 2632,
+      "unique_colors": 216,
+      "low_rank_colors": 8,
+      "low_rank_color_span": 3,
+      "low_rank_color_family": [
+        "0x0",
+        "0x2e0000002e",
+        "0x201008040201",
+        "0x203e0804022f",
+        "0x8040000000000000",
+        "0x8040002e0000002e",
+        "0x8040201008040201",
+        "0x8040203e0804022f"
+      ],
+      "qualifying_color_plane_count": 12,
+      "minimum_joint_residue_if_plane": 3,
+      "positive_plane": [
+        [
+          197568495662,
+          35253226045953,
+          3
+        ],
+        [
+          197568495662,
+          35450794541615,
+          3
+        ],
+        [
+          197568495662,
+          9241386435364257792,
+          3
+        ],
+        [
+          197568495662,
+          9241386632932753454,
+          3
+        ],
+        [
+          35253226045953,
+          35450794541615,
+          3
+        ],
+        [
+          35253226045953,
+          9241386632932753454,
+          3
+        ],
+        [
+          35253226045953,
+          9241421886158799407,
+          3
+        ],
+        [
+          35450794541615,
+          9241386435364257792,
+          3
+        ],
+        [
+          35450794541615,
+          9241421886158799407,
+          3
+        ],
+        [
+          9241386435364257792,
+          9241386632932753454,
+          3
+        ]
+      ]
+    },
+    {
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/results/ZT/3x3x8_m56_ZT.json",
+      "rank_basis": 56,
+      "required_low_rank_cut": 3,
+      "outer_kernel_size_hist": [
+        [
+          1,
+          510
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "enumerated": 1276,
+      "unique_colors": 256,
+      "low_rank_colors": 2,
+      "low_rank_color_span": 1,
+      "low_rank_color_family": [
+        "0x0",
+        "0x8040201008040201"
+      ],
+      "qualifying_color_plane_count": 0,
+      "minimum_joint_residue_if_plane": null,
+      "positive_plane": []
+    }
+  ],
+  "scope": "For every nonzero B in binary M3, exactly enumerate the kernel {P:B\u2297P\u2208S}. Aggregate fiber dimensions from Boolean counts and exhaust all three-dimensional color spans with identity and required small combined quotient residue. Dichotomy applies to all Q color frames by reducing the saturated integer basis of their color subspace and the separately saturated native dyad span; no good-reduction assumption on individual projectors."
+}

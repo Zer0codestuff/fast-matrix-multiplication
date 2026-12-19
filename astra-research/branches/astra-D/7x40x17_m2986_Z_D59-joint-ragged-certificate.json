@@ -1,0 +1,422 @@
+{
+  "shape": [
+    7,
+    17,
+    40
+  ],
+  "orientation": [
+    7,
+    40,
+    17
+  ],
+  "base": 3040,
+  "rank": 2986,
+  "partitions": [
+    [
+      4,
+      3
+    ],
+    [
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      2,
+      3,
+      3,
+      2,
+      2,
+      3,
+      2
+    ]
+  ],
+  "A_gauge": [
+    [
+      "-1",
+      "0"
+    ],
+    [
+      "1",
+      "1"
+    ]
+  ],
+  "C_shear_wide_mask": [
+    6,
+    1,
+    "1",
+    38
+  ],
+  "outer_coefficients": 3136,
+  "source": "known/section7/2x4x7-r46-perminov_ZT-b97b60c.json",
+  "leaf_histogram": [
+    [
+      [
+        3,
+        10,
+        4
+      ],
+      1,
+      92
+    ],
+    [
+      [
+        3,
+        10,
+        5
+      ],
+      8,
+      114
+    ],
+    [
+      [
+        4,
+        10,
+        4
+      ],
+      2,
+      115
+    ],
+    [
+      [
+        4,
+        10,
+        5
+      ],
+      12,
+      146
+    ]
+  ],
+  "outer_det": [
+    "-1",
+    "1",
+    "1"
+  ],
+  "leaves": [
+    {
+      "shape": [
+        3,
+        10,
+        4
+      ],
+      "rank": 92,
+      "repetitions": 1,
+      "file": "results/ZT/3x4x10_m92_ZT.json",
+      "source_sha256": "bbdb21184cee556ff67b57192af322521b74486f7ee8825fd869672c267200f7"
+    },
+    {
+      "shape": [
+        3,
+        10,
+        5
+      ],
+      "rank": 114,
+      "repetitions": 8,
+      "file": "results/ZT/3x5x10_m114_ZT.json",
+      "source_sha256": "9584179fb61c335998d319201366a64d9ad1c19f83f15225d80c8e5f2c7f3062"
+    },
+    {
+      "shape": [
+        4,
+        10,
+        4
+      ],
+      "rank": 115,
+      "repetitions": 2,
+      "file": "results/ZT/4x4x10_m115_ZT.json",
+      "source_sha256": "39a5275415e34b51a665749921f02aa5176954855ee0b60703a9d15b44d3c0b3"
+    },
+    {
+      "shape": [
+        4,
+        10,
+        5
+      ],
+      "rank": 146,
+      "repetitions": 12,
+      "file": "results/ZT/4x5x10_m146_ZT.json",
+      "source_sha256": "4505c8dbb70c3f83aefa7b697d40cca49c6160214b4f702a2acbe0f369d9c432"
+    }
+  ],
+  "groups": [
+    {
+      "pair": [
+        0,
+        30
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        5
+      ],
+      "active": 114
+    },
+    {
+      "pair": [
+        1,
+        21
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        5
+      ],
+      "active": 114
+    },
+    {
+      "pair": [
+        2,
+        35
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        4
+      ],
+      "active": 92
+    },
+    {
+      "pair": [
+        3,
+        24
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        4,
+        9
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        5,
+        27
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        6,
+        18
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        7,
+        44
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        5
+      ],
+      "active": 114
+    },
+    {
+      "pair": [
+        8,
+        34
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        10,
+        20
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        11,
+        17
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        12,
+        33
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        5
+      ],
+      "active": 114
+    },
+    {
+      "pair": [
+        13,
+        25
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        14,
+        15
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        5
+      ],
+      "active": 114
+    },
+    {
+      "pair": [
+        16,
+        22
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        19,
+        45
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        23,
+        28
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        5
+      ],
+      "active": 114
+    },
+    {
+      "pair": [
+        26,
+        29
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        5
+      ],
+      "active": 114
+    },
+    {
+      "pair": [
+        31,
+        36
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        4
+      ],
+      "active": 115
+    },
+    {
+      "pair": [
+        32,
+        40
+      ],
+      "leaf_dims": [
+        3,
+        10,
+        5
+      ],
+      "active": 114
+    },
+    {
+      "pair": [
+        37,
+        43
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        38,
+        42
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        5
+      ],
+      "active": 146
+    },
+    {
+      "pair": [
+        39,
+        41
+      ],
+      "leaf_dims": [
+        4,
+        10,
+        4
+      ],
+      "active": 115
+    }
+  ],
+  "sha256_uncompressed": "ffaec74d5f5b4af457427870e491bf19de332b404b712afe7997aeab9f7cb132",
+  "clearing_D": 1
+}

@@ -1,0 +1,242 @@
+{
+  "source_certificate": "16x17x17_m2312_Q_B-E35-one-defect-coupled-flow-s8-A0x0-B5-8_8_5_2_1-C14x6x6_6_5_4_2-pair-b1_4-c1_4_5_6_3-unit-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "results": [
+    {
+      "mode": "same_masks_no_gauge",
+      "rank": 2426,
+      "phases": [
+        {
+          "phase": 0,
+          "fused": false,
+          "additions": 6377,
+          "scalings": 441,
+          "inputs_reached": 272,
+          "transpose": 0,
+          "linear": 6818,
+          "alternatives": [
+            {
+              "phase": 0,
+              "fused": false,
+              "additions": 6377,
+              "scalings": 441,
+              "inputs_reached": 272,
+              "transpose": 0,
+              "linear": 6818
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "additions": 6475,
+              "scalings": 441,
+              "inputs_reached": 272,
+              "transpose": 0,
+              "linear": 6916
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "fused": false,
+          "additions": 6013,
+          "scalings": 430,
+          "inputs_reached": 260,
+          "transpose": 0,
+          "linear": 6443,
+          "alternatives": [
+            {
+              "phase": 1,
+              "fused": false,
+              "additions": 6013,
+              "scalings": 430,
+              "inputs_reached": 260,
+              "transpose": 0,
+              "linear": 6443
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "additions": 6037,
+              "scalings": 430,
+              "inputs_reached": 260,
+              "transpose": 0,
+              "linear": 6467
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "fused": false,
+          "additions": 6018,
+          "scalings": 705,
+          "inputs_reached": 235,
+          "transpose": 2191,
+          "linear": 8914,
+          "alternatives": [
+            {
+              "phase": 2,
+              "fused": false,
+              "additions": 6018,
+              "scalings": 705,
+              "inputs_reached": 235,
+              "transpose": 2191,
+              "linear": 8914
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "additions": 6031,
+              "scalings": 705,
+              "inputs_reached": 235,
+              "transpose": 2191,
+              "linear": 8927
+            }
+          ]
+        }
+      ],
+      "linear": 22175,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2426,
+        "nonzeros": 168542,
+        "hole_coordinates": [
+          -1,
+          151,
+          190
+        ],
+        "denominator": 1360800,
+        "bound": 19931494872,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2312_Q_B-E35-one-defect-coupled-flow-s8-A0x0-B5-8_8_5_2_1-C14x6x6_6_5_4_2-pair-b1_4-c1_4_5_6_3-unit-phasewise-fusion-same_masks_no_gauge.txt.gz",
+      "sha256_uncompressed": "a0e397aabe5af698cec101cb6361d9d5fb94d5120e961f61b6c3b3b67ce062f3"
+    },
+    {
+      "mode": "structured_gauge",
+      "rank": 2312,
+      "phases": [
+        {
+          "phase": 0,
+          "fused": false,
+          "additions": 6212,
+          "scalings": 440,
+          "inputs_reached": 272,
+          "transpose": 0,
+          "linear": 6652,
+          "alternatives": [
+            {
+              "phase": 0,
+              "fused": false,
+              "additions": 6212,
+              "scalings": 440,
+              "inputs_reached": 272,
+              "transpose": 0,
+              "linear": 6652
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "additions": 6310,
+              "scalings": 440,
+              "inputs_reached": 272,
+              "transpose": 0,
+              "linear": 6750
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "fused": false,
+          "additions": 6076,
+          "scalings": 405,
+          "inputs_reached": 260,
+          "transpose": 0,
+          "linear": 6481,
+          "alternatives": [
+            {
+              "phase": 1,
+              "fused": false,
+              "additions": 6076,
+              "scalings": 405,
+              "inputs_reached": 260,
+              "transpose": 0,
+              "linear": 6481
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "additions": 6267,
+              "scalings": 405,
+              "inputs_reached": 260,
+              "transpose": 0,
+              "linear": 6672
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "fused": false,
+          "additions": 6068,
+          "scalings": 683,
+          "inputs_reached": 235,
+          "transpose": 2077,
+          "linear": 8828,
+          "alternatives": [
+            {
+              "phase": 2,
+              "fused": false,
+              "additions": 6068,
+              "scalings": 683,
+              "inputs_reached": 235,
+              "transpose": 2077,
+              "linear": 8828
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "additions": 6084,
+              "scalings": 683,
+              "inputs_reached": 235,
+              "transpose": 2077,
+              "linear": 8844
+            }
+          ]
+        }
+      ],
+      "linear": 21961,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2312,
+        "nonzeros": 179150,
+        "hole_coordinates": [
+          -1,
+          151,
+          190
+        ],
+        "denominator": 1360800,
+        "bound": 24669122011,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2312_Q_B-E35-one-defect-coupled-flow-s8-A0x0-B5-8_8_5_2_1-C14x6x6_6_5_4_2-pair-b1_4-c1_4_5_6_3-unit-phasewise-fusion-structured_gauge.txt.gz",
+      "sha256_uncompressed": "4a5de62d58aaf176092ef846cfc1110e0c4d1471a21081870ae4d2fd3b51417a"
+    }
+  ],
+  "scope": "matched same projected tensor and per-phase minimum of two coefficient-identical structured E35 DAGs, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 17.912226667016512
+}

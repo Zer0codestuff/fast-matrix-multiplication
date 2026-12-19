@@ -1,0 +1,93 @@
+{
+  "schemes": [
+    {
+      "rank_terms": 55,
+      "dyad_pair_rank": 55,
+      "two_saturating_steps": 85,
+      "saturated_max_abs_coefficient": 128,
+      "full_copy_inner_kernel_dim": 2,
+      "full_copy_inner_kernel": [
+        "0x201008040201",
+        "0x8040000000000000"
+      ],
+      "best": {
+        "meta": {
+          "kind": "coordinate-pairs",
+          "pairs": [
+            3,
+            12,
+            48,
+            192
+          ]
+        },
+        "projectors": [
+          9241386435364258305,
+          9241386435498737664
+        ],
+        "target_pair_intersection": 9,
+        "needed_additions": 18
+      },
+      "target_budget": 4,
+      "hist": [
+        [
+          "coordinate-pairs",
+          9,
+          105
+        ],
+        [
+          "mixed-inner-frame",
+          9,
+          1600
+        ]
+      ],
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/known/tensor/3x3x8_tensor.mpl"
+    },
+    {
+      "rank_terms": 56,
+      "dyad_pair_rank": 56,
+      "two_saturating_steps": 0,
+      "saturated_max_abs_coefficient": 1,
+      "full_copy_inner_kernel_dim": 1,
+      "full_copy_inner_kernel": [
+        "0x8040201008040201"
+      ],
+      "best": {
+        "meta": {
+          "kind": "coordinate-pairs",
+          "pairs": [
+            3,
+            12,
+            48,
+            192
+          ]
+        },
+        "projectors": [
+          9241386435364258305,
+          9241386435498737664
+        ],
+        "target_pair_intersection": 10,
+        "needed_additions": 17
+      },
+      "target_budget": 3,
+      "hist": [
+        [
+          "coordinate-pairs",
+          9,
+          60
+        ],
+        [
+          "coordinate-pairs",
+          10,
+          45
+        ],
+        [
+          "mixed-inner-frame",
+          9,
+          1600
+        ]
+      ],
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/results/ZT/3x3x8_m56_ZT.json"
+    }
+  ],
+  "scope": "Read-only exact verification of primary rank55 Lille collapsed scheme and optional local references, then saturated two-local WU quotient census: raw rational dyads are replaced by an integral basis whose binary reduction has full rank, by exact index-halving on binary dependencies. D4 macro after sign-straightening contains M3\u2297I8 and two further independent colors given by commuting rank-four projectors with joint eigenspaces of dimension two. Candidate GL8 frames are exact; finite pilots are not global nonexistence. To lift a rank r collapsed dyad basis to \u226459, residual rank of both colors in its WU quotient must be \u226459\u2212r."
+}

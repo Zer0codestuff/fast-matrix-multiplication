@@ -1,0 +1,100 @@
+{
+  "source": "16x17x17_m2323_Q_B-E35-prior-standalone-C-anchor-vs-B-flow-same-masks.txt.gz",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "original": 2323,
+  "rank": 2322,
+  "stats": [
+    {
+      "round": 0,
+      "leg": 0,
+      "attempts": 127,
+      "matched_products": 254,
+      "biggest": 2,
+      "rank_before": 2323,
+      "rank_after": 2323,
+      "merged_classes": []
+    },
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 74,
+      "matched_products": 196,
+      "biggest": 8,
+      "rank_before": 2323,
+      "rank_after": 2322,
+      "merged_classes": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "leg": 2,
+      "attempts": 206,
+      "matched_products": 531,
+      "biggest": 16,
+      "rank_before": 2322,
+      "rank_after": 2322,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 0,
+      "attempts": 127,
+      "matched_products": 254,
+      "biggest": 2,
+      "rank_before": 2322,
+      "rank_after": 2322,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 1,
+      "attempts": 73,
+      "matched_products": 194,
+      "biggest": 8,
+      "rank_before": 2322,
+      "rank_after": 2322,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 2,
+      "attempts": 206,
+      "matched_products": 531,
+      "biggest": 16,
+      "rank_before": 2322,
+      "rank_after": 2322,
+      "merged_classes": []
+    }
+  ],
+  "successes": [
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 74,
+      "matched_products": 196,
+      "biggest": 8,
+      "rank_before": 2323,
+      "rank_after": 2322,
+      "merged_classes": [
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "seconds": 2.235318124992773,
+  "scope": "complete exact common-single-leg cohort rank compression for up to named cyclic passes; fixed tensor projection, not full rank optimization",
+  "archive": "16x17x17_m2322_Q_B-compressed-common-leg-from2323.txt.gz",
+  "sha256_uncompressed": "4f0f727f7e695797263cccfa4069f81c1048102381559247a8b28b9deb5d5ca3"
+}

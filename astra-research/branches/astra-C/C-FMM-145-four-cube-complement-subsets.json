@@ -1,0 +1,271 @@
+{
+  "prime": 65521,
+  "projection_matrices": [
+    [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        -2,
+        -1,
+        -1,
+        2,
+        1,
+        -1
+      ],
+      [
+        1,
+        2,
+        2,
+        1,
+        -2,
+        -1,
+        -2,
+        1
+      ],
+      [
+        1,
+        -1,
+        -2,
+        2,
+        -2,
+        -1,
+        -2,
+        0
+      ],
+      [
+        0,
+        -1,
+        1,
+        1,
+        -1,
+        -2,
+        -1,
+        0
+      ],
+      [
+        2,
+        1,
+        -2,
+        -2,
+        1,
+        1,
+        -2,
+        -2
+      ],
+      [
+        -1,
+        1,
+        0,
+        1,
+        2,
+        -2,
+        1,
+        2
+      ],
+      [
+        -1,
+        2,
+        1,
+        2,
+        0,
+        2,
+        2,
+        2
+      ]
+    ]
+  ],
+  "results": [
+    {
+      "point": "1,0,0,0",
+      "full_rank": 372,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        202,
+        217
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "0,1,0,0",
+      "full_rank": 372,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        205,
+        217
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "0,0,1,0",
+      "full_rank": 372,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        201,
+        217
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "0,0,0,1",
+      "full_rank": 372,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        205,
+        217
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "1,1,0,0",
+      "full_rank": 385,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        212,
+        227
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "1,0,1,0",
+      "full_rank": 384,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        207,
+        226
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "1,0,0,1",
+      "full_rank": 385,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        212,
+        227
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "1,1,1,0",
+      "full_rank": 398,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        218,
+        237
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "1,1,0,1",
+      "full_rank": 398,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        223,
+        237
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "1,0,1,1",
+      "full_rank": 398,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        218,
+        237
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "0,1,1,1",
+      "full_rank": 398,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        222,
+        237
+      ],
+      "projected_bound_per_term": 20
+    },
+    {
+      "point": "6/5,4/5,11/10,125/132",
+      "full_rank": 412,
+      "full_bound_per_term": 35,
+      "projected_ranks": [
+        230,
+        248
+      ],
+      "projected_bound_per_term": 20
+    }
+  ]
+}

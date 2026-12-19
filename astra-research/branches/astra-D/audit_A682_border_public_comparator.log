@@ -1,0 +1,161 @@
+UPDATES 2736
+UPDATES 429
+UPDATES 1
+UPDATES 1
+UPDATES 0
+[
+  {
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "approx": false,
+    "cost": 314,
+    "recipe": [
+      "exact seed",
+      "Witteveen 2026",
+      "known/section9/7x7x9-r314-witteveen_2026-daf1b53.json",
+      "https://github.com/MerlijnW70/fmm-schemes/blob/main/schemes/7x7x9_m314_ZT.json"
+    ]
+  },
+  {
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "approx": true,
+    "cost": 313,
+    "recipe": [
+      "split",
+      [
+        1,
+        7,
+        9
+      ],
+      [
+        6,
+        7,
+        9
+      ],
+      0,
+      1,
+      0,
+      1
+    ],
+    "children": [
+      {
+        "shape": [
+          1,
+          7,
+          9
+        ],
+        "approx": false,
+        "cost": 63,
+        "recipe": [
+          "schoolbook"
+        ]
+      },
+      {
+        "shape": [
+          6,
+          7,
+          9
+        ],
+        "approx": true,
+        "cost": 250,
+        "recipe": [
+          "split",
+          [
+            1,
+            6,
+            9
+          ],
+          [
+            6,
+            6,
+            9
+          ],
+          0,
+          1,
+          1,
+          1
+        ],
+        "children": [
+          {
+            "shape": [
+              1,
+              6,
+              9
+            ],
+            "approx": false,
+            "cost": 54,
+            "recipe": [
+              "schoolbook"
+            ]
+          },
+          {
+            "shape": [
+              6,
+              6,
+              9
+            ],
+            "approx": true,
+            "cost": 196,
+            "recipe": [
+              "product",
+              [
+                2,
+                3,
+                3
+              ],
+              [
+                2,
+                3,
+                3
+              ],
+              1,
+              1,
+              [
+                3,
+                2,
+                3
+              ]
+            ],
+            "children": [
+              {
+                "shape": [
+                  2,
+                  3,
+                  3
+                ],
+                "approx": true,
+                "cost": 14,
+                "recipe": [
+                  "approx seed",
+                  "Smirnov, 2013, Table 4",
+                  "https://doi.org/10.7868/S0044466913120168"
+                ]
+              },
+              {
+                "shape": [
+                  2,
+                  3,
+                  3
+                ],
+                "approx": true,
+                "cost": 14,
+                "recipe": [
+                  "approx seed",
+                  "Smirnov, 2013, Table 4",
+                  "https://doi.org/10.7868/S0044466913120168"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

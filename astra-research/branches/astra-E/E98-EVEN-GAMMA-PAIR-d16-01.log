@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/E98_even_gamma_portfolio_pair_rank.py", line 125, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]),tuple(map(int,sys.argv[2]))if len(sys.argv)>2 else tuple(range(7)))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/E98_even_gamma_portfolio_pair_rank.py", line 124, in run
+    J.append(scout(t));(BASE/f'E98-EVEN-GAMMA-PAIR-d{d}-{"".join(map(str,only))}.json').write_text(json.dumps(J,indent=2)+'\n')
+             ^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/E98_even_gamma_portfolio_pair_rank.py", line 119, in scout
+    s=group(0,False);z=group(3,True)
+      ^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/E98_even_gamma_portfolio_pair_rank.py", line 112, in group
+    assert not any(S.values());return len(S)
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError

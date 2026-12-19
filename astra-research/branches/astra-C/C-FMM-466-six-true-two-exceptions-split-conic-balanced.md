@@ -1,0 +1,15 @@
+# C466 · Conica apolare riducibile, tre nodi su ciascuna componente
+
+Continua C465. Sei nodi distinti e rank quadrati5. Se nessuna retta contiene quattro nodi, vi sono tre nodi su ciascuna componente L,M e il punto di intersezione p non è uno dei sei (se lo fosse, il conteggio con duplicato darebbe al più cinque distinti). Le somme delle cubiche sulle due componenti intersecano soltanto la retta p³: in coordinate con L=⟨p,a⟩, M=⟨p,b⟩, è immediato per i monomi di grado3. Sicché su ciascuna componente la sua cubica visibile è esattamente quella degli assi non comuni giacenti lì, più un multiplo compensativo di p³.
+
+## Componente con un solo asse non comune
+
+Sia a l'unico asse distinto da p sul componente. La cubica visibile su quella retta ha forma `a³+η p³` (scale naturali degli assi). Deve avere **tre nodi visibili, tutti distinti da a**: se al più due, o uno dei tre fosse a, la relazione avrebbe al più quattro direzioni cubiche binarie, indipendenti; resterebbe un visibile nonasse nonzero senza compenso (p non è un nodo). Per lo stesso motivo η≠0. Dunque su questa retta non può esserci binaria.
+
+Inoltre la sua correzione di medie G_comp è **proporzionale a p**. Scegli un parametro affine t con i tre nodi t_i e con a,p a parametri a₀,p₀ distinti. I pesi γ_i della cubica sono proporzionali a `1/[V'(t_i)(t_i−a₀)(t_i−p₀)]`, V=∏(t−t_i), dal Vandermonde delle cinque potenze cubiche. I coefficienti esterni ρ_i sulla componente, che combinano i tre quadrati per rappresentare un multiplo di p² (l'altra componente interseca la prima soltanto in p²), sono proporzionali ai pesi di valutazione di Lagrange in p₀, cioè `1/[V'(t_i)(p₀−t_i)]` a fattore comune. Ne segue che la restrizione della media fuori F è `m_i ∝ ρ_i/γ_i ∝ (t_i−a₀)`. La varianza aggregata G_comp, a scala ∑ρ_i m_i λ(t_i), è quindi una valutazione in p₀ del polinomio di grado2 `(t−a₀) λ(t)`, poiché λ parametrizza linearmente una retta. Conclude G_comp∥p.
+
+## Conseguenze per le due geometrie
+
+Se p è un asse, entrambe le componenti hanno un solo asse non comune. Tutti i sei nodi sono visibili e nonassi (altre due eccezioni dunque entrambe triple), G∥p, e i due nodi eccezionali devono essere sulla stessa componente dal vincolo della corda C465. Nessuna asserzione qui che quella configurazione residua sia impossibile.
+
+Se p non è un asse, una componente M contiene un asse, l'altra L due. Tutti i nodi di M visibili / nonassi, e il suo aggiornamento di medie è sulla retta p, dunque G complessivo appartiene a L. In presenza di una binaria su L, i due nodi visibili rimanenti di L non possono coincidere con alcun asse (relazione di al più quattro cubiche se uno coincide; il coefficiente p³ compensativo è nonzero da M). Se l'altra eccezione è su M, la corda costringe allora il nodo **binario stesso** ad essere un asse su L. Se è su L, entrambi gli aggiornamenti eccezionali e G sono supportati centralmente nel complemento dell'asse isolato su M; la sua slice è pura rank2, ma non satura ancora i quattro ordinari.

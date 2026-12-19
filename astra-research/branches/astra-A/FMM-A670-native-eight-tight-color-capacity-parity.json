@@ -1,0 +1,172 @@
+[
+  {
+    "case": 7,
+    "k": 0,
+    "gain": 2,
+    "axis": 0,
+    "compressed": 3,
+    "exterior": 1,
+    "exact_rank": 58,
+    "projection": [
+      208463,
+      129339,
+      107481
+    ],
+    "status": "COUNT_BARRIER",
+    "column_counts": {
+      "1": 9,
+      "2": 8,
+      "3": 10,
+      "4": 7,
+      "5": 8,
+      "6": 7,
+      "7": 10
+    },
+    "possible_parities": 128,
+    "tested": 34625,
+    "assignment": [
+      6,
+      1,
+      5,
+      1,
+      7,
+      2,
+      7
+    ],
+    "closed": false
+  },
+  {
+    "case": 7,
+    "k": 100,
+    "gain": 1,
+    "axis": 0,
+    "compressed": 3,
+    "exterior": 1,
+    "exact_rank": 60,
+    "projection": [
+      78694,
+      179837,
+      229332
+    ],
+    "status": "COUNT_BARRIER",
+    "column_counts": {
+      "1": 9,
+      "2": 10,
+      "3": 10,
+      "4": 9,
+      "5": 9,
+      "6": 7,
+      "7": 8
+    },
+    "possible_parities": 128,
+    "tested": 8055,
+    "assignment": [
+      3,
+      6,
+      8,
+      4,
+      5,
+      2,
+      2
+    ],
+    "closed": false
+  },
+  {
+    "case": 22,
+    "k": 1,
+    "gain": 2,
+    "axis": 2,
+    "compressed": 3,
+    "exterior": 1,
+    "exact_rank": 58,
+    "projection": [
+      142734,
+      255548,
+      55291
+    ],
+    "status": "COUNT_BARRIER",
+    "column_counts": {
+      "1": 9,
+      "2": 8,
+      "3": 8,
+      "4": 10,
+      "5": 8,
+      "6": 9,
+      "7": 8
+    },
+    "possible_parities": 128,
+    "tested": 6253,
+    "assignment": [
+      3,
+      1,
+      3,
+      7,
+      4,
+      8,
+      3
+    ],
+    "closed": false
+  },
+  {
+    "case": 22,
+    "k": 108,
+    "gain": 1,
+    "axis": 2,
+    "compressed": 3,
+    "exterior": 1,
+    "exact_rank": 60,
+    "projection": [
+      372439,
+      808366,
+      433723
+    ],
+    "status": "CAP",
+    "column_counts": {
+      "1": 11,
+      "2": 9,
+      "3": 10,
+      "4": 9,
+      "5": 8,
+      "6": 8,
+      "7": 8
+    },
+    "possible_parities": 128,
+    "tested": 57344
+  },
+  {
+    "case": 22,
+    "k": 117,
+    "gain": 1,
+    "axis": 2,
+    "compressed": 3,
+    "exterior": 1,
+    "exact_rank": 60,
+    "projection": [
+      56135,
+      60877,
+      253681
+    ],
+    "status": "COUNT_BARRIER",
+    "column_counts": {
+      "1": 9,
+      "2": 9,
+      "3": 9,
+      "4": 10,
+      "5": 10,
+      "6": 10,
+      "7": 10
+    },
+    "possible_parities": 128,
+    "tested": 55401,
+    "assignment": [
+      1,
+      0,
+      2,
+      6,
+      5,
+      8,
+      8
+    ],
+    "closed": false
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "source": "FMM-A395-hard-uv-cosets-012-export.json",
+  "input": "FMM-A397-hard-coset-flags-012.txt",
+  "started": 0,
+  "total_cores": 112,
+  "test_cores": 112,
+  "completed": 0,
+  "cores_before_last": 0,
+  "witness": null,
+  "raw": [
+    "nodes",
+    "336384",
+    "flats",
+    "154179",
+    "prunes",
+    "151041",
+    "pairs",
+    "0",
+    "leaves",
+    "0",
+    "elapsed",
+    "24.0016"
+  ],
+  "scope": "For a current quotient flat F, each occupying label outside lies in a coset of F. An extension by d dimensions can use \u22642^d\u22121 nonzero cosets; sum of their best independent rank gains modulo the inside lift is an upper bound. Exhaust all occupied extensions, exact one- and two-dimensional completions, and deduplicate through canonical flat bases. Any returned witness is independently checked in ambient coordinates."
+}

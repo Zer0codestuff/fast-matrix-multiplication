@@ -1,0 +1,104 @@
+{
+  "source": "FMM-A529-seam35-exact-component-recognition.json",
+  "base": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "summands": [
+    [
+      39,
+      140,
+      142,
+      167,
+      235
+    ],
+    [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      136,
+      215,
+      240
+    ],
+    [
+      37,
+      38,
+      40,
+      41,
+      44,
+      45,
+      46,
+      47,
+      48,
+      52,
+      86,
+      95,
+      193,
+      196,
+      257
+    ]
+  ],
+  "dims_q": [
+    [
+      5,
+      3,
+      4
+    ],
+    [
+      6,
+      9,
+      6
+    ],
+    [
+      6,
+      9,
+      6
+    ]
+  ],
+  "direct_total_q": [
+    17,
+    21,
+    16
+  ],
+  "dims_F2": [
+    [
+      4,
+      3,
+      4
+    ],
+    [
+      6,
+      9,
+      6
+    ],
+    [
+      6,
+      9,
+      6
+    ]
+  ],
+  "direct_total_F2": [
+    16,
+    21,
+    16
+  ],
+  "helper_rank_F2": 5,
+  "helper_rank_Q": 5,
+  "binary_target_rank": 3,
+  "binary_rankone_atoms": 225,
+  "binary_quotient_labels": 193,
+  "proof_Q": {
+    "flattening_Q": 5,
+    "mode": "u",
+    "reason": "five helper WU, UV, and VW pair columns are independent already over F2, hence Q, so actual modal ranks equal factor ranks"
+  },
+  "rank_additivity_source": "https://arxiv.org/abs/1902.06582",
+  "additivity": "The any-field rank\u2264concise dimension+2 case applies to the authentic rank5 concise helper (dimension4). Therefore R(packet35)=5+R(two independent original MM(3,2,3) cores), over F2 and Q. In particular no helper interaction alone can save a product. The core-pair additivity at rank30 is a distinct unresolved question here.",
+  "scope": "All three joint modal ranks equal sums. F2 helper rank\u22644 is excluded over all 225 possible compact pair dyads by exact 0/1-dimensional quotient lifts. Q rank\u22644 impossible by actual five-dimensional U flattening. Upper rank5 is original five products. No assumption of general additivity."
+}

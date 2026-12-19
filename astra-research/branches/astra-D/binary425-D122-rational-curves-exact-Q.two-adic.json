@@ -1,0 +1,91 @@
+{
+  "curves": [
+    {
+      "direction": 0,
+      "constant_negative_cycles": 64,
+      "examples": [
+        {
+          "slots": [
+            0,
+            2
+          ],
+          "swapped_axis": 0,
+          "constant": "1/2",
+          "trace_terms": [
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "slots": [
+            0,
+            5
+          ],
+          "swapped_axis": 0,
+          "constant": "1/2",
+          "trace_terms": [
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "slots": [
+            0,
+            11
+          ],
+          "swapped_axis": 0,
+          "constant": "1/4",
+          "trace_terms": [
+            [
+              11,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              11
+            ]
+          ]
+        },
+        {
+          "slots": [
+            0,
+            11
+          ],
+          "swapped_axis": 2,
+          "constant": "1/4",
+          "trace_terms": [
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              11,
+              11,
+              0
+            ]
+          ]
+        }
+      ],
+      "nonconstant_cycles": 1336
+    }
+  ]
+}

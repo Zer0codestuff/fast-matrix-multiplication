@@ -1,0 +1,22 @@
+F39 active rank-one prescriptions [(0, 1536, 0, 1), (1, 256, 1, 0), (2, 1024, 2, 2)]
+rank 21 mod4 coordinates 128 projection cuts 20 rank-slice cuts 36 vars 116037 clauses 231573 xors 39476
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/rank48-public/residual_release5_exact_integral_sat.py", line 181, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--tag',default='rank21');p.add_argument('--f39',action='store_true');p.add_argument('--outer-profile',type=int);p.add_argument('--six',action='store_true');p.add_argument('--plant',action='store_true');p.add_argument('--mod4',type=int,default=128);p.add_argument('--ranks',type=int,default=20);p.add_argument('--projections',type=int,default=28);p.add_argument('--seconds',type=int,default=240);p.add_argument('--seed',type=int,default=201);main(p.parse_args())
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ~~~~^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/rank48-public/residual_release5_exact_integral_sat.py", line 167, in main
+    p=subprocess.run([str(bins[0]),'--verb=0','--threads=1','--maxtime='+str(args.seconds),str(f)],capture_output=True,text=True,timeout=args.seconds+65)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1221, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 2154, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1268, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/cryptominisat5', '--verb=0', '--threads=1', '--maxtime=240', '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/rank48-public/residual_release5_integral_sat_rank21_f39_all3_tight.xcnf']' timed out after 305 seconds

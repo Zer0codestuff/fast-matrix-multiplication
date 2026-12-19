@@ -1,0 +1,100 @@
+{
+  "source": "16x17x17_m2312_Q_B-E35-one-defect-coupled-flow-s8-A0x0-B5-8_8_5_2_1-C14x6x6_6_5_4_2-pair-b1_4-c1_4_5_6_3-unit.txt.gz",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "original": 2312,
+  "rank": 2311,
+  "stats": [
+    {
+      "round": 0,
+      "leg": 0,
+      "attempts": 62,
+      "matched_products": 124,
+      "biggest": 2,
+      "rank_before": 2312,
+      "rank_after": 2312,
+      "merged_classes": []
+    },
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 94,
+      "matched_products": 260,
+      "biggest": 8,
+      "rank_before": 2312,
+      "rank_after": 2311,
+      "merged_classes": [
+        [
+          7,
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "leg": 2,
+      "attempts": 209,
+      "matched_products": 446,
+      "biggest": 8,
+      "rank_before": 2311,
+      "rank_after": 2311,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 0,
+      "attempts": 62,
+      "matched_products": 124,
+      "biggest": 2,
+      "rank_before": 2311,
+      "rank_after": 2311,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 1,
+      "attempts": 94,
+      "matched_products": 259,
+      "biggest": 8,
+      "rank_before": 2311,
+      "rank_after": 2311,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 2,
+      "attempts": 209,
+      "matched_products": 446,
+      "biggest": 8,
+      "rank_before": 2311,
+      "rank_after": 2311,
+      "merged_classes": []
+    }
+  ],
+  "successes": [
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 94,
+      "matched_products": 260,
+      "biggest": 8,
+      "rank_before": 2312,
+      "rank_after": 2311,
+      "merged_classes": [
+        [
+          7,
+          6,
+          1
+        ]
+      ]
+    }
+  ],
+  "seconds": 1.8616959160135593,
+  "scope": "complete exact common-single-leg cohort rank compression for up to named cyclic passes; fixed tensor projection, not full rank optimization",
+  "archive": "16x17x17_m2311_Q_B-compressed-common-leg-from2312.txt.gz",
+  "sha256_uncompressed": "c4c786cc4623f3fca495e4988bbda66392d551ac5fa21195d6dda6a4e5819807"
+}

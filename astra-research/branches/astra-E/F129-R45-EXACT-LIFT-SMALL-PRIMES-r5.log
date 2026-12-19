@@ -1,0 +1,34 @@
+prime 5 0 2 closure 128 floor [44925]
+prime 5 0 3 closure 509 floor [44925]
+5 0 [5, 7] [44925] -> [44925] lift None
+prime 6 0 2 closure 128 floor [44925]
+prime 6 0 3 closure 509 floor [44996]
+6 0 [5, 7] [44925] -> [44996] lift None
+prime 7 0 2 closure 128 floor [44925]
+prime 7 0 3 closure 509 floor [44996]
+7 0 [5, 7] [44925] -> [44996] lift None
+prime 10 0 2 closure 128 floor [44925]
+prime 10 0 3 closure 509 floor [44925]
+10 0 [5, 7] [44925] -> [44925] lift None
+prime 0 3 2 closure 96 floor [44988]
+prime 0 3 3 closure 125 floor [44988]
+0 3 [7, 5] [44988] -> [44988] lift None
+prime 0 10 2 closure 75 floor [44988]
+prime 0 10 3 closure 79 floor [44988]
+0 10 [7, 5] [44988] -> [44988] lift None
+prime 0 18 2 closure 75 floor [44988]
+prime 0 18 3 closure 79 floor [44988]
+0 18 [7, 5] [44988] -> [44988] lift None
+prime 2 12 2 closure 12 floor [44998]
+prime 2 12 3 closure 16 floor [44998]
+2 12 [6, 5] [44998] -> [44998] lift None
+prime 2 13 2 closure 12 floor [44998]
+prime 2 13 3 closure 16 floor [44998]
+2 13 [6, 5] [44998] -> [44998] lift None
+prime 2 15 2 closure 12 floor [44998]
+prime 2 15 3 closure 16 floor [44998]
+2 15 [6, 5] [44998] -> [44998] lift None
+prime 2 19 2 closure 12 floor [44998]
+prime 2 19 3 closure 16 floor [44998]
+2 19 [6, 5] [44998] -> [44998] lift None
+{'r': 5, 'source': 'known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json', 'outer_exact': 3136, 'exact_ambient_pair_count': 128, 'fixtures': [{'shape': [12, 96, 82], 'after': 44998, 'floor': 44925, 'exact_same_width_only': True, 'prior_lit': 45069}], 'profile_floors': 128, 'seconds': 3.6534561669977847, 'scope': 'Rigorous all-GL_Q fixed-width catalogue price lower. For cells with one fixed high side, optimize over the other side modulo p via complete closure of row spans of annihilated coefficient pencils, avoiding enumeration of high-dimensional field Grassmannian. All rational high planes yield primitive reduced planes; pairing not required mod p. A lower applies for every modular prime tested; exact lifts are replayed independently. No global rank lower.'}

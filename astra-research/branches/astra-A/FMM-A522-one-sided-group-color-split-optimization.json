@@ -1,0 +1,539 @@
+{
+  "schemes": [
+    {
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/known/tensor/3x3x8_tensor.mpl",
+      "axis": 0,
+      "groups": 55,
+      "linear_head_mult_hist": [
+        [
+          1,
+          55
+        ]
+      ],
+      "min_plane_mod2": 0,
+      "universal_q_4plane_lower": 0,
+      "mod2_hist": [
+        [
+          0,
+          35
+        ],
+        [
+          11,
+          360
+        ],
+        [
+          15,
+          256
+        ],
+        [
+          16,
+          120
+        ],
+        [
+          27,
+          1128
+        ],
+        [
+          31,
+          768
+        ],
+        [
+          40,
+          496
+        ],
+        [
+          51,
+          4560
+        ],
+        [
+          55,
+          3072
+        ]
+      ],
+      "search_below60": {
+        "upper": 55,
+        "hit": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            8,
+            32,
+            40
+          ],
+          [
+            64,
+            128,
+            192
+          ],
+          [
+            1,
+            16,
+            17
+          ]
+        ],
+        "nodes": [
+          395,
+          656,
+          5120,
+          1
+        ],
+        "seconds": 12.05730895799934,
+        "cheap": 10795
+      },
+      "coordinate_best_binary_lower": [
+        55,
+        [
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            8,
+            32
+          ],
+          [
+            64,
+            128
+          ]
+        ]
+      ],
+      "lift_hit_cost": 135
+    },
+    {
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/known/tensor/3x3x8_tensor.mpl",
+      "axis": 1,
+      "groups": 55,
+      "linear_head_mult_hist": [
+        [
+          1,
+          55
+        ]
+      ],
+      "min_plane_mod2": 0,
+      "universal_q_4plane_lower": 0,
+      "mod2_hist": [
+        [
+          0,
+          7
+        ],
+        [
+          11,
+          84
+        ],
+        [
+          15,
+          64
+        ],
+        [
+          16,
+          28
+        ],
+        [
+          27,
+          276
+        ],
+        [
+          31,
+          192
+        ],
+        [
+          40,
+          616
+        ],
+        [
+          51,
+          5688
+        ],
+        [
+          55,
+          3840
+        ]
+      ],
+      "search_below60": {
+        "upper": null,
+        "hit": null,
+        "nodes": [
+          91,
+          4280,
+          45808,
+          0
+        ],
+        "seconds": 12.003275625000242,
+        "cheap": 10795
+      },
+      "coordinate_best_binary_lower": [
+        95,
+        [
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            8,
+            32
+          ],
+          [
+            64,
+            128
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/results/ZT/3x3x8_m56_ZT.json",
+      "axis": 0,
+      "groups": 42,
+      "linear_head_mult_hist": [
+        [
+          1,
+          28
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "min_plane_mod2": 23,
+      "universal_q_4plane_lower": 92,
+      "mod2_hist": [
+        [
+          23,
+          9
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          6
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          30,
+          24
+        ],
+        [
+          31,
+          52
+        ],
+        [
+          32,
+          8
+        ],
+        [
+          33,
+          90
+        ],
+        [
+          34,
+          30
+        ],
+        [
+          35,
+          18
+        ],
+        [
+          36,
+          34
+        ],
+        [
+          37,
+          26
+        ],
+        [
+          38,
+          180
+        ],
+        [
+          39,
+          52
+        ],
+        [
+          40,
+          544
+        ],
+        [
+          41,
+          52
+        ],
+        [
+          42,
+          28
+        ],
+        [
+          43,
+          64
+        ],
+        [
+          44,
+          572
+        ],
+        [
+          45,
+          1328
+        ],
+        [
+          47,
+          288
+        ],
+        [
+          48,
+          121
+        ],
+        [
+          49,
+          1936
+        ],
+        [
+          50,
+          1328
+        ],
+        [
+          51,
+          104
+        ],
+        [
+          53,
+          2808
+        ],
+        [
+          54,
+          108
+        ],
+        [
+          56,
+          972
+        ]
+      ],
+      "search_below60": {
+        "upper": null,
+        "hit": null,
+        "nodes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.019237375003285706,
+        "cheap": 0
+      },
+      "coordinate_best_binary_lower": [
+        103,
+        [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            8,
+            32
+          ],
+          [
+            64,
+            128
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/results/ZT/3x3x8_m56_ZT.json",
+      "axis": 1,
+      "groups": 42,
+      "linear_head_mult_hist": [
+        [
+          1,
+          28
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "min_plane_mod2": 22,
+      "universal_q_4plane_lower": 88,
+      "mod2_hist": [
+        [
+          22,
+          4
+        ],
+        [
+          23,
+          9
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          28,
+          4
+        ],
+        [
+          30,
+          48
+        ],
+        [
+          31,
+          6
+        ],
+        [
+          32,
+          17
+        ],
+        [
+          33,
+          56
+        ],
+        [
+          34,
+          2
+        ],
+        [
+          35,
+          78
+        ],
+        [
+          36,
+          55
+        ],
+        [
+          37,
+          20
+        ],
+        [
+          38,
+          110
+        ],
+        [
+          40,
+          395
+        ],
+        [
+          42,
+          272
+        ],
+        [
+          43,
+          24
+        ],
+        [
+          44,
+          571
+        ],
+        [
+          45,
+          512
+        ],
+        [
+          46,
+          160
+        ],
+        [
+          47,
+          840
+        ],
+        [
+          48,
+          67
+        ],
+        [
+          49,
+          1313
+        ],
+        [
+          50,
+          960
+        ],
+        [
+          51,
+          804
+        ],
+        [
+          52,
+          422
+        ],
+        [
+          53,
+          2253
+        ],
+        [
+          54,
+          108
+        ],
+        [
+          55,
+          702
+        ],
+        [
+          56,
+          972
+        ]
+      ],
+      "search_below60": {
+        "upper": null,
+        "hit": null,
+        "nodes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "seconds": 0.060749083990231156,
+        "cheap": 0
+      },
+      "coordinate_best_binary_lower": [
+        103,
+        [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            16,
+            32
+          ],
+          [
+            64,
+            128
+          ]
+        ]
+      ]
+    }
+  ],
+  "scope": "For any output-line group matrix H_g of the collapsed algorithm, splitting H_g on each inner color plane E_s yields exact macro using sum rk(H_g restricted to I3\u2297E_s), no need to retain original individual WU dyads. Primitive rational matrices reduced modulo 2 give a lower bound for each rational saturated 2-plane. Direct-sum partition search uses binary planes only; independent minima remain valid for Q even when reductions of a rational decomposition are no longer complementary. Finite timeout explicitly recorded."
+}

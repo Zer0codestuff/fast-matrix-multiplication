@@ -1,0 +1,96 @@
+{
+  "sources": [
+    {
+      "file": "D107-AlphaEvolve-public-verification-rank.ipynb",
+      "sha256": "9dcb7595d1190c3008b13c21078b644a6c24658831d6e05209a80a5100d2eefd"
+    },
+    {
+      "file": "D107-Lille-public-2x4x5-r32.mpl.bz2",
+      "sha256": "f9cb044f9666ea5e9a27662e4d826bb931ab9eacfccaa4fc8665cc9fbd1707c3"
+    }
+  ],
+  "checks": [
+    {
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "active_products": 32,
+      "coefficient_checks": 1600,
+      "errors": 0,
+      "value_palette": [
+        "-1",
+        "-1/2",
+        "-2",
+        "0",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "source": "AlphaEvolve notebook"
+    },
+    {
+      "shape": [
+        4,
+        2,
+        5
+      ],
+      "active_products": 32,
+      "coefficient_checks": 1600,
+      "errors": 0,
+      "value_palette": [
+        "-1",
+        "-1/2",
+        "-2",
+        "0",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "source": "AlphaEvolve notebook"
+    },
+    {
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "active_products": 32,
+      "coefficient_checks": 1600,
+      "errors": 0,
+      "value_palette": [
+        "-1",
+        "-1/2",
+        "-2",
+        "0",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "source": "Lille Maple archive"
+    },
+    {
+      "shape": [
+        4,
+        2,
+        5
+      ],
+      "active_products": 32,
+      "coefficient_checks": 1600,
+      "errors": 0,
+      "value_palette": [
+        "-1",
+        "-1/2",
+        "-2",
+        "0",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "source": "Lille Maple archive"
+    }
+  ],
+  "same_ordered_factor_terms": true,
+  "two_times_every_factor_integral": true
+}

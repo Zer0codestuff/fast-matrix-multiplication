@@ -1,0 +1,19 @@
+exact outer axis 7 coordinate permutations 5040, distinct pair release histograms 4980
+9x47x17_m4286_Z_D60-joint-ragged a2b35e51ced0ee466864dabf792cf11c49241c43fd1f9fa36305d93d69feffa1
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_D59_materialize_integral_joint.py", line 43, in <module>
+    for p in args:run(next(z for z in L if tuple(z['orientation'])==tuple(map(int,p.split(',')))))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_D59_materialize_integral_joint.py", line 38, in run
+    name='x'.join(map(str,M))+f'_m{k}_Z_{mode}-joint-ragged';sha=save(D/(name+'.txt.gz'),M,k,out());assert sum(O.values())==k==c['rank'];assert O=={tuple(q):r*n for q,n,r in c['leaf_histogram']}
+                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_D43_materialize_dyadic_6d_witness.py", line 127, in save
+    for W,U in data:
+               ^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_D59_materialize_integral_joint.py", line 36, in out
+    for w,U in emit(L[K],X):assert w.denominator==1;n+=1;yield w,U
+               ^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_D57_materialize_missing_axis_shear.py", line 45, in emit
+    T=sorted((j,z)for j,z in R.items()if z);assert T
+                                                   ^
+AssertionError

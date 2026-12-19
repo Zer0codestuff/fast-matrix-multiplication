@@ -1,0 +1,202 @@
+{
+  "shape": [
+    29,
+    29,
+    33
+  ],
+  "rank": 14160,
+  "full_B": true,
+  "fast": true,
+  "prior_defect_axes": [
+    0,
+    1
+  ],
+  "clean_gamma": true,
+  "clean_new_zero_tags": [
+    [
+      [
+        "edge",
+        [
+          0,
+          3
+        ],
+        7
+      ],
+      [
+        0
+      ]
+    ]
+  ],
+  "clean_restored_tags": [
+    [
+      "cube",
+      [
+        0,
+        1,
+        2
+      ],
+      0
+    ],
+    [
+      "tri",
+      [
+        0,
+        2,
+        3
+      ],
+      1
+    ],
+    [
+      "tri",
+      [
+        4,
+        2,
+        3
+      ],
+      1
+    ],
+    [
+      "tri",
+      [
+        5,
+        2,
+        3
+      ],
+      1
+    ],
+    [
+      "edge",
+      [
+        2,
+        3
+      ],
+      4
+    ],
+    [
+      "edge",
+      [
+        2,
+        3
+      ],
+      11
+    ]
+  ],
+  "source_cert": "29x29x33_m14163_Q_odd_LITA_E40-double-AB-complete-fill-certificate.json",
+  "source_archive": "29x29x33_m14163_Q_odd_LITA_E40-double-AB-complete-fill.txt.gz",
+  "source_sha256": "f8156c25d8dd3215f64b02ed7a70e8039d309195d3dd30bfc6669cf1a4fde454",
+  "linear": 115161,
+  "cutlists": [
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "appended_cubic_pivots": 2,
+  "independent_cubic_pair_checks": 2140,
+  "pair_install": {},
+  "exact_output_checks": 2871,
+  "selected": {
+    "linear": 115161,
+    "scales": [
+      true,
+      true,
+      false
+    ],
+    "output_ops": {
+      "S": 1828,
+      "A": 44621
+    },
+    "direct": [
+      32953,
+      35759,
+      33246
+    ]
+  },
+  "physical_compilation_records": [
+    {
+      "leg": 0,
+      "pivots": 48,
+      "ghost_rows": 3,
+      "fill": 99,
+      "chosen": [
+        2,
+        true
+      ],
+      "direct": 33333,
+      "fill_signal_coefficient_checks": 1179,
+      "recipes": [
+        [
+          33876,
+          0,
+          false
+        ],
+        [
+          33378,
+          0,
+          true
+        ],
+        [
+          34650,
+          1,
+          false
+        ],
+        [
+          33971,
+          1,
+          true
+        ],
+        [
+          33831,
+          2,
+          false
+        ],
+        [
+          33333,
+          2,
+          true
+        ]
+      ]
+    },
+    {
+      "leg": 1,
+      "pivots": 99,
+      "ghost_rows": 3,
+      "fill": 416,
+      "chosen": [
+        0,
+        true
+      ],
+      "direct": 36806,
+      "fill_signal_coefficient_checks": 0,
+      "recipes": [
+        [
+          38651,
+          0,
+          false
+        ],
+        [
+          36806,
+          0,
+          true
+        ],
+        [
+          40115,
+          1,
+          false
+        ],
+        [
+          37969,
+          1,
+          true
+        ]
+      ]
+    }
+  ],
+  "seconds": 17.349940999993123
+}

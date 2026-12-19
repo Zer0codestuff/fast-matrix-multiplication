@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_B_E35_1826xx_anchors.py", line 27, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_B_E35_1826xx_anchors.py", line 26, in main
+    run(tuple(J['shape']),p,'anchor-refined')
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_B_C_lower_outer_hierarchy.py", line 68, in run
+    p=HERE/(stem+'.txt.gz');cert=json.loads((HERE/(stem+'-certificate.json')).read_text());chk=json.loads((HERE/(stem+'.verify.log')).read_text())
+                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/42x43x43_m31519_Q_B-E35-C-full-paired-chart-B-E35-paired-cubic-wide-B-same-full-C-same-masks.verify.log'

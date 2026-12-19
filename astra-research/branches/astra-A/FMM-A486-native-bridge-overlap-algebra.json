@@ -1,0 +1,252 @@
+{
+  "source": "FMM-A467-local-mm-core-physical-gauge-orbits.json",
+  "native_rankone_dyads": [
+    [
+      1,
+      16
+    ],
+    [
+      2,
+      32
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      8,
+      60
+    ],
+    [
+      12,
+      20
+    ],
+    [
+      13,
+      28
+    ],
+    [
+      15,
+      8
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      21,
+      15
+    ],
+    [
+      29,
+      30
+    ],
+    [
+      34,
+      34
+    ],
+    [
+      40,
+      63
+    ],
+    [
+      45,
+      29
+    ],
+    [
+      60,
+      21
+    ],
+    [
+      61,
+      31
+    ],
+    [
+      63,
+      10
+    ]
+  ],
+  "records": [
+    {
+      "slot": 0,
+      "output": 328,
+      "output_rank": 2,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 1,
+      "output": 256,
+      "output_rank": 1,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 2,
+      "output": 32,
+      "output_rank": 1,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 3,
+      "output": 259,
+      "output_rank": 2,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 4,
+      "output": 251,
+      "output_rank": 2,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 5,
+      "output": 446,
+      "output_rank": 2,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 6,
+      "output": 257,
+      "output_rank": 2,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 7,
+      "output": 448,
+      "output_rank": 1,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 19,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 8,
+      "output": 260,
+      "output_rank": 1,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 9,
+      "output": 56,
+      "output_rank": 1,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 10,
+      "output": 403,
+      "output_rank": 3,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 11,
+      "output": 8,
+      "output_rank": 1,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 12,
+      "output": 385,
+      "output_rank": 2,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 19,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 13,
+      "output": 65,
+      "output_rank": 1,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 19,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    },
+    {
+      "slot": 14,
+      "output": 392,
+      "output_rank": 2,
+      "pair_ranks": [
+        14,
+        14
+      ],
+      "overlap_dimension": 17,
+      "inner_algebra_rank": 4,
+      "zero_joint_pairs": []
+    }
+  ],
+  "scope": "Fully tests all 63\u00d763 nonzero WU dyads in 15-dimensional canonical span and all 15 choices of erased V direction occurring in native recipe. Overlap is actual 288-dimensional tensor intersection (UV span tensor W) \u2229 (U tensor VW span). The standard inner 2\u00d72 action appears from both sides exactly; the census tests whether it exhausts the intersection and whether two nonzero tail transforms could avoid simultaneous activation in original terms."
+}

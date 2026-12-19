@@ -1,0 +1,18 @@
+fixed A tangent 3402 204
+gauge generators 198 gauge rank 197 complement [62, 73, 74, 91, 102, 106, 115]
+baseline (265, 0) (100, 183, 239) (0, 0, 0)
+{'direction': 'complement-62', 'minpoly_degree': 3, 'params': 7, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 1})}
+{'direction': 'complement-74', 'minpoly_degree': 2, 'params': 7, 'best': (265, 0), 'stats': Counter()}
+{'direction': 'complement-91', 'minpoly_degree': 4, 'params': 8, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 1})}
+{'direction': 'complement-106', 'minpoly_degree': 4, 'params': 8, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 2})}
+{'direction': 'complement-62-1*74', 'minpoly_degree': 3, 'params': 7, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 1})}
+{'direction': 'complement-62+1*74', 'minpoly_degree': 3, 'params': 7, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 1})}
+{'direction': 'complement-62-1*91', 'minpoly_degree': 3, 'params': 8, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 1})}
+{'direction': 'complement-62+1*91', 'minpoly_degree': 5, 'params': 10, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 2})}
+{'direction': 'complement-62-1*106', 'minpoly_degree': 4, 'params': 8, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 2})}
+{'direction': 'complement-62+1*106', 'minpoly_degree': 5, 'params': 8, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 3})}
+{'direction': 'complement-74-1*91', 'minpoly_degree': 4, 'params': 8, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 1})}
+{'direction': 'complement-74+1*91', 'minpoly_degree': 4, 'params': 8, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 1})}
+{'direction': 'complement-91-1*106', 'minpoly_degree': 5, 'params': 8, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 2})}
+{'direction': 'complement-91+1*106', 'minpoly_degree': 6, 'params': 9, 'best': (265, 0), 'stats': Counter({'inconsistent poles': 3})}
+Counter({'special arithmetic parameters': 111, 'tried nonzero distinct directions': 49, 'certified rational families': 14}) baseline (265, 0) best (265, 0) 15.68929454201134

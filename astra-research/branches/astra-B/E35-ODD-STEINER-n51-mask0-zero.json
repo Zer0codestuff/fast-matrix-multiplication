@@ -1,0 +1,141 @@
+{
+  "N": 51,
+  "d": 25,
+  "mode": "improved-oblique",
+  "shape": [
+    50,
+    51,
+    51
+  ],
+  "mask": [
+    0
+  ],
+  "gamma_zero": true,
+  "products": 52158,
+  "linear_upper": 396064,
+  "best": {
+    "steiner": true,
+    "normalized_and_deferred": true,
+    "fused_basis": false,
+    "direct": [
+      {
+        "S": 2205,
+        "A": 113396
+      },
+      {
+        "A": 113499,
+        "S": 2217
+      },
+      {
+        "A": 110365,
+        "S": 4774
+      }
+    ],
+    "transposition_adjustment": 49608,
+    "output_unscale": 0,
+    "linear": 396064
+  },
+  "same_family_saving": 30429,
+  "steiner_alone_saving": 11175,
+  "precise_operations": [
+    {
+      "steiner": false,
+      "normalized_and_deferred": false,
+      "fused_basis": false,
+      "direct": [
+        {
+          "S": 7656,
+          "A": 118321
+        },
+        {
+          "A": 118400,
+          "S": 6996
+        },
+        {
+          "A": 115241,
+          "S": 7721
+        }
+      ],
+      "transposition_adjustment": 49608,
+      "output_unscale": 2550,
+      "linear": 426493
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": false,
+      "fused_basis": false,
+      "direct": [
+        {
+          "S": 7656,
+          "A": 114596
+        },
+        {
+          "A": 114675,
+          "S": 6996
+        },
+        {
+          "A": 111516,
+          "S": 7721
+        }
+      ],
+      "transposition_adjustment": 49608,
+      "output_unscale": 2550,
+      "linear": 415318
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": true,
+      "fused_basis": false,
+      "direct": [
+        {
+          "S": 2205,
+          "A": 113396
+        },
+        {
+          "A": 113499,
+          "S": 2217
+        },
+        {
+          "A": 110365,
+          "S": 4774
+        }
+      ],
+      "transposition_adjustment": 49608,
+      "output_unscale": 0,
+      "linear": 396064
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": true,
+      "fused_basis": true,
+      "direct": [
+        {
+          "S": 2205,
+          "A": 114379
+        },
+        {
+          "A": 114481,
+          "S": 2264
+        },
+        {
+          "A": 110799,
+          "S": 4774
+        }
+      ],
+      "transposition_adjustment": 49608,
+      "output_unscale": 0,
+      "linear": 398510
+    }
+  ],
+  "explicit_zero_tags": 1401,
+  "fill_ranks": [
+    25
+  ],
+  "full_exact_output_checks": [
+    7650,
+    7650,
+    7650,
+    7650
+  ],
+  "field": "Q"
+}

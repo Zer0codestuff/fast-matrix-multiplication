@@ -1,0 +1,9 @@
+# C436 · Chiusura del ramo non orientato con S₂/β₃ disgiunti
+
+C433–C435 lasciano soltanto W dim3, pivot c₀≠0, rank S₁=2. Nella forma C434, S₁ è differenza di k a₀⊗b₀ (k≠0) e una rank2 con supporti ⟨B,w⟩,⟨M,w⟩. Se aumentassero entrambi i supporti, il rango sarebbe 3 per saturazione diretta; dunque a₀∈⟨B,w⟩ oppure b₀∈⟨M,w⟩. Ma a₀,w annullano s, B(s)=c₀≠0, e dualmente b₀,w annullano r, M(r)=c₀≠0. Per trasposizione assumo w∥a₀. Allora il supporto sinistro di S₁, di rank2, è esattamente ⟨B,a₀⟩. In particolare W=⟨M,B,a₀⟩ è nella stella 1.
+
+Se tutte e due le coppie vengono dal gruppo 3, a₀∈O₃ è impossibile. Se entrambe da 2, a₀∈L₂ forza z_{O₃}=0, perciò b₀ è pura b (la coordinata d di z è zero). Inoltre B∈I₁∩L₂ è pura b: l'unica forma con parte O₁ in L₂ è z modulo O₂ e ha quella parte nonzero. Questo è impossibile perché b₀(s)=0 ma B(s)=c₀≠0.
+
+Se una coppia per gruppo, la proiezione sinistra di ⟨B,a₀⟩ su L₂ ha rango1. La proiezione di a₀ è z−z_{O₂} e ha parte O₁, quella di B è B_b b, dunque B_b=0. Quindi B∥d, r∥E13 e a₀∥a (da a₀(r)=0). Sul blocco 3, la proiezione di B è B_d d nonzero e quella di a₀ è proporzionale a z_{O₃}; il rango1 implica z_f=0. Ora E32 è non visto da W e z, e c non è in ⟨a,b,z*⟩ perché z_c=0. Applica la slice duale C434/C412 e ottieni l'incrocio impossibile. Per chiarezza, sulla stella 1 si proiettano le righe modulo ⟨c⟩ e le colonne modulo ⟨a,b,z*⟩: S₂ si annulla, β₃ può dare solo d⊗c, mentre β_{E32}=b⊗c è nonzero e indipendente da d⊗c (quest'ultimo può anche sparire, senza cambiare la contraddizione).
+
+Così l'ultimo caso non orientato disgiunto è escluso. In tutta la partizione di C427 sopravvive solo z∈⟨e,f⟩ con entrambe componenti, rank H₁=3, S₂ e β₃ con una coppia condivisa. Tutte le altre partizioni F split, un'eccezione tripla p6+≤4, restano chiuse dai checkpoint precedenti.

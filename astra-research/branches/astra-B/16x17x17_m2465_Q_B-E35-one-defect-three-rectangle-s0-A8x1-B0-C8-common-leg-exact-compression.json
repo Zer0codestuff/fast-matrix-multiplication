@@ -1,0 +1,100 @@
+{
+  "source": "16x17x17_m2465_Q_B-E35-one-defect-three-rectangle-s0-A8x1-B0-C8.txt.gz",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "original": 2465,
+  "rank": 2464,
+  "stats": [
+    {
+      "round": 0,
+      "leg": 0,
+      "attempts": 135,
+      "matched_products": 278,
+      "biggest": 3,
+      "rank_before": 2465,
+      "rank_after": 2465,
+      "merged_classes": []
+    },
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 86,
+      "matched_products": 274,
+      "biggest": 8,
+      "rank_before": 2465,
+      "rank_after": 2465,
+      "merged_classes": []
+    },
+    {
+      "round": 0,
+      "leg": 2,
+      "attempts": 208,
+      "matched_products": 470,
+      "biggest": 8,
+      "rank_before": 2465,
+      "rank_after": 2464,
+      "merged_classes": [
+        [
+          8,
+          7,
+          1
+        ]
+      ]
+    },
+    {
+      "round": 1,
+      "leg": 0,
+      "attempts": 134,
+      "matched_products": 276,
+      "biggest": 3,
+      "rank_before": 2464,
+      "rank_after": 2464,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 1,
+      "attempts": 86,
+      "matched_products": 274,
+      "biggest": 8,
+      "rank_before": 2464,
+      "rank_after": 2464,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 2,
+      "attempts": 208,
+      "matched_products": 469,
+      "biggest": 8,
+      "rank_before": 2464,
+      "rank_after": 2464,
+      "merged_classes": []
+    }
+  ],
+  "successes": [
+    {
+      "round": 0,
+      "leg": 2,
+      "attempts": 208,
+      "matched_products": 470,
+      "biggest": 8,
+      "rank_before": 2465,
+      "rank_after": 2464,
+      "merged_classes": [
+        [
+          8,
+          7,
+          1
+        ]
+      ]
+    }
+  ],
+  "seconds": 1.914667749981163,
+  "scope": "complete exact common-single-leg cohort rank compression for up to named cyclic passes; fixed tensor projection, not full rank optimization",
+  "archive": "16x17x17_m2464_Q_B-compressed-common-leg-from2465.txt.gz",
+  "sha256_uncompressed": "84ef9277db3f573bee4ff049e13cc52e69f971d0237545960d4399853a72ba38"
+}

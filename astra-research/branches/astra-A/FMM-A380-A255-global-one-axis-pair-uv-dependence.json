@@ -1,0 +1,87 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "variables_initial": 54775,
+  "initial_tensor_rows": 164599,
+  "preprocessing_passes": [
+    {
+      "step": 0,
+      "changes": 13377,
+      "forced_zero_by_axis": 0,
+      "rows": 136344,
+      "elapsed": 2.885365249996539
+    },
+    {
+      "step": 1,
+      "changes": 10045,
+      "forced_zero_by_axis": 0,
+      "rows": 104097,
+      "elapsed": 3.9567951670032926
+    },
+    {
+      "step": 2,
+      "changes": 5290,
+      "forced_zero_by_axis": 0,
+      "rows": 84589,
+      "elapsed": 4.702243500010809
+    },
+    {
+      "step": 3,
+      "changes": 1841,
+      "forced_zero_by_axis": 0,
+      "rows": 78021,
+      "elapsed": 5.272121417016024
+    },
+    {
+      "step": 4,
+      "changes": 616,
+      "forced_zero_by_axis": 0,
+      "rows": 76155,
+      "elapsed": 5.751819750003051
+    },
+    {
+      "step": 5,
+      "changes": 178,
+      "forced_zero_by_axis": 0,
+      "rows": 75579,
+      "elapsed": 6.060409958998207
+    },
+    {
+      "step": 6,
+      "changes": 32,
+      "forced_zero_by_axis": 0,
+      "rows": 75513,
+      "elapsed": 6.493096209014766
+    },
+    {
+      "step": 7,
+      "changes": 23,
+      "forced_zero_by_axis": 0,
+      "rows": 75478,
+      "elapsed": 6.935655792010948
+    },
+    {
+      "step": 8,
+      "changes": 13,
+      "forced_zero_by_axis": 0,
+      "rows": 75421,
+      "elapsed": 7.422611209010938
+    },
+    {
+      "step": 9,
+      "changes": 0,
+      "forced_zero_by_axis": 0,
+      "rows": 75419,
+      "elapsed": 7.926110625005094
+    }
+  ],
+  "model_variables": 47889,
+  "active_roots": 23360,
+  "xor_equations": 75419,
+  "pair_xor_equations": 3087,
+  "pair": "uv",
+  "cnf_clauses": 106722,
+  "monomials": 23277,
+  "status": "unsat",
+  "answer": null,
+  "scope": "F2 search over moving at most one factor of each slot by any amount, and an arbitrary nonzero dependence in the specified pair projection. Each possible move preserves full tensor exactly by the sum of first derivatives, with no quadratic or cubic term (support is one mode per slot). XOR and repeated-axis preprocessing only uses logically necessary equalities."
+}

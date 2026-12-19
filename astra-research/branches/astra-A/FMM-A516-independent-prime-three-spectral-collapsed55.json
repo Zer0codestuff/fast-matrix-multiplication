@@ -1,0 +1,47 @@
+{
+  "source": "../../../.local/ref/FastMatrixMultiplication/schemes/known/tensor/3x3x8_tensor.mpl",
+  "prior": "FMM-A515-mod3-rational-collapsed55-obstruction.json",
+  "modulus": 3,
+  "matching_full_projective_color_census": true,
+  "allowed_projective_colors": [
+    [
+      9241421688590303745,
+      0,
+      9841,
+      [
+        0,
+        8,
+        0
+      ]
+    ]
+  ],
+  "total_unique_projective_colors": 31,
+  "eigenvalue_pattern_hist": [
+    [
+      0,
+      0,
+      8,
+      1
+    ],
+    [
+      0,
+      1,
+      7,
+      18
+    ],
+    [
+      0,
+      2,
+      6,
+      3
+    ],
+    [
+      1,
+      1,
+      6,
+      9
+    ]
+  ],
+  "certified_residual_rank_q": 9,
+  "scope": "Separate high-pivot quotient basis and low-pivot kernel elimination reproduce the full 9841-outer census exactly. Independent exact characteristic polynomials, not matrix powers, leave only the identity among all colors of residual rank at most eight. Every rational frame has a saturated 3-dimensional color plane modulo 3, hence at least one nonidentity color forces residual rank at least nine."
+}

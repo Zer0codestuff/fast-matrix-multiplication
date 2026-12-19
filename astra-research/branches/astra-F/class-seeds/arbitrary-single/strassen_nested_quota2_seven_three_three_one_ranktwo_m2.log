@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_quota2_seven_three_three_one_ranktwo.py", line 125, in <module>
+    a=argparse.ArgumentParser();a.add_argument('--mode',type=int,default=0);main(a.parse_args())
+                                                                            ~~~~^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_quota2_seven_three_three_one_ranktwo.py", line 101, in main
+    A={tuple(tuple(dec(v)) for v in map(int,l.split()[1:])) for l in in0.read_text().splitlines() if l.startswith('ranktwo-pairprofile ')}
+                                                                     ~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_universal_quota2_pair_ranktwo_m2.log'

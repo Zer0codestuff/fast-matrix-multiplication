@@ -1,0 +1,202 @@
+{
+  "source": "FMM-A342-packet19-eight-quadruple-projection-reductions.json",
+  "primary": "FMM-A408-first-two-quadruples-common-residual-quotient.json",
+  "input": "FMM-A409-first-two-quadruples-two-tier-exclusion.txt",
+  "primary_sha": "25a7bea2899b190e9c298d64d035e78cd5146127ba7a03ec58801eb84bbdaa84",
+  "proved": true,
+  "quadruples": [
+    {
+      "helpers": [
+        63,
+        216,
+        218,
+        229
+      ],
+      "U_old_relation": 5,
+      "alpha": "0x200000000",
+      "v_quotient_codes": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "pattern_tables": [
+        {
+          "beta": 0,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 1,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": [
+            1
+          ]
+        },
+        {
+          "beta": 2,
+          "alpha_bit_zero": [
+            0,
+            2
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 3,
+          "alpha_bit_zero": [
+            0,
+            8
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 4,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": [
+            4
+          ]
+        },
+        {
+          "beta": 5,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 6,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 7,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": []
+        }
+      ],
+      "possible_nonzero_helper_images": [
+        63,
+        218
+      ],
+      "projection_killed": [
+        63,
+        216
+      ],
+      "projected_w": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x400000000010"
+      ],
+      "projection_direction": "0x400000000010"
+    },
+    {
+      "helpers": [
+        221,
+        226,
+        230,
+        233
+      ],
+      "U_old_relation": 3,
+      "alpha": "0x200000000",
+      "v_quotient_codes": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "pattern_tables": [
+        {
+          "beta": 0,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 1,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": [
+            1
+          ]
+        },
+        {
+          "beta": 2,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": [
+            2
+          ]
+        },
+        {
+          "beta": 3,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 4,
+          "alpha_bit_zero": [
+            0,
+            4
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 5,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 6,
+          "alpha_bit_zero": [
+            0,
+            8
+          ],
+          "alpha_bit_one": []
+        },
+        {
+          "beta": 7,
+          "alpha_bit_zero": [
+            0
+          ],
+          "alpha_bit_one": []
+        }
+      ],
+      "possible_nonzero_helper_images": [
+        221,
+        226
+      ],
+      "projection_killed": [
+        221,
+        226
+      ],
+      "projected_w": [
+        "0x0",
+        "0x0",
+        "0x400000000010",
+        "0x0"
+      ],
+      "projection_direction": "0x400000000010"
+    }
+  ],
+  "primary_end": "DONE 1 1 1 42966 42966 9373664 10 seconds 5.55092",
+  "recheck_end": "DONE 1 1 1 42966 42966 9373669 10 seconds 4.38191",
+  "scope": "Rank\u226422 would allow U projection eliminating 3 terms. Outside V flattening rank\u22652 then eliminates \u22652 more, contradicting quotient rank 18: the W quotient kills all helper images and the old slot 293, and is independently shown not rank\u226417 by exact 4-flag audits. If outside V rank\u22641, exhaustive four-bit patterns force exactly one projected U helper image nonzero and its W image zero; eliminate one V factor and use W projection (not quotient) to recover original rank-19 packet with \u226418 terms. This closes only the two listed helper quadruples."
+}

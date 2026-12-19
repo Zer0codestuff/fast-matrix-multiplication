@@ -1,0 +1,22 @@
+# Fast matrix multiplication
+
+The root contains explicit bilinear schemes, construction scripts and an exact C++ verifier. The obstruction directory covers grouped lifting. The six astra-research branches contain experiments, including incomplete searches.
+
+## Verify from the repository root
+
+```sh
+mkdir -p .local
+c++ -O3 -std=c++17 -Wall -Wextra -Werror verify.cpp -lz -o .local/verify
+.local/verify astra-research/branches/astra-D/*D79-cross-group.txt.gz
+python3 -B astra-research/verifica_313_ternario.py
+python3 -B obstruction/verify.py
+python3 -B obstruction/transfer.py
+```
+
+LARGE-FILES.sha256 lists large local artifacts by repository-relative path. Run `shasum -a 256 -c SHA256SUMS` inside the corresponding local archive to verify its contents. An archive can include partial outputs. A checksum establishes file integrity only.
+
+## Do not
+
+- Do not commit .local, caches, secrets or blobs over 5,000,000 bytes. Check staged sizes because ignore rules list individual paths.
+- Do not overwrite archived evidence or publish research without explicit permission.
+- Do not claim a global rank bound from a restricted search or a performance gain from a product count alone.

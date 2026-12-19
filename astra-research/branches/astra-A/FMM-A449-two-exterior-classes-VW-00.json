@@ -1,0 +1,72 @@
+{
+  "source": "FMM-A449-equal-rank-mixed-seed-export-vw-00-export.json",
+  "candidate": 0,
+  "keep_rank": true,
+  "require_all_classes": false,
+  "force_classes": [
+    0,
+    1
+  ],
+  "grade": "any",
+  "groups": [
+    {
+      "grade": 0,
+      "axis": 0,
+      "center": 1125899906842624,
+      "ref": 137438953472,
+      "dimension": 3,
+      "size": 8
+    },
+    {
+      "grade": 0,
+      "axis": 1,
+      "center": 137438953472,
+      "ref": 2199023255552,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 1125899906842624,
+      "ref": 5106131999391873,
+      "dimension": 3,
+      "size": 8
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 9007199254740992,
+      "ref": 5106131999391873,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 1,
+      "axis": 1,
+      "center": 5106131999391873,
+      "ref": 1125899906842624,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 2,
+      "axis": 0,
+      "center": 1125899906842624,
+      "ref": 5106269438345345,
+      "dimension": 3,
+      "size": 8
+    }
+  ],
+  "dictionary": 111,
+  "slots": 17,
+  "target_rank": 15,
+  "ambient_rank": 22,
+  "variables": 2213,
+  "cnf": 3668,
+  "xors": 375,
+  "status": "incomplete",
+  "witness": null,
+  "elapsed": 12.074098374985624,
+  "scope": "Every exterior atom belongs to a verified complete affine star. In a shortest cover with minimum exterior count the atoms in each coset are a matching, since their same-star differences are inside S. One affine parameter vector per star suffices. Shared outside quotient equation says sums of opposite-mode coefficient words in the three nonzero classes coincide. The previously excluded original pair-only cover forces at least one atom of the new class. Any positive is reexpanded to the full binary multiplication tensor."
+}

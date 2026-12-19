@@ -1,0 +1,124 @@
+{
+  "shape": [
+    42,
+    49,
+    49
+  ],
+  "rank": 45115,
+  "prior": 45142,
+  "saving": 27,
+  "widths": [
+    [
+      24,
+      18
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      24,
+      25
+    ]
+  ],
+  "source": "Winograd",
+  "leaves": [
+    {
+      "id": 0,
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "count": 6476,
+      "source": "../../../astra-research/branches/astra-E/24x24x24_m6476_Q_even_F07S-inner-LITA.txt.gz",
+      "source_sha256": "1ea235533a7c984a3c13b5bd17e33b00bce345ee5e5ec4e63a16c6630f33d3a7",
+      "holes": {}
+    },
+    {
+      "id": 1,
+      "shape": [
+        24,
+        25,
+        24
+      ],
+      "count": 6809,
+      "source": "../../../astra-research/branches/astra-E/24x24x25_m6809_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_sha256": "2d50255a4571c34949aa7ea358717b67377163597ce08c347f4f8bfbad923330",
+      "holes": {}
+    },
+    {
+      "id": 2,
+      "shape": [
+        24,
+        25,
+        25
+      ],
+      "count": 7146,
+      "source": "../../../.local/odd1/24x25x25_m7146_Q.txt.gz",
+      "source_sha256": "d40e1f087dbeef2aefafe1470e08711100ab522f384002c52afd166dca7afe49",
+      "holes": {}
+    },
+    {
+      "id": 3,
+      "shape": [
+        18,
+        25,
+        24
+      ],
+      "count": 5870,
+      "source": "../../../astra-research/branches/astra-D/D41-pinned-public-leaves/18x24x25_m5870_Q_D41-pinned-leaf.txt.gz",
+      "source_sha256": "bb0ebd535711799837abc8c24db9bba804aa058207717bce99b02d3f1513e959",
+      "holes": {}
+    },
+    {
+      "id": 4,
+      "shape": [
+        18,
+        24,
+        25
+      ],
+      "count": 5870,
+      "source": "../../../astra-research/branches/astra-D/D41-pinned-public-leaves/18x24x25_m5870_Q_D41-pinned-leaf.txt.gz",
+      "source_sha256": "bb0ebd535711799837abc8c24db9bba804aa058207717bce99b02d3f1513e959",
+      "holes": {}
+    },
+    {
+      "id": 5,
+      "shape": [
+        24,
+        25,
+        25
+      ],
+      "count": 7074,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/24x25x25_m7074_Q_B-E35-one-defect-dual-cohort-B0-C6-tail.txt.gz",
+      "source_sha256": "5076b2442df3f420c5a2e58ef0b5e4c03af07b96a2d482f2dbab4c01a6cf6378",
+      "holes": {
+        "0": [
+          474,
+          499,
+          524,
+          549,
+          574,
+          599
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "shape": [
+        18,
+        24,
+        25
+      ],
+      "count": 5870,
+      "source": "../../../astra-research/branches/astra-D/D41-pinned-public-leaves/18x24x25_m5870_Q_D41-pinned-leaf.txt.gz",
+      "source_sha256": "bb0ebd535711799837abc8c24db9bba804aa058207717bce99b02d3f1513e959",
+      "holes": {}
+    }
+  ],
+  "outer_exact_entries": 64,
+  "sha256_uncompressed": "b3c9c5c7f16c29661c06c36f79e69b495e27776ef6dfcf8bf0d4d988d0f2c002",
+  "archive": "42x49x49_m45115_Q_B-E35-one-defect-outer-band.txt.gz",
+  "seconds": 61.860947457986185
+}

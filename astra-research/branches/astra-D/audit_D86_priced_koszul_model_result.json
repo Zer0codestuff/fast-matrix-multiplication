@@ -1,0 +1,1109 @@
+{
+  "scope": "group-priced relaxation only under known leaf cost table; fixed activation assumes no recipient can grow; uncapped dual valid for all ranks <=2 at compared fixed A/B price chart",
+  "constraints": 9436,
+  "results": [
+    {
+      "label": "D62",
+      "shape": [
+        46,
+        92,
+        82
+      ],
+      "old_exact_fixed": 140615,
+      "new_exact_fixed": 140615,
+      "new_uncapped_exact_dual": 140559,
+      "weighted_fixed_exact_witness": {
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "label": "D62",
+        "original": 141518,
+        "exact_minimum_mask_relaxation_fixed_cap": 140615,
+        "potential": 903,
+        "exact_optimal_t": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "channel_sum": 31,
+        "initial_channel_cap": 34,
+        "remaining_deficit_budget": 3,
+        "per_group_deficit_caps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "relevant_constraints": 9415,
+        "search_nodes": 565,
+        "upper_bound_pruned": 44,
+        "mask_deficit_pruned": 457
+      },
+      "full_fixed_dual": {
+        "label": "D62",
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": true,
+        "plain_Yang_integer_knapsack": 140591,
+        "max_composite_dual_integer_knapsack_price_floor": 140603,
+        "exact_plain_dual": "140603",
+        "exact_dual_plus_Yang_knapsack": "140603",
+        "numerical_LP_only": 140603.0,
+        "rounding_den": 1,
+        "rounding_method": "round",
+        "used_mask_multipliers": [
+          [
+            5104887,
+            20,
+            "4"
+          ],
+          [
+            5719934,
+            20,
+            "4"
+          ],
+          [
+            5994783,
+            20,
+            "4"
+          ],
+          [
+            6749859,
+            20,
+            "4"
+          ],
+          [
+            6896567,
+            20,
+            "4"
+          ],
+          [
+            8361596,
+            20,
+            "4"
+          ],
+          [
+            8388607,
+            31,
+            "293"
+          ]
+        ],
+        "known_recipe_price": 141518
+      },
+      "uncapped_dual": {
+        "label": "D62",
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": false,
+        "plain_Yang_integer_knapsack": 140559,
+        "max_composite_dual_integer_knapsack_price_floor": 140559,
+        "exact_plain_dual": "140524",
+        "exact_dual_plus_Yang_knapsack": "140556",
+        "numerical_LP_only": 140554.9999999999,
+        "rounding_den": 1,
+        "rounding_method": "floor",
+        "used_mask_multipliers": [
+          [
+            8388607,
+            31,
+            "304"
+          ]
+        ],
+        "known_recipe_price": 141518
+      }
+    },
+    {
+      "label": "D67",
+      "shape": [
+        47,
+        92,
+        82
+      ],
+      "old_exact_fixed": 142683,
+      "new_exact_fixed": 142683,
+      "new_uncapped_exact_dual": 141977,
+      "weighted_fixed_exact_witness": {
+        "shape": [
+          47,
+          92,
+          82
+        ],
+        "label": "D67",
+        "original": 143271,
+        "exact_minimum_mask_relaxation_fixed_cap": 142683,
+        "potential": 588,
+        "exact_optimal_t": [
+          2,
+          2,
+          0,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          1
+        ],
+        "channel_sum": 33,
+        "initial_channel_cap": 36,
+        "remaining_deficit_budget": 5,
+        "per_group_deficit_caps": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_constraints": 6706,
+        "search_nodes": 1075,
+        "upper_bound_pruned": 102,
+        "mask_deficit_pruned": 918
+      },
+      "full_fixed_dual": {
+        "label": "D67",
+        "shape": [
+          47,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": true,
+        "plain_Yang_integer_knapsack": 141681,
+        "max_composite_dual_integer_knapsack_price_floor": 142657,
+        "exact_plain_dual": "142657",
+        "exact_dual_plus_Yang_knapsack": "142657",
+        "numerical_LP_only": 142657.0,
+        "rounding_den": 1,
+        "rounding_method": "round",
+        "used_mask_multipliers": [
+          [
+            2522876,
+            20,
+            "39"
+          ],
+          [
+            5104887,
+            20,
+            "151"
+          ],
+          [
+            6121599,
+            20,
+            "178"
+          ],
+          [
+            6704125,
+            20,
+            "39"
+          ],
+          [
+            7814114,
+            20,
+            "58"
+          ]
+        ],
+        "known_recipe_price": 143271
+      },
+      "uncapped_dual": {
+        "label": "D67",
+        "shape": [
+          47,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": false,
+        "plain_Yang_integer_knapsack": 141201,
+        "max_composite_dual_integer_knapsack_price_floor": 141977,
+        "exact_plain_dual": "70988083333/500000",
+        "exact_dual_plus_Yang_knapsack": "709880833331/5000000",
+        "numerical_LP_only": 141976.16666666666,
+        "rounding_den": 10000000,
+        "rounding_method": "round",
+        "used_mask_multipliers": [
+          [
+            5104887,
+            20,
+            "171666667/10000000"
+          ],
+          [
+            5860479,
+            20,
+            "171666667/10000000"
+          ],
+          [
+            6705085,
+            20,
+            "343333333/10000000"
+          ],
+          [
+            7023543,
+            20,
+            "171666667/10000000"
+          ],
+          [
+            7588789,
+            20,
+            "343333333/10000000"
+          ],
+          [
+            7924159,
+            20,
+            "236666667/10000000"
+          ],
+          [
+            7989693,
+            20,
+            "55833333/10000000"
+          ],
+          [
+            8023804,
+            20,
+            "283333333/10000000"
+          ],
+          [
+            8055439,
+            20,
+            "65/4"
+          ],
+          [
+            8088207,
+            20,
+            "55833333/10000000"
+          ],
+          [
+            8288504,
+            20,
+            "1045833333/10000000"
+          ]
+        ],
+        "known_recipe_price": 143271
+      }
+    },
+    {
+      "label": "D67",
+      "shape": [
+        46,
+        92,
+        82
+      ],
+      "old_exact_fixed": 140131,
+      "new_exact_fixed": 140131,
+      "new_uncapped_exact_dual": 139552,
+      "weighted_fixed_exact_witness": {
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "label": "D67",
+        "original": 141002,
+        "exact_minimum_mask_relaxation_fixed_cap": 140131,
+        "potential": 871,
+        "exact_optimal_t": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "channel_sum": 32,
+        "initial_channel_cap": 36,
+        "remaining_deficit_budget": 5,
+        "per_group_deficit_caps": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "relevant_constraints": 7807,
+        "search_nodes": 2416,
+        "upper_bound_pruned": 310,
+        "mask_deficit_pruned": 2312
+      },
+      "full_fixed_dual": {
+        "label": "D67",
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": true,
+        "plain_Yang_integer_knapsack": 139168,
+        "max_composite_dual_integer_knapsack_price_floor": 140023,
+        "exact_plain_dual": "140023",
+        "exact_dual_plus_Yang_knapsack": "140023",
+        "numerical_LP_only": 140023.0,
+        "rounding_den": 10,
+        "rounding_method": "round",
+        "used_mask_multipliers": [
+          [
+            3953661,
+            20,
+            "3/2"
+          ],
+          [
+            4009399,
+            20,
+            "59"
+          ],
+          [
+            5104891,
+            20,
+            "77"
+          ],
+          [
+            7051951,
+            20,
+            "59"
+          ],
+          [
+            7814114,
+            20,
+            "151/2"
+          ],
+          [
+            8088207,
+            20,
+            "33/2"
+          ],
+          [
+            8284920,
+            20,
+            "192"
+          ]
+        ],
+        "known_recipe_price": 141002
+      },
+      "uncapped_dual": {
+        "label": "D67",
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": false,
+        "plain_Yang_integer_knapsack": 138661,
+        "max_composite_dual_integer_knapsack_price_floor": 139552,
+        "exact_plain_dual": "139551999999/1000000",
+        "exact_dual_plus_Yang_knapsack": "139552",
+        "numerical_LP_only": 139552.0,
+        "rounding_den": 10000000,
+        "rounding_method": "floor",
+        "used_mask_multipliers": [
+          [
+            6122619,
+            20,
+            "453333333/5000000"
+          ],
+          [
+            6254414,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            6257514,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            6286282,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            8120847,
+            20,
+            "453333333/5000000"
+          ],
+          [
+            8288984,
+            20,
+            "453333333/5000000"
+          ]
+        ],
+        "known_recipe_price": 141002
+      }
+    },
+    {
+      "label": "F42",
+      "shape": [
+        46,
+        92,
+        82
+      ],
+      "old_exact_fixed": 140551,
+      "new_exact_fixed": 140551,
+      "new_uncapped_exact_dual": 139552,
+      "weighted_fixed_exact_witness": {
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "label": "F42",
+        "original": 141893,
+        "exact_minimum_mask_relaxation_fixed_cap": 140551,
+        "potential": 1342,
+        "exact_optimal_t": [
+          2,
+          2,
+          0,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "channel_sum": 33,
+        "initial_channel_cap": 37,
+        "remaining_deficit_budget": 6,
+        "per_group_deficit_caps": [
+          1,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "relevant_constraints": 6391,
+        "search_nodes": 2747,
+        "upper_bound_pruned": 383,
+        "mask_deficit_pruned": 2688
+      },
+      "full_fixed_dual": {
+        "label": "F42",
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": true,
+        "plain_Yang_integer_knapsack": 139373,
+        "max_composite_dual_integer_knapsack_price_floor": 140429,
+        "exact_plain_dual": "1404289999999/10000000",
+        "exact_dual_plus_Yang_knapsack": "1404289999999/10000000",
+        "numerical_LP_only": 140429.0,
+        "rounding_den": 10000000,
+        "rounding_method": "round",
+        "used_mask_multipliers": [
+          [
+            5104887,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            5719934,
+            20,
+            "68"
+          ],
+          [
+            6121599,
+            20,
+            "201"
+          ],
+          [
+            6717148,
+            20,
+            "226666667/10000000"
+          ],
+          [
+            6896567,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            7051951,
+            20,
+            "68"
+          ],
+          [
+            7588789,
+            20,
+            "226666667/10000000"
+          ],
+          [
+            8088207,
+            20,
+            "603333333/10000000"
+          ]
+        ],
+        "known_recipe_price": 141893
+      },
+      "uncapped_dual": {
+        "label": "F42",
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": false,
+        "plain_Yang_integer_knapsack": 138661,
+        "max_composite_dual_integer_knapsack_price_floor": 139552,
+        "exact_plain_dual": "139551999999/1000000",
+        "exact_dual_plus_Yang_knapsack": "139552",
+        "numerical_LP_only": 139552.0,
+        "rounding_den": 10000000,
+        "rounding_method": "floor",
+        "used_mask_multipliers": [
+          [
+            6122619,
+            20,
+            "453333333/5000000"
+          ],
+          [
+            6254414,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            6257514,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            6286282,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            8120847,
+            20,
+            "453333333/5000000"
+          ],
+          [
+            8288984,
+            20,
+            "453333333/5000000"
+          ]
+        ],
+        "known_recipe_price": 141893
+      }
+    },
+    {
+      "label": "F46",
+      "shape": [
+        46,
+        86,
+        57
+      ],
+      "old_exact_fixed": 93756,
+      "new_exact_fixed": 93756,
+      "new_uncapped_exact_dual": 88501,
+      "weighted_fixed_exact_witness": {
+        "shape": [
+          46,
+          86,
+          57
+        ],
+        "label": "F46",
+        "original": 103925,
+        "exact_minimum_mask_relaxation_fixed_cap": 93756,
+        "potential": 10169,
+        "exact_optimal_t": [
+          2,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "channel_sum": 32,
+        "initial_channel_cap": 37,
+        "remaining_deficit_budget": 6,
+        "per_group_deficit_caps": [
+          1,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "relevant_constraints": 6391,
+        "search_nodes": 3262,
+        "upper_bound_pruned": 448,
+        "mask_deficit_pruned": 3154
+      },
+      "full_fixed_dual": {
+        "label": "F46",
+        "shape": [
+          46,
+          86,
+          57
+        ],
+        "fixed_witness_activation_caps": true,
+        "plain_Yang_integer_knapsack": 88693,
+        "max_composite_dual_integer_knapsack_price_floor": 92224,
+        "exact_plain_dual": "92224",
+        "exact_dual_plus_Yang_knapsack": "92224",
+        "numerical_LP_only": 92224.0,
+        "rounding_den": 10,
+        "rounding_method": "round",
+        "used_mask_multipliers": [
+          [
+            5104887,
+            20,
+            "4722/5"
+          ],
+          [
+            5719934,
+            20,
+            "2241/5"
+          ],
+          [
+            6121599,
+            20,
+            "2321/5"
+          ],
+          [
+            6896567,
+            20,
+            "16"
+          ],
+          [
+            7051951,
+            20,
+            "2241/5"
+          ],
+          [
+            7202237,
+            20,
+            "2401/5"
+          ],
+          [
+            7328892,
+            20,
+            "2401/5"
+          ],
+          [
+            7814114,
+            20,
+            "7043/5"
+          ]
+        ],
+        "known_recipe_price": 103925
+      },
+      "uncapped_dual": {
+        "label": "F46",
+        "shape": [
+          46,
+          86,
+          57
+        ],
+        "fixed_witness_activation_caps": false,
+        "plain_Yang_integer_knapsack": 88501,
+        "max_composite_dual_integer_knapsack_price_floor": 88501,
+        "exact_plain_dual": "88204",
+        "exact_dual_plus_Yang_knapsack": "88268",
+        "numerical_LP_only": 88266.0,
+        "rounding_den": 1,
+        "rounding_method": "floor",
+        "used_mask_multipliers": [
+          [
+            638687,
+            20,
+            "10"
+          ],
+          [
+            2543607,
+            20,
+            "10"
+          ],
+          [
+            3133943,
+            20,
+            "10"
+          ],
+          [
+            4136375,
+            20,
+            "10"
+          ],
+          [
+            7328892,
+            20,
+            "10"
+          ],
+          [
+            7813091,
+            20,
+            "10"
+          ],
+          [
+            8388607,
+            31,
+            "2299"
+          ]
+        ],
+        "known_recipe_price": 103925
+      }
+    },
+    {
+      "label": "D82",
+      "shape": [
+        46,
+        92,
+        82
+      ],
+      "old_exact_fixed": 140116,
+      "new_exact_fixed": 140116,
+      "new_uncapped_exact_dual": 139552,
+      "weighted_fixed_exact_witness": {
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "label": "D82",
+        "original": 141745,
+        "exact_minimum_mask_relaxation_fixed_cap": 140116,
+        "potential": 1629,
+        "exact_optimal_t": [
+          2,
+          2,
+          0,
+          2,
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "channel_sum": 33,
+        "initial_channel_cap": 38,
+        "remaining_deficit_budget": 7,
+        "per_group_deficit_caps": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "relevant_constraints": 7807,
+        "search_nodes": 34038,
+        "upper_bound_pruned": 5839,
+        "mask_deficit_pruned": 37895
+      },
+      "full_fixed_dual": {
+        "label": "D82",
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": true,
+        "plain_Yang_integer_knapsack": 139071,
+        "max_composite_dual_integer_knapsack_price_floor": 139963,
+        "exact_plain_dual": "699811/5",
+        "exact_dual_plus_Yang_knapsack": "699811/5",
+        "numerical_LP_only": 139962.2,
+        "rounding_den": 10,
+        "rounding_method": "round",
+        "used_mask_multipliers": [
+          [
+            2522876,
+            20,
+            "106/5"
+          ],
+          [
+            3953661,
+            20,
+            "287/5"
+          ],
+          [
+            4009399,
+            20,
+            "287/5"
+          ],
+          [
+            5104887,
+            20,
+            "287/5"
+          ],
+          [
+            6121599,
+            20,
+            "181/5"
+          ],
+          [
+            7060015,
+            20,
+            "287/5"
+          ],
+          [
+            8186234,
+            20,
+            "106/5"
+          ],
+          [
+            8284920,
+            20,
+            "1133/5"
+          ]
+        ],
+        "known_recipe_price": 141745
+      },
+      "uncapped_dual": {
+        "label": "D82",
+        "shape": [
+          46,
+          92,
+          82
+        ],
+        "fixed_witness_activation_caps": false,
+        "plain_Yang_integer_knapsack": 138661,
+        "max_composite_dual_integer_knapsack_price_floor": 139552,
+        "exact_plain_dual": "139551999999/1000000",
+        "exact_dual_plus_Yang_knapsack": "139552",
+        "numerical_LP_only": 139552.0,
+        "rounding_den": 10000000,
+        "rounding_method": "floor",
+        "used_mask_multipliers": [
+          [
+            5860479,
+            20,
+            "453333333/5000000"
+          ],
+          [
+            7895997,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            7989693,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            8055439,
+            20,
+            "453333333/5000000"
+          ],
+          [
+            8154557,
+            20,
+            "453333333/10000000"
+          ],
+          [
+            8288504,
+            20,
+            "453333333/5000000"
+          ]
+        ],
+        "known_recipe_price": 141745
+      }
+    }
+  ],
+  "secs": 431.1227729320526
+}

@@ -1,0 +1,5400 @@
+{
+  "source": "FMM-A555-binary-four-plane-complete-orbits.log",
+  "records": [
+    {
+      "id": 1,
+      "E": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "orbit": 294,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 2,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          2,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [],
+          "row_intersection": 3,
+          "dims": [
+            4,
+            5,
+            6
+          ],
+          "gain": 0,
+          "leaf_lower": 7,
+          "leaf_at_most": 9,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            2,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "already_row": 1,
+        "skip": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 2,
+      "E": [
+        1,
+        2,
+        8,
+        16
+      ],
+      "orbit": 49,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 3,
+      "E": [
+        1,
+        2,
+        12,
+        16
+      ],
+      "orbit": 882,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 4,
+      "E": [
+        1,
+        4,
+        8,
+        16
+      ],
+      "orbit": 1764,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 5,
+      "E": [
+        1,
+        4,
+        10,
+        16
+      ],
+      "orbit": 3528,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 6,
+      "E": [
+        1,
+        14,
+        18,
+        32
+      ],
+      "orbit": 2352,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          2,
+          3,
+          6
+        ],
+        "gain": 4,
+        "leaf_lower": 6,
+        "leaf_at_most": 5,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            2,
+            3,
+            6
+          ],
+          "gain": 4,
+          "leaf_lower": 6,
+          "leaf_at_most": 5,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 7,
+      "E": [
+        1,
+        8,
+        22,
+        34
+      ],
+      "orbit": 196,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          2,
+          3,
+          6
+        ],
+        "gain": 4,
+        "leaf_lower": 6,
+        "leaf_at_most": 5,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            2,
+            3,
+            6
+          ],
+          "gain": 4,
+          "leaf_lower": 6,
+          "leaf_at_most": 5,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 8,
+      "E": [
+        1,
+        2,
+        4,
+        80
+      ],
+      "orbit": 588,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [],
+          "row_intersection": 3,
+          "dims": [
+            4,
+            5,
+            6
+          ],
+          "gain": 0,
+          "leaf_lower": 8,
+          "leaf_at_most": 9,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 2,
+          "V_kernel": [
+            4,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 3,
+          "V_kernel": [
+            5,
+            12
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 4,
+          "V_kernel": [
+            2,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 5,
+          "V_kernel": [
+            3,
+            20
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 6,
+          "V_kernel": [
+            6,
+            24
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 7,
+          "V_kernel": [
+            7,
+            28
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        }
+      ],
+      "statuses": {
+        "already_row": 1,
+        "skip": 8
+      }
+    },
+    {
+      "id": 9,
+      "E": [
+        1,
+        2,
+        12,
+        64
+      ],
+      "orbit": 441,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "skip": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 10,
+      "E": [
+        1,
+        2,
+        12,
+        80
+      ],
+      "orbit": 1764,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 11,
+      "E": [
+        1,
+        2,
+        8,
+        84
+      ],
+      "orbit": 441,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          5
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            5
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 12,
+      "E": [
+        1,
+        2,
+        8,
+        96
+      ],
+      "orbit": 3528,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 13,
+      "E": [
+        1,
+        2,
+        12,
+        96
+      ],
+      "orbit": 3528,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 14,
+      "E": [
+        2,
+        4,
+        8,
+        64
+      ],
+      "orbit": 784,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 6,
+          "V_kernel": [
+            10,
+            20
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 2,
+          "V_kernel": [
+            2,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 4,
+          "V_kernel": [
+            4,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 6,
+          "V_kernel": [
+            6,
+            24
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        }
+      ],
+      "statuses": {
+        "skip": 2,
+        "sat": 6
+      }
+    },
+    {
+      "id": 15,
+      "E": [
+        2,
+        4,
+        8,
+        80
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 16,
+      "E": [
+        1,
+        2,
+        20,
+        68
+      ],
+      "orbit": 1764,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          4
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            4
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 17,
+      "E": [
+        1,
+        2,
+        16,
+        96
+      ],
+      "orbit": 3528,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 18,
+      "E": [
+        1,
+        2,
+        20,
+        96
+      ],
+      "orbit": 7056,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          2
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 19,
+      "E": [
+        1,
+        4,
+        16,
+        64
+      ],
+      "orbit": 7056,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 20,
+      "E": [
+        1,
+        4,
+        16,
+        66
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          4
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            4
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 21,
+      "E": [
+        1,
+        4,
+        16,
+        96
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 22,
+      "E": [
+        1,
+        6,
+        18,
+        96
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          2
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 23,
+      "E": [
+        3,
+        4,
+        16,
+        64
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 7,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 7,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 24,
+      "E": [
+        2,
+        4,
+        16,
+        96
+      ],
+      "orbit": 7056,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 25,
+      "E": [
+        3,
+        4,
+        16,
+        96
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 26,
+      "E": [
+        2,
+        4,
+        17,
+        96
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          2
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 27,
+      "E": [
+        1,
+        12,
+        16,
+        66
+      ],
+      "orbit": 7056,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 2,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "skip": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 28,
+      "E": [
+        1,
+        10,
+        16,
+        68
+      ],
+      "orbit": 1764,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 2,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "skip": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 29,
+      "E": [
+        1,
+        10,
+        20,
+        68
+      ],
+      "orbit": 1764,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        }
+      ],
+      "statuses": {
+        "skip": 2
+      }
+    },
+    {
+      "id": 30,
+      "E": [
+        1,
+        10,
+        16,
+        96
+      ],
+      "orbit": 3528,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 31,
+      "E": [
+        1,
+        12,
+        16,
+        96
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 32,
+      "E": [
+        1,
+        14,
+        18,
+        96
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 33,
+      "E": [
+        1,
+        10,
+        20,
+        96
+      ],
+      "orbit": 7056,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 34,
+      "E": [
+        1,
+        8,
+        22,
+        98
+      ],
+      "orbit": 588,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          6
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            6
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 35,
+      "E": [
+        3,
+        12,
+        16,
+        64
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "skip": 1,
+        "sat": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 36,
+      "E": [
+        2,
+        8,
+        20,
+        68
+      ],
+      "orbit": 7056,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 2,
+          "V_kernel": [
+            4,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        }
+      ],
+      "statuses": {
+        "skip": 2,
+        "sat": 2
+      }
+    },
+    {
+      "id": 37,
+      "E": [
+        2,
+        12,
+        16,
+        96
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 38,
+      "E": [
+        3,
+        12,
+        16,
+        96
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 39,
+      "E": [
+        2,
+        12,
+        17,
+        96
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 40,
+      "E": [
+        2,
+        8,
+        20,
+        96
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 41,
+      "E": [
+        4,
+        10,
+        16,
+        64
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "skip": 1,
+        "sat": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 42,
+      "E": [
+        4,
+        11,
+        16,
+        64
+      ],
+      "orbit": 14112,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            3
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 3,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            2,
+            3
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 2,
+          "V_kernel": [
+            1,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 3,
+          "V_kernel": [
+            2,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 4,
+          "V_kernel": [
+            4,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        }
+      ],
+      "statuses": {
+        "skip": 2,
+        "sat": 6
+      }
+    },
+    {
+      "id": 43,
+      "E": [
+        4,
+        11,
+        17,
+        64
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 5,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "skip": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 44,
+      "E": [
+        4,
+        10,
+        16,
+        96
+      ],
+      "orbit": 56448,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 45,
+      "E": [
+        4,
+        11,
+        16,
+        96
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          2,
+          3
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            3
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 46,
+      "E": [
+        4,
+        11,
+        17,
+        96
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 47,
+      "E": [
+        6,
+        8,
+        18,
+        96
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 48,
+      "E": [
+        1,
+        22,
+        34,
+        64
+      ],
+      "orbit": 4704,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 49,
+      "E": [
+        1,
+        22,
+        34,
+        66
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 2,
+        "x": 1,
+        "V_kernel": [
+          1,
+          4
+        ],
+        "row_intersection": 1,
+        "dims": [
+          6,
+          3,
+          4
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 50,
+      "E": [
+        2,
+        20,
+        32,
+        64
+      ],
+      "orbit": 4704,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 3,
+          "V_kernel": [
+            3,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 3,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 51,
+      "E": [
+        3,
+        20,
+        32,
+        64
+      ],
+      "orbit": 56448,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 2,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 52,
+      "E": [
+        3,
+        21,
+        32,
+        64
+      ],
+      "orbit": 9408,
+      "done": true,
+      "certificate": {
+        "axis": 2,
+        "x": 1,
+        "V_kernel": [
+          2,
+          5
+        ],
+        "row_intersection": 1,
+        "dims": [
+          6,
+          3,
+          4
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            4,
+            5
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 3,
+          "V_kernel": [
+            6,
+            7
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            2,
+            5
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 4,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 53,
+      "E": [
+        2,
+        20,
+        33,
+        64
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 54,
+      "E": [
+        3,
+        21,
+        33,
+        64
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 55,
+      "E": [
+        2,
+        20,
+        32,
+        68
+      ],
+      "orbit": 4704,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 3,
+          "V_kernel": [
+            3,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 2,
+          "V_kernel": [
+            4,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 4,
+          "V_kernel": [
+            4,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 6,
+          "V_kernel": [
+            4,
+            24
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        }
+      ],
+      "statuses": {
+        "sat": 6
+      }
+    },
+    {
+      "id": 56,
+      "E": [
+        3,
+        20,
+        32,
+        68
+      ],
+      "orbit": 56448,
+      "done": true,
+      "certificate": {
+        "axis": 2,
+        "x": 3,
+        "V_kernel": [
+          6,
+          12
+        ],
+        "row_intersection": 1,
+        "dims": [
+          6,
+          3,
+          4
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 3,
+          "V_kernel": [
+            6,
+            12
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 2,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 57,
+      "E": [
+        3,
+        21,
+        32,
+        68
+      ],
+      "orbit": 9408,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            4,
+            6
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 2,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 3,
+          "V_kernel": [
+            4,
+            7
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 3,
+          "V_kernel": [
+            3,
+            12
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 4,
+          "V_kernel": [
+            4,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 6,
+          "V_kernel": [
+            2,
+            24
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        }
+      ],
+      "statuses": {
+        "sat": 6
+      }
+    },
+    {
+      "id": 58,
+      "E": [
+        2,
+        20,
+        33,
+        68
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 2,
+        "x": 2,
+        "V_kernel": [
+          4,
+          8
+        ],
+        "row_intersection": 1,
+        "dims": [
+          6,
+          3,
+          4
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 2,
+          "V_kernel": [
+            4,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 59,
+      "E": [
+        3,
+        21,
+        33,
+        68
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 2,
+        "x": 3,
+        "V_kernel": [
+          7,
+          12
+        ],
+        "row_intersection": 1,
+        "dims": [
+          6,
+          3,
+          4
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 3,
+          "V_kernel": [
+            7,
+            12
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "sat": 1,
+        "unsat": 1
+      }
+    },
+    {
+      "id": 60,
+      "E": [
+        14,
+        19,
+        33,
+        64
+      ],
+      "orbit": 18816,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 4,
+        "V_kernel": [
+          8,
+          16
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 61,
+      "E": [
+        14,
+        19,
+        33,
+        66
+      ],
+      "orbit": 18816,
+      "done": false,
+      "certificate": null,
+      "checks": [],
+      "statuses": {}
+    },
+    {
+      "id": 62,
+      "E": [
+        1,
+        2,
+        96,
+        140
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          9
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            9
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 63,
+      "E": [
+        1,
+        6,
+        96,
+        136
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 64,
+      "E": [
+        1,
+        4,
+        80,
+        160
+      ],
+      "orbit": 9408,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1
+        ],
+        "row_intersection": 2,
+        "dims": [
+          4,
+          4,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 8,
+        "leaf_at_most": 7,
+        "result": "flattening"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1
+          ],
+          "row_intersection": 2,
+          "dims": [
+            4,
+            4,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 8,
+          "leaf_at_most": 7,
+          "result": "flattening"
+        }
+      ],
+      "statuses": {
+        "flattening": 1
+      }
+    },
+    {
+      "id": 65,
+      "E": [
+        1,
+        14,
+        96,
+        128
+      ],
+      "orbit": 56448,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          2,
+          3
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            2,
+            3
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 66,
+      "E": [
+        1,
+        12,
+        98,
+        128
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          12
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            12
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 69,
+      "E": [
+        1,
+        12,
+        98,
+        132
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          6,
+          8
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            6,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 70,
+      "E": [
+        1,
+        12,
+        66,
+        160
+      ],
+      "orbit": 3528,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        }
+      ],
+      "statuses": {
+        "skip": 2
+      }
+    },
+    {
+      "id": 71,
+      "E": [
+        1,
+        14,
+        66,
+        160
+      ],
+      "orbit": 2352,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        }
+      ],
+      "statuses": {
+        "skip": 2
+      }
+    },
+    {
+      "id": 72,
+      "E": [
+        1,
+        10,
+        68,
+        160
+      ],
+      "orbit": 1176,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            1,
+            4
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "skip"
+        }
+      ],
+      "statuses": {
+        "skip": 2
+      }
+    },
+    {
+      "id": 75,
+      "E": [
+        1,
+        10,
+        84,
+        160
+      ],
+      "orbit": 7056,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          6
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            6
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 79,
+      "E": [
+        2,
+        8,
+        96,
+        132
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          8
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 80,
+      "E": [
+        3,
+        8,
+        96,
+        132
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          8
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 97,
+      "E": [
+        6,
+        9,
+        96,
+        128
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 98,
+      "E": [
+        7,
+        9,
+        96,
+        128
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 102,
+      "E": [
+        6,
+        8,
+        97,
+        128
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          12
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            12
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 104,
+      "E": [
+        4,
+        8,
+        98,
+        128
+      ],
+      "orbit": 9408,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          12
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            12
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 111,
+      "E": [
+        6,
+        8,
+        97,
+        129
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          8
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 127,
+      "E": [
+        10,
+        19,
+        96,
+        132
+      ],
+      "orbit": 4704,
+      "done": false,
+      "certificate": null,
+      "checks": [],
+      "statuses": {}
+    },
+    {
+      "id": 134,
+      "E": [
+        7,
+        35,
+        72,
+        128
+      ],
+      "orbit": 1176,
+      "done": false,
+      "certificate": null,
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            4,
+            5
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 3,
+          "V_kernel": [
+            13,
+            14
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 4,
+          "V_kernel": [
+            8,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 0,
+          "x": 6,
+          "V_kernel": [
+            2,
+            20
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 1,
+          "V_kernel": [
+            5,
+            8
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 2,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 4,
+          "V_kernel": [
+            4,
+            16
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        },
+        {
+          "axis": 2,
+          "x": 7,
+          "V_kernel": [
+            14,
+            24
+          ],
+          "row_intersection": 1,
+          "dims": [
+            6,
+            3,
+            4
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "sat"
+        }
+      ],
+      "statuses": {
+        "sat": 8
+      }
+    },
+    {
+      "id": 137,
+      "E": [
+        4,
+        33,
+        88,
+        136
+      ],
+      "orbit": 14112,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 138,
+      "E": [
+        5,
+        33,
+        88,
+        136
+      ],
+      "orbit": 7056,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 139,
+      "E": [
+        6,
+        33,
+        88,
+        136
+      ],
+      "orbit": 28224,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          1,
+          2
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            1,
+            2
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 143,
+      "E": [
+        13,
+        33,
+        67,
+        129
+      ],
+      "orbit": 3528,
+      "done": false,
+      "certificate": null,
+      "checks": [],
+      "statuses": {}
+    },
+    {
+      "id": 155,
+      "E": [
+        1,
+        116,
+        156,
+        266
+      ],
+      "orbit": 9408,
+      "done": true,
+      "certificate": {
+        "axis": 0,
+        "x": 1,
+        "V_kernel": [
+          25,
+          30
+        ],
+        "row_intersection": 1,
+        "dims": [
+          4,
+          3,
+          6
+        ],
+        "gain": 2,
+        "leaf_lower": 6,
+        "leaf_at_most": 7,
+        "result": "unsat"
+      },
+      "checks": [
+        {
+          "axis": 0,
+          "x": 1,
+          "V_kernel": [
+            25,
+            30
+          ],
+          "row_intersection": 1,
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "gain": 2,
+          "leaf_lower": 6,
+          "leaf_at_most": 7,
+          "result": "unsat"
+        }
+      ],
+      "statuses": {
+        "unsat": 1
+      }
+    },
+    {
+      "id": 158,
+      "E": [
+        15,
+        116,
+        145,
+        257
+      ],
+      "orbit": 7056,
+      "done": false,
+      "certificate": null,
+      "checks": [],
+      "statuses": {}
+    },
+    {
+      "id": 161,
+      "E": [
+        11,
+        115,
+        148,
+        257
+      ],
+      "orbit": 2688,
+      "done": false,
+      "certificate": null,
+      "checks": [],
+      "statuses": {}
+    }
+  ],
+  "scope": "For a row-line x, quotient the remaining output by x\u2297F2^3, or transpose. Hold exact U or W modal rank loss against the original. Rank-atom cover uses complete actual rectangle grade census whenever its cap finishes."
+}

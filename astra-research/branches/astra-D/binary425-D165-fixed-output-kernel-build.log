@@ -1,0 +1,10 @@
+In file included from binary425_D165_fixed_output_matrix_kernel_shift.cpp:2:
+In file included from ./binary425_D161_near_residual_pairspan_recovery.cpp:2:
+./binary425_D134_restricted_flip_lift.cpp:142:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  142 | }
+      | ^
+binary425_D165_fixed_output_matrix_kernel_shift.cpp:35:50: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   35 |  Shift(Alg A,int a):h(a),i((h+1)%3),j((h+2)%3),T(move(A)){
+      |                                                  ^
+      |                                                  std::
+2 warnings generated.

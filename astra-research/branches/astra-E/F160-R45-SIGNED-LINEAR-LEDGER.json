@@ -1,0 +1,116 @@
+{
+  "scope": "Arithmetic upper bounds from literal cache of repeated normalized factor vectors and primitive output scattering only. Signs counted free when folded into gates; every other scalar coefficient counted as one scaling, repeated copies not optimized. No optimized CSE, hierarchy, wall-time recommendation, lower bound or global rank claim.",
+  "results": [
+    {
+      "matrix_shape": [
+        12,
+        96,
+        82
+      ],
+      "rank": 44753,
+      "archive": "12x96x82_m44753_Q_F145-multiple-nongauge-transfers.txt.gz",
+      "raw_sha": "f420fbb012fed559fc62b100eb002c1d1f88c9c45d0a17012b1828025036e742",
+      "factor_stats": [
+        {
+          "unique": 44753,
+          "nonzeros": 2644248,
+          "adds": 2599495,
+          "scalings": 1590910
+        },
+        {
+          "unique": 44753,
+          "nonzeros": 7272900,
+          "adds": 7228147,
+          "scalings": 2826486
+        },
+        {
+          "unique": 44603,
+          "nonzeros": 2396898,
+          "adds": 2352295,
+          "scalings": 1078070
+        }
+      ],
+      "ab_adds": 9827642,
+      "output_product_merge": 150,
+      "output_scatter_adds": 2395914,
+      "total_adds": 12223706,
+      "weight_scalings": 43280,
+      "total_nonunit_scalings": 5538746,
+      "seconds": 12.027438832999906
+    },
+    {
+      "matrix_shape": [
+        12,
+        96,
+        82
+      ],
+      "rank": 44981,
+      "archive": "12x96x82_m44981_Q_F156-exact-any-two-level-no-transfer.txt.gz",
+      "raw_sha": "0ca8738681bfea7c620c771319da92b783556066cf5e5012b68525c1eb393cc1",
+      "factor_stats": [
+        {
+          "unique": 44669,
+          "nonzeros": 2689920,
+          "adds": 2645251,
+          "scalings": 1667592
+        },
+        {
+          "unique": 44933,
+          "nonzeros": 5291801,
+          "adds": 5246868,
+          "scalings": 1740477
+        },
+        {
+          "unique": 44627,
+          "nonzeros": 1620072,
+          "adds": 1575445,
+          "scalings": 395336
+        }
+      ],
+      "ab_adds": 7892119,
+      "output_product_merge": 354,
+      "output_scatter_adds": 1619088,
+      "total_adds": 9511561,
+      "weight_scalings": 41804,
+      "total_nonunit_scalings": 3845209,
+      "seconds": 10.645857750001596
+    },
+    {
+      "matrix_shape": [
+        12,
+        96,
+        82
+      ],
+      "rank": 45069,
+      "archive": "12x96x82_m45069_Q_F139-exact-no-transfer.txt.gz",
+      "raw_sha": "60c5d0444cbf19fb7e27a72eda15ab71b31c24a7235df204ec8283932f6c0aab",
+      "factor_stats": [
+        {
+          "unique": 45069,
+          "nonzeros": 2677512,
+          "adds": 2632443,
+          "scalings": 1627730
+        },
+        {
+          "unique": 45069,
+          "nonzeros": 7122676,
+          "adds": 7077607,
+          "scalings": 2855298
+        },
+        {
+          "unique": 44979,
+          "nonzeros": 2381862,
+          "adds": 2336883,
+          "scalings": 1061942
+        }
+      ],
+      "ab_adds": 9710050,
+      "output_product_merge": 90,
+      "output_scatter_adds": 2380878,
+      "total_adds": 12091018,
+      "weight_scalings": 43440,
+      "total_nonunit_scalings": 5588410,
+      "seconds": 11.432818125002086
+    }
+  ]
+}

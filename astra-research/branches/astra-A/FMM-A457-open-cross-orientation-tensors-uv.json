@@ -1,0 +1,285 @@
+{
+  "source": "FMM-A454-cross-orientation-span-cover-uv.json",
+  "pair": "uv",
+  "summary": {
+    "known-mm233": 4,
+    "open": 1
+  },
+  "records": [
+    {
+      "nominal_shape": [
+        93,
+        15,
+        6
+      ],
+      "slots": [
+        26,
+        27,
+        84,
+        151,
+        154,
+        189,
+        190,
+        191,
+        194,
+        198,
+        199,
+        201,
+        202,
+        227,
+        246
+      ],
+      "factor_dims": [
+        6,
+        9,
+        6
+      ],
+      "flattenings": [
+        6,
+        9,
+        6
+      ],
+      "classical_core": {
+        "identity": "0xb11808090",
+        "units": {
+          "0,0": "0x32200000",
+          "0,1": "0x1100000",
+          "0,2": "0x22800000",
+          "1,0": "0x8032",
+          "1,1": "0x4001",
+          "1,2": "0x20022",
+          "2,0": "0x232000e80",
+          "2,1": "0x101000140",
+          "2,2": "0x822000080"
+        },
+        "basis": [
+          16,
+          8,
+          1,
+          4,
+          18,
+          34
+        ],
+        "rank": 15
+      },
+      "status": "known-mm233"
+    },
+    {
+      "nominal_shape": [
+        93,
+        15,
+        6
+      ],
+      "slots": [
+        15,
+        16,
+        18,
+        19,
+        20,
+        23,
+        24,
+        25,
+        28,
+        29,
+        102,
+        111,
+        123,
+        149,
+        171
+      ],
+      "factor_dims": [
+        6,
+        9,
+        6
+      ],
+      "flattenings": [
+        6,
+        9,
+        6
+      ],
+      "classical_core": {
+        "identity": "0x60a503830",
+        "units": {
+          "0,0": "0x10004000",
+          "0,1": "0x23003000",
+          "0,2": "0x200b000",
+          "1,0": "0x500100004",
+          "1,1": "0x8000c0003",
+          "1,2": "0x2402c000b",
+          "2,0": "0x100410",
+          "2,1": "0xc08e3",
+          "2,2": "0x2c0082"
+        },
+        "basis": [
+          16,
+          4,
+          32,
+          41,
+          3,
+          8
+        ],
+        "rank": 15
+      },
+      "status": "known-mm233"
+    },
+    {
+      "nominal_shape": [
+        93,
+        15,
+        6
+      ],
+      "slots": [
+        37,
+        38,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47,
+        48,
+        52,
+        86,
+        95,
+        193,
+        196,
+        257
+      ],
+      "factor_dims": [
+        6,
+        9,
+        6
+      ],
+      "flattenings": [
+        6,
+        9,
+        6
+      ],
+      "classical_core": {
+        "identity": "0x90185189c",
+        "units": {
+          "0,0": "0x12208000",
+          "0,1": "0x334d000",
+          "0,2": "0x2820000",
+          "1,0": "0x1a012",
+          "1,1": "0xe003",
+          "1,2": "0x22002",
+          "2,0": "0x212012492",
+          "2,1": "0x3430030c3",
+          "2,2": "0x802002082"
+        },
+        "basis": [
+          16,
+          12,
+          5,
+          4,
+          23,
+          32
+        ],
+        "rank": 15
+      },
+      "status": "known-mm233"
+    },
+    {
+      "nominal_shape": [
+        93,
+        15,
+        6
+      ],
+      "slots": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        136,
+        215,
+        240
+      ],
+      "factor_dims": [
+        6,
+        9,
+        6
+      ],
+      "flattenings": [
+        6,
+        9,
+        6
+      ],
+      "classical_core": {
+        "identity": "0xd0e0982d0",
+        "units": {
+          "0,0": "0xe4a280000",
+          "0,1": "0x65d740000",
+          "0,2": "0x42080000",
+          "1,0": "0xe79033000",
+          "1,1": "0x659004000",
+          "1,2": "0x41003000",
+          "2,0": "0x332802b9",
+          "2,1": "0x4740759",
+          "2,2": "0x3080081"
+        },
+        "basis": [
+          32,
+          24,
+          52,
+          4,
+          17,
+          26
+        ],
+        "rank": 15
+      },
+      "status": "known-mm233"
+    },
+    {
+      "nominal_shape": [
+        125,
+        18,
+        8
+      ],
+      "slots": [
+        21,
+        62,
+        94,
+        110,
+        112,
+        114,
+        118,
+        119,
+        120,
+        121,
+        122,
+        166,
+        203,
+        206,
+        212,
+        214,
+        271,
+        274
+      ],
+      "factor_dims": [
+        6,
+        12,
+        8
+      ],
+      "flattenings": [
+        6,
+        12,
+        8
+      ],
+      "classical_core": null,
+      "status": "open",
+      "export": "FMM-A457-open-cross-orientation-tensors-uv-18-export.json"
+    }
+  ],
+  "rank15_theorem": "https://doi.org/10.1515/dma-2026-0015",
+  "elapsed": 4.014237958006561,
+  "scope": "Reconstruct all open dictionary components from raw atom columns and actual original slot factors. Exact algebra certificate of an isomorphism to <3,2,3> uses invertible normalization and verified 3\u00d73 matrix units with multiplicity two, not merely matching dimensions. Remaining components are still open."
+}

@@ -1,0 +1,124 @@
+{
+  "source": "FMM-A521-corrected-pair-seam-full-crossing-SEAM-RANK313-BINARY.json",
+  "base": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "packet": 35,
+  "modes": [
+    16,
+    21,
+    16
+  ],
+  "results": [
+    {
+      "pair": "wu",
+      "components": [
+        {
+          "component": 128,
+          "atoms": 13,
+          "pair_rank": 7,
+          "baseline": 5,
+          "target_rank": 3,
+          "degree": 1,
+          "rank_status": "unsat-flags",
+          "flags_visited": 9
+        },
+        {
+          "component": 73,
+          "atoms": 49,
+          "pair_rank": 21,
+          "baseline": 15,
+          "target_rank": 9,
+          "degree": 5,
+          "rank_status": "incomplete",
+          "flags_visited": 151488
+        },
+        {
+          "component": 120,
+          "atoms": 67,
+          "pair_rank": 21,
+          "baseline": 15,
+          "target_rank": 9,
+          "degree": 5,
+          "rank_status": "incomplete",
+          "flags_visited": 193792
+        }
+      ],
+      "saturation": "DONE 65535 65 129 3",
+      "witness": null
+    },
+    {
+      "pair": "uv",
+      "components": [
+        {
+          "component": 97,
+          "atoms": 15,
+          "pair_rank": 6,
+          "baseline": 5,
+          "target_rank": 4,
+          "degree": 0,
+          "rank_status": "unsat-flags",
+          "flags_visited": 1
+        },
+        {
+          "component": 51,
+          "atoms": 40,
+          "pair_rank": 24,
+          "baseline": 15,
+          "target_rank": 6,
+          "degree": 8,
+          "rank_status": "unsat",
+          "flags_visited": 0
+        },
+        {
+          "component": 85,
+          "atoms": 43,
+          "pair_rank": 24,
+          "baseline": 15,
+          "target_rank": 6,
+          "degree": 8,
+          "rank_status": "unsat",
+          "flags_visited": 0
+        }
+      ],
+      "saturation": "DONE 65535 58 98 3",
+      "witness": null
+    },
+    {
+      "pair": "vw",
+      "components": [
+        {
+          "component": 96,
+          "atoms": 21,
+          "pair_rank": 6,
+          "baseline": 5,
+          "target_rank": 4,
+          "degree": 0,
+          "rank_status": "unsat-flags",
+          "flags_visited": 1
+        },
+        {
+          "component": 51,
+          "atoms": 36,
+          "pair_rank": 24,
+          "baseline": 15,
+          "target_rank": 6,
+          "degree": 8,
+          "rank_status": "unsat",
+          "flags_visited": 0
+        },
+        {
+          "component": 78,
+          "atoms": 40,
+          "pair_rank": 24,
+          "baseline": 15,
+          "target_rank": 6,
+          "degree": 8,
+          "rank_status": "unsat",
+          "flags_visited": 0
+        }
+      ],
+      "saturation": "DONE 65535 67 97 3",
+      "witness": null
+    }
+  ],
+  "scope": "Exhaustively saturated pair dictionaries decomposed by fundamental-circuit connectivity, so target projections and cover budgets split without independence assumptions. Bounded exact quotient flags/enumeration and SAT; timeouts explicitly incomplete."
+}

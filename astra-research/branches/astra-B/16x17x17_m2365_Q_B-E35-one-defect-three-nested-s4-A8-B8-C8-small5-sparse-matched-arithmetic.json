@@ -1,0 +1,116 @@
+{
+  "source_certificate": "16x17x17_m2365_Q_B-E35-one-defect-three-nested-s4-A8-B8-C8-small5-sparse-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "results": [
+    {
+      "mode": "same_masks_no_gauge",
+      "rank": 2522,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 6146,
+          "scalings": 419,
+          "inputs_reached": 264,
+          "transpose": 0,
+          "linear": 6565
+        },
+        {
+          "phase": 1,
+          "additions": 6207,
+          "scalings": 447,
+          "inputs_reached": 261,
+          "transpose": 0,
+          "linear": 6654
+        },
+        {
+          "phase": 2,
+          "additions": 6097,
+          "scalings": 723,
+          "inputs_reached": 264,
+          "transpose": 2258,
+          "linear": 9078
+        }
+      ],
+      "linear": 22297,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2522,
+        "nonzeros": 175496,
+        "hole_coordinates": [
+          152,
+          216,
+          264
+        ],
+        "denominator": 1360800,
+        "bound": 20072440407,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2365_Q_B-E35-one-defect-three-nested-s4-A8-B8-C8-small5-sparse-same_masks_no_gauge.txt.gz",
+      "sha256_uncompressed": "e98cbb4d63005136f402d54ab6b99f2907b9c71e79a4d3cbf190b1463b9eac96"
+    },
+    {
+      "mode": "structured_gauge",
+      "rank": 2365,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 6143,
+          "scalings": 425,
+          "inputs_reached": 264,
+          "transpose": 0,
+          "linear": 6568
+        },
+        {
+          "phase": 1,
+          "additions": 5994,
+          "scalings": 438,
+          "inputs_reached": 261,
+          "transpose": 0,
+          "linear": 6432
+        },
+        {
+          "phase": 2,
+          "additions": 5978,
+          "scalings": 703,
+          "inputs_reached": 264,
+          "transpose": 2101,
+          "linear": 8782
+        }
+      ],
+      "linear": 21782,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2365,
+        "nonzeros": 153380,
+        "hole_coordinates": [
+          152,
+          216,
+          264
+        ],
+        "denominator": 1360800,
+        "bound": 61691869845,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2365_Q_B-E35-one-defect-three-nested-s4-A8-B8-C8-small5-sparse-structured_gauge.txt.gz",
+      "sha256_uncompressed": "955fd7ee1d1f3e2079650525e73825470ed836d3a513515c7cbdf181340637e2"
+    }
+  ],
+  "scope": "matched same projected tensor and structured native E35 DAG, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 9.480803832993843
+}

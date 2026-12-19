@@ -1,0 +1,246 @@
+{
+  "placements": 10370,
+  "distinct_shapes": 85,
+  "unique_exact_stencils": [
+    [
+      "Strassen",
+      61
+    ],
+    [
+      "Winograd",
+      61
+    ]
+  ],
+  "patch_count": 3120,
+  "wins": [
+    {
+      "sorted_shape": [
+        65,
+        76,
+        81
+      ],
+      "old": 164283,
+      "new": 164255,
+      "gain": 28,
+      "baseline_before_gauges": 164271,
+      "widths": [
+        [
+          40,
+          36
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          24
+        ]
+      ],
+      "outer": "Strassen",
+      "shape": [
+        76,
+        81,
+        65
+      ],
+      "shears": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 4,
+          "C_extra_rows": 16,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 32,
+          "rank": 28010,
+          "reference": 28038
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        79,
+        85
+      ],
+      "old": 184624,
+      "new": 184607,
+      "gain": 17,
+      "baseline_before_gauges": 184609,
+      "widths": [
+        [
+          37,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          24
+        ]
+      ],
+      "outer": "Strassen",
+      "shape": [
+        79,
+        85,
+        67
+      ],
+      "shears": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [
+            5
+          ],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 5,
+          "C_extra_rows": 18,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 19,
+          "rank": 31629,
+          "reference": 31646
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        48,
+        60,
+        61
+      ],
+      "old": 76138,
+      "new": 76125,
+      "gain": 13,
+      "baseline_before_gauges": 76128,
+      "widths": [
+        [
+          18,
+          30
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          30,
+          31
+        ]
+      ],
+      "outer": "Strassen",
+      "shape": [
+        48,
+        60,
+        61
+      ],
+      "shears": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 14,
+          "rank": 12698,
+          "reference": 12712
+        }
+      ]
+    }
+  ],
+  "strict": 3,
+  "seconds": 32.382360124989646,
+  "scope": "same matched exact GL2 outer one/two-axis gauge palette at previous measured target widths; new C-lower vs no C-lower on each gauge; only reports new strict rank over already archived cap96 bound, not a global catalog bound"
+}

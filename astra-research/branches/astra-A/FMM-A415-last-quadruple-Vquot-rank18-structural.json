@@ -1,0 +1,74 @@
+{
+  "source": "FMM-A414-last-quadruple-Vquot-matrix-algebra.json",
+  "packet": "FMM-A342-packet19-eight-quadruple-projection-reductions.json",
+  "source_sha": "2f09affe8e87f220eac701bb1537459facee645a6a54090bbee20d5124f6b4c0",
+  "core_U": [
+    64,
+    32,
+    16,
+    8,
+    4,
+    1
+  ],
+  "core_W": [
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "core_dim": 9,
+  "core_matrix_units": {
+    "0,0": "0x208204004",
+    "0,1": "0xc30c35035",
+    "0,2": "0xa28a02002",
+    "1,0": "0x800000c",
+    "1,1": "0x30000005",
+    "1,2": "0x2800002a",
+    "2,0": "0x208000100",
+    "2,1": "0xc30000d40",
+    "2,2": "0xa28000080"
+  },
+  "core_basis_change": [
+    56,
+    5,
+    17,
+    1,
+    48,
+    2
+  ],
+  "nine_units_verified": true,
+  "extra_rankone": [
+    {
+      "u": 94,
+      "w": 64
+    },
+    {
+      "u": 94,
+      "w": 165
+    },
+    {
+      "u": 34,
+      "w": 39
+    }
+  ],
+  "fixed_kill_direction_u": 34,
+  "fixed_kill_direction_w": [
+    64,
+    165
+  ],
+  "projected_packet_rank": 18,
+  "core_rank_reference": "https://doi.org/10.1515/dma-2026-0015",
+  "crosscheck_core_rank_reference": "https://arxiv.org/abs/2609.14393v3",
+  "last_helper_outside_W_pair_relations": [
+    15
+  ],
+  "quadruple": [
+    297,
+    300,
+    302,
+    310
+  ],
+  "scope": "The V-quotient slice space splits as a multiplicity-two full 3\u00d73 matrix algebra (rank 15 by the cited theorem) and a 3D span of rank-one matrices. Projection along three actual V-external factors, followed by fixed U,W maps that kill the displayed extras, proves rank at least 18; the known 15-term core plus the 3 extras gives equality. Consequently a subsequent projected 18-term decomposition is rank-minimal, forcing zero outside-W tensor, and the sole outside-W pair relation is 1111 so all four U shifts must be identical."
+}

@@ -1,0 +1,337 @@
+{
+  "source_certificate": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "results": [
+    {
+      "mode": "structured_gauge",
+      "rank": 2333,
+      "phases": [
+        {
+          "phase": 0,
+          "fused": false,
+          "quotient": "projective",
+          "quotient_stats": {
+            "exact_aliases": 461,
+            "scalar_aliases": 460,
+            "exact_zero": 16
+          },
+          "additions": 5565,
+          "scalings": 424,
+          "inputs_reached": 250,
+          "transpose": 0,
+          "linear": 5989,
+          "alternatives": [
+            {
+              "phase": 0,
+              "fused": false,
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 6111,
+              "scalings": 439,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6550
+            },
+            {
+              "phase": 0,
+              "fused": false,
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 495,
+                "scalar_aliases": 0,
+                "exact_zero": 16
+              },
+              "additions": 5573,
+              "scalings": 424,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 5997
+            },
+            {
+              "phase": 0,
+              "fused": false,
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 461,
+                "scalar_aliases": 460,
+                "exact_zero": 16
+              },
+              "additions": 5565,
+              "scalings": 424,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 5989
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 6156,
+              "scalings": 439,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6595
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 529,
+                "scalar_aliases": 0,
+                "exact_zero": 20
+              },
+              "additions": 5576,
+              "scalings": 424,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6000
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 495,
+                "scalar_aliases": 460,
+                "exact_zero": 20
+              },
+              "additions": 5568,
+              "scalings": 424,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 5992
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "fused": false,
+          "quotient": "projective",
+          "quotient_stats": {
+            "exact_aliases": 528,
+            "scalar_aliases": 443,
+            "exact_zero": 31
+          },
+          "additions": 5552,
+          "scalings": 390,
+          "inputs_reached": 271,
+          "transpose": 0,
+          "linear": 5942,
+          "alternatives": [
+            {
+              "phase": 1,
+              "fused": false,
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 6160,
+              "scalings": 412,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 6572
+            },
+            {
+              "phase": 1,
+              "fused": false,
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 560,
+                "scalar_aliases": 0,
+                "exact_zero": 31
+              },
+              "additions": 5555,
+              "scalings": 391,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 5946
+            },
+            {
+              "phase": 1,
+              "fused": false,
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 528,
+                "scalar_aliases": 443,
+                "exact_zero": 31
+              },
+              "additions": 5552,
+              "scalings": 390,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 5942
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 6291,
+              "scalings": 412,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 6703
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 679,
+                "scalar_aliases": 0,
+                "exact_zero": 36
+              },
+              "additions": 5559,
+              "scalings": 391,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 5950
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 645,
+                "scalar_aliases": 445,
+                "exact_zero": 36
+              },
+              "additions": 5556,
+              "scalings": 390,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 5946
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "fused": false,
+          "quotient": "projective",
+          "quotient_stats": {
+            "exact_aliases": 475,
+            "scalar_aliases": 714,
+            "exact_zero": 19
+          },
+          "additions": 5012,
+          "scalings": 663,
+          "inputs_reached": 221,
+          "transpose": 2112,
+          "linear": 7787,
+          "alternatives": [
+            {
+              "phase": 2,
+              "fused": false,
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 5702,
+              "scalings": 657,
+              "inputs_reached": 221,
+              "transpose": 2112,
+              "linear": 8471
+            },
+            {
+              "phase": 2,
+              "fused": false,
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 522,
+                "scalar_aliases": 0,
+                "exact_zero": 19
+              },
+              "additions": 5056,
+              "scalings": 635,
+              "inputs_reached": 221,
+              "transpose": 2112,
+              "linear": 7803
+            },
+            {
+              "phase": 2,
+              "fused": false,
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 475,
+                "scalar_aliases": 714,
+                "exact_zero": 19
+              },
+              "additions": 5012,
+              "scalings": 663,
+              "inputs_reached": 221,
+              "transpose": 2112,
+              "linear": 7787
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 5690,
+              "scalings": 657,
+              "inputs_reached": 221,
+              "transpose": 2112,
+              "linear": 8459
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 506,
+                "scalar_aliases": 0,
+                "exact_zero": 23
+              },
+              "additions": 5056,
+              "scalings": 635,
+              "inputs_reached": 221,
+              "transpose": 2112,
+              "linear": 7803
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 458,
+                "scalar_aliases": 715,
+                "exact_zero": 23
+              },
+              "additions": 5012,
+              "scalings": 663,
+              "inputs_reached": 221,
+              "transpose": 2112,
+              "linear": 7787
+            }
+          ]
+        }
+      ],
+      "linear": 19718,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2333,
+        "nonzeros": 166505,
+        "hole_coordinates": [
+          152,
+          152,
+          213
+        ],
+        "denominator": 1360800,
+        "bound": 17516039574,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-phasewise-quotient-structured_gauge.txt.gz",
+      "sha256_uncompressed": "231b6d31cfc078bcb92e360360cbc2d8601440c3c46d44b942c08cd47f082630"
+    }
+  ],
+  "scope": "matched same projected tensor and per-phase minimum of coefficient-identical structured E35 DAGs and exact signed/projective coefficient CSE, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 88.9846564999898
+}

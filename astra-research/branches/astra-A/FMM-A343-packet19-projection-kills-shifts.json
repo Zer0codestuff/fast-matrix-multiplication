@@ -1,0 +1,178 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "packet": [
+    275,
+    278,
+    279,
+    280,
+    282,
+    283,
+    285,
+    286,
+    291,
+    293,
+    294,
+    296,
+    298,
+    299,
+    301,
+    303,
+    307,
+    309,
+    311
+  ],
+  "certificate": "FMM-A308-native313-packet19-complete-binary-dyad-quotient.json",
+  "cases": [
+    {
+      "W_full": "0x80000",
+      "W_compact": "0x80",
+      "old_products_annihilated": [],
+      "compact_dims": [
+        7,
+        14,
+        7
+      ],
+      "projected_rank1_fiber_size": 45,
+      "projected_rank1_span": 8,
+      "known_projected_upper": 19,
+      "projected_image": [
+        "0x100000400008",
+        "0x2000020",
+        "0x8000000",
+        "0x20000400",
+        "0x100001000",
+        "0x400000000",
+        "0x101000020000",
+        "0x108000080000",
+        "0x120000000000",
+        "0x100000000000",
+        "0x280000000000",
+        "0xc00000000000",
+        "0x1000000000000",
+        "0x40000000000"
+      ]
+    },
+    {
+      "W_full": "0x20",
+      "W_compact": "0x8",
+      "old_products_annihilated": [
+        282
+      ],
+      "compact_dims": [
+        7,
+        14,
+        7
+      ],
+      "projected_rank1_fiber_size": 31,
+      "projected_rank1_span": 8,
+      "known_projected_upper": 18,
+      "projected_image": [
+        "0x100000400000",
+        "0x1000010",
+        "0x4000040",
+        "0x20000000",
+        "0x80000800",
+        "0x200002000",
+        "0x101000000000",
+        "0x104000040000",
+        "0x110000100000",
+        "0x100000000000",
+        "0x80000000000",
+        "0x600000000000",
+        "0x800204000000",
+        "0x40000000000"
+      ]
+    },
+    {
+      "W_full": "0x1000",
+      "W_compact": "0x20",
+      "old_products_annihilated": [],
+      "compact_dims": [
+        7,
+        14,
+        7
+      ],
+      "projected_rank1_fiber_size": 31,
+      "projected_rank1_span": 8,
+      "known_projected_upper": 19,
+      "projected_image": [
+        "0x100000400008",
+        "0x2000000",
+        "0x4000040",
+        "0x20000400",
+        "0x100000000",
+        "0x200002000",
+        "0x101000020000",
+        "0x108000000000",
+        "0x110000100000",
+        "0x100000000000",
+        "0x280000000000",
+        "0x400000000000",
+        "0x800204000000",
+        "0x40000000000"
+      ]
+    },
+    {
+      "W_full": "0x1020",
+      "W_compact": "0x28",
+      "old_products_annihilated": [
+        285
+      ],
+      "compact_dims": [
+        7,
+        14,
+        7
+      ],
+      "projected_rank1_fiber_size": 31,
+      "projected_rank1_span": 8,
+      "known_projected_upper": 18,
+      "projected_image": [
+        "0x100000400010",
+        "0x100001400000",
+        "0x4000040",
+        "0x20000800",
+        "0xa0000000",
+        "0x200002000",
+        "0x101000040000",
+        "0x5000000000",
+        "0x110000100000",
+        "0x100000000000",
+        "0x480000000000",
+        "0x600000000000",
+        "0x800204000000",
+        "0x40000000000"
+      ]
+    },
+    {
+      "W_full": "0x400000000010",
+      "W_compact": "0x4",
+      "old_products_annihilated": [
+        293
+      ],
+      "compact_dims": [
+        7,
+        13,
+        7
+      ],
+      "projected_rank1_fiber_size": 8,
+      "projected_rank1_span": 4,
+      "known_projected_upper": 18,
+      "projected_image": [
+        "0x400004",
+        "0x1000010",
+        "0x4000040",
+        "0x20000200",
+        "0x80000800",
+        "0x200002000",
+        "0x1000010000",
+        "0x4000040000",
+        "0x10000100000",
+        "0x180000000000",
+        "0x600000000000",
+        "0x800204000000",
+        "0x40000000000"
+      ]
+    }
+  ],
+  "scope": "If any projected case has rank >=19, all shifts by x\u2297y\u2297that W direction retain rank>=19 since the projection annihilates the shift. Projected upper bound below19 rules out use of this shortcut, not the underlying possible lift."
+}

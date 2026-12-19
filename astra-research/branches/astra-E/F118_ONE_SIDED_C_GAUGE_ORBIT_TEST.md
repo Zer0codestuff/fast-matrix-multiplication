@@ -1,0 +1,7 @@
+# Exact linear test for whether a high-channel redistribution is only a C-gauge shear
+
+Let the C-wide chart be represented by `X` (p×r embedding) and `Y` (r×p extraction), with `Y X=I_r`. For each normalized common-A group `g`, the before high contraction is `M_g(X,Y)=Σ_i s_i vec(B_i X) vec(Y C_i)^T`. Suppose a cross-group rewrite prescribes exact `Δ_g`.
+
+A one-sided C shear of X is `X→X+U`, where `Y U=0`, with Y unchanged. Every such U extends to the actually invertible full-axis map `I+U Y` (inverse `I−U Y`, since `(U Y)^2=0`). Thus it is an honest outer gauge; no mixing between two recursions is necessary. It changes each M by the **linear** expression `Σ_i s_i vec(B_i U) vec(Y C_i)^T`. The analogous extraction shear `Y→Y+V`, V X=0, is realized by a full inverse gauge `I+X V`. Its effect is likewise linear in V. Choose exact rational bases of these homogeneous spaces, stack every coefficient of every group, and solve one linear system for each side.
+
+A successful solution proves the specified **full matrix** rewrite can be obtained by a no-transfer gauge using the same displayed layer width and same group packing. It is stronger than seeing equal rank histograms at two gauges. Conversely failure on both sides only excludes these one-sided shears, not general paired X/Y changes or gauges having the same ranks but different matrices. The recognized test is a negative filter for transfer novelty, not a rank lower bound.

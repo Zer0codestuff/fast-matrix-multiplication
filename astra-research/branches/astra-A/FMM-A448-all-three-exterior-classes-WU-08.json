@@ -1,0 +1,76 @@
+{
+  "source": "FMM-A429-two-hard-planes-export-wu-08-export.json",
+  "candidate": 8,
+  "keep_rank": true,
+  "require_all_classes": true,
+  "grade": "any",
+  "groups": [
+    {
+      "grade": 0,
+      "axis": 0,
+      "center": 144115188075855872,
+      "ref": 274894684168,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 0,
+      "axis": 0,
+      "center": 145241096572633088,
+      "ref": 274894684168,
+      "dimension": 0,
+      "size": 1
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 144115188075855872,
+      "ref": 4398046511232,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 145241088519569408,
+      "ref": 4398046511232,
+      "dimension": 0,
+      "size": 1
+    },
+    {
+      "grade": 2,
+      "axis": 0,
+      "center": 144115188075855872,
+      "ref": 4672941195400,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 2,
+      "axis": 0,
+      "center": 180143985094819968,
+      "ref": 4672941195400,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 2,
+      "axis": 0,
+      "center": 4755801206503260160,
+      "ref": 4398046511112,
+      "dimension": 2,
+      "size": 4
+    }
+  ],
+  "dictionary": 127,
+  "slots": 41,
+  "target_rank": 27,
+  "ambient_rank": 46,
+  "variables": 5009,
+  "cnf": 8155,
+  "xors": 1323,
+  "status": "unsat",
+  "witness": null,
+  "elapsed": 10.368607375014108,
+  "scope": "Every exterior atom belongs to a verified complete affine star. In a shortest cover with minimum exterior count the atoms in each coset are a matching, since their same-star differences are inside S. One affine parameter vector per star suffices. Shared outside quotient equation says sums of opposite-mode coefficient words in the three nonzero classes coincide. The previously excluded original pair-only cover forces at least one atom of the new class. Any positive is reexpanded to the full binary multiplication tensor."
+}

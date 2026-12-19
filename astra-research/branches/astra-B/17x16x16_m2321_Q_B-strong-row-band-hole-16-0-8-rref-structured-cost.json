@@ -1,0 +1,139 @@
+{
+  "shape": [
+    17,
+    16,
+    16
+  ],
+  "rank": 2321,
+  "linear_upper": 21913,
+  "models": [
+    {
+      "steiner": true,
+      "fused": true,
+      "tuned": true,
+      "direct": [
+        {
+          "S": 410,
+          "A": 6358
+        },
+        {
+          "A": 6077,
+          "S": 418
+        },
+        {
+          "A": 6059,
+          "S": 704
+        }
+      ],
+      "output_inputs_reached": 264,
+      "transposition_adjustment": 2057,
+      "linear": 22083,
+      "output_unscale": 0,
+      "verified_active_rank_one": null,
+      "alternate": {
+        "archive": "17x16x16_m2321_Q_B-strong-row-band-hole-16-0-8-rref-structured-1.txt.gz",
+        "uncompressed_sha256": "965d640751d9565916837ed24007a53715e7f9e9bd6f784dacdcbb2b6849e7ee"
+      },
+      "exact_masked_verification": {
+        "shape": [
+          17,
+          16,
+          16
+        ],
+        "rank": 2321,
+        "nonzeros": 168935,
+        "hole_coordinates": [
+          -1,
+          -1,
+          16
+        ],
+        "denominator": 1360800,
+        "bound": 19892197470,
+        "equations": 18939904,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "steiner": true,
+      "fused": false,
+      "tuned": true,
+      "direct": [
+        {
+          "S": 410,
+          "A": 6260
+        },
+        {
+          "A": 6041,
+          "S": 418
+        },
+        {
+          "A": 6023,
+          "S": 704
+        }
+      ],
+      "output_inputs_reached": 264,
+      "transposition_adjustment": 2057,
+      "linear": 21913,
+      "output_unscale": 0,
+      "verified_active_rank_one": null,
+      "alternate": {
+        "archive": "17x16x16_m2321_Q_B-strong-row-band-hole-16-0-8-rref-structured-0.txt.gz",
+        "uncompressed_sha256": "965d640751d9565916837ed24007a53715e7f9e9bd6f784dacdcbb2b6849e7ee"
+      },
+      "exact_masked_verification": {
+        "shape": [
+          17,
+          16,
+          16
+        ],
+        "rank": 2321,
+        "nonzeros": 168935,
+        "hole_coordinates": [
+          -1,
+          -1,
+          16
+        ],
+        "denominator": 1360800,
+        "bound": 19892197470,
+        "equations": 18939904,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "steiner": true,
+      "fused": false,
+      "tuned": false,
+      "direct": [
+        {
+          "S": 867,
+          "A": 6556
+        },
+        {
+          "A": 6343,
+          "S": 943
+        },
+        {
+          "A": 6297,
+          "S": 963
+        }
+      ],
+      "output_inputs_reached": 264,
+      "transposition_adjustment": 2057,
+      "linear": 24290,
+      "output_unscale": 264,
+      "verified_active_rank_one": 2321,
+      "alternate": null,
+      "exact_masked_verification": null
+    }
+  ],
+  "source": "17x16x16_m2321_Q_B-strong-row-band-hole-16-0-8-rref.txt.gz",
+  "rotation": [
+    2,
+    1,
+    0
+  ],
+  "elapsed": 13.84309458397911,
+  "scope": "one rank product plus separately counted additions/subtractions and nonunit constants; signs/copies free; same projected tensor (exact per-rank matching or complete masked Brent replay)"
+}

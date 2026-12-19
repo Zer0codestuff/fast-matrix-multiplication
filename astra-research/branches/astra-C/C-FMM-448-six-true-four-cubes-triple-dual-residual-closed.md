@@ -1,0 +1,13 @@
+# C448 · Chiusura del residuo duale λ(n)=0 mediante la cubica centrale
+
+Questo argomento è più corto e più forte dei referti C440–C447 e non presume indipendenza delle coppie ordinarie. Applica la separazione C358 dei cinque contributi centrali: quattro nel blocco duale D₀=⟨P,n⟩ (n²=0, Pn=n), uno sul campo Q. C361 ha già chiuso l'eccezione sul campo Q e l'eccezione nel blocco duale con λ(n)≠0. Resta l'unica eccezione tripla nel blocco duale con λ(n)=0, assieme a tre cubi duali. Indica con x,y le coordinate su f=xP+yn, x(P)=1, x(n)=0. L'eccezione come contributo alla mappa su D₀² è `x⊗x⊗S₀` a scala. Come contributo alla cubica scalare su D₀³ è un multiplo di x³ (somma dei tre termini ciclici, le tre forme sono uguali a scala su D₀); questo è anche il «cubo fittizio» osservato in C361. Tutti gli ordinari muoiono su D₀² e sulla cubica centrale, e il termine Q pure.
+
+La vera cubica centrale è tr(f³)=2x³. Dunque i tre cubi duali, raggruppati per direzione centrale, soddisfano un'identità
+`∑_{i=1}^3 c_i ℓ_i³ = k x³`
+con c_i≠0 dopo normalizzazione di tutte le forme centrali nonzero (C358). Fino a quattro potenze cubiche di direzioni binarie distinte sono linearmente indipendenti in caratteristica zero: scegliere una coordinata affine comune ai punti e usare Vandermonde su 1,t,t²,t³ (i binomiali 1,3,3,1 sono nonzero). Ne segue che ogni direzione ℓ non proporzionale a x, se presente tra i tre cubi, deve comparire almeno due volte, perché il suo peso aggregato è zero e ogni peso individuale è nonzero. Di conseguenza **al più una sola direzione centrale vede n**. Ce ne dev'essere almeno una poiché la moltiplicazione vera ha Pn=n≠0.
+
+Sia ℓ tale direzione, ℓ(n)≠0, e T l'uscita vettoriale aggregata dei relativi cubi su D₀² dopo aver assorbito in ogni uscita il quadrato del fattore di scala. Non serve sapere nulla di T né della dipendenza degli output. Tutti gli altri contributi (tripla, altro cubo eventuale, ordinari, Q) si annullano appena uno degli argomenti è n. Quindi
+`0=n²=ℓ(n)² T`, dunque T=0,
+ma allora `n=Pn=ℓ(P)ℓ(n) T=0`, contraddizione. Il caso k=0 è incluso: se i tre cubi hanno la stessa direzione nonpura, è precisamente lo stesso T, eliminato da n².
+
+**Conclusione:** C361+C448 chiudono interamente F duale×campo nel profilo a tripla eccezione. C186 esclude il tipo locale e C437 chiude F split. Quindi, insieme a C344 e C417 (ecc. per le classi indicate), p6+≤4 con tutti e sei wedge veri/attivi ed esattamente una eccezione multi-traccia è escluso su ℂ sia se l'eccezione è binaria, sia se è tripla. Le classi con più eccezioni, o diversi profili wedge, non sono qui escluse. Nessun rank22 globale.

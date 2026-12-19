@@ -1,0 +1,117 @@
+{
+  "cap": 64,
+  "scope": "D expanded, E45 base and E43 latest odd rank formulas. Same fixed-point closure on both sides; no other formula differs. Candidate may use the stronger of literal projected inner and the closed adaptive reference inner rank. Not literature-global.",
+  "comparators": [
+    "E45-balanced"
+  ],
+  "sources": [
+    "A209-integral",
+    "B+D-E38-combined",
+    "C17",
+    "C25-C26-specific",
+    "C26-C27",
+    "E20",
+    "E32",
+    "E34",
+    "E35-strong",
+    "E40-complete-AB",
+    "E43-clean-A",
+    "E43-double",
+    "LITA-pinned-even-Q",
+    "LITA-published-odd-scope-Q",
+    "Lille-digest-permissive",
+    "Lille-permissive",
+    "MatMulCatalog-cited-Q/Z",
+    "MatMulCatalog-derived-permissive",
+    "MatMulCatalog-noncommutative-Q/Z",
+    "Orly-Q/Z",
+    "Perminov-Q/Z",
+    "Quantavane-Q",
+    "Sidebottom-Q/Z",
+    "Wells-Z[1/3]",
+    "aviv-stack-filename-permissive",
+    "avivorly-filename-permissive",
+    "earlier-E-C17",
+    "gsidebottom-filename-permissive",
+    "heht24-cyber-filename-permissive",
+    "lita-filename-permissive",
+    "user-55-independent-exact",
+    "user-prior-parametric-first-two-cuts",
+    "zortex-filename-permissive"
+  ],
+  "seeds": 816,
+  "total_shapes": 45760,
+  "improved": 0,
+  "direct": 0,
+  "sum_delta": 0,
+  "exp": [
+    [
+      2.7583139824253755,
+      [
+        32,
+        32,
+        32
+      ],
+      14180
+    ],
+    [
+      2.7583139824253755,
+      [
+        32,
+        32,
+        32
+      ],
+      14180
+    ]
+  ],
+  "top": [],
+  "top_direct": [],
+  "native_improvements": [],
+  "all": [],
+  "stage0": [
+    {
+      "E45-balanced": {
+        "seconds": 1.417140041012317,
+        "rows": 13089
+      }
+    },
+    {
+      "E45-balanced": {
+        "seconds": 1.8494691670057364,
+        "rows": 148
+      }
+    },
+    {
+      "E45-balanced": {
+        "seconds": 1.4761084589990787,
+        "rows": 0
+      }
+    }
+  ],
+  "stage1": [
+    {
+      "E45-balanced": {
+        "seconds": 1.5310510409763083,
+        "rows": 13089
+      }
+    },
+    {
+      "E45-balanced": {
+        "seconds": 1.862381583021488,
+        "rows": 148
+      }
+    },
+    {
+      "E45-balanced": {
+        "seconds": 1.5916803749860264,
+        "rows": 0
+      }
+    }
+  ],
+  "seconds": 24.49594208400231,
+  "n37_fixture": [
+    9302,
+    15291,
+    9302
+  ]
+}

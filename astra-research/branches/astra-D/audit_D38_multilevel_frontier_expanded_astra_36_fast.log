@@ -1,0 +1,14 @@
+done 0
+source / axis / max combined profiles 1 0 89
+source / axis / max combined profiles 1 1 175
+source / axis / max combined profiles 1 2 50
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_D38_multilevel_frontier.py", line 91, in <module>
+    if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]),sys.argv[3])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_D38_multilevel_frontier.py", line 80, in run
+    r=subprocess.run([str(D0/'audit_D38_multilevel_frontier.run')],input=f'{N} {S} {len(O)}\n'+table+s,text=True,stdout=subprocess.PIPE,check=True)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/audit_D38_multilevel_frontier.run']' died with <Signals.SIGTERM: 15>.

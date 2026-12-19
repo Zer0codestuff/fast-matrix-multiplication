@@ -1,0 +1,20 @@
+direct 0 [(False, False, 35302), (False, True, 35022), (True, False, 35378), (True, True, 35098)]
+direct 1 [(False, False, 36504), (False, True, 36236), (True, False, 36834), (True, True, 36566)]
+direct 2 [(False, False, 35414), (False, True, 35066), (True, False, 35490), (True, True, 35142)]
+(False, False, False, False, False, False) {'target': 121675, 'small': 121674, 'one': 121675} sec 1.9
+(False, False, False, False, False, True) {'target': 121675, 'small': 121674, 'one': 121675} sec 2.7
+(False, False, False, False, True, False) {'target': 121505, 'small': 121507, 'one': 121505} sec 3.5
+(False, False, False, False, True, True) {'target': 121505, 'small': 121507, 'one': 121505} sec 4.3
+(False, False, False, True, False, False) {'target': 121546, 'small': 121487, 'one': 121562} sec 5.0
+(False, False, False, True, False, True) {'target': 121546, 'small': 121487, 'one': 121562} sec 5.8
+(False, False, False, True, True, False) {'target': 121303, 'small': 121306, 'one': 121409} sec 6.6
+(False, False, False, True, True, True) {'target': 121303, 'small': 121306, 'one': 121409} sec 7.4
+(False, False, True, False, False, False) {'target': 121766, 'small': 121765, 'one': 121766} sec 8.3
+(False, False, True, False, False, True) {'target': 121766, 'small': 121765, 'one': 121766} sec 9.1
+(False, False, True, False, True, False) {'target': 121596, 'small': 121598, 'one': 121596} sec 9.9
+(False, False, True, False, True, True) {'target': 121596, 'small': 121598, 'one': 121596} sec 10.7
+(False, False, True, True, False, False) {'target': 121623, 'small': 121580, 'one': 121654} sec 11.5
+(False, False, True, True, False, True) {'target': 121623, 'small': 121580, 'one': 121654} sec 12.3
+(False, False, True, True, True, False) {'target': 121380, 'small': 121383, 'one': 121501} sec 13.1
+(False, False, True, True, True, True) {'target': 121380, 'small': 121383, 'one': 121501} sec 13.9
+{'N': 33, 'mask': (0, 1), 'shape': [32, 32, 33], 'rank': 14753, 'old_best': 121943, 'new_best': 121303, 'improvement': 640, 'chosen_mode': 'target', 'chosen_stages': (False, False, False, True, True, False), 'exact_output_checks': 3168, 'scope': 'All selected prefix maps are independently equivalent, followed by terminal scalar redistribution and a factored output adjoint.', 'runtime_seconds': 14.903818916005548}

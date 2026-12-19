@@ -1,0 +1,136 @@
+{
+  "aggregate_rows": {
+    "4": [
+      0,
+      7
+    ],
+    "5": [
+      4
+    ]
+  },
+  "source_certificate": "16x17x17_m2303_Q_B-E35-one-defect-coupled-flow-s8-A8x6-8_5_5_2_1_1-B3-8_5_2-C14x6x14_12_11-pos6_7_8_9_10_11-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "results": [
+    {
+      "mode": "structured_gauge",
+      "rank": 2300,
+      "phases": [
+        {
+          "phase": 0,
+          "fused": false,
+          "additions": 6157,
+          "scalings": 441,
+          "inputs_reached": 250,
+          "transpose": 0,
+          "linear": 6598,
+          "alternatives": [
+            {
+              "phase": 0,
+              "fused": false,
+              "additions": 6157,
+              "scalings": 441,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6598
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "additions": 6202,
+              "scalings": 441,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6643
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "fused": false,
+          "additions": 6200,
+          "scalings": 394,
+          "inputs_reached": 271,
+          "transpose": 0,
+          "linear": 6594,
+          "alternatives": [
+            {
+              "phase": 1,
+              "fused": false,
+              "additions": 6200,
+              "scalings": 394,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 6594
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "additions": 6359,
+              "scalings": 394,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 6753
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "fused": false,
+          "additions": 5994,
+          "scalings": 653,
+          "inputs_reached": 221,
+          "transpose": 2079,
+          "linear": 8726,
+          "alternatives": [
+            {
+              "phase": 2,
+              "fused": false,
+              "additions": 5994,
+              "scalings": 653,
+              "inputs_reached": 221,
+              "transpose": 2079,
+              "linear": 8726
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "additions": 6022,
+              "scalings": 653,
+              "inputs_reached": 221,
+              "transpose": 2079,
+              "linear": 8754
+            }
+          ]
+        }
+      ],
+      "linear": 21918,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2300,
+        "nonzeros": 174357,
+        "hole_coordinates": [
+          152,
+          152,
+          213
+        ],
+        "denominator": 1360800,
+        "bound": 27905271850,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2303_Q_B-E35-one-defect-coupled-flow-s8-A8x6-8_5_5_2_1_1-B3-8_5_2-C14x6x14_12_11-pos6_7_8_9_10_11-column-aggregate-structured-structured_gauge.txt.gz",
+      "sha256_uncompressed": "a6f3cb6a3ccc24c5e14451a871fdc05a27ea13407eee42db8922751807cbb6b5"
+    }
+  ],
+  "scope": "matched same projected tensor and per-phase minimum of two coefficient-identical structured E35 DAGs with diagonal-to-synthetic column aggregates, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 10.088166333996924
+}

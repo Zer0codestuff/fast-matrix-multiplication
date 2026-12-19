@@ -1,0 +1,30 @@
+{
+  "dag": "audit_D36_A354_DAG_dual_recompile.json",
+  "dag_sha256": "3d1cf482f7dc2c5df1e965436b9dfd9fbac193deced20e15adc37395fd350610",
+  "scheme_results": [
+    {
+      "scheme": "../astra-A/FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+      "elementary_input_pairs": 3087,
+      "exact_output_coefficients": 194481,
+      "signed_add_counts": [
+        370,
+        396,
+        572
+      ],
+      "total_additions": 1338,
+      "multiplications": 313
+    },
+    {
+      "scheme": "../astra-D/binary312_A255_exact_ternary_group_rebase_baseline_all_result_scheme.json",
+      "elementary_input_pairs": 3087,
+      "exact_output_coefficients": 194481,
+      "signed_add_counts": [
+        336,
+        385,
+        568
+      ],
+      "total_additions": 1289,
+      "multiplications": 313
+    }
+  ]
+}

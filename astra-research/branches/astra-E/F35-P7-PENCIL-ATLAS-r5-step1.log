@@ -1,0 +1,13 @@
+left old/new 242 2131 pencils 145 dependencies Counter({3: 1053, 2: 798, 1: 101, 4: 74, 0: 38, 5: 33, 7: 32, 6: 2})
+right old/new 103 528 pencils 60 dependencies Counter({3: 232, 2: 191, 1: 43, 4: 35, 0: 18, 8: 9})
+case (46, 92, 82) same gauge 141002 -> 140920 drops [([2, 35], 2, 1)]
+case (47, 92, 82) same gauge 143271 -> 143271 drops []
+case [44, 96, 82] same gauge 142542 -> 142542 drops []
+at 0 2131 528 [140920, 143271, 142542] sec 1.9659888744354248
+winner (47, 92, 82) 143271 143271 143159 Counter({2: 13, 1: 9, 0: 1}) elapsed 2.1107211112976074
+winner (47, 92, 82) 143271 143271 143137 Counter({2: 13, 1: 9, 0: 1}) elapsed 2.248914957046509
+at 480 2131 528 [140920, 143137, 142542] sec 2.716978073120117
+at 960 2131 528 [140920, 143137, 142542] sec 3.3138949871063232
+at 1440 2131 528 [140920, 143137, 142542] sec 3.8035941123962402
+at 1920 2131 528 [140920, 143137, 142542] sec 4.292726039886475
+{'r': 5, 'extend': 1, 'scope': 'paired exact rational rank for all ambient pairs in generated finite atlas; does not exclude other pencil values or subflags', 'span_count': [2131, 528], 'counts': Counter({'candidate checks': 34055, 'improvements': 2}), 'incumbent': [140920, 143137, 142542], 'source': 'known/section7/2x4x7-r46-perminov_ZT-b97b60c.json', 'seconds': 4.456156969070435}

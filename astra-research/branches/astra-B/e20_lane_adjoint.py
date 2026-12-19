@@ -6,7 +6,7 @@ import json,random,sys
 from e12_circuit import circuit,Tape
 from splice_e20_d13 import trace_map
 
-def synth(C,out,W,mode):
+def synth(C,out,W,mode,zero_outputs=()):
     """Propagate a factored rational channel through a reverse node if that is cheaper."""
     A=Tape(len(W));z=A.zero;M=[None]*len(C.code)
     def inc(i,q,v):
@@ -43,7 +43,10 @@ def synth(C,out,W,mode):
         else:inc(x,h*y,v)
     R=[]
     for i in range(1,C.n+1):
-        m=M[i];assert m is not None
+        m=M[i]
+        if m is None:
+            assert i-1 in zero_outputs,(i-1,zero_outputs);R.append(z.x);continue
+        assert i-1 not in zero_outputs,(i-1,zero_outputs)
         R.append(sum(v*q for q,v in m.items()).x)
     return A,R
 

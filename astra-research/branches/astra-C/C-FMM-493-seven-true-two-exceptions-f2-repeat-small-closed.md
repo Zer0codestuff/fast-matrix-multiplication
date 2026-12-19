@@ -1,0 +1,11 @@
+# C493 · p7 F2 h_out=0, le due triple sul nodo piccolo Q: esclusione
+
+Residuo C491/C492. F split con P rank2,Q rank1. Entrambe le eccezioni triple sullo stesso nodo Q, e unico cubo sull'altro idempotente P (stessa notazione R=sl(PMP), X=PMQ,Y=QMP, D=R+X+Y). Tutte le medie e il cubo sono in F, quindi ignorano D. Su D² la slice P è pura β_P rank5 con lati R+X e R+Y; le cinque ordinarie saturano il rango, sono indipendenti e danno questi esatti spazi di supporto. Su Q,
+`S_Q=β_Q−H`, `H=H₁+H₂`,
+con H_i i due centrati di rango2 con supporti comuni U_i. S_Q ha supporto dentro `(R+X)⊗(R+Y)`. La vera β_Q è l'identità di supporto Y×X. Dunque su colonne X e su righe Y, S_Q è zero e H coincide con β_Q: il supporto comune totale W=U₁+U₂ deve contenere Y (immagine delle colonne X) e X (immagine trasposta delle righe Y). Ma dim W≤4, quindi W=X+Y, U₁,U₂ disgiunti, e H ha rank4 (somma di due rank2 su piani comuni disgiunti, come una congruenza di blocchi). Segue che S_Q è sostenuta soltanto su X×Y, e ha rank2, perché in H il blocco β_Q(Y,X) è separato da quello di S_Q(X,Y).
+
+Per indipendenza ordinaria, S_Q usa precisamente due coppie, con le gambe spanning X e Y rispettivamente. Le altre tre coppie, che completano la decomposizione di β_P rank5, hanno entrambe le gambe in R. Per verificarlo, prendi il pairing inverso di β_P tra i suoi due supporti. Le cinque sinistre e destre di qualunque fattorizzazione rank5 sono biortogonali a scala per questo pairing. I due blocchi R×R e X×Y di β_P sono disgiunti; le tre gambe rimanenti sono quindi nei complementi incrociati di X,Y, e quei complementi sono entrambi R.
+
+Ora fissa r∈R e restringi la vera slice tr(rxy) a X×Y. Le due eccezioni si annullano perché U_i esterni, e il cubo in F pure. Ogni ordinaria interna ha due gambe in R, ma c'è un solo argomento in R: si annulla. Le due ordinarie esterne possono contribuire soltanto con la propria forma centrale valutata in r. La famiglia delle vere slice su X×Y al variare r∈sl₂ ha invece dimensione3 (è, a trasposizione vicino, il sottospazio di matrici 2×2 a traccia zero). Due coppie fisse non possono fornirla. Contraddizione.
+
+Dunque nel sottoramo p7 F2 h_out=0 con e2 e un cubo sopravvive solo la ripetizione del nodo **grande P** da parte delle due triple, e cubo sul piccolo Q. Le ipotesi sulle famiglie non sono assunte: derivano dalla slice pura β_P.

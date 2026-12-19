@@ -1,0 +1,13 @@
+# C462 · e2 split con nodo silente doppio: due soppressioni
+
+Notazione C461, quattro nodi in posizione generale, tre assi e un nodo λ silente di taglia2 (entrambe uscite nonzero, somma zero dopo normalizzazione sul nodo). Gli altri gruppi hanno taglie 2,1,1; poni sul vertice 1 il doppio. Tutti i coefficienti λ_i nonzero. Una binaria e un termine visibile (tripla/cubo) non possono stare insieme come coppia silente: la valutazione centrale di uscita sarebbe nonzero. Due cubi silenti normalizzati hanno stessa forma e pesi opposti, dunque si cancellano come tensori (semplice trasferimento a un caso con due cubi in meno, non esclusione globale qui).
+
+## Entrambe le eccezioni silenti
+
+Sono o entrambe binarie o entrambe triple. Indipendentemente dalla forma del loro aggiornamento totale H su D², su F×D×D è proporzionale a λ; nessun altro aggiornamento salvo l'aggiornamento K=z² a scala, di rank≤1, dai due cubi del nodo 1 (il nodo 1 ha uscita aggregata P₁, quindi le deviazioni dei cubi sono collineari dopo normalizzazione; i singleton sono puri). La combinazione `f₀=λ₃P₂−λ₂P₃` è pura, rango4. Satura le quattro coppie ordinarie, e i kernel sinistro/destro sono precisamente O₁,I₁ come vettori. Per ogni r∈O₁, β₂(r,·)=0 e la slice 2 impone H(r,·)=0 (λ₂≠0). La slice 1 allora esige K(r,·)=β₁(r,·) su tutto O₁, ma quest'ultima mappa ha rango2, impossibile.
+
+## Un cubo e una tripla silenti, l'altra eccezione sul doppio asse 1
+
+La combinazione f₀ pura rank4 rimane. Come sopra H(r,·)=0 su O₁ e H(·,s)=0 su I₁, dunque su O₁×O₁ e I₁×I₁ il contributo di H è nullo (e su O₁×I₁). La slice 1 esige K|O₁×O₁=K|I₁×I₁=0 e K|O₁×I₁=β₁ nondegenera, ove K è il nuovo aggiornamento eccezione+cubo del gruppo 1. Se binaria, K ha forma `u⊗w+w⊗v+κw²` perché il fattore inattivo è l'uscita binaria, e la forma dell'altro cubo, ristretta a D, è proiettata sulla stessa retta w (i due output aggregano P₁). Per un misto rank2 occorrono entrambe le proiezioni di w nonzero, ma lo zero dei due blocchi quadrati forza le proiezioni u,v ad essere parallele a w su ciascun blocco, contraddizione. Se tripla, le due medie sono collineari dopo sottrarre la parte P₁, e K è il ciclico centrato sul piano d più una variance di rango≤1. Lo zero della parte antisimmetrica su ciascuno dei due blocchi implica rank d compresso ≤1, e lo zero della parte simmetrica impone anche che la media stia sulla stessa retta compressa se la variance è nonzero. Quindi il misto rank≤1, nuovamente impossibile.
+
+Resta il caso con tripla+cubo silenti e l'altra eccezione tripla su un asse singleton, così come i profili con nodo silente triplo o con piano binario. Il referto non presume indipendente la centrata silente (H può anche annullarsi).

@@ -1,0 +1,1079 @@
+{
+  "source": "FMM-A521-corrected-pair-seam-full-crossing-SEAM-RANK313-BINARY.json",
+  "base": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "variants": "FMM-A523-full-crossed-313-targeted-reduction-beam.json",
+  "results": [
+    {
+      "size": 35,
+      "pair": "wu",
+      "dims": [
+        16,
+        21,
+        16
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        40
+      ],
+      "generator_size": 81,
+      "pair_span_rank": 53,
+      "saturated": 175,
+      "components": [
+        {
+          "size": 49,
+          "pair_dim": 21,
+          "original": 15,
+          "target_dim": 9,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 59,
+          "pair_dim": 11,
+          "original": 5,
+          "target_dim": 3,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235
+          ],
+          "status": "unsat",
+          "cap": 4
+        },
+        {
+          "size": 67,
+          "pair_dim": 21,
+          "original": 15,
+          "target_dim": 9,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        }
+      ],
+      "verified_witness": null
+    },
+    {
+      "size": 35,
+      "pair": "uv",
+      "dims": [
+        16,
+        21,
+        16
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        40
+      ],
+      "generator_size": 74,
+      "pair_span_rank": 55,
+      "saturated": 102,
+      "components": [
+        {
+          "size": 19,
+          "pair_dim": 7,
+          "original": 5,
+          "target_dim": 4,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235
+          ],
+          "status": "unsat",
+          "cap": 4
+        },
+        {
+          "size": 40,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 43,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        }
+      ],
+      "verified_witness": null
+    },
+    {
+      "size": 35,
+      "pair": "vw",
+      "dims": [
+        16,
+        21,
+        16
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        40
+      ],
+      "generator_size": 72,
+      "pair_span_rank": 54,
+      "saturated": 97,
+      "components": [
+        {
+          "size": 21,
+          "pair_dim": 6,
+          "original": 5,
+          "target_dim": 4,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235
+          ],
+          "status": "unsat",
+          "cap": 4
+        },
+        {
+          "size": 36,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 40,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        }
+      ],
+      "verified_witness": null
+    },
+    {
+      "size": 36,
+      "pair": "wu",
+      "dims": [
+        16,
+        21,
+        17
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        47,
+        48
+      ],
+      "generator_size": 101,
+      "pair_span_rank": 56,
+      "saturated": 245,
+      "components": [
+        {
+          "size": 49,
+          "pair_dim": 21,
+          "original": 15,
+          "target_dim": 9,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 67,
+          "pair_dim": 21,
+          "original": 15,
+          "target_dim": 9,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 129,
+          "pair_dim": 14,
+          "original": 6,
+          "target_dim": 3,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235,
+            239
+          ],
+          "status": "unsat",
+          "cap": 5
+        }
+      ],
+      "verified_witness": null
+    },
+    {
+      "size": 36,
+      "pair": "uv",
+      "dims": [
+        16,
+        21,
+        17
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        47,
+        48
+      ],
+      "generator_size": 83,
+      "pair_span_rank": 58,
+      "saturated": 140,
+      "components": [
+        {
+          "size": 40,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 43,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 57,
+          "pair_dim": 10,
+          "original": 6,
+          "target_dim": 5,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235,
+            239
+          ],
+          "status": "incomplete",
+          "cap": 5
+        }
+      ],
+      "verified_witness": null
+    },
+    {
+      "size": 36,
+      "pair": "vw",
+      "dims": [
+        16,
+        21,
+        17
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        47,
+        48
+      ],
+      "generator_size": 95,
+      "pair_span_rank": 59,
+      "saturated": 173,
+      "components": [
+        {
+          "size": 36,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 40,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 97,
+          "pair_dim": 11,
+          "original": 6,
+          "target_dim": 4,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235,
+            239
+          ],
+          "status": "incomplete",
+          "cap": 5
+        }
+      ],
+      "verified_witness": null
+    },
+    {
+      "size": 37,
+      "pair": "wu",
+      "dims": [
+        17,
+        22,
+        17
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        47,
+        48
+      ],
+      "generator_size": 103,
+      "pair_span_rank": 57,
+      "saturated": 247,
+      "components": [
+        {
+          "size": 49,
+          "pair_dim": 21,
+          "original": 15,
+          "target_dim": 9,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 67,
+          "pair_dim": 21,
+          "original": 15,
+          "target_dim": 9,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 131,
+          "pair_dim": 15,
+          "original": 7,
+          "target_dim": 4,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235,
+            239,
+            250
+          ],
+          "status": "unsat",
+          "cap": 6
+        }
+      ],
+      "verified_witness": null
+    },
+    {
+      "size": 37,
+      "pair": "uv",
+      "dims": [
+        17,
+        22,
+        17
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        47,
+        48
+      ],
+      "generator_size": 87,
+      "pair_span_rank": 60,
+      "saturated": 150,
+      "components": [
+        {
+          "size": 40,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 43,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 67,
+          "pair_dim": 12,
+          "original": 7,
+          "target_dim": 5,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235,
+            239,
+            250
+          ],
+          "status": "incomplete",
+          "cap": 6
+        }
+      ],
+      "verified_witness": null
+    },
+    {
+      "size": 37,
+      "pair": "vw",
+      "dims": [
+        17,
+        22,
+        17
+      ],
+      "variant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        47,
+        48
+      ],
+      "generator_size": 106,
+      "pair_span_rank": 63,
+      "saturated": 233,
+      "components": [
+        {
+          "size": 36,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            3
+          ],
+          "original_slots": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 40,
+          "pair_dim": 24,
+          "original": 15,
+          "target_dim": 6,
+          "whole_cores": [
+            2
+          ],
+          "original_slots": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "status": "core-rank15"
+        },
+        {
+          "size": 157,
+          "pair_dim": 15,
+          "original": 7,
+          "target_dim": 5,
+          "whole_cores": [],
+          "original_slots": [
+            39,
+            140,
+            142,
+            167,
+            235,
+            239,
+            250
+          ],
+          "status": "incomplete",
+          "cap": 6
+        }
+      ],
+      "verified_witness": null
+    }
+  ],
+  "scope": "For each packet size, choose the strongest exact family with common literal anchors by total pair-span rank. Complete rank-one closure and exact matroid direct sums; recognizes whole actual local cores; tests small/merged components separately. Incomplete SAT explicitly not a bound beyond cited components."
+}

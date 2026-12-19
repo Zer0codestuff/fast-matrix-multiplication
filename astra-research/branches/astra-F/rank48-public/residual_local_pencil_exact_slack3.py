@@ -85,9 +85,10 @@ def test(P,a,b):
         if need>6:continue
         if need<5:return 'not covered by single-heavy lemma',None
         # With ≥5 outside dyads, two quotient classes must each have both elements present.
-        Q=sorted(sides(s))
+        Q0=sides(s);Q=sorted(Q0)
         for x,y in combinations(Q,2):
             if x==y or x^y==s:continue
+            if need==6 and min(x^y,x^y^s) not in Q0:continue
             M=pf(hull((s,x,y))[1:])
             if M:return 'rankone full',M
     tested.append(len(seen))

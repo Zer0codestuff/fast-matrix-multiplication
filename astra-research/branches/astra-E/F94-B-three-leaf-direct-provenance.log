@@ -1,0 +1,48 @@
+(15, 30, 31) [('MatMulCatalog-noncommutative-Q/Z', 7570), ('Orly-Q/Z', 7426), ('Lille-digest-permissive', 7570), ('Lille-permissive', 7570), ('avivorly-filename-permissive', 7426)]
+(15, 26, 31) [('MatMulCatalog-noncommutative-Q/Z', 6830), ('Orly-Q/Z', 6557), ('Lille-digest-permissive', 6811), ('Lille-permissive', 6811), ('avivorly-filename-permissive', 6557), ('zortex-filename-permissive', 6800)]
+(26, 30, 30) [('MatMulCatalog-noncommutative-Q/Z', 11707), ('Sidebottom-Q/Z', 11443), ('Lille-digest-permissive', 11767), ('Lille-permissive', 11723), ('gsidebottom-filename-permissive', 11443), ('user-55-independent-exact', 11385)]
+{
+  "cap": 64,
+  "mode": "permissive",
+  "all_sources_may_crop_in": true,
+  "include_55_and_formulas": true,
+  "rounds": 7,
+  "result": {
+    "15x30x31": {
+      "rank": 7426,
+      "comparison": {
+        "shape": [
+          15,
+          30,
+          31
+        ],
+        "source": "Orly-Q/Z",
+        "count": 7426
+      }
+    },
+    "15x26x31": {
+      "rank": 6557,
+      "comparison": {
+        "shape": [
+          15,
+          26,
+          31
+        ],
+        "source": "Orly-Q/Z",
+        "count": 6557
+      }
+    },
+    "26x30x30": {
+      "rank": 11385,
+      "comparison": {
+        "shape": [
+          26,
+          30,
+          30
+        ],
+        "source": "user-55-independent-exact",
+        "count": 11385
+      }
+    }
+  }
+}

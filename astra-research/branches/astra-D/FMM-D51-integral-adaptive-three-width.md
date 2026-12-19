@@ -1,0 +1,16 @@
+# D51: exact integer adaptive three-width recipes
+
+All arithmetic claims below are on the Mac; no publishing, and no global rank-optimality claim.
+
+## Matched baseline and strict controls
+
+Freeze the integer/transposition-ternary Perminov, Solven and Orly tables plus A209. Solve paired Smith-unit prefix profiles for the selected 20 public integral outer identities, retaining all allowed positive sizes of two distinct widths, without a width-gap cap. Apply ordinary zero-crop, one-axis block direct sums and Kronecker products to a fixed point between each adaptive pass. Cap48 direct releases 8746 / 1416 / 0, with 8,805 distinct direct recipes and 9,560 improved cells compared to the initial ordinarily closed integer table. This is finite scope, not the set of all possible integer decompositions.
+
+For each stored winning recipe, fix two axes, independently retarget the remaining axis across its complete available GL_Z nested-profile antichain, and optimize exactly across all positive non-increasing widths. 7,210 such jobs yield 27 new bounds. Reapply the same ordinary closure on both sides: all 27 new bounds survive; no additional cells improve. Largest theoretical improvement: (27,40,48) 25,875→25,608, Hopcroft–Kerr rank15 with (9,9,9)/(15,13,12)/(24,24). Its three cited public serendipitous leaves are proven catalogue prices; no assembled archive claimed for 25,608. Of the 27, three beat retargeting the very same single axis through all coordinate permutations with the other axes fixed at the same gauges and partitions. Do not equate that conditional coordinate control with an exhaustive all-axis coordinate search.
+
+## Physical exact integer witnesses
+
+* `15x15x43_m5519_Z_D51-three-width.txt.gz`, vs scoped rank 5,531. Derived public (4,3,3) rank29 outer, 5×public r161 + 7×public r178 + 17×public r204. Widths (5,5,5)/(5,5,5)/(12,12,10,9). Coordinate-only; no strict gauge claim. Exact full Brent replay 93,605,625, no violations, clearing denominator 1, all 5,519 products active. SHA (raw FMMQ1) `13938d025d0e277b8f326bcc24f7db8e252aefd8125151719284642cdb2ddfc6`.
+* `13x41x46_m13594_Z_D51-three-width.txt.gz`, vs scoped rank 13,621 and same local coordinate control 13,616. Hopcroft–Kerr (2,3,3) rank15 exact outer, widths (7,6)/(15,14,12)/(16,15,15); gauges determinants (1,-1,1). Eight public integral leaves pinned by source SHA in local certificate. Exact full Brent replay 601,132,324, no violations, clearing denominator 1 and all 13,594 products active. SHA (raw FMMQ1) `282f259e28ce1913fa7c65b33c79fd4bc048db6034e88b37d7f7fd9b5c57b6ac`. Independent uint64 arithmetic backed by integer residual bound 14,529 (strictly below 2^64), not random tests.
+
+Files `audit_D51_integer_full_two_levels_cap48_result.json`, `audit_D51_integer_multilevel_retarget_cap48_result.json`, `audit_D51_integer_postclosure_result.json`, `audit_D51_materialize_integral.py` and two `audit_D51_*verify_exact.json` give reproduction paths. The cited catalog entries can remain valid without their exact data being locally exported; a separately scoped naive locally integral common-factor menu only reconstruces variants with larger rank than 1515/1662/1873, and those variants cannot substitute for the quoted archive target. See `audit_D51_serendip_public_leaf_plan.json`.

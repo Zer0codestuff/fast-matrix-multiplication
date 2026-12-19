@@ -1,0 +1,225 @@
+{
+  "shape": [
+    34,
+    45,
+    45
+  ],
+  "rank": 32075,
+  "prior": 32114,
+  "saving": 39,
+  "widths": [
+    [
+      22,
+      12
+    ],
+    [
+      22,
+      23
+    ],
+    [
+      22,
+      23
+    ]
+  ],
+  "source": "Winograd",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "../../../astra-research/branches/astra-E/22x22x22_m5130_Q_even_F04-inner-LITA.txt.gz",
+      "source_hash": "ca77ea7c4b96b7cbfadd041776e0b75cd0db17e29b6540884ad8a00bb5292791",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        22,
+        23,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        23
+      ],
+      "rank": 5413,
+      "source": "../../../.local/odd2/22x22x23_m5413_Q.txt.gz",
+      "source_hash": "e735c0db456afdebe7d8da4effd3d0fe2bd9a9f2deb02343a9f0935c3d32d63e",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        22,
+        23,
+        23
+      ],
+      "shape_in_archive": [
+        22,
+        23,
+        23
+      ],
+      "rank": 5700,
+      "source": "../../../.local/odd1/22x23x23_m5700_Q.txt.gz",
+      "source_hash": "a0eea090690481e6b91766d31d7bac3991413930ad4072b921e5f5564c13bfde",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        12,
+        23,
+        22
+      ],
+      "shape_in_archive": [
+        12,
+        22,
+        23
+      ],
+      "rank": 3414,
+      "source": "../../../astra-research/branches/astra-E/12x22x23_m3414_Q_F46-Orly-public.txt.gz",
+      "source_hash": "ea55d58e58aa64b58c81863c5134f4b993c4263399858753ead27842c27d0f94",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        12,
+        22,
+        23
+      ],
+      "shape_in_archive": [
+        12,
+        22,
+        23
+      ],
+      "rank": 3414,
+      "source": "../../../astra-research/branches/astra-E/12x22x23_m3414_Q_F46-Orly-public.txt.gz",
+      "source_hash": "ea55d58e58aa64b58c81863c5134f4b993c4263399858753ead27842c27d0f94",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        22,
+        23,
+        23
+      ],
+      "shape_in_archive": [
+        22,
+        23,
+        23
+      ],
+      "rank": 5590,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/22x23x23_m5590_Q_B-E35-one-defect-dual-cohort-B0-C10-tail.txt.gz",
+      "source_hash": "fac04c1b15d8b47c7aec021d52168c3ef3c4d578d9d8bb4bd4209f195a9f9c56",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {
+        "1": [],
+        "0": [
+          298,
+          321,
+          344,
+          367,
+          390,
+          413,
+          436,
+          459,
+          482,
+          505
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          22,
+          23,
+          23
+        ],
+        "rank": 5590,
+        "nonzeros": 501560,
+        "hole_coordinates": [
+          -1,
+          -1,
+          496
+        ],
+        "denominator": 332563968,
+        "bound": 12137135209326,
+        "equations": 135443044,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        12,
+        22,
+        23
+      ],
+      "shape_in_archive": [
+        12,
+        22,
+        23
+      ],
+      "rank": 3414,
+      "source": "../../../astra-research/branches/astra-E/12x22x23_m3414_Q_F46-Orly-public.txt.gz",
+      "source_hash": "ea55d58e58aa64b58c81863c5134f4b993c4263399858753ead27842c27d0f94",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 4590,
+  "seconds": 20.034986291982932
+}

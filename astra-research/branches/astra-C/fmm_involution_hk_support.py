@@ -10,7 +10,7 @@ from fmm_involution_hk_circuit import dense_source,all_circuits
 
 @lru_cache(maxsize=90000)
 def get_space(key):
-    D=Matrix(key)
+    D=Matrix(key) if key else Matrix(0,6,[])
     N=tuple(D.nullspace())
     if not N:return 0,()
     # A two by three pencil has rank max 2 on its vector space. A nonzero

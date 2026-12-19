@@ -1,0 +1,674 @@
+{
+  "shape": [
+    78,
+    85,
+    67
+  ],
+  "rank": 182604,
+  "prior": 182643,
+  "saving": 39,
+  "widths": [
+    [
+      36,
+      42
+    ],
+    [
+      42,
+      43
+    ],
+    [
+      43,
+      24
+    ]
+  ],
+  "source": "Strassen",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        42,
+        43,
+        43
+      ],
+      "shape_in_archive": [
+        42,
+        43,
+        43
+      ],
+      "rank": 31516,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/42x43x43_m31516_Q_B-E35-C-full-paired-chart-B-E35-paired-cubic-wide-B-same-full-C-same-masks.txt.gz",
+      "source_hash": "181289ae047772c0f796098e9b49517a789a8480258695091b15b2cf996188dc",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [
+          1830,
+          1831,
+          1832,
+          1833,
+          1834,
+          1835,
+          1836,
+          1837,
+          1838,
+          1839,
+          1840,
+          1841,
+          1842,
+          1843,
+          1844,
+          1845,
+          1846,
+          1847,
+          1848
+        ],
+        "2": [
+          1044,
+          1045,
+          1046,
+          1047,
+          1048,
+          1049,
+          1086,
+          1087,
+          1088,
+          1089,
+          1090,
+          1091,
+          1128,
+          1129,
+          1130,
+          1131,
+          1132,
+          1133,
+          1170,
+          1171,
+          1172,
+          1173,
+          1174,
+          1175,
+          1212,
+          1213,
+          1214,
+          1215,
+          1216,
+          1217,
+          1254,
+          1255,
+          1256,
+          1257,
+          1258,
+          1259,
+          1296,
+          1297,
+          1298,
+          1299,
+          1300,
+          1301,
+          1338,
+          1339,
+          1340,
+          1341,
+          1342,
+          1343,
+          1380,
+          1381,
+          1382,
+          1383,
+          1384,
+          1385,
+          1422,
+          1423,
+          1424,
+          1425,
+          1426,
+          1427,
+          1464,
+          1465,
+          1466,
+          1467,
+          1468,
+          1469,
+          1506,
+          1507,
+          1508,
+          1509,
+          1510,
+          1511,
+          1548,
+          1549,
+          1550,
+          1551,
+          1552,
+          1553,
+          1590,
+          1591,
+          1592,
+          1593,
+          1594,
+          1595,
+          1632,
+          1633,
+          1634,
+          1635,
+          1636,
+          1637,
+          1674,
+          1675,
+          1676,
+          1677,
+          1678,
+          1679,
+          1716,
+          1717,
+          1718,
+          1719,
+          1720,
+          1721,
+          1758,
+          1759,
+          1760,
+          1761,
+          1762,
+          1763,
+          1800,
+          1801,
+          1802,
+          1803,
+          1804,
+          1805
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          42,
+          43,
+          43
+        ],
+        "rank": 31516,
+        "nonzeros": 5359696,
+        "hole_coordinates": [
+          -1,
+          1830,
+          1044
+        ],
+        "denominator": 468517548384,
+        "bound": 100699797500936222,
+        "equations": 6030764964,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        42,
+        42,
+        43
+      ],
+      "shape_in_archive": [
+        42,
+        42,
+        43
+      ],
+      "rank": 31193,
+      "source": "42x42x43_m31193_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "cbfde4c1cd19c49b994b74e57e1646c4197551e7ae2a3f09426da9c03b41a9a7",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        36,
+        42,
+        24
+      ],
+      "shape_in_archive": [
+        24,
+        36,
+        42
+      ],
+      "rank": 17640,
+      "source": "24x36x42_m17640_Q_B-C-lower76-upper-anchor-Strassen.txt.gz",
+      "source_hash": "483d84324f9aa960702693c67914a473b03c3172abdb339f82dccd7e5915bb52",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        42,
+        43,
+        43
+      ],
+      "shape_in_archive": [
+        42,
+        43,
+        43
+      ],
+      "rank": 32160,
+      "source": "42x43x43_m32160_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "ef72f343f3c143328c771cc7824aefdfcf64483a44668ebdd114f368aff34283",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        36,
+        43,
+        24
+      ],
+      "shape_in_archive": [
+        24,
+        36,
+        43
+      ],
+      "rank": 18312,
+      "source": "24x36x43_m18312_Q_B-C-lower76-upper-anchor-Strassen.txt.gz",
+      "source_hash": "a0f7942a4c176a8bf1b25e531cfc9769ea0a106d154d7f4d73b0d99e5722e127",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        42,
+        42,
+        24
+      ],
+      "shape_in_archive": [
+        42,
+        42,
+        24
+      ],
+      "rank": 20840,
+      "source": "42x42x24_m20840_Q_B-C-lower76-upper-anchor-kron40x521.txt.gz",
+      "source_hash": "e2de37d5952295d98d5ef1a15dcbc090a50e72f1600e426cf8b0b60aef470c91",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        36,
+        43,
+        43
+      ],
+      "shape_in_archive": [
+        36,
+        43,
+        43
+      ],
+      "rank": 30943,
+      "source": "36x43x43_m30943_Q_B-C-lower76-upper-anchor-three-block-split.txt.gz",
+      "source_hash": "2f3c48bed2d53483afd41d01e2f196b48d381427376458c5f9ae3e410e8e1b61",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 15678,
+  "seconds": 89.65030854099314,
+  "exact_inventory": "B-E35-ANCHOR-182K-182604-EXACT-INVENTORY.json",
+  "normal_exact_verification": [
+    {
+      "archive": "3x6x3_m40_Q_B-C-lower76-upper-anchor-primitive40.txt.gz",
+      "shape": [
+        3,
+        6,
+        3
+      ],
+      "rank": 40,
+      "nonzeros": 960,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 64,
+      "bound": 2624,
+      "equations": 2916,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "3x6x4_m54_Q_B-C-lower76-upper-anchor-primitive54.txt.gz",
+      "shape": [
+        3,
+        6,
+        4
+      ],
+      "rank": 54,
+      "nonzeros": 826,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 1,
+      "bound": 55,
+      "equations": 5184,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "12x18x22_m2688_Q_B-C-lower76-upper-anchor-E173.txt.gz",
+      "shape": [
+        12,
+        18,
+        22
+      ],
+      "rank": 2688,
+      "nonzeros": 207854,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 256,
+      "bound": 673024,
+      "equations": 22581504,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "24x36x42_m17640_Q_B-C-lower76-upper-anchor-Strassen.txt.gz",
+      "shape": [
+        24,
+        36,
+        42
+      ],
+      "rank": 17640,
+      "nonzeros": 3015936,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 256,
+      "bound": 4408576,
+      "equations": 1316818944,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "24x36x43_m18312_Q_B-C-lower76-upper-anchor-Strassen.txt.gz",
+      "shape": [
+        24,
+        36,
+        43
+      ],
+      "rank": 18312,
+      "nonzeros": 2918980,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 256,
+      "bound": 4580608,
+      "equations": 1380271104,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "4x14x14_m521_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        4,
+        14,
+        14
+      ],
+      "rank": 521,
+      "nonzeros": 60993,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 34276,
+      "bound": 1039928243,
+      "equations": 614656,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "42x42x24_m20840_Q_B-C-lower76-upper-anchor-kron40x521.txt.gz",
+      "shape": [
+        42,
+        42,
+        24
+      ],
+      "rank": 20840,
+      "nonzeros": 13576128,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 2193664,
+      "bound": 2662130749184,
+      "equations": 1792336896,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        6,
+        12
+      ],
+      "rank": 111,
+      "nonzeros": 1148,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 1,
+      "bound": 112,
+      "equations": 20736,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        7,
+        12
+      ],
+      "rank": 128,
+      "nonzeros": 2346,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 1,
+      "bound": 256,
+      "equations": 28224,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        8,
+        12
+      ],
+      "rank": 144,
+      "nonzeros": 6808,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 1,
+      "bound": 2223,
+      "equations": 36864,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "6x36x37_m4593_Q_B-C-lower76-upper-anchor-strip.txt.gz",
+      "shape": [
+        6,
+        36,
+        37
+      ],
+      "rank": 4593,
+      "nonzeros": 571254,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 64,
+      "bound": 4952032,
+      "equations": 63872064,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "6x36x43_m5264_Q_B-C-lower76-upper-anchor-strip.txt.gz",
+      "shape": [
+        6,
+        36,
+        43
+      ],
+      "rank": 5264,
+      "nonzeros": 1493328,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 64,
+      "bound": 27964896,
+      "equations": 86266944,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "36x43x43_m30943_Q_B-C-lower76-upper-anchor-three-block-split.txt.gz",
+      "shape": [
+        36,
+        43,
+        43
+      ],
+      "rank": 30943,
+      "nonzeros": 4114348,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 14391705600,
+      "bound": 9719210241891840,
+      "equations": 4430766096,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "36x37x37_m21086_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "shape": [
+        36,
+        37,
+        37
+      ],
+      "rank": 21086,
+      "nonzeros": 2049766,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 14391705600,
+      "bound": 2317196259171840,
+      "equations": 2428912656,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "42x42x43_m31193_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "shape": [
+        42,
+        42,
+        43
+      ],
+      "rank": 31193,
+      "nonzeros": 3112986,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 468517548384,
+      "bound": 117095256875025358,
+      "equations": 5753525904,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "42x43x43_m32160_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "shape": [
+        42,
+        43,
+        43
+      ],
+      "rank": 32160,
+      "nonzeros": 3248401,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 468517548384,
+      "bound": 118294830371966794,
+      "equations": 6030764964,
+      "violations": 0,
+      "block_trials": 3
+    }
+  ],
+  "old_portfolio": 182660
+}

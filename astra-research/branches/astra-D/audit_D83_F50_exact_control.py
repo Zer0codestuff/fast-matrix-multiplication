@@ -1,0 +1,60 @@
+"""Public 34-product no-transfer comparator with exact all-coordinate two-width and optimal grouping."""
+from itertools import product,permutations,combinations
+from collections import defaultdict,Counter
+from fractions import Fraction as F
+import json,time,sys,subprocess
+from audit_E_F03_common_factor import E,D,extract
+from audit_D65_joint_all_axes_coordinate_descent import prices
+S='known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json';O=(2,4,5);Z,sha=extract(S,O)
+
+def oriented(perm):
+  P=tuple(O[i]for i in perm);R=[]
+  for U in Z:
+      R.append(tuple(U[i] if (i+1)%3==j else {(b,a):v for (a,b),v in U[j].items()} for i,j in zip(perm,perm[1:]+perm[:1],strict=True)))
+  G=[]
+  for j in range(3):
+      groups=defaultdict(list)
+      for i,R0 in enumerate(R):
+          M=R0[j];w=M[min(M)];groups[tuple(sorted((p,F(x,w))for p,x in M.items()))].append(i)
+      for I in groups.values():
+          for l in range(2,len(I)+1):G.extend(((j+2)%3,tuple(h),sum(1<<p for p in h))for h in combinations(I,l))
+  components=[]
+  for i,(_,_,v)in enumerate(G):
+      L=[h for h,(w,I)in enumerate(components)if w&v];M=[i];V=v
+      for j in reversed(L):
+          w,I=components.pop(j);M+=I;V|=w
+      components.append((V,sorted(M)))
+  assert all(not (x&y) for i,(x,_) in enumerate(components)for y,_ in components[:i])
+  sections=[]
+  def independent(T,L,h,v):
+      if h==len(T):L.append(v);return
+      independent(T,L,h+1,v);i=T[h];m=G[i][2]
+      if all(not (m&G[j][2])for j in v):independent(T,L,h+1,v+[i])
+  for v,k in components:
+     C=[];independent(k,C,0,[]);sections.append(C);
+  U=[[(sum(1<<i for i in {a for a,b in T[k]}),sum(1<<i for i in {b for a,b in T[(k-1)%3]}))for k in range(3)]for T in R]
+  return P,U,G,sections
+def widths(p,n):
+    out=[]
+    if n%p==0:out.append((n//p,n//p,0))
+    for k in range(1,p):
+        for v in range(1,n//p+1):
+            t=n-v*(p-k)
+            if t%k or t//k<=v:continue
+            for z in combinations(range(p),k):out.append((v,t//k,sum(1<<x for x in z)))
+    return sorted(set(out))
+def run(C):
+    PP=' '.join(str(prices[k])for k in sorted(prices));Ans=[]
+    for pi in permutations(range(3)):
+        R,U,G,Z=oriented(pi);W=[widths(p,n)for p,n in zip(R,C)];H=[ [int(bool(a&m and b&m)) for T in U for a,b in [T[j]]] for j in range(3) for lo,hi,m in W[j] ];
+        v=['96 34 '+ ' '.join(map(str,(*map(len,W),len(G),len(Z)))) ,PP]+[' '.join(map(str,(lo,hi,*h)))for (lo,hi,m),h in zip((u for z in W for u in z),H,strict=True)]+[' '.join(map(str,(a,len(x),*x)))for a,x,m in G]+[' '.join(map(str,(len(C),*(q for k in C for q in (len(k),*k)))))for C in Z]
+        s=subprocess.check_output([D/'audit_D83_F50_exact_control.run'],input='\n'.join(v)+'\n',text=True).split();n,*w=map(int,s[:4]);T=[W[j][w[j]]for j in range(3)];S0=[[hi if m>>x&1 else lo for x in range(R[j])]for j,(lo,hi,m)in enumerate(T)];R0=[tuple(hi if m&a and m&b else lo for (a,b),(lo,hi,m) in zip(X,T,strict=True))for X in U];L=[];base=sum(prices[tuple(sorted(z))]for z in R0);done=set()
+        for z in map(int,s[4:]):
+          j,t,_=G[z];X=[R0[i]for i in t];q=tuple(sum(h)if k==j else max(h)for k,h in enumerate(zip(*X,strict=True)));v=sum(prices[tuple(sorted(x))]for x in X)-prices[tuple(sorted(q))];assert not done.intersection(t);done.update(t);L.append((j,t,q,v))
+        assert n==base-sum(v for j,t,q,v in L)
+        W0=dict(orientation=C,outer=dims,outer_permutation=pi,rank=n,unmerged=base,partitions=S0,grouped=L,cells=__import__('math').prod(map(len,W)),components=list(map(len,Z)));Ans.append(W0);print(W0,flush=True)
+    return dict(shape=C,best=min(Ans,key=lambda w:w['rank']),charts=Ans)
+if __name__=='__main__':
+    t=time.time();Ans=[];dims=O
+    for s in sys.argv[1:]:
+       C=tuple(map(int,s.split(',')));Ans.append(run(C));(D/'audit_D83_F50_exact_control_result.json').write_text(json.dumps(dict(source=S,source_sha=sha,exact_outer_coefficients=(2*4*5)**2,scope='all positive two-level coordinate widths for each axis and every outer orientation, plus exhaustive disjoint groups of all proportional factor classes',branches=Ans,seconds=time.time()-t),indent=2)+'\n')

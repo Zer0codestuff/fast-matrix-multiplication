@@ -1,0 +1,17 @@
+# C461 · Classificazione centrale e2 split con difetto almeno 2
+
+Sia m≤6 il numero di contributi centrali nonzero (due eccezioni e fino a quattro cubi) su F split. Sia h_out dim span delle uscite modulo F. La mappa uscita O ha rango 3+h_out; la mappa dei quadrati M ha rango ≤3+dim ker O=m−h_out, perché OM ha immagine F dim3. Inoltre i nodi generano F* da fI=f. Quindi h_out≤3. Punto di partenza: tre nodi indipendenti u,v,w, le cui potenze quadratiche generano i tre quadrati coordinati nella base corrispondente.
+
+## Se rank M=3
+
+Un qualsiasi altro nodo con quadrato nella diagonale è proporzionale a uno dei tre nodi di base. Aggrega ogni gruppo di nodi coincidenti: le loro uscite aggregate stanno in F e sono indipendenti dal prodotto con I. La moltiplicazione su F lungo ciascuna direzione della base duale allora ha rango1, dunque quella direzione è un idempotente coordinato a scala. I tre nodi sono precisamente gli assi. Questo copre h_out=3 (forza m=6) e h_out=2 con m≤5, oltre a ogni altro caso di rank M=3. In h_out=3 le uscite individuali sono indipendenti; i gruppi (taglie 4+1+1,3+2+1,2+2+2) hanno spazi di uscite indipendenti, e nessuna binaria può essere singleton.
+
+## Se rank M=4 (qui h_out=2, m=6)
+
+Prendi un quarto nodo ℓ=αu+βv+γw, con almeno due coordinate nonzero. I termini misti (uv,uw,vw) del quadrato di qualsiasi altro nodo sono proporzionali a (αβ,αγ,βγ). Se tutte e tre le coordinate di ℓ sono nonzero, ogni nodo con un termine misto è proporzionale a ℓ, e ogni altro è uno dei tre assi u,v,w. Quindi quattro nodi in posizione generale (ogni terna indipendente); i loro quadrati sono indipendenti e tutte le **uscite aggregate per nodo** appartengono a F. Se ℓ ha solo due coordinate nonzero, tutti i nodi sono sul medesimo piano binario oppure sul solo asse complementare. L'annullatore della retta proiettiva binaria è un f₀ per cui la moltiplicazione ha rango1, dunque f₀ è coordinata pura P_i. Inoltre per qualunque f nel kernel del nodo isolato, f₀f=0 (ogni nodo annulla uno dei due), dunque il nodo isolato è precisamente la coordinata i, e la retta binaria è il piano coordinato complementare.
+
+### Quattro nodi in posizione generale
+
+Raggruppa la cubica scalare su F³ per nodo: ogni termine di gruppo è il cubo della retta con qualche peso aggregato, essendo ordinarie zero, binarie a traccia zero, triple e cubi simmetrici su F. Se tutti e quattro i pesi aggregati fossero nonzero, una slice del Fermat lungo f nonzero non potrebbe mai avere rango1. Infatti se ci sono due o tre nodi attivi, le relative forme sono indipendenti e il rango è il loro numero. Se quattro sono attivi, il bound di Sylvester su L diag(c_iλ_i(f)) Lᵀ (rank L=3) dà rango≥2. Non si può attivare un solo nodo (gli altri tre sono indipendenti). Contraddizione con gli idempotenti in F. Quindi c'è esattamente **un nodo silente** e gli altri tre sono i tre assi, perché decompongono la Fermat in tre cubi con base indipendente. L'uscita aggregata silente è zero, non solo tracciata zero: essa sta in F e annulla F (la cubica di gruppo ha peso scalare zero). Il gruppo silente ha almeno due prodotti e genera l'unica relazione fra le sei uscite. Può avere taglia2 o3, gli altri tre gruppi sono assi non silenti. Non affermo che questo profilo sia impossibile.
+
+Dunque in difetto≥2 il solo caso non sugli assi si riduce a **piano binario coordinato + asse**, oppure **tre assi + nodo in posizione generale silente**. Difetto1 non incluso.

@@ -1,0 +1,123 @@
+[
+  {
+    "shape": [
+      12,
+      18,
+      21
+    ],
+    "rank": 2520,
+    "tree": {
+      "shape": [
+        12,
+        18,
+        21
+      ],
+      "source": "MatMulCatalog-noncommutative-Q/Z",
+      "rank": 2520
+    }
+  },
+  {
+    "shape": [
+      12,
+      19,
+      19
+    ],
+    "rank": 2502,
+    "tree": {
+      "shape": [
+        12,
+        19,
+        19
+      ],
+      "source": "Orly-Q/Z",
+      "rank": 2502
+    }
+  },
+  {
+    "shape": [
+      12,
+      19,
+      21
+    ],
+    "rank": 2718,
+    "tree": {
+      "shape": [
+        12,
+        19,
+        21
+      ],
+      "source": "Orly-Q/Z",
+      "rank": 2718
+    }
+  },
+  {
+    "shape": [
+      12,
+      21,
+      21
+    ],
+    "rank": 3000,
+    "tree": {
+      "shape": [
+        12,
+        21,
+        21
+      ],
+      "op": -3,
+      "children": [
+        {
+          "shape": [
+            3,
+            3,
+            6
+          ],
+          "source": "MatMulCatalog-noncommutative-Q/Z",
+          "rank": 40
+        },
+        {
+          "shape": [
+            2,
+            7,
+            7
+          ],
+          "source": "Orly-Q/Z",
+          "rank": 75
+        }
+      ]
+    }
+  },
+  {
+    "shape": [
+      36,
+      40,
+      41
+    ],
+    "rank": 26714,
+    "tree": {
+      "shape": [
+        36,
+        40,
+        41
+      ],
+      "source": "B+D-E38-combined",
+      "rank": 26714
+    }
+  },
+  {
+    "shape": [
+      40,
+      40,
+      41
+    ],
+    "rank": 27241,
+    "tree": {
+      "shape": [
+        40,
+        40,
+        41
+      ],
+      "source": "E35-strong",
+      "rank": 27241
+    }
+  }
+]

@@ -1,0 +1,459 @@
+{
+  "shape": [
+    49,
+    64,
+    39
+  ],
+  "outer_source": "known/section5/3x4x5-r48-perminov_ZT-cd8003c.json",
+  "outer_linear": 45040,
+  "outer_ledger": [
+    {
+      "nontrivial": {
+        "A": 13408
+      },
+      "n_in_live": 3136,
+      "n_out_live": 7904,
+      "transpose": 0,
+      "linear": 13408
+    },
+    {
+      "nontrivial": {
+        "A": 12608
+      },
+      "n_in_live": 2496,
+      "n_out_live": 6064,
+      "transpose": 0,
+      "linear": 12608
+    },
+    {
+      "nontrivial": {
+        "A": 14706
+      },
+      "n_in_live": 1911,
+      "n_out_live": 6229,
+      "transpose": 4318,
+      "linear": 19024
+    }
+  ],
+  "prior_rank": 56450,
+  "rank": 56403,
+  "prior_linear": 2971521,
+  "linear": 2971490,
+  "difference": 31,
+  "profiles": [
+    {
+      "group": [
+        0,
+        47
+      ],
+      "shape": [
+        17,
+        16,
+        16
+      ],
+      "rank": 2368,
+      "linear": 21944,
+      "rank_strong": 2321,
+      "linear_strong": 21913,
+      "cost_scheme": "exact compiled masked structured leaf",
+      "weak_leaf_cost": "17x16x16_m2368_Q_B-row-band-hole-16-0-8-structured-cost.json",
+      "strong_leaf_cost": "17x16x16_m2321_Q_B-strong-row-band-hole-16-0-8-rref-structured-cost.json"
+    },
+    {
+      "group": [
+        2,
+        25
+      ],
+      "shape": [
+        17,
+        16,
+        16
+      ],
+      "rank": 2385,
+      "linear": 132076,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        5,
+        45
+      ],
+      "shape": [
+        17,
+        16,
+        15
+      ],
+      "rank": 2310,
+      "linear": 162311,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        6,
+        19
+      ],
+      "shape": [
+        16,
+        16,
+        15
+      ],
+      "rank": 2172,
+      "linear": 98784,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        7,
+        28
+      ],
+      "shape": [
+        17,
+        16,
+        15
+      ],
+      "rank": 2310,
+      "linear": 162311,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        8,
+        32
+      ],
+      "shape": [
+        17,
+        16,
+        16
+      ],
+      "rank": 2385,
+      "linear": 132076,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        9,
+        38
+      ],
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2228,
+      "linear": 103765,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        10,
+        26
+      ],
+      "shape": [
+        17,
+        16,
+        15
+      ],
+      "rank": 2310,
+      "linear": 162311,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        11,
+        40
+      ],
+      "shape": [
+        17,
+        16,
+        16
+      ],
+      "rank": 2385,
+      "linear": 132076,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        12,
+        30
+      ],
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2228,
+      "linear": 103765,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        13,
+        24
+      ],
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2228,
+      "linear": 103765,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        14,
+        31
+      ],
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2228,
+      "linear": 103765,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        17,
+        35
+      ],
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2228,
+      "linear": 103765,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        18,
+        27
+      ],
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2228,
+      "linear": 103765,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        22,
+        46
+      ],
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2228,
+      "linear": 103765,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        29,
+        43
+      ],
+      "shape": [
+        16,
+        16,
+        15
+      ],
+      "rank": 2172,
+      "linear": 98784,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        33,
+        41
+      ],
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2228,
+      "linear": 103765,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        37,
+        39
+      ],
+      "shape": [
+        17,
+        16,
+        16
+      ],
+      "rank": 2385,
+      "linear": 132076,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        1
+      ],
+      "shape": [
+        17,
+        16,
+        8
+      ],
+      "rank": 1344,
+      "linear": 75921,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        3
+      ],
+      "shape": [
+        16,
+        16,
+        8
+      ],
+      "rank": 1230,
+      "linear": 67681,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        4
+      ],
+      "shape": [
+        17,
+        16,
+        8
+      ],
+      "rank": 1344,
+      "linear": 75921,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        15
+      ],
+      "shape": [
+        16,
+        16,
+        8
+      ],
+      "rank": 1230,
+      "linear": 67681,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        16
+      ],
+      "shape": [
+        17,
+        16,
+        8
+      ],
+      "rank": 1344,
+      "linear": 75921,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        20
+      ],
+      "shape": [
+        16,
+        16,
+        8
+      ],
+      "rank": 1230,
+      "linear": 67681,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        21
+      ],
+      "shape": [
+        16,
+        16,
+        8
+      ],
+      "rank": 1230,
+      "linear": 67681,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        23
+      ],
+      "shape": [
+        17,
+        16,
+        8
+      ],
+      "rank": 1344,
+      "linear": 75921,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        34
+      ],
+      "shape": [
+        17,
+        16,
+        8
+      ],
+      "rank": 1344,
+      "linear": 75921,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        36
+      ],
+      "shape": [
+        17,
+        16,
+        8
+      ],
+      "rank": 1344,
+      "linear": 75921,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        42
+      ],
+      "shape": [
+        16,
+        16,
+        8
+      ],
+      "rank": 1230,
+      "linear": 67681,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    },
+    {
+      "group": [
+        44
+      ],
+      "shape": [
+        16,
+        16,
+        8
+      ],
+      "rank": 1230,
+      "linear": 67681,
+      "cost_scheme": "exact sparse shared signed DAG with weighted transpose"
+    }
+  ],
+  "secs": 12.770923500007484,
+  "scope": "matched same outer maps, same other leaves and exactly the same projected local tensor; signed copies free, count adds and nonunit constants"
+}

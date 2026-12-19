@@ -1,0 +1,114 @@
+[
+  {
+    "shape": [
+      63,
+      65,
+      65
+    ],
+    "old": 103454,
+    "new": 103452,
+    "gain": 2,
+    "outer": "Winograd",
+    "widths": [
+      [
+        32,
+        31
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        33,
+        32
+      ]
+    ],
+    "repairs": [
+      {
+        "j": 5,
+        "leaf": [
+          32,
+          33,
+          33
+        ],
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "high_mask_widths": [
+          1,
+          1
+        ],
+        "A_width": 1,
+        "rank": 15296
+      }
+    ],
+    "other": [
+      [
+        [
+          32,
+          32,
+          33
+        ],
+        14753,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          32,
+          33,
+          33
+        ],
+        15330,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x33x33_m15330_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          32,
+          33,
+          32
+        ],
+        14753,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          31,
+          33,
+          33
+        ],
+        15184,
+        []
+      ],
+      [
+        [
+          31,
+          32,
+          32
+        ],
+        14068,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/schemes/31x32x32_m14068_Q.txt.gz"
+        ]
+      ],
+      [
+        [
+          31,
+          32,
+          32
+        ],
+        14068,
+        [
+          "/Users/gabrielemonni/paradigma-open-problem/fmm/schemes/31x32x32_m14068_Q.txt.gz"
+        ]
+      ]
+    ]
+  }
+]

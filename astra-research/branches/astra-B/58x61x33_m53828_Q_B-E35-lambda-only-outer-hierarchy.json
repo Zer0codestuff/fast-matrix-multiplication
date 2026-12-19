@@ -1,0 +1,404 @@
+{
+  "shape": [
+    58,
+    61,
+    33
+  ],
+  "rank": 53828,
+  "prior": 53889,
+  "saving": 61,
+  "widths": [
+    [
+      30,
+      28
+    ],
+    [
+      31,
+      30
+    ],
+    [
+      31,
+      2
+    ]
+  ],
+  "source": "Winograd",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        30,
+        31,
+        31
+      ],
+      "shape_in_archive": [
+        30,
+        31,
+        31
+      ],
+      "rank": 12892,
+      "source": "30x31x31_m12892_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "e76b2ae387d5dbdf3bf4d1a46cb1e446c7252789981a7c9db0f3c192295b727d",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        30,
+        30,
+        31
+      ],
+      "shape_in_archive": [
+        30,
+        30,
+        31
+      ],
+      "rank": 12381,
+      "source": "30x30x31_m12381_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "2fbb68ecbfdb20862b3a4624027836bf8d258abd11d74423a3f5eefaee0f386e",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        30,
+        30,
+        2
+      ],
+      "shape_in_archive": [
+        2,
+        30,
+        30
+      ],
+      "rank": 1253,
+      "source": "2x30x30_m1253_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "139cba28e833cd9ee4a075087eccf14a5bfe5ae08697f27b248092a195a18880",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        28,
+        30,
+        31
+      ],
+      "shape_in_archive": [
+        30,
+        28,
+        31
+      ],
+      "rank": 12142,
+      "source": "30x28x31_m12142_Q_B-Sidebottom-oblique-pinned.txt.gz",
+      "source_hash": "8153076b9146c8c1c32c2415ac56fb668cdcd59f3071e0906df2221ffd041419",
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        28,
+        31,
+        2
+      ],
+      "shape_in_archive": [
+        2,
+        28,
+        31
+      ],
+      "rank": 1194,
+      "source": "2x28x31_m1194_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "419515dd9789b0b9ea884aa31fa513cb669a943b619e25d96039117b9a259c1d",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        30,
+        31,
+        31
+      ],
+      "shape_in_archive": [
+        30,
+        31,
+        31
+      ],
+      "rank": 12772,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/30x31x31_m12772_Q_B-E35-C-full-paired-chart-B-E35-58x61x33-lambda-only-mask.txt.gz",
+      "source_hash": "121dac8bf26a9d410add9802a02999e29100cce30efa085aee78e1aebf439ac3",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [],
+        "2": [
+          88,
+          89,
+          118,
+          119,
+          148,
+          149,
+          178,
+          179,
+          208,
+          209,
+          238,
+          239,
+          268,
+          269,
+          298,
+          299,
+          328,
+          329,
+          358,
+          359,
+          388,
+          389,
+          418,
+          419,
+          448,
+          449,
+          478,
+          479,
+          508,
+          509,
+          538,
+          539,
+          568,
+          569,
+          598,
+          599,
+          628,
+          629,
+          658,
+          659,
+          688,
+          689,
+          718,
+          719,
+          748,
+          749,
+          778,
+          779,
+          808,
+          809,
+          838,
+          839,
+          868,
+          869,
+          898,
+          899,
+          928,
+          929
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          30,
+          31,
+          31
+        ],
+        "rank": 12772,
+        "nonzeros": 1825925,
+        "hole_coordinates": [
+          -1,
+          -1,
+          88
+        ],
+        "denominator": 20958747264,
+        "bound": 1762410239107778,
+        "equations": 831168900,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        28,
+        31,
+        2
+      ],
+      "shape_in_archive": [
+        2,
+        28,
+        31
+      ],
+      "rank": 1194,
+      "source": "2x28x31_m1194_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "419515dd9789b0b9ea884aa31fa513cb669a943b619e25d96039117b9a259c1d",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 5742,
+  "seconds": 10.18222145800246,
+  "exact_inventory": "B-E35-LAMBDA-ONLY-53828-EXACT-INVENTORY.json",
+  "normal_exact_verification": [
+    {
+      "archive": "30x31x31_m12892_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "shape": [
+        30,
+        31,
+        31
+      ],
+      "rank": 12892,
+      "nonzeros": 1189927,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 20958747264,
+      "bound": 1983931468333802,
+      "equations": 831168900,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "30x30x31_m12381_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "shape": [
+        30,
+        30,
+        31
+      ],
+      "rank": 12381,
+      "nonzeros": 1132716,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 20958747264,
+      "bound": 1955358539121338,
+      "equations": 778410000,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "2x30x30_m1253_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        30,
+        30
+      ],
+      "rank": 1253,
+      "denominator": "29021779983722124660580351046812937125",
+      "bound": "492534945124523328397866790173753398830499",
+      "crt_product": "127467515012918969288251800854487041322004935539",
+      "primes": [
+        5362271,
+        5362219,
+        5362213,
+        5362207,
+        5362177,
+        5362153,
+        5362141
+      ],
+      "sha256_uncompressed": "139cba28e833cd9ee4a075087eccf14a5bfe5ae08697f27b248092a195a18880",
+      "equations": 3240000,
+      "violations": 0,
+      "verification": "deterministic full CRT; exact bounded-integer binary64 dot products",
+      "seconds": 2.9192568750004284
+    },
+    {
+      "archive": "30x28x31_m12142_Q_B-Sidebottom-oblique-pinned.txt.gz",
+      "shape": [
+        30,
+        28,
+        31
+      ],
+      "rank": 12142,
+      "nonzeros": 1746731,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 9539712,
+      "bound": 185983867860456,
+      "equations": 678081600,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "2x28x31_m1194_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        28,
+        31
+      ],
+      "rank": 1194,
+      "nonzeros": 892356,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 87434231430014,
+      "bound": 4909241822194939764,
+      "equations": 3013696,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "2x28x31_m1194_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        28,
+        31
+      ],
+      "rank": 1194,
+      "nonzeros": 892356,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 87434231430014,
+      "bound": 4909241822194939764,
+      "equations": 3013696,
+      "violations": 0,
+      "block_trials": 3
+    }
+  ],
+  "old_portfolio": null
+}

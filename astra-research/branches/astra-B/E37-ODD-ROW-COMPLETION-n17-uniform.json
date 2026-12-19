@@ -1,0 +1,400 @@
+{
+  "N": 17,
+  "uniform_explicit": true,
+  "shape": [
+    15,
+    16,
+    17
+  ],
+  "rank": 2334,
+  "new_rank_deletions": 7,
+  "original_shear_rank": 2341,
+  "linear": 21338,
+  "protected_tags": 25,
+  "protected_rank": 9,
+  "free_row_variables": 16,
+  "all_active_possible": 1792,
+  "selected": {
+    "path": 0,
+    "independent": 7,
+    "fill_nonzero_rows": 8,
+    "fill_nonzero_coefficients": 14,
+    "physical_set_cost": 153,
+    "pivot_tags": [
+      [
+        "cube",
+        [
+          0,
+          1,
+          2
+        ],
+        0
+      ],
+      [
+        "tri",
+        [
+          0,
+          3,
+          1
+        ],
+        0
+      ],
+      [
+        "cube",
+        [
+          0,
+          3,
+          4
+        ],
+        0
+      ],
+      [
+        "cube",
+        [
+          0,
+          3,
+          5
+        ],
+        0
+      ],
+      [
+        "cube",
+        [
+          0,
+          3,
+          6
+        ],
+        0
+      ],
+      [
+        "cube",
+        [
+          0,
+          3,
+          7
+        ],
+        0
+      ],
+      [
+        "cube",
+        [
+          0,
+          3,
+          8
+        ],
+        0
+      ]
+    ]
+  },
+  "compilation": {
+    "linear": 21338,
+    "scales": [
+      true,
+      true,
+      false
+    ],
+    "output_ops": {
+      "A": 7864,
+      "S": 603
+    },
+    "direct": [
+      6383,
+      6488,
+      6388
+    ]
+  },
+  "exact_output_checks": 765,
+  "row_evaluation": [
+    {
+      "direct": 7030,
+      "physical": false,
+      "all_rows": false
+    },
+    {
+      "direct": 6524,
+      "physical": false,
+      "all_rows": true
+    },
+    {
+      "direct": 7128,
+      "physical": true,
+      "all_rows": false
+    },
+    {
+      "direct": 6548,
+      "physical": true,
+      "all_rows": true
+    }
+  ],
+  "selected_physical": false,
+  "selected_all_rows": true,
+  "choices": [
+    {
+      "path": 0,
+      "independent": 7,
+      "fill_nonzero_rows": 8,
+      "fill_nonzero_coefficients": 14,
+      "physical_set_cost": 153,
+      "pivot_tags": [
+        [
+          "cube",
+          [
+            0,
+            1,
+            2
+          ],
+          0
+        ],
+        [
+          "tri",
+          [
+            0,
+            3,
+            1
+          ],
+          0
+        ],
+        [
+          "cube",
+          [
+            0,
+            3,
+            4
+          ],
+          0
+        ],
+        [
+          "cube",
+          [
+            0,
+            3,
+            5
+          ],
+          0
+        ],
+        [
+          "cube",
+          [
+            0,
+            3,
+            6
+          ],
+          0
+        ],
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        [
+          "cube",
+          [
+            0,
+            3,
+            8
+          ],
+          0
+        ]
+      ]
+    }
+  ],
+  "fill": [
+    [
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          "tri",
+          [
+            0,
+            3,
+            1
+          ],
+          0
+        ],
+        "1"
+      ],
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          "cube",
+          [
+            0,
+            1,
+            2
+          ],
+          0
+        ],
+        "-1"
+      ],
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            4
+          ],
+          0
+        ],
+        "-1"
+      ],
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            5
+          ],
+          0
+        ],
+        "-1"
+      ],
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            6
+          ],
+          0
+        ],
+        "-1"
+      ],
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            7
+          ],
+          0
+        ],
+        "-1"
+      ],
+      [
+        [
+          "cube",
+          [
+            0,
+            3,
+            8
+          ],
+          0
+        ],
+        "1"
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "seconds": 1.7703506250109058
+}

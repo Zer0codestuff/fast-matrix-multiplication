@@ -1,0 +1,374 @@
+{
+  "source": "FMM-A458-cross-component18-core-input.txt",
+  "ordinary_rank_histogram": {
+    "0": 1,
+    "1": 4,
+    "4": 1008,
+    "2": 80,
+    "3": 231,
+    "5": 1428,
+    "6": 1344
+  },
+  "coset_candidates": 57,
+  "intersections": [
+    [
+      6,
+      1,
+      42
+    ],
+    [
+      7,
+      1,
+      7
+    ],
+    [
+      8,
+      1,
+      7
+    ],
+    [
+      9,
+      1,
+      1
+    ]
+  ],
+  "all_rankone_U_span": [
+    12,
+    10,
+    1
+  ],
+  "all_rankone_W_span": [
+    128,
+    1
+  ],
+  "all_rankone_basis": [
+    "0x80800000",
+    "0x10100",
+    "0x1"
+  ],
+  "max_core_cases": [
+    {
+      "ucols": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "wrows": [
+        64,
+        32,
+        16,
+        8,
+        4,
+        2
+      ],
+      "slice_count": 512,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0x1050400000",
+        "0x1c18040000",
+        "0x1a38220000",
+        "0x101050004000",
+        "0x1c1c18000400",
+        "0x1a1a38002200",
+        "0x620002020",
+        "0x100000001050",
+        "0x101c18000848"
+      ],
+      "identity_matrix_slice": "0x101670442868",
+      "six_dyad_matrix": "0x2ca447d04",
+      "algebra_closed": true,
+      "algebra_center": 2,
+      "rank_two_idempotents": 28,
+      "ortho_idempotents": [
+        "0x924e00000",
+        "0x36d80003",
+        "0x102184082"
+      ]
+    },
+    {
+      "ucols": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "wrows": [
+        64,
+        16,
+        8,
+        4,
+        2,
+        33
+      ],
+      "slice_count": 256,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0x1050400000",
+        "0x1c18040000",
+        "0x101050004000",
+        "0x1c1c18000400",
+        "0x1a0000232300",
+        "0x100000001050",
+        "0x101c18000848",
+        "0x1a1c18000221"
+      ],
+      "identity_matrix_slice": "0xa0c48673350",
+      "six_dyad_matrix": "0xf2e45314",
+      "algebra_closed": false,
+      "algebra_center": 2,
+      "rank_two_idempotents": 20,
+      "ortho_idempotents": [
+        "0x924e00000",
+        "0x36d80003",
+        "0x102184082"
+      ]
+    },
+    {
+      "ucols": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "wrows": [
+        96,
+        16,
+        72,
+        68,
+        66,
+        65
+      ],
+      "slice_count": 256,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0xc48440000",
+        "0x1a38220000",
+        "0xc0c48004400",
+        "0x1a1a38002200",
+        "0x100000414100",
+        "0x1670007070",
+        "0xc48004848",
+        "0x101670006021"
+      ],
+      "identity_matrix_slice": "0x161a38634721",
+      "six_dyad_matrix": "0x878c4759a",
+      "algebra_closed": false,
+      "algebra_center": 2,
+      "rank_two_idempotents": 20,
+      "ortho_idempotents": [
+        "0xc41000001",
+        "0x104004080",
+        "0x555200000"
+      ]
+    },
+    {
+      "ucols": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "wrows": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        65
+      ],
+      "slice_count": 256,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0x1c18040000",
+        "0x1a38220000",
+        "0x1c1c18000400",
+        "0x1a1a38002200",
+        "0x100000414100",
+        "0x620002020",
+        "0x1c18001818",
+        "0x100000001051"
+      ],
+      "identity_matrix_slice": "0x101a38456120",
+      "six_dyad_matrix": "0x61a07582",
+      "algebra_closed": false,
+      "algebra_center": 2,
+      "rank_two_idempotents": 20,
+      "ortho_idempotents": [
+        "0x924e00000",
+        "0x36d80003",
+        "0x102184082"
+      ]
+    },
+    {
+      "ucols": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "wrows": [
+        64,
+        16,
+        40,
+        36,
+        34,
+        33
+      ],
+      "slice_count": 256,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0x1050400000",
+        "0x1a38220000",
+        "0x101050004000",
+        "0x1a1a38002200",
+        "0x1c0000050500",
+        "0x100000001050",
+        "0x101a38002868",
+        "0x1c1a38002421"
+      ],
+      "identity_matrix_slice": "0x101a38456121",
+      "six_dyad_matrix": "0x821a46582",
+      "algebra_closed": false,
+      "algebra_center": 2,
+      "rank_two_idempotents": 20,
+      "ortho_idempotents": [
+        "0xd43000003",
+        "0x102184082",
+        "0x451380000"
+      ]
+    },
+    {
+      "ucols": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "wrows": [
+        32,
+        16,
+        72,
+        68,
+        66,
+        65
+      ],
+      "slice_count": 256,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0xc48440000",
+        "0xa68620000",
+        "0xc0c48004400",
+        "0xa0a68006200",
+        "0x100000414100",
+        "0x620002020",
+        "0xc48004848",
+        "0x100000001051"
+      ],
+      "identity_matrix_slice": "0x60a68413f19",
+      "six_dyad_matrix": "0x9bf805518",
+      "algebra_closed": false,
+      "algebra_center": 2,
+      "rank_two_idempotents": 20,
+      "ortho_idempotents": [
+        "0x30c00001",
+        "0x820f80000",
+        "0x184080"
+      ]
+    },
+    {
+      "ucols": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "wrows": [
+        64,
+        32,
+        16,
+        12,
+        10,
+        9
+      ],
+      "slice_count": 256,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0x1050400000",
+        "0x620260000",
+        "0x101050004000",
+        "0x60620002600",
+        "0x1c0000050500",
+        "0x620002020",
+        "0x100000001050",
+        "0xc0000000c49"
+      ],
+      "identity_matrix_slice": "0x101670452969",
+      "six_dyad_matrix": "0x8e2a47704",
+      "algebra_closed": false,
+      "algebra_center": 2,
+      "rank_two_idempotents": 20,
+      "ortho_idempotents": [
+        "0x36d80003",
+        "0x820f80000",
+        "0x6004082"
+      ]
+    },
+    {
+      "ucols": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "wrows": [
+        96,
+        16,
+        8,
+        4,
+        2,
+        65
+      ],
+      "slice_count": 256,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0x1c18040000",
+        "0xa68620000",
+        "0x1c1c18000400",
+        "0xa0a68006200",
+        "0x100000414100",
+        "0x1670007070",
+        "0xa68006868",
+        "0x101670006021"
+      ],
+      "identity_matrix_slice": "0x101670452968",
+      "six_dyad_matrix": "0x165a03682",
+      "algebra_closed": false,
+      "algebra_center": 2,
+      "rank_two_idempotents": 20,
+      "ortho_idempotents": [
+        "0x924e00000",
+        "0x36d80003",
+        "0x102184082"
+      ]
+    }
+  ],
+  "elapsed": 1.3104800000146497,
+  "scope": "Exhaust all row/col support pairs arising from rank-six slices. Identify actual intersections with S, and independently normalize the resulting 6\u00d76 slices by the invertible member before testing multiplication closure and rank-two orthogonal idempotents. Structure recognition does not itself establish a rank lower bound."
+}

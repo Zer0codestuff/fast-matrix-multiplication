@@ -1,0 +1,673 @@
+[
+  {
+    "case": 352,
+    "side": "left",
+    "mode": 0,
+    "anchor": [
+      1,
+      -1,
+      0,
+      -1,
+      0
+    ],
+    "dim": 11,
+    "minor_indices": [
+      39,
+      2,
+      144,
+      137,
+      32,
+      47,
+      62,
+      126,
+      35,
+      211,
+      31,
+      631,
+      541,
+      556,
+      620,
+      0,
+      140,
+      135,
+      30,
+      45,
+      60,
+      125,
+      271,
+      316,
+      91,
+      1081,
+      270,
+      226,
+      300,
+      586,
+      136,
+      766,
+      886,
+      1220,
+      90,
+      46,
+      120,
+      1080,
+      1215,
+      585,
+      691,
+      615,
+      840,
+      750,
+      870
+    ],
+    "strata": [
+      {
+        "first_nonzero": 0,
+        "components": [
+          {
+            "tags": "residual",
+            "vars": [
+              "a1",
+              "a4",
+              "a6",
+              "a10"
+            ],
+            "subs": {
+              "a3": "-a4 + a6",
+              "a7": "a10 + 1",
+              "a2": "-1",
+              "a5": "0",
+              "a8": "-1",
+              "a9": "0"
+            },
+            "groebner": [
+              "a1*a6 + a4",
+              "a1*a10 - 1",
+              "a10*a4 + a6"
+            ]
+          },
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a3": "2",
+              "a7": "0",
+              "a2": "-1",
+              "a5": "0",
+              "a1": "0",
+              "a4": "-1",
+              "a6": "0",
+              "a8": "0",
+              "a9": "-1",
+              "a10": "1"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a3": "0",
+              "a7": "0",
+              "a2": "-1",
+              "a5": "0",
+              "a1": "0",
+              "a4": "0",
+              "a6": "0",
+              "a8": "0",
+              "a9": "0",
+              "a10": "0"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [
+              "a6"
+            ],
+            "subs": {
+              "a3": "0",
+              "a7": "0",
+              "a2": "-1",
+              "a1": "0",
+              "a4": "0",
+              "a5": "-a6",
+              "a8": "0",
+              "a9": "0",
+              "a10": "0"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [
+              "a2",
+              "a6"
+            ],
+            "subs": {
+              "a3": "0",
+              "a7": "0",
+              "a1": "0",
+              "a4": "0",
+              "a5": "-a6",
+              "a8": "0",
+              "a9": "0",
+              "a10": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 1,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a4"
+            ],
+            "subs": {
+              "a2": "0",
+              "a3": "-a4",
+              "a5": "0",
+              "a6": "0",
+              "a7": "0",
+              "a8": "0",
+              "a9": "0",
+              "a10": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 2,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a6"
+            ],
+            "subs": {
+              "a3": "0",
+              "a4": "0",
+              "a5": "-a6",
+              "a7": "0",
+              "a8": "0",
+              "a9": "0",
+              "a10": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 3,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a6"
+            ],
+            "subs": {
+              "a4": "a6 - 1",
+              "a7": "0",
+              "a8": "0",
+              "a9": "0",
+              "a5": "0",
+              "a10": "0"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [
+              "a10"
+            ],
+            "subs": {
+              "a4": "0",
+              "a7": "a10",
+              "a8": "0",
+              "a9": "0",
+              "a5": "0",
+              "a6": "1"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [
+              "a6",
+              "a10"
+            ],
+            "subs": {
+              "a4": "0",
+              "a7": "a10",
+              "a8": "0",
+              "a9": "0",
+              "a5": "1 - a6"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 4,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a5": "0",
+              "a6": "1",
+              "a7": "0",
+              "a8": "0",
+              "a9": "0",
+              "a10": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 5,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a10"
+            ],
+            "subs": {
+              "a6": "-1",
+              "a7": "a10",
+              "a8": "0",
+              "a9": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 6,
+        "components": []
+      },
+      {
+        "first_nonzero": 7,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a8": "0",
+              "a9": "0",
+              "a10": "1"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 8,
+        "components": []
+      },
+      {
+        "first_nonzero": 9,
+        "components": []
+      },
+      {
+        "first_nonzero": 10,
+        "components": []
+      }
+    ]
+  },
+  {
+    "case": 352,
+    "side": "right",
+    "mode": 0,
+    "anchor": [
+      1,
+      -1,
+      0,
+      -1,
+      0
+    ],
+    "dim": 7,
+    "minor_indices": [
+      776,
+      1286,
+      319,
+      769,
+      775,
+      226,
+      770,
+      691,
+      1285,
+      316,
+      766,
+      331,
+      1280,
+      781,
+      315,
+      765
+    ],
+    "strata": [
+      {
+        "first_nonzero": 0,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a2",
+              "a5"
+            ],
+            "subs": {
+              "a4": "0",
+              "a6": "0",
+              "a1": "0",
+              "a3": "0"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [
+              "a3"
+            ],
+            "subs": {
+              "a4": "0",
+              "a6": "0",
+              "a1": "-4",
+              "a2": "a3/2",
+              "a5": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 1,
+        "components": []
+      },
+      {
+        "first_nonzero": 2,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a5"
+            ],
+            "subs": {
+              "a4": "0",
+              "a6": "0",
+              "a3": "0"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a4": "0",
+              "a6": "0",
+              "a3": "2",
+              "a5": "0"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [
+              "a6"
+            ],
+            "subs": {
+              "a3": "-2",
+              "a4": "-2",
+              "a5": "-a6/2"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 3,
+        "components": []
+      },
+      {
+        "first_nonzero": 4,
+        "components": []
+      },
+      {
+        "first_nonzero": 5,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a6": "0"
+            }
+          },
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a6": "-2"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 6,
+        "components": []
+      }
+    ]
+  },
+  {
+    "case": 273,
+    "side": "left",
+    "mode": 2,
+    "anchor": [
+      0,
+      1,
+      0,
+      0,
+      -1
+    ],
+    "dim": 6,
+    "minor_indices": [
+      920,
+      61,
+      915,
+      601,
+      901,
+      965,
+      60,
+      916,
+      30,
+      900,
+      91,
+      631,
+      960,
+      615,
+      630,
+      675,
+      1036,
+      1190
+    ],
+    "strata": [
+      {
+        "first_nonzero": 0,
+        "components": []
+      },
+      {
+        "first_nonzero": 1,
+        "components": []
+      },
+      {
+        "first_nonzero": 2,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a4"
+            ],
+            "subs": {
+              "a3": "0",
+              "a5": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 3,
+        "components": []
+      },
+      {
+        "first_nonzero": 4,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a5": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 5,
+        "components": []
+      }
+    ]
+  },
+  {
+    "case": 273,
+    "side": "right",
+    "mode": 2,
+    "anchor": [
+      0,
+      1,
+      0,
+      0,
+      -1
+    ],
+    "dim": 9,
+    "minor_indices": [
+      716,
+      709,
+      544,
+      1223,
+      1114,
+      1444,
+      680,
+      715,
+      675,
+      406,
+      635,
+      710,
+      616,
+      676,
+      706,
+      541,
+      1220,
+      1111,
+      1441,
+      691,
+      405,
+      630,
+      705,
+      1081,
+      690,
+      465,
+      540,
+      450,
+      1190,
+      1221,
+      1035,
+      1185,
+      1110,
+      1440,
+      1080,
+      1095
+    ],
+    "strata": [
+      {
+        "first_nonzero": 0,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a2",
+              "a6"
+            ],
+            "subs": {
+              "a1": "0",
+              "a3": "0",
+              "a4": "0",
+              "a5": "a6",
+              "a7": "0",
+              "a8": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 1,
+        "components": []
+      },
+      {
+        "first_nonzero": 2,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a6"
+            ],
+            "subs": {
+              "a3": "0",
+              "a4": "0",
+              "a5": "a6",
+              "a7": "0",
+              "a8": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 3,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [
+              "a8"
+            ],
+            "subs": {
+              "a4": "1",
+              "a5": "0",
+              "a6": "0",
+              "a7": "a8"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 4,
+        "components": []
+      },
+      {
+        "first_nonzero": 5,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a6": "1",
+              "a7": "0",
+              "a8": "0"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 6,
+        "components": []
+      },
+      {
+        "first_nonzero": 7,
+        "components": [
+          {
+            "tags": "linear",
+            "vars": [],
+            "subs": {
+              "a8": "1"
+            }
+          }
+        ]
+      },
+      {
+        "first_nonzero": 8,
+        "components": []
+      }
+    ]
+  }
+]

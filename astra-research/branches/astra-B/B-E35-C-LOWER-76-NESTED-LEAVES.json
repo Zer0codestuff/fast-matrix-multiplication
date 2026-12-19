@@ -1,0 +1,238 @@
+{
+  "12x18x21": {
+    "shape": [
+      12,
+      18,
+      21
+    ],
+    "archive": "12x18x21_m2520_Q_B-C-lower76-kron40x63.txt.gz",
+    "rank": 2520,
+    "sha256_uncompressed": "b9ea988b95a8fbc225450cbe0633a7a6cbd1c29001a57cfb9f3bc13c635b138a",
+    "leaf_checks": [
+      2916,
+      7056
+    ],
+    "primary": "https://fmm.univ-lille.fr/12x18x21.html"
+  },
+  "12x21x21": {
+    "shape": [
+      21,
+      12,
+      21
+    ],
+    "archive": "21x12x21_m3000_Q_B-C-lower76-kron40x75.txt.gz",
+    "rank": 3000,
+    "sha256_uncompressed": "e3d8e6d3171078afcdbf78e19f14a8bb5941894526845f32dbf18ced8baa1217"
+  },
+  "24x36x41": {
+    "shape": [
+      24,
+      36,
+      41
+    ],
+    "archive": "24x36x41_m17397_Q_B-C-lower76-E45-strassen.txt.gz",
+    "rank": 17397,
+    "sha256_uncompressed": "8cc060732fc79eaa5975f5a728a9c614e415857326a09d527877fbede59903cd",
+    "outer_exact_entries": 64,
+    "partitions": [
+      [
+        12,
+        12
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        21,
+        20
+      ]
+    ],
+    "nominal": 17397,
+    "leaves": [
+      {
+        "term": 0,
+        "source": "12x20x18_m2439_Q_B-pinned-band-leaf.txt.gz",
+        "shape": [
+          12,
+          18,
+          20
+        ],
+        "count": 2439,
+        "live": 2439
+      },
+      {
+        "term": 1,
+        "source": "12x18x21_m2520_Q_B-C-lower76-kron40x63.txt.gz",
+        "shape": [
+          12,
+          18,
+          21
+        ],
+        "count": 2520,
+        "live": 2520
+      },
+      {
+        "term": 2,
+        "source": "12x20x18_m2439_Q_B-pinned-band-leaf.txt.gz",
+        "shape": [
+          12,
+          18,
+          20
+        ],
+        "count": 2439,
+        "live": 2439
+      },
+      {
+        "term": 3,
+        "source": "12x20x18_m2439_Q_B-pinned-band-leaf.txt.gz",
+        "shape": [
+          12,
+          18,
+          20
+        ],
+        "count": 2439,
+        "live": 2439
+      },
+      {
+        "term": 4,
+        "source": "12x18x21_m2520_Q_B-C-lower76-kron40x63.txt.gz",
+        "shape": [
+          12,
+          18,
+          21
+        ],
+        "count": 2520,
+        "live": 2520
+      },
+      {
+        "term": 5,
+        "source": "12x18x21_m2520_Q_B-C-lower76-kron40x63.txt.gz",
+        "shape": [
+          12,
+          18,
+          21
+        ],
+        "count": 2520,
+        "live": 2520
+      },
+      {
+        "term": 6,
+        "source": "12x18x21_m2520_Q_B-C-lower76-kron40x63.txt.gz",
+        "shape": [
+          12,
+          18,
+          21
+        ],
+        "count": 2520,
+        "live": 2520
+      }
+    ]
+  },
+  "24x40x40": {
+    "shape": [
+      24,
+      40,
+      40
+    ],
+    "archive": "24x40x40_m19374_Q_B-C-lower76-E49-unbalanced.txt.gz",
+    "rank": 19374,
+    "sha256_uncompressed": "c7d6da09aacce0ba90b1db9764aef528638f09183794947f3faa9954c28bb04c",
+    "outer_exact_entries": 64,
+    "partitions": [
+      [
+        12,
+        12
+      ],
+      [
+        21,
+        19
+      ],
+      [
+        21,
+        19
+      ]
+    ],
+    "nominal": 19374,
+    "leaves": [
+      {
+        "term": 0,
+        "source": "12x19x21_m2718_Q_B-pinned-band-leaf.txt.gz",
+        "shape": [
+          12,
+          19,
+          21
+        ],
+        "count": 2718,
+        "live": 2718
+      },
+      {
+        "term": 1,
+        "source": "12x19x21_m2718_Q_B-pinned-band-leaf.txt.gz",
+        "shape": [
+          12,
+          21,
+          19
+        ],
+        "count": 2718,
+        "live": 2718
+      },
+      {
+        "term": 2,
+        "source": "12x19x21_m2718_Q_B-pinned-band-leaf.txt.gz",
+        "shape": [
+          12,
+          19,
+          21
+        ],
+        "count": 2718,
+        "live": 2718
+      },
+      {
+        "term": 3,
+        "source": "21x12x21_m3000_Q_B-C-lower76-kron40x75.txt.gz",
+        "shape": [
+          12,
+          21,
+          21
+        ],
+        "count": 3000,
+        "live": 3000
+      },
+      {
+        "term": 4,
+        "source": "12x19x21_m2718_Q_B-pinned-band-leaf.txt.gz",
+        "shape": [
+          12,
+          21,
+          19
+        ],
+        "count": 2718,
+        "live": 2718
+      },
+      {
+        "term": 5,
+        "source": "21x12x21_m3000_Q_B-C-lower76-kron40x75.txt.gz",
+        "shape": [
+          12,
+          21,
+          21
+        ],
+        "count": 3000,
+        "live": 3000
+      },
+      {
+        "term": 6,
+        "source": "12x19x19_m2502_Q_B-pinned-band-leaf.txt.gz",
+        "shape": [
+          12,
+          19,
+          19
+        ],
+        "count": 2502,
+        "live": 2502
+      }
+    ]
+  },
+  "seconds": 51.98747125000227
+}

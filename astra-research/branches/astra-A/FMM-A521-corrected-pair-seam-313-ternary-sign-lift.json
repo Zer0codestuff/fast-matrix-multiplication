@@ -1,0 +1,18 @@
+{
+  "source": "FMM-A521-corrected-pair-seam-full-crossing-SEAM-RANK313-BINARY.json",
+  "target": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "fixed_w": false,
+  "sign_variables": 4971,
+  "parity_equation_rank": 4830,
+  "parity_conflict": null,
+  "free_sign_bits": 141,
+  "locality_optimization": [],
+  "locality_bound": null,
+  "distinct_nontrivial_sign_count_constraints": 40,
+  "constant_rows": 18896,
+  "status": "sat",
+  "ternary_exact": [
+    "FMM-A521-corrected-pair-seam-313-ternary-sign-lift-TERNARY-EXACT-0.json"
+  ],
+  "scope": "All ternary sign assignments on the exact binary support, with chosen signs fixing product gauge only. Entire tensor checked over Z for each answer. W literal signs optional."
+}

@@ -1,0 +1,9 @@
+# C501 · p7 F2 nonalgebra con A a tre autovalori distinti: nessuna binaria
+
+Ramo p7+un cubo, sette wedge veri/attivi, e2, F=⟨I,A⟩ dim2. Assumi A diagonalizzabile con tre autovalori distinti a₁,a₂,a₃ (quindi F non è algebra). I tre nodi centrali α_i=λ_i(A), normalizzati λ_i(I)=1, sono distinti; altrimenti il prodotto su F² non potrebbe generare ⟨I,A,A²⟩ dim3 (C326). Le rispettive uscite vettoriali su F² sono i Lagrange `S_i=∏_{j≠i}(A−α_j I)/∏_{j≠i}(α_i−α_j)`. Quindi tutte le uscite e le medie stanno nella diagonale completa, e un'eventuale binaria ha fattore inattivo diagonale (la sua uscita a scala), che annulla lo spazio B offdiagonale di dim6. Il cubo pure. Su F×B×B, gli unici nonordinari che possono aggiornare sono le **triple centrate**, ciascuna con il coefficiente del suo nodo (e supporre un rango minore per le loro restrizioni a B non cambia l'argomento).
+
+Se due binarie, nessun aggiornamento e una slice generica f=I+tA ha rank6 sul B (tre blocchi uscenti rank2 con pesi f(a_i) tutti nonzero), contro cinque ordinarie. Se una binaria e una tripla, sceglie `f=A−α_T I` per spegnere la tripla. Dunque la slice pura β_f sul B deve avere rank≤5; per la stessa formula occorre che α_T sia uno degli autovalori. Prendi α_T=a₁ dopo permutazione. Poni `x=a₂−a₁`, `y=a₃−a₁`, `c=α_C−a₁`, `b=α_B−a₁`; x,y sono distinti nonzero, C=cubo e B=binaria.
+
+La gamba inattiva binaria annulla F (dalla normale C176/C326), quindi `tr S_B=tr(A S_B)=0`. Il primo vincolo, col Lagrange S_B, è `x(x−c)+y(y−c)=0` (il termine in a₁ è già zero). Sottrarre a₁ tr S_B dal secondo vincolo dà `x²(x−c)+y²(y−c)=0`. Essendo x≠y, il sistema impone x(x−c)=y(y−c)=0, impossibile perché x,y nonzero distinti. Contraddizione.
+
+**Conclusione:** in tutto questo sottoramo a tre autovalori distinti, entrambe le eccezioni devono essere triple. Non richiedo ulteriori condizioni sui nodi né genericità degli autovalori. Il caso con blocchi di Jordan e il caso entrambe triple non sono qui esclusi.

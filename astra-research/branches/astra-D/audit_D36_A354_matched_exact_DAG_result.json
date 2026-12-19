@@ -1,0 +1,74 @@
+{
+  "DAG_source": "FMM-A354-A255-D4425-matched-permutation-DAGs.json",
+  "DAG_SHA256": "36dcbb8747bcba186811fe0834a179b3490425a49523a66720634fa800bcea80",
+  "compiled": [
+    {
+      "scheme": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+      "sha": "3d628b407fbbae4dc43d768b86972fe7025342fc3dbd6e45d110894dcaff4eef",
+      "exact_coefficient_count": 54775,
+      "by_stage": [
+        401,
+        457,
+        611
+      ],
+      "addition_gates": 1469,
+      "verify": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          1338,
+          1592,
+          1795
+        ],
+        "naive_additions_total": 4725,
+        "output_support": 63,
+        "tensor_updates": 44937,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "ZT",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 1,
+        "bound_on_abs_cleared_residual": 314,
+        "backend": "arbitrary integer sparse slices"
+      }
+    },
+    {
+      "scheme": "../astra-D/binary312_A255_exact_ternary_group_rebase_baseline_all_result_scheme.json",
+      "sha": "847c19b79f614897c2933312f3723d14c8bf11f753c5eb41c777093dfa4624ef",
+      "exact_coefficient_count": 54775,
+      "by_stage": [
+        362,
+        423,
+        604
+      ],
+      "addition_gates": 1389,
+      "verify": {
+        "literal_products": 313,
+        "active_products": 313,
+        "naive_additions_by_input_input_output": [
+          1167,
+          1491,
+          1767
+        ],
+        "naive_additions_total": 4425,
+        "output_support": 63,
+        "tensor_updates": 39809,
+        "shape": [
+          7,
+          7,
+          9
+        ],
+        "ring": "ZT",
+        "brent_equations": 194481,
+        "violations": 0,
+        "clearing_D": 1,
+        "bound_on_abs_cleared_residual": 314,
+        "backend": "arbitrary integer sparse slices"
+      }
+    }
+  ]
+}

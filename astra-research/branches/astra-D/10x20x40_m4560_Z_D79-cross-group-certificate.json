@@ -1,0 +1,90 @@
+{
+  "shape": [
+    10,
+    20,
+    40
+  ],
+  "orientation": [
+    10,
+    20,
+    40
+  ],
+  "prior": 4584,
+  "same_no_cross_group": 4584,
+  "rank": 4560,
+  "leaf_histogram": [
+    [
+      [
+        5,
+        5,
+        10
+      ],
+      3,
+      178
+    ],
+    [
+      [
+        5,
+        5,
+        11
+      ],
+      6,
+      195
+    ],
+    [
+      [
+        5,
+        5,
+        12
+      ],
+      14,
+      204
+    ]
+  ],
+  "active": 4560,
+  "leaves": [
+    {
+      "shape": [
+        5,
+        5,
+        10
+      ],
+      "provenance": ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x10_m178_ZT.json",
+      "sha256": "36e14e9f0db7ebca1652de362ea952c1c654fbfc076c20de8630946eec833139",
+      "rank": 178,
+      "copies": 3
+    },
+    {
+      "shape": [
+        5,
+        5,
+        11
+      ],
+      "provenance": ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x11_m195_ZT.json",
+      "sha256": "22eb6d686a245ec7759524d27920567b6b29c0414a3508a72b20993366bbc252",
+      "rank": 195,
+      "copies": 6
+    },
+    {
+      "shape": [
+        5,
+        5,
+        12
+      ],
+      "provenance": ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+      "sha256": "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d",
+      "rank": 204,
+      "copies": 14
+    }
+  ],
+  "artifact": "10x20x40_m4560_Z_D79-cross-group.txt.gz",
+  "outer_det": [
+    "-1",
+    "-1",
+    "1"
+  ],
+  "sha256_uncompressed": "b93a55cac4347c2e8757831641c7757b40a853d0c66b84d3fdfe168bafa8e822",
+  "exact_outer_coefficients": 3136,
+  "modified_high_coefficients": 1600,
+  "integer_Hermite_factorization": true
+}

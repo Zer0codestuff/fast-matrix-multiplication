@@ -1,0 +1,1161 @@
+[
+  {
+    "trial": 0,
+    "cost": 4693,
+    "slots": [
+      50,
+      77,
+      79,
+      83,
+      277,
+      304
+    ],
+    "results": [
+      {
+        "sha": "1941710f50baa314cb7247b0a8956219c4e79580ae8a4f95fda219c7d582c4e8",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1322,
+            1576,
+            1795
+          ],
+          "naive_additions_total": 4693,
+          "output_support": 63,
+          "tensor_updates": 43641,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": 1,
+        "obj": [
+          1,
+          0,
+          99
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift0_0.json",
+        "changed": [
+          50,
+          77,
+          79,
+          83,
+          277,
+          304
+        ],
+        "matrix": [
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 1,
+    "cost": 4695,
+    "slots": [
+      50,
+      77,
+      79,
+      83,
+      277,
+      304
+    ],
+    "results": [
+      {
+        "sha": "09fa65fabc670ea0cdfbc853d546104bb1f857a3c0809d51086ddedbb103ca2c",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1328,
+            1572,
+            1795
+          ],
+          "naive_additions_total": 4695,
+          "output_support": 63,
+          "tensor_updates": 43713,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": 1,
+        "obj": [
+          1,
+          0,
+          101
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift1_0.json",
+        "changed": [
+          50,
+          77,
+          79,
+          83,
+          277,
+          304
+        ],
+        "matrix": [
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "cost": 4697,
+    "slots": [
+      50,
+      79,
+      83,
+      209,
+      277,
+      289,
+      304
+    ],
+    "results": [
+      {
+        "sha": "1ea44bcd9a7e84dac06e00498e65bc4a1f09bb83f8bd598a8d03b1504282ba48",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1330,
+            1572,
+            1795
+          ],
+          "naive_additions_total": 4697,
+          "output_support": 63,
+          "tensor_updates": 43641,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": -1,
+        "obj": [
+          1,
+          0,
+          110
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift2_0.json",
+        "changed": [
+          50,
+          79,
+          83,
+          209,
+          277,
+          289,
+          304
+        ],
+        "matrix": [
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "cost": 4698,
+    "slots": [
+      50,
+      79,
+      83,
+      277,
+      304
+    ],
+    "results": [
+      {
+        "sha": "64e7e04b1f2efa9a000dda684f8a6d5502097143708a8f52dea574a998a4d83f",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1331,
+            1572,
+            1795
+          ],
+          "naive_additions_total": 4698,
+          "output_support": 63,
+          "tensor_updates": 43761,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": -1,
+        "obj": [
+          1,
+          0,
+          88
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift3_0.json",
+        "changed": [
+          50,
+          79,
+          83,
+          277,
+          304
+        ],
+        "matrix": [
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "cost": 4700,
+    "slots": [
+      138,
+      139,
+      178,
+      187,
+      279,
+      293,
+      299
+    ],
+    "results": [
+      {
+        "sha": "62b9ce2ddc8e35a9d15aa2236e5b4d9d73fe18d04166a0fb308af7c6a0c176ed",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1331,
+            1574,
+            1795
+          ],
+          "naive_additions_total": 4700,
+          "output_support": 63,
+          "tensor_updates": 44491,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": 1,
+        "obj": [
+          1,
+          0,
+          67
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift4_0.json",
+        "changed": [
+          138,
+          139,
+          178,
+          187,
+          279,
+          293,
+          299
+        ],
+        "matrix": [
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "cost": 4700,
+    "slots": [
+      132,
+      178,
+      187,
+      233,
+      279,
+      293,
+      299
+    ],
+    "results": [
+      {
+        "sha": "f12a74f0e0be0a108afacee9087c4bdf8d196964bba31ad5a1713b413a2d2dfa",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1323,
+            1582,
+            1795
+          ],
+          "naive_additions_total": 4700,
+          "output_support": 63,
+          "tensor_updates": 44899,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": 1,
+        "obj": [
+          1,
+          0,
+          73
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift5_0.json",
+        "changed": [
+          132,
+          178,
+          187,
+          233,
+          279,
+          293,
+          299
+        ],
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "cost": 4700,
+    "slots": [
+      178,
+      187,
+      243,
+      248,
+      279,
+      293,
+      299
+    ],
+    "results": [
+      {
+        "sha": "16b97d446a6da72a1e580513c1d748db5e66d207d70aef56546caa4c29ee7e7b",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1325,
+            1580,
+            1795
+          ],
+          "naive_additions_total": 4700,
+          "output_support": 63,
+          "tensor_updates": 44443,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": 1,
+        "obj": [
+          1,
+          0,
+          72
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift6_0.json",
+        "changed": [
+          178,
+          187,
+          243,
+          248,
+          279,
+          293,
+          299
+        ],
+        "matrix": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "cost": 4701,
+    "slots": [
+      50,
+      77,
+      178,
+      187,
+      279,
+      293,
+      299
+    ],
+    "results": [
+      {
+        "sha": "c0f96a4f11753f2bb5521092c2327f7da2fb8d688f2b3ac459df02de7e67df28",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1323,
+            1585,
+            1795
+          ],
+          "naive_additions_total": 4703,
+          "output_support": 63,
+          "tensor_updates": 44635,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "Z",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 315,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": 1,
+        "obj": [
+          2,
+          2,
+          83
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift7_0.json",
+        "changed": [
+          50,
+          77,
+          178,
+          187,
+          279,
+          293,
+          299
+        ],
+        "matrix": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "cost": 4702,
+    "slots": [
+      50,
+      77,
+      79,
+      83
+    ],
+    "results": [
+      {
+        "sha": "cd1dd0a5a8fa69b065c6563de932fd79f4af276b0f8eb81f55ad87226fc6459a",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1323,
+            1584,
+            1795
+          ],
+          "naive_additions_total": 4702,
+          "output_support": 63,
+          "tensor_updates": 43857,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": 1,
+        "obj": [
+          1,
+          0,
+          69
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift8_0.json",
+        "changed": [
+          50,
+          77,
+          79,
+          83
+        ],
+        "matrix": [
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "cost": 4702,
+    "slots": [
+      39,
+      142,
+      178,
+      187,
+      279,
+      293,
+      299
+    ],
+    "results": [
+      {
+        "sha": "b8d19a95e3775a77c09dbb9dbdfe4a52aec2f42e8ed722bc0aa2d19523d84a9f",
+        "exact": {
+          "literal_products": 313,
+          "active_products": 313,
+          "naive_additions_by_input_input_output": [
+            1325,
+            1582,
+            1795
+          ],
+          "naive_additions_total": 4702,
+          "output_support": 63,
+          "tensor_updates": 44843,
+          "shape": [
+            7,
+            7,
+            9
+          ],
+          "ring": "ZT",
+          "brent_equations": 194481,
+          "violations": 0,
+          "clearing_D": 1,
+          "bound_on_abs_cleared_residual": 314,
+          "backend": "arbitrary integer sparse slices"
+        },
+        "axis": 0,
+        "det": 1,
+        "obj": [
+          1,
+          0,
+          70
+        ],
+        "artifact": "binary312_A255_frontier_unimodular_lift_result_lift9_0.json",
+        "changed": [
+          39,
+          142,
+          178,
+          187,
+          279,
+          293,
+          299
+        ],
+        "matrix": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "failure": "span",
+        "axis": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,4757 @@
+{
+  "cap": 96,
+  "source": "known/section7/2x4x7-r46-perminov_ZT-b97b60c.json",
+  "compared_profiles": 64,
+  "cross_group_distinct_bins": 43,
+  "pre_A_B_clip_bins": [
+    1,
+    4,
+    5,
+    1,
+    2,
+    10
+  ],
+  "post_A_B_clip_bins": [
+    2,
+    4,
+    4,
+    1,
+    2,
+    10
+  ],
+  "scope": "same pinned leaf price table; compare homogeneous fixed point + F08/F14 and notable exact project bounds + all F37 channels on same A/B pattern, closed under ordinary padding/direct sum/Kronecker",
+  "raw_plans": 3100032,
+  "distinct_shapes": 61431,
+  "direct": 162,
+  "closed": 372,
+  "biggest": {
+    "shape": [
+      46,
+      57,
+      86
+    ],
+    "loose_prior": 99472,
+    "old_fixed_chart": 102013,
+    "old_fixed_axes_atlas": 99106,
+    "old_closed": 99106,
+    "rank": 97197,
+    "new_params": [
+      23,
+      21,
+      22,
+      1,
+      10
+    ],
+    "basis": 69,
+    "bins": [
+      2,
+      4,
+      4,
+      1,
+      2,
+      10
+    ],
+    "save": 1909
+  },
+  "results": [
+    {
+      "shape": [
+        46,
+        57,
+        86
+      ],
+      "loose_prior": 99472,
+      "old_fixed_chart": 102013,
+      "old_fixed_axes_atlas": 99106,
+      "old_closed": 99106,
+      "rank": 97197,
+      "new_params": [
+        23,
+        21,
+        22,
+        1,
+        10
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 1909
+    },
+    {
+      "shape": [
+        46,
+        57,
+        84
+      ],
+      "loose_prior": 97760,
+      "old_fixed_chart": 101207,
+      "old_fixed_axes_atlas": 98181,
+      "old_closed": 97760,
+      "rank": 96395,
+      "new_params": [
+        23,
+        20,
+        22,
+        1,
+        10
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 1365
+    },
+    {
+      "shape": [
+        50,
+        62,
+        94
+      ],
+      "loose_prior": 124535,
+      "old_fixed_chart": 129243,
+      "old_fixed_axes_atlas": 126711,
+      "old_closed": 124535,
+      "rank": 123372,
+      "new_params": [
+        25,
+        23,
+        24,
+        1,
+        11
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 1163
+    },
+    {
+      "shape": [
+        46,
+        59,
+        86
+      ],
+      "loose_prior": 102596,
+      "old_fixed_chart": 105780,
+      "old_fixed_axes_atlas": 104455,
+      "old_closed": 102596,
+      "rank": 101471,
+      "new_params": [
+        23,
+        21,
+        22,
+        2,
+        9
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 1125
+    },
+    {
+      "shape": [
+        48,
+        62,
+        90
+      ],
+      "loose_prior": 116015,
+      "old_fixed_chart": 121046,
+      "old_fixed_axes_atlas": 118059,
+      "old_closed": 116015,
+      "rank": 115160,
+      "new_params": [
+        24,
+        21,
+        24,
+        1,
+        11
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 855
+    },
+    {
+      "shape": [
+        48,
+        62,
+        94
+      ],
+      "loose_prior": 118331,
+      "old_fixed_chart": 123179,
+      "old_fixed_axes_atlas": 120814,
+      "old_closed": 118331,
+      "rank": 117496,
+      "new_params": [
+        24,
+        23,
+        24,
+        1,
+        11
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 835
+    },
+    {
+      "shape": [
+        44,
+        57,
+        82
+      ],
+      "loose_prior": 91480,
+      "old_fixed_chart": 94987,
+      "old_fixed_axes_atlas": 92239,
+      "old_closed": 91480,
+      "rank": 90657,
+      "new_params": [
+        22,
+        20,
+        21,
+        1,
+        10
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 823
+    },
+    {
+      "shape": [
+        44,
+        59,
+        86
+      ],
+      "loose_prior": 97329,
+      "old_fixed_chart": 100678,
+      "old_fixed_axes_atlas": 99658,
+      "old_closed": 97329,
+      "rank": 96610,
+      "new_params": [
+        22,
+        21,
+        22,
+        2,
+        9
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 719
+    },
+    {
+      "shape": [
+        40,
+        54,
+        78
+      ],
+      "loose_prior": 75133,
+      "old_fixed_chart": 77604,
+      "old_fixed_axes_atlas": 76025,
+      "old_closed": 75133,
+      "rank": 74506,
+      "new_params": [
+        20,
+        19,
+        20,
+        2,
+        8
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 627
+    },
+    {
+      "shape": [
+        52,
+        87,
+        96
+      ],
+      "loose_prior": 176912,
+      "old_fixed_chart": 176890,
+      "old_fixed_axes_atlas": 175476,
+      "old_closed": 175476,
+      "rank": 174852,
+      "new_params": [
+        26,
+        22,
+        26,
+        11,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 624
+    },
+    {
+      "shape": [
+        48,
+        80,
+        88
+      ],
+      "loose_prior": 140996,
+      "old_fixed_chart": 141736,
+      "old_fixed_axes_atlas": 140533,
+      "old_closed": 140533,
+      "rank": 140022,
+      "new_params": [
+        24,
+        20,
+        24,
+        10,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 511
+    },
+    {
+      "shape": [
+        48,
+        78,
+        92
+      ],
+      "loose_prior": 141879,
+      "old_fixed_chart": 142749,
+      "old_fixed_axes_atlas": 141532,
+      "old_closed": 141532,
+      "rank": 141028,
+      "new_params": [
+        24,
+        22,
+        24,
+        9,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 504
+    },
+    {
+      "shape": [
+        52,
+        89,
+        94
+      ],
+      "loose_prior": 179485,
+      "old_fixed_chart": 176851,
+      "old_fixed_axes_atlas": 176613,
+      "old_closed": 176613,
+      "rank": 176158,
+      "new_params": [
+        26,
+        23,
+        24,
+        12,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 455
+    },
+    {
+      "shape": [
+        52,
+        89,
+        96
+      ],
+      "loose_prior": 180044,
+      "old_fixed_chart": 178998,
+      "old_fixed_axes_atlas": 178588,
+      "old_closed": 178588,
+      "rank": 178133,
+      "new_params": [
+        26,
+        23,
+        25,
+        12,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 455
+    },
+    {
+      "shape": [
+        48,
+        62,
+        92
+      ],
+      "loose_prior": 116816,
+      "old_fixed_chart": 122068,
+      "old_fixed_axes_atlas": 119494,
+      "old_closed": 116816,
+      "rank": 116374,
+      "new_params": [
+        24,
+        22,
+        24,
+        1,
+        11
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 442
+    },
+    {
+      "shape": [
+        44,
+        57,
+        86
+      ],
+      "loose_prior": 93239,
+      "old_fixed_chart": 97567,
+      "old_fixed_axes_atlas": 95444,
+      "old_closed": 93239,
+      "rank": 92821,
+      "new_params": [
+        22,
+        21,
+        22,
+        1,
+        10
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 418
+    },
+    {
+      "shape": [
+        50,
+        82,
+        90
+      ],
+      "loose_prior": 151492,
+      "old_fixed_chart": 151624,
+      "old_fixed_axes_atlas": 151291,
+      "old_closed": 151291,
+      "rank": 150873,
+      "new_params": [
+        25,
+        22,
+        23,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 418
+    },
+    {
+      "shape": [
+        50,
+        62,
+        92
+      ],
+      "loose_prior": 122722,
+      "old_fixed_chart": 128297,
+      "old_fixed_axes_atlas": 125471,
+      "old_closed": 122722,
+      "rank": 122310,
+      "new_params": [
+        25,
+        22,
+        24,
+        1,
+        11
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 412
+    },
+    {
+      "shape": [
+        44,
+        57,
+        84
+      ],
+      "loose_prior": 92363,
+      "old_fixed_chart": 96629,
+      "old_fixed_axes_atlas": 94444,
+      "old_closed": 92363,
+      "rank": 91955,
+      "new_params": [
+        22,
+        20,
+        22,
+        1,
+        10
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 408
+    },
+    {
+      "shape": [
+        50,
+        82,
+        92
+      ],
+      "loose_prior": 154054,
+      "old_fixed_chart": 153092,
+      "old_fixed_axes_atlas": 152767,
+      "old_closed": 152767,
+      "rank": 152377,
+      "new_params": [
+        25,
+        22,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 390
+    },
+    {
+      "shape": [
+        48,
+        82,
+        88
+      ],
+      "loose_prior": 144486,
+      "old_fixed_chart": 143558,
+      "old_fixed_axes_atlas": 143187,
+      "old_closed": 143187,
+      "rank": 142806,
+      "new_params": [
+        24,
+        20,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 381
+    },
+    {
+      "shape": [
+        46,
+        57,
+        82
+      ],
+      "loose_prior": 95387,
+      "old_fixed_chart": 99662,
+      "old_fixed_axes_atlas": 96311,
+      "old_closed": 95387,
+      "rank": 95024,
+      "new_params": [
+        23,
+        20,
+        21,
+        1,
+        10
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 363
+    },
+    {
+      "shape": [
+        48,
+        82,
+        86
+      ],
+      "loose_prior": 141449,
+      "old_fixed_chart": 141624,
+      "old_fixed_axes_atlas": 141398,
+      "old_closed": 141398,
+      "rank": 141035,
+      "new_params": [
+        24,
+        21,
+        22,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 363
+    },
+    {
+      "shape": [
+        40,
+        54,
+        76
+      ],
+      "loose_prior": 73636,
+      "old_fixed_chart": 76528,
+      "old_fixed_axes_atlas": 74620,
+      "old_closed": 73636,
+      "rank": 73274,
+      "new_params": [
+        20,
+        18,
+        20,
+        2,
+        8
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 362
+    },
+    {
+      "shape": [
+        36,
+        59,
+        70
+      ],
+      "loose_prior": 66973,
+      "old_fixed_chart": 67041,
+      "old_fixed_axes_atlas": 66868,
+      "old_closed": 66868,
+      "rank": 66510,
+      "new_params": [
+        18,
+        17,
+        18,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 358
+    },
+    {
+      "shape": [
+        48,
+        82,
+        92
+      ],
+      "loose_prior": 147016,
+      "old_fixed_chart": 145683,
+      "old_fixed_axes_atlas": 145401,
+      "old_closed": 145401,
+      "rank": 145056,
+      "new_params": [
+        24,
+        22,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 345
+    },
+    {
+      "shape": [
+        48,
+        82,
+        90
+      ],
+      "loose_prior": 147016,
+      "old_fixed_chart": 144521,
+      "old_fixed_axes_atlas": 144231,
+      "old_closed": 144231,
+      "rank": 143890,
+      "new_params": [
+        24,
+        22,
+        23,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 341
+    },
+    {
+      "shape": [
+        40,
+        54,
+        82
+      ],
+      "loose_prior": 78460,
+      "old_fixed_chart": 80856,
+      "old_fixed_axes_atlas": 79334,
+      "old_closed": 78460,
+      "rank": 78134,
+      "new_params": [
+        20,
+        20,
+        21,
+        2,
+        8
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 326
+    },
+    {
+      "shape": [
+        54,
+        89,
+        96
+      ],
+      "loose_prior": 186768,
+      "old_fixed_chart": 187585,
+      "old_fixed_axes_atlas": 186871,
+      "old_closed": 186768,
+      "rank": 186442,
+      "new_params": [
+        27,
+        23,
+        25,
+        12,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 326
+    },
+    {
+      "shape": [
+        44,
+        75,
+        84
+      ],
+      "loose_prior": 116219,
+      "old_fixed_chart": 115037,
+      "old_fixed_axes_atlas": 114823,
+      "old_closed": 114823,
+      "rank": 114504,
+      "new_params": [
+        22,
+        20,
+        22,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 319
+    },
+    {
+      "shape": [
+        46,
+        82,
+        94
+      ],
+      "loose_prior": 147016,
+      "old_fixed_chart": 144384,
+      "old_fixed_axes_atlas": 143653,
+      "old_closed": 143653,
+      "rank": 143336,
+      "new_params": [
+        23,
+        23,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 317
+    },
+    {
+      "shape": [
+        44,
+        75,
+        82
+      ],
+      "loose_prior": 116219,
+      "old_fixed_chart": 113979,
+      "old_fixed_axes_atlas": 113757,
+      "old_closed": 113757,
+      "rank": 113442,
+      "new_params": [
+        22,
+        20,
+        21,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 315
+    },
+    {
+      "shape": [
+        44,
+        75,
+        80
+      ],
+      "loose_prior": 113593,
+      "old_fixed_chart": 113089,
+      "old_fixed_axes_atlas": 112761,
+      "old_closed": 112761,
+      "rank": 112448,
+      "new_params": [
+        22,
+        18,
+        22,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 313
+    },
+    {
+      "shape": [
+        40,
+        68,
+        74
+      ],
+      "loose_prior": 89207,
+      "old_fixed_chart": 87985,
+      "old_fixed_axes_atlas": 87875,
+      "old_closed": 87875,
+      "rank": 87567,
+      "new_params": [
+        20,
+        18,
+        19,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 308
+    },
+    {
+      "shape": [
+        44,
+        71,
+        82
+      ],
+      "loose_prior": 110114,
+      "old_fixed_chart": 111006,
+      "old_fixed_axes_atlas": 110140,
+      "old_closed": 110114,
+      "rank": 109806,
+      "new_params": [
+        22,
+        20,
+        21,
+        8,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 308
+    },
+    {
+      "shape": [
+        22,
+        57,
+        82
+      ],
+      "loose_prior": 50488,
+      "old_fixed_chart": 50966,
+      "old_fixed_axes_atlas": 50551,
+      "old_closed": 50488,
+      "rank": 50196,
+      "new_params": [
+        11,
+        20,
+        21,
+        6,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 292
+    },
+    {
+      "shape": [
+        40,
+        68,
+        76
+      ],
+      "loose_prior": 90022,
+      "old_fixed_chart": 88990,
+      "old_fixed_axes_atlas": 88836,
+      "old_closed": 88836,
+      "rank": 88550,
+      "new_params": [
+        20,
+        18,
+        20,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 286
+    },
+    {
+      "shape": [
+        42,
+        75,
+        86
+      ],
+      "loose_prior": 116219,
+      "old_fixed_chart": 113900,
+      "old_fixed_axes_atlas": 113291,
+      "old_closed": 113291,
+      "rank": 113024,
+      "new_params": [
+        21,
+        21,
+        22,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 267
+    },
+    {
+      "shape": [
+        42,
+        68,
+        76
+      ],
+      "loose_prior": 94114,
+      "old_fixed_chart": 94207,
+      "old_fixed_axes_atlas": 93969,
+      "old_closed": 93969,
+      "rank": 93704,
+      "new_params": [
+        21,
+        18,
+        20,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 265
+    },
+    {
+      "shape": [
+        36,
+        59,
+        74
+      ],
+      "loose_prior": 70127,
+      "old_fixed_chart": 70288,
+      "old_fixed_axes_atlas": 70268,
+      "old_closed": 70127,
+      "rank": 69866,
+      "new_params": [
+        18,
+        18,
+        19,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 261
+    },
+    {
+      "shape": [
+        44,
+        59,
+        90
+      ],
+      "loose_prior": 101126,
+      "old_fixed_chart": 104553,
+      "old_fixed_axes_atlas": 103710,
+      "old_closed": 101126,
+      "rank": 100877,
+      "new_params": [
+        22,
+        22,
+        23,
+        2,
+        9
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 249
+    },
+    {
+      "shape": [
+        36,
+        61,
+        68
+      ],
+      "loose_prior": 67540,
+      "old_fixed_chart": 67164,
+      "old_fixed_axes_atlas": 67054,
+      "old_closed": 67054,
+      "rank": 66806,
+      "new_params": [
+        18,
+        16,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 248
+    },
+    {
+      "shape": [
+        42,
+        52,
+        78
+      ],
+      "loose_prior": 76385,
+      "old_fixed_chart": 79828,
+      "old_fixed_axes_atlas": 77839,
+      "old_closed": 76385,
+      "rank": 76147,
+      "new_params": [
+        21,
+        19,
+        20,
+        1,
+        9
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 238
+    },
+    {
+      "shape": [
+        44,
+        80,
+        94
+      ],
+      "loose_prior": 137452,
+      "old_fixed_chart": 136741,
+      "old_fixed_axes_atlas": 136033,
+      "old_closed": 136033,
+      "rank": 135798,
+      "new_params": [
+        22,
+        23,
+        24,
+        10,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 235
+    },
+    {
+      "shape": [
+        38,
+        68,
+        78
+      ],
+      "loose_prior": 88882,
+      "old_fixed_chart": 87858,
+      "old_fixed_axes_atlas": 87437,
+      "old_closed": 87437,
+      "rank": 87203,
+      "new_params": [
+        19,
+        19,
+        20,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 234
+    },
+    {
+      "shape": [
+        46,
+        73,
+        86
+      ],
+      "loose_prior": 121466,
+      "old_fixed_chart": 121413,
+      "old_fixed_axes_atlas": 120953,
+      "old_closed": 120953,
+      "rank": 120730,
+      "new_params": [
+        23,
+        21,
+        22,
+        9,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 223
+    },
+    {
+      "shape": [
+        48,
+        82,
+        94
+      ],
+      "loose_prior": 148948,
+      "old_fixed_chart": 147142,
+      "old_fixed_axes_atlas": 147084,
+      "old_closed": 147084,
+      "rank": 146874,
+      "new_params": [
+        24,
+        23,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 210
+    },
+    {
+      "shape": [
+        38,
+        49,
+        70
+      ],
+      "loose_prior": 60329,
+      "old_fixed_chart": 62389,
+      "old_fixed_axes_atlas": 60882,
+      "old_closed": 60329,
+      "rank": 60122,
+      "new_params": [
+        19,
+        17,
+        18,
+        2,
+        7
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 207
+    },
+    {
+      "shape": [
+        48,
+        78,
+        94
+      ],
+      "loose_prior": 143285,
+      "old_fixed_chart": 144327,
+      "old_fixed_axes_atlas": 143864,
+      "old_closed": 143285,
+      "rank": 143084,
+      "new_params": [
+        24,
+        23,
+        24,
+        9,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 201
+    },
+    {
+      "shape": [
+        42,
+        71,
+        86
+      ],
+      "loose_prior": 110203,
+      "old_fixed_chart": 110965,
+      "old_fixed_axes_atlas": 109658,
+      "old_closed": 109658,
+      "rank": 109464,
+      "new_params": [
+        21,
+        21,
+        22,
+        8,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 194
+    },
+    {
+      "shape": [
+        50,
+        80,
+        94
+      ],
+      "loose_prior": 155073,
+      "old_fixed_chart": 153244,
+      "old_fixed_axes_atlas": 152684,
+      "old_closed": 152684,
+      "rank": 152490,
+      "new_params": [
+        25,
+        23,
+        24,
+        10,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 194
+    },
+    {
+      "shape": [
+        40,
+        75,
+        90
+      ],
+      "loose_prior": 116737,
+      "old_fixed_chart": 115703,
+      "old_fixed_axes_atlas": 115577,
+      "old_closed": 115577,
+      "rank": 115384,
+      "new_params": [
+        20,
+        22,
+        23,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 193
+    },
+    {
+      "shape": [
+        34,
+        59,
+        74
+      ],
+      "loose_prior": 68096,
+      "old_fixed_chart": 68258,
+      "old_fixed_axes_atlas": 68020,
+      "old_closed": 68020,
+      "rank": 67829,
+      "new_params": [
+        17,
+        18,
+        19,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 191
+    },
+    {
+      "shape": [
+        40,
+        73,
+        86
+      ],
+      "loose_prior": 107906,
+      "old_fixed_chart": 107299,
+      "old_fixed_axes_atlas": 106710,
+      "old_closed": 106710,
+      "rank": 106524,
+      "new_params": [
+        20,
+        21,
+        22,
+        9,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 186
+    },
+    {
+      "shape": [
+        44,
+        80,
+        96
+      ],
+      "loose_prior": 140972,
+      "old_fixed_chart": 140720,
+      "old_fixed_axes_atlas": 140013,
+      "old_closed": 140013,
+      "rank": 139827,
+      "new_params": [
+        22,
+        23,
+        25,
+        10,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 186
+    },
+    {
+      "shape": [
+        44,
+        75,
+        86
+      ],
+      "loose_prior": 117990,
+      "old_fixed_chart": 116341,
+      "old_fixed_axes_atlas": 116288,
+      "old_closed": 116288,
+      "rank": 116102,
+      "new_params": [
+        22,
+        21,
+        22,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 186
+    },
+    {
+      "shape": [
+        38,
+        68,
+        82
+      ],
+      "loose_prior": 93630,
+      "old_fixed_chart": 91893,
+      "old_fixed_axes_atlas": 91855,
+      "old_closed": 91855,
+      "rank": 91672,
+      "new_params": [
+        19,
+        20,
+        21,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 183
+    },
+    {
+      "shape": [
+        42,
+        66,
+        82
+      ],
+      "loose_prior": 98048,
+      "old_fixed_chart": 98230,
+      "old_fixed_axes_atlas": 98075,
+      "old_closed": 98048,
+      "rank": 97865,
+      "new_params": [
+        21,
+        20,
+        21,
+        8,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 183
+    },
+    {
+      "shape": [
+        42,
+        75,
+        90
+      ],
+      "loose_prior": 120582,
+      "old_fixed_chart": 118640,
+      "old_fixed_axes_atlas": 118600,
+      "old_closed": 118600,
+      "rank": 118417,
+      "new_params": [
+        21,
+        22,
+        23,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 183
+    },
+    {
+      "shape": [
+        38,
+        64,
+        78
+      ],
+      "loose_prior": 84265,
+      "old_fixed_chart": 85261,
+      "old_fixed_axes_atlas": 84210,
+      "old_closed": 84210,
+      "rank": 84030,
+      "new_params": [
+        19,
+        19,
+        20,
+        7,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 180
+    },
+    {
+      "shape": [
+        48,
+        80,
+        94
+      ],
+      "loose_prior": 147982,
+      "old_fixed_chart": 145880,
+      "old_fixed_axes_atlas": 145390,
+      "old_closed": 145390,
+      "rank": 145210,
+      "new_params": [
+        24,
+        23,
+        24,
+        10,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 180
+    },
+    {
+      "shape": [
+        42,
+        82,
+        94
+      ],
+      "loose_prior": 137236,
+      "old_fixed_chart": 137700,
+      "old_fixed_axes_atlas": 136837,
+      "old_closed": 136837,
+      "rank": 136662,
+      "new_params": [
+        21,
+        23,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 175
+    },
+    {
+      "shape": [
+        18,
+        59,
+        70
+      ],
+      "loose_prior": 35348,
+      "old_fixed_chart": 35357,
+      "old_fixed_axes_atlas": 35282,
+      "old_closed": 35282,
+      "rank": 35110,
+      "new_params": [
+        9,
+        17,
+        18,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 172
+    },
+    {
+      "shape": [
+        40,
+        66,
+        78
+      ],
+      "loose_prior": 89258,
+      "old_fixed_chart": 89079,
+      "old_fixed_axes_atlas": 88733,
+      "old_closed": 88733,
+      "rank": 88563,
+      "new_params": [
+        20,
+        19,
+        20,
+        8,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 170
+    },
+    {
+      "shape": [
+        42,
+        75,
+        94
+      ],
+      "loose_prior": 126492,
+      "old_fixed_chart": 126237,
+      "old_fixed_axes_atlas": 125832,
+      "old_closed": 125832,
+      "rank": 125662,
+      "new_params": [
+        21,
+        23,
+        24,
+        10,
+        1
+      ],
+      "basis": 321,
+      "bins": [
+        1,
+        2,
+        7,
+        3,
+        0,
+        10
+      ],
+      "save": 170
+    },
+    {
+      "shape": [
+        44,
+        82,
+        92
+      ],
+      "loose_prior": 136841,
+      "old_fixed_chart": 137180,
+      "old_fixed_axes_atlas": 136195,
+      "old_closed": 136195,
+      "rank": 136027,
+      "new_params": [
+        22,
+        22,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 168
+    },
+    {
+      "shape": [
+        40,
+        68,
+        78
+      ],
+      "loose_prior": 91632,
+      "old_fixed_chart": 90115,
+      "old_fixed_axes_atlas": 90037,
+      "old_closed": 90037,
+      "rank": 89880,
+      "new_params": [
+        20,
+        19,
+        20,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 157
+    },
+    {
+      "shape": [
+        44,
+        73,
+        86
+      ],
+      "loose_prior": 116274,
+      "old_fixed_chart": 115196,
+      "old_fixed_axes_atlas": 114759,
+      "old_closed": 114759,
+      "rank": 114602,
+      "new_params": [
+        22,
+        21,
+        22,
+        9,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 157
+    },
+    {
+      "shape": [
+        20,
+        59,
+        68
+      ],
+      "loose_prior": 39964,
+      "old_fixed_chart": 39832,
+      "old_fixed_axes_atlas": 39588,
+      "old_closed": 39588,
+      "rank": 39434,
+      "new_params": [
+        10,
+        16,
+        18,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 154
+    },
+    {
+      "shape": [
+        38,
+        68,
+        86
+      ],
+      "loose_prior": 98552,
+      "old_fixed_chart": 98204,
+      "old_fixed_axes_atlas": 97855,
+      "old_closed": 97855,
+      "rank": 97701,
+      "new_params": [
+        19,
+        21,
+        22,
+        9,
+        1
+      ],
+      "basis": 321,
+      "bins": [
+        1,
+        2,
+        7,
+        3,
+        0,
+        10
+      ],
+      "save": 154
+    },
+    {
+      "shape": [
+        40,
+        66,
+        82
+      ],
+      "loose_prior": 93179,
+      "old_fixed_chart": 92953,
+      "old_fixed_axes_atlas": 92748,
+      "old_closed": 92748,
+      "rank": 92594,
+      "new_params": [
+        20,
+        20,
+        21,
+        8,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 154
+    },
+    {
+      "shape": [
+        44,
+        82,
+        94
+      ],
+      "loose_prior": 141664,
+      "old_fixed_chart": 140200,
+      "old_fixed_axes_atlas": 139131,
+      "old_closed": 139131,
+      "rank": 138977,
+      "new_params": [
+        22,
+        23,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 154
+    },
+    {
+      "shape": [
+        44,
+        82,
+        96
+      ],
+      "loose_prior": 144486,
+      "old_fixed_chart": 144295,
+      "old_fixed_axes_atlas": 143318,
+      "old_closed": 143318,
+      "rank": 143164,
+      "new_params": [
+        22,
+        23,
+        25,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 154
+    },
+    {
+      "shape": [
+        34,
+        61,
+        74
+      ],
+      "loose_prior": 69940,
+      "old_fixed_chart": 69518,
+      "old_fixed_axes_atlas": 69476,
+      "old_closed": 69476,
+      "rank": 69328,
+      "new_params": [
+        17,
+        18,
+        19,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 148
+    },
+    {
+      "shape": [
+        40,
+        75,
+        84
+      ],
+      "loose_prior": 106896,
+      "old_fixed_chart": 107674,
+      "old_fixed_axes_atlas": 106883,
+      "old_closed": 106883,
+      "rank": 106737,
+      "new_params": [
+        20,
+        20,
+        22,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 146
+    },
+    {
+      "shape": [
+        22,
+        61,
+        82
+      ],
+      "loose_prior": 53641,
+      "old_fixed_chart": 53483,
+      "old_fixed_axes_atlas": 53453,
+      "old_closed": 53453,
+      "rank": 53308,
+      "new_params": [
+        11,
+        20,
+        21,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 145
+    },
+    {
+      "shape": [
+        18,
+        59,
+        68
+      ],
+      "loose_prior": 34547,
+      "old_fixed_chart": 34671,
+      "old_fixed_axes_atlas": 34512,
+      "old_closed": 34512,
+      "rank": 34368,
+      "new_params": [
+        9,
+        16,
+        18,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 144
+    },
+    {
+      "shape": [
+        36,
+        59,
+        68
+      ],
+      "loose_prior": 65715,
+      "old_fixed_chart": 65977,
+      "old_fixed_axes_atlas": 65352,
+      "old_closed": 65352,
+      "rank": 65212,
+      "new_params": [
+        18,
+        16,
+        18,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 140
+    },
+    {
+      "shape": [
+        40,
+        73,
+        88
+      ],
+      "loose_prior": 110885,
+      "old_fixed_chart": 110656,
+      "old_fixed_axes_atlas": 110067,
+      "old_closed": 110067,
+      "rank": 109927,
+      "new_params": [
+        20,
+        21,
+        23,
+        9,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 140
+    },
+    {
+      "shape": [
+        42,
+        82,
+        92
+      ],
+      "loose_prior": 134026,
+      "old_fixed_chart": 134869,
+      "old_fixed_axes_atlas": 133998,
+      "old_closed": 133998,
+      "rank": 133860,
+      "new_params": [
+        21,
+        22,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 138
+    },
+    {
+      "shape": [
+        40,
+        75,
+        86
+      ],
+      "loose_prior": 110733,
+      "old_fixed_chart": 110220,
+      "old_fixed_axes_atlas": 109353,
+      "old_closed": 109353,
+      "rank": 109219,
+      "new_params": [
+        20,
+        21,
+        22,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 134
+    },
+    {
+      "shape": [
+        40,
+        75,
+        88
+      ],
+      "loose_prior": 113862,
+      "old_fixed_chart": 113685,
+      "old_fixed_axes_atlas": 112902,
+      "old_closed": 112902,
+      "rank": 112768,
+      "new_params": [
+        20,
+        21,
+        23,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 134
+    },
+    {
+      "shape": [
+        42,
+        75,
+        84
+      ],
+      "loose_prior": 113044,
+      "old_fixed_chart": 111961,
+      "old_fixed_axes_atlas": 110960,
+      "old_closed": 110960,
+      "rank": 110826,
+      "new_params": [
+        21,
+        20,
+        22,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 134
+    },
+    {
+      "shape": [
+        46,
+        75,
+        86
+      ],
+      "loose_prior": 123619,
+      "old_fixed_chart": 122528,
+      "old_fixed_axes_atlas": 122415,
+      "old_closed": 122415,
+      "rank": 122287,
+      "new_params": [
+        23,
+        21,
+        22,
+        10,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 128
+    },
+    {
+      "shape": [
+        36,
+        61,
+        70
+      ],
+      "loose_prior": 68690,
+      "old_fixed_chart": 68150,
+      "old_fixed_axes_atlas": 68075,
+      "old_closed": 68075,
+      "rank": 67948,
+      "new_params": [
+        18,
+        17,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 127
+    },
+    {
+      "shape": [
+        22,
+        61,
+        80
+      ],
+      "loose_prior": 52263,
+      "old_fixed_chart": 52245,
+      "old_fixed_axes_atlas": 52185,
+      "old_closed": 52185,
+      "rank": 52062,
+      "new_params": [
+        11,
+        19,
+        21,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 123
+    },
+    {
+      "shape": [
+        22,
+        61,
+        66
+      ],
+      "loose_prior": 43641,
+      "old_fixed_chart": 43563,
+      "old_fixed_axes_atlas": 43519,
+      "old_closed": 43519,
+      "rank": 43397,
+      "new_params": [
+        11,
+        15,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 122
+    },
+    {
+      "shape": [
+        46,
+        82,
+        90
+      ],
+      "loose_prior": 141409,
+      "old_fixed_chart": 139443,
+      "old_fixed_axes_atlas": 139023,
+      "old_closed": 139023,
+      "rank": 138904,
+      "new_params": [
+        23,
+        22,
+        23,
+        11,
+        1
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 119
+    },
+    {
+      "shape": [
+        50,
+        82,
+        94
+      ],
+      "loose_prior": 156607,
+      "old_fixed_chart": 154382,
+      "old_fixed_axes_atlas": 154243,
+      "old_closed": 154243,
+      "rank": 154127,
+      "new_params": [
+        25,
+        23,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 116
+    },
+    {
+      "shape": [
+        20,
+        31,
+        94
+      ],
+      "loose_prior": 29713,
+      "old_fixed_chart": 30124,
+      "old_fixed_axes_atlas": 29792,
+      "old_closed": 29713,
+      "rank": 29598,
+      "new_params": [
+        10,
+        23,
+        24,
+        3,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 115
+    },
+    {
+      "shape": [
+        44,
+        73,
+        80
+      ],
+      "loose_prior": 110204,
+      "old_fixed_chart": 111515,
+      "old_fixed_axes_atlas": 110495,
+      "old_closed": 110204,
+      "rank": 110090,
+      "new_params": [
+        22,
+        18,
+        22,
+        9,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 114
+    },
+    {
+      "shape": [
+        20,
+        61,
+        68
+      ],
+      "loose_prior": 41099,
+      "old_fixed_chart": 40656,
+      "old_fixed_axes_atlas": 40572,
+      "old_closed": 40572,
+      "rank": 40459,
+      "new_params": [
+        10,
+        16,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 113
+    },
+    {
+      "shape": [
+        38,
+        68,
+        76
+      ],
+      "loose_prior": 86398,
+      "old_fixed_chart": 86301,
+      "old_fixed_axes_atlas": 85522,
+      "old_closed": 85522,
+      "rank": 85409,
+      "new_params": [
+        19,
+        18,
+        20,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 113
+    },
+    {
+      "shape": [
+        34,
+        61,
+        70
+      ],
+      "loose_prior": 65783,
+      "old_fixed_chart": 66196,
+      "old_fixed_axes_atlas": 65861,
+      "old_closed": 65783,
+      "rank": 65671,
+      "new_params": [
+        17,
+        17,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 112
+    },
+    {
+      "shape": [
+        34,
+        61,
+        78
+      ],
+      "loose_prior": 74357,
+      "old_fixed_chart": 74676,
+      "old_fixed_axes_atlas": 74380,
+      "old_closed": 74351,
+      "rank": 74242,
+      "new_params": [
+        17,
+        19,
+        20,
+        8,
+        1
+      ],
+      "basis": 321,
+      "bins": [
+        1,
+        2,
+        7,
+        3,
+        0,
+        10
+      ],
+      "save": 109
+    },
+    {
+      "shape": [
+        32,
+        54,
+        62
+      ],
+      "loose_prior": 50453,
+      "old_fixed_chart": 50034,
+      "old_fixed_axes_atlas": 49957,
+      "old_closed": 49957,
+      "rank": 49850,
+      "new_params": [
+        16,
+        15,
+        16,
+        7,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 107
+    },
+    {
+      "shape": [
+        22,
+        61,
+        68
+      ],
+      "loose_prior": 44757,
+      "old_fixed_chart": 44604,
+      "old_fixed_axes_atlas": 44501,
+      "old_closed": 44501,
+      "rank": 44399,
+      "new_params": [
+        11,
+        16,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 102
+    },
+    {
+      "shape": [
+        42,
+        57,
+        90
+      ],
+      "loose_prior": 94462,
+      "old_fixed_chart": 98420,
+      "old_fixed_axes_atlas": 95461,
+      "old_closed": 94462,
+      "rank": 94360,
+      "new_params": [
+        21,
+        22,
+        23,
+        1,
+        10
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 102
+    },
+    {
+      "shape": [
+        20,
+        61,
+        66
+      ],
+      "loose_prior": 39848,
+      "old_fixed_chart": 39793,
+      "old_fixed_axes_atlas": 39723,
+      "old_closed": 39723,
+      "rank": 39623,
+      "new_params": [
+        10,
+        15,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 100
+    },
+    {
+      "shape": [
+        20,
+        59,
+        70
+      ],
+      "loose_prior": 40920,
+      "old_fixed_chart": 40653,
+      "old_fixed_axes_atlas": 40423,
+      "old_closed": 40423,
+      "rank": 40326,
+      "new_params": [
+        10,
+        17,
+        18,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 97
+    },
+    {
+      "shape": [
+        20,
+        61,
+        70
+      ],
+      "loose_prior": 41822,
+      "old_fixed_chart": 41473,
+      "old_fixed_axes_atlas": 41440,
+      "old_closed": 41440,
+      "rank": 41343,
+      "new_params": [
+        10,
+        17,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 97
+    },
+    {
+      "shape": [
+        22,
+        59,
+        70
+      ],
+      "loose_prior": 44322,
+      "old_fixed_chart": 44582,
+      "old_fixed_axes_atlas": 44337,
+      "old_closed": 44322,
+      "rank": 44225,
+      "new_params": [
+        11,
+        17,
+        18,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 97
+    },
+    {
+      "shape": [
+        46,
+        80,
+        90
+      ],
+      "loose_prior": 137908,
+      "old_fixed_chart": 136132,
+      "old_fixed_axes_atlas": 135425,
+      "old_closed": 135425,
+      "rank": 135328,
+      "new_params": [
+        23,
+        22,
+        23,
+        10,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 97
+    },
+    {
+      "shape": [
+        32,
+        59,
+        70
+      ],
+      "loose_prior": 61200,
+      "old_fixed_chart": 61604,
+      "old_fixed_axes_atlas": 61214,
+      "old_closed": 61200,
+      "rank": 61106,
+      "new_params": [
+        16,
+        17,
+        18,
+        7,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 94
+    },
+    {
+      "shape": [
+        42,
+        75,
+        82
+      ],
+      "loose_prior": 110430,
+      "old_fixed_chart": 109637,
+      "old_fixed_axes_atlas": 109289,
+      "old_closed": 109289,
+      "rank": 109196,
+      "new_params": [
+        21,
+        20,
+        21,
+        10,
+        1
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 93
+    },
+    {
+      "shape": [
+        40,
+        66,
+        74
+      ],
+      "loose_prior": 85936,
+      "old_fixed_chart": 86259,
+      "old_fixed_axes_atlas": 85884,
+      "old_closed": 85884,
+      "rank": 85796,
+      "new_params": [
+        20,
+        18,
+        19,
+        8,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 88
+    },
+    {
+      "shape": [
+        16,
+        61,
+        70
+      ],
+      "loose_prior": 33837,
+      "old_fixed_chart": 33826,
+      "old_fixed_axes_atlas": 33812,
+      "old_closed": 33812,
+      "rank": 33725,
+      "new_params": [
+        8,
+        17,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 87
+    },
+    {
+      "shape": [
+        18,
+        61,
+        94
+      ],
+      "loose_prior": 48583,
+      "old_fixed_chart": 48574,
+      "old_fixed_axes_atlas": 48504,
+      "old_closed": 48504,
+      "rank": 48420,
+      "new_params": [
+        9,
+        23,
+        24,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 84
+    },
+    {
+      "shape": [
+        20,
+        51,
+        70
+      ],
+      "loose_prior": 35492,
+      "old_fixed_chart": 36550,
+      "old_fixed_axes_atlas": 35711,
+      "old_closed": 35492,
+      "rank": 35408,
+      "new_params": [
+        10,
+        17,
+        18,
+        3,
+        6
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 84
+    },
+    {
+      "shape": [
+        22,
+        61,
+        78
+      ],
+      "loose_prior": 50830,
+      "old_fixed_chart": 50731,
+      "old_fixed_axes_atlas": 50678,
+      "old_closed": 50678,
+      "rank": 50594,
+      "new_params": [
+        11,
+        18,
+        21,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 84
+    },
+    {
+      "shape": [
+        44,
+        73,
+        82
+      ],
+      "loose_prior": 113471,
+      "old_fixed_chart": 111896,
+      "old_fixed_axes_atlas": 111416,
+      "old_closed": 111416,
+      "rank": 111333,
+      "new_params": [
+        22,
+        20,
+        21,
+        9,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 83
+    },
+    {
+      "shape": [
+        22,
+        61,
+        70
+      ],
+      "loose_prior": 45768,
+      "old_fixed_chart": 45503,
+      "old_fixed_axes_atlas": 45459,
+      "old_closed": 45459,
+      "rank": 45377,
+      "new_params": [
+        11,
+        17,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 82
+    },
+    {
+      "shape": [
+        42,
+        68,
+        78
+      ],
+      "loose_prior": 96142,
+      "old_fixed_chart": 95234,
+      "old_fixed_axes_atlas": 95117,
+      "old_closed": 95117,
+      "rank": 95038,
+      "new_params": [
+        21,
+        19,
+        20,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 79
+    },
+    {
+      "shape": [
+        16,
+        61,
+        74
+      ],
+      "loose_prior": 35694,
+      "old_fixed_chart": 35641,
+      "old_fixed_axes_atlas": 35615,
+      "old_closed": 35615,
+      "rank": 35538,
+      "new_params": [
+        8,
+        18,
+        19,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 77
+    },
+    {
+      "shape": [
+        20,
+        38,
+        82
+      ],
+      "loose_prior": 31532,
+      "old_fixed_chart": 31463,
+      "old_fixed_axes_atlas": 31460,
+      "old_closed": 31460,
+      "rank": 31383,
+      "new_params": [
+        10,
+        9,
+        10,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 77
+    },
+    {
+      "shape": [
+        20,
+        59,
+        74
+      ],
+      "loose_prior": 42873,
+      "old_fixed_chart": 42937,
+      "old_fixed_axes_atlas": 42748,
+      "old_closed": 42748,
+      "rank": 42673,
+      "new_params": [
+        10,
+        18,
+        19,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 75
+    },
+    {
+      "shape": [
+        32,
+        52,
+        62
+      ],
+      "loose_prior": 48543,
+      "old_fixed_chart": 48980,
+      "old_fixed_axes_atlas": 48877,
+      "old_closed": 48543,
+      "rank": 48469,
+      "new_params": [
+        16,
+        15,
+        16,
+        6,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 74
+    },
+    {
+      "shape": [
+        20,
+        49,
+        70
+      ],
+      "loose_prior": 34422,
+      "old_fixed_chart": 35674,
+      "old_fixed_axes_atlas": 34652,
+      "old_closed": 34422,
+      "rank": 34349,
+      "new_params": [
+        10,
+        17,
+        18,
+        2,
+        7
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 73
+    },
+    {
+      "shape": [
+        42,
+        73,
+        82
+      ],
+      "loose_prior": 108277,
+      "old_fixed_chart": 106846,
+      "old_fixed_axes_atlas": 106257,
+      "old_closed": 106257,
+      "rank": 106184,
+      "new_params": [
+        21,
+        20,
+        21,
+        9,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 73
+    },
+    {
+      "shape": [
+        48,
+        80,
+        90
+      ],
+      "loose_prior": 144218,
+      "old_fixed_chart": 142128,
+      "old_fixed_axes_atlas": 141531,
+      "old_closed": 141531,
+      "rank": 141458,
+      "new_params": [
+        24,
+        22,
+        23,
+        10,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 73
+    },
+    {
+      "shape": [
+        18,
+        61,
+        68
+      ],
+      "loose_prior": 35401,
+      "old_fixed_chart": 35386,
+      "old_fixed_axes_atlas": 35348,
+      "old_closed": 35348,
+      "rank": 35277,
+      "new_params": [
+        9,
+        16,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 71
+    },
+    {
+      "shape": [
+        12,
+        58,
+        82
+      ],
+      "loose_prior": 28724,
+      "old_fixed_chart": 28616,
+      "old_fixed_axes_atlas": 28610,
+      "old_closed": 28610,
+      "rank": 28542,
+      "new_params": [
+        6,
+        14,
+        15,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 68
+    },
+    {
+      "shape": [
+        18,
+        82,
+        82
+      ],
+      "loose_prior": 56843,
+      "old_fixed_chart": 56626,
+      "old_fixed_axes_atlas": 56589,
+      "old_closed": 56589,
+      "rank": 56522,
+      "new_params": [
+        9,
+        20,
+        21,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 67
+    },
+    {
+      "shape": [
+        38,
+        59,
+        74
+      ],
+      "loose_prior": 74417,
+      "old_fixed_chart": 74765,
+      "old_fixed_axes_atlas": 74713,
+      "old_closed": 74417,
+      "rank": 74350,
+      "new_params": [
+        19,
+        18,
+        19,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 67
+    },
+    {
+      "shape": [
+        38,
+        66,
+        74
+      ],
+      "loose_prior": 82718,
+      "old_fixed_chart": 81984,
+      "old_fixed_axes_atlas": 81500,
+      "old_closed": 81500,
+      "rank": 81433,
+      "new_params": [
+        19,
+        18,
+        19,
+        8,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 67
+    },
+    {
+      "shape": [
+        20,
+        61,
+        76
+      ],
+      "loose_prior": 45235,
+      "old_fixed_chart": 45497,
+      "old_fixed_axes_atlas": 45283,
+      "old_closed": 45235,
+      "rank": 45175,
+      "new_params": [
+        10,
+        18,
+        20,
+        8,
+        1
+      ],
+      "basis": 321,
+      "bins": [
+        1,
+        2,
+        7,
+        3,
+        0,
+        10
+      ],
+      "save": 60
+    },
+    {
+      "shape": [
+        36,
+        61,
+        66
+      ],
+      "loose_prior": 65472,
+      "old_fixed_chart": 65688,
+      "old_fixed_axes_atlas": 65584,
+      "old_closed": 65472,
+      "rank": 65414,
+      "new_params": [
+        18,
+        15,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 58
+    },
+    {
+      "shape": [
+        46,
+        82,
+        92
+      ],
+      "loose_prior": 144092,
+      "old_fixed_chart": 142149,
+      "old_fixed_axes_atlas": 140920,
+      "old_closed": 140823,
+      "rank": 140766,
+      "new_params": [
+        23,
+        22,
+        24,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 57
+    },
+    {
+      "shape": [
+        40,
+        66,
+        76
+      ],
+      "loose_prior": 87899,
+      "old_fixed_chart": 87788,
+      "old_fixed_axes_atlas": 86957,
+      "old_closed": 86957,
+      "rank": 86901,
+      "new_params": [
+        20,
+        18,
+        20,
+        8,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 56
+    },
+    {
+      "shape": [
+        42,
+        54,
+        78
+      ],
+      "loose_prior": 78576,
+      "old_fixed_chart": 81769,
+      "old_fixed_axes_atlas": 79779,
+      "old_closed": 78576,
+      "rank": 78520,
+      "new_params": [
+        21,
+        19,
+        20,
+        2,
+        8
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 56
+    },
+    {
+      "shape": [
+        48,
+        66,
+        94
+      ],
+      "loose_prior": 124182,
+      "old_fixed_chart": 128631,
+      "old_fixed_axes_atlas": 126806,
+      "old_closed": 124182,
+      "rank": 124126,
+      "new_params": [
+        24,
+        23,
+        24,
+        3,
+        9
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 56
+    },
+    {
+      "shape": [
+        22,
+        59,
+        68
+      ],
+      "loose_prior": 43315,
+      "old_fixed_chart": 43690,
+      "old_fixed_axes_atlas": 43442,
+      "old_closed": 43315,
+      "rank": 43261,
+      "new_params": [
+        11,
+        16,
+        18,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 54
+    },
+    {
+      "shape": [
+        34,
+        59,
+        66
+      ],
+      "loose_prior": 61025,
+      "old_fixed_chart": 61334,
+      "old_fixed_axes_atlas": 60944,
+      "old_closed": 60944,
+      "rank": 60895,
+      "new_params": [
+        17,
+        16,
+        17,
+        7,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 49
+    },
+    {
+      "shape": [
+        20,
+        38,
+        78
+      ],
+      "loose_prior": 30100,
+      "old_fixed_chart": 30378,
+      "old_fixed_axes_atlas": 30169,
+      "old_closed": 30100,
+      "rank": 30053,
+      "new_params": [
+        10,
+        9,
+        10,
+        9,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 47
+    },
+    {
+      "shape": [
+        12,
+        82,
+        82
+      ],
+      "loose_prior": 40277,
+      "old_fixed_chart": 40142,
+      "old_fixed_axes_atlas": 40096,
+      "old_closed": 40096,
+      "rank": 40050,
+      "new_params": [
+        6,
+        20,
+        21,
+        11,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 46
+    },
+    {
+      "shape": [
+        38,
+        68,
+        80
+      ],
+      "loose_prior": 90022,
+      "old_fixed_chart": 90641,
+      "old_fixed_axes_atlas": 90212,
+      "old_closed": 90022,
+      "rank": 89978,
+      "new_params": [
+        19,
+        19,
+        21,
+        9,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 44
+    },
+    {
+      "shape": [
+        20,
+        57,
+        70
+      ],
+      "loose_prior": 39167,
+      "old_fixed_chart": 39673,
+      "old_fixed_axes_atlas": 39395,
+      "old_closed": 39167,
+      "rank": 39128,
+      "new_params": [
+        10,
+        17,
+        18,
+        6,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 39
+    },
+    {
+      "shape": [
+        20,
+        33,
+        92
+      ],
+      "loose_prior": 30756,
+      "old_fixed_chart": 30952,
+      "old_fixed_axes_atlas": 30777,
+      "old_closed": 30756,
+      "rank": 30717,
+      "new_params": [
+        10,
+        22,
+        24,
+        4,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 39
+    },
+    {
+      "shape": [
+        20,
+        33,
+        94
+      ],
+      "loose_prior": 31280,
+      "old_fixed_chart": 31474,
+      "old_fixed_axes_atlas": 31302,
+      "old_closed": 31280,
+      "rank": 31241,
+      "new_params": [
+        10,
+        23,
+        24,
+        4,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 39
+    },
+    {
+      "shape": [
+        24,
+        61,
+        78
+      ],
+      "loose_prior": 53535,
+      "old_fixed_chart": 53648,
+      "old_fixed_axes_atlas": 53597,
+      "old_closed": 53535,
+      "rank": 53496,
+      "new_params": [
+        12,
+        18,
+        21,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 39
+    },
+    {
+      "shape": [
+        50,
+        66,
+        94
+      ],
+      "loose_prior": 130428,
+      "old_fixed_chart": 135048,
+      "old_fixed_axes_atlas": 133117,
+      "old_closed": 130428,
+      "rank": 130390,
+      "new_params": [
+        25,
+        23,
+        24,
+        3,
+        9
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 38
+    },
+    {
+      "shape": [
+        12,
+        46,
+        61
+      ],
+      "loose_prior": 17491,
+      "old_fixed_chart": 17498,
+      "old_fixed_axes_atlas": 17470,
+      "old_closed": 17461,
+      "rank": 17426,
+      "new_params": [
+        6,
+        11,
+        12,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 35
+    },
+    {
+      "shape": [
+        22,
+        61,
+        74
+      ],
+      "loose_prior": 48046,
+      "old_fixed_chart": 48076,
+      "old_fixed_axes_atlas": 47984,
+      "old_closed": 47984,
+      "rank": 47951,
+      "new_params": [
+        11,
+        18,
+        19,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 33
+    },
+    {
+      "shape": [
+        44,
+        73,
+        84
+      ],
+      "loose_prior": 114762,
+      "old_fixed_chart": 113709,
+      "old_fixed_axes_atlas": 112671,
+      "old_closed": 112671,
+      "rank": 112638,
+      "new_params": [
+        22,
+        20,
+        22,
+        9,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 33
+    },
+    {
+      "shape": [
+        12,
+        38,
+        94
+      ],
+      "loose_prior": 21780,
+      "old_fixed_chart": 21937,
+      "old_fixed_axes_atlas": 21749,
+      "old_closed": 21749,
+      "rank": 21720,
+      "new_params": [
+        6,
+        23,
+        24,
+        4,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 29
+    },
+    {
+      "shape": [
+        22,
+        59,
+        82
+      ],
+      "loose_prior": 51955,
+      "old_fixed_chart": 52314,
+      "old_fixed_axes_atlas": 52023,
+      "old_closed": 51955,
+      "rank": 51927,
+      "new_params": [
+        11,
+        20,
+        21,
+        7,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 28
+    },
+    {
+      "shape": [
+        20,
+        61,
+        74
+      ],
+      "loose_prior": 43878,
+      "old_fixed_chart": 43784,
+      "old_fixed_axes_atlas": 43704,
+      "old_closed": 43704,
+      "rank": 43677,
+      "new_params": [
+        10,
+        18,
+        19,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 27
+    },
+    {
+      "shape": [
+        52,
+        87,
+        94
+      ],
+      "loose_prior": 174299,
+      "old_fixed_chart": 172986,
+      "old_fixed_axes_atlas": 172409,
+      "old_closed": 172409,
+      "rank": 172382,
+      "new_params": [
+        26,
+        23,
+        24,
+        11,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 27
+    },
+    {
+      "shape": [
+        14,
+        61,
+        94
+      ],
+      "loose_prior": 40817,
+      "old_fixed_chart": 40959,
+      "old_fixed_axes_atlas": 40885,
+      "old_closed": 40817,
+      "rank": 40795,
+      "new_params": [
+        7,
+        23,
+        24,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 22
+    },
+    {
+      "shape": [
+        38,
+        66,
+        80
+      ],
+      "loose_prior": 88309,
+      "old_fixed_chart": 88730,
+      "old_fixed_axes_atlas": 88145,
+      "old_closed": 88145,
+      "rank": 88124,
+      "new_params": [
+        19,
+        19,
+        21,
+        8,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 21
+    },
+    {
+      "shape": [
+        44,
+        73,
+        90
+      ],
+      "loose_prior": 120691,
+      "old_fixed_chart": 119874,
+      "old_fixed_axes_atlas": 119533,
+      "old_closed": 119533,
+      "rank": 119512,
+      "new_params": [
+        22,
+        22,
+        23,
+        9,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 21
+    },
+    {
+      "shape": [
+        22,
+        46,
+        78
+      ],
+      "loose_prior": 39026,
+      "old_fixed_chart": 39392,
+      "old_fixed_axes_atlas": 39237,
+      "old_closed": 39026,
+      "rank": 39008,
+      "new_params": [
+        11,
+        11,
+        12,
+        9,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 18
+    },
+    {
+      "shape": [
+        12,
+        38,
+        61
+      ],
+      "loose_prior": 14455,
+      "old_fixed_chart": 14482,
+      "old_fixed_axes_atlas": 14478,
+      "old_closed": 14455,
+      "rank": 14438,
+      "new_params": [
+        6,
+        9,
+        10,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 17
+    },
+    {
+      "shape": [
+        22,
+        57,
+        68
+      ],
+      "loose_prior": 41850,
+      "old_fixed_chart": 42507,
+      "old_fixed_axes_atlas": 42141,
+      "old_closed": 41850,
+      "rank": 41834,
+      "new_params": [
+        11,
+        16,
+        18,
+        6,
+        3
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 16
+    },
+    {
+      "shape": [
+        42,
+        73,
+        88
+      ],
+      "loose_prior": 114978,
+      "old_fixed_chart": 114969,
+      "old_fixed_axes_atlas": 114216,
+      "old_closed": 114216,
+      "rank": 114202,
+      "new_params": [
+        21,
+        21,
+        23,
+        9,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 14
+    },
+    {
+      "shape": [
+        36,
+        51,
+        70
+      ],
+      "loose_prior": 58276,
+      "old_fixed_chart": 60073,
+      "old_fixed_axes_atlas": 58532,
+      "old_closed": 58276,
+      "rank": 58264,
+      "new_params": [
+        18,
+        17,
+        18,
+        3,
+        6
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 12
+    },
+    {
+      "shape": [
+        48,
+        80,
+        92
+      ],
+      "loose_prior": 146564,
+      "old_fixed_chart": 144184,
+      "old_fixed_axes_atlas": 142929,
+      "old_closed": 142929,
+      "rank": 142918,
+      "new_params": [
+        24,
+        22,
+        24,
+        10,
+        2
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 11
+    },
+    {
+      "shape": [
+        18,
+        61,
+        70
+      ],
+      "loose_prior": 35952,
+      "old_fixed_chart": 36034,
+      "old_fixed_axes_atlas": 36013,
+      "old_closed": 35952,
+      "rank": 35943,
+      "new_params": [
+        9,
+        17,
+        18,
+        8,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 9
+    },
+    {
+      "shape": [
+        38,
+        66,
+        78
+      ],
+      "loose_prior": 86419,
+      "old_fixed_chart": 86053,
+      "old_fixed_axes_atlas": 85441,
+      "old_closed": 85441,
+      "rank": 85432,
+      "new_params": [
+        19,
+        19,
+        20,
+        8,
+        2
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 9
+    },
+    {
+      "shape": [
+        16,
+        40,
+        70
+      ],
+      "loose_prior": 22995,
+      "old_fixed_chart": 23158,
+      "old_fixed_axes_atlas": 23072,
+      "old_closed": 22995,
+      "rank": 22988,
+      "new_params": [
+        8,
+        17,
+        18,
+        5,
+        1
+      ],
+      "basis": 69,
+      "bins": [
+        2,
+        4,
+        4,
+        1,
+        2,
+        10
+      ],
+      "save": 7
+    },
+    {
+      "shape": [
+        18,
+        46,
+        82
+      ],
+      "loose_prior": 33274,
+      "old_fixed_chart": 33404,
+      "old_fixed_axes_atlas": 33336,
+      "old_closed": 33274,
+      "rank": 33273,
+      "new_params": [
+        9,
+        11,
+        12,
+        11,
+        1
+      ],
+      "basis": 296,
+      "bins": [
+        0,
+        4,
+        6,
+        3,
+        0,
+        10
+      ],
+      "save": 1
+    },
+    {
+      "shape": [
+        42,
+        68,
+        82
+      ],
+      "loose_prior": 101047,
+      "old_fixed_chart": 99200,
+      "old_fixed_axes_atlas": 99107,
+      "old_closed": 99107,
+      "rank": 99106,
+      "new_params": [
+        21,
+        20,
+        21,
+        9,
+        1
+      ],
+      "basis": 28,
+      "bins": [
+        0,
+        6,
+        4,
+        0,
+        6,
+        7
+      ],
+      "save": 1
+    }
+  ],
+  "secs": 95.70480275154114
+}

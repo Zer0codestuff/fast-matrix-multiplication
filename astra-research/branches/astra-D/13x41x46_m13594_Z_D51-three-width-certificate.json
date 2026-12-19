@@ -1,0 +1,289 @@
+{
+  "shape": [
+    13,
+    41,
+    46
+  ],
+  "old": 13621,
+  "new": 13594,
+  "savings": 27,
+  "coordinate_control": 13616,
+  "strict_unimodular_gain": 22,
+  "outer_id": 6,
+  "permutation": [
+    0,
+    1,
+    2
+  ],
+  "source": {
+    "shape": [
+      2,
+      3,
+      3
+    ],
+    "rank": 15,
+    "source": "Hopcroft-Kerr 1971 (constructive, this work)",
+    "file": "constructed/section3/2x3x3-r15-hk71-d169dc7.json",
+    "checks": 18
+  },
+  "partition": [
+    [
+      7,
+      6
+    ],
+    [
+      15,
+      14,
+      12
+    ],
+    [
+      16,
+      15,
+      15
+    ]
+  ],
+  "gauges": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ]
+  ],
+  "leaf_histogram": [
+    [
+      [
+        6,
+        12,
+        16
+      ],
+      1,
+      736
+    ],
+    [
+      [
+        6,
+        14,
+        15
+      ],
+      1,
+      814
+    ],
+    [
+      [
+        6,
+        14,
+        16
+      ],
+      1,
+      864
+    ],
+    [
+      [
+        6,
+        15,
+        15
+      ],
+      2,
+      868
+    ],
+    [
+      [
+        6,
+        15,
+        16
+      ],
+      1,
+      912
+    ],
+    [
+      [
+        7,
+        12,
+        15
+      ],
+      3,
+      815
+    ],
+    [
+      [
+        7,
+        14,
+        15
+      ],
+      3,
+      952
+    ],
+    [
+      [
+        7,
+        15,
+        16
+      ],
+      3,
+      1077
+    ]
+  ],
+  "determinants": [
+    "1",
+    "-1",
+    "1"
+  ],
+  "source_sha": [
+    "2a72e95aae0a6b446b6ef84a3fc91944f8913a924e79e14851204f9cbf404154",
+    "ad805381376172c94f8d2aa00d139d465a1451b43f054a158b4ed66372abd531",
+    "c01de9f810f92c09e802e2215305385bc554c59f87da0975f3fd134693ce0d68",
+    "95bbbbe9f5798051c845aa279238a4acf85fa8775ac93401ec240ee8c9cf5363",
+    "dd6d5fb1e19a5cbb3c099403abc07498ff7cde17628b8a2606b210c6eca44e6c",
+    "03b75be61f5d32dca052fda1a9b8a8212fd16dc1a5b379da9cb516f3a9a633a0",
+    "665ff6907a13d33b2dd9ba4d23d43242f4cf2ce8a4012a8c30d3ff33b6f831ec",
+    "0414d4fb0af09357efb9651dd5a9cdf161f53fdb7a07c21613881ad84588424f"
+  ],
+  "leaf_inventory": [
+    {
+      "shape": [
+        6,
+        12,
+        16
+      ],
+      "rank": 736,
+      "repetitions": 1,
+      "file": "results/ZT/6x12x16_m736_ZT.json",
+      "sha256": "2a72e95aae0a6b446b6ef84a3fc91944f8913a924e79e14851204f9cbf404154"
+    },
+    {
+      "shape": [
+        6,
+        14,
+        15
+      ],
+      "rank": 814,
+      "repetitions": 1,
+      "file": "results/ZT/6x14x15_m814_ZT.json",
+      "sha256": "ad805381376172c94f8d2aa00d139d465a1451b43f054a158b4ed66372abd531"
+    },
+    {
+      "shape": [
+        6,
+        14,
+        16
+      ],
+      "rank": 864,
+      "repetitions": 1,
+      "file": "results/ZT/6x14x16_m864_ZT.json",
+      "sha256": "c01de9f810f92c09e802e2215305385bc554c59f87da0975f3fd134693ce0d68"
+    },
+    {
+      "shape": [
+        6,
+        15,
+        15
+      ],
+      "rank": 868,
+      "repetitions": 2,
+      "file": "results/ZT/6x15x15_m868_ZT.json",
+      "sha256": "95bbbbe9f5798051c845aa279238a4acf85fa8775ac93401ec240ee8c9cf5363"
+    },
+    {
+      "shape": [
+        6,
+        15,
+        16
+      ],
+      "rank": 912,
+      "repetitions": 1,
+      "file": "known/avivorly/6x15x16_m912_Z.json",
+      "sha256": "dd6d5fb1e19a5cbb3c099403abc07498ff7cde17628b8a2606b210c6eca44e6c"
+    },
+    {
+      "shape": [
+        7,
+        12,
+        15
+      ],
+      "rank": 815,
+      "repetitions": 3,
+      "file": "results/ZT/7x12x15_m815_ZT.json",
+      "sha256": "03b75be61f5d32dca052fda1a9b8a8212fd16dc1a5b379da9cb516f3a9a633a0"
+    },
+    {
+      "shape": [
+        7,
+        14,
+        15
+      ],
+      "rank": 952,
+      "repetitions": 3,
+      "file": "results/ZT/7x14x15_m952_ZT.json",
+      "sha256": "665ff6907a13d33b2dd9ba4d23d43242f4cf2ce8a4012a8c30d3ff33b6f831ec"
+    },
+    {
+      "shape": [
+        7,
+        15,
+        16
+      ],
+      "rank": 1077,
+      "repetitions": 3,
+      "file": "known/avivorly/7x15x16_m1077_Z.json",
+      "sha256": "0414d4fb0af09357efb9651dd5a9cdf161f53fdb7a07c21613881ad84588424f"
+    }
+  ],
+  "rank_exact": 13594,
+  "counts_per_outer_term": {
+    "0": 912,
+    "1": 1077,
+    "2": 815,
+    "3": 736,
+    "4": 868,
+    "5": 952,
+    "6": 868,
+    "7": 815,
+    "8": 1077,
+    "9": 814,
+    "10": 815,
+    "11": 952,
+    "12": 864,
+    "13": 952,
+    "14": 1077
+  },
+  "sha_uncompressed": "282f259e28ce1913fa7c65b33c79fd4bc048db6034e88b37d7f7fd9b5c57b6ac"
+}

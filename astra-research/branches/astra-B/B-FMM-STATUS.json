@@ -1,5 +1,5 @@
 {
-  "category": "Exact local additive-compiler upper bounds; no rank change and no observed performance claim.",
+  "category": "Exact local rank/circuit upper bounds with scoped matched comparisons; no observed wall-clock claim.",
   "private_rectangular": [
     {
       "shape": "13x14x14",
@@ -129,5 +129,1058 @@
     "heterogeneous_rectangular_leaf_scope": "physical splits+crops; anisotropic classical tiles with sides 2..12 and aspect at most 2, all feasible isotropic sides; pinned literature base seeds and same grammar both runs",
     "ledger": "ARITHMETIC-CROP-SPLIT-B60-ANISOTROPIC-N256.json.gz",
     "public_runtime_claim": false
+  },
+  "odd_E35_compiler": {
+    "explicit_fill": "E35-ODD-ARITHMETIC.md",
+    "gates_per_axis": "5d-6",
+    "independent_fill_comparisons": "E35-ODD-EXPLICIT-FILL-CHECKS.json",
+    "uniform_steiner_linear_upper": "(53/8)r+O(d^2)",
+    "witnesses": [
+      {
+        "file": "E35-ODD-ADJOINT-n33-mask01.json",
+        "shape": [
+          32,
+          32,
+          33
+        ],
+        "rank": 14753,
+        "linear": 121303,
+        "exact_Q_checks": 3168
+      },
+      {
+        "file": "E35-ODD-ADJOINT-n51-mask0.json",
+        "shape": [
+          50,
+          51,
+          51
+        ],
+        "rank": 52152,
+        "linear": 398247,
+        "exact_Q_checks": 7650
+      },
+      {
+        "file": "E37-ODD-ARITHMETIC-n33-axis0.json",
+        "shape": [
+          31,
+          32,
+          33
+        ],
+        "rank": 14669,
+        "linear": 118615,
+        "exact_Q_checks": 3069
+      }
+    ],
+    "closures": [
+      {
+        "file": "E35-ODD-ARITHMETIC-CLOSURE-208-b1.json.gz",
+        "b": 1,
+        "cap": 208,
+        "improved": 0,
+        "volume": 1521520,
+        "top": []
+      },
+      {
+        "file": "E35-ODD-ARITHMETIC-CLOSURE-208-b16.json.gz",
+        "b": 16,
+        "cap": 208,
+        "improved": 1075080,
+        "volume": 1521520,
+        "top": [
+          {
+            "shape": [
+              160,
+              203,
+              208
+            ],
+            "saving": 1024892,
+            "norm": 94579757,
+            "reference": 95604649,
+            "rank": 2485507,
+            "linear": 17495760
+          }
+        ]
+      },
+      {
+        "file": "E35-ODD-ARITHMETIC-CLOSURE-208-b2.json.gz",
+        "b": 2,
+        "cap": 208,
+        "improved": 245932,
+        "volume": 1521520,
+        "top": [
+          {
+            "shape": [
+              207,
+              208,
+              208
+            ],
+            "saving": 551232,
+            "norm": 21373536,
+            "reference": 21924768,
+            "rank": 3872384,
+            "linear": 9713328
+          }
+        ]
+      },
+      {
+        "file": "E35-ODD-ARITHMETIC-CLOSURE-208-b4.json.gz",
+        "b": 4,
+        "cap": 208,
+        "improved": 714782,
+        "volume": 1521520,
+        "top": [
+          {
+            "shape": [
+              208,
+              208,
+              208
+            ],
+            "saving": 558848,
+            "norm": 36276000,
+            "reference": 36834848,
+            "rank": 3473904,
+            "linear": 11915408
+          }
+        ]
+      },
+      {
+        "file": "E35-ODD-ARITHMETIC-CLOSURE-208-b8.json.gz",
+        "b": 8,
+        "cap": 208,
+        "improved": 983702,
+        "volume": 1521520,
+        "top": [
+          {
+            "shape": [
+              111,
+              208,
+              208
+            ],
+            "saving": 627068,
+            "norm": 37976367,
+            "reference": 38603435,
+            "rank": 1783323,
+            "linear": 11203434
+          }
+        ]
+      }
+    ]
+  },
+  "E33_E32_nonlocal_hybrid": {
+    "proof": "E33-E32-HYBRID.md",
+    "native_m96_rank": 2949769,
+    "hybrid_m96_rank": 2881985,
+    "hybrid_linear_upper": 19786295,
+    "native_linear_upper": 20131109,
+    "closure_m96_rank": 2505744,
+    "closure_improvements_at_208": 0
+  },
+  "odd_e42_pi": {
+    "proof": "E42-PI-COMPLETE-UNIFORM.md",
+    "scope": "E40 clean-A, E41 2-leg cubic, tau 2d+1 odd; zero-cohort rank upper bound, not a literature record",
+    "saving_uniform": "l*(d-k-1)",
+    "certificates": [
+      {
+        "shape": [
+          31,
+          31,
+          33
+        ],
+        "rank": 14544,
+        "linear": 118296,
+        "exact_brent": 1005714369,
+        "archive": "31x31x33_m14544_Q_E40-pi-clean.txt.gz",
+        "sha256": "37761cc08405343bedd8f9d9f508d1f734ef0f81fe0acf85624c96b9b1ab1b70"
+      },
+      {
+        "shape": [
+          29,
+          29,
+          33
+        ],
+        "rank": 14122,
+        "linear": 114818,
+        "exact_brent": 770229009,
+        "archive": "29x29x33_m14122_Q_E40-pi-clean.txt.gz",
+        "sha256": "c6d2bd2dcdc0ac1aacb6ffce0656bd83fb5427aabe089cc4a3b9f81090a00cdc"
+      }
+    ],
+    "block_trials_each": 3
+  },
+  "odd_e43_two_pi": {
+    "proof": "E43-TWO-PI-COMPLETE-UNIFORM.md",
+    "saving_uniform": "(k+l)*(d-k-1)",
+    "rank_closure_cap128": {
+      "improved": 21351,
+      "total": 357760,
+      "direct": 138,
+      "saved_products_total": 2499015
+    },
+    "archive_prefixes": [
+      "31x31x33_m14530",
+      "29x29x33_m14086",
+      "29x32x33_m14403",
+      "20x32x33_m12813",
+      "45x45x47_m39884",
+      "17x18x21_m3873",
+      "9x9x11_m692"
+    ]
+  },
+  "odd_e44_balanced_triangle_arithmetic": {
+    "proof": "E44-BALANCED-TRIANGLE-CIRCUITS.md",
+    "product_rank_unchanged": true,
+    "exact_linear_examples": [
+      [
+        3873,
+        34454,
+        33916
+      ],
+      [
+        14086,
+        114497,
+        113464
+      ],
+      [
+        14403,
+        116640,
+        115544
+      ],
+      [
+        12813,
+        104940,
+        102662
+      ]
+    ],
+    "scoped_arithmetic_ratio_maximal_two_cuts": "(17/3)r+O(d^2) linear operations only, not a global-best assertion"
+  },
+  "odd_e51_pi_gamma": {
+    "proof": "B-E51-REVERSE-GAP-ARITHMETIC.md",
+    "prior_rank": 14936,
+    "verified_rank": 14935,
+    "linear": 118076,
+    "checked_Brent_equations": 997359561,
+    "noncommuting_block_trials": 3,
+    "adaptive_cap64": {
+      "improved": 547,
+      "direct": 85,
+      "total": 45760,
+      "aggregate_savings": 568
+    },
+    "exact_coefficient_envelope_worst_case_percent_decrease": 25.3458
+  },
+  "odd_selected_nonlocal_bulk": {
+    "proof": "B-SELECTED-CUBE-PIVOT-BULK.md",
+    "core": "2 squares or one rectangular plus 5 products per directed edge; virtual trim 4; usual-color crop one square plus 2 rebates",
+    "cube_native_verified": [
+      [
+        22,
+        22,
+        37,
+        15291
+      ],
+      [
+        20,
+        20,
+        33,
+        11269
+      ],
+      [
+        14,
+        14,
+        15,
+        3283
+      ],
+      [
+        20,
+        20,
+        21,
+        10045
+      ]
+    ],
+    "adaptive_scope_improvements": 0
+  },
+  "odd_E51_weighted_and_synthetic_C": {
+    "proof": "B-E51-WEIGHTED-COLUMN-AND-SECOND-COMPLETION.md",
+    "uniform_rank_increment_after_pi_gamma": "-k-1",
+    "verified_29x33x33": {
+      "rank": 14931,
+      "linear_upper": 119760,
+      "archive": "29x33x33_m14931_Q_B-E51-synthetic-C-ghost-1.txt.gz",
+      "sha256_uncompressed": "74cb9ea6fd02261ea6b7ca8765128402ee737520334791877c76fa57b276425f",
+      "exact_Brent_equations": 997359561,
+      "noncommuting_block_trials": 3
+    },
+    "weighted_only_comparator": "B-E51-COLUMN-AGGREGATE-CLOSURE-cap64-wide.json",
+    "weighted_only_benchmark": {
+      "scope": "matched E48 first then fixedpoint E45/E49 cap64",
+      "count": 45760,
+      "improved": 552,
+      "native": 84,
+      "rank_delta_sum": 1228
+    },
+    "pair_map_saturation": {
+      "scope": "rank14932 only, H3 mod65521 plus exact Q orbit covariance",
+      "ranks": [
+        5530,
+        5530,
+        5530
+      ]
+    },
+    "coupled_A": {
+      "formula": "R_gamma-d-2k+1",
+      "verified_29x33x33": {
+        "rank": 14914,
+        "linear_upper": 118337,
+        "archive": "29x33x33_m14914_Q_B-E51-synthetic-C-ghost-3-final-structured.txt.gz",
+        "sha256_uncompressed": "4e2703364e997007538e6dc1c0e911ad24e97dca1bb656be276323afb6fe63ec",
+        "exact_Brent_equations": 997359561,
+        "noncommuting_block_trials": 3
+      },
+      "previous_14915_linears": 118279,
+      "previous_comparison": "B-E51-COUPLED-AXCH-CLOSURE-cap64-wide.json",
+      "previous_benchmark": {
+        "count": 45760,
+        "improved": 772,
+        "native": 92,
+        "rank_delta_sum": 13949
+      },
+      "latest_scope": "Final variant has additional incoming low-pair pivot; wider arithmetic and general pair-move work ongoing.",
+      "final_comparison": "B-E51-COUPLED-AXCH-CLOSURE-cap64-wide-final.json",
+      "final_benchmark": {
+        "count": 45760,
+        "improved": 804,
+        "native": 94,
+        "rank_delta_sum": 14984
+      }
+    },
+    "coupled_composition": {
+      "shape": [
+        51,
+        62,
+        62
+      ],
+      "rank": 86133,
+      "linear_upper": 700146,
+      "prior_matched_rank": 86255,
+      "certificate": "B-E51-COMPOSITE-51x62x62-m86133.json",
+      "proof": "B-E51-IRREGULAR-WINOGRAD-OUTER-COST.md",
+      "outer_winograd_linear": 12493,
+      "outer_strassen_linear": 15004,
+      "dense_noncommuting_outputs_per_wrapper": 3162
+    }
+  },
+  "odd_E35_punctured_band": {
+    "scope": "Exact Q projections; cost improves only on a certified zero band, plus full outer compositions, no global records claimed",
+    "rank_formula": "r_E35(d) - d*w, 1<=w<=2d, axis reversal (2,1,0) relative to native source",
+    "proof": "B-E35-STRONG-COLUMN-COHORT-BAND.md",
+    "isolated_strong": [
+      [
+        15,
+        14,
+        14,
+        1660
+      ],
+      [
+        17,
+        16,
+        16,
+        2321
+      ]
+    ],
+    "dual_formula": "r_E35(d) - d*wA -2 min(wC,d) - [wC>=d] with both incident holes on the same long row and cyclic rotation (2,0,1); can swap the incidence roles",
+    "dual_fixture": {
+      "shape": [
+        15,
+        14,
+        14
+      ],
+      "rank": 1645,
+      "masked_equations": 8643600,
+      "archive": "15x14x14_m1645_Q_B-dual-incident-band-14-A0-7-C0-7.txt.gz"
+    },
+    "staircase_fixture": {
+      "shape": [
+        15,
+        14,
+        14
+      ],
+      "rank": 1678,
+      "mask_widths": [
+        3,
+        5,
+        7
+      ],
+      "masked_equations": 8643600,
+      "archive": "15x14x14_m1678_Q_B-multirow-band-217eafbc5c.txt.gz"
+    },
+    "revised_comparison": {
+      "file": "B-E35-STRONG-RAGGED-BAND-REMATCH-CAP64-broad-placements.json",
+      "scope": "same weak band vs strong, incl F05 main baseline and D broad cap96 controls",
+      "shapes": 32,
+      "wins": 10,
+      "unique_extent_cases": 525
+    },
+    "full_exact_verified": [
+      {
+        "shape": [
+          28,
+          44,
+          49
+        ],
+        "rank": 29648,
+        "equations": 3644295424,
+        "archive": "28x44x49_m29648_Q_B-E35-sheared-strong-band-rematch.txt.gz",
+        "sha256_uncompressed": "dff44ba9b69f2ffbb07e737b219cfaa18b4673879210b5486052fe0b8c84395d"
+      },
+      {
+        "shape": [
+          28,
+          44,
+          49
+        ],
+        "rank": 29697,
+        "equations": 3644295424,
+        "archive": "28x44x49_m29697_Q_B-E35-strong-band-rematch.txt.gz",
+        "sha256_uncompressed": "7b09ad9fe04a4cffb1117f11f0ca19e6959aa10e4d2fc09e1bb26269e31fb92c"
+      },
+      {
+        "shape": [
+          28,
+          44,
+          49
+        ],
+        "rank": 29765,
+        "equations": 3644295424,
+        "archive": "28x44x49_m29765_Q_B-E35-band-rematch.txt.gz",
+        "sha256_uncompressed": "13b690568eba3196c31f53089539fae03a18321e185b2ca66535b1c348fcf369"
+      },
+      {
+        "shape": [
+          49,
+          64,
+          39
+        ],
+        "rank": 56265,
+        "equations": 14958268416,
+        "archive": "49x64x39_m56265_Q_B-E35-sheared-strong-band-rematch.txt.gz",
+        "sha256_uncompressed": "b83794113562aa669d3bf7185f18dbb3185d6c8b59fc77aaf137a1a3b4ff40da"
+      },
+      {
+        "shape": [
+          49,
+          64,
+          39
+        ],
+        "rank": 56403,
+        "equations": 14958268416,
+        "archive": "49x64x39_m56403_Q_B-E35-strong-band-rematch.txt.gz",
+        "sha256_uncompressed": "c45aa7403401fc21af217ca5d2980dc93e49f76ec0ee03ce20ffa1813eec48a0"
+      },
+      {
+        "shape": [
+          49,
+          64,
+          39
+        ],
+        "rank": 56450,
+        "equations": 14958268416,
+        "archive": "49x64x39_m56450_Q_B-E35-band-rematch.txt.gz",
+        "sha256_uncompressed": "369490dabd433c4ef6932f5c4ccf7e6e612273cd5297eef43b578df036495689"
+      },
+      {
+        "shape": [
+          49,
+          64,
+          40
+        ],
+        "rank": 56647,
+        "equations": 15735193600,
+        "archive": "49x64x40_m56647_Q_B-E35-sheared-strong-band-rematch.txt.gz",
+        "sha256_uncompressed": "2f4e0ffa5022e857e8738f0648ed41862aeacc5d83831e116bb9bf4592d2cd55"
+      },
+      {
+        "shape": [
+          49,
+          64,
+          40
+        ],
+        "rank": 56740,
+        "equations": 15735193600,
+        "archive": "49x64x40_m56740_Q_B-E35-strong-band-rematch.txt.gz",
+        "sha256_uncompressed": "1545c089d1c56a370a0506340c259125fb3befc246081f4912a89aede0aeed37"
+      },
+      {
+        "shape": [
+          49,
+          64,
+          40
+        ],
+        "rank": 56787,
+        "equations": 15735193600,
+        "archive": "49x64x40_m56787_Q_B-E35-band-grouped-leaf.txt.gz",
+        "sha256_uncompressed": "62bf03cb7f054246e0364d43e636fbc18bee46b91e99f6343f5369603d679e57"
+      },
+      {
+        "shape": [
+          31,
+          49,
+          64
+        ],
+        "rank": 45303,
+        "equations": 9450950656,
+        "archive": "31x49x64_m45303_Q_B-E35-single-outer-band.txt.gz",
+        "sha256_uncompressed": "8681cf8da38226f64019d8ed1345b8aecfd8d652b9bba8ed67bb1b0464371e7a"
+      },
+      {
+        "shape": [
+          33,
+          48,
+          62
+        ],
+        "rank": 45837,
+        "equations": 9644811264,
+        "archive": "33x48x62_m45837_Q_B-E35-single-outer-band.txt.gz",
+        "sha256_uncompressed": "1b580f551657821ebafcf0e1cf85c44705ff3186ad436cfec57799f08393c47e"
+      }
+    ],
+    "native_reproducers": [
+      "export_B_public_band_leaves.py",
+      "materialize_E35_strong_row_band.py",
+      "materialize_E35_dual_incident_bands.py",
+      "materialize_B_E35_band_rematch.py"
+    ],
+    "independent_audit": "../astra-D/audit_B_E35_strong_row_band_layout_result.json",
+    "unpaired_stencil_sweep": {
+      "max_outer_dim": 5,
+      "matched_wins": 4,
+      "raw_ledger": "B-E35-OUTER-MASK-BAND-CAP64-o5.rows",
+      "sources": "B-E35-OUTER-RECTANGULAR-MASKS-sources.json",
+      "wider_gauge_status": "Four direct untransformed wins do not survive broader tested shear baseline"
+    },
+    "broader_grouped_shear_scope": {
+      "comparison": "B-E35-MATCHED-GROUPED-SHEAR-PALETTE-double.json",
+      "mask_causal_wins": [
+        [
+          28,
+          44,
+          49,
+          29750,
+          29648
+        ],
+        [
+          49,
+          64,
+          39,
+          56271,
+          56265
+        ]
+      ],
+      "unpunctured_common": [
+        49,
+        64,
+        40,
+        56647
+      ]
+    },
+    "matched_structured_arithmetic": {
+      "shape": [
+        17,
+        16,
+        16
+      ],
+      "absent_output_coordinates": 8,
+      "weak_products": 2368,
+      "strong_products": 2321,
+      "weak_linears": 21944,
+      "strong_linears": 21913,
+      "exact_brent_checks": 18939904,
+      "certificate": "17x16x16_m2321_Q_B-strong-row-band-hole-16-0-8-rref-structured-cost.json"
+    }
+  },
+  "odd_E35_one_defect_double_cohort": {
+    "proof": "B-E35-ONE-DEFECT-DOUBLE-COHORT-BAND.md",
+    "native": "(2d,2d+1,2d+1)",
+    "formula": "r_E35-one(d)-d(w_B+w_C)-d*[w_C=2d]",
+    "compatibility": "B missing long-axis columns must include the distinguished missing C row along their shared long axis",
+    "standalone_exact": [
+      [
+        16,
+        17,
+        17,
+        2546,
+        2418,
+        21381376
+      ],
+      [
+        38,
+        39,
+        39,
+        24436,
+        24322,
+        3340608804
+      ],
+      [
+        44,
+        45,
+        45,
+        36566,
+        36148,
+        7938810000
+      ]
+    ],
+    "matched_direct_cap96": {
+      "raw": "B-E35-ONE-DEFECT-OUTER-FRONTIER-cap96.json",
+      "wider": "B-E35-ONE-DEFECT-OUTER-FRONTIER-cap96-wider.json",
+      "improved": 285,
+      "improvement_sum": 26742,
+      "largest": [
+        72,
+        87,
+        89,
+        221046,
+        220644
+      ],
+      "scope": "same uneven stencil search and strengthened F08 F14 F44 and F42 F46, plus padding sums products; no claim of global best or optimality"
+    },
+    "uniform_full_composites": {
+      "proof": "B-E35-ONE-DEFECT-UNIFORM-OUTER-COMPOSITES.md",
+      "Winograd": {
+        "shape": "(4d\u22125,4d+1,4d+1), d\u226513",
+        "rank_bound": "(56d^3+300d^2\u221241d\u2212180)/3",
+        "saving_vs_same_wrapper": "6d"
+      },
+      "Strassen": {
+        "shape": "(10h+2,12h+5,12h+3), h\u22655",
+        "rank_bound": "408h^3+1456h^2+1309h+193",
+        "saving_vs_same_wrapper": "6h^2+17h+5"
+      }
+    },
+    "compound_exact": [
+      {
+        "shape": [
+          71,
+          77,
+          77
+        ],
+        "rank": 163799,
+        "certificate": "71x77x77_m163799_Q_B-E35-one-defect-outer-band-hierarchy.json",
+        "hierarchy_noncommuting_checks": 16401
+      },
+      {
+        "shape": [
+          72,
+          89,
+          87
+        ],
+        "evaluated_shape": [
+          72,
+          89,
+          87
+        ],
+        "rank": 220644,
+        "certificate": "72x89x87_m220644_Q_B-E35-one-defect-outer-band-hierarchy.json",
+        "hierarchy_noncommuting_checks": 18792
+      }
+    ],
+    "nested_mask_examples": [
+      [
+        16,
+        17,
+        17,
+        2370
+      ],
+      [
+        16,
+        17,
+        17,
+        2382
+      ]
+    ],
+    "three_band_proof": "B-E35-THREE-INCIDENT-BANDS.md",
+    "three_band_example": [
+      16,
+      17,
+      17,
+      2401
+    ],
+    "nested_mask_comparison": {
+      "archive": "B-E35-NESTED-BAND-OUTER-FRONTIER-cap96.json",
+      "wins": 11,
+      "cases": 336272,
+      "max_gain": 40
+    },
+    "stronger_same_width_shears": {
+      "all_top24_survive": true,
+      "exact_supports": 250,
+      "cases": 288000,
+      "archive": "B-E35-ONE-DEFECT-STRASSEN-SHEAR-PALETTE-top24.json"
+    },
+    "flat_extra": [
+      {
+        "shape": [
+          42,
+          49,
+          49
+        ],
+        "rank": 45115,
+        "equations": 10169108964,
+        "archive": "42x49x49_m45115_Q_B-E35-one-defect-outer-band.txt.gz"
+      }
+    ]
+  },
+  "E51_mask_bands": {
+    "proof": "B-E51-DOUBLE-COHORT-BAND.md",
+    "raw_independent_D": "../astra-D/audit_B_E51_double_cohort_exact_support_result.json",
+    "standalone": [
+      29,
+      33,
+      33,
+      14680
+    ],
+    "stack_with_bond": [
+      26,
+      31,
+      31,
+      12253
+    ],
+    "bounded_comparison": {
+      "file": "B-E51-TWO-COHORT-OUTER-FRONTIER-cap96.json",
+      "wins": 20,
+      "targets": 2448,
+      "rank_cases": 215424,
+      "max_saving": 81
+    }
+  },
+  "latest_masked_and_lifted": {
+    "new_C_lower_outer": [
+      {
+        "shape": [
+          45,
+          61,
+          57
+        ],
+        "rank": 69780,
+        "matched_prior": 69864,
+        "proof": "45x61x57_m69780_Q_B-E35-C-lower-outer-hierarchy.json",
+        "scope": "64 exact outer coefficients, verified exact leaf archives, 7695 noncommuting integration outputs; not globally flattened Brent"
+      },
+      {
+        "shape": [
+          72,
+          89,
+          87
+        ],
+        "rank": 220612,
+        "matched_prior": 221046,
+        "proof": "72x89x87_m220612_Q_B-E35-C-lower-outer-hierarchy.json",
+        "scope": "64 exact outer coefficients, verified exact leaf archives, 18792 noncommuting integration outputs; not globally flattened Brent"
+      },
+      {
+        "shape": [
+          76,
+          81,
+          65
+        ],
+        "rank": 164219,
+        "matched_prior": 164283,
+        "proof": "76x81x65_m164219_Q_B-E35-C-lower-outer-hierarchy.json",
+        "scope": "64 exact outer coefficients, verified exact leaf archives, 14820 noncommuting integration outputs; not globally flattened Brent"
+      },
+      {
+        "shape": [
+          63,
+          65,
+          65
+        ],
+        "rank": 103451,
+        "matched_prior": 103454,
+        "proof": "63x65x65_m103451_Q_B-E35-C-lower-outer-hierarchy.json",
+        "scope": "64 exact outer coefficients, verified exact leaf archives, 12285 noncommuting integration outputs; not globally flattened Brent"
+      }
+    ],
+    "matched_ordinary_fixedpoint": {
+      "direct": 85,
+      "total": 103,
+      "summed_saved": 2089,
+      "certificate": "B-E35-C-LOWER-MATCHED-FIXEDPOINT-cap96.json"
+    },
+    "C_B_flow": {
+      "shape": [
+        16,
+        17,
+        17
+      ],
+      "rank": 2312,
+      "linear": 21961,
+      "rectangle_rank": 2327,
+      "rectangle_linear": 22681,
+      "identity_rank": 2426,
+      "identity_linear": 22175,
+      "scope": "same projected mask; each matched recipe all 21381376 exact coefficients and 3 noncommuting tests",
+      "certificate": "16x17x17_m2312_Q_B-E35-one-defect-coupled-flow-s8-A0x0-B5-8_8_5_2_1-C14x6x6_6_5_4_2-pair-b1_4-c1_4_5_6_3-unit-phasewise-fusion-matched-arithmetic.json"
+    },
+    "DPS48_scope": {
+      "best": 201,
+      "new_work": "7032 one rank-one ternary gauges, and 7633 dyadic butterfly compositions, exact retained candidates; no improvement and no lower bound"
+    },
+    "new_C_lower_recursive": [
+      {
+        "name": "free short",
+        "direct": 116,
+        "total": 138,
+        "summed_saved": 1066,
+        "proof": "B-E35-C-LOWER-FREE-SHORT-MATCHED-FIXEDPOINT-cap96.json"
+      },
+      {
+        "name": "exterior common C",
+        "direct": 42,
+        "total": 56,
+        "summed_saved": 84,
+        "proof": "B-E35-C-LOWER-COLUMN-AGGREGATE-MATCHED-FIXEDPOINT-cap96.json"
+      }
+    ],
+    "dual_flag_and_interleaved": {
+      "proof": "B-DUAL-FLAG-STABILIZER-ARITHMETIC.md",
+      "shape": [
+        16,
+        17,
+        17
+      ],
+      "rank": 2300,
+      "matched_compressed_prefix_rank": 2330,
+      "plain_linear": 21715,
+      "initial_flag_quotient_linear": 19771,
+      "uncompressed_prefix": [
+        2333,
+        19718
+      ],
+      "checks": 21381376,
+      "holes": [
+        22,
+        18,
+        51
+      ],
+      "noncommuting_block_trials": 3,
+      "full_incidence_quotient_linear": 19713,
+      "live_tape_exact_factor_replays": 6900
+    },
+    "full_lower_C_anchor_B_flow": {
+      "proof": "B-E35-FULL-LOWER-ANCHOR-B-FLOW.md",
+      "bounds": [
+        {
+          "shape": [
+            16,
+            17,
+            17
+          ],
+          "rank": 2319,
+          "compressed_control": 2322,
+          "equations": 21381376
+        },
+        {
+          "shape": [
+            24,
+            25,
+            25
+          ],
+          "rank": 6634,
+          "compressed_control": 6646,
+          "equations": 225000000
+        },
+        {
+          "shape": [
+            16,
+            17,
+            17
+          ],
+          "rank": 2373,
+          "scope": "different interior-anchor masks",
+          "equations": 21381376
+        }
+      ]
+    },
+    "partial_anchor": {
+      "proof": "B-E35-PARTIAL-ANCHOR-BRIDGE-AGGREGATES.md",
+      "hierarchy": {
+        "shape": [
+          66,
+          69,
+          53
+        ],
+        "rank": 101874,
+        "matched_same_stencil": 101876,
+        "pinned_previous": 101878,
+        "exact_outer_coefficients": 64,
+        "noncommuting_outputs": 10494,
+        "certificate": "66x69x53_m101874_Q_B-E35-partial-anchor-outer-hierarchy.json"
+      },
+      "local_matches": [
+        {
+          "shape": [
+            16,
+            17,
+            17
+          ],
+          "rank": 2311,
+          "prior": 2315,
+          "scope": "B+C masked, both common-leg compressed"
+        },
+        {
+          "shape": [
+            16,
+            17,
+            17
+          ],
+          "rank": 2272,
+          "prior": 2286,
+          "scope": "different A+B+C masks, both common-leg compressed"
+        }
+      ]
+    }
+  },
+  "latest_paired_cubic": {
+    "note": "B-E35-PAIRED-CUBIC-C-B-MASK-THEOREM.md",
+    "hierarchies": [
+      {
+        "shape": [
+          76,
+          81,
+          65
+        ],
+        "rank": 164213,
+        "matched_earlier_rank": 164219,
+        "manifest": "76x81x65_m164213_Q_B-E35-upper-anchor-outer-hierarchy.json"
+      },
+      {
+        "shape": [
+          78,
+          85,
+          67
+        ],
+        "rank": 182643,
+        "same_stencil_sentinel": 182650,
+        "previous_frozen_scoped_portfolio": 182660,
+        "manifest": "78x85x67_m182643_Q_B-E35-anchor-refined-outer-hierarchy.json"
+      }
+    ],
+    "masked": [
+      {
+        "shape": [
+          32,
+          33,
+          33
+        ],
+        "C": [
+          16,
+          16
+        ],
+        "B": 16,
+        "rank": 13343,
+        "same_holes_prior": 14564
+      },
+      {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "C": [
+          8,
+          14
+        ],
+        "B": 8,
+        "rank": 2145,
+        "same_holes_prior": 2278
+      }
+    ],
+    "scope": "Exact masked witnesses and hierarchical unmasked replays; latest two comparisons are scoped, not literature-global."
+  },
+  "latest_dps48_reachability": {
+    "rank": 48,
+    "best_linear": 201,
+    "finite_excluded_linear": 200,
+    "new_value_limit": 3,
+    "dyadic_exponent_span": 1,
+    "result": "DPS48-JOINT-NOVEL3-EXHAUSTIVE.json"
+  },
+  "full_paired_chart": {
+    "note": "B-E35-FULL-PAIRED-CHART-PRICING.md",
+    "exact_masked": [
+      {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "C": [
+          8,
+          14
+        ],
+        "B": 8,
+        "rank": 2115,
+        "old_cubic": 2145,
+        "old_upper_same_compression": 2248,
+        "canonical_subset_search_count": 2917200,
+        "canonical_only": true,
+        "circuit_products_after_merges": 2106,
+        "circuit_linears": 17538,
+        "circuit_audit": "B-E35-FULL-PAIRED-d8-chart-merged-tape-audit.log",
+        "canonical_pair_ranks_before_merges": [
+          2115,
+          2106,
+          2115
+        ]
+      },
+      {
+        "shape": [
+          32,
+          33,
+          33
+        ],
+        "C": [
+          16,
+          30
+        ],
+        "B": 16,
+        "rank": 12831,
+        "old_cubic": 12985,
+        "rank_minimum_certified": false,
+        "circuit_products": 12831,
+        "circuit_linears": 108136,
+        "previous_matched_linears": 114014
+      }
+    ],
+    "hierarchies": [
+      {
+        "shape": [
+          78,
+          85,
+          67
+        ],
+        "rank": 182604,
+        "prev": 182643,
+        "manifest": "78x85x67_m182604_Q_B-E35-anchor-refined-outer-hierarchy.json"
+      },
+      {
+        "shape": [
+          66,
+          69,
+          53
+        ],
+        "rank": 101869,
+        "prev": 101874,
+        "manifest": "66x69x53_m101869_Q_B-E35-lambda-only-outer-hierarchy.json"
+      },
+      {
+        "shape": [
+          76,
+          81,
+          65
+        ],
+        "rank": 164207,
+        "prev": 164213,
+        "manifest": "76x81x65_m164207_Q_B-E35-lambda-only-outer-hierarchy.json"
+      }
+    ],
+    "uniform_scan": "B-E35-C-REFINED-PALETTE-cap96-budget4.json"
   }
 }

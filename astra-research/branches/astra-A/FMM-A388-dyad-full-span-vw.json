@@ -1,0 +1,25 @@
+{
+  "source": "FMM-A383-dyad-dictionary-complete-vw.json",
+  "pair": "vw",
+  "rank": 331,
+  "nonzero_coordinates": 1808,
+  "known_extra": 149,
+  "found": 1,
+  "status": "complete",
+  "timed_out": false,
+  "baseline_dictionary": 391,
+  "known_imports": [
+    "FMM-A386-dyad-two-component-closure-vw-main.json"
+  ],
+  "transpose": false,
+  "extra_dyads": [
+    [
+      1125899906842624,
+      612499188390830090
+    ]
+  ],
+  "xor_count": 1477,
+  "clauses": 8127,
+  "elapsed": 2.5359113330196124,
+  "scope": "Actual F2 rank-one factors over full mixed dictionary span, via exact XOR equations for pivot-monomial column-space membership. Full factor assignments blocked incrementally; only final UNSAT certifies enumeration complete. All returned dyads independently membership-checked."
+}

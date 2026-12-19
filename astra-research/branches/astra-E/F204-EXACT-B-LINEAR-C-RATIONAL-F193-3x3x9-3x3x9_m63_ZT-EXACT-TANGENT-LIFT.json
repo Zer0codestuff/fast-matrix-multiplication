@@ -1,0 +1,207 @@
+{
+  "records": [
+    {
+      "direction": "complement-62",
+      "proved_by_points": 64,
+      "minor_det_degree": 1,
+      "candidate_parameters": [
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-74",
+      "proved_by_points": 64,
+      "minor_det_degree": 0,
+      "candidate_parameters": []
+    },
+    {
+      "direction": "complement-91",
+      "proved_by_points": 64,
+      "minor_det_degree": 3,
+      "candidate_parameters": [
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-106",
+      "proved_by_points": 64,
+      "minor_det_degree": 5,
+      "candidate_parameters": [
+        {
+          "param": "-1",
+          "source_solve": false
+        },
+        {
+          "param": "-1/2",
+          "source_solve": false
+        },
+        {
+          "param": "1",
+          "source_solve": true,
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "direction": "complement-62-1*74",
+      "proved_by_points": 64,
+      "minor_det_degree": 1,
+      "candidate_parameters": [
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-62+1*74",
+      "proved_by_points": 64,
+      "minor_det_degree": 1,
+      "candidate_parameters": [
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-62-1*91",
+      "proved_by_points": 64,
+      "minor_det_degree": 2,
+      "candidate_parameters": [
+        {
+          "param": "-1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-62+1*91",
+      "proved_by_points": 64,
+      "minor_det_degree": 3,
+      "candidate_parameters": [
+        {
+          "param": "1/2",
+          "source_solve": false
+        },
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-62-1*106",
+      "proved_by_points": 64,
+      "minor_det_degree": 6,
+      "candidate_parameters": [
+        {
+          "param": "-1",
+          "source_solve": true,
+          "rank": 63
+        },
+        {
+          "param": "1/2",
+          "source_solve": false
+        },
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-62+1*106",
+      "proved_by_points": 64,
+      "minor_det_degree": 6,
+      "candidate_parameters": [
+        {
+          "param": "-1",
+          "source_solve": false
+        },
+        {
+          "param": "-1/2",
+          "source_solve": false
+        },
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-74-1*91",
+      "proved_by_points": 64,
+      "minor_det_degree": 3,
+      "candidate_parameters": [
+        {
+          "param": "-1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-74+1*91",
+      "proved_by_points": 64,
+      "minor_det_degree": 3,
+      "candidate_parameters": [
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-91-1*106",
+      "proved_by_points": 64,
+      "minor_det_degree": 8,
+      "candidate_parameters": [
+        {
+          "param": "-1",
+          "source_solve": true,
+          "rank": 63
+        },
+        {
+          "param": "1/2",
+          "source_solve": false
+        },
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    },
+    {
+      "direction": "complement-91+1*106",
+      "proved_by_points": 64,
+      "minor_det_degree": 8,
+      "candidate_parameters": [
+        {
+          "param": "-1",
+          "source_solve": false
+        },
+        {
+          "param": "-1/2",
+          "source_solve": false
+        },
+        {
+          "param": "1",
+          "source_solve": false
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "tried nonzero distinct directions": 41,
+    "certified rational families": 14,
+    "fast inconsistency": 27
+  },
+  "best": 63,
+  "scope": "Finite tangent direction menu. For each proven B-linear line exact generic identity follows from 64 distinct full-rank consistency witnesses, since all augmented 64-row minors have degree at most63 with the target column constant. All exceptional rational deletion parameters checked via a chosen maximal determinant and one C numerator per term."
+}

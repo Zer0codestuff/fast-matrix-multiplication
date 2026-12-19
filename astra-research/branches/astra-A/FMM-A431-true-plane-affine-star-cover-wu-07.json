@@ -1,0 +1,66 @@
+{
+  "source": "FMM-A429-two-hard-planes-export-wu-07-export.json",
+  "candidate": 7,
+  "grade": "any",
+  "groups": [
+    {
+      "grade": 0,
+      "axis": 0,
+      "center": 144115188075855872,
+      "ref": 4398046511232,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 0,
+      "axis": 0,
+      "center": 145241088519569408,
+      "ref": 4398046511232,
+      "dimension": 0,
+      "size": 1
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 4611688767206473728,
+      "ref": 4398046511232,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 4612814667650187264,
+      "ref": 256,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 4755804024001806336,
+      "ref": 128,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 2,
+      "axis": 1,
+      "center": 4398046511232,
+      "ref": 4755803955282329600,
+      "dimension": 1,
+      "size": 2
+    }
+  ],
+  "dictionary": 70,
+  "slots": 19,
+  "target_rank": 12,
+  "ambient_rank": 24,
+  "variables": 1544,
+  "cnf": 2497,
+  "xors": 324,
+  "status": "unsat",
+  "witness": null,
+  "elapsed": 0.096557999990182,
+  "scope": "Every exterior atom belongs to a verified complete affine star. In a shortest cover with minimum exterior count the atoms in each coset are a matching, since their same-star differences are inside S. One affine parameter vector per star suffices. Shared outside quotient equation says sums of opposite-mode coefficient words in the three nonzero classes coincide. The previously excluded original pair-only cover forces at least one atom of the new class. Any positive is reexpanded to the full binary multiplication tensor."
+}

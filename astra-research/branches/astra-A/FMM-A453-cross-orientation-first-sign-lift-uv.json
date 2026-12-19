@@ -1,0 +1,18 @@
+{
+  "source": "FMM-A450-optimal-cross-orientation-covers-uv-BINARY-RANK313-00.json",
+  "target": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "fixed_w": false,
+  "sign_variables": 4998,
+  "parity_equation_rank": 4876,
+  "parity_conflict": null,
+  "free_sign_bits": 122,
+  "locality_optimization": [],
+  "locality_bound": null,
+  "distinct_nontrivial_sign_count_constraints": 96,
+  "constant_rows": 18434,
+  "status": "sat",
+  "ternary_exact": [
+    "FMM-A453-cross-orientation-first-sign-lift-uv-TERNARY-EXACT-0.json"
+  ],
+  "scope": "All ternary sign assignments on the exact binary support, with chosen signs fixing product gauge only. Entire tensor checked over Z for each answer. W literal signs optional."
+}

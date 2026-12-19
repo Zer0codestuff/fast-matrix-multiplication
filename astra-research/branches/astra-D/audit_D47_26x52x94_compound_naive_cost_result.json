@@ -1,0 +1,43 @@
+{
+  "shape": [
+    26,
+    52,
+    94
+  ],
+  "cases": [
+    {
+      "name": "baseline",
+      "products": 58721,
+      "all_active": true,
+      "mode_support_counts": [
+        9848848,
+        42900906,
+        21546646
+      ],
+      "mode_naive_additions": [
+        9790127,
+        42842185,
+        21544202
+      ],
+      "total_naive_additions": 74176514
+    },
+    {
+      "name": "dyadic_transvection",
+      "products": 58721,
+      "all_active": true,
+      "mode_support_counts": [
+        9090930,
+        34718430,
+        19655381
+      ],
+      "mode_naive_additions": [
+        9032209,
+        34659709,
+        19652937
+      ],
+      "total_naive_additions": 63344855
+    }
+  ],
+  "savings": 10831659,
+  "scope": "Summed supports of each physical factor via exact weighted block occupancies. One signed sum per factor; no common subexpression sharing, no scalar-operation allowance counted."
+}

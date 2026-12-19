@@ -1,0 +1,138 @@
+{
+  "source": "../../../.local/ref/FastMatrixMultiplication/schemes/known/tensor/3x3x8_tensor.mpl",
+  "results": [
+    {
+      "axis": 0,
+      "planes": 896260,
+      "minweight": 15,
+      "minweight_planes": [
+        [
+          729,
+          2187
+        ]
+      ],
+      "hist": [
+        [
+          15,
+          1
+        ],
+        [
+          31,
+          18
+        ],
+        [
+          32,
+          15
+        ],
+        [
+          35,
+          54
+        ],
+        [
+          36,
+          40
+        ],
+        [
+          38,
+          120
+        ],
+        [
+          40,
+          10836
+        ],
+        [
+          43,
+          450
+        ],
+        [
+          47,
+          2118
+        ],
+        [
+          49,
+          3024
+        ],
+        [
+          51,
+          263240
+        ],
+        [
+          53,
+          7152
+        ],
+        [
+          55,
+          609192
+        ]
+      ],
+      "all_q_colour_split_lower": 60
+    },
+    {
+      "axis": 1,
+      "planes": 896260,
+      "minweight": 15,
+      "minweight_planes": [
+        [
+          729,
+          2187
+        ]
+      ],
+      "hist": [
+        [
+          15,
+          1
+        ],
+        [
+          31,
+          18
+        ],
+        [
+          32,
+          15
+        ],
+        [
+          35,
+          54
+        ],
+        [
+          36,
+          40
+        ],
+        [
+          38,
+          120
+        ],
+        [
+          40,
+          10836
+        ],
+        [
+          43,
+          450
+        ],
+        [
+          47,
+          2118
+        ],
+        [
+          49,
+          3024
+        ],
+        [
+          51,
+          263240
+        ],
+        [
+          53,
+          7152
+        ],
+        [
+          55,
+          609192
+        ]
+      ],
+      "all_q_colour_split_lower": 60
+    }
+  ],
+  "scope": "For distinct output lines of exact rational rank55 recipe, each grouped matrix H has rank1. Splitting one private axis into four inner planes costs one term per nonzero restriction of H. Any rational E saturates to dimension2 at 3; projective incidence contraction can only lose, never add signs support rank. Therefore 4 times the minimal F3 plane weight bounds all rational one-sided splitting, even when separate rational planes reduce with overlaps. Explicitly not a lower bound for arbitrary rank algorithms."
+}

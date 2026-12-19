@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "source": "Z/3x3x9_m63_Z.json",
+      "orientation": [
+        3,
+        3,
+        9
+      ],
+      "baseline": 63,
+      "after": 63,
+      "groups": 36,
+      "group_sizes": {
+        "2": 27,
+        "1": 9
+      },
+      "moves": [],
+      "stats": [
+        {
+          "independent": {
+            "cases": 4536,
+            "feasible": 0,
+            "seconds": 133.92425883299438
+          },
+          "designated": {
+            "cases": 0,
+            "feasible": 0,
+            "seconds": 0.45006004098104313
+          },
+          "multi": {
+            "cases": 0,
+            "feasible": 0,
+            "seconds": 0.4261830839968752
+          }
+        }
+      ]
+    },
+    {
+      "source": "Z/3x3x9_m63_Z.json",
+      "orientation": [
+        3,
+        9,
+        3
+      ],
+      "baseline": 63,
+      "after": 63,
+      "groups": 63,
+      "group_sizes": {
+        "1": 63
+      },
+      "moves": [],
+      "stats": [
+        {
+          "independent": {
+            "cases": 7884,
+            "feasible": 0,
+            "seconds": 606.2997411249962
+          },
+          "designated": {
+            "cases": 3348,
+            "feasible": 0,
+            "seconds": 378.5735017080151
+          },
+          "multi": {
+            "cases": 1674,
+            "feasible": 0,
+            "seconds": 221.59490324999206
+          }
+        }
+      ]
+    }
+  ],
+  "best": 63,
+  "seconds": 1342.1141184589942,
+  "scope": "Existing public exact 3\u00d73\u00d79/r63 source decompositions and all 3 cyclic anchors; finite common-half rank transfers from priced full tensor, no assumptions about cryptographic use; no global negative claim."
+}

@@ -1,0 +1,190 @@
+[
+  {
+    "id": 8,
+    "rect": 2,
+    "fix": [
+      0,
+      10
+    ],
+    "basis": [
+      8,
+      9,
+      11
+    ],
+    "result": {
+      "generic_possible": false,
+      "branches": 1,
+      "cuts": 8,
+      "exceptions": [
+        {
+          "poly": [
+            "-1",
+            "1"
+          ],
+          "possible": true,
+          "branches": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "rect": 2,
+    "fix": [
+      0,
+      11
+    ],
+    "basis": [
+      8,
+      9,
+      10
+    ],
+    "result": {
+      "generic_possible": true,
+      "branches": 9,
+      "cuts": 8,
+      "exceptions": [
+        {
+          "poly": [
+            "-1",
+            "1"
+          ],
+          "possible": true,
+          "branches": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "rect": 2,
+    "fix": [
+      7,
+      10
+    ],
+    "basis": [
+      8,
+      9,
+      11
+    ],
+    "result": {
+      "generic_possible": true,
+      "branches": 9,
+      "cuts": 8,
+      "exceptions": []
+    }
+  },
+  {
+    "id": 8,
+    "rect": 2,
+    "fix": [
+      7,
+      11
+    ],
+    "basis": [
+      8,
+      9,
+      10
+    ],
+    "result": {
+      "generic_possible": false,
+      "branches": 1,
+      "cuts": 8,
+      "exceptions": []
+    }
+  },
+  {
+    "id": 9,
+    "rect": 2,
+    "fix": [
+      0,
+      10
+    ],
+    "basis": [
+      8,
+      9,
+      11
+    ],
+    "result": {
+      "generic_possible": false,
+      "branches": 1,
+      "cuts": 8,
+      "exceptions": [
+        {
+          "poly": [
+            "-1",
+            "1"
+          ],
+          "possible": true,
+          "branches": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "rect": 2,
+    "fix": [
+      0,
+      11
+    ],
+    "basis": [
+      8,
+      9,
+      10
+    ],
+    "result": {
+      "generic_possible": true,
+      "branches": 9,
+      "cuts": 8,
+      "exceptions": [
+        {
+          "poly": [
+            "-1",
+            "1"
+          ],
+          "possible": true,
+          "branches": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "rect": 2,
+    "fix": [
+      7,
+      10
+    ],
+    "basis": [
+      8,
+      9,
+      11
+    ],
+    "result": {
+      "generic_possible": true,
+      "branches": 9,
+      "cuts": 8,
+      "exceptions": []
+    }
+  },
+  {
+    "id": 9,
+    "rect": 2,
+    "fix": [
+      7,
+      11
+    ],
+    "basis": [
+      8,
+      9,
+      10
+    ],
+    "result": {
+      "generic_possible": false,
+      "branches": 1,
+      "cuts": 8,
+      "exceptions": []
+    }
+  }
+]

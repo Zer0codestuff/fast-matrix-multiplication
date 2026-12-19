@@ -1,0 +1,449 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "packet": [
+    275,
+    278,
+    279,
+    280,
+    282,
+    283,
+    285,
+    286,
+    291,
+    293,
+    294,
+    296,
+    298,
+    299,
+    301,
+    303,
+    307,
+    309,
+    311
+  ],
+  "selected_flags": "FMM-A339-packet19-four-helper-candidate-flags.log",
+  "cases": [
+    {
+      "helpers": [
+        63,
+        216,
+        218,
+        229
+      ],
+      "new_quotient_dims": [
+        3,
+        3,
+        2
+      ],
+      "proof_options": [
+        {
+          "first_projection": "u",
+          "first_removed": 3,
+          "then_projection": "v",
+          "then_forced": true,
+          "old_image_relations": [
+            "0x200000000"
+          ],
+          "j_outside_relation_masks": [
+            11
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "w",
+          "best": {
+            "killed": [
+              63,
+              216
+            ],
+            "surviving_modified_helpers": [
+              [
+                229,
+                "0x400000000010"
+              ]
+            ]
+          }
+        },
+        {
+          "first_projection": "v",
+          "first_removed": 3,
+          "then_projection": "u",
+          "then_forced": false,
+          "old_image_relations": [
+            "0x0"
+          ],
+          "j_outside_relation_masks": [
+            5
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "w",
+          "best": {
+            "killed": [
+              63,
+              216
+            ],
+            "surviving_modified_helpers": [
+              [
+                229,
+                "0x400000000010"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "helpers": [
+        221,
+        226,
+        230,
+        233
+      ],
+      "new_quotient_dims": [
+        3,
+        3,
+        2
+      ],
+      "proof_options": [
+        {
+          "first_projection": "u",
+          "first_removed": 3,
+          "then_projection": "v",
+          "then_forced": true,
+          "old_image_relations": [
+            "0x200000000"
+          ],
+          "j_outside_relation_masks": [
+            14
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "w",
+          "best": {
+            "killed": [
+              221,
+              226
+            ],
+            "surviving_modified_helpers": [
+              [
+                230,
+                "0x400000000010"
+              ]
+            ]
+          }
+        },
+        {
+          "first_projection": "v",
+          "first_removed": 3,
+          "then_projection": "u",
+          "then_forced": false,
+          "old_image_relations": [
+            "0x0"
+          ],
+          "j_outside_relation_masks": [
+            3
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "w",
+          "best": {
+            "killed": [
+              221,
+              226
+            ],
+            "surviving_modified_helpers": [
+              [
+                230,
+                "0x400000000010"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "helpers": [
+        276,
+        277,
+        287,
+        289
+      ],
+      "new_quotient_dims": [
+        3,
+        2,
+        3
+      ],
+      "proof_options": [
+        {
+          "first_projection": "u",
+          "first_removed": 3,
+          "then_projection": "w",
+          "then_forced": false,
+          "old_image_relations": [
+            "0x0"
+          ],
+          "j_outside_relation_masks": [
+            13
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "v",
+          "best": {
+            "killed": [
+              276,
+              277
+            ],
+            "surviving_modified_helpers": [
+              [
+                287,
+                "0x38e00000000000"
+              ],
+              [
+                289,
+                "0x28a00000000000"
+              ]
+            ]
+          }
+        },
+        {
+          "first_projection": "w",
+          "first_removed": 3,
+          "then_projection": "u",
+          "then_forced": false,
+          "old_image_relations": [
+            "0x0"
+          ],
+          "j_outside_relation_masks": [
+            10
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "v",
+          "best": {
+            "killed": [
+              276,
+              277
+            ],
+            "surviving_modified_helpers": [
+              [
+                287,
+                "0x38e00000000000"
+              ],
+              [
+                289,
+                "0x28a00000000000"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "helpers": [
+        276,
+        277,
+        288,
+        289
+      ],
+      "new_quotient_dims": [
+        3,
+        2,
+        3
+      ],
+      "proof_options": [
+        {
+          "first_projection": "u",
+          "first_removed": 3,
+          "then_projection": "w",
+          "then_forced": false,
+          "old_image_relations": [
+            "0x0"
+          ],
+          "j_outside_relation_masks": [
+            7
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "v",
+          "best": {
+            "killed": [
+              276,
+              277
+            ],
+            "surviving_modified_helpers": [
+              [
+                288,
+                "0x20800000000000"
+              ],
+              [
+                289,
+                "0x28a00000000000"
+              ]
+            ]
+          }
+        },
+        {
+          "first_projection": "w",
+          "first_removed": 3,
+          "then_projection": "u",
+          "then_forced": false,
+          "old_image_relations": [
+            "0x0"
+          ],
+          "j_outside_relation_masks": [
+            10
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "v",
+          "best": {
+            "killed": [
+              276,
+              277
+            ],
+            "surviving_modified_helpers": [
+              [
+                288,
+                "0x20800000000000"
+              ],
+              [
+                289,
+                "0x28a00000000000"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "helpers": [
+        277,
+        287,
+        288,
+        289
+      ],
+      "new_quotient_dims": [
+        3,
+        2,
+        3
+      ],
+      "proof_options": [
+        {
+          "first_projection": "u",
+          "first_removed": 3,
+          "then_projection": "w",
+          "then_forced": false,
+          "old_image_relations": [
+            "0x0"
+          ],
+          "j_outside_relation_masks": [
+            15
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "v",
+          "best": {
+            "killed": [
+              277,
+              287
+            ],
+            "surviving_modified_helpers": [
+              [
+                288,
+                "0x20800000000000"
+              ],
+              [
+                289,
+                "0x10400000000000"
+              ]
+            ]
+          }
+        },
+        {
+          "first_projection": "w",
+          "first_removed": 3,
+          "then_projection": "u",
+          "then_forced": false,
+          "old_image_relations": [
+            "0x0"
+          ],
+          "j_outside_relation_masks": [
+            9
+          ],
+          "j_relation_other_factors_distinct": [
+            true
+          ],
+          "last_projection": "v",
+          "best": {
+            "killed": [
+              277,
+              287
+            ],
+            "surviving_modified_helpers": [
+              [
+                288,
+                "0x20800000000000"
+              ],
+              [
+                289,
+                "0x10400000000000"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "helpers": [
+        297,
+        300,
+        302,
+        310
+      ],
+      "new_quotient_dims": [
+        4,
+        0,
+        2
+      ],
+      "proof_options": []
+    },
+    {
+      "helpers": [
+        297,
+        300,
+        305,
+        310
+      ],
+      "new_quotient_dims": [
+        4,
+        0,
+        2
+      ],
+      "proof_options": []
+    },
+    {
+      "helpers": [
+        300,
+        302,
+        305,
+        310
+      ],
+      "new_quotient_dims": [
+        4,
+        0,
+        2
+      ],
+      "proof_options": []
+    }
+  ],
+  "scope": "If first old-image relation is nonzero and the second quotient has unique relation with distinct last-mode factors, nonzero outside support survives the first projection and at least one further decomposition term can be eliminated in the second projection. No unconditional rank bound claimed for these eight."
+}

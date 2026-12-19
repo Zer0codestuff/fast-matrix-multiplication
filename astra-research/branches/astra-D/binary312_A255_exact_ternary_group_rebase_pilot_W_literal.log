@@ -1,0 +1,23 @@
+stage 0 axis 2 group sizes {1: 254, 2: 28, 3: 1}
+{'axis': 2, 'slots': [22, 178, 187], 'candidate_vectors': 10, 'tested_columns': 120, 'exhaustive': True, 'base': 28, 'optimal_in_scanned': 16, 'savings': 12}
+{'axis': 2, 'slots': [39, 142], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 33, 'optimal_in_scanned': 22, 'savings': 11}
+{'axis': 2, 'slots': [53, 148], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 16, 'optimal_in_scanned': 11, 'savings': 5}
+{'axis': 2, 'slots': [54, 68], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 23, 'optimal_in_scanned': 15, 'savings': 8}
+{'axis': 2, 'slots': [64, 65], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 30, 'optimal_in_scanned': 22, 'savings': 8}
+{'axis': 2, 'slots': [70, 74], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 30, 'optimal_in_scanned': 22, 'savings': 8}
+{'axis': 2, 'slots': [128, 140], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 39, 'optimal_in_scanned': 28, 'savings': 11}
+{'axis': 2, 'slots': [131, 133], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 19, 'optimal_in_scanned': 13, 'savings': 6}
+{'axis': 2, 'slots': [132, 233], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 38, 'optimal_in_scanned': 25, 'savings': 13}
+{'axis': 2, 'slots': [150, 157], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 25, 'optimal_in_scanned': 16, 'savings': 9}
+{'axis': 2, 'slots': [152, 262], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 29, 'optimal_in_scanned': 18, 'savings': 11}
+{'axis': 2, 'slots': [156, 177], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 10, 'optimal_in_scanned': 7, 'savings': 3}
+{'axis': 2, 'slots': [158, 160], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 14, 'optimal_in_scanned': 9, 'savings': 5}
+{'axis': 2, 'slots': [209, 289], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 23, 'optimal_in_scanned': 15, 'savings': 8}
+{'axis': 2, 'slots': [235, 252], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 28, 'optimal_in_scanned': 21, 'savings': 7}
+{'axis': 2, 'slots': [239, 250], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 22, 'optimal_in_scanned': 15, 'savings': 7}
+{'axis': 2, 'slots': [242, 249], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 41, 'optimal_in_scanned': 30, 'savings': 11}
+{'axis': 2, 'slots': [243, 248], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 37, 'optimal_in_scanned': 24, 'savings': 13}
+{'axis': 2, 'slots': [264, 272], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 12, 'optimal_in_scanned': 9, 'savings': 3}
+{'axis': 2, 'slots': [277, 304], 'candidate_vectors': 4, 'tested_columns': 6, 'exhaustive': True, 'base': 30, 'optimal_in_scanned': 23, 'savings': 7}
+stage 1 axis 2 group sizes {1: 254, 2: 28, 3: 1}
+{'sha': 'ce0759d42070a58e6aef9fad5e528d6fbcb3f2f185c64ec1a8422468ba2ba882', 'verification': {'literal_products': 313, 'active_products': 313, 'naive_additions_by_input_input_output': [1191, 1516, 1795], 'naive_additions_total': 4502, 'output_support': 63, 'tensor_updates': 40879, 'shape': (7, 7, 9), 'ring': 'ZT', 'brent_equations': 194481, 'violations': 0, 'clearing_D': 1, 'bound_on_abs_cleared_residual': 314, 'backend': 'arbitrary integer sparse slices'}, 'artifact': 'binary312_A255_exact_ternary_group_rebase_pilot_W_literal_result_scheme.json'}

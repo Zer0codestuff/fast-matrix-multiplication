@@ -1,0 +1,2291 @@
+{
+  "placements": 116,
+  "formats": 116,
+  "same_stencil_local_gains": 42,
+  "strict": 42,
+  "wins": [
+    {
+      "sorted_shape": [
+        45,
+        57,
+        61
+      ],
+      "old": 69784,
+      "new": 69780,
+      "gain": 4,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          26
+        ]
+      ],
+      "shape": [
+        45,
+        61,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 4,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 84,
+          "exterior_aggregate_rank_reduction": 4,
+          "rank": 12583,
+          "reference": 12587
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        45,
+        58,
+        61
+      ],
+      "old": 70290,
+      "new": 70287,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          27
+        ]
+      ],
+      "shape": [
+        45,
+        61,
+        58
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 3,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 63,
+          "exterior_aggregate_rank_reduction": 3,
+          "rank": 12604,
+          "reference": 12607
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        78,
+        81
+      ],
+      "old": 172489,
+      "new": 172486,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          27
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          37
+        ]
+      ],
+      "shape": [
+        67,
+        81,
+        78
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 3,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 54,
+          "exterior_aggregate_rank_reduction": 3,
+          "rank": 27808,
+          "reference": 27811
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        36,
+        47,
+        49
+      ],
+      "old": 38693,
+      "new": 38691,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          24,
+          12
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          25,
+          22
+        ]
+      ],
+      "shape": [
+        36,
+        49,
+        47
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            24,
+            25,
+            25
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 12,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 36,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 6966,
+          "reference": 6968
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        39,
+        51,
+        53
+      ],
+      "old": 48156,
+      "new": 48154,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          13
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          27,
+          24
+        ]
+      ],
+      "shape": [
+        39,
+        53,
+        51
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 36,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 8611,
+          "reference": 8613
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        41,
+        51,
+        53
+      ],
+      "old": 50047,
+      "new": 50045,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          15
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          27,
+          24
+        ]
+      ],
+      "shape": [
+        41,
+        53,
+        51
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 11,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 30,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 8643,
+          "reference": 8645
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        55,
+        56
+      ],
+      "old": 59546,
+      "new": 59544,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          15
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          29,
+          26
+        ]
+      ],
+      "shape": [
+        43,
+        56,
+        55
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 36,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 10508,
+          "reference": 10510
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        55,
+        57
+      ],
+      "old": 60169,
+      "new": 60167,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          15
+        ],
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          26
+        ]
+      ],
+      "shape": [
+        43,
+        57,
+        55
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 36,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 10508,
+          "reference": 10510
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        45,
+        59,
+        61
+      ],
+      "old": 71062,
+      "new": 71060,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          28
+        ]
+      ],
+      "shape": [
+        45,
+        61,
+        59
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 42,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 12625,
+          "reference": 12627
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        59,
+        75,
+        77
+      ],
+      "old": 140091,
+      "new": 140089,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          21
+        ],
+        [
+          39,
+          38
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        59,
+        77,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 17,
+          "C_extra_rows": 2,
+          "C_narrow_width": 8,
+          "guaranteed_C_bonus": 48,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 24065,
+          "reference": 24067
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        75,
+        76
+      ],
+      "old": 143542,
+      "new": 143540,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          23
+        ],
+        [
+          39,
+          37
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        61,
+        76,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 42,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 24109,
+          "reference": 24111
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        75,
+        77
+      ],
+      "old": 144491,
+      "new": 144489,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          23
+        ],
+        [
+          39,
+          38
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        61,
+        77,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 42,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 24109,
+          "reference": 24111
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        62,
+        75,
+        76
+      ],
+      "old": 144725,
+      "new": 144723,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          24
+        ],
+        [
+          39,
+          37
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        62,
+        76,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 42,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 24128,
+          "reference": 24130
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        62,
+        75,
+        77
+      ],
+      "old": 145698,
+      "new": 145696,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          24
+        ],
+        [
+          39,
+          38
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        62,
+        77,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 42,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 24128,
+          "reference": 24130
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        76,
+        81
+      ],
+      "old": 164221,
+      "new": 164219,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          36
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          24
+        ]
+      ],
+      "shape": [
+        76,
+        81,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 4,
+          "C_extra_rows": 16,
+          "C_narrow_width": 2,
+          "guaranteed_C_bonus": 68,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 27974,
+          "reference": 27976
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        79,
+        81
+      ],
+      "old": 173604,
+      "new": 173602,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          27
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          38
+        ]
+      ],
+      "shape": [
+        67,
+        81,
+        79
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 36,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 27826,
+          "reference": 27828
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        78,
+        87,
+        89
+      ],
+      "old": 234469,
+      "new": 234467,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          34
+        ],
+        [
+          45,
+          44
+        ],
+        [
+          45,
+          42
+        ]
+      ],
+      "shape": [
+        78,
+        89,
+        87
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 10,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 30,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 36316,
+          "reference": 36318
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        81,
+        91,
+        94
+      ],
+      "old": 268495,
+      "new": 268493,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          47,
+          47
+        ],
+        [
+          35,
+          46
+        ],
+        [
+          47,
+          44
+        ]
+      ],
+      "shape": [
+        94,
+        81,
+        91
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            47,
+            46,
+            47
+          ],
+          "native_axes": [
+            1,
+            0,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 11,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 30,
+          "exterior_aggregate_rank_reduction": 2,
+          "rank": 41073,
+          "reference": 41075
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        39,
+        52,
+        53
+      ],
+      "old": 48802,
+      "new": 48801,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          13
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "shape": [
+        39,
+        52,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 18,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 8629,
+          "reference": 8630
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        41,
+        52,
+        53
+      ],
+      "old": 50702,
+      "new": 50701,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          15
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "shape": [
+        41,
+        52,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 11,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 15,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 8658,
+          "reference": 8659
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        42,
+        56,
+        57
+      ],
+      "old": 59753,
+      "new": 59752,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          14
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "shape": [
+        42,
+        56,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 21,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 10509,
+          "reference": 10510
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        56,
+        56
+      ],
+      "old": 60114,
+      "new": 60113,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          15
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          27,
+          29
+        ]
+      ],
+      "shape": [
+        43,
+        56,
+        56
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 18,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 10526,
+          "reference": 10527
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        56,
+        57
+      ],
+      "old": 60620,
+      "new": 60619,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          15
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "shape": [
+        43,
+        56,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 18,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 10526,
+          "reference": 10527
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        45,
+        60,
+        61
+      ],
+      "old": 71697,
+      "new": 71696,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          30,
+          31
+        ]
+      ],
+      "shape": [
+        45,
+        60,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 21,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 12646,
+          "reference": 12647
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        65,
+        68
+      ],
+      "old": 100565,
+      "new": 100564,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          34,
+          31
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          18,
+          35
+        ]
+      ],
+      "shape": [
+        65,
+        68,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 3,
+          "C_extra_rows": 1,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 3,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 18002,
+          "reference": 18003
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        66,
+        68
+      ],
+      "old": 101190,
+      "new": 101189,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          34,
+          32
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          18,
+          35
+        ]
+      ],
+      "shape": [
+        66,
+        68,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 1,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 3,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 18019,
+          "reference": 18020
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        66,
+        69
+      ],
+      "old": 101879,
+      "new": 101878,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          34,
+          32
+        ],
+        [
+          35,
+          34
+        ],
+        [
+          35,
+          18
+        ]
+      ],
+      "shape": [
+        66,
+        69,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 14,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 29,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 17993,
+          "reference": 17994
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        57,
+        72,
+        73
+      ],
+      "old": 123463,
+      "new": 123462,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          36,
+          21
+        ],
+        [
+          35,
+          37
+        ],
+        [
+          36,
+          37
+        ]
+      ],
+      "shape": [
+        57,
+        72,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 21,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 20795,
+          "reference": 20796
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        59,
+        72,
+        73
+      ],
+      "old": 127524,
+      "new": 127523,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          36,
+          23
+        ],
+        [
+          35,
+          37
+        ],
+        [
+          36,
+          37
+        ]
+      ],
+      "shape": [
+        59,
+        72,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 18,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 20834,
+          "reference": 20835
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        76,
+        77
+      ],
+      "old": 146063,
+      "new": 146062,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          23
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "shape": [
+        61,
+        76,
+        77
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 21,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 24130,
+          "reference": 24131
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        62,
+        74,
+        76
+      ],
+      "old": 144181,
+      "new": 144180,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          36
+        ],
+        [
+          39,
+          37
+        ],
+        [
+          39,
+          23
+        ]
+      ],
+      "shape": [
+        74,
+        76,
+        62
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 15,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 31,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 24367,
+          "reference": 24368
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        62,
+        76,
+        77
+      ],
+      "old": 147330,
+      "new": 147329,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          24
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "shape": [
+        62,
+        76,
+        77
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 21,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 24149,
+          "reference": 24150
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        63,
+        76,
+        77
+      ],
+      "old": 150652,
+      "new": 150651,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          25
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "shape": [
+        63,
+        76,
+        77
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 18,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 24171,
+          "reference": 24172
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        77,
+        81
+      ],
+      "old": 165965,
+      "new": 165964,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          37
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          24
+        ]
+      ],
+      "shape": [
+        77,
+        81,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 3,
+          "C_extra_rows": 16,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 33,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 28029,
+          "reference": 28030
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        66,
+        80,
+        81
+      ],
+      "old": 173595,
+      "new": 173594,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          26
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "shape": [
+        66,
+        80,
+        81
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 21,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 27821,
+          "reference": 27822
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        80,
+        81
+      ],
+      "old": 174936,
+      "new": 174935,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          27
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "shape": [
+        67,
+        80,
+        81
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 18,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 27844,
+          "reference": 27845
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        71,
+        84,
+        85
+      ],
+      "old": 201703,
+      "new": 201702,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          42,
+          29
+        ],
+        [
+          41,
+          43
+        ],
+        [
+          42,
+          43
+        ]
+      ],
+      "shape": [
+        71,
+        84,
+        85
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 18,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 31869,
+          "reference": 31870
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        73,
+        85,
+        88
+      ],
+      "old": 219478,
+      "new": 219477,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          41
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          45,
+          28
+        ]
+      ],
+      "shape": [
+        85,
+        88,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 3,
+          "C_extra_rows": 16,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 33,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 36467,
+          "reference": 36468
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        73,
+        86,
+        88
+      ],
+      "old": 220272,
+      "new": 220271,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          42
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          45,
+          28
+        ]
+      ],
+      "shape": [
+        86,
+        88,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 16,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 33,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 36489,
+          "reference": 36490
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        75,
+        86,
+        89
+      ],
+      "old": 227187,
+      "new": 227186,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          42
+        ],
+        [
+          45,
+          44
+        ],
+        [
+          45,
+          30
+        ]
+      ],
+      "shape": [
+        86,
+        89,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 14,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 29,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 36493,
+          "reference": 36494
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        77,
+        88,
+        89
+      ],
+      "old": 234510,
+      "new": 234509,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          33
+        ],
+        [
+          43,
+          45
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "shape": [
+        77,
+        88,
+        89
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 11,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 15,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 36309,
+          "reference": 36310
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        78,
+        88,
+        89
+      ],
+      "old": 235552,
+      "new": 235551,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          34
+        ],
+        [
+          43,
+          45
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "shape": [
+        78,
+        88,
+        89
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 10,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 15,
+          "exterior_aggregate_rank_reduction": 1,
+          "rank": 36331,
+          "reference": 36332
+        }
+      ]
+    }
+  ],
+  "all_same_stencil_old_updates": [],
+  "verified_sources": [
+    [
+      "Strassen",
+      68,
+      0
+    ],
+    [
+      "Winograd",
+      48,
+      42
+    ]
+  ],
+  "seconds": 14.926745957985986,
+  "scope": "same matched prior C-lower exact stencil and earlier recursive relaxed bounds; only adds one weighted row-closure aggregate per exterior matched C star; no A holes used"
+}

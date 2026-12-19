@@ -1,0 +1,47 @@
+{
+  "tests": [
+    {
+      "blocks": 2,
+      "width": 1,
+      "products": 9,
+      "grades": 4,
+      "bridge_grades": 1
+    },
+    {
+      "blocks": 3,
+      "width": 1,
+      "products": 49,
+      "grades": 29,
+      "bridge_grades": 10
+    },
+    {
+      "blocks": 4,
+      "width": 1,
+      "products": 225,
+      "grades": 166,
+      "bridge_grades": 67
+    },
+    {
+      "blocks": 2,
+      "width": 2,
+      "products": 225,
+      "grades": 100,
+      "bridge_grades": 81
+    },
+    {
+      "blocks": 3,
+      "width": 2,
+      "products": 3969,
+      "grades": 3133,
+      "bridge_grades": 2430
+    },
+    {
+      "blocks": 4,
+      "width": 2,
+      "products": 65025,
+      "grades": 60454,
+      "bridge_grades": 50787
+    }
+  ],
+  "scope": "Compares exact off-diagonal grade lift reconstruction against a separate exhaustive enumeration of all ordered nonzero binary private factor pairs. All genuinely bridging grades are unique."
+}

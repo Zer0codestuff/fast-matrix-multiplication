@@ -1,0 +1,37 @@
+{
+  "linear_inconsistent": true,
+  "unit": true,
+  "uform": "zero",
+  "ell": "ell",
+  "chart": 0,
+  "pivot_rank": 92,
+  "bad_denominator": "9216*ell*(sqrt(3) + I)",
+  "coordinates": {
+    "P_basis": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Q_basis": [
+      0,
+      1,
+      2,
+      5
+    ]
+  },
+  "certificate": [
+    {
+      "row": 133,
+      "coeff": "4608/(-9216 + 9216*sqrt(3)*I)"
+    },
+    {
+      "row": 153,
+      "coeff": "96*sqrt(3)*I/(-96 + 96*sqrt(3)*I)"
+    },
+    {
+      "row": 154,
+      "coeff": "96*sqrt(3)*I*ell/(-96 + 96*sqrt(3)*I)"
+    }
+  ]
+}

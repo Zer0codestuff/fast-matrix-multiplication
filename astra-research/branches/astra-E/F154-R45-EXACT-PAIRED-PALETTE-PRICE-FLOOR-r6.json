@@ -1,0 +1,420 @@
+{
+  "r": 6,
+  "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+  "outer_exact": 3136,
+  "exact_ambient_pair_count": 12,
+  "fixtures": [
+    {
+      "shape": [
+        12,
+        96,
+        82
+      ],
+      "after": 45068,
+      "floor": 45990,
+      "exact_same_width_only": true,
+      "prior_lit": 45069
+    },
+    {
+      "shape": [
+        12,
+        96,
+        82
+      ],
+      "after": 45068,
+      "floor": 44981,
+      "exact_same_width_only": true,
+      "prior_lit": 45069
+    }
+  ],
+  "profile_floors": [
+    {
+      "left": 1,
+      "right": 0,
+      "ambient_dims": [
+        6,
+        7
+      ],
+      "prices": [
+        45990,
+        44981
+      ],
+      "prior": [
+        45990,
+        44981
+      ],
+      "null_pairing_vector": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 1,
+          "minimum_rank": 2,
+          "chart_checks": [
+            {
+              "row_normalized_to_one": 1,
+              "pivot_parameter": 0,
+              "minors": [],
+              "reduced_groebner": [],
+              "empty": false,
+              "max_fiber_dimension": 0
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 1,
+          "minimum_rank": 2,
+          "chart_checks": [
+            {
+              "row_normalized_to_one": 0,
+              "pivot_parameter": 1,
+              "minors": [],
+              "reduced_groebner": [],
+              "empty": false,
+              "max_fiber_dimension": 0
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 0,
+          "minimum_rank": 3,
+          "chart_checks": []
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 1,
+          "minimum_rank": 2,
+          "chart_checks": [
+            {
+              "row_normalized_to_one": 0,
+              "pivot_parameter": 0,
+              "minors": [],
+              "reduced_groebner": [],
+              "empty": false,
+              "max_fiber_dimension": 0
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 1,
+          "minimum_rank": 2,
+          "chart_checks": [
+            {
+              "row_normalized_to_one": 1,
+              "pivot_parameter": 1,
+              "minors": [],
+              "reduced_groebner": [],
+              "empty": false,
+              "max_fiber_dimension": 0
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 0,
+          "minimum_rank": 3,
+          "chart_checks": []
+        }
+      ],
+      "cert": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 1,
+          "minimum_rank": 2,
+          "chart_checks": [
+            {
+              "row_normalized_to_one": 1,
+              "pivot_parameter": 0,
+              "minors": [],
+              "reduced_groebner": [],
+              "empty": false,
+              "max_fiber_dimension": 0
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 1,
+          "minimum_rank": 2,
+          "chart_checks": [
+            {
+              "row_normalized_to_one": 0,
+              "pivot_parameter": 1,
+              "minors": [],
+              "reduced_groebner": [],
+              "empty": false,
+              "max_fiber_dimension": 0
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 0,
+          "minimum_rank": 3,
+          "chart_checks": []
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 1,
+          "minimum_rank": 2,
+          "chart_checks": [
+            {
+              "row_normalized_to_one": 0,
+              "pivot_parameter": 0,
+              "minors": [],
+              "reduced_groebner": [],
+              "empty": false,
+              "max_fiber_dimension": 0
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 1,
+          "minimum_rank": 2,
+          "chart_checks": [
+            {
+              "row_normalized_to_one": 1,
+              "pivot_parameter": 1,
+              "minors": [],
+              "reduced_groebner": [],
+              "empty": false,
+              "max_fiber_dimension": 0
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "maximum_paired_rank_drop": 0,
+          "minimum_rank": 3,
+          "chart_checks": []
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 0,
+      "ambient_dims": [
+        7,
+        7
+      ],
+      "prices": [
+        46700,
+        45088
+      ],
+      "prior": [
+        46700,
+        45088
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 1,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        48228,
+        45194
+      ],
+      "prior": [
+        48228,
+        45194
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 2,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        48228,
+        45194
+      ],
+      "prior": [
+        48228,
+        45194
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 3,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        48228,
+        45194
+      ],
+      "prior": [
+        48228,
+        45194
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 4,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        48228,
+        45194
+      ],
+      "prior": [
+        48228,
+        45194
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 5,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        48228,
+        45194
+      ],
+      "prior": [
+        48228,
+        45194
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 6,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        48228,
+        45194
+      ],
+      "prior": [
+        48228,
+        45194
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 7,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        48228,
+        45194
+      ],
+      "prior": [
+        48228,
+        45194
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 8,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        48228,
+        45194
+      ],
+      "prior": [
+        48228,
+        45194
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 6,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        48246,
+        45126
+      ],
+      "prior": [
+        48246,
+        45126
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 7,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        48246,
+        45126
+      ],
+      "prior": [
+        48246,
+        45126
+      ],
+      "cert": []
+    }
+  ],
+  "seconds": 0.38083708300837316,
+  "scope": "Rigorous all-GL_Q fixed-width catalogue price lower. In a one-fixed-side codimension-one live ambient cell, right/left pairing fails iff hyperplane missing covector kills its pairing-kernel vector w. To lower a multi-term channel rank (after quotienting its ambient kernel) some nonzero pencil matrix must have all rows in that covector ray, hence rank1 and Mw nonzero. Normalize each nonzero component of Mw separately; a unit Groebner ideal gives no drop. Otherwise impose linear equations from that ideal together with constant normalized row i. A k-dimensional dropped coefficient subspace has a k-1-dimensional fiber there, yielding the bound; valid over algebraic closure. No global rank lower."
+}

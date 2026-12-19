@@ -1,0 +1,9043 @@
+{
+  "placements": 15907,
+  "formats": 11121,
+  "same_stencil_local_gains": 2213,
+  "strict": 116,
+  "wins": [
+    {
+      "sorted_shape": [
+        65,
+        76,
+        81
+      ],
+      "old": 164255,
+      "new": 164221,
+      "gain": 34,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          36
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          24
+        ]
+      ],
+      "shape": [
+        76,
+        81,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 4,
+          "C_extra_rows": 16,
+          "C_narrow_width": 2,
+          "guaranteed_C_bonus": 66,
+          "rank": 27976,
+          "reference": 28010
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        77,
+        81
+      ],
+      "old": 165997,
+      "new": 165965,
+      "gain": 32,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          37
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          24
+        ]
+      ],
+      "shape": [
+        77,
+        81,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 3,
+          "C_extra_rows": 16,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 32,
+          "rank": 28030,
+          "reference": 28062
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        73,
+        85,
+        88
+      ],
+      "old": 219510,
+      "new": 219478,
+      "gain": 32,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          41
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          45,
+          28
+        ]
+      ],
+      "shape": [
+        85,
+        88,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 3,
+          "C_extra_rows": 16,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 32,
+          "rank": 36468,
+          "reference": 36500
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        73,
+        86,
+        88
+      ],
+      "old": 220304,
+      "new": 220272,
+      "gain": 32,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          42
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          45,
+          28
+        ]
+      ],
+      "shape": [
+        86,
+        88,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 16,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 32,
+          "rank": 36490,
+          "reference": 36522
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        62,
+        74,
+        76
+      ],
+      "old": 144211,
+      "new": 144181,
+      "gain": 30,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          36
+        ],
+        [
+          39,
+          37
+        ],
+        [
+          39,
+          23
+        ]
+      ],
+      "shape": [
+        74,
+        76,
+        62
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 15,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 30,
+          "rank": 24368,
+          "reference": 24398
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        75,
+        86,
+        89
+      ],
+      "old": 227215,
+      "new": 227187,
+      "gain": 28,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          42
+        ],
+        [
+          45,
+          44
+        ],
+        [
+          45,
+          30
+        ]
+      ],
+      "shape": [
+        86,
+        89,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 14,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 28,
+          "rank": 36494,
+          "reference": 36522
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        66,
+        69
+      ],
+      "old": 101905,
+      "new": 101879,
+      "gain": 26,
+      "outer": "Winograd",
+      "widths": [
+        [
+          34,
+          32
+        ],
+        [
+          35,
+          34
+        ],
+        [
+          35,
+          18
+        ]
+      ],
+      "shape": [
+        66,
+        69,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 14,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 28,
+          "rank": 17994,
+          "reference": 18020
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        78,
+        85
+      ],
+      "old": 182685,
+      "new": 182660,
+      "gain": 25,
+      "outer": "Strassen",
+      "widths": [
+        [
+          36,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          24
+        ]
+      ],
+      "shape": [
+        78,
+        85,
+        67
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 6,
+          "C_extra_rows": 18,
+          "C_narrow_width": 3,
+          "guaranteed_C_bonus": 63,
+          "rank": 31572,
+          "reference": 31597
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        80,
+        85
+      ],
+      "old": 186044,
+      "new": 186022,
+      "gain": 22,
+      "outer": "Strassen",
+      "widths": [
+        [
+          38,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          24
+        ]
+      ],
+      "shape": [
+        80,
+        85,
+        67
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 4,
+          "C_extra_rows": 18,
+          "C_narrow_width": 2,
+          "guaranteed_C_bonus": 40,
+          "rank": 31637,
+          "reference": 31659
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        79,
+        85
+      ],
+      "old": 184609,
+      "new": 184588,
+      "gain": 21,
+      "outer": "Strassen",
+      "widths": [
+        [
+          37,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          24
+        ]
+      ],
+      "shape": [
+        79,
+        85,
+        67
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 5,
+          "C_extra_rows": 18,
+          "C_narrow_width": 2,
+          "guaranteed_C_bonus": 40,
+          "rank": 31616,
+          "reference": 31637
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        56,
+        68,
+        73
+      ],
+      "old": 117985,
+      "new": 117966,
+      "gain": 19,
+      "outer": "Strassen",
+      "widths": [
+        [
+          32,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          19
+        ]
+      ],
+      "shape": [
+        68,
+        73,
+        56
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 4,
+          "C_extra_rows": 15,
+          "C_narrow_width": 2,
+          "guaranteed_C_bonus": 34,
+          "rank": 20656,
+          "reference": 20675
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        56,
+        69,
+        73
+      ],
+      "old": 118689,
+      "new": 118673,
+      "gain": 16,
+      "outer": "Strassen",
+      "widths": [
+        [
+          33,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          19
+        ]
+      ],
+      "shape": [
+        69,
+        73,
+        56
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 3,
+          "C_extra_rows": 15,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 16,
+          "rank": 20692,
+          "reference": 20708
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        56,
+        70,
+        73
+      ],
+      "old": 119360,
+      "new": 119344,
+      "gain": 16,
+      "outer": "Strassen",
+      "widths": [
+        [
+          34,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          19
+        ]
+      ],
+      "shape": [
+        70,
+        73,
+        56
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 15,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 16,
+          "rank": 20710,
+          "reference": 20726
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        57,
+        69,
+        73
+      ],
+      "old": 120771,
+      "new": 120755,
+      "gain": 16,
+      "outer": "Strassen",
+      "widths": [
+        [
+          33,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          20
+        ]
+      ],
+      "shape": [
+        69,
+        73,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 3,
+          "C_extra_rows": 15,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 16,
+          "rank": 20710,
+          "reference": 20726
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        57,
+        70,
+        73
+      ],
+      "old": 121521,
+      "new": 121505,
+      "gain": 16,
+      "outer": "Strassen",
+      "widths": [
+        [
+          34,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          20
+        ]
+      ],
+      "shape": [
+        70,
+        73,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 15,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 16,
+          "rank": 20728,
+          "reference": 20744
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        58,
+        70,
+        73
+      ],
+      "old": 123032,
+      "new": 123016,
+      "gain": 16,
+      "outer": "Strassen",
+      "widths": [
+        [
+          34,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          21
+        ]
+      ],
+      "shape": [
+        70,
+        73,
+        58
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 15,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 16,
+          "rank": 20746,
+          "reference": 20762
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        59,
+        69,
+        73
+      ],
+      "old": 124406,
+      "new": 124391,
+      "gain": 15,
+      "outer": "Strassen",
+      "widths": [
+        [
+          33,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          22
+        ]
+      ],
+      "shape": [
+        69,
+        73,
+        59
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 3,
+          "C_extra_rows": 14,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 15,
+          "rank": 20747,
+          "reference": 20762
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        59,
+        70,
+        73
+      ],
+      "old": 125284,
+      "new": 125269,
+      "gain": 15,
+      "outer": "Strassen",
+      "widths": [
+        [
+          34,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          22
+        ]
+      ],
+      "shape": [
+        70,
+        73,
+        59
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 14,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 15,
+          "rank": 20765,
+          "reference": 20780
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        52,
+        62,
+        65
+      ],
+      "old": 90549,
+      "new": 90535,
+      "gain": 14,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          19
+        ]
+      ],
+      "shape": [
+        62,
+        65,
+        52
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 13,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 14,
+          "rank": 15060,
+          "reference": 15074
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        60,
+        69,
+        73
+      ],
+      "old": 126012,
+      "new": 125998,
+      "gain": 14,
+      "outer": "Strassen",
+      "widths": [
+        [
+          33,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          23
+        ]
+      ],
+      "shape": [
+        69,
+        73,
+        60
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 3,
+          "C_extra_rows": 13,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 14,
+          "rank": 20766,
+          "reference": 20780
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        60,
+        70,
+        73
+      ],
+      "old": 126931,
+      "new": 126917,
+      "gain": 14,
+      "outer": "Strassen",
+      "widths": [
+        [
+          34,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          23
+        ]
+      ],
+      "shape": [
+        70,
+        73,
+        60
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 13,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 14,
+          "rank": 20784,
+          "reference": 20798
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        49,
+        57,
+        61
+      ],
+      "old": 74710,
+      "new": 74697,
+      "gain": 13,
+      "outer": "Strassen",
+      "widths": [
+        [
+          27,
+          30
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          18
+        ]
+      ],
+      "shape": [
+        57,
+        61,
+        49
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 3,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 12639,
+          "reference": 12652
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        49,
+        58,
+        61
+      ],
+      "old": 75630,
+      "new": 75617,
+      "gain": 13,
+      "outer": "Strassen",
+      "widths": [
+        [
+          28,
+          30
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          18
+        ]
+      ],
+      "shape": [
+        58,
+        61,
+        49
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 12654,
+          "reference": 12667
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        62,
+        65
+      ],
+      "old": 91874,
+      "new": 91861,
+      "gain": 13,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          20
+        ]
+      ],
+      "shape": [
+        62,
+        65,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 15077,
+          "reference": 15090
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        69,
+        73
+      ],
+      "old": 127063,
+      "new": 127050,
+      "gain": 13,
+      "outer": "Strassen",
+      "widths": [
+        [
+          33,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          24
+        ]
+      ],
+      "shape": [
+        69,
+        73,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 3,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 20785,
+          "reference": 20798
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        70,
+        73
+      ],
+      "old": 128082,
+      "new": 128069,
+      "gain": 13,
+      "outer": "Strassen",
+      "widths": [
+        [
+          34,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          24
+        ]
+      ],
+      "shape": [
+        70,
+        73,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 20803,
+          "reference": 20816
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        45,
+        57,
+        61
+      ],
+      "old": 69796,
+      "new": 69784,
+      "gain": 12,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          26
+        ]
+      ],
+      "shape": [
+        45,
+        61,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 4,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 80,
+          "rank": 12587,
+          "reference": 12599
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        70,
+        82,
+        85
+      ],
+      "old": 196161,
+      "new": 196149,
+      "gain": 12,
+      "outer": "Winograd",
+      "widths": [
+        [
+          42,
+          40
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          27
+        ]
+      ],
+      "shape": [
+        82,
+        85,
+        70
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 15,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 16,
+          "rank": 31766,
+          "reference": 31778
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        71,
+        82,
+        85
+      ],
+      "old": 197688,
+      "new": 197677,
+      "gain": 11,
+      "outer": "Winograd",
+      "widths": [
+        [
+          42,
+          40
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          28
+        ]
+      ],
+      "shape": [
+        82,
+        85,
+        71
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 14,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 15,
+          "rank": 31788,
+          "reference": 31799
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        45,
+        58,
+        61
+      ],
+      "old": 70299,
+      "new": 70290,
+      "gain": 9,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          27
+        ]
+      ],
+      "shape": [
+        45,
+        61,
+        58
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 3,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 60,
+          "rank": 12607,
+          "reference": 12616
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        47,
+        58,
+        61
+      ],
+      "old": 73006,
+      "new": 72997,
+      "gain": 9,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          28
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          16
+        ]
+      ],
+      "shape": [
+        58,
+        61,
+        47
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 12624,
+          "reference": 12633
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        74,
+        77
+      ],
+      "old": 151309,
+      "new": 151300,
+      "gain": 9,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          36
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          39,
+          26
+        ]
+      ],
+      "shape": [
+        74,
+        77,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 24138,
+          "reference": 24147
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        78,
+        81
+      ],
+      "old": 172498,
+      "new": 172489,
+      "gain": 9,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          27
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          37
+        ]
+      ],
+      "shape": [
+        67,
+        81,
+        78
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 3,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 51,
+          "rank": 27811,
+          "reference": 27820
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        73,
+        82,
+        85
+      ],
+      "old": 202143,
+      "new": 202134,
+      "gain": 9,
+      "outer": "Winograd",
+      "widths": [
+        [
+          42,
+          40
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          30
+        ]
+      ],
+      "shape": [
+        82,
+        85,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 2,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 31832,
+          "reference": 31841
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        49,
+        61,
+        65
+      ],
+      "old": 85337,
+      "new": 85329,
+      "gain": 8,
+      "outer": "Strassen",
+      "widths": [
+        [
+          17,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          28
+        ]
+      ],
+      "shape": [
+        49,
+        65,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 15,
+          "C_extra_rows": 4,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 56,
+          "rank": 14954,
+          "reference": 14962
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        50,
+        61,
+        65
+      ],
+      "old": 86393,
+      "new": 86385,
+      "gain": 8,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          28
+        ]
+      ],
+      "shape": [
+        50,
+        65,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 4,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 56,
+          "rank": 14970,
+          "reference": 14978
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        47,
+        57,
+        61
+      ],
+      "old": 72492,
+      "new": 72485,
+      "gain": 7,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          27
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          16
+        ]
+      ],
+      "shape": [
+        57,
+        61,
+        47
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 3,
+          "C_extra_rows": 12,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 13,
+          "rank": 12609,
+          "reference": 12616
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        36,
+        47,
+        49
+      ],
+      "old": 38699,
+      "new": 38693,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          24,
+          12
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          25,
+          22
+        ]
+      ],
+      "shape": [
+        36,
+        49,
+        47
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            24,
+            25,
+            25
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 12,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 34,
+          "rank": 6968,
+          "reference": 6974
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        39,
+        51,
+        53
+      ],
+      "old": 48162,
+      "new": 48156,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          13
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          27,
+          24
+        ]
+      ],
+      "shape": [
+        39,
+        53,
+        51
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 34,
+          "rank": 8613,
+          "reference": 8619
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        41,
+        51,
+        53
+      ],
+      "old": 50053,
+      "new": 50047,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          15
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          27,
+          24
+        ]
+      ],
+      "shape": [
+        41,
+        53,
+        51
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 11,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 28,
+          "rank": 8645,
+          "reference": 8651
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        54,
+        57
+      ],
+      "old": 59619,
+      "new": 59613,
+      "gain": 6,
+      "outer": "Strassen",
+      "widths": [
+        [
+          15,
+          28
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          29,
+          25
+        ]
+      ],
+      "shape": [
+        43,
+        57,
+        54
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 13,
+          "C_extra_rows": 3,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 36,
+          "rank": 10452,
+          "reference": 10458
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        55,
+        56
+      ],
+      "old": 59552,
+      "new": 59546,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          15
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          29,
+          26
+        ]
+      ],
+      "shape": [
+        43,
+        56,
+        55
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 34,
+          "rank": 10510,
+          "reference": 10516
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        55,
+        57
+      ],
+      "old": 60175,
+      "new": 60169,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          15
+        ],
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          26
+        ]
+      ],
+      "shape": [
+        43,
+        57,
+        55
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 34,
+          "rank": 10510,
+          "reference": 10516
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        45,
+        59,
+        61
+      ],
+      "old": 71068,
+      "new": 71062,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          28
+        ]
+      ],
+      "shape": [
+        45,
+        61,
+        59
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 40,
+          "rank": 12627,
+          "reference": 12633
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        48,
+        58,
+        61
+      ],
+      "old": 74399,
+      "new": 74393,
+      "gain": 6,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          30
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          27
+        ]
+      ],
+      "shape": [
+        48,
+        61,
+        58
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 3,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 36,
+          "rank": 12616,
+          "reference": 12622
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        49,
+        62,
+        65
+      ],
+      "old": 86159,
+      "new": 86153,
+      "gain": 6,
+      "outer": "Strassen",
+      "widths": [
+        [
+          17,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          29
+        ]
+      ],
+      "shape": [
+        49,
+        65,
+        62
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 15,
+          "C_extra_rows": 3,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 42,
+          "rank": 14984,
+          "reference": 14990
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        50,
+        62,
+        65
+      ],
+      "old": 87202,
+      "new": 87196,
+      "gain": 6,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          29
+        ]
+      ],
+      "shape": [
+        50,
+        65,
+        62
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 3,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 42,
+          "rank": 15000,
+          "reference": 15006
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        59,
+        75,
+        77
+      ],
+      "old": 140097,
+      "new": 140091,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          21
+        ],
+        [
+          39,
+          38
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        59,
+        77,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 17,
+          "C_extra_rows": 2,
+          "C_narrow_width": 8,
+          "guaranteed_C_bonus": 46,
+          "rank": 24067,
+          "reference": 24073
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        75,
+        76
+      ],
+      "old": 143548,
+      "new": 143542,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          23
+        ],
+        [
+          39,
+          37
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        61,
+        76,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 40,
+          "rank": 24111,
+          "reference": 24117
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        75,
+        77
+      ],
+      "old": 144497,
+      "new": 144491,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          23
+        ],
+        [
+          39,
+          38
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        61,
+        77,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 40,
+          "rank": 24111,
+          "reference": 24117
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        62,
+        75,
+        76
+      ],
+      "old": 144731,
+      "new": 144725,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          24
+        ],
+        [
+          39,
+          37
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        62,
+        76,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 40,
+          "rank": 24130,
+          "reference": 24136
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        62,
+        75,
+        77
+      ],
+      "old": 145704,
+      "new": 145698,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          24
+        ],
+        [
+          39,
+          38
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        62,
+        77,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 40,
+          "rank": 24130,
+          "reference": 24136
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        79,
+        81
+      ],
+      "old": 173610,
+      "new": 173604,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          27
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          38
+        ]
+      ],
+      "shape": [
+        67,
+        81,
+        79
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 34,
+          "rank": 27828,
+          "reference": 27834
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        69,
+        82,
+        85
+      ],
+      "old": 194301,
+      "new": 194295,
+      "gain": 6,
+      "outer": "Strassen",
+      "widths": [
+        [
+          27,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          39
+        ]
+      ],
+      "shape": [
+        69,
+        85,
+        82
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "C_width": 15,
+          "C_extra_rows": 3,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 42,
+          "rank": 31719,
+          "reference": 31725
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        78,
+        87,
+        89
+      ],
+      "old": 234475,
+      "new": 234469,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          34
+        ],
+        [
+          45,
+          44
+        ],
+        [
+          45,
+          42
+        ]
+      ],
+      "shape": [
+        78,
+        89,
+        87
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 10,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 28,
+          "rank": 36318,
+          "reference": 36324
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        81,
+        91,
+        94
+      ],
+      "old": 268501,
+      "new": 268495,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          47,
+          47
+        ],
+        [
+          35,
+          46
+        ],
+        [
+          47,
+          44
+        ]
+      ],
+      "shape": [
+        94,
+        81,
+        91
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            47,
+            46,
+            47
+          ],
+          "native_axes": [
+            1,
+            0,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 11,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 28,
+          "rank": 41075,
+          "reference": 41081
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        46,
+        59,
+        61
+      ],
+      "old": 72588,
+      "new": 72584,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          16,
+          30
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          28
+        ]
+      ],
+      "shape": [
+        46,
+        61,
+        59
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 28,
+          "rank": 12609,
+          "reference": 12613
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        48,
+        59,
+        61
+      ],
+      "old": 75304,
+      "new": 75300,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          30
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          28
+        ]
+      ],
+      "shape": [
+        48,
+        61,
+        59
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 24,
+          "rank": 12643,
+          "reference": 12647
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        49,
+        63,
+        64
+      ],
+      "old": 86143,
+      "new": 86139,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          17,
+          32
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          33,
+          30
+        ]
+      ],
+      "shape": [
+        49,
+        64,
+        63
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            1,
+            1,
+            1
+          ],
+          "C_width": 15,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 28,
+          "rank": 15012,
+          "reference": 15016
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        49,
+        63,
+        65
+      ],
+      "old": 86725,
+      "new": 86721,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          17,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          30
+        ]
+      ],
+      "shape": [
+        49,
+        65,
+        63
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 15,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 28,
+          "rank": 15014,
+          "reference": 15018
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        50,
+        63,
+        64
+      ],
+      "old": 87129,
+      "new": 87125,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          32
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          33,
+          30
+        ]
+      ],
+      "shape": [
+        50,
+        64,
+        63
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            1,
+            1,
+            1
+          ],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 28,
+          "rank": 15028,
+          "reference": 15032
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        50,
+        63,
+        65
+      ],
+      "old": 87683,
+      "new": 87679,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          30
+        ]
+      ],
+      "shape": [
+        50,
+        65,
+        63
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 28,
+          "rank": 15030,
+          "reference": 15034
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        52,
+        67,
+        69
+      ],
+      "old": 101123,
+      "new": 101119,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          34
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          35,
+          32
+        ]
+      ],
+      "shape": [
+        52,
+        69,
+        67
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 16,
+          "C_extra_rows": 2,
+          "C_narrow_width": 8,
+          "guaranteed_C_bonus": 32,
+          "rank": 17701,
+          "reference": 17705
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        63,
+        65
+      ],
+      "old": 92868,
+      "new": 92864,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          21,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          30
+        ]
+      ],
+      "shape": [
+        53,
+        65,
+        63
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 11,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 20,
+          "rank": 15086,
+          "reference": 15090
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        64,
+        75,
+        77
+      ],
+      "old": 150957,
+      "new": 150953,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          26,
+          38
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        64,
+        77,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 24,
+          "rank": 24127,
+          "reference": 24131
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        64,
+        79,
+        81
+      ],
+      "old": 166445,
+      "new": 166441,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          24,
+          40
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          41,
+          38
+        ]
+      ],
+      "shape": [
+        64,
+        81,
+        79
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 16,
+          "C_extra_rows": 2,
+          "C_narrow_width": 8,
+          "guaranteed_C_bonus": 32,
+          "rank": 27710,
+          "reference": 27714
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        75,
+        77
+      ],
+      "old": 152049,
+      "new": 152045,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          27,
+          38
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          39,
+          36
+        ]
+      ],
+      "shape": [
+        65,
+        77,
+        75
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 11,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 20,
+          "rank": 24150,
+          "reference": 24154
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        70,
+        83,
+        85
+      ],
+      "old": 197283,
+      "new": 197279,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          28,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          40
+        ]
+      ],
+      "shape": [
+        70,
+        85,
+        83
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 28,
+          "rank": 31775,
+          "reference": 31779
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        72,
+        83,
+        85
+      ],
+      "old": 201914,
+      "new": 201910,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          40
+        ]
+      ],
+      "shape": [
+        72,
+        85,
+        83
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 24,
+          "rank": 31821,
+          "reference": 31825
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        72,
+        87,
+        89
+      ],
+      "old": 220616,
+      "new": 220612,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          28,
+          44
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          45,
+          42
+        ]
+      ],
+      "shape": [
+        72,
+        89,
+        87
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 16,
+          "C_extra_rows": 2,
+          "C_narrow_width": 8,
+          "guaranteed_C_bonus": 32,
+          "rank": 36116,
+          "reference": 36120
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        74,
+        87,
+        89
+      ],
+      "old": 226326,
+      "new": 226322,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          44
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          45,
+          42
+        ]
+      ],
+      "shape": [
+        74,
+        89,
+        87
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 2,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 28,
+          "rank": 36164,
+          "reference": 36168
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        76,
+        87,
+        89
+      ],
+      "old": 231515,
+      "new": 231511,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          32,
+          44
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          45,
+          42
+        ]
+      ],
+      "shape": [
+        76,
+        89,
+        87
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 2,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 24,
+          "rank": 36212,
+          "reference": 36216
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        77,
+        87,
+        89
+      ],
+      "old": 233350,
+      "new": 233346,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          33,
+          44
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          45,
+          42
+        ]
+      ],
+      "shape": [
+        77,
+        89,
+        87
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0,
+            0
+          ],
+          "C_width": 11,
+          "C_extra_rows": 2,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 20,
+          "rank": 36238,
+          "reference": 36242
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        39,
+        52,
+        53
+      ],
+      "old": 48805,
+      "new": 48802,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          13
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "shape": [
+        39,
+        52,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 17,
+          "rank": 8630,
+          "reference": 8633
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        41,
+        52,
+        53
+      ],
+      "old": 50705,
+      "new": 50702,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          15
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "shape": [
+        41,
+        52,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 11,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 14,
+          "rank": 8659,
+          "reference": 8662
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        42,
+        56,
+        57
+      ],
+      "old": 59756,
+      "new": 59753,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          14
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "shape": [
+        42,
+        56,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 20,
+          "rank": 10510,
+          "reference": 10513
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        56,
+        56
+      ],
+      "old": 60117,
+      "new": 60114,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          15
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          27,
+          29
+        ]
+      ],
+      "shape": [
+        43,
+        56,
+        56
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 17,
+          "rank": 10527,
+          "reference": 10530
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        43,
+        56,
+        57
+      ],
+      "old": 60623,
+      "new": 60620,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          15
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "shape": [
+        43,
+        56,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 17,
+          "rank": 10527,
+          "reference": 10530
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        45,
+        60,
+        61
+      ],
+      "old": 71700,
+      "new": 71697,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          30,
+          31
+        ]
+      ],
+      "shape": [
+        45,
+        60,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 20,
+          "rank": 12647,
+          "reference": 12650
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        57,
+        72,
+        73
+      ],
+      "old": 123466,
+      "new": 123463,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          36,
+          21
+        ],
+        [
+          35,
+          37
+        ],
+        [
+          36,
+          37
+        ]
+      ],
+      "shape": [
+        57,
+        72,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 20,
+          "rank": 20796,
+          "reference": 20799
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        59,
+        72,
+        73
+      ],
+      "old": 127527,
+      "new": 127524,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          36,
+          23
+        ],
+        [
+          35,
+          37
+        ],
+        [
+          36,
+          37
+        ]
+      ],
+      "shape": [
+        59,
+        72,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 17,
+          "rank": 20835,
+          "reference": 20838
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        76,
+        77
+      ],
+      "old": 146066,
+      "new": 146063,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          23
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "shape": [
+        61,
+        76,
+        77
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 20,
+          "rank": 24131,
+          "reference": 24134
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        62,
+        76,
+        77
+      ],
+      "old": 147333,
+      "new": 147330,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          24
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "shape": [
+        62,
+        76,
+        77
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 20,
+          "rank": 24150,
+          "reference": 24153
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        63,
+        76,
+        77
+      ],
+      "old": 150655,
+      "new": 150652,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          38,
+          25
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "shape": [
+        63,
+        76,
+        77
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 17,
+          "rank": 24172,
+          "reference": 24175
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        66,
+        80,
+        81
+      ],
+      "old": 173598,
+      "new": 173595,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          26
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "shape": [
+        66,
+        80,
+        81
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 20,
+          "rank": 27822,
+          "reference": 27825
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        80,
+        81
+      ],
+      "old": 174939,
+      "new": 174936,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          27
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "shape": [
+        67,
+        80,
+        81
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 17,
+          "rank": 27845,
+          "reference": 27848
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        71,
+        84,
+        85
+      ],
+      "old": 201706,
+      "new": 201703,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          42,
+          29
+        ],
+        [
+          41,
+          43
+        ],
+        [
+          42,
+          43
+        ]
+      ],
+      "shape": [
+        71,
+        84,
+        85
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 17,
+          "rank": 31870,
+          "reference": 31873
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        77,
+        88,
+        89
+      ],
+      "old": 234513,
+      "new": 234510,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          33
+        ],
+        [
+          43,
+          45
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "shape": [
+        77,
+        88,
+        89
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 11,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 14,
+          "rank": 36310,
+          "reference": 36313
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        78,
+        88,
+        89
+      ],
+      "old": 235555,
+      "new": 235552,
+      "gain": 3,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          34
+        ],
+        [
+          43,
+          45
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "shape": [
+        78,
+        88,
+        89
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 10,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 14,
+          "rank": 36332,
+          "reference": 36335
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        44,
+        56,
+        57
+      ],
+      "old": 62126,
+      "new": 62124,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          16,
+          28
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "shape": [
+        44,
+        56,
+        57
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 10518,
+          "reference": 10520
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        47,
+        60,
+        61
+      ],
+      "old": 74972,
+      "new": 74970,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          17,
+          30
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          30,
+          31
+        ]
+      ],
+      "shape": [
+        47,
+        60,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 12655,
+          "reference": 12657
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        48,
+        60,
+        61
+      ],
+      "old": 76128,
+      "new": 76126,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          30
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          30,
+          31
+        ]
+      ],
+      "shape": [
+        48,
+        60,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 12670,
+          "reference": 12672
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        49,
+        64,
+        65
+      ],
+      "old": 87418,
+      "new": 87416,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          17,
+          32
+        ],
+        [
+          33,
+          31
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "shape": [
+        49,
+        64,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 14,
+          "rank": 15044,
+          "reference": 15046
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        50,
+        64,
+        65
+      ],
+      "old": 88549,
+      "new": 88547,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          18,
+          32
+        ],
+        [
+          33,
+          31
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "shape": [
+        50,
+        64,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 14,
+          "rank": 15060,
+          "reference": 15062
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        51,
+        64,
+        65
+      ],
+      "old": 90796,
+      "new": 90794,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          19,
+          32
+        ],
+        [
+          33,
+          31
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "shape": [
+        51,
+        64,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 15078,
+          "reference": 15080
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        52,
+        64,
+        65
+      ],
+      "old": 92515,
+      "new": 92513,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          20,
+          32
+        ],
+        [
+          33,
+          31
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "shape": [
+        52,
+        64,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 15094,
+          "reference": 15096
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        64,
+        65
+      ],
+      "old": 93720,
+      "new": 93718,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          21,
+          32
+        ],
+        [
+          33,
+          31
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "shape": [
+        53,
+        64,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 11,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 10,
+          "rank": 15112,
+          "reference": 15114
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        65,
+        68
+      ],
+      "old": 100567,
+      "new": 100565,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          34,
+          31
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          18,
+          35
+        ]
+      ],
+      "shape": [
+        65,
+        68,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 3,
+          "C_extra_rows": 1,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 2,
+          "rank": 18003,
+          "reference": 18005
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        66,
+        68
+      ],
+      "old": 101192,
+      "new": 101190,
+      "gain": 2,
+      "outer": "Winograd",
+      "widths": [
+        [
+          34,
+          32
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          18,
+          35
+        ]
+      ],
+      "shape": [
+        66,
+        68,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [],
+          "C_width": 2,
+          "C_extra_rows": 1,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 2,
+          "rank": 18020,
+          "reference": 18022
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        68,
+        68
+      ],
+      "old": 104064,
+      "new": 104062,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          19,
+          34
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          35,
+          33
+        ]
+      ],
+      "shape": [
+        53,
+        68,
+        68
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            1,
+            1
+          ],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 14,
+          "rank": 17751,
+          "reference": 17753
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        54,
+        68,
+        68
+      ],
+      "old": 106055,
+      "new": 106053,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          20,
+          34
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          35,
+          33
+        ]
+      ],
+      "shape": [
+        54,
+        68,
+        68
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            1,
+            1
+          ],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 14,
+          "rank": 17768,
+          "reference": 17770
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        54,
+        68,
+        69
+      ],
+      "old": 106421,
+      "new": 106419,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          20,
+          34
+        ],
+        [
+          35,
+          33
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "shape": [
+        54,
+        68,
+        69
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 14,
+          "rank": 17770,
+          "reference": 17772
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        55,
+        68,
+        69
+      ],
+      "old": 107847,
+      "new": 107845,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          21,
+          34
+        ],
+        [
+          35,
+          33
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "shape": [
+        55,
+        68,
+        69
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 17789,
+          "reference": 17791
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        56,
+        68,
+        69
+      ],
+      "old": 109947,
+      "new": 109945,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          22,
+          34
+        ],
+        [
+          35,
+          33
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "shape": [
+        56,
+        68,
+        69
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 17806,
+          "reference": 17808
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        64,
+        76,
+        77
+      ],
+      "old": 152564,
+      "new": 152562,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          26,
+          38
+        ],
+        [
+          39,
+          37
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "shape": [
+        64,
+        76,
+        77
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 24158,
+          "reference": 24160
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        64,
+        80,
+        81
+      ],
+      "old": 167581,
+      "new": 167579,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          24,
+          40
+        ],
+        [
+          41,
+          39
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "shape": [
+        64,
+        80,
+        81
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 16,
+          "C_extra_rows": 1,
+          "C_narrow_width": 8,
+          "guaranteed_C_bonus": 16,
+          "rank": 27746,
+          "reference": 27748
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        76,
+        77
+      ],
+      "old": 153771,
+      "new": 153769,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          27,
+          38
+        ],
+        [
+          39,
+          37
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "shape": [
+        65,
+        76,
+        77
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 11,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 10,
+          "rank": 24179,
+          "reference": 24181
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        80,
+        81
+      ],
+      "old": 171230,
+      "new": 171228,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          25,
+          40
+        ],
+        [
+          41,
+          39
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "shape": [
+        65,
+        80,
+        81
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 14,
+          "rank": 27768,
+          "reference": 27770
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        68,
+        80,
+        81
+      ],
+      "old": 176557,
+      "new": 176555,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          28,
+          40
+        ],
+        [
+          41,
+          39
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "shape": [
+        68,
+        80,
+        81
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 27830,
+          "reference": 27832
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        72,
+        84,
+        85
+      ],
+      "old": 203610,
+      "new": 203608,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          42
+        ],
+        [
+          43,
+          41
+        ],
+        [
+          42,
+          43
+        ]
+      ],
+      "shape": [
+        72,
+        84,
+        85
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 31854,
+          "reference": 31856
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        73,
+        84,
+        85
+      ],
+      "old": 205861,
+      "new": 205859,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          31,
+          42
+        ],
+        [
+          43,
+          41
+        ],
+        [
+          42,
+          43
+        ]
+      ],
+      "shape": [
+        73,
+        84,
+        85
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 11,
+          "C_extra_rows": 1,
+          "C_narrow_width": 5,
+          "guaranteed_C_bonus": 10,
+          "rank": 31877,
+          "reference": 31879
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        73,
+        88,
+        89
+      ],
+      "old": 226008,
+      "new": 226006,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          29,
+          44
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "shape": [
+        73,
+        88,
+        89
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 15,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 14,
+          "rank": 36178,
+          "reference": 36180
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        74,
+        88,
+        89
+      ],
+      "old": 228208,
+      "new": 228206,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          44
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "shape": [
+        74,
+        88,
+        89
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 14,
+          "C_extra_rows": 1,
+          "C_narrow_width": 7,
+          "guaranteed_C_bonus": 14,
+          "rank": 36200,
+          "reference": 36202
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        75,
+        88,
+        89
+      ],
+      "old": 231724,
+      "new": 231722,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          31,
+          44
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "shape": [
+        75,
+        88,
+        89
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 13,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 36224,
+          "reference": 36226
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        76,
+        88,
+        89
+      ],
+      "old": 233088,
+      "new": 233086,
+      "gain": 2,
+      "outer": "Strassen",
+      "widths": [
+        [
+          32,
+          44
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "shape": [
+        76,
+        88,
+        89
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            2,
+            1
+          ],
+          "A_widths": [],
+          "B_heights": [
+            0,
+            0
+          ],
+          "C_width": 12,
+          "C_extra_rows": 1,
+          "C_narrow_width": 6,
+          "guaranteed_C_bonus": 12,
+          "rank": 36246,
+          "reference": 36248
+        }
+      ]
+    },
+    {
+      "sorted_shape": [
+        61,
+        74,
+        76
+      ],
+      "old": 142489,
+      "new": 142488,
+      "gain": 1,
+      "outer": "Strassen",
+      "widths": [
+        [
+          36,
+          38
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          39,
+          22
+        ]
+      ],
+      "shape": [
+        74,
+        76,
+        61
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "shape": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "A_widths": [],
+          "B_heights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "C_width": 2,
+          "C_extra_rows": 1,
+          "C_narrow_width": 1,
+          "guaranteed_C_bonus": 2,
+          "rank": 24056,
+          "reference": 24057
+        }
+      ]
+    }
+  ],
+  "all_same_stencil_old_updates": [
+    [
+      [
+        79,
+        87,
+        90
+      ],
+      239237,
+      {
+        "outer": "Winograd",
+        "widths": [
+          [
+            34,
+            45
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            45,
+            45
+          ]
+        ],
+        "shape": [
+          79,
+          87,
+          90
+        ]
+      }
+    ],
+    [
+      [
+        81,
+        91,
+        94
+      ],
+      268501,
+      {
+        "outer": "Winograd",
+        "widths": [
+          [
+            47,
+            47
+          ],
+          [
+            35,
+            46
+          ],
+          [
+            47,
+            44
+          ]
+        ],
+        "shape": [
+          94,
+          81,
+          91
+        ]
+      }
+    ],
+    [
+      [
+        37,
+        55,
+        70
+      ],
+      63610,
+      {
+        "outer": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+        "widths": [
+          [
+            19,
+            18
+          ],
+          [
+            18,
+            18,
+            19
+          ],
+          [
+            17,
+            17,
+            18,
+            18
+          ]
+        ],
+        "shape": [
+          37,
+          55,
+          70
+        ]
+      }
+    ],
+    [
+      [
+        41,
+        62,
+        77
+      ],
+      85074,
+      {
+        "outer": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+        "widths": [
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            21,
+            20
+          ],
+          [
+            19,
+            19,
+            20,
+            19
+          ]
+        ],
+        "shape": [
+          41,
+          62,
+          77
+        ]
+      }
+    ],
+    [
+      [
+        45,
+        65,
+        90
+      ],
+      108712,
+      {
+        "outer": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+        "widths": [
+          [
+            23,
+            22
+          ],
+          [
+            21,
+            22,
+            22
+          ],
+          [
+            23,
+            22,
+            23,
+            22
+          ]
+        ],
+        "shape": [
+          45,
+          65,
+          90
+        ]
+      }
+    ],
+    [
+      [
+        45,
+        69,
+        87
+      ],
+      111290,
+      {
+        "outer": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+        "widths": [
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            23,
+            23
+          ],
+          [
+            22,
+            21,
+            22,
+            22
+          ]
+        ],
+        "shape": [
+          45,
+          69,
+          87
+        ]
+      }
+    ],
+    [
+      [
+        67,
+        85,
+        92
+      ],
+      207702,
+      {
+        "outer": "derived/section4/4x3x4-r38-derived-6d4d909.json",
+        "widths": [
+          [
+            23,
+            23,
+            23,
+            23
+          ],
+          [
+            22,
+            23,
+            22
+          ],
+          [
+            21,
+            21,
+            21,
+            22
+          ]
+        ],
+        "shape": [
+          92,
+          67,
+          85
+        ]
+      }
+    ]
+  ],
+  "verified_sources": [
+    {
+      "file": "Strassen",
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "checks": 762,
+      "local_better": 112,
+      "sample": [
+        [
+          [
+            72,
+            89,
+            87
+          ],
+          220616,
+          220612,
+          220616
+        ],
+        [
+          [
+            64,
+            81,
+            79
+          ],
+          166445,
+          166441,
+          166445
+        ]
+      ]
+    },
+    {
+      "file": "Winograd",
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "checks": 810,
+      "local_better": 88,
+      "sample": [
+        [
+          [
+            61,
+            76,
+            75
+          ],
+          143548,
+          143542,
+          143548
+        ],
+        [
+          [
+            61,
+            77,
+            75
+          ],
+          144497,
+          144491,
+          144497
+        ]
+      ]
+    },
+    {
+      "file": "known/section3/2x3x3-r16-perminov_ZT-fa9f6d8.json",
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "checks": 394,
+      "local_better": 32,
+      "sample": [
+        [
+          [
+            22,
+            36,
+            36
+          ],
+          17208,
+          17204,
+          14196
+        ],
+        [
+          [
+            21,
+            36,
+            35
+          ],
+          15936,
+          15934,
+          13278
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section3/2x3x3-r16-perminov_serbase_ZT-aa082c6.json",
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "checks": 394,
+      "local_better": 40,
+      "sample": [
+        [
+          [
+            23,
+            35,
+            31
+          ],
+          15205,
+          15201,
+          13105
+        ],
+        [
+          [
+            22,
+            36,
+            29
+          ],
+          14258,
+          14250,
+          12059
+        ]
+      ]
+    },
+    {
+      "file": "known/section3/3x3x3-r23-perminov_cr58_cn122_ZT_reduced-1508042.json",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "checks": 394,
+      "local_better": 36,
+      "sample": [
+        [
+          [
+            30,
+            34,
+            39
+          ],
+          22313,
+          22307,
+          19247
+        ],
+        [
+          [
+            31,
+            35,
+            37
+          ],
+          22845,
+          22843,
+          19126
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section3/3x3x3-r24-metaflip-a9a757a.json",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "checks": 396,
+      "local_better": 41,
+      "sample": [
+        [
+          [
+            34,
+            37,
+            32
+          ],
+          23721,
+          23712,
+          18711
+        ],
+        [
+          [
+            36,
+            31,
+            35
+          ],
+          22852,
+          22850,
+          18589
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "checks": 297,
+      "local_better": 30,
+      "sample": [
+        [
+          [
+            22,
+            37,
+            49
+          ],
+          21890,
+          21888,
+          20464
+        ],
+        [
+          [
+            22,
+            35,
+            47
+          ],
+          20076,
+          20072,
+          18455
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x4x4-r26-perminov_ZT-a4ed740.json",
+      "shape": [
+        2,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 41,
+      "sample": [
+        [
+          [
+            22,
+            47,
+            48
+          ],
+          27555,
+          27549,
+          24547
+        ],
+        [
+          [
+            26,
+            46,
+            49
+          ],
+          30758,
+          30756,
+          28932
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json",
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 50,
+      "sample": [
+        [
+          [
+            32,
+            35,
+            31
+          ],
+          20229,
+          20224,
+          16018
+        ],
+        [
+          [
+            32,
+            43,
+            48
+          ],
+          36382,
+          36376,
+          31364
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/3x4x4-r38-perminov_cr133_cn194_ZT_reduced-2fc8244.json",
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 63,
+      "sample": [
+        [
+          [
+            32,
+            46,
+            47
+          ],
+          37829,
+          37825,
+          32612
+        ],
+        [
+          [
+            31,
+            50,
+            43
+          ],
+          35392,
+          35386,
+          32420
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section4/3x4x4-r38-perminov_serbase_Z-0e2e6fd.json",
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 29,
+      "sample": [
+        [
+          [
+            33,
+            49,
+            44
+          ],
+          42107,
+          42101,
+          33969
+        ],
+        [
+          [
+            36,
+            44,
+            46
+          ],
+          43558,
+          43552,
+          34015
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x3x5-r25-perminov_cr71_cn110_ZT_reduced-b1adc63.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 29,
+      "sample": [
+        [
+          [
+            22,
+            37,
+            53
+          ],
+          23902,
+          23901,
+          21674
+        ],
+        [
+          [
+            22,
+            38,
+            60
+          ],
+          27088,
+          27086,
+          25360
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 20,
+      "sample": [
+        [
+          [
+            22,
+            37,
+            61
+          ],
+          27814,
+          27812,
+          25210
+        ],
+        [
+          [
+            22,
+            37,
+            60
+          ],
+          27849,
+          27847,
+          24684
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section5/2x3x5-r26-perminov_serbase_ZT-84e79b0.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 29,
+      "sample": [
+        [
+          [
+            21,
+            37,
+            58
+          ],
+          26563,
+          26561,
+          22940
+        ],
+        [
+          [
+            22,
+            35,
+            60
+          ],
+          27442,
+          27438,
+          23374
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 11,
+      "sample": [
+        [
+          [
+            20,
+            35,
+            54
+          ],
+          24327,
+          24324,
+          19294
+        ],
+        [
+          [
+            26,
+            33,
+            56
+          ],
+          30265,
+          30261,
+          23593
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section5/2x3x5-r27-perminov_serbase_ZT-a7593c2.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 179,
+      "local_better": 17,
+      "sample": [
+        [
+          [
+            20,
+            33,
+            57
+          ],
+          23937,
+          23934,
+          19573
+        ],
+        [
+          [
+            22,
+            36,
+            60
+          ],
+          28741,
+          28730,
+          23616
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 19,
+      "sample": [
+        [
+          [
+            26,
+            44,
+            57
+          ],
+          36467,
+          36465,
+          31974
+        ],
+        [
+          [
+            25,
+            45,
+            60
+          ],
+          38004,
+          38002,
+          32745
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section5/2x4x5-r34-perminov_serbase_ZT-7b7c52e.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 23,
+      "sample": [
+        [
+          [
+            21,
+            44,
+            56
+          ],
+          30053,
+          30050,
+          26013
+        ],
+        [
+          [
+            24,
+            42,
+            61
+          ],
+          35928,
+          35926,
+          29626
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x5x5-r40-perminov_ZT-8aea8c8.json",
+      "shape": [
+        2,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 39,
+      "sample": [
+        [
+          [
+            22,
+            62,
+            61
+          ],
+          43974,
+          43972,
+          40890
+        ],
+        [
+          [
+            20,
+            61,
+            61
+          ],
+          41035,
+          41028,
+          36989
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x3x5-r36-perminov_c178_ZT-7a05540.json",
+      "shape": [
+        3,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 27,
+      "sample": [
+        [
+          [
+            23,
+            29,
+            49
+          ],
+          19207,
+          19204,
+          16544
+        ],
+        [
+          [
+            32,
+            33,
+            58
+          ],
+          33135,
+          33111,
+          28647
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x3x5-r38-perminov_ZT-515fa88.json",
+      "shape": [
+        3,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 26,
+      "sample": [
+        [
+          [
+            31,
+            36,
+            57
+          ],
+          37445,
+          37437,
+          30465
+        ],
+        [
+          [
+            35,
+            36,
+            55
+          ],
+          38331,
+          38329,
+          31346
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x4x5-r47-perminov_c277_ZT-81f2a2f.json",
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 40,
+      "sample": [
+        [
+          [
+            31,
+            31,
+            49
+          ],
+          27232,
+          27229,
+          22681
+        ],
+        [
+          [
+            33,
+            49,
+            61
+          ],
+          51577,
+          51573,
+          46644
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x4x5-r47-alphatensor_Z-6bc7fbe.json",
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 30,
+      "sample": [
+        [
+          [
+            36,
+            44,
+            61
+          ],
+          50028,
+          50024,
+          45071
+        ],
+        [
+          [
+            35,
+            44,
+            64
+          ],
+          50481,
+          50475,
+          46098
+        ]
+      ]
+    },
+    {
+      "file": "bud-bases/section5/3x4x5-r47-perminov_serbase_ZT-cd2994f.json",
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 35,
+      "sample": [
+        [
+          [
+            29,
+            45,
+            56
+          ],
+          45048,
+          45034,
+          35155
+        ],
+        [
+          [
+            30,
+            46,
+            56
+          ],
+          43729,
+          43721,
+          37210
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x5x5-r58-perminov_cr221_cn357_ZT_reduced-f890d6a.json",
+      "shape": [
+        3,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 43,
+      "sample": [
+        [
+          [
+            34,
+            60,
+            58
+          ],
+          60807,
+          60799,
+          54609
+        ],
+        [
+          [
+            31,
+            58,
+            57
+          ],
+          54942,
+          54938,
+          47599
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/4x4x5-r61-perminov_cr233_fv93_cn452_ZT_reduced-efdf6db.json",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 39,
+      "sample": [
+        [
+          [
+            42,
+            29,
+            44
+          ],
+          31343,
+          31340,
+          26274
+        ],
+        [
+          [
+            45,
+            47,
+            59
+          ],
+          63958,
+          63952,
+          54383
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/4x5x5-r76-perminov_cr299_fv112_cn530_ZT_reduced-f05fe5a.json",
+      "shape": [
+        4,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 46,
+      "sample": [
+        [
+          [
+            44,
+            61,
+            58
+          ],
+          78800,
+          78796,
+          68654
+        ],
+        [
+          [
+            43,
+            62,
+            62
+          ],
+          83163,
+          83161,
+          70454
+        ]
+      ]
+    },
+    {
+      "file": "constructed/section5/2x3x5-r25-hk71-7eef941.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 38,
+      "sample": [
+        [
+          [
+            19,
+            30,
+            39
+          ],
+          13932,
+          13929,
+          11835
+        ],
+        [
+          [
+            20,
+            34,
+            57
+          ],
+          22267,
+          22258,
+          20080
+        ]
+      ]
+    },
+    {
+      "file": "constructed/section5/2x4x5-r33-hk71-f4a9409.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 33,
+      "sample": [
+        [
+          [
+            20,
+            48,
+            60
+          ],
+          31817,
+          31811,
+          28372
+        ],
+        [
+          [
+            25,
+            46,
+            60
+          ],
+          36871,
+          36868,
+          33595
+        ]
+      ]
+    },
+    {
+      "file": "derived/section3/3x2x2-r11-derived-25591b8.json",
+      "shape": [
+        3,
+        2,
+        2
+      ],
+      "checks": 402,
+      "local_better": 28,
+      "sample": [
+        [
+          [
+            33,
+            21,
+            24
+          ],
+          10000,
+          9999,
+          8719
+        ],
+        [
+          [
+            34,
+            22,
+            22
+          ],
+          9925,
+          9919,
+          8517
+        ]
+      ]
+    },
+    {
+      "file": "derived/section3/2x2x3-r11-derived-29e94cf.json",
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "checks": 401,
+      "local_better": 28,
+      "sample": [
+        [
+          [
+            20,
+            24,
+            36
+          ],
+          10390,
+          10387,
+          9080
+        ],
+        [
+          [
+            22,
+            25,
+            35
+          ],
+          11426,
+          11422,
+          10164
+        ]
+      ]
+    },
+    {
+      "file": "derived/section3/3x3x3-r24-derived-3e0f875.json",
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "checks": 396,
+      "local_better": 48,
+      "sample": [
+        [
+          [
+            30,
+            39,
+            35
+          ],
+          24173,
+          24169,
+          19861
+        ],
+        [
+          [
+            29,
+            33,
+            32
+          ],
+          18663,
+          18659,
+          14440
+        ]
+      ]
+    },
+    {
+      "file": "derived/section4/2x2x4-r14-derived-5d6c2d0.json",
+      "shape": [
+        2,
+        2,
+        4
+      ],
+      "checks": 264,
+      "local_better": 25,
+      "sample": [
+        [
+          [
+            25,
+            22,
+            46
+          ],
+          14486,
+          14482,
+          12709
+        ],
+        [
+          [
+            24,
+            21,
+            45
+          ],
+          13107,
+          13105,
+          11690
+        ]
+      ]
+    },
+    {
+      "file": "derived/section4/4x3x3-r29-derived-c2e4c26.json",
+      "shape": [
+        4,
+        3,
+        3
+      ],
+      "checks": 263,
+      "local_better": 39,
+      "sample": [
+        [
+          [
+            41,
+            34,
+            34
+          ],
+          26020,
+          26019,
+          21545
+        ],
+        [
+          [
+            48,
+            34,
+            37
+          ],
+          31893,
+          31887,
+          28446
+        ]
+      ]
+    },
+    {
+      "file": "derived/section4/3x4x4-r40-derived-2269063.json",
+      "shape": [
+        3,
+        4,
+        4
+      ],
+      "checks": 252,
+      "local_better": 38,
+      "sample": [
+        [
+          [
+            30,
+            47,
+            45
+          ],
+          36997,
+          36990,
+          30909
+        ],
+        [
+          [
+            29,
+            45,
+            45
+          ],
+          35127,
+          35119,
+          28809
+        ]
+      ]
+    },
+    {
+      "file": "derived/section4/4x3x4-r38-derived-6d4d909.json",
+      "shape": [
+        4,
+        3,
+        4
+      ],
+      "checks": 252,
+      "local_better": 55,
+      "sample": [
+        [
+          [
+            36,
+            24,
+            39
+          ],
+          19696,
+          19693,
+          16560
+        ],
+        [
+          [
+            42,
+            33,
+            50
+          ],
+          36928,
+          36924,
+          33435
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/2x2x5-r18-derived-bb6b13c.json",
+      "shape": [
+        2,
+        2,
+        5
+      ],
+      "checks": 180,
+      "local_better": 12,
+      "sample": [
+        [
+          [
+            22,
+            26,
+            60
+          ],
+          19771,
+          19769,
+          17779
+        ],
+        [
+          [
+            24,
+            21,
+            61
+          ],
+          17925,
+          17923,
+          15733
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/5x2x2-r18-derived-41eb8d8.json",
+      "shape": [
+        5,
+        2,
+        2
+      ],
+      "checks": 180,
+      "local_better": 19,
+      "sample": [
+        [
+          [
+            66,
+            28,
+            29
+          ],
+          29425,
+          29423,
+          25164
+        ],
+        [
+          [
+            70,
+            25,
+            30
+          ],
+          28879,
+          28877,
+          25984
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/3x2x5-r25-derived-0f6e582.json",
+      "shape": [
+        3,
+        2,
+        5
+      ],
+      "checks": 180,
+      "local_better": 26,
+      "sample": [
+        [
+          [
+            34,
+            23,
+            59
+          ],
+          25861,
+          25853,
+          23379
+        ],
+        [
+          [
+            37,
+            22,
+            57
+          ],
+          26010,
+          26008,
+          23526
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/3x3x5-r36-derived-3ed22c2.json",
+      "shape": [
+        3,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 35,
+      "sample": [
+        [
+          [
+            28,
+            25,
+            46
+          ],
+          19449,
+          19444,
+          16247
+        ],
+        [
+          [
+            32,
+            36,
+            61
+          ],
+          38402,
+          38398,
+          32646
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/4x3x5-r47-derived-6d6295f.json",
+      "shape": [
+        4,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 38,
+      "sample": [
+        [
+          [
+            40,
+            26,
+            40
+          ],
+          24754,
+          24749,
+          21030
+        ],
+        [
+          [
+            40,
+            36,
+            57
+          ],
+          43990,
+          43988,
+          37966
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/3x5x4-r49-derived-e9fd7b8.json",
+      "shape": [
+        3,
+        5,
+        4
+      ],
+      "checks": 180,
+      "local_better": 43,
+      "sample": [
+        [
+          [
+            30,
+            63,
+            46
+          ],
+          48783,
+          48774,
+          41151
+        ],
+        [
+          [
+            32,
+            61,
+            50
+          ],
+          52273,
+          52269,
+          45840
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/4x4x5-r61-derived-b15b967.json",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 58,
+      "sample": [
+        [
+          [
+            40,
+            47,
+            57
+          ],
+          59830,
+          59821,
+          49096
+        ],
+        [
+          [
+            42,
+            44,
+            52
+          ],
+          53380,
+          53368,
+          42248
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/4x5x4-r64-derived-5e0856b.json",
+      "shape": [
+        4,
+        5,
+        4
+      ],
+      "checks": 180,
+      "local_better": 17,
+      "sample": [
+        [
+          [
+            41,
+            61,
+            47
+          ],
+          68710,
+          68698,
+          53441
+        ],
+        [
+          [
+            43,
+            63,
+            44
+          ],
+          66974,
+          66966,
+          52652
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/5x4x5-r76-derived-4f9f1a2.json",
+      "shape": [
+        5,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 49,
+      "sample": [
+        [
+          [
+            54,
+            48,
+            56
+          ],
+          74430,
+          74426,
+          62871
+        ],
+        [
+          [
+            47,
+            43,
+            62
+          ],
+          65516,
+          65507,
+          56158
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/5x3x5-r58-derived-72507fc.json",
+      "shape": [
+        5,
+        3,
+        5
+      ],
+      "checks": 180,
+      "local_better": 45,
+      "sample": [
+        [
+          [
+            49,
+            38,
+            58
+          ],
+          56139,
+          56133,
+          50092
+        ],
+        [
+          [
+            58,
+            34,
+            61
+          ],
+          60868,
+          60866,
+          55563
+        ]
+      ]
+    },
+    {
+      "file": "derived/section5/5x5x3-r58-derived-e1f0adb.json",
+      "shape": [
+        5,
+        5,
+        3
+      ],
+      "checks": 180,
+      "local_better": 41,
+      "sample": [
+        [
+          [
+            40,
+            47,
+            30
+          ],
+          32700,
+          32697,
+          27567
+        ],
+        [
+          [
+            47,
+            50,
+            22
+          ],
+          29995,
+          29992,
+          25885
+        ]
+      ]
+    },
+    {
+      "file": "known/section3/2x2x3-r11-perminov_cr20_cn20_ZT_reduced-b7f24e6.json",
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "checks": 397,
+      "local_better": 23,
+      "sample": [
+        [
+          [
+            21,
+            24,
+            37
+          ],
+          11107,
+          11106,
+          9844
+        ],
+        [
+          [
+            22,
+            24,
+            38
+          ],
+          11718,
+          11716,
+          10499
+        ]
+      ]
+    },
+    {
+      "file": "known/section3/2x2x3-r11-flips_mod0-3b5c46a.json",
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "checks": 403,
+      "local_better": 12,
+      "sample": [
+        [
+          [
+            34,
+            32,
+            44
+          ],
+          25680,
+          25678,
+          22706
+        ],
+        [
+          [
+            32,
+            31,
+            46
+          ],
+          24886,
+          24882,
+          21720
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x2x4-r14-perminov_cr31_cn36_ZT_reduced-588d405.json",
+      "shape": [
+        2,
+        2,
+        4
+      ],
+      "checks": 264,
+      "local_better": 21,
+      "sample": [
+        [
+          [
+            20,
+            22,
+            46
+          ],
+          12173,
+          12169,
+          10470
+        ],
+        [
+          [
+            22,
+            22,
+            46
+          ],
+          12901,
+          12897,
+          10826
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x3x4-r21-perminov_ZT-391d337.json",
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "checks": 264,
+      "local_better": 15,
+      "sample": [
+        [
+          [
+            22,
+            30,
+            44
+          ],
+          18585,
+          18582,
+          14770
+        ],
+        [
+          [
+            24,
+            35,
+            40
+          ],
+          20248,
+          20245,
+          16844
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/2x3x4-r22-perminov_ZT-c703f26.json",
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "checks": 264,
+      "local_better": 17,
+      "sample": [
+        [
+          [
+            22,
+            36,
+            48
+          ],
+          23083,
+          23079,
+          18924
+        ],
+        [
+          [
+            23,
+            33,
+            46
+          ],
+          22003,
+          22001,
+          17892
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/3x3x4-r29-perminov_cr92_cn134_ZT_reduced-199f3fe.json",
+      "shape": [
+        3,
+        3,
+        4
+      ],
+      "checks": 263,
+      "local_better": 41,
+      "sample": [
+        [
+          [
+            32,
+            36,
+            45
+          ],
+          28473,
+          28461,
+          24778
+        ],
+        [
+          [
+            29,
+            35,
+            45
+          ],
+          25436,
+          25433,
+          22481
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/4x3x3-r29-kauers_2026-367ebc4.json",
+      "shape": [
+        4,
+        3,
+        3
+      ],
+      "checks": 264,
+      "local_better": 42,
+      "sample": [
+        [
+          [
+            38,
+            35,
+            36
+          ],
+          28313,
+          28293,
+          21298
+        ],
+        [
+          [
+            37,
+            32,
+            34
+          ],
+          22681,
+          22678,
+          18711
+        ]
+      ]
+    },
+    {
+      "file": "known/section4/3x3x4-r31-perminov_ZT-978539b.json",
+      "shape": [
+        3,
+        3,
+        4
+      ],
+      "checks": 264,
+      "local_better": 38,
+      "sample": [
+        [
+          [
+            28,
+            37,
+            44
+          ],
+          27117,
+          27108,
+          22830
+        ],
+        [
+          [
+            30,
+            36,
+            47
+          ],
+          30948,
+          30944,
+          24399
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x2x5-r18-perminov_cr33_cn38_ZT_reduced-7c6a80d.json",
+      "shape": [
+        2,
+        2,
+        5
+      ],
+      "checks": 180,
+      "local_better": 19,
+      "sample": [
+        [
+          [
+            22,
+            26,
+            59
+          ],
+          19742,
+          19738,
+          17490
+        ],
+        [
+          [
+            22,
+            24,
+            60
+          ],
+          18305,
+          18303,
+          16082
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x2x5-r18-kauers_2026-7ee3a60.json",
+      "shape": [
+        2,
+        2,
+        5
+      ],
+      "checks": 180,
+      "local_better": 23,
+      "sample": [
+        [
+          [
+            20,
+            24,
+            56
+          ],
+          15957,
+          15954,
+          13974
+        ],
+        [
+          [
+            22,
+            24,
+            61
+          ],
+          18677,
+          18675,
+          16415
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x4x5-r33-perminov_cr112_cn184_ZT_reduced-34a2521.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 34,
+      "sample": [
+        [
+          [
+            21,
+            50,
+            57
+          ],
+          33115,
+          33112,
+          29649
+        ],
+        [
+          [
+            22,
+            49,
+            61
+          ],
+          35612,
+          35610,
+          32546
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/2x4x5-r33-flips_mod0-1041658.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 25,
+      "sample": [
+        [
+          [
+            21,
+            41,
+            57
+          ],
+          29944,
+          29941,
+          24750
+        ],
+        [
+          [
+            24,
+            42,
+            63
+          ],
+          36028,
+          36026,
+          30440
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x4x5-r48-perminov_ZT-cd8003c.json",
+      "shape": [
+        3,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 36,
+      "sample": [
+        [
+          [
+            33,
+            50,
+            63
+          ],
+          56502,
+          56500,
+          48301
+        ],
+        [
+          [
+            33,
+            48,
+            60
+          ],
+          52750,
+          52744,
+          44480
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x5x5-r60-perminov_ZT-18f0836.json",
+      "shape": [
+        3,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 21,
+      "sample": [
+        [
+          [
+            30,
+            58,
+            60
+          ],
+          61873,
+          61870,
+          47012
+        ],
+        [
+          [
+            35,
+            54,
+            52
+          ],
+          58555,
+          58547,
+          44254
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/3x5x5-r61-perminov_ZT-1094d9c.json",
+      "shape": [
+        3,
+        5,
+        5
+      ],
+      "checks": 180,
+      "local_better": 28,
+      "sample": [
+        [
+          [
+            32,
+            56,
+            61
+          ],
+          63697,
+          63682,
+          50572
+        ],
+        [
+          [
+            33,
+            60,
+            56
+          ],
+          65224,
+          65220,
+          51822
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/4x4x5-r62-flips_mod0-b82c826.json",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 31,
+      "sample": [
+        [
+          [
+            43,
+            51,
+            57
+          ],
+          70966,
+          70962,
+          56699
+        ],
+        [
+          [
+            47,
+            45,
+            60
+          ],
+          70430,
+          70428,
+          55823
+        ]
+      ]
+    },
+    {
+      "file": "known/section5/4x4x5-r63-alphatensor_Z-87acaaf.json",
+      "shape": [
+        4,
+        4,
+        5
+      ],
+      "checks": 180,
+      "local_better": 37,
+      "sample": [
+        [
+          [
+            41,
+            44,
+            58
+          ],
+          58279,
+          58272,
+          47545
+        ],
+        [
+          [
+            43,
+            45,
+            57
+          ],
+          60137,
+          60135,
+          48702
+        ]
+      ]
+    }
+  ],
+  "excluded": [],
+  "seconds": 74.99724512500688,
+  "scope": "matched same exact stencils/widths, prior double staircase and 632-format recursive mask portfolio; short-u relaxed to floor(w_C/2) when using no A hole; previous v2 exact exterior pricing itself included before closure"
+}

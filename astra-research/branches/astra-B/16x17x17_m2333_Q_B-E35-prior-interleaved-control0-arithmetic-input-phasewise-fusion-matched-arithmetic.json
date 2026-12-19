@@ -1,0 +1,242 @@
+{
+  "source_certificate": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "results": [
+    {
+      "mode": "same_masks_no_gauge",
+      "rank": 2426,
+      "phases": [
+        {
+          "phase": 0,
+          "fused": false,
+          "additions": 6112,
+          "scalings": 419,
+          "inputs_reached": 250,
+          "transpose": 0,
+          "linear": 6531,
+          "alternatives": [
+            {
+              "phase": 0,
+              "fused": false,
+              "additions": 6112,
+              "scalings": 419,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6531
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "additions": 6134,
+              "scalings": 419,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6553
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "fused": false,
+          "additions": 6036,
+          "scalings": 432,
+          "inputs_reached": 271,
+          "transpose": 0,
+          "linear": 6468,
+          "alternatives": [
+            {
+              "phase": 1,
+              "fused": false,
+              "additions": 6036,
+              "scalings": 432,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 6468
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "additions": 6068,
+              "scalings": 432,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 6500
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "fused": false,
+          "additions": 5651,
+          "scalings": 674,
+          "inputs_reached": 221,
+          "transpose": 2205,
+          "linear": 8530,
+          "alternatives": [
+            {
+              "phase": 2,
+              "fused": false,
+              "additions": 5651,
+              "scalings": 674,
+              "inputs_reached": 221,
+              "transpose": 2205,
+              "linear": 8530
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "additions": 5690,
+              "scalings": 680,
+              "inputs_reached": 221,
+              "transpose": 2205,
+              "linear": 8575
+            }
+          ]
+        }
+      ],
+      "linear": 21529,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2426,
+        "nonzeros": 164246,
+        "hole_coordinates": [
+          152,
+          152,
+          213
+        ],
+        "denominator": 1360800,
+        "bound": 19784627697,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-phasewise-fusion-same_masks_no_gauge.txt.gz",
+      "sha256_uncompressed": "62eb370ad1ac0e8469d3674817f749ad761c9cd64fe9cefaeda143857b651e32"
+    },
+    {
+      "mode": "structured_gauge",
+      "rank": 2333,
+      "phases": [
+        {
+          "phase": 0,
+          "fused": false,
+          "additions": 6111,
+          "scalings": 439,
+          "inputs_reached": 250,
+          "transpose": 0,
+          "linear": 6550,
+          "alternatives": [
+            {
+              "phase": 0,
+              "fused": false,
+              "additions": 6111,
+              "scalings": 439,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6550
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "additions": 6156,
+              "scalings": 439,
+              "inputs_reached": 250,
+              "transpose": 0,
+              "linear": 6595
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "fused": false,
+          "additions": 6160,
+          "scalings": 412,
+          "inputs_reached": 271,
+          "transpose": 0,
+          "linear": 6572,
+          "alternatives": [
+            {
+              "phase": 1,
+              "fused": false,
+              "additions": 6160,
+              "scalings": 412,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 6572
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "additions": 6291,
+              "scalings": 412,
+              "inputs_reached": 271,
+              "transpose": 0,
+              "linear": 6703
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "fused": true,
+          "additions": 5690,
+          "scalings": 657,
+          "inputs_reached": 221,
+          "transpose": 2112,
+          "linear": 8459,
+          "alternatives": [
+            {
+              "phase": 2,
+              "fused": false,
+              "additions": 5702,
+              "scalings": 657,
+              "inputs_reached": 221,
+              "transpose": 2112,
+              "linear": 8471
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "additions": 5690,
+              "scalings": 657,
+              "inputs_reached": 221,
+              "transpose": 2112,
+              "linear": 8459
+            }
+          ]
+        }
+      ],
+      "linear": 21581,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2333,
+        "nonzeros": 166505,
+        "hole_coordinates": [
+          152,
+          152,
+          213
+        ],
+        "denominator": 1360800,
+        "bound": 17516039574,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-phasewise-fusion-structured_gauge.txt.gz",
+      "sha256_uncompressed": "231b6d31cfc078bcb92e360360cbc2d8601440c3c46d44b942c08cd47f082630"
+    }
+  ],
+  "scope": "matched same projected tensor and per-phase minimum of two coefficient-identical structured E35 DAGs, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 18.010556708002696
+}

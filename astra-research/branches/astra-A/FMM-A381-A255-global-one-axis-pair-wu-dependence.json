@@ -1,0 +1,87 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "variables_initial": 54775,
+  "initial_tensor_rows": 164599,
+  "preprocessing_passes": [
+    {
+      "step": 0,
+      "changes": 13377,
+      "forced_zero_by_axis": 0,
+      "rows": 136344,
+      "elapsed": 3.068906208005501
+    },
+    {
+      "step": 1,
+      "changes": 10045,
+      "forced_zero_by_axis": 0,
+      "rows": 104097,
+      "elapsed": 4.254789167025592
+    },
+    {
+      "step": 2,
+      "changes": 5290,
+      "forced_zero_by_axis": 0,
+      "rows": 84589,
+      "elapsed": 4.888047833024757
+    },
+    {
+      "step": 3,
+      "changes": 1841,
+      "forced_zero_by_axis": 0,
+      "rows": 78021,
+      "elapsed": 5.602402958000312
+    },
+    {
+      "step": 4,
+      "changes": 616,
+      "forced_zero_by_axis": 0,
+      "rows": 76155,
+      "elapsed": 6.233003833011026
+    },
+    {
+      "step": 5,
+      "changes": 178,
+      "forced_zero_by_axis": 0,
+      "rows": 75579,
+      "elapsed": 6.83866875001695
+    },
+    {
+      "step": 6,
+      "changes": 32,
+      "forced_zero_by_axis": 0,
+      "rows": 75513,
+      "elapsed": 7.436421875027008
+    },
+    {
+      "step": 7,
+      "changes": 23,
+      "forced_zero_by_axis": 0,
+      "rows": 75478,
+      "elapsed": 8.093940833001398
+    },
+    {
+      "step": 8,
+      "changes": 13,
+      "forced_zero_by_axis": 0,
+      "rows": 75421,
+      "elapsed": 8.736088417004794
+    },
+    {
+      "step": 9,
+      "changes": 0,
+      "forced_zero_by_axis": 0,
+      "rows": 75419,
+      "elapsed": 9.311508792015957
+    }
+  ],
+  "model_variables": 47619,
+  "active_roots": 23360,
+  "xor_equations": 75419,
+  "pair_xor_equations": 3087,
+  "pair": "wu",
+  "cnf_clauses": 105912,
+  "monomials": 23007,
+  "status": "unsat",
+  "answer": null,
+  "scope": "F2 search over moving at most one factor of each slot by any amount, and an arbitrary nonzero dependence in the specified pair projection. Each possible move preserves full tensor exactly by the sum of first derivatives, with no quadratic or cubic term (support is one mode per slot). XOR and repeated-axis preprocessing only uses logically necessary equalities."
+}

@@ -1,0 +1,50 @@
+{
+  "artifact": "14x14x21_m3337_Q_E40-pi-piA-incoming-clean-cube-pivots.txt.gz",
+  "shape": [
+    14,
+    14,
+    21
+  ],
+  "initial_rank": 3337,
+  "scope": "same normalized exact leg vectors; full factor column ranks cert via F65521; exact Q aggregate certificates for any deficit",
+  "per_leg": [
+    {
+      "leg": 0,
+      "group_sizes": {
+        "6": 6,
+        "7": 8,
+        "5": 30,
+        "2": 123,
+        "8": 3
+      },
+      "metrics": {
+        "full_pair_ranks_modP": 170
+      },
+      "deficits": []
+    },
+    {
+      "leg": 1,
+      "group_sizes": {
+        "5": 6,
+        "2": 30
+      },
+      "metrics": {
+        "full_pair_ranks_modP": 36
+      },
+      "deficits": []
+    },
+    {
+      "leg": 2,
+      "group_sizes": {
+        "2": 177,
+        "3": 12,
+        "4": 14
+      },
+      "metrics": {
+        "full_pair_ranks_modP": 203
+      },
+      "deficits": []
+    }
+  ],
+  "seconds": 0.4142854170058854
+}

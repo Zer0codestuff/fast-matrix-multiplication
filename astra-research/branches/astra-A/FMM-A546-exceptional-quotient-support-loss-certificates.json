@@ -1,0 +1,137 @@
+{
+  "source": "FMM-A541-f2-three-output-plane-orbit-census.log",
+  "records": [
+    {
+      "E": [
+        1,
+        2,
+        8
+      ],
+      "orbit": 441,
+      "proven_rank11": false,
+      "proof": null,
+      "stats": {
+        "positive_projections": 15285
+      }
+    },
+    {
+      "E": [
+        3,
+        9,
+        16
+      ],
+      "orbit": 294,
+      "proven_rank11": true,
+      "proof": {
+        "kind": "dimension_loss",
+        "axis": 0,
+        "kernel": [
+          16,
+          32
+        ],
+        "dims": [
+          6,
+          6,
+          6
+        ],
+        "projected": [
+          4,
+          3,
+          6
+        ],
+        "gain": 3,
+        "child": {
+          "kind": "dimension_loss",
+          "axis": 1,
+          "kernel": [
+            1
+          ],
+          "dims": [
+            4,
+            3,
+            6
+          ],
+          "projected": [
+            4,
+            2,
+            2
+          ],
+          "gain": 4,
+          "child": {
+            "kind": "flattening",
+            "lower": 4
+          }
+        }
+      },
+      "stats": {
+        "positive_projections": 1581
+      }
+    },
+    {
+      "E": [
+        4,
+        9,
+        16
+      ],
+      "orbit": 2352,
+      "proven_rank11": false,
+      "proof": null,
+      "stats": {
+        "positive_projections": 9752
+      }
+    },
+    {
+      "E": [
+        2,
+        12,
+        16
+      ],
+      "orbit": 588,
+      "proven_rank11": false,
+      "proof": null,
+      "stats": {
+        "positive_projections": 11345
+      }
+    },
+    {
+      "E": [
+        13,
+        32,
+        66
+      ],
+      "orbit": 3528,
+      "proven_rank11": false,
+      "proof": null,
+      "stats": {
+        "positive_projections": 5425
+      }
+    },
+    {
+      "E": [
+        22,
+        97,
+        129
+      ],
+      "orbit": 1176,
+      "proven_rank11": false,
+      "proof": null,
+      "stats": {
+        "positive_projections": 6628
+      }
+    },
+    {
+      "E": [
+        17,
+        96,
+        132
+      ],
+      "orbit": 168,
+      "proven_rank11": false,
+      "proof": null,
+      "stats": {
+        "positive_projections": 7273
+      }
+    }
+  ],
+  "scope": "Actual F2 tensor quotient paths. Project in one mode, then isolate the lost support dimension in a separate mode by a retraction killing that many original product factors. Accumulated losses are on sequential projected tensors (no double count). Base explicit flattenings or full small rectangle cover flags. Search unsuccessful is incomplete."
+}

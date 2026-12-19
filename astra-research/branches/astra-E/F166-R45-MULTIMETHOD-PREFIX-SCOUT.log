@@ -1,0 +1,42 @@
+improved 44998 44919 3 0 [(3, 1, 0), (10, 3, 3), (25, 1, 1)] 0.0797214170161169
+side,common_candidate_rays 0 5
+side,common_candidate_rays 1 9
+improved 44998 44840 (3, 16) 1 [(3, 1, 0), (16, 1, 0), (0, 2, 3), (10, 3, 3), (25, 1, 1)] 1.0513766660005786
+improved 44998 44840 3 (16,) 1 [(3, 1, 0), (0, 2, 3), (10, 3, 3), (16, 1, 0), (25, 1, 1)] 1.2137366670067422
+prefix 12x96x82_m44998_Q_F136-nongauge-group-transfer pass 0 rank 44840 pivot (3, 16)
+improved 44840 44832 14 0 [(14, 1, 0), (0, 3, 3), (2, 3, 3), (4, 1, 1), (6, 1, 1), (7, 1, 2), (8, 3, 3), (9, 1, 1), (10, 3, 3), (11, 1, 1), (12, 3, 3), (15, 1, 1), (17, 1, 1), (18, 1, 1), (20, 1, 1), (21, 1, 1), (24, 1, 1), (26, 1, 1), (28, 1, 1), (29, 1, 1), (31, 1, 1)] 0.4427582079952117
+side,common_candidate_rays 0 4
+side,common_candidate_rays 1 9
+prefix 12x96x82_m44998_Q_F136-nongauge-group-transfer pass 1 rank 44832 pivot 14
+improved 44832 44753 15 0 [(15, 1, 0), (7, 2, 3), (19, 1, 1)] 0.43698158298502676
+side,common_candidate_rays 0 4
+side,common_candidate_rays 1 9
+prefix 12x96x82_m44998_Q_F136-nongauge-group-transfer pass 2 rank 44753 pivot 15
+side,common_candidate_rays 0 3
+side,common_candidate_rays 1 10
+{'source': 'known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json', 'start': '12x96x82_m44998_Q_F136-nongauge-group-transfer', 'shape': [12, 96, 82], 'base': 44998, 'rank': 44753, 'moves': 3, 'stats': [{'single': {'cases': 469, 'feasible': 67, 'seconds': 4.958142000017688}, 'multi': {'cases': 178, 'feasible': 9, 'seconds': 1.9284362909966148}, 'multidrop': {'cases': 234, 'feasible': 2, 'seconds': 1.8981239170243498}}, {'single': {'cases': 439, 'feasible': 26, 'seconds': 4.264274249988375}, 'multi': {'cases': 176, 'feasible': 0, 'seconds': 2.031415832985658}, 'multidrop': {'cases': 228, 'feasible': 0, 'seconds': 2.2684748750180006}}, {'single': {'cases': 486, 'feasible': 21, 'seconds': 3.833988375001354}, 'multi': {'cases': 141, 'feasible': 0, 'seconds': 1.3746141669980716}, 'multidrop': {'cases': 164, 'feasible': 0, 'seconds': 1.2376866250124294}}, {'single': {'cases': 426, 'feasible': 17, 'seconds': 3.6751896669738926}, 'multi': {'cases': 109, 'feasible': 0, 'seconds': 1.4107048749865498}, 'multidrop': {'cases': 80, 'feasible': 0, 'seconds': 0.6131014999991748}}], 'ranks': [3, 0, 3, 0, 1, 1, 1, 3, 3, 1, 3, 1, 3, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1, 1, 0, 1, 1], 'matrices': 33}
+improved 44911 44832 15 0 [(15, 1, 0), (7, 2, 3), (19, 1, 1)] 0.6439504580048379
+side,common_candidate_rays 0 4
+side,common_candidate_rays 1 9
+prefix 12x96x82_m44911_Q_F142-three-nongauge-transfers pass 0 rank 44832 pivot 15
+improved 44832 44753 16 0 [(16, 1, 0), (0, 2, 3), (25, 1, 1)] 0.532173249986954
+side,common_candidate_rays 0 3
+side,common_candidate_rays 1 10
+prefix 12x96x82_m44911_Q_F142-three-nongauge-transfers pass 1 rank 44753 pivot 16
+side,common_candidate_rays 0 3
+side,common_candidate_rays 1 11
+{'source': 'known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json', 'start': '12x96x82_m44911_Q_F142-three-nongauge-transfers', 'shape': [12, 96, 82], 'base': 44911, 'rank': 44753, 'moves': 2, 'stats': [{'single': {'cases': 536, 'feasible': 27, 'seconds': 5.068041040998651}, 'multi': {'cases': 213, 'feasible': 0, 'seconds': 2.5321128749928903}, 'multidrop': {'cases': 385, 'feasible': 0, 'seconds': 4.4029027500073425}}, {'single': {'cases': 482, 'feasible': 23, 'seconds': 4.74119404098019}, 'multi': {'cases': 160, 'feasible': 0, 'seconds': 1.886744625022402}, 'multidrop': {'cases': 245, 'feasible': 0, 'seconds': 2.7773632089956664}}, {'single': {'cases': 424, 'feasible': 18, 'seconds': 4.137441875005607}, 'multi': {'cases': 120, 'feasible': 0, 'seconds': 1.4116845420212485}, 'multidrop': {'cases': 82, 'feasible': 0, 'seconds': 0.595662582985824}}], 'ranks': [3, 0, 3, 0, 1, 1, 1, 3, 3, 1, 3, 1, 3, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1, 1, 0, 1, 1], 'matrices': 33}
+improved 44981 44949 0 0 [(0, 2, 1), (2, 2, 2), (4, 1, 1), (5, 1, 1), (6, 1, 1), (8, 2, 2), (9, 1, 1), (10, 2, 2), (15, 1, 1), (17, 1, 1), (18, 0, 1), (24, 1, 1), (26, 1, 1), (28, 1, 1), (29, 1, 1), (32, 1, 1)] 0.05358812498161569
+side,common_candidate_rays 0 0
+side,common_candidate_rays 1 2
+prefix 12x96x82_m44981_Q_F156-exact-any-two-level-no-transfer pass 0 rank 44949 pivot 0
+improved 44949 44890 0 0 [(0, 1, 0), (1, 1, 1), (2, 2, 2), (3, 1, 1), (8, 2, 2), (10, 2, 2), (11, 1, 1), (13, 1, 1), (16, 1, 1), (20, 1, 1), (22, 1, 1), (23, 1, 1), (25, 1, 1), (27, 1, 1), (30, 1, 1), (31, 0, 1)] 0.22009791701566428
+side,common_candidate_rays 0 0
+side,common_candidate_rays 1 1
+prefix 12x96x82_m44981_Q_F156-exact-any-two-level-no-transfer pass 1 rank 44890 pivot 0
+side,common_candidate_rays 0 0
+side,common_candidate_rays 1 1
+{'source': 'known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json', 'start': '12x96x82_m44981_Q_F156-exact-any-two-level-no-transfer', 'shape': [12, 96, 82], 'base': 44981, 'rank': 44890, 'moves': 2, 'stats': [{'single': {'cases': 526, 'feasible': 34, 'seconds': 6.141766999993706}, 'multi': {'cases': 0, 'feasible': 0, 'seconds': 0.18324987500091083}, 'multidrop': {'cases': 128, 'feasible': 0, 'seconds': 2.180883291992359}}, {'single': {'cases': 442, 'feasible': 21, 'seconds': 4.985697208001511}, 'multi': {'cases': 0, 'feasible': 0, 'seconds': 0.17865754198282957}, 'multidrop': {'cases': 64, 'feasible': 0, 'seconds': 1.342591375025222}}, {'single': {'cases': 306, 'feasible': 0, 'seconds': 3.735922666004626}, 'multi': {'cases': 0, 'feasible': 0, 'seconds': 0.1914237500168383}, 'multidrop': {'cases': 64, 'feasible': 0, 'seconds': 1.319892625004286}}], 'ranks': [0, 1, 2, 1, 1, 1, 1, 3, 2, 1, 2, 1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 'matrices': 33}
+side,common_candidate_rays 0 0
+side,common_candidate_rays 1 1
+{'source': 'known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json', 'start': '12x96x82_m44890_Q_F163-r6-shared-half-transfer', 'shape': [12, 96, 82], 'base': 44890, 'rank': 44890, 'moves': 0, 'stats': [{'single': {'cases': 306, 'feasible': 0, 'seconds': 3.3756186249956954}, 'multi': {'cases': 0, 'feasible': 0, 'seconds': 0.1961834590183571}, 'multidrop': {'cases': 64, 'feasible': 0, 'seconds': 1.146472915977938}}], 'ranks': [0, 1, 2, 1, 1, 1, 1, 3, 2, 1, 2, 1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 'matrices': 33}

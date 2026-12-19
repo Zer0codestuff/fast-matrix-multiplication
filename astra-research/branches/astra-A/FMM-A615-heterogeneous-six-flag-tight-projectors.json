@@ -1,0 +1,53 @@
+{
+  "source": "FMM-A612-tight-heterogeneous-six-flag-input.txt",
+  "grades": "FMM-A612-heterogeneous-six-flag-tight-exterior.log",
+  "profiles": [
+    {
+      "id": 60,
+      "flip": false,
+      "candidates": 72368,
+      "by_output": {
+        "1": 2304,
+        "3": 128,
+        "5": 256,
+        "6": 4864,
+        "7": 5184,
+        "8": 2224,
+        "9": 6400,
+        "10": 32768,
+        "11": 12544,
+        "12": 512,
+        "14": 672,
+        "15": 4512
+      },
+      "collapsed_mixed_span": true,
+      "original_pair_span_possible": false,
+      "original_pair_span": 211
+    },
+    {
+      "id": 62,
+      "flip": true,
+      "candidates": 25200,
+      "by_output": {
+        "1": 312,
+        "2": 1472,
+        "3": 2240,
+        "4": 1360,
+        "5": 128,
+        "6": 17344,
+        "7": 776,
+        "9": 240,
+        "10": 64,
+        "11": 32,
+        "12": 128,
+        "13": 544,
+        "14": 144,
+        "15": 416
+      },
+      "collapsed_mixed_span": false,
+      "original_pair_span_possible": false,
+      "original_pair_span": 204
+    }
+  ],
+  "scope": "Tight rank69 and at most23 terms implies the individual rank-three exterior summands are mutually complementary projections after right-inverting the actual flattening. Test exact identity on each diagonal contribution, pairwise orthogonality, and reconstruct the original uncompressed slices on a successful clique."
+}

@@ -1,0 +1,25 @@
+{
+  "source": "FMM-A461-last-cross-component16-compact-exact-input.json",
+  "input": "FMM-A461-last-cross-component16-compact-cover.txt",
+  "started": 0,
+  "total_cores": 1,
+  "test_cores": 1,
+  "completed": 1,
+  "cores_before_last": 1,
+  "witness": null,
+  "raw": [
+    "nodes",
+    "8494",
+    "flats",
+    "4175",
+    "prunes",
+    "0",
+    "pairs",
+    "17220",
+    "leaves",
+    "0",
+    "elapsed",
+    "1.06849"
+  ],
+  "scope": "For a current quotient flat F, each occupying label outside lies in a coset of F. An extension by d dimensions can use \u22642^d\u22121 nonzero cosets; sum of their best independent rank gains modulo the inside lift is an upper bound. Exhaust all occupied extensions, exact one- and two-dimensional completions, and deduplicate through canonical flat bases. Any returned witness is independently checked in ambient coordinates."
+}

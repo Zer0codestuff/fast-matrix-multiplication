@@ -1,0 +1,555 @@
+{
+  "n": 51,
+  "axes": [
+    0
+  ],
+  "scope": "Independent legal gamma shifts; zeroing each phase increases its displayed rank by 2 but can save linear gates; exact Q projection.",
+  "cases": [
+    {
+      "zero_phases": [],
+      "binary_mask": 0,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52152,
+      "linear": 394700,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 395382
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 394700
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 394700
+        }
+      ],
+      "effective_direct": [
+        114968,
+        115166,
+        114964
+      ]
+    },
+    {
+      "zero_phases": [
+        0
+      ],
+      "binary_mask": 1,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52154,
+      "linear": 393651,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 394333
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 393651
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 393651
+        }
+      ],
+      "effective_direct": [
+        113911,
+        115169,
+        114967
+      ]
+    },
+    {
+      "zero_phases": [
+        1
+      ],
+      "binary_mask": 2,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52154,
+      "linear": 393653,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 394286
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 393653
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 393653
+        }
+      ],
+      "effective_direct": [
+        114971,
+        114111,
+        114967
+      ]
+    },
+    {
+      "zero_phases": [
+        0,
+        1
+      ],
+      "binary_mask": 3,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52156,
+      "linear": 392604,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 393237
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 392604
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 392604
+        }
+      ],
+      "effective_direct": [
+        113914,
+        114114,
+        114970
+      ]
+    },
+    {
+      "zero_phases": [
+        2
+      ],
+      "binary_mask": 4,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52154,
+      "linear": 393549,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 394328
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 393549
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 393549
+        }
+      ],
+      "effective_direct": [
+        114971,
+        115169,
+        113805
+      ]
+    },
+    {
+      "zero_phases": [
+        0,
+        2
+      ],
+      "binary_mask": 5,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52156,
+      "linear": 392500,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 393279
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 392500
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 392500
+        }
+      ],
+      "effective_direct": [
+        113914,
+        115172,
+        113808
+      ]
+    },
+    {
+      "zero_phases": [
+        1,
+        2
+      ],
+      "binary_mask": 6,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52156,
+      "linear": 392502,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 393232
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 392502
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 392502
+        }
+      ],
+      "effective_direct": [
+        114974,
+        114114,
+        113808
+      ]
+    },
+    {
+      "zero_phases": [
+        0,
+        1,
+        2
+      ],
+      "binary_mask": 7,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52158,
+      "linear": 391453,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 392183
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 391453
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 391453
+        }
+      ],
+      "effective_direct": [
+        113917,
+        114117,
+        113811
+      ]
+    }
+  ],
+  "pareto": [
+    {
+      "zero_phases": [],
+      "binary_mask": 0,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52152,
+      "linear": 394700,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 395382
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 394700
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 394700
+        }
+      ],
+      "effective_direct": [
+        114968,
+        115166,
+        114964
+      ]
+    },
+    {
+      "zero_phases": [
+        2
+      ],
+      "binary_mask": 4,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52154,
+      "linear": 393549,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 394328
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 393549
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 393549
+        }
+      ],
+      "effective_direct": [
+        114971,
+        115169,
+        113805
+      ]
+    },
+    {
+      "zero_phases": [
+        0,
+        2
+      ],
+      "binary_mask": 5,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52156,
+      "linear": 392500,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 393279
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 392500
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 392500
+        }
+      ],
+      "effective_direct": [
+        113914,
+        115172,
+        113808
+      ]
+    },
+    {
+      "zero_phases": [
+        0,
+        1,
+        2
+      ],
+      "binary_mask": 7,
+      "shape": [
+        50,
+        51,
+        51
+      ],
+      "rank": 52158,
+      "linear": 391453,
+      "exact_output_checks": 5100,
+      "compile_choices": [
+        {
+          "gauges": [
+            false,
+            false,
+            false
+          ],
+          "linears": 392183
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            false
+          ],
+          "linears": 391453
+        },
+        {
+          "gauges": [
+            true,
+            true,
+            true
+          ],
+          "linears": 391453
+        }
+      ],
+      "effective_direct": [
+        113917,
+        114117,
+        113811
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source": "FMM-A395-hard-uv-cosets-012-export.json",
+  "candidate": 12,
+  "exact_stars": 2,
+  "groups": [
+    {
+      "axis": 0,
+      "center": 4363686772736,
+      "ref": 1125899906842624,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "axis": 1,
+      "center": 1125899906842624,
+      "ref": 131064,
+      "dimension": 5,
+      "size": 32
+    },
+    {
+      "axis": 1,
+      "center": 10133099161583616,
+      "ref": 266338304,
+      "dimension": 3,
+      "size": 8
+    }
+  ],
+  "dictionary": 227,
+  "slots": 17,
+  "target_rank": 9,
+  "ambient_rank": 36,
+  "variables": 4580,
+  "cnf": 7686,
+  "xors": 333,
+  "status": "incomplete",
+  "witness": null,
+  "elapsed": 52.05617795800208,
+  "scope": "Every exterior atom belongs to one of three complete affine star families. Any shortest cover minimal in exterior count has matching exterior support, hence at most one atom per assigned star. Affine parameters determine each chosen dyad exactly; three output words sum to zero. Anti-anchor clauses enforce non-absorbability. Star-occupancy cases 2 and 3 together exhaust an improving cover."
+}

@@ -1,0 +1,857 @@
+{
+  "shape": [
+    10,
+    18,
+    48
+  ],
+  "orientation": [
+    10,
+    48,
+    18
+  ],
+  "rank": 4908,
+  "prior": 4962,
+  "one_shear_grouped": 4962,
+  "profile": [
+    4,
+    0
+  ],
+  "gauge": {
+    "ring": "Z",
+    "det": "-1",
+    "M": [
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "-1"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "observed_profile": [
+      4,
+      0
+    ],
+    "int_pair_units": 4,
+    "exact_outer_coefficients": 3136
+  },
+  "threshold": 4,
+  "leaf_histogram": [
+    [
+      [
+        5,
+        12,
+        5
+      ],
+      19,
+      204
+    ],
+    [
+      [
+        5,
+        12,
+        6
+      ],
+      4,
+      258
+    ]
+  ],
+  "rank__verified": 4908,
+  "outer_source": "known/section7/2x4x7-r46-perminov_ZT-b97b60c.json",
+  "ga_full": [
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "1",
+      "-1"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "1",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "orientation__trace": [
+    10,
+    48,
+    18
+  ],
+  "partitions": [
+    [
+      5,
+      5
+    ],
+    [
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2
+    ]
+  ],
+  "artifact": "10x48x18_m4908_Z_D62-full-p7-atlas.txt.gz",
+  "outer_coefficients": 3136,
+  "groups": [
+    {
+      "pair": [
+        0,
+        30
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        1,
+        21
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        2,
+        35
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        3,
+        24
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        6
+      ],
+      "active": 258,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x6x12_m258_ZT.json",
+        "65b47a41e4c8c6972595e0587a422f479f46e2aa49d1ff78d5fd83fe47437b6a"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        4,
+        9
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        5,
+        27
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        6,
+        18
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        7,
+        44
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        6
+      ],
+      "active": 258,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x6x12_m258_ZT.json",
+        "65b47a41e4c8c6972595e0587a422f479f46e2aa49d1ff78d5fd83fe47437b6a"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        8,
+        34
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        10,
+        20
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        11,
+        17
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        12,
+        33
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        13,
+        25
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        14,
+        15
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        16,
+        22
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        19,
+        45
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        6
+      ],
+      "active": 258,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x6x12_m258_ZT.json",
+        "65b47a41e4c8c6972595e0587a422f479f46e2aa49d1ff78d5fd83fe47437b6a"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        23,
+        28
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        6
+      ],
+      "active": 258,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x6x12_m258_ZT.json",
+        "65b47a41e4c8c6972595e0587a422f479f46e2aa49d1ff78d5fd83fe47437b6a"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        26,
+        29
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        31,
+        36
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        32,
+        40
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        37,
+        43
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          3
+        ],
+        [
+          5,
+          12,
+          2
+        ]
+      ]
+    },
+    {
+      "pair": [
+        38,
+        42
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    },
+    {
+      "pair": [
+        39,
+        41
+      ],
+      "leaf_dims": [
+        5,
+        12,
+        5
+      ],
+      "active": 204,
+      "types": [
+        ".local/ref/FastMatrixMultiplication/schemes/results/ZT/5x5x12_m204_ZT.json",
+        "1ab3cd0f0bc13784bc53dd465f326f0022fa4f8aee00c3e10e9ba9b2ccee3a7d"
+      ],
+      "raw_widths": [
+        [
+          5,
+          12,
+          2
+        ],
+        [
+          5,
+          12,
+          3
+        ]
+      ]
+    }
+  ],
+  "sha256_uncompressed": "e90a776ce320f9b7f212a031b38401e9c1aa521c07242dc998f13a1eeec67a3e"
+}

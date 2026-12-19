@@ -1,0 +1,288 @@
+{
+  "source": "FMM-A518-full-seam-quotient-contacts-complete.json",
+  "initial": 4870,
+  "visited": 5814,
+  "seed_counts": [
+    [
+      "pair",
+      61,
+      1,
+      314,
+      1,
+      168
+    ],
+    [
+      "pair",
+      61,
+      1,
+      315,
+      1,
+      72
+    ],
+    [
+      "pair",
+      62,
+      1,
+      315,
+      1,
+      32
+    ],
+    [
+      "pair",
+      62,
+      1,
+      316,
+      1,
+      216
+    ],
+    [
+      "triple",
+      61,
+      1,
+      314,
+      1,
+      32
+    ],
+    [
+      "triple",
+      61,
+      1,
+      315,
+      1,
+      64
+    ],
+    [
+      "triple",
+      61,
+      2,
+      314,
+      1,
+      40
+    ],
+    [
+      "triple",
+      61,
+      2,
+      315,
+      1,
+      2488
+    ],
+    [
+      "triple",
+      61,
+      2,
+      316,
+      1,
+      1792
+    ],
+    [
+      "triple",
+      62,
+      1,
+      315,
+      1,
+      32
+    ],
+    [
+      "triple",
+      62,
+      1,
+      316,
+      1,
+      96
+    ],
+    [
+      "triple",
+      62,
+      2,
+      315,
+      1,
+      40
+    ],
+    [
+      "triple",
+      62,
+      2,
+      316,
+      1,
+      1808
+    ],
+    [
+      "triple",
+      62,
+      2,
+      317,
+      1,
+      3144
+    ]
+  ],
+  "profiles": [
+    [
+      1,
+      264,
+      314,
+      314
+    ],
+    [
+      2,
+      184,
+      313,
+      313
+    ],
+    [
+      3,
+      172,
+      313,
+      313
+    ],
+    [
+      4,
+      190,
+      313,
+      313
+    ],
+    [
+      5,
+      134,
+      313,
+      313
+    ]
+  ],
+  "verified": {
+    "best": {
+      "path": "FMM-A521-corrected-pair-seam-full-crossing-BEST-RANK313-BINARY.json",
+      "rank": 313,
+      "missing_original_outer_terms": 5,
+      "construction": {
+        "file": "FMM-A517-exact-full-seam-from-integer-mixed-macros-log0-macro61-FULL-RANK314.json",
+        "macro": 61,
+        "axis": 1,
+        "active": [
+          74,
+          162,
+          185,
+          16
+        ],
+        "type": "triple",
+        "added": 1,
+        "first": [
+          2,
+          0
+        ],
+        "second": [
+          1,
+          0
+        ],
+        "rank0": 314,
+        "last_flip": [
+          314,
+          16,
+          1,
+          1
+        ],
+        "missing_outside": 5,
+        "cont": [
+          [
+            301,
+            302,
+            1,
+            1
+          ],
+          [
+            302,
+            301,
+            0,
+            1
+          ],
+          [
+            196,
+            197,
+            0,
+            1
+          ],
+          [
+            196,
+            57,
+            1,
+            0
+          ],
+          [
+            57,
+            71,
+            1,
+            0
+          ]
+        ],
+        "rank_after": 313
+      }
+    },
+    "seam": {
+      "path": "FMM-A521-corrected-pair-seam-full-crossing-SEAM-RANK313-BINARY.json",
+      "rank": 313,
+      "missing_original_outer_terms": 5,
+      "construction": {
+        "file": "FMM-A517-exact-full-seam-from-integer-mixed-macros-log0-macro61-FULL-RANK314.json",
+        "macro": 61,
+        "axis": 1,
+        "active": [
+          74,
+          162,
+          185,
+          16
+        ],
+        "type": "triple",
+        "added": 1,
+        "first": [
+          2,
+          0
+        ],
+        "second": [
+          1,
+          0
+        ],
+        "rank0": 314,
+        "last_flip": [
+          314,
+          16,
+          1,
+          1
+        ],
+        "missing_outside": 5,
+        "cont": [
+          [
+            301,
+            302,
+            1,
+            1
+          ],
+          [
+            302,
+            301,
+            0,
+            1
+          ],
+          [
+            196,
+            197,
+            0,
+            1
+          ],
+          [
+            196,
+            57,
+            1,
+            0
+          ],
+          [
+            57,
+            71,
+            1,
+            0
+          ]
+        ],
+        "rank_after": 313
+      }
+    }
+  },
+  "scope": "Corrected quotient census pair/triple contacts, then full 313-scale ambient seam flips. New seam motion is tracked by actual changed outside terms, not by whether the path visited a cross temporarily. Both best and best seam verified on complete F2 matrix multiplication coefficients."
+}

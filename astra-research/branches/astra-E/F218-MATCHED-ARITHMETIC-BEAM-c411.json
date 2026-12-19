@@ -1,0 +1,59 @@
+{
+  "records": [
+    {
+      "pass0": 0,
+      "path": [
+        [
+          "local",
+          0,
+          10,
+          20,
+          [
+            1,
+            -1,
+            1,
+            0
+          ]
+        ]
+      ],
+      "ledger": [
+        220,
+        0
+      ],
+      "naive": [
+        100,
+        119,
+        184
+      ],
+      "scales": [
+        0,
+        0,
+        0
+      ],
+      "sha": "8bf7bcff84f07d13a9398c76e3d80c203c04c7bed9020b0c155a788bde709ed5",
+      "archive": "3x3x9_m63_Q_F218-220-0-c411.txt.gz"
+    }
+  ],
+  "best": [
+    220,
+    [
+      220,
+      0
+    ]
+  ],
+  "source": "3x3x9_m63_Q_F217-global-arith-221-0-matched-c411.txt.gz",
+  "baseline": [
+    221,
+    0
+  ],
+  "bounds": {
+    "beam": 4,
+    "depth": 4
+  },
+  "statistics": {
+    "tried": 276,
+    "passed": 88
+  },
+  "seconds": 7.962158708018251,
+  "scope": "Finite seeded equal-choice beam with exact matrix-product isotropy and common-factor term gauges. Candidate algorithm always exact; arithmetic budget via named signed CSE. Not a global optimum."
+}

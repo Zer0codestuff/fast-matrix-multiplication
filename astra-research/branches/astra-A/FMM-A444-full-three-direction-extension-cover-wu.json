@@ -1,0 +1,971 @@
+{
+  "source": "FMM-A439-seventh-coset-circuit-saturation-wu.json",
+  "pair": "wu",
+  "summary": {
+    "complete": 10,
+    "high-dimensional-flag-open": 16,
+    "incomplete-limit": 7
+  },
+  "cases": [
+    {
+      "candidate": 0,
+      "origins": [
+        [
+          1,
+          7,
+          8
+        ]
+      ],
+      "status": "complete",
+      "slots": 27,
+      "target_rank": 22,
+      "quotient_dim": 4,
+      "quotient_classes": 36,
+      "grade_sizes": [
+        11,
+        17,
+        2,
+        17,
+        2,
+        12,
+        2
+      ],
+      "augmented_dyads": 106,
+      "old_core_components": 13,
+      "bases": 52360,
+      "flags": 6430,
+      "elapsed": 1.993910541990772
+    },
+    {
+      "candidate": 1,
+      "origins": [
+        [
+          3,
+          6,
+          9
+        ]
+      ],
+      "status": "complete",
+      "slots": 30,
+      "target_rank": 25,
+      "quotient_dim": 4,
+      "quotient_classes": 34,
+      "grade_sizes": [
+        11,
+        11,
+        6,
+        25,
+        2,
+        2,
+        2
+      ],
+      "augmented_dyads": 114,
+      "old_core_components": 13,
+      "bases": 40920,
+      "flags": 5818,
+      "elapsed": 1.7802216249983758
+    },
+    {
+      "candidate": 2,
+      "origins": [
+        [
+          10,
+          11,
+          13
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 41,
+      "target_rank": 27,
+      "quotient_dim": 13,
+      "quotient_classes": 97,
+      "grade_sizes": [
+        17,
+        17,
+        22,
+        6,
+        0,
+        2,
+        0
+      ],
+      "augmented_dyads": 135,
+      "old_core_components": 7,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0010158749937545508
+    },
+    {
+      "candidate": 3,
+      "origins": [
+        [
+          9,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 58,
+      "target_rank": 43,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        25,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 188,
+      "old_core_components": 13,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0015686670085415244
+    },
+    {
+      "candidate": 4,
+      "origins": [
+        [
+          7,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 55,
+      "target_rank": 40,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        17,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 168,
+      "old_core_components": 13,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0011922089906875044
+    },
+    {
+      "candidate": 5,
+      "origins": [
+        [
+          8,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 55,
+      "target_rank": 40,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        17,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 168,
+      "old_core_components": 13,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.001182875013910234
+    },
+    {
+      "candidate": 6,
+      "origins": [
+        [
+          1,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 53,
+      "target_rank": 38,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        11,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 156,
+      "old_core_components": 13,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.001077167020412162
+    },
+    {
+      "candidate": 7,
+      "origins": [
+        [
+          6,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 53,
+      "target_rank": 38,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        11,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 156,
+      "old_core_components": 13,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.001133999990997836
+    },
+    {
+      "candidate": 8,
+      "origins": [
+        [
+          3,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 53,
+      "target_rank": 38,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        11,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 156,
+      "old_core_components": 13,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0018878330010920763
+    },
+    {
+      "candidate": 9,
+      "origins": [
+        [
+          2,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 52,
+      "target_rank": 37,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        10,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 154,
+      "old_core_components": 12,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0018891659856308252
+    },
+    {
+      "candidate": 10,
+      "origins": [
+        [
+          4,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 52,
+      "target_rank": 37,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        10,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 154,
+      "old_core_components": 12,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.003996249986812472
+    },
+    {
+      "candidate": 11,
+      "origins": [
+        [
+          5,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 52,
+      "target_rank": 37,
+      "quotient_dim": 14,
+      "quotient_classes": 94,
+      "grade_sizes": [
+        10,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 154,
+      "old_core_components": 12,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0010765000188257545
+    },
+    {
+      "candidate": 12,
+      "origins": [
+        [
+          0,
+          10,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 59,
+      "target_rank": 32,
+      "quotient_dim": 26,
+      "quotient_classes": 139,
+      "grade_sizes": [
+        9,
+        17,
+        0,
+        17,
+        0,
+        22,
+        0
+      ],
+      "augmented_dyads": 159,
+      "old_core_components": 8,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.00087704200996086
+    },
+    {
+      "candidate": 13,
+      "origins": [
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 56,
+      "target_rank": 36,
+      "quotient_dim": 19,
+      "quotient_classes": 105,
+      "grade_sizes": [
+        17,
+        17,
+        22,
+        6,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 149,
+      "old_core_components": 8,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0008858329965732992
+    },
+    {
+      "candidate": 14,
+      "origins": [
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "status": "complete",
+      "slots": 33,
+      "target_rank": 28,
+      "quotient_dim": 4,
+      "quotient_classes": 31,
+      "grade_sizes": [
+        17,
+        17,
+        12,
+        25,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 133,
+      "old_core_components": 14,
+      "bases": 27405,
+      "flags": 4361,
+      "elapsed": 1.4215206249791663
+    },
+    {
+      "candidate": 15,
+      "origins": [
+        [
+          7,
+          8,
+          10
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 35,
+      "target_rank": 26,
+      "quotient_dim": 8,
+      "quotient_classes": 41,
+      "grade_sizes": [
+        17,
+        17,
+        12,
+        17,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 134,
+      "old_core_components": 10,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.020917916990583763
+    },
+    {
+      "candidate": 16,
+      "origins": [
+        [
+          7,
+          8,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 35,
+      "target_rank": 26,
+      "quotient_dim": 8,
+      "quotient_classes": 41,
+      "grade_sizes": [
+        17,
+        17,
+        12,
+        17,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 134,
+      "old_core_components": 10,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0009930830274242908
+    },
+    {
+      "candidate": 17,
+      "origins": [
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "status": "incomplete-limit",
+      "slots": 28,
+      "target_rank": 22,
+      "quotient_dim": 5,
+      "quotient_classes": 31,
+      "grade_sizes": [
+        11,
+        17,
+        0,
+        17,
+        0,
+        12,
+        0
+      ],
+      "augmented_dyads": 101,
+      "old_core_components": 14,
+      "bases": 28672,
+      "flags": 2751,
+      "elapsed": 2.2015652080008294
+    },
+    {
+      "candidate": 18,
+      "origins": [
+        [
+          3,
+          7,
+          8
+        ]
+      ],
+      "status": "incomplete-limit",
+      "slots": 28,
+      "target_rank": 22,
+      "quotient_dim": 5,
+      "quotient_classes": 31,
+      "grade_sizes": [
+        11,
+        17,
+        0,
+        17,
+        0,
+        12,
+        0
+      ],
+      "augmented_dyads": 101,
+      "old_core_components": 14,
+      "bases": 26624,
+      "flags": 2351,
+      "elapsed": 2.221830875001615
+    },
+    {
+      "candidate": 19,
+      "origins": [
+        [
+          2,
+          7,
+          8
+        ]
+      ],
+      "status": "complete",
+      "slots": 27,
+      "target_rank": 22,
+      "quotient_dim": 4,
+      "quotient_classes": 33,
+      "grade_sizes": [
+        10,
+        17,
+        0,
+        17,
+        0,
+        12,
+        0
+      ],
+      "augmented_dyads": 99,
+      "old_core_components": 13,
+      "bases": 35960,
+      "flags": 5710,
+      "elapsed": 1.7340813329792581
+    },
+    {
+      "candidate": 20,
+      "origins": [
+        [
+          5,
+          7,
+          8
+        ]
+      ],
+      "status": "complete",
+      "slots": 27,
+      "target_rank": 22,
+      "quotient_dim": 4,
+      "quotient_classes": 33,
+      "grade_sizes": [
+        10,
+        17,
+        0,
+        17,
+        0,
+        12,
+        0
+      ],
+      "augmented_dyads": 99,
+      "old_core_components": 13,
+      "bases": 35960,
+      "flags": 5710,
+      "elapsed": 1.7812393330095802
+    },
+    {
+      "candidate": 21,
+      "origins": [
+        [
+          4,
+          7,
+          8
+        ]
+      ],
+      "status": "complete",
+      "slots": 27,
+      "target_rank": 23,
+      "quotient_dim": 3,
+      "quotient_classes": 19,
+      "grade_sizes": [
+        10,
+        17,
+        0,
+        17,
+        0,
+        12,
+        0
+      ],
+      "augmented_dyads": 99,
+      "old_core_components": 13,
+      "bases": 816,
+      "flags": 379,
+      "elapsed": 0.05115174999809824
+    },
+    {
+      "candidate": 22,
+      "origins": [
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "status": "incomplete-limit",
+      "slots": 34,
+      "target_rank": 26,
+      "quotient_dim": 7,
+      "quotient_classes": 24,
+      "grade_sizes": [
+        9,
+        17,
+        0,
+        17,
+        0,
+        12,
+        0
+      ],
+      "augmented_dyads": 104,
+      "old_core_components": 9,
+      "bases": 7296,
+      "flags": 694,
+      "elapsed": 2.212902375002159
+    },
+    {
+      "candidate": 23,
+      "origins": [
+        [
+          7,
+          8,
+          12
+        ]
+      ],
+      "status": "incomplete-limit",
+      "slots": 31,
+      "target_rank": 23,
+      "quotient_dim": 7,
+      "quotient_classes": 24,
+      "grade_sizes": [
+        17,
+        17,
+        12,
+        6,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 94,
+      "old_core_components": 9,
+      "bases": 7680,
+      "flags": 694,
+      "elapsed": 2.239303166017635
+    },
+    {
+      "candidate": 24,
+      "origins": [
+        [
+          7,
+          8,
+          13
+        ]
+      ],
+      "status": "incomplete-limit",
+      "slots": 31,
+      "target_rank": 23,
+      "quotient_dim": 7,
+      "quotient_classes": 24,
+      "grade_sizes": [
+        17,
+        17,
+        12,
+        6,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 94,
+      "old_core_components": 9,
+      "bases": 6784,
+      "flags": 737,
+      "elapsed": 2.227867875015363
+    },
+    {
+      "candidate": 25,
+      "origins": [
+        [
+          3,
+          6,
+          8
+        ]
+      ],
+      "status": "incomplete-limit",
+      "slots": 28,
+      "target_rank": 22,
+      "quotient_dim": 5,
+      "quotient_classes": 31,
+      "grade_sizes": [
+        11,
+        11,
+        6,
+        17,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 89,
+      "old_core_components": 14,
+      "bases": 28160,
+      "flags": 2687,
+      "elapsed": 2.202350458013825
+    },
+    {
+      "candidate": 26,
+      "origins": [
+        [
+          3,
+          6,
+          10
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 33,
+      "target_rank": 24,
+      "quotient_dim": 8,
+      "quotient_classes": 41,
+      "grade_sizes": [
+        11,
+        11,
+        6,
+        17,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 110,
+      "old_core_components": 10,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0005142909940332174
+    },
+    {
+      "candidate": 27,
+      "origins": [
+        [
+          3,
+          6,
+          11
+        ]
+      ],
+      "status": "high-dimensional-flag-open",
+      "slots": 33,
+      "target_rank": 24,
+      "quotient_dim": 8,
+      "quotient_classes": 41,
+      "grade_sizes": [
+        11,
+        11,
+        6,
+        17,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 110,
+      "old_core_components": 10,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0004877909959759563
+    },
+    {
+      "candidate": 28,
+      "origins": [
+        [
+          3,
+          6,
+          7
+        ]
+      ],
+      "status": "incomplete-limit",
+      "slots": 28,
+      "target_rank": 22,
+      "quotient_dim": 5,
+      "quotient_classes": 31,
+      "grade_sizes": [
+        11,
+        11,
+        6,
+        17,
+        0,
+        0,
+        0
+      ],
+      "augmented_dyads": 89,
+      "old_core_components": 14,
+      "bases": 26368,
+      "flags": 2894,
+      "elapsed": 2.210758875007741
+    },
+    {
+      "candidate": 29,
+      "origins": [
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "status": "complete",
+      "slots": 26,
+      "target_rank": 22,
+      "quotient_dim": 3,
+      "quotient_classes": 20,
+      "grade_sizes": [
+        11,
+        11,
+        0,
+        11,
+        0,
+        6,
+        0
+      ],
+      "augmented_dyads": 77,
+      "old_core_components": 14,
+      "bases": 969,
+      "flags": 424,
+      "elapsed": 0.05233337500249036
+    },
+    {
+      "candidate": 30,
+      "origins": [
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "status": "complete",
+      "slots": 25,
+      "target_rank": 21,
+      "quotient_dim": 3,
+      "quotient_classes": 21,
+      "grade_sizes": [
+        11,
+        10,
+        0,
+        11,
+        6,
+        0,
+        0
+      ],
+      "augmented_dyads": 75,
+      "old_core_components": 13,
+      "bases": 1140,
+      "flags": 500,
+      "elapsed": 0.04310149999218993
+    },
+    {
+      "candidate": 31,
+      "origins": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "status": "complete",
+      "slots": 25,
+      "target_rank": 22,
+      "quotient_dim": 2,
+      "quotient_classes": 13,
+      "grade_sizes": [
+        10,
+        11,
+        0,
+        11,
+        0,
+        6,
+        0
+      ],
+      "augmented_dyads": 75,
+      "old_core_components": 13,
+      "bases": 66,
+      "flags": 52,
+      "elapsed": 0.017680375021882355
+    },
+    {
+      "candidate": 32,
+      "origins": [
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "status": "complete",
+      "slots": 25,
+      "target_rank": 22,
+      "quotient_dim": 2,
+      "quotient_classes": 13,
+      "grade_sizes": [
+        11,
+        10,
+        0,
+        11,
+        6,
+        0,
+        0
+      ],
+      "augmented_dyads": 75,
+      "old_core_components": 13,
+      "bases": 66,
+      "flags": 52,
+      "elapsed": 0.0020115840015932918
+    }
+  ],
+  "witness": null,
+  "elapsed": 25.505058166978415,
+  "scope": "Exact cover of the union of all eight saturated affine classes in a nominated three-dimensional extension. Derive which base components can merge by expressing each exterior atom relative to the three independent grade representatives; untouched exact A390 components retain their lower bounds. No mandatory use of any external class. Short covers independently expanded against the full tensor; incomplete searches are not counted."
+}

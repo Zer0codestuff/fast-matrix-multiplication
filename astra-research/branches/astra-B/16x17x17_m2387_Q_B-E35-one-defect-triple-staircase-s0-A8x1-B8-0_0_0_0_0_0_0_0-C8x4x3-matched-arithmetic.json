@@ -1,0 +1,116 @@
+{
+  "source_certificate": "16x17x17_m2387_Q_B-E35-one-defect-triple-staircase-s0-A8x1-B8-0_0_0_0_0_0_0_0-C8x4x3-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "results": [
+    {
+      "mode": "same_masks_no_gauge",
+      "rank": 2522,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 6146,
+          "scalings": 419,
+          "inputs_reached": 264,
+          "transpose": 0,
+          "linear": 6565
+        },
+        {
+          "phase": 1,
+          "additions": 6369,
+          "scalings": 461,
+          "inputs_reached": 281,
+          "transpose": 0,
+          "linear": 6830
+        },
+        {
+          "phase": 2,
+          "additions": 6067,
+          "scalings": 723,
+          "inputs_reached": 252,
+          "transpose": 2270,
+          "linear": 9060
+        }
+      ],
+      "linear": 22455,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2522,
+        "nonzeros": 176836,
+        "hole_coordinates": [
+          152,
+          281,
+          205
+        ],
+        "denominator": 1360800,
+        "bound": 20265679947,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2387_Q_B-E35-one-defect-triple-staircase-s0-A8x1-B8-0_0_0_0_0_0_0_0-C8x4x3-same_masks_no_gauge.txt.gz",
+      "sha256_uncompressed": "ae1be4b85ac271c523b056c4e2d57a56a8029ad368160f8131b0fb072ae92190"
+    },
+    {
+      "mode": "structured_gauge",
+      "rank": 2387,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 6320,
+          "scalings": 432,
+          "inputs_reached": 264,
+          "transpose": 0,
+          "linear": 6752
+        },
+        {
+          "phase": 1,
+          "additions": 6341,
+          "scalings": 417,
+          "inputs_reached": 281,
+          "transpose": 0,
+          "linear": 6758
+        },
+        {
+          "phase": 2,
+          "additions": 6533,
+          "scalings": 725,
+          "inputs_reached": 252,
+          "transpose": 2135,
+          "linear": 9393
+        }
+      ],
+      "linear": 22903,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2387,
+        "nonzeros": 201425,
+        "hole_coordinates": [
+          152,
+          281,
+          205
+        ],
+        "denominator": 1360800,
+        "bound": 31505371710,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2387_Q_B-E35-one-defect-triple-staircase-s0-A8x1-B8-0_0_0_0_0_0_0_0-C8x4x3-structured_gauge.txt.gz",
+      "sha256_uncompressed": "68cf3dc4b83d76650e9cec4002a6fc2fc4ebdf7f3c0082b6365c9bb1feb70f4b"
+    }
+  ],
+  "scope": "matched same projected tensor and structured native E35 DAG, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 6.763973958004499
+}

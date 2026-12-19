@@ -1,0 +1,192 @@
+{
+  "records": [
+    {
+      "direction": "complement-62",
+      "minpoly_degree": 3,
+      "params": 7,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 1
+      }
+    },
+    {
+      "direction": "complement-74",
+      "minpoly_degree": 2,
+      "params": 7,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {}
+    },
+    {
+      "direction": "complement-91",
+      "minpoly_degree": 4,
+      "params": 8,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 1
+      }
+    },
+    {
+      "direction": "complement-106",
+      "minpoly_degree": 4,
+      "params": 8,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 2
+      }
+    },
+    {
+      "direction": "complement-62-1*74",
+      "minpoly_degree": 3,
+      "params": 7,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 1
+      }
+    },
+    {
+      "direction": "complement-62+1*74",
+      "minpoly_degree": 3,
+      "params": 7,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 1
+      }
+    },
+    {
+      "direction": "complement-62-1*91",
+      "minpoly_degree": 3,
+      "params": 8,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 1
+      }
+    },
+    {
+      "direction": "complement-62+1*91",
+      "minpoly_degree": 5,
+      "params": 10,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 2
+      }
+    },
+    {
+      "direction": "complement-62-1*106",
+      "minpoly_degree": 4,
+      "params": 8,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 2
+      }
+    },
+    {
+      "direction": "complement-62+1*106",
+      "minpoly_degree": 5,
+      "params": 8,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 3
+      }
+    },
+    {
+      "direction": "complement-74-1*91",
+      "minpoly_degree": 4,
+      "params": 8,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 1
+      }
+    },
+    {
+      "direction": "complement-74+1*91",
+      "minpoly_degree": 4,
+      "params": 8,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 1
+      }
+    },
+    {
+      "direction": "complement-91-1*106",
+      "minpoly_degree": 5,
+      "params": 8,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 2
+      }
+    },
+    {
+      "direction": "complement-91+1*106",
+      "minpoly_degree": 6,
+      "params": 9,
+      "best": [
+        265,
+        0
+      ],
+      "stats": {
+        "inconsistent poles": 3
+      }
+    }
+  ],
+  "improving_candidates": [],
+  "baseline_cse": [
+    265,
+    0
+  ],
+  "baseline_naive": [
+    100,
+    183,
+    239
+  ],
+  "baseline_scales": [
+    0,
+    0,
+    0
+  ],
+  "stats": {
+    "tried nonzero distinct directions": 41,
+    "certified rational families": 14,
+    "special arithmetic parameters": 111
+  },
+  "seconds": 15.222941708023427,
+  "scope": "Finite exact tangent rays; each certified rational family uses common invariant-subspace test, resolvent exact identity, coefficient zeros/unity and sampling. Shared signed pairs with cached per-input multiplication scales; constructive upper ledger, not circuit optimality."
+}

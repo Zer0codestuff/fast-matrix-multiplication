@@ -11,13 +11,36 @@
     0
   ],
   "products": 46546,
-  "linear_upper": 358108,
+  "linear_upper": 358107,
+  "best": {
+    "steiner": true,
+    "normalized_and_deferred": true,
+    "fused_basis": false,
+    "direct": [
+      {
+        "S": 2073,
+        "A": 102629
+      },
+      {
+        "A": 102726,
+        "S": 2131
+      },
+      {
+        "A": 99911,
+        "S": 4443
+      }
+    ],
+    "transposition_adjustment": 44194,
+    "output_unscale": 0,
+    "linear": 358107
+  },
   "same_family_saving": 30585,
   "steiner_alone_saving": 9732,
   "precise_operations": [
     {
       "steiner": false,
       "normalized_and_deferred": false,
+      "fused_basis": false,
       "direct": [
         {
           "S": 7089,
@@ -28,17 +51,18 @@
           "S": 6526
         },
         {
-          "A": 105267,
+          "A": 105266,
           "S": 7151
         }
       ],
       "transposition_adjustment": 44194,
       "output_unscale": 2352,
-      "linear": 388693
+      "linear": 388692
     },
     {
       "steiner": true,
       "normalized_and_deferred": false,
+      "fused_basis": false,
       "direct": [
         {
           "S": 7089,
@@ -49,17 +73,18 @@
           "S": 6526
         },
         {
-          "A": 102023,
+          "A": 102022,
           "S": 7151
         }
       ],
       "transposition_adjustment": 44194,
       "output_unscale": 2352,
-      "linear": 378961
+      "linear": 378960
     },
     {
       "steiner": true,
       "normalized_and_deferred": true,
+      "fused_basis": false,
       "direct": [
         {
           "S": 2073,
@@ -70,13 +95,35 @@
           "S": 2131
         },
         {
-          "A": 99912,
+          "A": 99911,
           "S": 4443
         }
       ],
       "transposition_adjustment": 44194,
       "output_unscale": 0,
-      "linear": 358108
+      "linear": 358107
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": true,
+      "fused_basis": true,
+      "direct": [
+        {
+          "S": 2073,
+          "A": 103319
+        },
+        {
+          "A": 103416,
+          "S": 2131
+        },
+        {
+          "A": 100027,
+          "S": 4443
+        }
+      ],
+      "transposition_adjustment": 44194,
+      "output_unscale": 0,
+      "linear": 359603
     }
   ],
   "explicit_zero_tags": 1303,
@@ -84,6 +131,7 @@
     24
   ],
   "full_exact_output_checks": [
+    7056,
     7056,
     7056,
     7056

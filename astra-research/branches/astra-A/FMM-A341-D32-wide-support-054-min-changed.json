@@ -1,0 +1,23 @@
+{
+  "source": "FMM-A336-D32-wide-binary-exact-lift-seeds-support-054.json",
+  "target": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "fixed_w": true,
+  "sign_variables": 3216,
+  "parity_equation_rank": 3143,
+  "parity_conflict": null,
+  "free_sign_bits": 73,
+  "locality_optimization": [
+    [
+      5,
+      "sat"
+    ]
+  ],
+  "locality_bound": 5,
+  "distinct_nontrivial_sign_count_constraints": 0,
+  "constant_rows": 16895,
+  "status": "sat",
+  "ternary_exact": [
+    "FMM-A341-D32-wide-support-054-min-changed-TERNARY-EXACT-0.json"
+  ],
+  "scope": "All ternary sign assignments on the exact binary support, with chosen signs fixing product gauge only. Entire tensor checked over Z for each answer. W literal signs optional."
+}

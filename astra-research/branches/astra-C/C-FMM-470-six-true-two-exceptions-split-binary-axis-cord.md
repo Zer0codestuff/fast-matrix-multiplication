@@ -1,0 +1,11 @@
+# C470 · Difetto 1, corda eccezionale con un asse: se contribuisce la binaria, escluso
+
+Stesso contesto C469, ma le due eccezioni sono una binaria su λ e una tripla su μ. Il loro piano contiene esattamente un asse, qui x₃. Supponi che nella scrittura `x₃=a λ+b μ` il coefficiente binario a sia nonzero (copre in particolare λ=x₃ e μ nonasse). La forma inattiva della binaria è fuori F e, su D, è proporzionale alla direzione esterna w (F∩D=0 e h_out=1). La sua slice eccezionale quindi ha forma `H_B=u⊗w+w⊗v+κw²`; la variance generale è G(f)w². Chiamo f₀ il generatore dell'annullatore comune (le coordinate 1,2 entrambe nonzero), e `A=O₁+O₂,B=I₁+I₂` i supporti della pura β_f₀.
+
+Se G(f₀)w²=0, la slice f₀ è pura rank4, quindi K=O₃,L=I₃. Si può assorbire G lungo le due direzioni λ,μ in quote di w², dato G(f₀)=0 (la situazione w=0 non è possibile per binaria nonzero e h_out=1). Dalle equazioni su K,L essa dovrebbe allora soddisfare H'_B|O₃×I₃=a β₃ rank2 e H'_B nullo su O₃×O₃ e I₃×I₃. Impossibile per il lemma della forma a fattore comune C462.
+
+Se la correzione è nonzero, w deve contenersi in almeno uno tra A e B, altrimenti S_f₀ avrebbe rank5. Se w∈A e la slice ha rank4, K=O₃, dunque w si annulla su K. La relazione sui kernel impone `H_B(r,·)=a β₃(r,·)` per ogni r∈K; G non contribuisce perché w(r)=0. Ma H_B(r,·) è solo u(r)w, impossibile su O₃ con rango2 (e I₃ è disgiunto da A, quindi impossibile già con un r nonzero). Il duale risolve w∈B.
+
+Se rank S_f₀=3, w deve stare in entrambi i supporti A,B, i.e. sui due archi interni fra 1,2. Come C469, K contiene un r nonzero in O₃, perché è kernel di al più quattro sinistre e la slice f₀ ha già supporto sinistro 3D contenuto in A. Anche qui H_B(r,·)=u(r)w, mentre il lato destro a β₃(r,·) è nonzero in I₃ disgiunto dalla retta interna. Contraddizione.
+
+**Applicazione:** nella conica singolare bilanciata C466 con p nonasse, se una binaria e una tripla stanno su componenti diverse, la binaria è forzatamente un asse; la corda contiene esattamente quell'asse (la tripla su M è nonasse e la corda non può contenere un terzo punto della conica). Quindi questo profilo è escluso. Non incluso quando la corda contiene due assi, o quando il solo asse è il nodo triplo.

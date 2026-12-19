@@ -1,0 +1,41 @@
+{
+  "source": "FMM-A383-dyad-dictionary-complete-wu.json",
+  "pair": "wu",
+  "rank": 320,
+  "nonzero_coordinates": 1470,
+  "known_extra": 50,
+  "found": 5,
+  "status": "complete",
+  "timed_out": false,
+  "baseline_dictionary": 373,
+  "known_imports": [
+    "FMM-A386-dyad-two-component-closure-wu-main.json"
+  ],
+  "transpose": false,
+  "extra_dyads": [
+    [
+      1,
+      30786325577735
+    ],
+    [
+      92358987218945,
+      114688
+    ],
+    [
+      281474987196417,
+      3023841525848
+    ],
+    [
+      281475144482817,
+      30786325577728
+    ],
+    [
+      281475144482900,
+      23806880768
+    ]
+  ],
+  "xor_count": 1150,
+  "clauses": 6452,
+  "elapsed": 2.682676917000208,
+  "scope": "Actual F2 rank-one factors over full mixed dictionary span, via exact XOR equations for pivot-monomial column-space membership. Full factor assignments blocked incrementally; only final UNSAT certifies enumeration complete. All returned dyads independently membership-checked."
+}

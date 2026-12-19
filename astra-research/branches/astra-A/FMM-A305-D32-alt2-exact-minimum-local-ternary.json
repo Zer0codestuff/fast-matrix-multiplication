@@ -1,0 +1,55 @@
+{
+  "source": "../astra-D/FMM-D32-A255-five-bridge-alt2.json",
+  "target": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "fixed_w": true,
+  "sign_variables": 3241,
+  "parity_equation_rank": 3169,
+  "parity_conflict": null,
+  "free_sign_bits": 72,
+  "locality_optimization": [
+    [
+      5,
+      "unsat"
+    ],
+    [
+      6,
+      "unsat"
+    ],
+    [
+      7,
+      "unsat"
+    ],
+    [
+      8,
+      "unsat"
+    ],
+    [
+      9,
+      "unsat"
+    ],
+    [
+      10,
+      "unsat"
+    ],
+    [
+      11,
+      "unsat"
+    ],
+    [
+      12,
+      "unsat"
+    ],
+    [
+      13,
+      "sat"
+    ]
+  ],
+  "locality_bound": 13,
+  "distinct_nontrivial_sign_count_constraints": 0,
+  "constant_rows": 17241,
+  "status": "sat",
+  "ternary_exact": [
+    "FMM-A305-D32-alt2-exact-minimum-local-ternary-TERNARY-EXACT-0.json"
+  ],
+  "scope": "All ternary sign assignments on the exact binary support, with chosen signs fixing product gauge only. Entire tensor checked over Z for each answer. W literal signs optional."
+}

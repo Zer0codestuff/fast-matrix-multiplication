@@ -1,0 +1,3472 @@
+{
+  "shape": [
+    108,
+    108,
+    108
+  ],
+  "rank": 451290,
+  "padded_crops": [
+    [
+      92,
+      103,
+      105
+    ]
+  ],
+  "uniform_widths": [
+    6,
+    6,
+    6
+  ],
+  "outer_shape": [
+    18,
+    18,
+    18
+  ],
+  "outer_rank": 3022,
+  "outer_file": "18x18x18_m3022_Q_F86-stock.txt.gz",
+  "outer_sha": "28df19811a420c7f72bcca675936fe659cb16c6c730e2a3db4727ad8dee9eef0",
+  "inner": [
+    {
+      "shape": [
+        6,
+        6,
+        6
+      ],
+      "rank": 153,
+      "artifact": "6x6x6_m153_Q_F97-inner.txt.gz",
+      "sha": "820cce6ebff051b3708419e596ba62a6431f3ad678ab460c753f53b656aee00b",
+      "lineage": "KMW primary explicit 6\u00d76\u00d76/153, checked all 46656 in F85"
+    },
+    {
+      "shape": [
+        6,
+        6,
+        12
+      ],
+      "rank": 280,
+      "artifact": "6x6x12_m280_Q_F97-inner.txt.gz",
+      "sha": "e94ec2af0ee291a70f89f7dfddb65f180c6cfd2766babc66b32fcdd50b5ae0f4",
+      "lineage": "exact coordinate product: ternary Strassen7 \u00d7 rational Smirnov (3,3,6)/40"
+    }
+  ],
+  "group_count": 426,
+  "pair_modes": [
+    142,
+    142,
+    142
+  ],
+  "single_count": 2170,
+  "ordinary_rank_same_stencil": 462366,
+  "single_mode_rank_same_stencil": 456828,
+  "group_tape": [
+    {
+      "terms": [
+        1938,
+        1941
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1948,
+        1945
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1939,
+        1942
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1949,
+        1946
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1940,
+        1943
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1947,
+        1944
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1962,
+        1965
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1972,
+        1969
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1963,
+        1966
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1973,
+        1970
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1964,
+        1967
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1971,
+        1968
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1986,
+        1989
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1996,
+        1993
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1987,
+        1990
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1997,
+        1994
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1988,
+        1991
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1995,
+        1992
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2010,
+        2013
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2020,
+        2017
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2011,
+        2014
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2021,
+        2018
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2012,
+        2015
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2019,
+        2016
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2034,
+        2037
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2044,
+        2041
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2035,
+        2038
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2045,
+        2042
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2036,
+        2039
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2043,
+        2040
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2058,
+        2061
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2068,
+        2065
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2059,
+        2062
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2069,
+        2066
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2060,
+        2063
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2067,
+        2064
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2082,
+        2085
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2092,
+        2089
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2083,
+        2086
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2093,
+        2090
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2084,
+        2087
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2091,
+        2088
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1926,
+        1929
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1936,
+        1933
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1927,
+        1930
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1937,
+        1934
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1928,
+        1931
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1935,
+        1932
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2106,
+        2109
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2116,
+        2113
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2107,
+        2110
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2117,
+        2114
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2108,
+        2111
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2115,
+        2112
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2130,
+        2133
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2140,
+        2137
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2131,
+        2134
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2141,
+        2138
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2132,
+        2135
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2139,
+        2136
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2154,
+        2157
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2164,
+        2161
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2155,
+        2158
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2165,
+        2162
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2156,
+        2159
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2163,
+        2160
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2178,
+        2181
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2188,
+        2185
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2179,
+        2182
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2189,
+        2186
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2180,
+        2183
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2187,
+        2184
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2202,
+        2205
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2212,
+        2209
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2203,
+        2206
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2213,
+        2210
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2204,
+        2207
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2211,
+        2208
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2226,
+        2229
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2236,
+        2233
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2227,
+        2230
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2237,
+        2234
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2228,
+        2231
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2235,
+        2232
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2250,
+        2253
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2260,
+        2257
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2251,
+        2254
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2261,
+        2258
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2252,
+        2255
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2259,
+        2256
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1950,
+        1953
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1960,
+        1957
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1951,
+        1954
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1961,
+        1958
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1952,
+        1955
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1959,
+        1956
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2118,
+        2121
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2128,
+        2125
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2119,
+        2122
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2129,
+        2126
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2120,
+        2123
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2127,
+        2124
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2274,
+        2277
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2284,
+        2281
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2275,
+        2278
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2285,
+        2282
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2276,
+        2279
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2283,
+        2280
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2298,
+        2301
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2308,
+        2305
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2299,
+        2302
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2309,
+        2306
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2300,
+        2303
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2307,
+        2304
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2322,
+        2325
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2332,
+        2329
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2323,
+        2326
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2333,
+        2330
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2324,
+        2327
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2331,
+        2328
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2346,
+        2349
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2356,
+        2353
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2347,
+        2350
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2357,
+        2354
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2348,
+        2351
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2355,
+        2352
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2370,
+        2373
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2380,
+        2377
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2371,
+        2374
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2381,
+        2378
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2372,
+        2375
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2379,
+        2376
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2394,
+        2397
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2404,
+        2401
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2395,
+        2398
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2405,
+        2402
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2396,
+        2399
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2403,
+        2400
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1974,
+        1977
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1984,
+        1981
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1975,
+        1978
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1985,
+        1982
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1976,
+        1979
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        1983,
+        1980
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2142,
+        2145
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2152,
+        2149
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2143,
+        2146
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2153,
+        2150
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2144,
+        2147
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2151,
+        2148
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2286,
+        2289
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2296,
+        2293
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2287,
+        2290
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2297,
+        2294
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2288,
+        2291
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2295,
+        2292
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2418,
+        2421
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2428,
+        2425
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2419,
+        2422
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2429,
+        2426
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2420,
+        2423
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2427,
+        2424
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2442,
+        2445
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2452,
+        2449
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2443,
+        2446
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2453,
+        2450
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2444,
+        2447
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2451,
+        2448
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2466,
+        2469
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2476,
+        2473
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2467,
+        2470
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2477,
+        2474
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2468,
+        2471
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2475,
+        2472
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2490,
+        2493
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2500,
+        2497
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2491,
+        2494
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2501,
+        2498
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2492,
+        2495
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2499,
+        2496
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2514,
+        2517
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2524,
+        2521
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2515,
+        2518
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2525,
+        2522
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2516,
+        2519
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2523,
+        2520
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        1998,
+        2001
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2008,
+        2005
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        1999,
+        2002
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2009,
+        2006
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2000,
+        2003
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2007,
+        2004
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2166,
+        2169
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2176,
+        2173
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2167,
+        2170
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2177,
+        2174
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2168,
+        2171
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2175,
+        2172
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2310,
+        2313
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2320,
+        2317
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2311,
+        2314
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2321,
+        2318
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2312,
+        2315
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2319,
+        2316
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2430,
+        2433
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2440,
+        2437
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2431,
+        2434
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2441,
+        2438
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2432,
+        2435
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2439,
+        2436
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2538,
+        2541
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2548,
+        2545
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2539,
+        2542
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2549,
+        2546
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2540,
+        2543
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2547,
+        2544
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2562,
+        2565
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2572,
+        2569
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2563,
+        2566
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2573,
+        2570
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2564,
+        2567
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2571,
+        2568
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2586,
+        2589
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2596,
+        2593
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2587,
+        2590
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2597,
+        2594
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2588,
+        2591
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2595,
+        2592
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2610,
+        2613
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2620,
+        2617
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2611,
+        2614
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2621,
+        2618
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2612,
+        2615
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2619,
+        2616
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2022,
+        2025
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2032,
+        2029
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2023,
+        2026
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2033,
+        2030
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2024,
+        2027
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2031,
+        2028
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2190,
+        2193
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2200,
+        2197
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2191,
+        2194
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2201,
+        2198
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2192,
+        2195
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2199,
+        2196
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2334,
+        2337
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2344,
+        2341
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2335,
+        2338
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2345,
+        2342
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2336,
+        2339
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2343,
+        2340
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2454,
+        2457
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2464,
+        2461
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2455,
+        2458
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2465,
+        2462
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2456,
+        2459
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2463,
+        2460
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2550,
+        2553
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2560,
+        2557
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2551,
+        2554
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2561,
+        2558
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2552,
+        2555
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2559,
+        2556
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2634,
+        2637
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2644,
+        2641
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2635,
+        2638
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2645,
+        2642
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2636,
+        2639
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2643,
+        2640
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2658,
+        2661
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2668,
+        2665
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2659,
+        2662
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2669,
+        2666
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2660,
+        2663
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2667,
+        2664
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2682,
+        2685
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2692,
+        2689
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2683,
+        2686
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2693,
+        2690
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2684,
+        2687
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2691,
+        2688
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2046,
+        2049
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2056,
+        2053
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2047,
+        2050
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2057,
+        2054
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2048,
+        2051
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2055,
+        2052
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2214,
+        2217
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2224,
+        2221
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2215,
+        2218
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2225,
+        2222
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2216,
+        2219
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2223,
+        2220
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2358,
+        2361
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2368,
+        2365
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2359,
+        2362
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2369,
+        2366
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2360,
+        2363
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2367,
+        2364
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2478,
+        2481
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2488,
+        2485
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2479,
+        2482
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2489,
+        2486
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2480,
+        2483
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2487,
+        2484
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2574,
+        2577
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2584,
+        2581
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2575,
+        2578
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2585,
+        2582
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2576,
+        2579
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2583,
+        2580
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2646,
+        2649
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2656,
+        2653
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2647,
+        2650
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2657,
+        2654
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2648,
+        2651
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2655,
+        2652
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2706,
+        2709
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2716,
+        2713
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2707,
+        2710
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2717,
+        2714
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2708,
+        2711
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2715,
+        2712
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2730,
+        2733
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2740,
+        2737
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2731,
+        2734
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2741,
+        2738
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2732,
+        2735
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2739,
+        2736
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2070,
+        2073
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2080,
+        2077
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2071,
+        2074
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2081,
+        2078
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2072,
+        2075
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2079,
+        2076
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2238,
+        2241
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2248,
+        2245
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2239,
+        2242
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2249,
+        2246
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2240,
+        2243
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2247,
+        2244
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2382,
+        2385
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2392,
+        2389
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2383,
+        2386
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2393,
+        2390
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2384,
+        2387
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2391,
+        2388
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2502,
+        2505
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2512,
+        2509
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2503,
+        2506
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2513,
+        2510
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2504,
+        2507
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2511,
+        2508
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2598,
+        2601
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2608,
+        2605
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2599,
+        2602
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2609,
+        2606
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2600,
+        2603
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2607,
+        2604
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2670,
+        2673
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2680,
+        2677
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2671,
+        2674
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2681,
+        2678
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2672,
+        2675
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2679,
+        2676
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2718,
+        2721
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2728,
+        2725
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2719,
+        2722
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2729,
+        2726
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2720,
+        2723
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2727,
+        2724
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2754,
+        2757
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2764,
+        2761
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2755,
+        2758
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2765,
+        2762
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2756,
+        2759
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2763,
+        2760
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2094,
+        2097
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2104,
+        2101
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2095,
+        2098
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2105,
+        2102
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2096,
+        2099
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2103,
+        2100
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2262,
+        2265
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2272,
+        2269
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2263,
+        2266
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2273,
+        2270
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2264,
+        2267
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2271,
+        2268
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2406,
+        2409
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2416,
+        2413
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2407,
+        2410
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2417,
+        2414
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2408,
+        2411
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2415,
+        2412
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2526,
+        2529
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2536,
+        2533
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2527,
+        2530
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2537,
+        2534
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2528,
+        2531
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2535,
+        2532
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2622,
+        2625
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2632,
+        2629
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2623,
+        2626
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2633,
+        2630
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2624,
+        2627
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2631,
+        2628
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2694,
+        2697
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2704,
+        2701
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2695,
+        2698
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2705,
+        2702
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2696,
+        2699
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2703,
+        2700
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2742,
+        2745
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2752,
+        2749
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2743,
+        2746
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2753,
+        2750
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2744,
+        2747
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2751,
+        2748
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2766,
+        2769
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    },
+    {
+      "terms": [
+        2776,
+        2773
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2767,
+        2770
+      ],
+      "shared_factor": 2,
+      "concat_axis": 1
+    },
+    {
+      "terms": [
+        2777,
+        2774
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2768,
+        2771
+      ],
+      "shared_factor": 1,
+      "concat_axis": 0
+    },
+    {
+      "terms": [
+        2775,
+        2772
+      ],
+      "shared_factor": 0,
+      "concat_axis": 2
+    }
+  ],
+  "scope": "exact hierarchical witness, two explicit verified leaves (cyclic transposes allowed); comparison is same outer and same leaf palette, not a global frontier"
+}

@@ -1,0 +1,7974 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "packet": [
+    275,
+    278,
+    279,
+    280,
+    282,
+    283,
+    285,
+    286,
+    291,
+    293,
+    294,
+    296,
+    298,
+    299,
+    301,
+    303,
+    307,
+    309,
+    311
+  ],
+  "examined": 43071,
+  "counts": {
+    "direct_pair_substitution": 42774,
+    "depends_only_on_one_helper": 293,
+    "sequential_additivity": 3,
+    "unresolved_joint": 1
+  },
+  "joint_cases": [
+    {
+      "helpers": [
+        297,
+        302
+      ],
+      "old_extension_axes": [
+        2,
+        2
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        1,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x10000001000",
+          "0x0",
+          "0x80000000000"
+        ],
+        [
+          "0x1832400100060",
+          "0x0",
+          "0x80000000000"
+        ]
+      ]
+    }
+  ],
+  "conditional": [
+    {
+      "helpers": [
+        0,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1400000000",
+          "0x2080041000000000",
+          "0x52a102950a14a848"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        1,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x500000000",
+          "0x41000000000",
+          "0xa100050a002840"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        2,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400000004",
+          "0xa00008",
+          "0x240003200001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        3,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x22000000000",
+          "0x6020040000000000",
+          "0x2800a00000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        4,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4001000",
+          "0x18000000000000",
+          "0x8"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        5,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1100000000",
+          "0xc3000000000",
+          "0x50a0028500142800"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        6,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80000000",
+          "0x1c7c30000000",
+          "0xa4000520002900"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        7,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1080000000",
+          "0x1c7820000000",
+          "0x50a4028520142900"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        8,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1800000000",
+          "0x71c0000820000000",
+          "0x200001000008000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        9,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400000000",
+          "0x6180041000000000",
+          "0x5200029000148008"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        10,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3880000000",
+          "0x7028000008000000",
+          "0x500002a000140"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        11,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180000000",
+          "0x1c7000000000",
+          "0x5000028000140000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        12,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x880000000",
+          "0x7028000418000000",
+          "0x4000020000100"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        13,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1000000000",
+          "0x2080145820000000",
+          "0x52a402952014a900"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        14,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2400000000",
+          "0x30c0000000000000",
+          "0x20100100a008048"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        15,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8002000040",
+          "0x2400048002409000",
+          "0x4280092854004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        16,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x50",
+          "0x48000009000",
+          "0x81000050a00081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        17,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x804001080",
+          "0x702a000048000000",
+          "0x80000500002000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        18,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4001000008",
+          "0x70280004c00000d8",
+          "0x4000200000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        19,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40",
+          "0x6c00048006c09000",
+          "0x4201092804a04001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        20,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x20008000040",
+          "0x3600000003600000",
+          "0x200090004000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        21,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40090000001",
+          "0x18",
+          "0x2000010000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        22,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xa140050",
+          "0xa02008100000000",
+          "0x2000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        23,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8",
+          "0x1f8d8003f1b0",
+          "0x84000250000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        24,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8002000008",
+          "0x1f890003f120",
+          "0x4084002a50004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        25,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2c00b000008",
+          "0x7028000040000048",
+          "0x5000200a00001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        26,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xc0000000180",
+          "0x1ff000007000",
+          "0x4000028000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        27,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80000000000",
+          "0xdb000003000",
+          "0x4080028500004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        28,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8002000000",
+          "0x240016890242d120",
+          "0x4284012a50004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        29,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x18",
+          "0x1f800003f000",
+          "0x4000002800004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        30,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8000060c0030",
+          "0x4010000000000",
+          "0x4080020440102000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        31,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x200000000008",
+          "0x2080000c30000000",
+          "0xa0000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        32,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xc00000000030",
+          "0x4100186000000000",
+          "0x4200000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        33,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1822400100060",
+          "0x30c0041000000000",
+          "0x81080000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        34,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd800000000",
+          "0x82000000000",
+          "0x4284000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        35,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1100000000000",
+          "0x6c0000000000000",
+          "0x4001000000100040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        36,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2000800a0008",
+          "0x7028082418000000",
+          "0x24000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        37,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1800000000",
+          "0x7000000807000100",
+          "0x3500012800004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        38,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2400000000",
+          "0x6000040006008000",
+          "0x2000810004000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        39,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3fd8f000078",
+          "0x2000000000000",
+          "0x10200204000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        40,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1980000000",
+          "0x1c0000038000",
+          "0x1500002800004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        41,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100000000",
+          "0xc0000018000",
+          "0x152a002850004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        42,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x380b001380",
+          "0x9000000000",
+          "0x428400000a52a500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        43,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x120000000",
+          "0x2000140800000000",
+          "0x1020000000040800"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        44,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x880000000",
+          "0x1c0c00038180",
+          "0x40000200000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        45,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1c00000000",
+          "0x7000000007000000",
+          "0x3500812804004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        46,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3500000000",
+          "0x40000008000",
+          "0x2a540050a00081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        47,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1000000000",
+          "0x2000140802028100",
+          "0x2040010200000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        48,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400000000",
+          "0x3000000003000000",
+          "0x3500d52804a04001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        49,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400000",
+          "0x804020",
+          "0x800004000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        50,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3f80fe0007f",
+          "0x7e00048",
+          "0x2040000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        51,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x48300a000300",
+          "0x480009000000000",
+          "0x28500000002a540"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        52,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3400000000",
+          "0x2000040002008000",
+          "0x202ad50054a00081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        53,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd800000000",
+          "0x201c0000000000",
+          "0x3c00000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        54,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1803000180",
+          "0x2403f000000000",
+          "0x4200000000128000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        55,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x200085000000",
+          "0x100c0000000",
+          "0x40002e0000500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        56,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2008000200",
+          "0xda4009000000000",
+          "0x20100000a428040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        57,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xa40801001080",
+          "0x48000000",
+          "0x81000000002040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        58,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x480000000000",
+          "0x1b000000000",
+          "0x428400000012a500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        59,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x158300a000300",
+          "0x480000000000000",
+          "0x81000000002040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        60,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x481803000180",
+          "0x3f120000000",
+          "0x4204000000128500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        61,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x802008001200",
+          "0xfe4000000000000",
+          "0x400100000a500040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        62,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x401b0000001",
+          "0x1c0800038100",
+          "0x20000000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        63,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x890200080",
+          "0x7038000000000000",
+          "0x20000000000c08"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        64,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1fc380b001380",
+          "0x120000000",
+          "0x4000000000100000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        65,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1902008001200",
+          "0xfc0000120000000",
+          "0x4000000000100000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        66,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x801001080",
+          "0x12009000000000",
+          "0x8400000a402500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        67,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x481002000100",
+          "0x48002d120000000",
+          "0x204000000028500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        68,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x380b001380",
+          "0x24009000000000",
+          "0x4200000000128000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        69,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x20008000200",
+          "0x6c0000003600000",
+          "0x4201080000004001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        70,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2b00ac00000",
+          "0x12000000009000",
+          "0x12240000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        71,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2b00ac00012",
+          "0x2409000",
+          "0x812040000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        72,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4801200000",
+          "0x1200000003f1b0",
+          "0x10000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        73,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x14805200020",
+          "0x12000000000048",
+          "0x2240000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        74,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3f80fe00000",
+          "0x36000000000000",
+          "0x12240000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        75,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x9",
+          "0xd8",
+          "0x2000000000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        76,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x22008800000",
+          "0x24000006c09000",
+          "0x800200000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        77,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2b00ac00056",
+          "0x2400048",
+          "0x2040000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        78,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x12",
+          "0x1b000",
+          "0x912000000004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        79,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3f80fe0007f",
+          "0x7e00000",
+          "0x102040000004081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        80,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd803600012",
+          "0x3f120",
+          "0x910000000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        81,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3200c800020",
+          "0x24000007e00000",
+          "0x100200000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        82,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400100000",
+          "0x3000000000000000",
+          "0x1400500000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        83,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd80360001b",
+          "0x7e00120",
+          "0x100000000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        84,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180",
+          "0x7fc0000920e00020",
+          "0x4200029000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        85,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd803600000",
+          "0x2400000003f000",
+          "0x900000000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        86,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1880000000",
+          "0x1c0800038100",
+          "0x1540002a00004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        87,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3f80fe00000",
+          "0x24000000000000",
+          "0x912240000004081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        88,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1400400100050",
+          "0x4100041000000000",
+          "0x1201400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        89,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2048800a0008",
+          "0x7028082418000000",
+          "0x24400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        90,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xe0d980060038",
+          "0x4100186000000000",
+          "0x4280000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        91,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x800000000020",
+          "0x71c01c7000000000",
+          "0x80000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        92,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x142b500140050",
+          "0x104820000000",
+          "0x1000400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        93,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2b000000000",
+          "0x41000000000",
+          "0x1200480000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        94,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80000000002",
+          "0xc0000018000",
+          "0x4080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        95,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80000000",
+          "0x70280004000000c0",
+          "0x6a000250000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        96,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x204880020008",
+          "0x82410000000",
+          "0x20400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        97,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xcc003000198",
+          "0x3f00003f000",
+          "0x200000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        98,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x800000001000",
+          "0xfee000048000000",
+          "0x100000a400040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        99,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1800400100060",
+          "0x30c0041000000000",
+          "0x1080000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        100,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x200400100008",
+          "0x50a8000008000000",
+          "0x25080000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        101,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x60d980060018",
+          "0x4100104000000000",
+          "0x4080000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        102,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2c00b000000",
+          "0xe28000047e00048",
+          "0x1080004a00001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        103,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1000c0000",
+          "0x145820000000",
+          "0x1200000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        104,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x222400100008",
+          "0x2080000000000000",
+          "0x85080000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        105,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80100000000",
+          "0xdb000000000",
+          "0x428402952012a500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        106,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x204c00100008",
+          "0x7028000008000000",
+          "0x24480000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        107,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400100000",
+          "0x2168000008000000",
+          "0x1400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        108,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x10004000020",
+          "0x2e000007e00048",
+          "0x200000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        109,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1a0008000250",
+          "0x480009002409000",
+          "0x4005080000004001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        110,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100560000004",
+          "0x2000040002008000",
+          "0x1000400000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        111,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8002000010",
+          "0xd800001b000",
+          "0x4080002850004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        112,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100000000004",
+          "0x3000000003000000",
+          "0x1000400000004001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        113,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x200083000000",
+          "0x10100000000",
+          "0x40840206e0102500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        114,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x560000000",
+          "0x5028000002000040",
+          "0x20400000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        115,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80000",
+          "0x70281c7c38000000",
+          "0x400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        116,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x600000",
+          "0x20",
+          "0x81200c190000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        117,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80020000",
+          "0x7028000400000000",
+          "0x28000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        118,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1b0000000",
+          "0x7000000807000100",
+          "0x1000000000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        119,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40090000001",
+          "0x1c0c00038180",
+          "0x20000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        120,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180560000006",
+          "0x40000008000",
+          "0x81"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        121,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x120000000",
+          "0x2000140802028100",
+          "0x1020000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        122,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40000000001",
+          "0x70280004000000c0",
+          "0x20000000000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        123,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xc003000000",
+          "0x7e00000907e00120",
+          "0x200010000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        124,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x22508000050",
+          "0x2000040002409000",
+          "0x110242a04a04001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        125,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1400500000000",
+          "0x800000000000000",
+          "0x4200037007928000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        126,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4881000008",
+          "0x21c0c0003f1b0",
+          "0x2000050000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        127,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4881000028",
+          "0x702a000000000048",
+          "0x12200254000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        128,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd983000018",
+          "0x41c000003f000",
+          "0x800010000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        129,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4801000000",
+          "0x70280004000000d8",
+          "0x12000250000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        130,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x22408000040",
+          "0x6004040006c09000",
+          "0x100042800a04001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        131,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x580000078",
+          "0x2000000002400000",
+          "0x12240254a00081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        132,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x19b0600180",
+          "0x201c0000000000",
+          "0x20000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        133,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80000028",
+          "0x5028000002400048",
+          "0x12240254a00081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        134,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4981000018",
+          "0x1c080003f120",
+          "0x802010050000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        135,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x22408000060",
+          "0x7004000007e00000",
+          "0x900052800a04001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        136,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3800000000",
+          "0x1e8000008000000",
+          "0x8"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        137,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1022400100040",
+          "0x1040041000000000",
+          "0x81000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        138,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180000018",
+          "0x7000000807e00120",
+          "0x900012800004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        139,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x580000078",
+          "0x7000000007e00000",
+          "0x900012800004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        140,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3fd8f000078",
+          "0x4000000000000",
+          "0x800010000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        141,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100000010",
+          "0x200014080242d120",
+          "0x102002850004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        142,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2b50a000050",
+          "0x2040000009000",
+          "0x10200204000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        143,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80000",
+          "0x18000000000000",
+          "0xf00000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        144,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x800801001080",
+          "0x12000048000000",
+          "0x8000000a402000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        145,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2b100040000",
+          "0x2000040000000000",
+          "0x2878500000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        146,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4800000000",
+          "0x101c0c00000000",
+          "0x50000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        147,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x14800080000",
+          "0x7038000000000000",
+          "0x28f00000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        148,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3f800000000",
+          "0x20000000000000",
+          "0x3c00000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        149,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2c00b000040",
+          "0x7e00000007e00000",
+          "0x201090004a00001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        150,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2b500140000",
+          "0x5028000000000000",
+          "0x28500000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        151,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x300",
+          "0x54a8000048400008",
+          "0x8508052a400081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        152,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd980060000",
+          "0x7000000800000000",
+          "0x1400000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        153,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd900040000",
+          "0x1c0800000000",
+          "0x3c50000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        154,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180000000300",
+          "0x49000001000",
+          "0x8100050a000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        155,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x44",
+          "0x3600000",
+          "0x100040000004001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        156,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180000003",
+          "0x20",
+          "0x100000800004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        157,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3fd801e0000",
+          "0x7028000000000000",
+          "0x28500000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        158,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2b000000000",
+          "0x10040000000000",
+          "0x78f00000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        159,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x9100040000",
+          "0x2000140800000000",
+          "0x2850000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        160,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3f800000000",
+          "0x10000000000000",
+          "0x78f00000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        161,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x800000000000",
+          "0x604008000000000",
+          "0x80000440002000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        162,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x5020008",
+          "0x20100c0000000",
+          "0x50002ef000540"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        163,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1400508000000",
+          "0x800008000000000",
+          "0x200017007828000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        164,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100400000000",
+          "0x36c0000000000000",
+          "0x400102800a100040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        165,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x20c0030",
+          "0x4008000000000",
+          "0x20101700f028040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        166,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1001b0000004",
+          "0x7000000007000000",
+          "0x1000400000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        167,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x60c0030",
+          "0x4000000000000",
+          "0x428103544f12a040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        168,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x14005080c0030",
+          "0x8000000000",
+          "0x20101700f828040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        169,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xe001850c0030",
+          "0x10000000000",
+          "0x4080020400102000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        170,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x800008100040",
+          "0x602008000000000",
+          "0x81000448002040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        171,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2800a000000",
+          "0x5428000042400048",
+          "0x4080204000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        172,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3000000",
+          "0x100000000",
+          "0x42840356e012a500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        173,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4000000",
+          "0x40100c0000000",
+          "0x100000f000040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        174,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180060000",
+          "0x820000000",
+          "0x50a0000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        175,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1800408000000",
+          "0x600008000000000",
+          "0x1000008000040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        176,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x200088000000",
+          "0x400000040000000",
+          "0x50002e8000540"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        177,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100000002",
+          "0x5020",
+          "0x100000800004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        178,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8160058",
+          "0xa06028100000000",
+          "0x2000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        179,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8180060",
+          "0x2008000000000",
+          "0x800000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        180,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x200080000000",
+          "0x400000180000000",
+          "0x840006e0002500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        181,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1200488100040",
+          "0x400000000000000",
+          "0x81000408002040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        182,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8000050a0028",
+          "0x2010000000000",
+          "0x40000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        183,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8020008",
+          "0x40000000",
+          "0x50002ef800540"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        184,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8000000",
+          "0xa00000040000000",
+          "0x7800000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        185,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2000000",
+          "0x28100000000",
+          "0x200017000028000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        186,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400100000000",
+          "0x800030000000000",
+          "0x4000020000100000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        187,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xa120048",
+          "0xa06028000000000",
+          "0x2000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        188,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8100040",
+          "0x202008000000000",
+          "0x81002448802040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        189,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100000000300",
+          "0x2480049000401000",
+          "0x28108150a400081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        190,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40000000000",
+          "0x70280004d8000018",
+          "0x84000520000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        191,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100000000180",
+          "0x7fc0000000e00000",
+          "0x42000a9000404000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        192,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100040000",
+          "0xc0000000000",
+          "0x3c78000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        193,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3800000000",
+          "0x28000007000040",
+          "0x800004000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        194,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40000000300",
+          "0x7028000048000008",
+          "0x8500052a000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        195,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xc0030600000",
+          "0x2000",
+          "0x2008110000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        196,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3080000000",
+          "0x7028000000000040",
+          "0x6a540250a00081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        197,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2000800200",
+          "0x3000000000000000",
+          "0x1000000000060008"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        198,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x380",
+          "0xfe8000048e00008",
+          "0x80000400000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        199,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100000000200",
+          "0x6d80049000c01000",
+          "0x200081000400000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        200,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x9002000000",
+          "0xc000001b000",
+          "0x810010200000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        201,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100",
+          "0x248016d920405020",
+          "0x204001020000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        202,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100000000000",
+          "0x36c0000000600000",
+          "0x42010a900a404001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        203,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40560000001",
+          "0x7028000000000040",
+          "0x20000000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        204,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x32000080000",
+          "0x7020000000000000",
+          "0x1400a00000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        205,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4001000080",
+          "0xd80000d8",
+          "0x84000000000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        206,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xc01b0000003",
+          "0x1c0000038000",
+          "0x4000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        207,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x8002000100",
+          "0x1b00001b000",
+          "0x204000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        208,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xc4001000098",
+          "0x3f12003f120",
+          "0x280000000000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        209,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180000000050",
+          "0x48000004a400048",
+          "0x85080000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        210,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x162fd80160058",
+          "0x4100104820000000",
+          "0x200000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        211,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x142b5001c0050",
+          "0x145820000000",
+          "0x1200400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        212,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x5f0000000",
+          "0x28000007000040",
+          "0x400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        213,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80000000010",
+          "0x48002d12242d120",
+          "0x4080000000004080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        214,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x100440000004",
+          "0x6000040006008000",
+          "0x1000400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        215,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3c00000000",
+          "0x71c0000000000000",
+          "0x200001000008008"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        216,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x894201080",
+          "0x10000000000000",
+          "0x408"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        217,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2560800200",
+          "0x2000040000000000",
+          "0x1000000000040408"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        218,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x890200080",
+          "0x101c0c00000000",
+          "0x20000000000800"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        219,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x240000000000",
+          "0xd8000000",
+          "0x80000000002000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        220,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x800200080",
+          "0x7028000400000000",
+          "0x20000000000c00"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        221,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2440800200",
+          "0x6020040000000000",
+          "0x1000000000040000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        222,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1b0000000",
+          "0x800000000",
+          "0x1000000000060000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        223,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1000400100",
+          "0xc0000000000",
+          "0x20400"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        224,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x560000000",
+          "0x2000000000000000",
+          "0x20000000000c08"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        225,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x9b0200080",
+          "0x1c0800000000",
+          "0x20000000020800"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        226,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2440800200",
+          "0x7020000000000000",
+          "0x1000000000060000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        227,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40000000180",
+          "0x1ff920007020",
+          "0x4004028020004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        228,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x200180060008",
+          "0x82820000000",
+          "0x42a0000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        229,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x90000000",
+          "0x7028000000000000",
+          "0x20000000000c08"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        230,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x440000000",
+          "0x7000000000000000",
+          "0x1000000000060000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        231,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3560c00300",
+          "0x40000000000",
+          "0x408"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        232,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x9002400012",
+          "0x242d120",
+          "0x810000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        233,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3df4e01380",
+          "0x20000000000000",
+          "0x20000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        234,
+        305
+      ],
+      "old_extension_axes": [
+        2,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        2,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x10000080000",
+          "0x0",
+          "0xa00000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        235,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3804001380",
+          "0x4000000000000",
+          "0x4200029000128000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        236,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x83100000300",
+          "0x2480049000000000",
+          "0x28500152a02a540"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        237,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x800000080",
+          "0x21ffdb0000000",
+          "0x4000020000500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        238,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40010800000",
+          "0x400008",
+          "0x12000092000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        239,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3804001380",
+          "0x2000000000000",
+          "0x84000520002500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        240,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3000000000",
+          "0x50a8000008000000",
+          "0x500002a000148"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        241,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2000000200",
+          "0x6d84049000000000",
+          "0x20100100a028040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        242,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x102404001200",
+          "0x7fc0000920000000",
+          "0x4000028000100000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        243,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1c3d84001380",
+          "0x7028000048000000",
+          "0x8100050a002040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        244,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x81900000180",
+          "0x1ff920000000",
+          "0x4204029020128500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        245,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x2004001200",
+          "0x7fc4000000000000",
+          "0x400102800a100040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        246,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40000000080",
+          "0x1ffdb0007030",
+          "0x4000020000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        247,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80520800006",
+          "0x601000",
+          "0x2000012000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        248,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x183500000300",
+          "0x54a8000048000000",
+          "0x8100050a002040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        249,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1c3d84001380",
+          "0x920000000",
+          "0x4000028000100000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        250,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3000000300",
+          "0x2049000000000",
+          "0x84000520002500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        251,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x81100000100",
+          "0x248016d920000000",
+          "0x204001020028500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        252,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1800000180",
+          "0x41ff000000000",
+          "0x4200029000128000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        253,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400800004",
+          "0x201008",
+          "0x2200013000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        254,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xc00000",
+          "0x800000",
+          "0x90024c803204001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        255,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40010000000",
+          "0x400030",
+          "0x12000190000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        256,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40080000000",
+          "0x70280004d8000000",
+          "0x80000500002000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        257,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3000000000",
+          "0x5028000002000040",
+          "0x6ad40254a00081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        258,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x500c00006",
+          "0x1000",
+          "0x100040802204001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        259,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1400000000050",
+          "0x4100000000000000",
+          "0x5001400000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        260,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x480a00005",
+          "0x8",
+          "0x2040010200081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        261,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xa00000",
+          "0x8",
+          "0x12240091200081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        262,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x3fd801e0000",
+          "0x7000000000000000",
+          "0x1400000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        263,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40010600000",
+          "0x2020",
+          "0x12008190000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        264,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80020000000",
+          "0x806000",
+          "0x8000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        265,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x4001000",
+          "0xfee000048000000",
+          "0x100000a000040"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        266,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x22008000000",
+          "0x3000000003600000",
+          "0x900252804a04001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        267,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x801000080",
+          "0x1203f1b0000000",
+          "0x4000000000500"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        268,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1020008",
+          "0x2010080000000",
+          "0x50002af000540"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        269,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x40010200000",
+          "0x2018",
+          "0x10000080000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        270,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x400c00004",
+          "0x801000",
+          "0x100240803204001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        271,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180560000006",
+          "0x600000",
+          "0x2000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        272,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x180060c00000",
+          "0x800000",
+          "0x8000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        273,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x140050000000",
+          "0x400000",
+          "0x102000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        274,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x80120000002",
+          "0x603000",
+          "0x2000010000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        276,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x20",
+          "0xfc000004fe00048",
+          "0x1000000000001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        277,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1c0000000078",
+          "0xfc0000007e00000",
+          "0x4200000000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        281,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x20",
+          "0x18000000000000",
+          "0x240000000001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        284,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x120008000240",
+          "0xd80009006c09000",
+          "0x4001000000004001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        287,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x440010000a8",
+          "0x48000048",
+          "0x84080000000080"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        288,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x120008000260",
+          "0xfc0000007e00000",
+          "0x4201000000004001"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        289,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1c0000000078",
+          "0x48000048",
+          "0x85080000000081"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        290,
+        305
+      ],
+      "old_extension_axes": [
+        2,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        2,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x10004000000",
+          "0x0",
+          "0x200004000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        292,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1a800a000350",
+          "0x9000009000",
+          "0x4080000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        295,
+        305
+      ],
+      "old_extension_axes": [
+        2,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        2,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xd291080c1250",
+          "0x0",
+          "0x200000000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        297,
+        305
+      ],
+      "old_extension_axes": [
+        2,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        2,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x10000001000",
+          "0x0",
+          "0x80000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        300,
+        305
+      ],
+      "old_extension_axes": [
+        2,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        2,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x540010010a8",
+          "0x0",
+          "0x4080000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        302,
+        305
+      ],
+      "old_extension_axes": [
+        2,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        2,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0x1832400100060",
+          "0x0",
+          "0x80000000000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        304,
+        305
+      ],
+      "old_extension_axes": [
+        3,
+        1
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        3,
+        1
+      ],
+      "quotient_factors": [
+        [
+          "0xc0000000018",
+          "0xfc0000127e00120",
+          "0x4200000000004000"
+        ],
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        305,
+        306
+      ],
+      "old_extension_axes": [
+        1,
+        3
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        1,
+        3
+      ],
+      "quotient_factors": [
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ],
+        [
+          "0x800000000000",
+          "0x18000000000000",
+          "0xa400000"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        305,
+        308
+      ],
+      "old_extension_axes": [
+        1,
+        3
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        1,
+        3
+      ],
+      "quotient_factors": [
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ],
+        [
+          "0x20",
+          "0x2e000007e00048",
+          "0x40000a00001"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        305,
+        310
+      ],
+      "old_extension_axes": [
+        1,
+        2
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        1,
+        2
+      ],
+      "quotient_factors": [
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ],
+        [
+          "0x2148800a0008",
+          "0x0",
+          "0x4000000000000"
+        ]
+      ]
+    },
+    {
+      "helpers": [
+        305,
+        312
+      ],
+      "old_extension_axes": [
+        1,
+        3
+      ],
+      "pair_extension_axes": 1,
+      "growth_when_last": [
+        1,
+        3
+      ],
+      "quotient_factors": [
+        [
+          "0xc191000c0030",
+          "0x0",
+          "0x0"
+        ],
+        [
+          "0x44001000088",
+          "0x3f1b003f1b0",
+          "0x80000000000080"
+        ]
+      ]
+    }
+  ],
+  "scope": "Certified binary rank increase +2 for direct and sequential cases. Each direct case projects away two decomposition terms in one mode and both helpers in a second mode; both mode extensions have quotient rank two. Sequential cases apply single-helper criterion twice. Integers follow by reduction; no rational field claim."
+}

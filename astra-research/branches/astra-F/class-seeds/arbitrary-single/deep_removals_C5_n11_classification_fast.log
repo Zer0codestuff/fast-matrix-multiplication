@@ -1,0 +1,10 @@
+orbits 260979 masks 3107355 group 12 independent overlap 25639
+generated input 65.068
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/deep_removals_types_orbits_fast.py", line 50, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]),sys.argv[2])
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/deep_removals_types_orbits_fast.py", line 33, in main
+    subprocess.run([str(H/'deep_relations_canonical.run')],stdin=f,stdout=g,check=True)
+    ^^^^^^^^^^
+NameError: name 'subprocess' is not defined. Did you forget to import 'subprocess'?

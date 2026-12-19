@@ -1,0 +1,79 @@
+{
+  "source": "FMM-A600-near-tight-seven-packet-input-verified.txt",
+  "grades": "FMM-A602-seven-packet-two-grade-image-VERIFIED.log",
+  "profiles": [
+    {
+      "id": 22,
+      "extended_side": 0,
+      "line": 1,
+      "output_lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "rank": 87,
+      "basis_atoms": 123,
+      "matches": false
+    },
+    {
+      "id": 22,
+      "extended_side": 0,
+      "line": 2,
+      "output_lines": [
+        3,
+        4,
+        7,
+        9,
+        10,
+        14
+      ],
+      "rank": 48,
+      "basis_atoms": 48,
+      "matches": false
+    },
+    {
+      "id": 22,
+      "extended_side": 0,
+      "line": 3,
+      "output_lines": [
+        4,
+        7,
+        9,
+        10,
+        13,
+        14
+      ],
+      "rank": 49,
+      "basis_atoms": 49,
+      "matches": false
+    },
+    {
+      "id": 22,
+      "extended_side": 0,
+      "line": 4,
+      "output_lines": [
+        4,
+        7,
+        9,
+        10,
+        14
+      ],
+      "rank": 49,
+      "basis_atoms": 49,
+      "matches": false
+    }
+  ],
+  "scope": "For rank79 and at most 27 rank-three exterior summands the combined extension budget is two. Case22 singleton image grade impossible, so its extension must have dim2, with opposite row pure. Pair dictionaries on the two sides are compatible only via the same four-bit compressed mode direction. Test actual raw tensor in all resulting linear spans."
+}

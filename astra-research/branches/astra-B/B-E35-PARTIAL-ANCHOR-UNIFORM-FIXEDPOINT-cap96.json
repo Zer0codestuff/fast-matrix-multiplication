@@ -1,0 +1,633 @@
+{
+  "scope": "same uniform Winograd wrapper, old ordinary exterior common-column control, pinned relaxed C-lower portfolio, same crop/split/tensor closure; guaranteed uniform leaf rank not incidental witness improvements",
+  "profile": [
+    {
+      "d": 6,
+      "shape": [
+        20,
+        22,
+        25
+      ],
+      "r1": 1270,
+      "r2": 1173,
+      "r_E38": 1090,
+      "plain_leaf": [
+        [
+          7,
+          12,
+          12
+        ],
+        660
+      ],
+      "duplicate": [
+        [
+          7,
+          10,
+          13
+        ],
+        613
+      ],
+      "old_same_stencil": 6670,
+      "new_same_stencil": 6668,
+      "prior_closed": 5853
+    },
+    {
+      "d": 7,
+      "shape": [
+        23,
+        26,
+        29
+      ],
+      "r1": 1836,
+      "r2": 1709,
+      "r_E38": 1614,
+      "plain_leaf": [
+        [
+          8,
+          14,
+          14
+        ],
+        1000
+      ],
+      "duplicate": [
+        [
+          8,
+          12,
+          15
+        ],
+        904
+      ],
+      "old_same_stencil": 9780,
+      "new_same_stencil": 9778,
+      "prior_closed": 9006
+    },
+    {
+      "d": 8,
+      "shape": [
+        26,
+        30,
+        33
+      ],
+      "r1": 2546,
+      "r2": 2385,
+      "r_E38": 2278,
+      "plain_leaf": [
+        [
+          9,
+          16,
+          16
+        ],
+        1380
+      ],
+      "duplicate": [
+        [
+          9,
+          14,
+          17
+        ],
+        1305
+      ],
+      "old_same_stencil": 13718,
+      "new_same_stencil": 13716,
+      "prior_closed": 12929
+    },
+    {
+      "d": 9,
+      "shape": [
+        29,
+        34,
+        37
+      ],
+      "r1": 3416,
+      "r2": 3217,
+      "r_E38": 3098,
+      "plain_leaf": [
+        [
+          10,
+          18,
+          18
+        ],
+        1852
+      ],
+      "duplicate": [
+        [
+          10,
+          16,
+          19
+        ],
+        1845
+      ],
+      "old_same_stencil": 18658,
+      "new_same_stencil": 18656,
+      "prior_closed": 17961
+    },
+    {
+      "d": 10,
+      "shape": [
+        32,
+        38,
+        41
+      ],
+      "r1": 4462,
+      "r2": 4221,
+      "r_E38": 4090,
+      "plain_leaf": [
+        [
+          11,
+          20,
+          20
+        ],
+        2620
+      ],
+      "duplicate": [
+        [
+          11,
+          18,
+          21
+        ],
+        2394
+      ],
+      "old_same_stencil": 24608,
+      "new_same_stencil": 24606,
+      "prior_closed": 23904
+    },
+    {
+      "d": 11,
+      "shape": [
+        35,
+        42,
+        45
+      ],
+      "r1": 5700,
+      "r2": 5413,
+      "r_E38": 5270,
+      "plain_leaf": [
+        [
+          12,
+          22,
+          22
+        ],
+        3387
+      ],
+      "duplicate": [
+        [
+          12,
+          20,
+          23
+        ],
+        3126
+      ],
+      "old_same_stencil": 31683,
+      "new_same_stencil": 31681,
+      "prior_closed": 31330
+    },
+    {
+      "d": 12,
+      "shape": [
+        38,
+        46,
+        49
+      ],
+      "r1": 7146,
+      "r2": 6809,
+      "r_E38": 6654,
+      "plain_leaf": [
+        [
+          13,
+          24,
+          24
+        ],
+        4214
+      ],
+      "duplicate": [
+        [
+          13,
+          22,
+          25
+        ],
+        4140
+      ],
+      "old_same_stencil": 40206,
+      "new_same_stencil": 40204,
+      "prior_closed": 39733
+    },
+    {
+      "d": 13,
+      "shape": [
+        41,
+        50,
+        53
+      ],
+      "r1": 8816,
+      "r2": 8425,
+      "r_E38": 8258,
+      "plain_leaf": [
+        [
+          14,
+          26,
+          26
+        ],
+        5378
+      ],
+      "duplicate": [
+        [
+          14,
+          24,
+          27
+        ],
+        5028
+      ],
+      "old_same_stencil": 49702,
+      "new_same_stencil": 49700,
+      "prior_closed": 49475
+    },
+    {
+      "d": 14,
+      "shape": [
+        44,
+        54,
+        57
+      ],
+      "r1": 10726,
+      "r2": 10277,
+      "r_E38": 10098,
+      "plain_leaf": [
+        [
+          15,
+          28,
+          28
+        ],
+        6513
+      ],
+      "duplicate": [
+        [
+          15,
+          26,
+          29
+        ],
+        6200
+      ],
+      "old_same_stencil": 60689,
+      "new_same_stencil": 60687,
+      "prior_closed": 60470
+    },
+    {
+      "d": 15,
+      "shape": [
+        47,
+        58,
+        61
+      ],
+      "r1": 12892,
+      "r2": 12381,
+      "r_E38": 12190,
+      "plain_leaf": [
+        [
+          16,
+          30,
+          30
+        ],
+        7804
+      ],
+      "duplicate": [
+        [
+          16,
+          28,
+          31
+        ],
+        7584
+      ],
+      "old_same_stencil": 73272,
+      "new_same_stencil": 73270,
+      "prior_closed": 72997
+    },
+    {
+      "d": 16,
+      "shape": [
+        50,
+        62,
+        65
+      ],
+      "r1": 15330,
+      "r2": 14753,
+      "r_E38": 14550,
+      "plain_leaf": [
+        [
+          17,
+          32,
+          32
+        ],
+        9210
+      ],
+      "duplicate": [
+        [
+          17,
+          30,
+          33
+        ],
+        9074
+      ],
+      "old_same_stencil": 87262,
+      "new_same_stencil": 87260,
+      "prior_closed": 87196
+    },
+    {
+      "d": 17,
+      "shape": [
+        53,
+        66,
+        69
+      ],
+      "r1": 18056,
+      "r2": 17409,
+      "r_E38": 17194,
+      "plain_leaf": [
+        [
+          18,
+          34,
+          34
+        ],
+        10562
+      ],
+      "duplicate": [
+        [
+          18,
+          32,
+          35
+        ],
+        10332
+      ],
+      "old_same_stencil": 101878,
+      "new_same_stencil": 101876,
+      "prior_closed": 101878
+    },
+    {
+      "d": 18,
+      "shape": [
+        56,
+        70,
+        73
+      ],
+      "r1": 21086,
+      "r2": 20365,
+      "r_E38": 20138,
+      "plain_leaf": [
+        [
+          19,
+          36,
+          36
+        ],
+        12208
+      ],
+      "duplicate": [
+        [
+          19,
+          34,
+          37
+        ],
+        12351
+      ],
+      "old_same_stencil": 119518,
+      "new_same_stencil": 119516,
+      "prior_closed": 119344
+    },
+    {
+      "d": 19,
+      "shape": [
+        59,
+        74,
+        77
+      ],
+      "r1": 24436,
+      "r2": 23637,
+      "r_E38": 23398,
+      "plain_leaf": [
+        [
+          20,
+          38,
+          38
+        ],
+        15007
+      ],
+      "duplicate": [
+        [
+          20,
+          36,
+          39
+        ],
+        14328
+      ],
+      "old_same_stencil": 139499,
+      "new_same_stencil": 139497,
+      "prior_closed": 139321
+    },
+    {
+      "d": 20,
+      "shape": [
+        62,
+        78,
+        81
+      ],
+      "r1": 28122,
+      "r2": 27241,
+      "r_E38": 26990,
+      "plain_leaf": [
+        [
+          21,
+          40,
+          40
+        ],
+        16884
+      ],
+      "duplicate": [
+        [
+          21,
+          38,
+          41
+        ],
+        16816
+      ],
+      "old_same_stencil": 160916,
+      "new_same_stencil": 160914,
+      "prior_closed": 158190
+    },
+    {
+      "d": 21,
+      "shape": [
+        65,
+        82,
+        85
+      ],
+      "r1": 32160,
+      "r2": 31193,
+      "r_E38": 30930,
+      "plain_leaf": [
+        [
+          22,
+          42,
+          42
+        ],
+        19583
+      ],
+      "duplicate": [
+        [
+          22,
+          40,
+          43
+        ],
+        19317
+      ],
+      "old_same_stencil": 184581,
+      "new_same_stencil": 184579,
+      "prior_closed": 181411
+    },
+    {
+      "d": 22,
+      "shape": [
+        68,
+        86,
+        89
+      ],
+      "r1": 36566,
+      "r2": 35509,
+      "r_E38": 35234,
+      "plain_leaf": [
+        [
+          23,
+          44,
+          44
+        ],
+        21652
+      ],
+      "duplicate": [
+        [
+          23,
+          42,
+          45
+        ],
+        21827
+      ],
+      "old_same_stencil": 209098,
+      "new_same_stencil": 209096,
+      "prior_closed": 204764
+    },
+    {
+      "d": 23,
+      "shape": [
+        71,
+        90,
+        93
+      ],
+      "r1": 41356,
+      "r2": 40205,
+      "r_E38": 39918,
+      "plain_leaf": [
+        [
+          24,
+          46,
+          46
+        ],
+        24851
+      ],
+      "duplicate": [
+        [
+          24,
+          44,
+          47
+        ],
+        24249
+      ],
+      "old_same_stencil": 236097,
+      "new_same_stencil": 236095,
+      "prior_closed": 231744
+    }
+  ],
+  "direct": 1,
+  "changed": 4,
+  "sum_saved": 8,
+  "top": [
+    [
+      [
+        53,
+        65,
+        69
+      ],
+      101878,
+      101876,
+      2
+    ],
+    [
+      [
+        53,
+        66,
+        69
+      ],
+      101878,
+      101876,
+      2
+    ],
+    [
+      [
+        53,
+        66,
+        71
+      ],
+      106703,
+      106701,
+      2
+    ],
+    [
+      [
+        53,
+        66,
+        73
+      ],
+      109986,
+      109984,
+      2
+    ]
+  ],
+  "changes": [
+    [
+      [
+        53,
+        65,
+        69
+      ],
+      101878,
+      101876,
+      2
+    ],
+    [
+      [
+        53,
+        66,
+        69
+      ],
+      101878,
+      101876,
+      2
+    ],
+    [
+      [
+        53,
+        66,
+        71
+      ],
+      106703,
+      106701,
+      2
+    ],
+    [
+      [
+        53,
+        66,
+        73
+      ],
+      109986,
+      109984,
+      2
+    ]
+  ],
+  "seconds": 24.7695529590128
+}

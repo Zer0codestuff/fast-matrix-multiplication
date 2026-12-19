@@ -1,0 +1,146 @@
+{
+  "source": "FMM-A419-last-quadruple-diagonal-optimal-retractions.json",
+  "transpose": false,
+  "records": [
+    {
+      "index": 3,
+      "diagonal": 9,
+      "representative": [
+        2,
+        1161
+      ],
+      "projection": {
+        "image_dim": 10,
+        "zero_rank": 2,
+        "rankones": 2,
+        "threshold": 12,
+        "axes": [
+          16,
+          0,
+          0
+        ]
+      },
+      "search": "core-only",
+      "covered": true,
+      "log": null,
+      "end": ""
+    },
+    {
+      "index": 7,
+      "diagonal": 24,
+      "representative": [
+        2,
+        3096
+      ],
+      "projection": {
+        "image_dim": 12,
+        "zero_rank": 1,
+        "rankones": 1,
+        "threshold": 15,
+        "axes": [
+          9,
+          0,
+          0
+        ]
+      },
+      "search": "exact-no-shorter",
+      "covered": true,
+      "log": "FMM-A420-last-quadruple-optimal-projection-main-07.log",
+      "end": "DONE 1 1 1 8046 8046 1977347 12 seconds 4.23812"
+    },
+    {
+      "index": 8,
+      "diagonal": 25,
+      "representative": [
+        2,
+        3225
+      ],
+      "projection": {
+        "image_dim": 12,
+        "zero_rank": 1,
+        "rankones": 1,
+        "threshold": 15,
+        "axes": [
+          9,
+          0,
+          0
+        ]
+      },
+      "search": "exact-no-shorter",
+      "covered": true,
+      "log": "FMM-A420-last-quadruple-optimal-projection-main-08.log",
+      "end": "DONE 1 1 1 9530 9530 2324964 12 seconds 3.75976"
+    },
+    {
+      "index": 10,
+      "diagonal": 65,
+      "representative": [
+        2,
+        8385
+      ],
+      "projection": {
+        "image_dim": 10,
+        "zero_rank": 2,
+        "rankones": 2,
+        "threshold": 12,
+        "axes": [
+          16,
+          0,
+          0
+        ]
+      },
+      "search": "core-only",
+      "covered": true,
+      "log": null,
+      "end": ""
+    },
+    {
+      "index": 14,
+      "diagonal": 74,
+      "representative": [
+        2,
+        9546
+      ],
+      "projection": {
+        "image_dim": 12,
+        "zero_rank": 1,
+        "rankones": 1,
+        "threshold": 15,
+        "axes": [
+          8,
+          0,
+          0
+        ]
+      },
+      "search": "exact-no-shorter",
+      "covered": true,
+      "log": "FMM-A420-last-quadruple-optimal-projection-main-14.log",
+      "end": "DONE 1 1 1 27297 27297 7342083 11 seconds 8.84278"
+    },
+    {
+      "index": 17,
+      "diagonal": 88,
+      "representative": [
+        2,
+        11352
+      ],
+      "projection": {
+        "image_dim": 12,
+        "zero_rank": 1,
+        "rankones": 1,
+        "threshold": 15,
+        "axes": [
+          8,
+          0,
+          0
+        ]
+      },
+      "search": "exact-no-shorter",
+      "covered": true,
+      "log": "FMM-A420-last-quadruple-optimal-projection-main-17.log",
+      "end": "DONE 1 1 1 7681 7681 1971107 12 seconds 4.33547"
+    }
+  ],
+  "checked": 6,
+  "scope": "For a quotient of slice dimension k, V elimination removes 14\u2212k products before applying the fixed U,W projection. Rank\u2265k+5 of that quotient proves rank\u226519 of the original diagonal. For k=10 the explicit rank-15 retained core suffices. For k=12 a complete 6\u00d76 rank-16 exclusion proves \u226517. Negative compact quotient flags accepted only when complete."
+}

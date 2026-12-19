@@ -1,0 +1,140 @@
+{
+  "N": 39,
+  "d": 19,
+  "mode": "improved-oblique",
+  "shape": [
+    38,
+    39,
+    39
+  ],
+  "mask": [
+    0
+  ],
+  "products": 24436,
+  "linear_upper": 193643,
+  "best": {
+    "steiner": true,
+    "normalized_and_deferred": true,
+    "fused_basis": false,
+    "direct": [
+      {
+        "S": 1458,
+        "A": 55459
+      },
+      {
+        "A": 55536,
+        "S": 1501
+      },
+      {
+        "A": 53782,
+        "S": 2953
+      }
+    ],
+    "transposition_adjustment": 22954,
+    "output_unscale": 0,
+    "linear": 193643
+  },
+  "same_family_saving": 17230,
+  "steiner_alone_saving": 4332,
+  "precise_operations": [
+    {
+      "steiner": false,
+      "normalized_and_deferred": false,
+      "fused_basis": false,
+      "direct": [
+        {
+          "S": 4574,
+          "A": 58231
+        },
+        {
+          "A": 58273,
+          "S": 4221
+        },
+        {
+          "A": 56517,
+          "S": 4621
+        }
+      ],
+      "transposition_adjustment": 22954,
+      "output_unscale": 1482,
+      "linear": 210873
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": false,
+      "fused_basis": false,
+      "direct": [
+        {
+          "S": 4574,
+          "A": 56787
+        },
+        {
+          "A": 56829,
+          "S": 4221
+        },
+        {
+          "A": 55073,
+          "S": 4621
+        }
+      ],
+      "transposition_adjustment": 22954,
+      "output_unscale": 1482,
+      "linear": 206541
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": true,
+      "fused_basis": false,
+      "direct": [
+        {
+          "S": 1458,
+          "A": 55459
+        },
+        {
+          "A": 55536,
+          "S": 1501
+        },
+        {
+          "A": 53782,
+          "S": 2953
+        }
+      ],
+      "transposition_adjustment": 22954,
+      "output_unscale": 0,
+      "linear": 193643
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": true,
+      "fused_basis": true,
+      "direct": [
+        {
+          "S": 1458,
+          "A": 55909
+        },
+        {
+          "A": 55986,
+          "S": 1501
+        },
+        {
+          "A": 53873,
+          "S": 2953
+        }
+      ],
+      "transposition_adjustment": 22954,
+      "output_unscale": 0,
+      "linear": 194634
+    }
+  ],
+  "explicit_zero_tags": 843,
+  "fill_ranks": [
+    19
+  ],
+  "full_exact_output_checks": [
+    4446,
+    4446,
+    4446,
+    4446
+  ],
+  "field": "Q"
+}

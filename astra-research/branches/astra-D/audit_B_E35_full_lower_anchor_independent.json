@@ -1,0 +1,78 @@
+[
+  {
+    "d": 8,
+    "source": "16x17x17_m2546_Q_odd_LITA_successive_defect_fill.txt.gz",
+    "source_sha": "7e0834e7faa1eaeda8e1113ddd525061f97c469b6c61857e38a9a8307f17233a",
+    "candidate": "16x17x17_m2319_Q_B-E35-one-defect-coupled-flow-s4-A0x0-B3-4_3_1-C8x8x8_8_8_8_8_8_8_8-unit-full-anchor.txt.gz",
+    "candidate_sha": "f9136f15977c3bf1caecaac9583f355426feb31769b283ff41e8fca9630f9d6a",
+    "shape": [
+      16,
+      17,
+      17
+    ],
+    "source_rank": 2546,
+    "target_rank": 2319,
+    "dropped": 227,
+    "mask_sizes": [
+      0,
+      11,
+      72
+    ],
+    "all_coefficient_factors_by_independent_exact_projection": true,
+    "B_strong_independent": 17,
+    "g0_forbidden_cohort_size": 8,
+    "C_anchor_terms": 18,
+    "C_roles": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6
+    },
+    "per_role_bridge": 7,
+    "C_structural_terms": 183,
+    "h2_penalty": 1
+  },
+  {
+    "d": 12,
+    "source": "24x25x25_m7146_Q_odd_LITA_successive_defect_fill.txt.gz",
+    "source_sha": "ade50a6223d6c0d979090eb2ff1e5edc33db5207d0446eae42854c616b708df1",
+    "candidate": "24x25x25_m6634_Q_B-E35-one-defect-coupled-flow-s12-A0x0-B5-12_9_7_3_1-C12x12x12_12_12_12_12_12_12_12_12_12_12_12-unit-full-anchor.txt.gz",
+    "candidate_sha": "237f9fb493a0ffff189cf38bdbdd57cad3eca473266e2c41832c26fb6a71fbb6",
+    "shape": [
+      24,
+      25,
+      25
+    ],
+    "source_rank": 7146,
+    "target_rank": 6634,
+    "dropped": 512,
+    "mask_sizes": [
+      0,
+      37,
+      156
+    ],
+    "all_coefficient_factors_by_independent_exact_projection": true,
+    "B_strong_independent": 25,
+    "g0_forbidden_cohort_size": 12,
+    "C_anchor_terms": 26,
+    "C_roles": {
+      "1": 1,
+      "2": 11,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 7,
+      "9": 8,
+      "10": 9,
+      "11": 10
+    },
+    "per_role_bridge": 11,
+    "C_structural_terms": 395,
+    "h2_penalty": 1
+  }
+]

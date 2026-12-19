@@ -1,0 +1,99 @@
+{
+  "n": 33,
+  "shape": [
+    29,
+    32,
+    33
+  ],
+  "K": [
+    3,
+    4,
+    5
+  ],
+  "scope": "C=A-copy-compatible signed fill; keep all old C-zero terms; effective maximum independent eliminations only.",
+  "cases": [
+    {
+      "selected_C_columns": [
+        3
+      ],
+      "variables": 33,
+      "protected_rank": 33,
+      "protected_plus_shared_rank": 33,
+      "max_new_independent_additional": 0,
+      "same_allocation_A_independent_advantage": 16,
+      "some_pivots": []
+    },
+    {
+      "selected_C_columns": [
+        4
+      ],
+      "variables": 33,
+      "protected_rank": 33,
+      "protected_plus_shared_rank": 33,
+      "max_new_independent_additional": 0,
+      "same_allocation_A_independent_advantage": 16,
+      "some_pivots": []
+    },
+    {
+      "selected_C_columns": [
+        5
+      ],
+      "variables": 33,
+      "protected_rank": 33,
+      "protected_plus_shared_rank": 33,
+      "max_new_independent_additional": 0,
+      "same_allocation_A_independent_advantage": 16,
+      "some_pivots": []
+    },
+    {
+      "selected_C_columns": [
+        3,
+        4
+      ],
+      "variables": 66,
+      "protected_rank": 66,
+      "protected_plus_shared_rank": 66,
+      "max_new_independent_additional": 0,
+      "same_allocation_A_independent_advantage": 32,
+      "some_pivots": []
+    },
+    {
+      "selected_C_columns": [
+        3,
+        5
+      ],
+      "variables": 66,
+      "protected_rank": 66,
+      "protected_plus_shared_rank": 66,
+      "max_new_independent_additional": 0,
+      "same_allocation_A_independent_advantage": 32,
+      "some_pivots": []
+    },
+    {
+      "selected_C_columns": [
+        4,
+        5
+      ],
+      "variables": 66,
+      "protected_rank": 66,
+      "protected_plus_shared_rank": 66,
+      "max_new_independent_additional": 0,
+      "same_allocation_A_independent_advantage": 32,
+      "some_pivots": []
+    },
+    {
+      "selected_C_columns": [
+        3,
+        4,
+        5
+      ],
+      "variables": 99,
+      "protected_rank": 99,
+      "protected_plus_shared_rank": 99,
+      "max_new_independent_additional": 0,
+      "same_allocation_A_independent_advantage": 48,
+      "some_pivots": []
+    }
+  ],
+  "seconds": 0.8958478340064175
+}

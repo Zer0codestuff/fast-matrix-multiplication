@@ -1,0 +1,168 @@
+{
+  "source": "FMM-A467-local-mm-core-physical-gauge-orbits.json",
+  "core_data": [
+    {
+      "core": 0,
+      "slots": [
+        26,
+        27,
+        84,
+        151,
+        154,
+        189,
+        190,
+        191,
+        194,
+        198,
+        199,
+        201,
+        202,
+        227,
+        246
+      ],
+      "factor_dims": [
+        6,
+        9,
+        6
+      ],
+      "individual_pair_contacts": []
+    },
+    {
+      "core": 1,
+      "slots": [
+        15,
+        16,
+        18,
+        19,
+        20,
+        23,
+        24,
+        25,
+        28,
+        29,
+        102,
+        111,
+        123,
+        149,
+        171
+      ],
+      "factor_dims": [
+        6,
+        9,
+        6
+      ],
+      "individual_pair_contacts": []
+    },
+    {
+      "core": 2,
+      "slots": [
+        37,
+        38,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47,
+        48,
+        52,
+        86,
+        95,
+        193,
+        196,
+        257
+      ],
+      "factor_dims": [
+        6,
+        9,
+        6
+      ],
+      "individual_pair_contacts": []
+    },
+    {
+      "core": 3,
+      "slots": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        136,
+        215,
+        240
+      ],
+      "factor_dims": [
+        6,
+        9,
+        6
+      ],
+      "individual_pair_contacts": []
+    }
+  ],
+  "pair_intersections": [
+    {
+      "first": 0,
+      "second": 1,
+      "rational_intersections": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 0,
+      "second": 2,
+      "rational_intersections": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 0,
+      "second": 3,
+      "rational_intersections": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 1,
+      "second": 2,
+      "rational_intersections": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 1,
+      "second": 3,
+      "rational_intersections": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first": 2,
+      "second": 3,
+      "rational_intersections": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "pairs_with_two_axes_intersecting": [],
+  "elapsed": 1.2829024999809917,
+  "scope": "This is an exact rational modal-span necessary test. Any local physical-tensor symmetry preserves each core\u2019s own axis spaces; a direct pair merger can occur only if an outside literal term lies in at least two such spaces, or if two independently altered cores intersect on at least two modes. A lack of such contact is sufficient to rule out direct pair merger in this restricted class, not more general cross-span mixing."
+}

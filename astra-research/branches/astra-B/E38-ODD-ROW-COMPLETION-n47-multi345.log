@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E37_odd_deleted_row_fill.py", line 167, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]),tuple(map(int,next((w for w in sys.argv[2:] if not w.startswith('-')),'').split(','))) if any(not w.startswith('-') for w in sys.argv[2:]) else None)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E37_odd_deleted_row_fill.py", line 56, in run
+    meta,projection,tag_set,bad=scrape(n,(0,1)) if cutset is None else multishear(n,cutset);assert len(tags)==len(tag_set) and set(tags)==tag_set
+                                                                       ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E37_odd_deleted_row_fill.py", line 20, in multishear
+    tags=[(k,tuple(v),b) for k,v,b in json.loads((E/(src.name.removesuffix('.txt.gz')+'-tags.json')).read_text())]
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/46x46x47_m40274_Q_odd_LITA_successive_defect_fill-tags.json'

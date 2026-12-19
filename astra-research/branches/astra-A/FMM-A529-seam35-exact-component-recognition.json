@@ -1,0 +1,244 @@
+{
+  "source": "FMM-A521-corrected-pair-seam-full-crossing-SEAM-RANK313-BINARY.json",
+  "base": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "core": "FMM-A467-local-mm-core-physical-gauge-orbits.json",
+  "inputs": "FMM-A524-full-seam-mixed-35-packet-complete-pair-covers.json",
+  "results": [
+    {
+      "pair": "wu",
+      "components": [
+        {
+          "component": 128,
+          "size": 13,
+          "new_terms": 5,
+          "old_terms": 5,
+          "old_indices": [
+            39,
+            140,
+            142,
+            167,
+            235
+          ],
+          "original_core": [],
+          "earlier": "unsat-flags",
+          "lower": 5
+        },
+        {
+          "component": 73,
+          "size": 49,
+          "new_terms": 15,
+          "old_terms": 15,
+          "old_indices": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "original_core": [
+            3
+          ],
+          "earlier": "incomplete",
+          "lower": 15
+        },
+        {
+          "component": 120,
+          "size": 67,
+          "new_terms": 15,
+          "old_terms": 15,
+          "old_indices": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "original_core": [
+            2
+          ],
+          "earlier": "incomplete",
+          "lower": 15
+        }
+      ],
+      "exact_lower": 35
+    },
+    {
+      "pair": "uv",
+      "components": [
+        {
+          "component": 97,
+          "size": 15,
+          "new_terms": 5,
+          "old_terms": 5,
+          "old_indices": [
+            39,
+            140,
+            142,
+            167,
+            235
+          ],
+          "original_core": [],
+          "earlier": "unsat-flags",
+          "lower": 5
+        },
+        {
+          "component": 51,
+          "size": 40,
+          "new_terms": 15,
+          "old_terms": 15,
+          "old_indices": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "original_core": [
+            3
+          ],
+          "earlier": "unsat",
+          "lower": 15
+        },
+        {
+          "component": 85,
+          "size": 43,
+          "new_terms": 15,
+          "old_terms": 15,
+          "old_indices": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "original_core": [
+            2
+          ],
+          "earlier": "unsat",
+          "lower": 15
+        }
+      ],
+      "exact_lower": 35
+    },
+    {
+      "pair": "vw",
+      "components": [
+        {
+          "component": 96,
+          "size": 21,
+          "new_terms": 5,
+          "old_terms": 5,
+          "old_indices": [
+            39,
+            140,
+            142,
+            167,
+            235
+          ],
+          "original_core": [],
+          "earlier": "unsat-flags",
+          "lower": 5
+        },
+        {
+          "component": 51,
+          "size": 36,
+          "new_terms": 15,
+          "old_terms": 15,
+          "old_indices": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            136,
+            215,
+            240
+          ],
+          "original_core": [
+            3
+          ],
+          "earlier": "unsat",
+          "lower": 15
+        },
+        {
+          "component": 78,
+          "size": 40,
+          "new_terms": 15,
+          "old_terms": 15,
+          "old_indices": [
+            37,
+            38,
+            40,
+            41,
+            44,
+            45,
+            46,
+            47,
+            48,
+            52,
+            86,
+            95,
+            193,
+            196,
+            257
+          ],
+          "original_core": [
+            2
+          ],
+          "earlier": "unsat",
+          "lower": 15
+        }
+      ],
+      "exact_lower": 35
+    }
+  ],
+  "rank15_primary": "https://doi.org/10.1515/dma-2026-0015",
+  "scope": "Actual pair spans split directly by fundamental circuits. Matrix multiplication components independently reexpand exact original ambient coefficients from their injective canonical core coordinate maps. Rank-15 theorem is over any field. Remaining 5-product component uses prior complete quotient flags. Only dictionary-scoped rank lower bounds; allowing crossing dyads can evade them."
+}

@@ -1,0 +1,130 @@
+#include <algorithm>
+#include <array>
+#include <cstdint>
+#include <functional>
+#include <iostream>
+#include <set>
+#include <unordered_set>
+#include <vector>
+#include <cstdlib>
+using U=uint64_t;
+struct Hash {
+ static constexpr unsigned sz=1<<15;
+ std::vector<U> k=std::vector<U>(sz);
+ std::vector<unsigned> v=std::vector<unsigned>(sz);
+ static unsigned h(U a){a^=a>>23;a*=0x2127599bf4325c37ULL;a^=a>>47;return a&(sz-1);}
+ inline unsigned get(U x)const{for(unsigned i=h(x);v[i];i=(i+1)&(sz-1))if(k[i]==x)return v[i];return 0;}
+ void put(U x,unsigned y){for(unsigned i=h(x);;i=(i+1)&(sz-1))if(!v[i]||k[i]==x){k[i]=x;v[i]=y;return;}}
+};
+struct FrameHash{size_t operator()(const std::array<U,7>&A)const{U c=0xd65aa8bcf323ULL;for(U x:A)c=(c^x)*0x9e3779b97f4a7c15ULL;return c;}};
+using Record=std::array<unsigned,3>;
+struct Row{
+ U p[36]={};unsigned track[36]={};
+ bool put(U v,unsigned u){while(v){int j=63-__builtin_clzll(v);if(!p[j]){p[j]=v;track[j]=u;return true;}v^=p[j];u^=track[j];}return false;}
+ bool solve(U v,unsigned& u)const{u=0;while(v){int j=63-__builtin_clzll(v);if(!p[j])return false;v^=p[j];u^=track[j];}return true;}
+ U red(U v)const{for(int j=35;j>=0;--j)if((v>>j&1)&&p[j])v^=p[j];return v;}
+};
+static unsigned ra,rb,rc,mode,a,b;
+static Hash H;
+static std::array<Record,8> old;
+static std::vector<std::vector<U>> G;
+static std::vector<U> Q;
+static std::vector<unsigned> L;
+static std::array<U,6> T;
+static std::unordered_set<std::array<U,7>,FrameHash> seen;
+static uint64_t lines,capacity,selected,bases,decomps,no_old,heavy_pairs,heavy_single;
+static std::set<std::array<Record,9>> distinct;
+static U mat(unsigned x,unsigned y){U z=0;for(unsigned i=0;i<ra;i++)if(x>>i&1)z|=U(y)<<(i*rb);return z;}
+static Record record(U z,unsigned c){
+ unsigned x=0,y=0;
+ for(unsigned i=0;i<ra;i++){unsigned f=(z>>(i*rb))&((1u<<rb)-1);if(f){x|=1u<<i;if(y && y!=f)std::abort();y=f;}}
+ Record r{};r[a]=x;r[b]=y;r[mode]=c;return r;
+}
+static void check(const std::vector<U>&D,unsigned j,std::vector<U>&Y,const Row&P){
+ if(Y.size()==9){
+  ++bases;
+  std::array<unsigned,9> C{};
+  for(unsigned i=0;i<rc;i++){
+   unsigned x;if(!P.solve(T[i],x))return;
+   while(x){int k=__builtin_ctz(x);x^=1u<<k;C[k]|=1u<<i;}
+  }
+  std::array<Record,9> f;
+  for(unsigned i=0;i<9;i++){if(!C[i])return;f[i]=record(Y[i],C[i]);}
+  ++decomps;
+  for(const auto&t:f)if(std::find(old.begin(),old.end(),t)!=old.end())return;
+  std::sort(f.begin(),f.end());
+  if(!distinct.insert(f).second)std::abort();
+  ++no_old;
+  std::cout<<"NEW";for(const auto&t:f)for(unsigned y:t)std::cout<<" "<<y;std::cout<<"\n";
+  return;
+ }
+ for(;D.size()-j+Y.size()>=9;++j){
+  Row V=P;if(!V.put(D[j],1u<<Y.size()))continue;
+  Y.push_back(D[j]);check(D,j+1,Y,V);Y.pop_back();
+ }
+}
+static void add(U u,U v,U w,bool triangle){
+ std::array<U,7> q{u,v,u^v,w,u^w,v^w,u^v^w};
+ std::array<unsigned,7> mark{};unsigned sz=G[0].size(),active=0;
+ for(unsigned i=0;i<7;i++){unsigned k=H.get(q[i]);mark[i]=k;sz+=L[k];if(k)active++;}
+ if(sz<9||(triangle?active<5:active>4))return;
+ ++capacity;
+ std::sort(q.begin(),q.end());
+ if(!seen.insert(q).second)return;
+ ++selected;
+ std::vector<U> D=G[0],Y;
+ for(unsigned k:mark)if(k)D.insert(D.end(),G[k].begin(),G[k].end());
+ check(D,0,Y,Row{});
+}
+int main(int argc,char**argv){
+ if(argc!=4)return 2;
+ mode=std::stoul(argv[1]);a=(mode+1)%3;b=(mode+2)%3;ra=std::stoul(argv[2]);rb=std::stoul(argv[3]);rc=6;
+ if(ra>6||rb>6||ra<5||rb<5||mode>2)return 3;
+ for(auto&t:old)for(unsigned &x:t)std::cin>>x;
+ for(auto t:old)for(unsigned j=0;j<rc;j++)if(t[mode]>>j&1)T[j]^=mat(t[a],t[b]);
+ Row P;for(U x:T)if(!P.put(x,0))std::abort();
+ std::vector<std::pair<U,U>> E;
+ for(unsigned x=1;x<(1u<<ra);x++)for(unsigned y=1;y<(1u<<rb);y++){U z=mat(x,y);E.emplace_back(P.red(z),z);}
+ std::sort(E.begin(),E.end());
+ G.emplace_back();Q.push_back(0);
+ for(auto[q,z]:E){
+  if(q!=Q.back()){Q.push_back(q);G.emplace_back();H.put(q,G.size()-1);}
+  G.back().push_back(z);
+ }
+ for(const auto&g:G)L.push_back(g.size());
+ const unsigned zc=G[0].size();L[0]=0;
+ const unsigned n=Q.size();
+ // Any >=5 active points in PG(2,2) contain a full line. A particular
+ // extension is represented at most once per full line.
+ for(unsigned i=1;i<n;i++)for(unsigned j=i+1;j<n;j++){
+  U x=Q[i],y=Q[j],z=x^y;unsigned k=H.get(z);
+  if(k<=j)continue;++lines;
+  const unsigned base=zc+L[i]+L[j]+L[k];
+  for(unsigned h=1;h<n;h++){
+   U w=Q[h];if(w==x||w==y||w==z)continue;
+   unsigned p=H.get(w^x),q=H.get(w^y),r=H.get(w^z);
+   if((p && p<h)||(q && q<h)||(r && r<h))continue;
+   if(base+L[h]+L[p]+L[q]+L[r]<9)continue;
+   add(x,y,w,true);
+  }
+ }
+ std::vector<unsigned> heavy;
+ for(unsigned i=1;i<n;i++)if(L[i]>=2)heavy.push_back(i);
+ // At most four occupied points: because zc<=3, at least one is heavy.
+ // Two heavy points can serve as independent anchors; with exactly one
+ // heavy, it must itself have enough weight for feasibility.
+ if(zc>3)std::abort();
+ for(unsigned i:heavy){
+  for(unsigned j:heavy)if(j>i){
+   ++heavy_pairs;U x=Q[i],y=Q[j],z=x^y;
+   for(unsigned k=1;k<n;k++){U w=Q[k];if(w==x||w==y||w==z)continue;add(x,y,w,false);}
+  }
+  if(zc+L[i]+3<9)continue;
+  ++heavy_single;
+  for(unsigned j=1;j<n;j++)if(j!=i && L[j]==1){
+   U x=Q[i],y=Q[j],z=x^y;
+   for(unsigned k=j+1;k<n;k++){U w=Q[k];if(L[k]!=1||w==x||w==y||w==z)continue;add(x,y,w,false);}
+  }
+ }
+ std::cout<<"summary "<<n-1<<" "<<zc<<" "<<lines<<" "<<heavy_pairs<<" "<<heavy_single<<" "<<capacity<<" "<<selected<<" "<<bases<<" "<<decomps<<" "<<no_old<<"\n";
+}

@@ -10,7 +10,12 @@ import sys,json,time
 def main():
     z=list(map(int,(D/'residual_release5_hard_population_201.in').read_text().split()))[1:67];Z=[tuple(z[i:i+3]) for i in range(0,len(z),3)]
     L=[int(x.split()[2]) for x in (D/'residual_release5_subset_koszul_wider_201_9.log').read_text().splitlines() if x.startswith('left ')]
-    H=[];tic=time.monotonic()
+    old_path=D/'residual_release5_subset_slack3_finish_201.log'
+    H=[[int(q.split()[1]),q.split(' elapsed')[0].split(' ',2)[2]] for q in old_path.read_text().splitlines() if q.startswith('subset ') and 'exact no rankone' in q]
+    resolved={p for p,v in H}
+    L=[p for p in L if p not in resolved]
+    print('reused exact cases',len(resolved),'remaining',L,flush=True)
+    tic=time.monotonic()
     for p in L:
         I=[i for i in range(17) if p>>i&1]+list(range(17,22));A=[[Z[i][m] for i in I] for m in range(3)];B=[[v for v,_ in system(x).values()] for x in A];B0=[system(x) for x in B];k=max(range(3),key=lambda j:len(B[j]));a,b=(k+1)%3,(k+2)%3
         T=[[solve(B0[i],v) for v in f] for i,f in enumerate(A)];P,s,t=pencil(T[a],T[b],T[k]);ans,V=test(P,s,t)

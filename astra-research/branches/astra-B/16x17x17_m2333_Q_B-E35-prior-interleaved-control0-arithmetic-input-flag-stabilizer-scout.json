@@ -1,0 +1,1385 @@
+{
+  "source": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "axes": [
+    {
+      "axis": 0,
+      "incoming_vectors": [
+        [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "outgoing_covectors": [
+        [
+          15
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "choices": [
+        {
+          "mode": "original",
+          "stats": {
+            "nnz": 23,
+            "inverse_nnz": 23,
+            "total": 46,
+            "nonunit": 0,
+            "max_support": 8
+          },
+          "compatibility": null
+        },
+        {
+          "mode": "prefer_literal_units",
+          "stats": {
+            "nnz": 16,
+            "inverse_nnz": 16,
+            "total": 32,
+            "nonunit": 0,
+            "max_support": 1
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                2,
+                2
+              ],
+              [
+                1,
+                3,
+                5,
+                5
+              ],
+              [
+                1,
+                4,
+                8,
+                8
+              ],
+              [
+                1,
+                5,
+                11,
+                11
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                3,
+                5,
+                5
+              ],
+              [
+                2,
+                4,
+                8,
+                8
+              ],
+              [
+                2,
+                5,
+                12,
+                12
+              ],
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                5,
+                5
+              ],
+              [
+                3,
+                4,
+                8,
+                8
+              ],
+              [
+                3,
+                5,
+                14,
+                14
+              ],
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                1,
+                1,
+                1
+              ],
+              [
+                4,
+                2,
+                2,
+                2
+              ],
+              [
+                4,
+                3,
+                5,
+                5
+              ],
+              [
+                4,
+                4,
+                8,
+                8
+              ],
+              [
+                4,
+                5,
+                16,
+                16
+              ]
+            ],
+            "mismatches": [],
+            "support": 16,
+            "det": "-1",
+            "nonempty_split_cells": 8
+          }
+        },
+        {
+          "mode": "simple_intersections",
+          "stats": {
+            "nnz": 16,
+            "inverse_nnz": 16,
+            "total": 32,
+            "nonunit": 0,
+            "max_support": 1
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                2,
+                2
+              ],
+              [
+                1,
+                3,
+                5,
+                5
+              ],
+              [
+                1,
+                4,
+                8,
+                8
+              ],
+              [
+                1,
+                5,
+                11,
+                11
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                3,
+                5,
+                5
+              ],
+              [
+                2,
+                4,
+                8,
+                8
+              ],
+              [
+                2,
+                5,
+                12,
+                12
+              ],
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                1,
+                1
+              ],
+              [
+                3,
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                5,
+                5
+              ],
+              [
+                3,
+                4,
+                8,
+                8
+              ],
+              [
+                3,
+                5,
+                14,
+                14
+              ],
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                1,
+                1,
+                1
+              ],
+              [
+                4,
+                2,
+                2,
+                2
+              ],
+              [
+                4,
+                3,
+                5,
+                5
+              ],
+              [
+                4,
+                4,
+                8,
+                8
+              ],
+              [
+                4,
+                5,
+                16,
+                16
+              ]
+            ],
+            "mismatches": [],
+            "support": 16,
+            "det": "1",
+            "nonempty_split_cells": 8
+          }
+        }
+      ]
+    },
+    {
+      "axis": 1,
+      "incoming_vectors": [
+        [
+          16
+        ],
+        [
+          14,
+          15,
+          16
+        ],
+        [
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "outgoing_covectors": [
+        [
+          14,
+          15,
+          16
+        ],
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "choices": [
+        {
+          "mode": "original",
+          "stats": {
+            "nnz": 18,
+            "inverse_nnz": 18,
+            "total": 36,
+            "nonunit": 0,
+            "max_support": 2
+          },
+          "compatibility": null
+        },
+        {
+          "mode": "prefer_literal_units",
+          "stats": {
+            "nnz": 18,
+            "inverse_nnz": 18,
+            "total": 36,
+            "nonunit": 0,
+            "max_support": 2
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                1,
+                1
+              ],
+              [
+                1,
+                3,
+                1,
+                1
+              ],
+              [
+                1,
+                4,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                3,
+                3
+              ],
+              [
+                2,
+                2,
+                3,
+                3
+              ],
+              [
+                2,
+                3,
+                3,
+                3
+              ],
+              [
+                2,
+                4,
+                3,
+                3
+              ],
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                3,
+                3
+              ],
+              [
+                3,
+                2,
+                4,
+                4
+              ],
+              [
+                3,
+                3,
+                4,
+                4
+              ],
+              [
+                3,
+                4,
+                4,
+                4
+              ],
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                1,
+                3,
+                3
+              ],
+              [
+                4,
+                2,
+                6,
+                6
+              ],
+              [
+                4,
+                3,
+                6,
+                6
+              ],
+              [
+                4,
+                4,
+                6,
+                6
+              ],
+              [
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                1,
+                3,
+                3
+              ],
+              [
+                5,
+                2,
+                6,
+                6
+              ],
+              [
+                5,
+                3,
+                9,
+                9
+              ],
+              [
+                5,
+                4,
+                17,
+                17
+              ]
+            ],
+            "mismatches": [],
+            "support": 18,
+            "det": "-1",
+            "nonempty_split_cells": 6
+          }
+        },
+        {
+          "mode": "simple_intersections",
+          "stats": {
+            "nnz": 18,
+            "inverse_nnz": 18,
+            "total": 36,
+            "nonunit": 0,
+            "max_support": 2
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                1,
+                1
+              ],
+              [
+                1,
+                3,
+                1,
+                1
+              ],
+              [
+                1,
+                4,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                3,
+                3
+              ],
+              [
+                2,
+                2,
+                3,
+                3
+              ],
+              [
+                2,
+                3,
+                3,
+                3
+              ],
+              [
+                2,
+                4,
+                3,
+                3
+              ],
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                3,
+                3
+              ],
+              [
+                3,
+                2,
+                4,
+                4
+              ],
+              [
+                3,
+                3,
+                4,
+                4
+              ],
+              [
+                3,
+                4,
+                4,
+                4
+              ],
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                1,
+                3,
+                3
+              ],
+              [
+                4,
+                2,
+                6,
+                6
+              ],
+              [
+                4,
+                3,
+                6,
+                6
+              ],
+              [
+                4,
+                4,
+                6,
+                6
+              ],
+              [
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                1,
+                3,
+                3
+              ],
+              [
+                5,
+                2,
+                6,
+                6
+              ],
+              [
+                5,
+                3,
+                9,
+                9
+              ],
+              [
+                5,
+                4,
+                17,
+                17
+              ]
+            ],
+            "mismatches": [],
+            "support": 18,
+            "det": "1",
+            "nonempty_split_cells": 6
+          }
+        }
+      ]
+    },
+    {
+      "axis": 2,
+      "incoming_vectors": [
+        [
+          16
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          14,
+          15,
+          16
+        ]
+      ],
+      "outgoing_covectors": [
+        [
+          15,
+          16
+        ],
+        [
+          14,
+          15,
+          16
+        ],
+        [
+          13,
+          14,
+          15,
+          16
+        ]
+      ],
+      "choices": [
+        {
+          "mode": "original",
+          "stats": {
+            "nnz": 21,
+            "inverse_nnz": 23,
+            "total": 44,
+            "nonunit": 0,
+            "max_support": 4
+          },
+          "compatibility": null
+        },
+        {
+          "mode": "prefer_literal_units",
+          "stats": {
+            "nnz": 21,
+            "inverse_nnz": 23,
+            "total": 44,
+            "nonunit": 0,
+            "max_support": 4
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                1,
+                1
+              ],
+              [
+                1,
+                3,
+                1,
+                1
+              ],
+              [
+                1,
+                4,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                3,
+                2,
+                2
+              ],
+              [
+                2,
+                4,
+                2,
+                2
+              ],
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                2,
+                2
+              ],
+              [
+                3,
+                2,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                3,
+                4,
+                3,
+                3
+              ],
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                1,
+                2,
+                2
+              ],
+              [
+                4,
+                2,
+                3,
+                3
+              ],
+              [
+                4,
+                3,
+                4,
+                4
+              ],
+              [
+                4,
+                4,
+                17,
+                17
+              ]
+            ],
+            "mismatches": [],
+            "support": 21,
+            "det": "1",
+            "nonempty_split_cells": 5
+          }
+        },
+        {
+          "mode": "simple_intersections",
+          "stats": {
+            "nnz": 21,
+            "inverse_nnz": 23,
+            "total": 44,
+            "nonunit": 0,
+            "max_support": 4
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                1,
+                1
+              ],
+              [
+                1,
+                3,
+                1,
+                1
+              ],
+              [
+                1,
+                4,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                3,
+                2,
+                2
+              ],
+              [
+                2,
+                4,
+                2,
+                2
+              ],
+              [
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                2,
+                2
+              ],
+              [
+                3,
+                2,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                3,
+                4,
+                3,
+                3
+              ],
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                1,
+                2,
+                2
+              ],
+              [
+                4,
+                2,
+                3,
+                3
+              ],
+              [
+                4,
+                3,
+                4,
+                4
+              ],
+              [
+                4,
+                4,
+                17,
+                17
+              ]
+            ],
+            "mismatches": [],
+            "support": 21,
+            "det": "1",
+            "nonempty_split_cells": 5
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "label": "soo",
+      "gauge_support": 112,
+      "nonunit": 0,
+      "proof": 126,
+      "certificate": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-flag-soo-certificate.json"
+    },
+    {
+      "label": "sos",
+      "gauge_support": 112,
+      "nonunit": 0,
+      "proof": 126,
+      "certificate": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-flag-sos-certificate.json"
+    },
+    {
+      "label": "sou",
+      "gauge_support": 112,
+      "nonunit": 0,
+      "proof": 126,
+      "certificate": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-flag-sou-certificate.json"
+    },
+    {
+      "label": "sso",
+      "gauge_support": 112,
+      "nonunit": 0,
+      "proof": 126,
+      "certificate": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-flag-sso-certificate.json"
+    },
+    {
+      "label": "sss",
+      "gauge_support": 112,
+      "nonunit": 0,
+      "proof": 126,
+      "certificate": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-flag-sss-certificate.json"
+    },
+    {
+      "label": "ssu",
+      "gauge_support": 112,
+      "nonunit": 0,
+      "proof": 126,
+      "certificate": "16x17x17_m2333_Q_B-E35-prior-interleaved-control0-arithmetic-input-flag-ssu-certificate.json"
+    }
+  ],
+  "total_compatible": 27,
+  "seconds": 4.540900791005697,
+  "scope": "the simultaneous flag compatibility is exact; every changed basis verified on all masked coordinate dyads; chosen by support proxy before arithmetic compilation"
+}

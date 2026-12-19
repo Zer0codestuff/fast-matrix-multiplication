@@ -1,0 +1,2223 @@
+{
+  "placements": 7550,
+  "eligible": 817,
+  "formats": 691,
+  "same_stencil_local_gains": 33,
+  "strict": 22,
+  "wins": [
+    {
+      "sorted_shape": [
+        33,
+        58,
+        61
+      ],
+      "old": 53889,
+      "new": 53828,
+      "gain": 61,
+      "outer": "Winograd",
+      "widths": [
+        [
+          30,
+          28
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          2
+        ]
+      ],
+      "shape": [
+        58,
+        61,
+        33
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            30,
+            31,
+            31
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 15,
+          "u": 14,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 29,
+          "defects": 1,
+          "rank": 12772,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          12892,
+          12892
+        ],
+        [
+          12381,
+          12381
+        ],
+        [
+          1253,
+          1253
+        ],
+        [
+          12142,
+          12142
+        ],
+        [
+          1194,
+          1194
+        ],
+        [
+          12837,
+          12772
+        ],
+        [
+          1194,
+          1194
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        29,
+        50,
+        53
+      ],
+      "old": 36936,
+      "new": 36883,
+      "gain": 53,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          24
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          27,
+          2
+        ]
+      ],
+      "shape": [
+        50,
+        53,
+        29
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 13,
+          "u": 12,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 25,
+          "defects": 1,
+          "rank": 8712,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          8816,
+          8816
+        ],
+        [
+          8425,
+          8425
+        ],
+        [
+          933,
+          933
+        ],
+        [
+          8215,
+          8215
+        ],
+        [
+          891,
+          891
+        ],
+        [
+          8769,
+          8712
+        ],
+        [
+          891,
+          891
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        41,
+        74,
+        77
+      ],
+      "old": 101784,
+      "new": 101737,
+      "gain": 47,
+      "outer": "Strassen",
+      "widths": [
+        [
+          36,
+          38
+        ],
+        [
+          39,
+          38
+        ],
+        [
+          39,
+          2
+        ]
+      ],
+      "shape": [
+        74,
+        77,
+        41
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            38,
+            39,
+            39
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 19,
+          "u": 18,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 37,
+          "defects": 1,
+          "rank": 24284,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          24356,
+          24284
+        ],
+        [
+          24436,
+          24436
+        ],
+        [
+          1975,
+          1975
+        ],
+        [
+          23637,
+          23637
+        ],
+        [
+          1924,
+          1924
+        ],
+        [
+          2083,
+          2083
+        ],
+        [
+          23398,
+          23398
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        31,
+        50,
+        53
+      ],
+      "old": 39115,
+      "new": 39070,
+      "gain": 45,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          24
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          27,
+          4
+        ]
+      ],
+      "shape": [
+        50,
+        53,
+        31
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 13,
+          "u": 11,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 23,
+          "defects": 1,
+          "rank": 8720,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          8816,
+          8816
+        ],
+        [
+          8425,
+          8425
+        ],
+        [
+          1672,
+          1672
+        ],
+        [
+          8215,
+          8215
+        ],
+        [
+          1611,
+          1611
+        ],
+        [
+          8769,
+          8720
+        ],
+        [
+          1611,
+          1611
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        37,
+        66,
+        69
+      ],
+      "old": 75377,
+      "new": 75333,
+      "gain": 44,
+      "outer": "Strassen",
+      "widths": [
+        [
+          32,
+          34
+        ],
+        [
+          35,
+          34
+        ],
+        [
+          35,
+          2
+        ]
+      ],
+      "shape": [
+        66,
+        69,
+        37
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 17,
+          "u": 16,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 33,
+          "defects": 1,
+          "rank": 17920,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          17984,
+          17920
+        ],
+        [
+          18056,
+          18056
+        ],
+        [
+          1560,
+          1560
+        ],
+        [
+          17409,
+          17409
+        ],
+        [
+          1517,
+          1517
+        ],
+        [
+          1677,
+          1677
+        ],
+        [
+          17194,
+          17194
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        55,
+        66,
+        73
+      ],
+      "old": 113364,
+      "new": 113325,
+      "gain": 39,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          18
+        ]
+      ],
+      "shape": [
+        66,
+        73,
+        55
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            36,
+            37,
+            37
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 18,
+          "u": 3,
+          "B_width": 19,
+          "C_width": 6,
+          "C_rows": 19,
+          "defects": 1,
+          "rank": 20517,
+          "new_mask": "wide-paired"
+        }
+      ],
+      "local_prices": [
+        [
+          20556,
+          20517
+        ],
+        [
+          20365,
+          20365
+        ],
+        [
+          9880,
+          9880
+        ],
+        [
+          21086,
+          21086
+        ],
+        [
+          10294,
+          10294
+        ],
+        [
+          11200,
+          11200
+        ],
+        [
+          19983,
+          19983
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        67,
+        78,
+        85
+      ],
+      "old": 182643,
+      "new": 182604,
+      "gain": 39,
+      "outer": "Strassen",
+      "widths": [
+        [
+          36,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          24
+        ]
+      ],
+      "shape": [
+        78,
+        85,
+        67
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 21,
+          "u": 3,
+          "B_width": 19,
+          "C_width": 6,
+          "C_rows": 19,
+          "defects": 1,
+          "rank": 31516,
+          "new_mask": "wide-paired"
+        }
+      ],
+      "local_prices": [
+        [
+          31555,
+          31516
+        ],
+        [
+          31193,
+          31193
+        ],
+        [
+          17640,
+          17640
+        ],
+        [
+          32160,
+          32160
+        ],
+        [
+          18312,
+          18312
+        ],
+        [
+          20840,
+          20840
+        ],
+        [
+          30943,
+          30943
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        29,
+        46,
+        49
+      ],
+      "old": 31864,
+      "new": 31828,
+      "gain": 36,
+      "outer": "Strassen",
+      "widths": [
+        [
+          22,
+          24
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          25,
+          4
+        ]
+      ],
+      "shape": [
+        46,
+        49,
+        29
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            24,
+            25,
+            25
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 12,
+          "u": 10,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 21,
+          "defects": 1,
+          "rank": 7058,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          7094,
+          7058
+        ],
+        [
+          7146,
+          7146
+        ],
+        [
+          1394,
+          1394
+        ],
+        [
+          6809,
+          6809
+        ],
+        [
+          1306,
+          1306
+        ],
+        [
+          1500,
+          1500
+        ],
+        [
+          6615,
+          6615
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        64,
+        69
+      ],
+      "old": 100427,
+      "new": 100405,
+      "gain": 22,
+      "outer": "Winograd",
+      "widths": [
+        [
+          34,
+          30
+        ],
+        [
+          35,
+          34
+        ],
+        [
+          35,
+          18
+        ]
+      ],
+      "shape": [
+        64,
+        69,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 17,
+          "u": 8,
+          "B_width": 0,
+          "C_width": 4,
+          "C_rows": 17,
+          "defects": 1,
+          "rank": 17896,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          18056,
+          18056
+        ],
+        [
+          17409,
+          17409
+        ],
+        [
+          10562,
+          10562
+        ],
+        [
+          16954,
+          16954
+        ],
+        [
+          9764,
+          9764
+        ],
+        [
+          17928,
+          17896
+        ],
+        [
+          9764,
+          9764
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        35,
+        62,
+        65
+      ],
+      "old": 64027,
+      "new": 64007,
+      "gain": 20,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          32
+        ],
+        [
+          33,
+          32
+        ],
+        [
+          33,
+          2
+        ]
+      ],
+      "shape": [
+        62,
+        65,
+        35
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 16,
+          "u": 15,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 31,
+          "defects": 1,
+          "rank": 15202,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          15262,
+          15202
+        ],
+        [
+          15330,
+          15330
+        ],
+        [
+          1380,
+          1380
+        ],
+        [
+          14753,
+          14753
+        ],
+        [
+          1320,
+          1320
+        ],
+        [
+          1472,
+          1472
+        ],
+        [
+          14550,
+          14550
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        47,
+        82,
+        85
+      ],
+      "old": 138696,
+      "new": 138676,
+      "gain": 20,
+      "outer": "Strassen",
+      "widths": [
+        [
+          40,
+          42
+        ],
+        [
+          43,
+          42
+        ],
+        [
+          43,
+          4
+        ]
+      ],
+      "shape": [
+        82,
+        85,
+        47
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            42,
+            43,
+            43
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 21,
+          "u": 19,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 39,
+          "defects": 1,
+          "rank": 32000,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          32072,
+          32000
+        ],
+        [
+          32160,
+          32160
+        ],
+        [
+          4090,
+          4090
+        ],
+        [
+          31193,
+          31193
+        ],
+        [
+          3983,
+          3983
+        ],
+        [
+          4320,
+          4320
+        ],
+        [
+          30930,
+          30930
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        77,
+        81
+      ],
+      "old": 165961,
+      "new": 165943,
+      "gain": 18,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          37
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          24
+        ]
+      ],
+      "shape": [
+        77,
+        81,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 20,
+          "u": 8,
+          "B_width": 0,
+          "C_width": 3,
+          "C_rows": 17,
+          "defects": 1,
+          "rank": 28008,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          28122,
+          28122
+        ],
+        [
+          27241,
+          27241
+        ],
+        [
+          19374,
+          19374
+        ],
+        [
+          26856,
+          26856
+        ],
+        [
+          18171,
+          18171
+        ],
+        [
+          28029,
+          28008
+        ],
+        [
+          18171,
+          18171
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        41,
+        54,
+        57
+      ],
+      "old": 56989,
+      "new": 56972,
+      "gain": 17,
+      "outer": "Winograd",
+      "widths": [
+        [
+          28,
+          26
+        ],
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          12
+        ]
+      ],
+      "shape": [
+        54,
+        57,
+        41
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            28,
+            29,
+            29
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 14,
+          "u": 8,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 17,
+          "defects": 1,
+          "rank": 10654,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          10726,
+          10726
+        ],
+        [
+          10277,
+          10277
+        ],
+        [
+          5251,
+          5251
+        ],
+        [
+          10056,
+          10056
+        ],
+        [
+          5004,
+          5004
+        ],
+        [
+          10675,
+          10654
+        ],
+        [
+          5004,
+          5004
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        73,
+        85,
+        88
+      ],
+      "old": 219477,
+      "new": 219462,
+      "gain": 15,
+      "outer": "Winograd",
+      "widths": [
+        [
+          44,
+          41
+        ],
+        [
+          45,
+          43
+        ],
+        [
+          45,
+          28
+        ]
+      ],
+      "shape": [
+        85,
+        88,
+        73
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            44,
+            45,
+            45
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 22,
+          "u": 8,
+          "B_width": 0,
+          "C_width": 3,
+          "C_rows": 17,
+          "defects": 1,
+          "rank": 36452,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          36566,
+          36566
+        ],
+        [
+          35374,
+          35374
+        ],
+        [
+          25897,
+          25897
+        ],
+        [
+          34431,
+          34431
+        ],
+        [
+          25371,
+          25371
+        ],
+        [
+          36467,
+          36452
+        ],
+        [
+          25371,
+          25371
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        39,
+        50,
+        53
+      ],
+      "old": 47062,
+      "new": 47049,
+      "gain": 13,
+      "outer": "Winograd",
+      "widths": [
+        [
+          26,
+          24
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          27,
+          12
+        ]
+      ],
+      "shape": [
+        50,
+        53,
+        39
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            26,
+            27,
+            27
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 13,
+          "u": 7,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 15,
+          "defects": 1,
+          "rank": 8752,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          8816,
+          8816
+        ],
+        [
+          8425,
+          8425
+        ],
+        [
+          4521,
+          4521
+        ],
+        [
+          8215,
+          8215
+        ],
+        [
+          4160,
+          4160
+        ],
+        [
+          8769,
+          8752
+        ],
+        [
+          4160,
+          4160
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        37,
+        62,
+        65
+      ],
+      "old": 67155,
+      "new": 67143,
+      "gain": 12,
+      "outer": "Strassen",
+      "widths": [
+        [
+          30,
+          32
+        ],
+        [
+          33,
+          32
+        ],
+        [
+          33,
+          4
+        ]
+      ],
+      "shape": [
+        62,
+        65,
+        37
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 16,
+          "u": 14,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 29,
+          "defects": 1,
+          "rank": 15210,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          15262,
+          15210
+        ],
+        [
+          15330,
+          15330
+        ],
+        [
+          2430,
+          2430
+        ],
+        [
+          14753,
+          14753
+        ],
+        [
+          2317,
+          2317
+        ],
+        [
+          2553,
+          2553
+        ],
+        [
+          14550,
+          14550
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        48,
+        62,
+        65
+      ],
+      "old": 83768,
+      "new": 83759,
+      "gain": 9,
+      "outer": "Winograd",
+      "widths": [
+        [
+          32,
+          30
+        ],
+        [
+          33,
+          32
+        ],
+        [
+          33,
+          15
+        ]
+      ],
+      "shape": [
+        62,
+        65,
+        48
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 16,
+          "u": 8,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 17,
+          "defects": 1,
+          "rank": 15258,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          15330,
+          15330
+        ],
+        [
+          14753,
+          14753
+        ],
+        [
+          8268,
+          8268
+        ],
+        [
+          14550,
+          14550
+        ],
+        [
+          7800,
+          7800
+        ],
+        [
+          15271,
+          15258
+        ],
+        [
+          7800,
+          7800
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        65,
+        76,
+        81
+      ],
+      "old": 164213,
+      "new": 164207,
+      "gain": 6,
+      "outer": "Winograd",
+      "widths": [
+        [
+          40,
+          36
+        ],
+        [
+          41,
+          40
+        ],
+        [
+          41,
+          24
+        ]
+      ],
+      "shape": [
+        76,
+        81,
+        65
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            40,
+            41,
+            41
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 20,
+          "u": 8,
+          "B_width": 0,
+          "C_width": 4,
+          "C_rows": 17,
+          "defects": 1,
+          "rank": 27962,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          28122,
+          28122
+        ],
+        [
+          27241,
+          27241
+        ],
+        [
+          19374,
+          19374
+        ],
+        [
+          26714,
+          26714
+        ],
+        [
+          17397,
+          17397
+        ],
+        [
+          27974,
+          27962
+        ],
+        [
+          17397,
+          17397
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        53,
+        66,
+        69
+      ],
+      "old": 101874,
+      "new": 101869,
+      "gain": 5,
+      "outer": "Winograd",
+      "widths": [
+        [
+          34,
+          32
+        ],
+        [
+          35,
+          34
+        ],
+        [
+          35,
+          18
+        ]
+      ],
+      "shape": [
+        66,
+        69,
+        53
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            34,
+            35,
+            35
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 17,
+          "u": 8,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 17,
+          "defects": 1,
+          "rank": 17984,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          18056,
+          18056
+        ],
+        [
+          17409,
+          17409
+        ],
+        [
+          10562,
+          10562
+        ],
+        [
+          17194,
+          17194
+        ],
+        [
+          10332,
+          10332
+        ],
+        [
+          17993,
+          17984
+        ],
+        [
+          10332,
+          10332
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        37,
+        46,
+        49
+      ],
+      "old": 38969,
+      "new": 38965,
+      "gain": 4,
+      "outer": "Strassen",
+      "widths": [
+        [
+          22,
+          24
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          25,
+          12
+        ]
+      ],
+      "shape": [
+        46,
+        49,
+        37
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            24,
+            25,
+            25
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 12,
+          "u": 6,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 13,
+          "defects": 1,
+          "rank": 7090,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          7094,
+          7090
+        ],
+        [
+          7146,
+          7146
+        ],
+        [
+          3763,
+          3763
+        ],
+        [
+          6809,
+          6809
+        ],
+        [
+          3580,
+          3580
+        ],
+        [
+          3962,
+          3962
+        ],
+        [
+          6615,
+          6615
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        35,
+        46,
+        49
+      ],
+      "old": 37474,
+      "new": 37471,
+      "gain": 3,
+      "outer": "Strassen",
+      "widths": [
+        [
+          22,
+          24
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          25,
+          10
+        ]
+      ],
+      "shape": [
+        46,
+        49,
+        35
+      ],
+      "repairs": [
+        {
+          "term": 0,
+          "leaf": [
+            24,
+            25,
+            25
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 12,
+          "u": 7,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 15,
+          "defects": 1,
+          "rank": 7082,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          7094,
+          7082
+        ],
+        [
+          7146,
+          7146
+        ],
+        [
+          3249,
+          3249
+        ],
+        [
+          6809,
+          6809
+        ],
+        [
+          3090,
+          3090
+        ],
+        [
+          3480,
+          3480
+        ],
+        [
+          6615,
+          6615
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        51,
+        62,
+        65
+      ],
+      "old": 88326,
+      "new": 88325,
+      "gain": 1,
+      "outer": "Winograd",
+      "widths": [
+        [
+          32,
+          30
+        ],
+        [
+          33,
+          32
+        ],
+        [
+          33,
+          18
+        ]
+      ],
+      "shape": [
+        62,
+        65,
+        51
+      ],
+      "repairs": [
+        {
+          "term": 5,
+          "leaf": [
+            32,
+            33,
+            33
+          ],
+          "native_axes": [
+            0,
+            1,
+            2
+          ],
+          "d": 16,
+          "u": 7,
+          "B_width": 0,
+          "C_width": 2,
+          "C_rows": 15,
+          "defects": 1,
+          "rank": 15266,
+          "new_mask": "lambda-only"
+        }
+      ],
+      "local_prices": [
+        [
+          15330,
+          15330
+        ],
+        [
+          14753,
+          14753
+        ],
+        [
+          9660,
+          9660
+        ],
+        [
+          14550,
+          14550
+        ],
+        [
+          9383,
+          9383
+        ],
+        [
+          15271,
+          15266
+        ],
+        [
+          9383,
+          9383
+        ]
+      ]
+    }
+  ],
+  "verified_sources": [
+    [
+      "Strassen",
+      1548,
+      144,
+      16
+    ],
+    [
+      "Winograd",
+      1225,
+      102,
+      17
+    ],
+    [
+      "known/section3/2x3x3-r16-perminov_ZT-fa9f6d8.json",
+      131,
+      12,
+      0
+    ],
+    [
+      "bud-bases/section3/2x3x3-r16-perminov_serbase_ZT-aa082c6.json",
+      132,
+      8,
+      0
+    ],
+    [
+      "known/section3/3x3x3-r23-perminov_cr58_cn122_ZT_reduced-1508042.json",
+      132,
+      9,
+      0
+    ],
+    [
+      "bud-bases/section3/3x3x3-r24-metaflip-a9a757a.json",
+      132,
+      16,
+      0
+    ],
+    [
+      "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+      88,
+      17,
+      0
+    ],
+    [
+      "known/section4/2x4x4-r26-perminov_ZT-a4ed740.json",
+      84,
+      19,
+      0
+    ],
+    [
+      "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json",
+      84,
+      9,
+      0
+    ],
+    [
+      "known/section4/3x4x4-r38-perminov_cr133_cn194_ZT_reduced-2fc8244.json",
+      84,
+      18,
+      0
+    ],
+    [
+      "bud-bases/section4/3x4x4-r38-perminov_serbase_Z-0e2e6fd.json",
+      84,
+      9,
+      0
+    ],
+    [
+      "known/section5/2x3x5-r25-perminov_cr71_cn110_ZT_reduced-b1adc63.json",
+      60,
+      8,
+      0
+    ],
+    [
+      "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      60,
+      4,
+      0
+    ],
+    [
+      "bud-bases/section5/2x3x5-r26-perminov_serbase_ZT-84e79b0.json",
+      60,
+      8,
+      0
+    ],
+    [
+      "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      60,
+      1,
+      0
+    ],
+    [
+      "bud-bases/section5/2x3x5-r27-perminov_serbase_ZT-a7593c2.json",
+      60,
+      2,
+      0
+    ],
+    [
+      "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      60,
+      4,
+      0
+    ],
+    [
+      "bud-bases/section5/2x4x5-r34-perminov_serbase_ZT-7b7c52e.json",
+      60,
+      5,
+      0
+    ],
+    [
+      "known/section5/2x5x5-r40-perminov_ZT-8aea8c8.json",
+      60,
+      15,
+      0
+    ],
+    [
+      "known/section5/3x3x5-r36-perminov_c178_ZT-7a05540.json",
+      60,
+      10,
+      0
+    ],
+    [
+      "known/section5/3x3x5-r38-perminov_ZT-515fa88.json",
+      60,
+      9,
+      0
+    ],
+    [
+      "known/section5/3x4x5-r47-perminov_c277_ZT-81f2a2f.json",
+      60,
+      7,
+      0
+    ],
+    [
+      "known/section5/3x4x5-r47-alphatensor_Z-6bc7fbe.json",
+      60,
+      13,
+      0
+    ],
+    [
+      "bud-bases/section5/3x4x5-r47-perminov_serbase_ZT-cd2994f.json",
+      60,
+      10,
+      0
+    ],
+    [
+      "known/section5/3x5x5-r58-perminov_cr221_cn357_ZT_reduced-f890d6a.json",
+      60,
+      7,
+      0
+    ],
+    [
+      "known/section5/4x4x5-r61-perminov_cr233_fv93_cn452_ZT_reduced-efdf6db.json",
+      60,
+      8,
+      0
+    ],
+    [
+      "known/section5/4x5x5-r76-perminov_cr299_fv112_cn530_ZT_reduced-f05fe5a.json",
+      60,
+      11,
+      0
+    ],
+    [
+      "constructed/section5/2x3x5-r25-hk71-7eef941.json",
+      60,
+      7,
+      0
+    ],
+    [
+      "constructed/section5/2x4x5-r33-hk71-f4a9409.json",
+      60,
+      15,
+      0
+    ],
+    [
+      "derived/section3/3x2x2-r11-derived-25591b8.json",
+      136,
+      10,
+      0
+    ],
+    [
+      "derived/section3/2x2x3-r11-derived-29e94cf.json",
+      136,
+      7,
+      0
+    ],
+    [
+      "derived/section3/3x3x3-r24-derived-3e0f875.json",
+      132,
+      17,
+      0
+    ],
+    [
+      "derived/section4/2x2x4-r14-derived-5d6c2d0.json",
+      87,
+      8,
+      0
+    ],
+    [
+      "derived/section4/4x3x3-r29-derived-c2e4c26.json",
+      88,
+      12,
+      0
+    ],
+    [
+      "derived/section4/3x4x4-r40-derived-2269063.json",
+      84,
+      11,
+      0
+    ],
+    [
+      "derived/section4/4x3x4-r38-derived-6d4d909.json",
+      84,
+      20,
+      0
+    ],
+    [
+      "derived/section5/2x2x5-r18-derived-bb6b13c.json",
+      60,
+      5,
+      0
+    ],
+    [
+      "derived/section5/5x2x2-r18-derived-41eb8d8.json",
+      60,
+      10,
+      0
+    ],
+    [
+      "derived/section5/3x2x5-r25-derived-0f6e582.json",
+      60,
+      9,
+      0
+    ],
+    [
+      "derived/section5/3x3x5-r36-derived-3ed22c2.json",
+      60,
+      7,
+      0
+    ],
+    [
+      "derived/section5/4x3x5-r47-derived-6d6295f.json",
+      60,
+      12,
+      0
+    ],
+    [
+      "derived/section5/3x5x4-r49-derived-e9fd7b8.json",
+      60,
+      4,
+      0
+    ],
+    [
+      "derived/section5/4x4x5-r61-derived-b15b967.json",
+      60,
+      14,
+      0
+    ],
+    [
+      "derived/section5/4x5x4-r64-derived-5e0856b.json",
+      60,
+      6,
+      0
+    ],
+    [
+      "derived/section5/5x4x5-r76-derived-4f9f1a2.json",
+      60,
+      9,
+      0
+    ],
+    [
+      "derived/section5/5x3x5-r58-derived-72507fc.json",
+      60,
+      9,
+      0
+    ],
+    [
+      "derived/section5/5x5x3-r58-derived-e1f0adb.json",
+      60,
+      10,
+      0
+    ],
+    [
+      "known/section3/2x2x3-r11-perminov_cr20_cn20_ZT_reduced-b7f24e6.json",
+      135,
+      4,
+      0
+    ],
+    [
+      "known/section3/2x2x3-r11-flips_mod0-3b5c46a.json",
+      136,
+      5,
+      0
+    ],
+    [
+      "known/section4/2x2x4-r14-perminov_cr31_cn36_ZT_reduced-588d405.json",
+      88,
+      9,
+      0
+    ],
+    [
+      "known/section4/2x3x4-r21-perminov_ZT-391d337.json",
+      88,
+      4,
+      0
+    ],
+    [
+      "known/section4/2x3x4-r22-perminov_ZT-c703f26.json",
+      88,
+      1,
+      0
+    ],
+    [
+      "known/section4/3x3x4-r29-perminov_cr92_cn134_ZT_reduced-199f3fe.json",
+      88,
+      14,
+      0
+    ],
+    [
+      "known/section4/4x3x3-r29-kauers_2026-367ebc4.json",
+      88,
+      9,
+      0
+    ],
+    [
+      "known/section4/3x3x4-r31-perminov_ZT-978539b.json",
+      88,
+      13,
+      0
+    ],
+    [
+      "known/section5/2x2x5-r18-perminov_cr33_cn38_ZT_reduced-7c6a80d.json",
+      60,
+      4,
+      0
+    ],
+    [
+      "known/section5/2x2x5-r18-kauers_2026-7ee3a60.json",
+      60,
+      6,
+      0
+    ],
+    [
+      "known/section5/2x4x5-r33-perminov_cr112_cn184_ZT_reduced-34a2521.json",
+      60,
+      10,
+      0
+    ],
+    [
+      "known/section5/2x4x5-r33-flips_mod0-1041658.json",
+      60,
+      5,
+      0
+    ],
+    [
+      "known/section5/3x4x5-r48-perminov_ZT-cd8003c.json",
+      60,
+      8,
+      0
+    ],
+    [
+      "known/section5/3x5x5-r60-perminov_ZT-18f0836.json",
+      60,
+      6,
+      0
+    ],
+    [
+      "known/section5/3x5x5-r61-perminov_ZT-1094d9c.json",
+      60,
+      10,
+      0
+    ],
+    [
+      "known/section5/4x4x5-r62-flips_mod0-b82c826.json",
+      60,
+      10,
+      0
+    ],
+    [
+      "known/section5/4x4x5-r63-alphatensor_Z-87acaaf.json",
+      60,
+      12,
+      0
+    ]
+  ],
+  "seconds": 19.079965166019974,
+  "scope": "same older partial/upper anchor and irregular A/B/C rankings; screened only placements with a slotwise winning paired cubic lemma; complete full-shape claims still require stronger same-shape old replay"
+}

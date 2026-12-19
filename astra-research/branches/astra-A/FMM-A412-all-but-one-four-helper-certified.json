@@ -1,0 +1,216 @@
+{
+  "source": "FMM-A342-packet19-eight-quadruple-projection-reductions.json",
+  "raw_stabilizer_bridge": "FMM-A410-four-helper-full-template-bridges.json",
+  "sha256": "1a120bae53703da149f1dabbea59ce4d3f921675157e0322139b371caf2e9a95",
+  "separator_cases": [
+    {
+      "helpers": [
+        276,
+        277,
+        287,
+        289
+      ],
+      "helper_factor_spans": [
+        3,
+        4,
+        3
+      ],
+      "quotient_factor_spans": [
+        3,
+        2,
+        3
+      ],
+      "helper_flattenings": [
+        3,
+        4,
+        3
+      ],
+      "helper_after_V_quotient_flattenings": [
+        3,
+        2,
+        3
+      ],
+      "conclusion": 23
+    },
+    {
+      "helpers": [
+        276,
+        277,
+        288,
+        289
+      ],
+      "helper_factor_spans": [
+        3,
+        4,
+        3
+      ],
+      "quotient_factor_spans": [
+        3,
+        2,
+        3
+      ],
+      "helper_flattenings": [
+        3,
+        4,
+        3
+      ],
+      "helper_after_V_quotient_flattenings": [
+        3,
+        2,
+        3
+      ],
+      "conclusion": 23
+    },
+    {
+      "helpers": [
+        277,
+        287,
+        288,
+        289
+      ],
+      "helper_factor_spans": [
+        3,
+        4,
+        3
+      ],
+      "quotient_factor_spans": [
+        3,
+        2,
+        3
+      ],
+      "helper_flattenings": [
+        3,
+        4,
+        3
+      ],
+      "helper_after_V_quotient_flattenings": [
+        3,
+        2,
+        3
+      ],
+      "conclusion": 23
+    }
+  ],
+  "transport_cases": [
+    {
+      "recipe": 21,
+      "helpers": [
+        297,
+        300,
+        305,
+        310
+      ],
+      "killed": [
+        297,
+        300
+      ],
+      "ordered_input": [
+        [
+          2048,
+          32,
+          310
+        ],
+        [
+          4096,
+          128,
+          305
+        ]
+      ],
+      "goal": [
+        [
+          3072,
+          8
+        ],
+        [
+          4096,
+          128
+        ]
+      ],
+      "target": 297,
+      "U": [
+        1,
+        2,
+        5,
+        8,
+        16,
+        40,
+        64
+      ],
+      "W": [
+        4,
+        18,
+        1,
+        40,
+        2,
+        8,
+        64,
+        128
+      ]
+    },
+    {
+      "recipe": 33,
+      "helpers": [
+        300,
+        302,
+        305,
+        310
+      ],
+      "killed": [
+        300,
+        302
+      ],
+      "ordered_input": [
+        [
+          2048,
+          40,
+          310
+        ],
+        [
+          4096,
+          128,
+          305
+        ]
+      ],
+      "goal": [
+        [
+          3072,
+          8
+        ],
+        [
+          4096,
+          128
+        ]
+      ],
+      "target": 297,
+      "U": [
+        1,
+        2,
+        5,
+        8,
+        16,
+        40,
+        64
+      ],
+      "W": [
+        4,
+        18,
+        1,
+        40,
+        16,
+        32,
+        64,
+        128
+      ]
+    }
+  ],
+  "previous_complete_four_helper_sets": 304985745,
+  "current_complete_four_helper_sets": 304985750,
+  "total_four_helper_sets": 304985751,
+  "remaining": [
+    297,
+    300,
+    302,
+    310
+  ],
+  "scope": "Certifies only this fixed 19-term packet plus listed helpers. Opposite transpose flattening counters agree independently. Full-family maps are verified on actual compact tensor images by A410, then A403 supplies all nonzero double shifts and A352 supplies all zero/single shifts."
+}

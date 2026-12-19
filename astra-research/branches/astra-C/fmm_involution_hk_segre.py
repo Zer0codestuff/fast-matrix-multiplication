@@ -6,8 +6,7 @@ import numpy as np
 from sympy import Matrix,expand,groebner,symbols,QQ
 from fmm_involution_hk_circuit import dense_source
 
-def go(path):
-    A,Y,C,_=dense_source(path)
+def go_arrays(A,Y,C,verbose=False):
     T=Matrix(np.einsum('ia,ic->aci',A,C).reshape(36,11).tolist())
     assert T.rank()==11
     comps=T.T.nullspace()
@@ -23,8 +22,10 @@ def go(path):
         else:G=[expand(h) for h in groebner(obs,var,order='grevlex',domain=QQ)]
         G=list(map(str,G))
         out.append(dict(i=i,j=j,generators=G))
-        if G!=['1']:print(i,j,G,flush=True)
+        if verbose and G!=['1']:print(i,j,G,flush=True)
     return out
+
+def go(path):return go_arrays(*dense_source(path)[:3])
 
 if __name__=='__main__':
     P=argparse.ArgumentParser();P.add_argument('--out',required=True);a=P.parse_args()

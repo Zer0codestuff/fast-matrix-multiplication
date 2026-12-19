@@ -1,0 +1,18 @@
+{
+  "source": "FMM-A503-escape8-substitution-actual-313-BINARY-mask02.json",
+  "target": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "fixed_w": false,
+  "sign_variables": 4870,
+  "parity_equation_rank": 4722,
+  "parity_conflict": null,
+  "free_sign_bits": 148,
+  "locality_optimization": [],
+  "locality_bound": null,
+  "distinct_nontrivial_sign_count_constraints": 40,
+  "constant_rows": 17879,
+  "status": "sat",
+  "ternary_exact": [
+    "FMM-A503-escape8-matmul-ternary-lift-mask02-TERNARY-EXACT-0.json"
+  ],
+  "scope": "All ternary sign assignments on the exact binary support, with chosen signs fixing product gauge only. Entire tensor checked over Z for each answer. W literal signs optional."
+}

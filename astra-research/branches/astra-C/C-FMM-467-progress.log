@@ -1,0 +1,626 @@
+case 0 (1, 2, 3, 4, 5, 6, 10, 11, 12, 13) 9
+candidate 0 0 2 3 4 1 19 1 [(19, (1, 3, 4), (0, 2, 5, 6), np.int64(7))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 0 0 2 3 4 2 19 7 [(19, (1, 3, 4), (0, 2, 5, 6), np.int64(7))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 0 0 0 3 4 1 19 1 [(19, (1, 4, 5), (0, 2, 3, 6), np.int64(7))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 4, 5), 'V': (0, 2, 3, 6), 'generic_cap': 19, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 0 0 0 3 4 2 19 7 [(19, (0, 1, 4), (2, 3, 5, 6), np.int64(5))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 4), 'V': (2, 3, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(5), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 0 0 1 2 4 2 22 6 [(23, (4, 6), (0, 1, 3, 5), np.int64(3))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 23, 'nonzero': np.int64(3), 'limit': 22, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 0 0 1 2 5 3 29 3 [(29, (4, 6), (0, 1, 2, 3, 5), np.int64(3))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (4, 6), 'V': (0, 1, 2, 3, 5), 'generic_cap': 29, 'nonzero': np.int64(3), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 0 0 1 3 4 1 19 2 [(19, (2, 4, 6), (0, 1, 3, 5), np.int64(6))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 19, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 0 0 1 3 4 2 19 11 [(23, (2, 4, 6), (0, 1, 3, 5), np.int64(6))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 23, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 0 2 2 2 4 1 22 1 [(23, (2, 3), (0, 1, 4, 5), np.int64(9))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 0 2 0 2 4 1 22 1 [(23, (3, 5), (0, 1, 2, 4), np.int64(8))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (3, 5), 'V': (0, 1, 2, 4), 'generic_cap': 23, 'nonzero': np.int64(8), 'limit': 22, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 0 2 1 2 4 1 22 3 [(24, (0, 4), (1, 2, 3, 5), np.int64(4))]
+0 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 12, 13), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 4), 'V': (1, 2, 3, 5), 'generic_cap': 24, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+case 81 (0, 5, 6, 7, 8, 9, 12, 14, 15, 17) 9
+candidate 81 0 2 1 5 1 33 2 [(33, (2,), (0, 1, 4, 5, 6), np.int64(7))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 2, 'k': 1, 'd': 5, 'p': 1, 'K': (2,), 'V': (0, 1, 4, 5, 6), 'generic_cap': 33, 'nonzero': np.int64(7), 'limit': 33, 'pivots': 25, 'certificate': None, 'bases': None}
+candidate 81 0 2 1 6 1 41 2 [(41, (2,), (0, 1, 3, 4, 5, 6), np.int64(7))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 1, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(7), 'limit': 41, 'pivots': 35, 'certificate': None, 'bases': None}
+candidate 81 0 2 1 6 2 81 3 [(87, (2,), (0, 1, 3, 4, 5, 6), np.int64(7))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 2, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 87, 'nonzero': np.int64(7), 'limit': 81, 'pivots': 68, 'certificate': None, 'bases': None}
+candidate 81 0 2 1 6 3 81 1 [(81, (2,), (0, 1, 3, 4, 5, 6), np.int64(7))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 81, 'nonzero': np.int64(7), 'limit': 81, 'pivots': 67, 'certificate': None, 'bases': None}
+candidate 81 0 2 2 4 1 22 18 [(23, (1, 2), (0, 4, 5, 6), np.int64(8))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 4, 5, 6), 'generic_cap': 23, 'nonzero': np.int64(8), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 81 0 2 2 5 1 29 16 [(31, (1, 2), (0, 3, 4, 5, 6), np.int64(8))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(8), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 81 0 2 3 4 1 19 29 [(21, (1, 2, 4), (0, 3, 5, 6), np.int64(12))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 2, 4), 'V': (0, 3, 5, 6), 'generic_cap': 21, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 81 0 2 3 4 2 19 14 [(19, (1, 2, 4), (0, 3, 5, 6), np.int64(12))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 2, 4), 'V': (0, 3, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 81 0 0 1 6 1 41 1 [(41, (3,), (0, 1, 2, 4, 5, 6), np.int64(8))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 0, 'k': 1, 'd': 6, 'p': 1, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(8), 'limit': 41, 'pivots': 24, 'certificate': None, 'bases': None}
+candidate 81 0 0 1 6 2 81 2 [(85, (3,), (0, 1, 2, 4, 5, 6), np.int64(8))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 0, 'k': 1, 'd': 6, 'p': 2, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 85, 'nonzero': np.int64(8), 'limit': 81, 'pivots': 53, 'certificate': None, 'bases': None}
+candidate 81 0 0 2 5 1 29 12 [(31, (2, 3), (0, 1, 4, 5, 6), np.int64(9))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(9), 'limit': 29, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 81 0 0 3 4 1 19 23 [(20, (2, 3, 4), (0, 1, 5, 6), np.int64(13))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 3, 4), 'V': (0, 1, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(13), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 81 0 0 3 4 2 19 12 [(20, (0, 2, 3), (1, 4, 5, 6), np.int64(16))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 2, 3), 'V': (1, 4, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(16), 'limit': 19, 'pivots': 9, 'certificate': None, 'bases': None}
+candidate 81 0 1 1 5 1 33 6 [(33, (2,), (0, 1, 3, 4, 5), np.int64(2))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 1, 'k': 1, 'd': 5, 'p': 1, 'K': (2,), 'V': (0, 1, 3, 4, 5), 'generic_cap': 33, 'nonzero': np.int64(2), 'limit': 33, 'pivots': 28, 'certificate': None, 'bases': None}
+candidate 81 0 1 1 6 1 41 3 [(41, (2,), (0, 1, 3, 4, 5, 6), np.int64(2))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 1, 'k': 1, 'd': 6, 'p': 1, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(2), 'limit': 41, 'pivots': 35, 'certificate': None, 'bases': None}
+candidate 81 0 1 1 6 2 81 5 [(87, (2,), (0, 1, 3, 4, 5, 6), np.int64(2))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 1, 'k': 1, 'd': 6, 'p': 2, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 87, 'nonzero': np.int64(2), 'limit': 81, 'pivots': 72, 'certificate': None, 'bases': None}
+candidate 81 0 1 2 4 1 22 21 [(23, (2, 4), (0, 1, 3, 5), np.int64(4))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 23, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 81 0 1 2 5 1 29 19 [(31, (2, 4), (0, 1, 3, 5, 6), np.int64(4))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 24, 'certificate': None, 'bases': None}
+candidate 81 0 1 3 4 1 19 31 [(23, (2, 4, 5), (0, 1, 3, 6), np.int64(8))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 4, 5), 'V': (0, 1, 3, 6), 'generic_cap': 23, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 81 0 1 3 4 2 19 17 [(21, (2, 4, 5), (0, 1, 3, 6), np.int64(8))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 4, 5), 'V': (0, 1, 3, 6), 'generic_cap': 21, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 81 1 2 1 6 3 81 1 [(84, (1,), (0, 2, 3, 4, 5, 6), np.int64(4))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 2, 'k': 1, 'd': 6, 'p': 3, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 84, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 66, 'certificate': None, 'bases': None}
+candidate 81 1 2 2 4 2 22 3 [(22, (1, 6), (0, 3, 4, 5), np.int64(16))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 6), 'V': (0, 3, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(16), 'limit': 22, 'pivots': 9, 'certificate': None, 'bases': None}
+candidate 81 1 2 2 5 3 29 11 [(31, (1, 4), (0, 2, 3, 5, 6), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 4), 'V': (0, 2, 3, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(6), 'limit': 29, 'pivots': 24, 'certificate': None, 'bases': None}
+candidate 81 1 2 3 4 1 19 18 [(20, (0, 3, 4), (1, 2, 5, 6), np.int64(12))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 3, 4), 'V': (1, 2, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 81 1 2 3 4 2 19 24 [(19, (0, 1, 4), (2, 3, 5, 6), np.int64(8))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 4), 'V': (2, 3, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 81 1 0 2 5 3 29 9 [(29, (0, 1), (2, 3, 4, 5, 6), np.int64(4))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 1), 'V': (2, 3, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 24, 'certificate': None, 'bases': None}
+candidate 81 1 0 3 4 1 19 16 [(19, (0, 1, 2), (3, 4, 5, 6), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 1, 2), 'V': (3, 4, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 81 1 0 3 4 2 19 23 [(19, (0, 1, 2), (3, 4, 5, 6), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 2), 'V': (3, 4, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 81 1 1 1 4 2 25 3 [(25, (2,), (0, 1, 4, 5), np.int64(2))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 1, 'd': 4, 'p': 2, 'K': (2,), 'V': (0, 1, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(2), 'limit': 25, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 81 1 1 1 5 3 33 2 [(33, (2,), (0, 1, 3, 4, 5), np.int64(2))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 1, 'd': 5, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5), 'generic_cap': 33, 'nonzero': np.int64(2), 'limit': 33, 'pivots': 27, 'certificate': None, 'bases': None}
+candidate 81 1 1 1 6 3 81 5 [(85, (2,), (0, 1, 3, 4, 5, 6), np.int64(2))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 1, 'd': 6, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 85, 'nonzero': np.int64(2), 'limit': 81, 'pivots': 70, 'certificate': None, 'bases': None}
+candidate 81 1 1 2 4 1 22 15 [(23, (2, 3), (0, 1, 4, 5), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 81 1 1 2 4 2 22 42 [(25, (2, 3), (0, 1, 4, 5), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 81 1 1 2 5 1 29 4 [(29, (2, 3), (0, 1, 4, 5, 6), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(6), 'limit': 29, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 81 1 1 2 5 3 29 17 [(32, (2, 3), (0, 1, 4, 5, 6), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 32, 'nonzero': np.int64(6), 'limit': 29, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 81 1 1 3 4 1 19 30 [(20, (2, 3, 5), (0, 1, 4, 6), np.int64(10))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 3, 5), 'V': (0, 1, 4, 6), 'generic_cap': 20, 'nonzero': np.int64(10), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 81 1 1 3 4 2 19 32 [(22, (2, 3, 5), (0, 1, 4, 6), np.int64(10))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 1, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 3, 5), 'V': (0, 1, 4, 6), 'generic_cap': 22, 'nonzero': np.int64(10), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 81 2 2 2 4 1 22 3 [(22, (2, 5), (0, 1, 3, 4), np.int64(18))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(18), 'limit': 22, 'pivots': 11, 'certificate': None, 'bases': None}
+candidate 81 2 2 2 4 2 22 3 [(22, (2, 5), (0, 1, 3, 4), np.int64(18))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(18), 'limit': 22, 'pivots': 10, 'certificate': None, 'bases': None}
+candidate 81 2 0 2 4 1 22 3 [(23, (1, 4), (0, 2, 3, 5), np.int64(20))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 4), 'V': (0, 2, 3, 5), 'generic_cap': 23, 'nonzero': np.int64(20), 'limit': 22, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 81 2 0 2 4 2 22 3 [(22, (0, 4), (1, 2, 3, 5), np.int64(20))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 4), 'V': (1, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(20), 'limit': 22, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 81 2 1 1 4 1 25 2 [(25, (3,), (1, 2, 4, 5), np.int64(4))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 1, 'k': 1, 'd': 4, 'p': 1, 'K': (3,), 'V': (1, 2, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(4), 'limit': 25, 'pivots': 24, 'certificate': None, 'bases': None}
+candidate 81 2 1 1 5 1 33 1 [(33, (0,), (1, 2, 3, 4, 5), np.int64(11))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 1, 'k': 1, 'd': 5, 'p': 1, 'K': (0,), 'V': (1, 2, 3, 4, 5), 'generic_cap': 33, 'nonzero': np.int64(11), 'limit': 33, 'pivots': 25, 'certificate': None, 'bases': None}
+candidate 81 2 1 1 5 3 33 2 [(33, (2,), (0, 1, 3, 4, 5), np.int64(3))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 1, 'k': 1, 'd': 5, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5), 'generic_cap': 33, 'nonzero': np.int64(3), 'limit': 33, 'pivots': 32, 'certificate': None, 'bases': None}
+candidate 81 2 1 2 4 1 22 8 [(22, (1, 4), (0, 2, 3, 5), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 4), 'V': (0, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 81 2 1 2 4 2 22 8 [(22, (1, 4), (0, 2, 3, 5), np.int64(6))]
+81 {'ids': (0, 5, 6, 7, 8, 9, 12, 14, 15, 17), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 4), 'V': (0, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 19, 'certificate': None, 'bases': None}
+case 94 (0, 5, 6, 7, 8, 9, 11, 15, 16, 17) 9
+candidate 94 0 2 2 4 1 22 3 [(24, (2, 3), (0, 1, 4, 5), np.int64(10))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 24, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 94 0 2 2 4 2 22 1 [(22, (2, 3), (0, 1, 4, 5), np.int64(10))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 94 0 0 2 4 1 22 2 [(23, (0, 3), (1, 2, 4, 5), np.int64(10))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 3), 'V': (1, 2, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 94 0 1 2 4 1 22 3 [(22, (2, 4), (0, 1, 3, 5), np.int64(4))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 94 1 2 2 4 2 22 3 [(22, (0, 2), (3, 4, 5, 6), np.int64(2))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 2), 'V': (3, 4, 5, 6), 'generic_cap': 22, 'nonzero': np.int64(2), 'limit': 22, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 94 1 2 2 5 3 29 4 [(29, (0, 2), (1, 3, 4, 5, 6), np.int64(2))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 2), 'V': (1, 3, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(2), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 94 1 2 3 4 1 19 14 [(20, (0, 2, 4), (1, 3, 5, 6), np.int64(5))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 2, 4), 'V': (1, 3, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(5), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 94 1 2 3 4 2 19 18 [(20, (0, 2, 4), (1, 3, 5, 6), np.int64(5))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 2, 4), 'V': (1, 3, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(5), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 94 1 0 2 5 3 29 1 [(29, (2, 5), (0, 1, 3, 4, 6), np.int64(2))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 5), 'V': (0, 1, 3, 4, 6), 'generic_cap': 29, 'nonzero': np.int64(2), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 94 1 0 3 4 1 19 7 [(20, (1, 2, 5), (0, 3, 4, 6), np.int64(5))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 2, 5), 'V': (0, 3, 4, 6), 'generic_cap': 20, 'nonzero': np.int64(5), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 94 1 0 3 4 2 19 13 [(20, (0, 2, 5), (1, 3, 4, 6), np.int64(5))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 2, 5), 'V': (1, 3, 4, 6), 'generic_cap': 20, 'nonzero': np.int64(5), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 94 1 1 2 4 1 22 3 [(22, (2, 5), (0, 1, 3, 4), np.int64(3))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(3), 'limit': 22, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 94 1 1 2 4 2 22 15 [(23, (2, 5), (0, 1, 3, 4), np.int64(3))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 23, 'nonzero': np.int64(3), 'limit': 22, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 94 1 1 2 5 3 29 5 [(30, (2, 5), (0, 1, 3, 4, 6), np.int64(3))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 5), 'V': (0, 1, 3, 4, 6), 'generic_cap': 30, 'nonzero': np.int64(3), 'limit': 29, 'pivots': 27, 'certificate': None, 'bases': None}
+candidate 94 1 1 3 4 1 19 21 [(20, (2, 3, 5), (0, 1, 4, 6), np.int64(6))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 3, 5), 'V': (0, 1, 4, 6), 'generic_cap': 20, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 94 1 1 3 4 2 19 18 [(21, (2, 3, 5), (0, 1, 4, 6), np.int64(6))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 1, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 3, 5), 'V': (0, 1, 4, 6), 'generic_cap': 21, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 94 2 2 2 4 2 22 2 [(22, (2, 5), (0, 1, 3, 4), np.int64(9))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 94 2 0 2 4 2 22 2 [(22, (0, 4), (1, 2, 3, 5), np.int64(6))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 4), 'V': (1, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 94 2 1 1 4 2 25 4 [(25, (2,), (0, 1, 4, 5), np.int64(3))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 2, 'kind': 1, 'k': 1, 'd': 4, 'p': 2, 'K': (2,), 'V': (0, 1, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(3), 'limit': 25, 'pivots': 22, 'certificate': None, 'bases': None}
+candidate 94 2 1 1 5 3 33 2 [(33, (3,), (0, 1, 2, 4, 5), np.int64(3))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 2, 'kind': 1, 'k': 1, 'd': 5, 'p': 3, 'K': (3,), 'V': (0, 1, 2, 4, 5), 'generic_cap': 33, 'nonzero': np.int64(3), 'limit': 33, 'pivots': 30, 'certificate': None, 'bases': None}
+candidate 94 2 1 2 4 1 22 7 [(23, (3, 4), (0, 1, 2, 5), np.int64(5))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (3, 4), 'V': (0, 1, 2, 5), 'generic_cap': 23, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 94 2 1 2 4 2 22 8 [(24, (3, 4), (0, 1, 2, 5), np.int64(5))]
+94 {'ids': (0, 5, 6, 7, 8, 9, 11, 15, 16, 17), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (3, 4), 'V': (0, 1, 2, 5), 'generic_cap': 24, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 19, 'certificate': None, 'bases': None}
+case 103 (0, 1, 4, 7, 8, 9, 14, 15, 16, 17) 9
+candidate 103 0 2 1 6 2 81 3 [(83, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 2, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 83, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 72, 'certificate': None, 'bases': None}
+candidate 103 0 2 1 6 3 81 3 [(82, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 3, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 82, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 76, 'certificate': None, 'bases': None}
+candidate 103 0 2 2 4 1 22 12 [(23, (1, 6), (0, 2, 3, 4), np.int64(9))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 6), 'V': (0, 2, 3, 4), 'generic_cap': 23, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 103 0 2 2 4 2 22 6 [(22, (1, 6), (0, 2, 3, 4), np.int64(9))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 6), 'V': (0, 2, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 103 0 2 2 5 1 29 13 [(30, (1, 6), (0, 2, 3, 4, 5), np.int64(9))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 6), 'V': (0, 2, 3, 4, 5), 'generic_cap': 30, 'nonzero': np.int64(9), 'limit': 29, 'pivots': 24, 'certificate': None, 'bases': None}
+candidate 103 0 2 2 5 3 29 8 [(29, (1, 6), (0, 2, 3, 4, 5), np.int64(9))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 6), 'V': (0, 2, 3, 4, 5), 'generic_cap': 29, 'nonzero': np.int64(9), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 103 0 2 3 4 1 19 31 [(20, (1, 2, 6), (0, 3, 4, 5), np.int64(13))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 2, 6), 'V': (0, 3, 4, 5), 'generic_cap': 20, 'nonzero': np.int64(13), 'limit': 19, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 103 0 2 3 4 2 19 28 [(20, (1, 2, 6), (0, 3, 4, 5), np.int64(13))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 2, 6), 'V': (0, 3, 4, 5), 'generic_cap': 20, 'nonzero': np.int64(13), 'limit': 19, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 103 0 0 1 6 2 81 2 [(81, (6,), (0, 1, 2, 3, 4, 5), np.int64(3))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 1, 'd': 6, 'p': 2, 'K': (6,), 'V': (0, 1, 2, 3, 4, 5), 'generic_cap': 81, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 72, 'certificate': None, 'bases': None}
+candidate 103 0 0 1 6 3 81 1 [(82, (3,), (0, 1, 2, 4, 5, 6), np.int64(15))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 1, 'd': 6, 'p': 3, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 82, 'nonzero': np.int64(15), 'limit': 81, 'pivots': 49, 'certificate': None, 'bases': None}
+candidate 103 0 0 2 5 1 29 5 [(30, (5, 6), (0, 1, 2, 3, 4), np.int64(5))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 1, 'K': (5, 6), 'V': (0, 1, 2, 3, 4), 'generic_cap': 30, 'nonzero': np.int64(5), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 103 0 0 2 5 3 29 2 [(29, (3, 5), (0, 1, 2, 4, 6), np.int64(17))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (3, 5), 'V': (0, 1, 2, 4, 6), 'generic_cap': 29, 'nonzero': np.int64(17), 'limit': 29, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 103 0 0 3 4 1 19 17 [(19, (1, 5, 6), (0, 2, 3, 4), np.int64(7))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 5, 6), 'V': (0, 2, 3, 4), 'generic_cap': 19, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 103 0 0 3 4 2 19 18 [(19, (1, 5, 6), (0, 2, 3, 4), np.int64(7))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 5, 6), 'V': (0, 2, 3, 4), 'generic_cap': 19, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 103 0 1 1 6 2 81 7 [(84, (5,), (0, 1, 2, 3, 4, 6), np.int64(2))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 1, 'd': 6, 'p': 2, 'K': (5,), 'V': (0, 1, 2, 3, 4, 6), 'generic_cap': 84, 'nonzero': np.int64(2), 'limit': 81, 'pivots': 75, 'certificate': None, 'bases': None}
+candidate 103 0 1 1 6 3 81 6 [(82, (4,), (0, 1, 2, 3, 5, 6), np.int64(2))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 1, 'd': 6, 'p': 3, 'K': (4,), 'V': (0, 1, 2, 3, 5, 6), 'generic_cap': 82, 'nonzero': np.int64(2), 'limit': 81, 'pivots': 79, 'certificate': None, 'bases': None}
+candidate 103 0 1 2 4 1 22 54 [(23, (4, 5), (0, 1, 2, 6), np.int64(4))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (4, 5), 'V': (0, 1, 2, 6), 'generic_cap': 23, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 103 0 1 2 4 2 22 39 [(23, (4, 5), (0, 1, 2, 6), np.int64(4))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (4, 5), 'V': (0, 1, 2, 6), 'generic_cap': 23, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 103 0 1 2 5 1 29 18 [(31, (4, 5), (0, 1, 2, 3, 6), np.int64(4))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 1, 'K': (4, 5), 'V': (0, 1, 2, 3, 6), 'generic_cap': 31, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 28, 'certificate': None, 'bases': None}
+candidate 103 0 1 2 5 3 29 14 [(29, (4, 5), (0, 1, 2, 3, 6), np.int64(4))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (4, 5), 'V': (0, 1, 2, 3, 6), 'generic_cap': 29, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 103 0 1 3 4 1 19 30 [(23, (2, 4, 5), (0, 1, 3, 6), np.int64(7))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 4, 5), 'V': (0, 1, 3, 6), 'generic_cap': 23, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 103 0 1 3 4 2 19 31 [(23, (2, 4, 5), (0, 1, 3, 6), np.int64(7))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 4, 5), 'V': (0, 1, 3, 6), 'generic_cap': 23, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 103 1 2 1 6 2 81 1 [(82, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 1, 'd': 6, 'p': 2, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 82, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 70, 'certificate': None, 'bases': None}
+candidate 103 1 2 1 6 3 81 3 [(85, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 1, 'd': 6, 'p': 3, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 85, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 74, 'certificate': None, 'bases': None}
+candidate 103 1 2 2 4 2 22 12 [(22, (0, 1), (2, 3, 4, 6), np.int64(4))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 1), 'V': (2, 3, 4, 6), 'generic_cap': 22, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 103 1 2 2 5 1 29 3 [(30, (1, 2), (0, 3, 4, 5, 6), np.int64(7))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5, 6), 'generic_cap': 30, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 25, 'certificate': None, 'bases': None}
+candidate 103 1 2 2 5 3 29 11 [(31, (0, 1), (2, 3, 4, 5, 6), np.int64(4))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 1), 'V': (2, 3, 4, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 103 1 2 3 4 1 19 13 [(21, (0, 1, 2), (3, 4, 5, 6), np.int64(8))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 1, 2), 'V': (3, 4, 5, 6), 'generic_cap': 21, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 103 1 2 3 4 2 19 22 [(22, (0, 1, 2), (3, 4, 5, 6), np.int64(8))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 2), 'V': (3, 4, 5, 6), 'generic_cap': 22, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 103 1 0 1 6 3 81 2 [(82, (5,), (0, 1, 2, 3, 4, 6), np.int64(4))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 0, 'k': 1, 'd': 6, 'p': 3, 'K': (5,), 'V': (0, 1, 2, 3, 4, 6), 'generic_cap': 82, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 65, 'certificate': None, 'bases': None}
+candidate 103 1 0 2 5 1 29 1 [(29, (0, 5), (1, 2, 3, 4, 6), np.int64(5))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 0, 'k': 2, 'd': 5, 'p': 1, 'K': (0, 5), 'V': (1, 2, 3, 4, 6), 'generic_cap': 29, 'nonzero': np.int64(5), 'limit': 29, 'pivots': 22, 'certificate': None, 'bases': None}
+candidate 103 1 0 2 5 3 29 10 [(29, (0, 1), (2, 3, 4, 5, 6), np.int64(2))]
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 1), 'V': (2, 3, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(2), 'limit': 29, 'pivots': 28, 'certificate': None, 'bases': None}
+103 {'ids': (0, 1, 4, 7, 8, 9, 14, 15, 16, 17), 'mode': 1, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 2), 'V': (0, 3, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(2), 'limit': 29, 'pivots': 29, 'certificate': None, 'bases': None}
+case 109 (0, 7, 8, 9, 11, 13, 14, 15, 16, 17) 9
+candidate 109 0 2 1 6 2 81 5 [(83, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 2, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 83, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 74, 'certificate': None, 'bases': None}
+candidate 109 0 2 1 6 3 81 1 [(81, (2,), (0, 1, 3, 4, 5, 6), np.int64(5))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 81, 'nonzero': np.int64(5), 'limit': 81, 'pivots': 64, 'certificate': None, 'bases': None}
+candidate 109 0 2 2 4 1 22 24 [(23, (1, 2), (0, 4, 5, 6), np.int64(8))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 4, 5, 6), 'generic_cap': 23, 'nonzero': np.int64(8), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 109 0 2 2 4 2 22 12 [(22, (1, 2), (0, 4, 5, 6), np.int64(8))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 2), 'V': (0, 4, 5, 6), 'generic_cap': 22, 'nonzero': np.int64(8), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 109 0 2 2 5 1 29 14 [(31, (1, 2), (0, 3, 4, 5, 6), np.int64(8))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(8), 'limit': 29, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 109 0 2 2 5 3 29 6 [(29, (1, 2), (0, 3, 4, 5, 6), np.int64(8))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 2), 'V': (0, 3, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(8), 'limit': 29, 'pivots': 22, 'certificate': None, 'bases': None}
+candidate 109 0 2 3 4 1 19 27 [(23, (1, 2, 3), (0, 4, 5, 6), np.int64(13))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 2, 3), 'V': (0, 4, 5, 6), 'generic_cap': 23, 'nonzero': np.int64(13), 'limit': 19, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 109 0 2 3 4 2 19 24 [(22, (1, 2, 3), (0, 4, 5, 6), np.int64(13))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 2, 3), 'V': (0, 4, 5, 6), 'generic_cap': 22, 'nonzero': np.int64(13), 'limit': 19, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 109 0 0 1 6 2 81 4 [(84, (1,), (0, 2, 3, 4, 5, 6), np.int64(1))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 1, 'd': 6, 'p': 2, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 84, 'nonzero': np.int64(1), 'limit': 81, 'pivots': 77, 'certificate': None, 'bases': None}
+candidate 109 0 0 2 5 1 29 9 [(31, (1, 6), (0, 2, 3, 4, 5), np.int64(4))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 6), 'V': (0, 2, 3, 4, 5), 'generic_cap': 31, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 109 0 0 2 5 3 29 2 [(29, (1, 5), (0, 2, 3, 4, 6), np.int64(9))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 5), 'V': (0, 2, 3, 4, 6), 'generic_cap': 29, 'nonzero': np.int64(9), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 109 0 0 3 4 1 19 15 [(21, (0, 1, 6), (2, 3, 4, 5), np.int64(6))]
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 1, 6), 'V': (2, 3, 4, 5), 'generic_cap': 21, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+109 {'ids': (0, 7, 8, 9, 11, 13, 14, 15, 16, 17), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 5, 6), 'V': (0, 2, 3, 4), 'generic_cap': 21, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 19, 'certificate': None, 'bases': None}
+case 113 (1, 2, 3, 4, 5, 6, 10, 11, 13, 18) 9
+candidate 113 0 2 3 4 1 19 7 [(20, (1, 3, 4), (0, 2, 5, 6), np.int64(13))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(13), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 113 0 2 3 4 2 19 6 [(19, (1, 3, 4), (0, 2, 5, 6), np.int64(13))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(13), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 113 0 0 3 4 1 19 7 [(19, (0, 1, 5), (2, 3, 4, 6), np.int64(7))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 1, 5), 'V': (2, 3, 4, 6), 'generic_cap': 19, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 113 0 0 3 4 2 19 6 [(19, (0, 5, 6), (1, 2, 3, 4), np.int64(10))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 5, 6), 'V': (1, 2, 3, 4), 'generic_cap': 19, 'nonzero': np.int64(10), 'limit': 19, 'pivots': 11, 'certificate': None, 'bases': None}
+candidate 113 0 1 2 4 2 22 3 [(22, (2, 6), (0, 1, 4, 5), np.int64(5))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 6), 'V': (0, 1, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 113 0 1 3 4 1 19 15 [(21, (2, 4, 6), (0, 1, 3, 5), np.int64(7))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 21, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 113 0 1 3 4 2 19 18 [(21, (2, 4, 6), (0, 1, 3, 5), np.int64(7))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 21, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 113 1 2 2 4 2 22 2 [(22, (3, 5), (0, 1, 2, 4), np.int64(17))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (3, 5), 'V': (0, 1, 2, 4), 'generic_cap': 22, 'nonzero': np.int64(17), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 113 1 0 2 4 2 22 2 [(22, (1, 4), (0, 2, 3, 5), np.int64(11))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 4), 'V': (0, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(11), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 113 1 1 2 4 1 22 1 [(22, (1, 2), (0, 3, 4, 5), np.int64(5))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 113 1 1 2 4 2 22 10 [(24, (1, 2), (0, 3, 4, 5), np.int64(5))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 24, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 113 2 2 2 4 1 22 5 [(22, (1, 5), (0, 2, 3, 4), np.int64(12))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 5), 'V': (0, 2, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(12), 'limit': 22, 'pivots': 11, 'certificate': None, 'bases': None}
+candidate 113 2 2 2 4 2 22 2 [(22, (0, 1), (2, 3, 4, 5), np.int64(15))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 1), 'V': (2, 3, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(15), 'limit': 22, 'pivots': 9, 'certificate': None, 'bases': None}
+candidate 113 2 0 2 4 1 22 5 [(23, (2, 3), (0, 1, 4, 5), np.int64(6))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 113 2 0 2 4 2 22 1 [(22, (2, 3), (0, 1, 4, 5), np.int64(6))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 113 2 1 2 4 1 22 7 [(22, (1, 3), (0, 2, 4, 5), np.int64(7))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 3), 'V': (0, 2, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(7), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 113 2 1 2 4 2 22 5 [(22, (0, 3), (1, 2, 4, 5), np.int64(10))]
+113 {'ids': (1, 2, 3, 4, 5, 6, 10, 11, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 3), 'V': (1, 2, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+case 115 (1, 2, 3, 4, 5, 10, 11, 12, 13, 18) 9
+candidate 115 0 1 2 4 1 22 1 [(22, (2, 4), (0, 1, 3, 5), np.int64(5))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 115 0 1 2 4 2 22 2 [(24, (2, 4), (0, 1, 3, 5), np.int64(5))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 24, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 115 1 0 2 4 1 22 1 [(22, (0, 5), (1, 2, 3, 4), np.int64(8))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 5), 'V': (1, 2, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(8), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 115 1 1 2 4 1 22 10 [(24, (1, 2), (0, 3, 4, 5), np.int64(4))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 24, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 115 1 1 2 4 2 22 4 [(23, (1, 2), (0, 3, 4, 5), np.int64(4))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 115 2 2 2 4 1 22 1 [(22, (0, 2), (1, 3, 4, 5), np.int64(12))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 2), 'V': (1, 3, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(12), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 115 2 2 2 4 2 22 3 [(22, (0, 2), (1, 3, 4, 5), np.int64(12))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 2), 'V': (1, 3, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(12), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 115 2 1 2 4 1 22 2 [(22, (0, 4), (1, 2, 3, 5), np.int64(9))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 4), 'V': (1, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 115 2 1 2 4 2 22 5 [(22, (0, 3), (1, 2, 4, 5), np.int64(9))]
+115 {'ids': (1, 2, 3, 4, 5, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 3), 'V': (1, 2, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+case 116 (1, 2, 3, 4, 6, 10, 11, 12, 13, 18) 9
+candidate 116 0 2 2 5 3 29 3 [(29, (3, 4), (0, 1, 2, 5, 6), np.int64(11))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (3, 4), 'V': (0, 1, 2, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(11), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 116 0 2 3 4 1 19 14 [(21, (1, 3, 4), (0, 2, 5, 6), np.int64(12))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 21, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 116 0 2 3 4 2 19 14 [(19, (0, 1, 4), (2, 3, 5, 6), np.int64(11))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 4), 'V': (2, 3, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 11, 'certificate': None, 'bases': None}
+candidate 116 0 0 2 5 3 29 2 [(29, (0, 3), (1, 2, 4, 5, 6), np.int64(2))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 3), 'V': (1, 2, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(2), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 116 0 0 3 4 1 19 9 [(19, (0, 3, 4), (1, 2, 5, 6), np.int64(3))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 3, 4), 'V': (1, 2, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(3), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 116 0 0 3 4 2 19 6 [(19, (0, 3, 4), (1, 2, 5, 6), np.int64(3))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 3, 4), 'V': (1, 2, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(3), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 116 0 1 2 4 2 22 6 [(22, (3, 4), (0, 1, 5, 6), np.int64(4))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (3, 4), 'V': (0, 1, 5, 6), 'generic_cap': 22, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 116 0 1 2 5 3 29 3 [(29, (2, 3), (0, 1, 4, 5, 6), np.int64(5))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(5), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 116 0 1 3 4 1 19 8 [(19, (3, 4, 6), (0, 1, 2, 5), np.int64(6))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (3, 4, 6), 'V': (0, 1, 2, 5), 'generic_cap': 19, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 116 0 1 3 4 2 19 10 [(19, (3, 4, 6), (0, 1, 2, 5), np.int64(6))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (3, 4, 6), 'V': (0, 1, 2, 5), 'generic_cap': 19, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 116 1 2 2 4 1 22 3 [(22, (3, 5), (0, 1, 2, 4), np.int64(12))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (3, 5), 'V': (0, 1, 2, 4), 'generic_cap': 22, 'nonzero': np.int64(12), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 116 1 2 2 4 2 22 8 [(23, (2, 5), (0, 1, 3, 4), np.int64(10))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 23, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 116 1 0 2 4 1 22 3 [(23, (0, 2), (1, 3, 4, 5), np.int64(4))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 2), 'V': (1, 3, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 116 1 0 2 4 2 22 3 [(23, (2, 5), (0, 1, 3, 4), np.int64(6))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 23, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 116 1 1 1 4 2 25 8 [(25, (2,), (0, 3, 4, 5), np.int64(2))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 4, 'p': 2, 'K': (2,), 'V': (0, 3, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(2), 'limit': 25, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 116 1 1 2 4 1 22 12 [(24, (1, 2), (0, 3, 4, 5), np.int64(5))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 24, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 116 1 1 2 4 2 22 12 [(25, (1, 2), (0, 3, 4, 5), np.int64(5))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 116 2 2 2 4 1 22 2 [(22, (2, 4), (0, 1, 3, 5), np.int64(16))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(16), 'limit': 22, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 116 2 1 2 4 1 22 3 [(22, (0, 3), (1, 2, 4, 5), np.int64(9))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 3), 'V': (1, 2, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 116 2 1 2 4 2 22 2 [(22, (0, 4), (1, 2, 3, 5), np.int64(11))]
+116 {'ids': (1, 2, 3, 4, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 4), 'V': (1, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(11), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+case 117 (1, 2, 3, 5, 6, 10, 11, 12, 13, 18) 9
+candidate 117 0 2 2 5 3 29 4 [(29, (3, 4), (0, 1, 2, 5, 6), np.int64(10))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (3, 4), 'V': (0, 1, 2, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(10), 'limit': 29, 'pivots': 24, 'certificate': None, 'bases': None}
+candidate 117 0 2 3 4 1 19 12 [(20, (1, 3, 4), (0, 2, 5, 6), np.int64(11))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 117 0 2 3 4 2 19 10 [(19, (1, 3, 4), (0, 2, 5, 6), np.int64(11))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 117 0 0 2 5 3 29 3 [(29, (0, 3), (1, 2, 4, 5, 6), np.int64(2))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 3), 'V': (1, 2, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(2), 'limit': 29, 'pivots': 28, 'certificate': None, 'bases': None}
+candidate 117 0 0 3 4 1 19 8 [(19, (0, 3, 4), (1, 2, 5, 6), np.int64(3))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 3, 4), 'V': (1, 2, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(3), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 117 0 0 3 4 2 19 6 [(19, (0, 3, 4), (1, 2, 5, 6), np.int64(3))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 3, 4), 'V': (1, 2, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(3), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 117 0 1 2 4 2 22 6 [(23, (2, 4), (0, 1, 5, 6), np.int64(5))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 4), 'V': (0, 1, 5, 6), 'generic_cap': 23, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 117 0 1 2 5 3 29 4 [(30, (2, 4), (0, 1, 3, 5, 6), np.int64(5))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 4), 'V': (0, 1, 3, 5, 6), 'generic_cap': 30, 'nonzero': np.int64(5), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 117 0 1 3 4 1 19 11 [(21, (2, 4, 6), (0, 1, 3, 5), np.int64(7))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 21, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 117 0 1 3 4 2 19 13 [(21, (2, 4, 6), (0, 1, 3, 5), np.int64(7))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 21, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 117 1 2 2 4 2 22 1 [(22, (2, 5), (0, 1, 3, 4), np.int64(10))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 117 1 0 2 4 1 22 2 [(22, (0, 5), (1, 2, 3, 4), np.int64(6))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 5), 'V': (1, 2, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 117 1 1 1 4 2 25 4 [(25, (2,), (0, 3, 4, 5), np.int64(2))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 4, 'p': 2, 'K': (2,), 'V': (0, 3, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(2), 'limit': 25, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 117 1 1 2 4 1 22 11 [(24, (1, 2), (0, 3, 4, 5), np.int64(5))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 24, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 117 1 1 2 4 2 22 11 [(25, (1, 2), (0, 3, 4, 5), np.int64(5))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 117 2 2 2 4 1 22 5 [(23, (2, 5), (0, 1, 3, 4), np.int64(10))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 23, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 117 2 2 2 4 2 22 5 [(22, (2, 3), (0, 1, 4, 5), np.int64(11))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(11), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 117 2 0 2 4 1 22 2 [(23, (1, 5), (0, 2, 3, 4), np.int64(10))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 5), 'V': (0, 2, 3, 4), 'generic_cap': 23, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 117 2 0 2 4 2 22 1 [(22, (2, 4), (0, 1, 3, 5), np.int64(10))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 117 2 1 1 4 1 25 2 [(25, (4,), (1, 2, 3, 5), np.int64(5))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 1, 'd': 4, 'p': 1, 'K': (4,), 'V': (1, 2, 3, 5), 'generic_cap': 25, 'nonzero': np.int64(5), 'limit': 25, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 117 2 1 2 4 1 22 7 [(22, (1, 3), (0, 2, 4, 5), np.int64(6))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 3), 'V': (0, 2, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 117 2 1 2 4 2 22 7 [(22, (1, 4), (0, 2, 3, 5), np.int64(8))]
+117 {'ids': (1, 2, 3, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 4), 'V': (0, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(8), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+case 118 (1, 2, 4, 5, 6, 10, 11, 12, 13, 18) 9
+candidate 118 0 2 2 5 1 29 1 [(29, (1, 3), (0, 2, 4, 5, 6), np.int64(4))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 3), 'V': (0, 2, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 22, 'certificate': None, 'bases': None}
+candidate 118 0 2 2 5 3 29 5 [(29, (1, 3), (0, 2, 4, 5, 6), np.int64(4))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 3), 'V': (0, 2, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 118 0 2 3 4 1 19 11 [(20, (0, 1, 3), (2, 4, 5, 6), np.int64(5))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 1, 3), 'V': (2, 4, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(5), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 118 0 2 3 4 2 19 17 [(20, (0, 1, 3), (2, 4, 5, 6), np.int64(5))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 3), 'V': (2, 4, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(5), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 118 0 0 2 5 1 29 1 [(29, (1, 4), (0, 2, 3, 5, 6), np.int64(7))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 4), 'V': (0, 2, 3, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 118 0 0 2 5 3 29 5 [(29, (0, 4), (1, 2, 3, 5, 6), np.int64(4))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 4), 'V': (1, 2, 3, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 25, 'certificate': None, 'bases': None}
+candidate 118 0 0 3 4 1 19 11 [(20, (0, 1, 4), (2, 3, 5, 6), np.int64(8))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 1, 4), 'V': (2, 3, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 118 0 0 3 4 2 19 17 [(20, (0, 4, 5), (1, 2, 3, 6), np.int64(5))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 4, 5), 'V': (1, 2, 3, 6), 'generic_cap': 20, 'nonzero': np.int64(5), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 118 0 1 2 4 1 22 6 [(22, (2, 4), (0, 1, 3, 5), np.int64(4))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 118 0 1 2 4 2 22 6 [(23, (2, 4), (0, 1, 3, 5), np.int64(4))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 23, 'nonzero': np.int64(4), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 118 0 1 2 5 1 29 2 [(29, (2, 6), (0, 1, 3, 4, 5), np.int64(4))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 6), 'V': (0, 1, 3, 4, 5), 'generic_cap': 29, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 27, 'certificate': None, 'bases': None}
+candidate 118 0 1 2 5 3 29 4 [(30, (4, 6), (0, 1, 2, 3, 5), np.int64(4))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (4, 6), 'V': (0, 1, 2, 3, 5), 'generic_cap': 30, 'nonzero': np.int64(4), 'limit': 29, 'pivots': 27, 'certificate': None, 'bases': None}
+candidate 118 0 1 3 4 1 19 16 [(22, (2, 4, 6), (0, 1, 3, 5), np.int64(6))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 118 0 1 3 4 2 19 17 [(23, (2, 4, 6), (0, 1, 3, 5), np.int64(6))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 4, 6), 'V': (0, 1, 3, 5), 'generic_cap': 23, 'nonzero': np.int64(6), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 118 1 2 2 4 1 22 1 [(22, (3, 4), (0, 1, 2, 5), np.int64(21))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (3, 4), 'V': (0, 1, 2, 5), 'generic_cap': 22, 'nonzero': np.int64(21), 'limit': 22, 'pivots': 9, 'certificate': None, 'bases': None}
+candidate 118 1 2 2 4 2 22 4 [(23, (3, 5), (0, 1, 2, 4), np.int64(11))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (3, 5), 'V': (0, 1, 2, 4), 'generic_cap': 23, 'nonzero': np.int64(11), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 118 1 0 2 4 1 22 2 [(23, (0, 3), (1, 2, 4, 5), np.int64(10))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 3), 'V': (1, 2, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(10), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 118 1 0 2 4 2 22 2 [(22, (1, 3), (0, 2, 4, 5), np.int64(12))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 3), 'V': (0, 2, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(12), 'limit': 22, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 118 1 1 2 4 1 22 6 [(22, (1, 2), (0, 3, 4, 5), np.int64(5))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 118 1 1 2 4 2 22 9 [(24, (1, 2), (0, 3, 4, 5), np.int64(5))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 24, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 118 2 2 2 4 1 22 4 [(23, (1, 5), (0, 2, 3, 4), np.int64(12))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 5), 'V': (0, 2, 3, 4), 'generic_cap': 23, 'nonzero': np.int64(12), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 118 2 2 2 4 2 22 3 [(22, (1, 5), (0, 2, 3, 4), np.int64(12))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 5), 'V': (0, 2, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(12), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 118 2 0 2 4 1 22 3 [(22, (1, 2), (0, 3, 4, 5), np.int64(11))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(11), 'limit': 22, 'pivots': 12, 'certificate': None, 'bases': None}
+candidate 118 2 0 2 4 2 22 1 [(22, (2, 5), (0, 1, 3, 4), np.int64(13))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 0, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(13), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 118 2 1 2 4 1 22 6 [(23, (1, 3), (0, 2, 4, 5), np.int64(6))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 3), 'V': (0, 2, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 118 2 1 2 4 2 22 6 [(22, (1, 3), (0, 2, 4, 5), np.int64(6))]
+118 {'ids': (1, 2, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 3), 'V': (0, 2, 4, 5), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+case 119 (2, 3, 4, 5, 6, 10, 11, 12, 13, 18) 9
+candidate 119 0 1 2 4 1 22 1 [(22, (2, 5), (0, 1, 3, 4), np.int64(5))]
+119 {'ids': (2, 3, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 22, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 119 0 1 2 4 2 22 3 [(23, (2, 5), (0, 1, 3, 4), np.int64(5))]
+119 {'ids': (2, 3, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 5), 'V': (0, 1, 3, 4), 'generic_cap': 23, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 119 1 1 2 4 1 22 11 [(24, (1, 2), (0, 3, 4, 5), np.int64(5))]
+119 {'ids': (2, 3, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 24, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 119 1 1 2 4 2 22 8 [(23, (1, 2), (0, 3, 4, 5), np.int64(5))]
+119 {'ids': (2, 3, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 23, 'nonzero': np.int64(5), 'limit': 22, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 119 2 1 2 4 1 22 1 [(22, (0, 4), (1, 2, 3, 5), np.int64(9))]
+119 {'ids': (2, 3, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (0, 4), 'V': (1, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 119 2 1 2 4 2 22 2 [(22, (0, 4), (1, 2, 3, 5), np.int64(9))]
+119 {'ids': (2, 3, 4, 5, 6, 10, 11, 12, 13, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (0, 4), 'V': (1, 2, 3, 5), 'generic_cap': 22, 'nonzero': np.int64(9), 'limit': 22, 'pivots': 14, 'certificate': None, 'bases': None}
+case 120 (0, 1, 2, 3, 7, 8, 9, 10, 14, 18) 9
+candidate 120 0 2 1 6 1 41 1 [(41, (2,), (0, 1, 3, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 1, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(4), 'limit': 41, 'pivots': 35, 'certificate': None, 'bases': None}
+candidate 120 0 2 1 6 2 81 2 [(83, (2,), (0, 1, 3, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 2, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 83, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 70, 'certificate': None, 'bases': None}
+candidate 120 0 2 1 6 3 81 2 [(82, (2,), (0, 1, 3, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 2, 'k': 1, 'd': 6, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 82, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 70, 'certificate': None, 'bases': None}
+candidate 120 0 2 2 5 1 29 10 [(31, (2, 3), (0, 1, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 120 0 2 2 5 3 29 6 [(29, (2, 3), (0, 1, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 120 0 2 3 4 1 19 16 [(20, (2, 3, 4), (0, 1, 5, 6), np.int64(11))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 3, 4), 'V': (0, 1, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 120 0 2 3 4 2 19 14 [(19, (2, 3, 4), (0, 1, 5, 6), np.int64(11))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 3, 4), 'V': (0, 1, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 120 0 0 1 6 1 41 1 [(41, (4,), (0, 1, 2, 3, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 0, 'k': 1, 'd': 6, 'p': 1, 'K': (4,), 'V': (0, 1, 2, 3, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(4), 'limit': 41, 'pivots': 35, 'certificate': None, 'bases': None}
+candidate 120 0 0 1 6 2 81 1 [(83, (4,), (0, 1, 2, 3, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 0, 'k': 1, 'd': 6, 'p': 2, 'K': (4,), 'V': (0, 1, 2, 3, 5, 6), 'generic_cap': 83, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 73, 'certificate': None, 'bases': None}
+candidate 120 0 0 1 6 3 81 1 [(82, (4,), (0, 1, 2, 3, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 0, 'k': 1, 'd': 6, 'p': 3, 'K': (4,), 'V': (0, 1, 2, 3, 5, 6), 'generic_cap': 82, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 72, 'certificate': None, 'bases': None}
+candidate 120 0 0 2 5 1 29 7 [(31, (2, 4), (0, 1, 3, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 27, 'certificate': None, 'bases': None}
+candidate 120 0 0 2 5 3 29 3 [(29, (2, 4), (0, 1, 3, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 4), 'V': (0, 1, 3, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 24, 'certificate': None, 'bases': None}
+candidate 120 0 0 3 4 1 19 13 [(20, (0, 2, 4), (1, 3, 5, 6), np.int64(10))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 2, 4), 'V': (1, 3, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(10), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 120 0 0 3 4 2 19 9 [(19, (0, 2, 4), (1, 3, 5, 6), np.int64(10))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 2, 4), 'V': (1, 3, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(10), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 120 0 1 1 4 1 25 9 [(25, (3,), (1, 2, 4, 5), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 1, 'd': 4, 'p': 1, 'K': (3,), 'V': (1, 2, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(4), 'limit': 25, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 120 0 1 1 4 2 25 6 [(25, (3,), (1, 2, 4, 5), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 1, 'd': 4, 'p': 2, 'K': (3,), 'V': (1, 2, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(4), 'limit': 25, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 120 0 1 1 5 1 33 26 [(33, (2,), (0, 1, 3, 4, 5), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 1, 'd': 5, 'p': 1, 'K': (2,), 'V': (0, 1, 3, 4, 5), 'generic_cap': 33, 'nonzero': np.int64(3), 'limit': 33, 'pivots': 27, 'certificate': None, 'bases': None}
+candidate 120 0 1 1 5 3 33 4 [(33, (3,), (1, 2, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 1, 'd': 5, 'p': 3, 'K': (3,), 'V': (1, 2, 4, 5, 6), 'generic_cap': 33, 'nonzero': np.int64(4), 'limit': 33, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 120 0 1 1 6 1 41 5 [(41, (2,), (0, 1, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 1, 'd': 6, 'p': 1, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(3), 'limit': 41, 'pivots': 34, 'certificate': None, 'bases': None}
+candidate 120 0 1 1 6 2 81 7 [(86, (2,), (0, 1, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 1, 'd': 6, 'p': 2, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 86, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 69, 'certificate': None, 'bases': None}
+candidate 120 0 1 1 6 3 81 7 [(85, (2,), (0, 1, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 1, 'd': 6, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 85, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 71, 'certificate': None, 'bases': None}
+candidate 120 0 1 2 4 1 22 72 [(24, (2, 3), (0, 1, 4, 5), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5), 'generic_cap': 24, 'nonzero': np.int64(7), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 120 0 1 2 4 2 22 57 [(24, (2, 3), (1, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 3), 'V': (1, 4, 5, 6), 'generic_cap': 24, 'nonzero': np.int64(7), 'limit': 22, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 120 0 1 2 5 1 29 21 [(33, (2, 3), (0, 1, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 33, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 120 0 1 2 5 3 29 19 [(32, (2, 3), (0, 1, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 32, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 120 0 1 3 4 1 19 34 [(24, (2, 3, 5), (0, 1, 4, 6), np.int64(11))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 3, 5), 'V': (0, 1, 4, 6), 'generic_cap': 24, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 120 0 1 3 4 2 19 34 [(23, (2, 3, 5), (0, 1, 4, 6), np.int64(11))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 0, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 3, 5), 'V': (0, 1, 4, 6), 'generic_cap': 23, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 120 1 2 1 6 2 81 4 [(84, (3,), (0, 1, 2, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 2, 'k': 1, 'd': 6, 'p': 2, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 84, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 68, 'certificate': None, 'bases': None}
+candidate 120 1 2 1 6 3 81 4 [(85, (3,), (0, 1, 2, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 2, 'k': 1, 'd': 6, 'p': 3, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 85, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 72, 'certificate': None, 'bases': None}
+candidate 120 1 2 1 6 4 41 1 [(41, (1,), (0, 2, 3, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 2, 'k': 1, 'd': 6, 'p': 4, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(4), 'limit': 41, 'pivots': 33, 'certificate': None, 'bases': None}
+candidate 120 1 2 2 5 1 29 16 [(32, (1, 3), (0, 2, 4, 5, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 2, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 3), 'V': (0, 2, 4, 5, 6), 'generic_cap': 32, 'nonzero': np.int64(8), 'limit': 29, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 120 1 2 2 5 3 29 16 [(32, (1, 3), (0, 2, 4, 5, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 3), 'V': (0, 2, 4, 5, 6), 'generic_cap': 32, 'nonzero': np.int64(8), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 120 1 2 3 4 1 19 27 [(21, (1, 3, 4), (0, 2, 5, 6), np.int64(12))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 21, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 120 1 2 3 4 2 19 27 [(21, (1, 3, 4), (0, 2, 5, 6), np.int64(12))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 3, 4), 'V': (0, 2, 5, 6), 'generic_cap': 21, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 120 1 0 1 6 2 81 3 [(83, (3,), (0, 1, 2, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 0, 'k': 1, 'd': 6, 'p': 2, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 83, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 70, 'certificate': None, 'bases': None}
+candidate 120 1 0 1 6 3 81 3 [(85, (3,), (0, 1, 2, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 0, 'k': 1, 'd': 6, 'p': 3, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 85, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 70, 'certificate': None, 'bases': None}
+candidate 120 1 0 1 6 4 41 1 [(41, (5,), (0, 1, 2, 3, 4, 6), np.int64(6))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 0, 'k': 1, 'd': 6, 'p': 4, 'K': (5,), 'V': (0, 1, 2, 3, 4, 6), 'generic_cap': 41, 'nonzero': np.int64(6), 'limit': 41, 'pivots': 33, 'certificate': None, 'bases': None}
+candidate 120 1 0 2 5 1 29 7 [(29, (2, 3), (0, 1, 4, 5, 6), np.int64(5))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 3), 'V': (0, 1, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(5), 'limit': 29, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 120 1 0 2 5 3 29 13 [(31, (1, 3), (0, 2, 4, 5, 6), np.int64(5))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 3), 'V': (0, 2, 4, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(5), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 120 1 0 3 4 1 19 18 [(19, (0, 2, 3), (1, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 2, 3), 'V': (1, 4, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 120 1 0 3 4 2 19 22 [(20, (0, 1, 3), (2, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 3), 'V': (2, 4, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(7), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 120 1 1 1 4 1 25 9 [(25, (2,), (1, 3, 4, 5), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 4, 'p': 1, 'K': (2,), 'V': (1, 3, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(4), 'limit': 25, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 120 1 1 1 4 2 25 9 [(25, (1,), (0, 3, 4, 5), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 4, 'p': 2, 'K': (1,), 'V': (0, 3, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(4), 'limit': 25, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 120 1 1 1 5 1 33 4 [(33, (2,), (1, 3, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 5, 'p': 1, 'K': (2,), 'V': (1, 3, 4, 5, 6), 'generic_cap': 33, 'nonzero': np.int64(4), 'limit': 33, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 120 1 1 1 5 3 33 16 [(33, (1,), (0, 2, 3, 4, 5), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 5, 'p': 3, 'K': (1,), 'V': (0, 2, 3, 4, 5), 'generic_cap': 33, 'nonzero': np.int64(4), 'limit': 33, 'pivots': 25, 'certificate': None, 'bases': None}
+candidate 120 1 1 1 6 2 81 7 [(86, (1,), (0, 2, 3, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 6, 'p': 2, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 86, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 72, 'certificate': None, 'bases': None}
+candidate 120 1 1 1 6 3 81 7 [(88, (1,), (0, 2, 3, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 6, 'p': 3, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 88, 'nonzero': np.int64(4), 'limit': 81, 'pivots': 70, 'certificate': None, 'bases': None}
+candidate 120 1 1 1 6 4 41 4 [(41, (1,), (0, 2, 3, 4, 5, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 1, 'd': 6, 'p': 4, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(4), 'limit': 41, 'pivots': 33, 'certificate': None, 'bases': None}
+candidate 120 1 1 2 4 1 22 66 [(25, (2, 5), (1, 3, 4, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 5), 'V': (1, 3, 4, 6), 'generic_cap': 25, 'nonzero': np.int64(8), 'limit': 22, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 120 1 1 2 4 2 22 72 [(25, (1, 2), (0, 3, 4, 5), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 2), 'V': (0, 3, 4, 5), 'generic_cap': 25, 'nonzero': np.int64(8), 'limit': 22, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 120 1 1 2 5 1 29 19 [(32, (1, 2), (0, 3, 4, 5, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 2), 'V': (0, 3, 4, 5, 6), 'generic_cap': 32, 'nonzero': np.int64(8), 'limit': 29, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 120 1 1 2 5 3 29 21 [(33, (1, 2), (0, 3, 4, 5, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (1, 2), 'V': (0, 3, 4, 5, 6), 'generic_cap': 33, 'nonzero': np.int64(8), 'limit': 29, 'pivots': 21, 'certificate': None, 'bases': None}
+candidate 120 1 1 3 4 1 19 34 [(24, (1, 2, 4), (0, 3, 5, 6), np.int64(12))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (1, 2, 4), 'V': (0, 3, 5, 6), 'generic_cap': 24, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 120 1 1 3 4 2 19 35 [(25, (1, 2, 4), (0, 3, 5, 6), np.int64(12))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 1, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (1, 2, 4), 'V': (0, 3, 5, 6), 'generic_cap': 25, 'nonzero': np.int64(12), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 120 2 2 1 5 3 33 2 [(33, (1,), (0, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 1, 'd': 5, 'p': 3, 'K': (1,), 'V': (0, 3, 4, 5, 6), 'generic_cap': 33, 'nonzero': np.int64(3), 'limit': 33, 'pivots': 29, 'certificate': None, 'bases': None}
+candidate 120 2 2 1 6 1 41 1 [(41, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 1, 'd': 6, 'p': 1, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(3), 'limit': 41, 'pivots': 37, 'certificate': None, 'bases': None}
+candidate 120 2 2 1 6 2 81 3 [(87, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 1, 'd': 6, 'p': 2, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 87, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 77, 'certificate': None, 'bases': None}
+candidate 120 2 2 1 6 3 81 3 [(89, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 1, 'd': 6, 'p': 3, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 89, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 79, 'certificate': None, 'bases': None}
+candidate 120 2 2 1 6 4 41 2 [(41, (1,), (0, 2, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 1, 'd': 6, 'p': 4, 'K': (1,), 'V': (0, 2, 3, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(3), 'limit': 41, 'pivots': 38, 'certificate': None, 'bases': None}
+candidate 120 2 2 2 4 1 22 15 [(22, (1, 4), (0, 2, 5, 6), np.int64(6))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 1, 'K': (1, 4), 'V': (0, 2, 5, 6), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 120 2 2 2 4 2 22 15 [(22, (1, 4), (0, 2, 5, 6), np.int64(6))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 4, 'p': 2, 'K': (1, 4), 'V': (0, 2, 5, 6), 'generic_cap': 22, 'nonzero': np.int64(6), 'limit': 22, 'pivots': 18, 'certificate': None, 'bases': None}
+candidate 120 2 2 2 5 1 29 12 [(29, (0, 1), (2, 3, 4, 5, 6), np.int64(5))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 5, 'p': 1, 'K': (0, 1), 'V': (2, 3, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(5), 'limit': 29, 'pivots': 25, 'certificate': None, 'bases': None}
+candidate 120 2 2 2 5 3 29 10 [(30, (0, 1), (2, 3, 4, 5, 6), np.int64(5))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 1), 'V': (2, 3, 4, 5, 6), 'generic_cap': 30, 'nonzero': np.int64(5), 'limit': 29, 'pivots': 26, 'certificate': None, 'bases': None}
+candidate 120 2 2 3 4 1 19 20 [(19, (0, 1, 4), (2, 3, 5, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 1, 4), 'V': (2, 3, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 13, 'certificate': None, 'bases': None}
+candidate 120 2 2 3 4 2 19 20 [(20, (0, 1, 4), (2, 3, 5, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 2, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 4), 'V': (2, 3, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 14, 'certificate': None, 'bases': None}
+candidate 120 2 0 1 6 2 81 2 [(83, (3,), (0, 1, 2, 4, 5, 6), np.int64(6))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 0, 'k': 1, 'd': 6, 'p': 2, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 83, 'nonzero': np.int64(6), 'limit': 81, 'pivots': 73, 'certificate': None, 'bases': None}
+candidate 120 2 0 1 6 3 81 2 [(83, (3,), (0, 1, 2, 4, 5, 6), np.int64(6))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 0, 'k': 1, 'd': 6, 'p': 3, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 83, 'nonzero': np.int64(6), 'limit': 81, 'pivots': 71, 'certificate': None, 'bases': None}
+candidate 120 2 0 1 6 4 41 1 [(41, (3,), (0, 1, 2, 4, 5, 6), np.int64(6))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 0, 'k': 1, 'd': 6, 'p': 4, 'K': (3,), 'V': (0, 1, 2, 4, 5, 6), 'generic_cap': 41, 'nonzero': np.int64(6), 'limit': 41, 'pivots': 33, 'certificate': None, 'bases': None}
+candidate 120 2 0 2 5 1 29 8 [(31, (1, 3), (0, 2, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 0, 'k': 2, 'd': 5, 'p': 1, 'K': (1, 3), 'V': (0, 2, 4, 5, 6), 'generic_cap': 31, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 27, 'certificate': None, 'bases': None}
+candidate 120 2 0 2 5 3 29 6 [(29, (0, 3), (1, 2, 4, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 0, 'k': 2, 'd': 5, 'p': 3, 'K': (0, 3), 'V': (1, 2, 4, 5, 6), 'generic_cap': 29, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 23, 'certificate': None, 'bases': None}
+candidate 120 2 0 3 4 1 19 11 [(20, (0, 1, 3), (2, 4, 5, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 0, 'k': 3, 'd': 4, 'p': 1, 'K': (0, 1, 3), 'V': (2, 4, 5, 6), 'generic_cap': 20, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 17, 'certificate': None, 'bases': None}
+candidate 120 2 0 3 4 2 19 11 [(19, (0, 1, 3), (2, 4, 5, 6), np.int64(8))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 0, 'k': 3, 'd': 4, 'p': 2, 'K': (0, 1, 3), 'V': (2, 4, 5, 6), 'generic_cap': 19, 'nonzero': np.int64(8), 'limit': 19, 'pivots': 16, 'certificate': None, 'bases': None}
+candidate 120 2 1 1 5 3 33 6 [(33, (2,), (0, 1, 3, 4, 5), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 1, 'd': 5, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5), 'generic_cap': 33, 'nonzero': np.int64(3), 'limit': 33, 'pivots': 30, 'certificate': None, 'bases': None}
+candidate 120 2 1 1 6 1 41 2 [(41, (6,), (0, 1, 2, 3, 4, 5), np.int64(9))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 1, 'd': 6, 'p': 1, 'K': (6,), 'V': (0, 1, 2, 3, 4, 5), 'generic_cap': 41, 'nonzero': np.int64(9), 'limit': 41, 'pivots': 34, 'certificate': None, 'bases': None}
+candidate 120 2 1 1 6 2 81 4 [(84, (2,), (0, 1, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 1, 'd': 6, 'p': 2, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 84, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 74, 'certificate': None, 'bases': None}
+candidate 120 2 1 1 6 3 81 4 [(85, (2,), (0, 1, 3, 4, 5, 6), np.int64(3))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 1, 'd': 6, 'p': 3, 'K': (2,), 'V': (0, 1, 3, 4, 5, 6), 'generic_cap': 85, 'nonzero': np.int64(3), 'limit': 81, 'pivots': 75, 'certificate': None, 'bases': None}
+candidate 120 2 1 1 6 4 41 2 [(41, (5,), (0, 1, 2, 3, 4, 6), np.int64(4))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 1, 'd': 6, 'p': 4, 'K': (5,), 'V': (0, 1, 2, 3, 4, 6), 'generic_cap': 41, 'nonzero': np.int64(4), 'limit': 41, 'pivots': 33, 'certificate': None, 'bases': None}
+candidate 120 2 1 2 4 1 22 33 [(24, (2, 4), (0, 1, 3, 5), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 24, 'nonzero': np.int64(7), 'limit': 22, 'pivots': 19, 'certificate': None, 'bases': None}
+candidate 120 2 1 2 4 2 22 36 [(24, (2, 4), (0, 1, 3, 5), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 4, 'p': 2, 'K': (2, 4), 'V': (0, 1, 3, 5), 'generic_cap': 24, 'nonzero': np.int64(7), 'limit': 22, 'pivots': 20, 'certificate': None, 'bases': None}
+candidate 120 2 1 2 5 1 29 16 [(32, (2, 4), (0, 1, 3, 5, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 5, 'p': 1, 'K': (2, 4), 'V': (0, 1, 3, 5, 6), 'generic_cap': 32, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 25, 'certificate': None, 'bases': None}
+candidate 120 2 1 2 5 3 29 16 [(32, (2, 5), (0, 1, 3, 4, 6), np.int64(7))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 2, 'd': 5, 'p': 3, 'K': (2, 5), 'V': (0, 1, 3, 4, 6), 'generic_cap': 32, 'nonzero': np.int64(7), 'limit': 29, 'pivots': 22, 'certificate': None, 'bases': None}
+candidate 120 2 1 3 4 1 19 28 [(23, (2, 4, 5), (0, 1, 3, 6), np.int64(11))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 3, 'd': 4, 'p': 1, 'K': (2, 4, 5), 'V': (0, 1, 3, 6), 'generic_cap': 23, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}
+candidate 120 2 1 3 4 2 19 28 [(22, (2, 4, 5), (0, 1, 3, 6), np.int64(11))]
+120 {'ids': (0, 1, 2, 3, 7, 8, 9, 10, 14, 18), 'mode': 2, 'kind': 1, 'k': 3, 'd': 4, 'p': 2, 'K': (2, 4, 5), 'V': (0, 1, 3, 6), 'generic_cap': 22, 'nonzero': np.int64(11), 'limit': 19, 'pivots': 15, 'certificate': None, 'bases': None}

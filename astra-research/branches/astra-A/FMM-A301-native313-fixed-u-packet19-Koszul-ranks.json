@@ -1,0 +1,198 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "packet_source": "FMM-A299-native313-fixed-u-rational-packet-transport.json",
+  "packet": [
+    275,
+    278,
+    279,
+    280,
+    282,
+    283,
+    285,
+    286,
+    291,
+    293,
+    294,
+    296,
+    298,
+    299,
+    301,
+    303,
+    307,
+    309,
+    311
+  ],
+  "dimensions": [
+    7,
+    14,
+    8
+  ],
+  "compact_raw_indices": [
+    [
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      33
+    ],
+    [
+      0,
+      1,
+      2,
+      9,
+      10,
+      11,
+      18,
+      19,
+      20,
+      33,
+      45,
+      46,
+      47,
+      48
+    ],
+    [
+      1,
+      2,
+      4,
+      5,
+      9,
+      12,
+      16,
+      19
+    ]
+  ],
+  "checks": [
+    {
+      "wedge_axis": 0,
+      "input_axis": 1,
+      "wedge_degree": 1,
+      "dimensions": [
+        168,
+        98
+      ],
+      "rank1_per_term": 6,
+      "prime_ranks": {
+        "2": 93,
+        "3": 93,
+        "65521": 93
+      },
+      "rational_rank_lower": 16
+    },
+    {
+      "wedge_axis": 0,
+      "input_axis": 1,
+      "wedge_degree": 2,
+      "dimensions": [
+        280,
+        294
+      ],
+      "rank1_per_term": 15,
+      "prime_ranks": {
+        "2": 216,
+        "3": 216,
+        "65521": 216
+      },
+      "rational_rank_lower": 15
+    },
+    {
+      "wedge_axis": 0,
+      "input_axis": 2,
+      "wedge_degree": 4,
+      "dimensions": [
+        294,
+        280
+      ],
+      "rank1_per_term": 15,
+      "prime_ranks": {
+        "2": 216,
+        "3": 216,
+        "65521": 216
+      },
+      "rational_rank_lower": 15
+    },
+    {
+      "wedge_axis": 0,
+      "input_axis": 2,
+      "wedge_degree": 5,
+      "dimensions": [
+        98,
+        168
+      ],
+      "rank1_per_term": 6,
+      "prime_ranks": {
+        "2": 93,
+        "3": 93,
+        "65521": 93
+      },
+      "rational_rank_lower": 16
+    },
+    {
+      "wedge_axis": 2,
+      "input_axis": 0,
+      "wedge_degree": 5,
+      "dimensions": [
+        392,
+        392
+      ],
+      "rank1_per_term": 21,
+      "prime_ranks": {
+        "2": 288,
+        "3": 288,
+        "65521": 288
+      },
+      "rational_rank_lower": 14
+    },
+    {
+      "wedge_axis": 2,
+      "input_axis": 0,
+      "wedge_degree": 6,
+      "dimensions": [
+        112,
+        196
+      ],
+      "rank1_per_term": 7,
+      "prime_ranks": {
+        "2": 101,
+        "3": 101,
+        "65521": 101
+      },
+      "rational_rank_lower": 15
+    },
+    {
+      "wedge_axis": 2,
+      "input_axis": 1,
+      "wedge_degree": 1,
+      "dimensions": [
+        196,
+        112
+      ],
+      "rank1_per_term": 7,
+      "prime_ranks": {
+        "2": 101,
+        "3": 101,
+        "65521": 101
+      },
+      "rational_rank_lower": 15
+    },
+    {
+      "wedge_axis": 2,
+      "input_axis": 1,
+      "wedge_degree": 2,
+      "dimensions": [
+        392,
+        392
+      ],
+      "rank1_per_term": 21,
+      "prime_ranks": {
+        "2": 288,
+        "3": 288,
+        "65521": 288
+      },
+      "rational_rank_lower": 14
+    }
+  ],
+  "max_local_rational_rank_lower": 16
+}

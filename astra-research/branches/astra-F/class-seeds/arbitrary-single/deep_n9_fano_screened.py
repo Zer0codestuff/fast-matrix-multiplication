@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+from global_pairspan_plane_rank3 import *
+import subprocess
+C=json.loads((H/'deep_removals_types_AT47_n9.json').read_text())
+OUT=H/('deep_n9_fano_screened_'+'_'.join(sys.argv[1:])+'.json')
+ans=json.loads(OUT.read_text()) if OUT.exists() else []
+for i in map(int,sys.argv[1:]):
+    if i in {v['type'] for v in ans}:continue
+    V=C[i]['terms'];R=C[i]['rank_type'];M=max(R)
+    m=min((j for j in range(3) if R[j]==M),key=lambda j:(R[(j+1)%3],R[(j+2)%3]))
+    if R.count(M)>1:
+        def hull(m):
+            a,b=(m+1)%3,(m+2)%3
+            def dyad(x,y):return sum(y<<(R[b]*k) for k in bits(x))
+            L=[xor_words(dyad(x[a],x[b]) for x in V if x[m]>>s&1) for s in range(R[m])]
+            c=0
+            for p in range(1,1<<len(L)):
+                w=xor_words(L[j] for j in bits(p));rows={(w>>(R[b]*j))&((1<<R[b])-1) for j in range(R[a])}-{0}
+                c+=len(rows)==1
+            return ((1<<R[a])-1)*((1<<R[b])-1),c
+        m=min((j for j in range(3) if R[j]==M),key=hull)
+    w=M+3
+    cmd=[str(H/'deep_local_fano_screened.run'),str(m),str(R[(m+1)%3]),str(R[(m+2)%3]),str(M),str(w),str(len(V)),str(int(w==len(V)))]
+    inp=' '.join(str(x) for r in V for x in r)+'\n';t0=time.monotonic()
+    P=subprocess.run(cmd,input=inp,encoding='utf-8',capture_output=True,check=True)
+    (H/f'deep_n9_fano_screened_{i}.log').write_text(P.stdout)
+    L=P.stdout.splitlines();Z=[]
+    for l in L:
+        if not l.startswith('NEW '):continue
+        X=list(map(int,l.split()[1:]));S=tuple(tuple(X[k:k+3]) for k in range(0,3*w,3));assert all(all(x) for x in S) and len(S)==w
+        assert xor_words(rank1(*x,R) for x in S)==xor_words(rank1(*x,R) for x in V)
+        if w>len(V):assert not {tuple(x) for x in V}&set(S)
+        Z.append(S)
+    ans.append({'type':i,'mode':m,'summary':L[-1],'candidates':Z})
+    t=H/('deep_n9_fano_screened_'+'_'.join(sys.argv[1:])+'.json')
+    t.write_text(json.dumps(ans,separators=(',',':'))+'\n')
+    print(i,m,L[-1],'seconds',round(time.monotonic()-t0,2),flush=True)

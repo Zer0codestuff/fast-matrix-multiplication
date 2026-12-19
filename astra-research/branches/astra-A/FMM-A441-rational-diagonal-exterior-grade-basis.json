@@ -1,0 +1,236 @@
+{
+  "source": "FMM-A342-packet19-eight-quadruple-projection-reductions.json",
+  "lock": "FMM-A436-last-quadruple-rational-core-lock.json",
+  "equation_count": 13,
+  "projected_correction_rank": 2,
+  "core_pair_dimension": 36,
+  "observed_old_exterior_span": 3,
+  "exterior_span": {
+    "active_coordinate": "x1",
+    "generic_dimension": 5,
+    "nonzero_invariant_factors": [
+      "1",
+      "1"
+    ],
+    "rational_exception_roots": [],
+    "exception_ranks": []
+  },
+  "external_positions": [
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "external_basis_column_indices": [
+    0,
+    10,
+    11,
+    12,
+    13
+  ],
+  "external_grade_basis": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "1",
+      "0",
+      "1",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "1",
+      "0",
+      "x1",
+      "-1",
+      "1",
+      "0",
+      "1",
+      "0",
+      "1",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-x1 - 1",
+      "x1",
+      "-2",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "-1",
+      "1",
+      "0",
+      "0",
+      "-1",
+      "-1",
+      "0",
+      "-1",
+      "0",
+      "-1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "1",
+      "0",
+      "-1",
+      "0",
+      "-1",
+      "0",
+      "-1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "rank_coefficients": 1,
+  "rank_augmented": 2,
+  "possible_slides": null,
+  "infeasible_certificate": {
+    "multipliers": [
+      {
+        "slice_and_row": [
+          10,
+          6
+        ],
+        "value": "1"
+      }
+    ],
+    "right_hand_side": "1"
+  },
+  "elapsed": 0.5333442499977536,
+  "scope": "Any 18-term representation with at least 15 pair dyads in the 6\u00d76 core would use at most three exterior dyads. The old V quotient already requires their exact 3D outside span, so all perturbed slices must lie in it modulo core. These are exact rational linear equations in the common shift; no assertion for representations with four or more exterior dyads."
+}

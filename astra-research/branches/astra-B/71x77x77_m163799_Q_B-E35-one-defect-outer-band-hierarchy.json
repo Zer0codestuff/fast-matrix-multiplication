@@ -1,0 +1,222 @@
+{
+  "shape": [
+    71,
+    77,
+    77
+  ],
+  "rank": 163799,
+  "prior": 163840,
+  "saving": 41,
+  "widths": [
+    [
+      38,
+      33
+    ],
+    [
+      38,
+      39
+    ],
+    [
+      39,
+      38
+    ]
+  ],
+  "source": "Winograd",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        38,
+        38,
+        39
+      ],
+      "shape_in_archive": [
+        38,
+        38,
+        39
+      ],
+      "rank": 23637,
+      "source": "../../../astra-research/branches/astra-E/38x38x39_m23637_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "476a6eca3f2db815cfd0860cfd0485d6df3992ff75fe0dce24112a8917b75bd7",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        38,
+        39,
+        39
+      ],
+      "shape_in_archive": [
+        38,
+        39,
+        39
+      ],
+      "rank": 24436,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/38x39x39_m24436_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "1d264f8df0d8a3345aff050fa876e908bcf3b6f121f14b58243cd6f8ffcaa40b",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        38,
+        39,
+        38
+      ],
+      "shape_in_archive": [
+        38,
+        38,
+        39
+      ],
+      "rank": 23637,
+      "source": "../../../astra-research/branches/astra-E/38x38x39_m23637_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "source_hash": "476a6eca3f2db815cfd0860cfd0485d6df3992ff75fe0dce24112a8917b75bd7",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        33,
+        39,
+        39
+      ],
+      "shape_in_archive": [
+        33,
+        39,
+        39
+      ],
+      "rank": 23603,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/33x39x39_m23603_Q_B-E51-synthetic-C-ghost-3-final-structured.txt.gz",
+      "source_hash": "698b1fa7b612599b7de8733d0811b7fdf74c9abc5e2b2559ce69418542eea94c",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        33,
+        38,
+        38
+      ],
+      "shape_in_archive": [
+        33,
+        38,
+        38
+      ],
+      "rank": 22082,
+      "source": "../../../astra-research/branches/astra-D/33x38x38_m22082_Q_E5_C17.txt.gz",
+      "source_hash": "1675d061d429f2a130a28ec9941d9316ac264c4c0e8a742ae17f826b453e8c6f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        38,
+        39,
+        39
+      ],
+      "shape_in_archive": [
+        38,
+        39,
+        39
+      ],
+      "rank": 24322,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/38x39x39_m24322_Q_B-E35-one-defect-dual-cohort-B1-C5-tail.txt.gz",
+      "source_hash": "3e0dde9529b6d59f6e971089e7ee913c6a3d4459095cce1235c88aaf9e3360a5",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "1": [
+          1520
+        ],
+        "2": [
+          1477,
+          1478,
+          1479,
+          1480,
+          1481
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          38,
+          39,
+          39
+        ],
+        "rank": 24322,
+        "nonzeros": 2494891,
+        "hole_coordinates": [
+          -1,
+          1520,
+          1477
+        ],
+        "denominator": 189011363840,
+        "bound": 35275125087083240,
+        "equations": 3340608804,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        33,
+        38,
+        38
+      ],
+      "shape_in_archive": [
+        33,
+        38,
+        38
+      ],
+      "rank": 22082,
+      "source": "../../../astra-research/branches/astra-D/33x38x38_m22082_Q_E5_C17.txt.gz",
+      "source_hash": "1675d061d429f2a130a28ec9941d9316ac264c4c0e8a742ae17f826b453e8c6f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 16401,
+  "seconds": 109.19491366602597
+}

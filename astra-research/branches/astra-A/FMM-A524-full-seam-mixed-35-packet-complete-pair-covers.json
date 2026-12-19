@@ -1,0 +1,67 @@
+{
+  "source": "FMM-A521-corrected-pair-seam-full-crossing-SEAM-RANK313-BINARY.json",
+  "base": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "packet": 35,
+  "modes": [
+    16,
+    21,
+    16
+  ],
+  "results": [
+    {
+      "status": "incomplete",
+      "dictionary": 129,
+      "span_rank": 49,
+      "free_rank": 80,
+      "scheme": null,
+      "variables": 10472,
+      "clauses": 25867,
+      "xor_clauses": 987,
+      "pair": "wu",
+      "compact": [
+        16,
+        21,
+        16
+      ],
+      "raw_count": 69,
+      "saturation": "DONE 65535 65 129 3"
+    },
+    {
+      "status": "incomplete",
+      "dictionary": 98,
+      "span_rank": 54,
+      "free_rank": 44,
+      "scheme": null,
+      "variables": 7155,
+      "clauses": 18278,
+      "xor_clauses": 816,
+      "pair": "uv",
+      "compact": [
+        16,
+        16,
+        21
+      ],
+      "raw_count": 69,
+      "saturation": "DONE 65535 58 98 3"
+    },
+    {
+      "status": "incomplete",
+      "dictionary": 97,
+      "span_rank": 54,
+      "free_rank": 43,
+      "scheme": null,
+      "variables": 7069,
+      "clauses": 18054,
+      "xor_clauses": 816,
+      "pair": "vw",
+      "compact": [
+        16,
+        16,
+        21
+      ],
+      "raw_count": 69,
+      "saturation": "DONE 65535 67 97 3"
+    }
+  ],
+  "scope": "Common global terms frozen. All nonzero members of the smaller factor are Gray-code enumerated to saturate each selected pair span exactly, including all rank-one atoms, not just seed dyads. Exact cardinal cover uses arbitrary opposite coefficients. Timeout and scoped span do not exclude general rank saving."
+}

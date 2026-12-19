@@ -1,0 +1,56 @@
+{
+  "candidate_masks": 8,
+  "exact_pack_states": 3,
+  "patches": [
+    {
+      "slots": [
+        50,
+        77,
+        79,
+        83,
+        277,
+        304
+      ],
+      "saving": 32,
+      "artifact": "binary312_A255_frontier_unimodular_lift_result_lift0_0.json"
+    },
+    {
+      "slots": [
+        138,
+        139,
+        178,
+        187,
+        279,
+        293,
+        299
+      ],
+      "saving": 25,
+      "artifact": "binary312_A255_frontier_unimodular_lift_result_lift4_0.json"
+    }
+  ],
+  "sha": "44a578ca0982af0d667b9a1767efe4639c5e444355ee415d967e956a24ef648d",
+  "verification": {
+    "literal_products": 313,
+    "active_products": 313,
+    "naive_additions_by_input_input_output": [
+      1315,
+      1558,
+      1795
+    ],
+    "naive_additions_total": 4668,
+    "output_support": 63,
+    "tensor_updates": 43195,
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "ring": "ZT",
+    "brent_equations": 194481,
+    "violations": 0,
+    "clearing_D": 1,
+    "bound_on_abs_cleared_residual": 314,
+    "backend": "arbitrary integer sparse slices"
+  },
+  "artifact": "binary312_A255_exact_disjoint_arithmetic_pack_pilot_result_m313_direct4668.json"
+}

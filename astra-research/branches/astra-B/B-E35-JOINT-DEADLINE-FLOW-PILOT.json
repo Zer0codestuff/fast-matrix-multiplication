@@ -1,0 +1,66 @@
+{
+  "tiny_exhaustive": 400,
+  "best": {
+    "d": 8,
+    "B": [
+      8,
+      8,
+      5,
+      2,
+      1
+    ],
+    "C": [
+      6,
+      6,
+      6,
+      5,
+      4,
+      2
+    ],
+    "u": 6,
+    "eligible": 5,
+    "old": 50,
+    "new": 69,
+    "gain": 19,
+    "plan": [
+      [
+        "B",
+        0,
+        1,
+        17
+      ],
+      [
+        "B",
+        1,
+        2,
+        17
+      ],
+      [
+        "C",
+        2,
+        4,
+        12
+      ],
+      [
+        "C",
+        3,
+        2,
+        10
+      ],
+      [
+        "C",
+        4,
+        3,
+        8
+      ],
+      [
+        "C",
+        5,
+        1,
+        5
+      ]
+    ]
+  },
+  "seconds": 2.6005212079908233,
+  "scope": "min-cost-flow exact optimum only for weighted B/C placement grammar with fixed slot budgets"
+}

@@ -1,0 +1,41 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "candidate": "FMM-A503-escape8-substitution-actual-313.json",
+  "blocks": [
+    {
+      "block": 0,
+      "sign_variables": 305,
+      "status": "sat",
+      "integer_coefficients": 216,
+      "patch": "FMM-A504-escape8-all-four-local-frozen-ternary-patches-block0-PATCH.json",
+      "sha256": "a662f3373725919364c6db0ec0b35e6e3272591537289969b357574dcc81021a"
+    },
+    {
+      "block": 1,
+      "sign_variables": 405,
+      "status": "sat",
+      "integer_coefficients": 288,
+      "patch": "FMM-A504-escape8-all-four-local-frozen-ternary-patches-block1-PATCH.json",
+      "sha256": "b79faec6e8ad0fbb32461d1235bbdc9805449f5de39599dc238ed536420713fd"
+    },
+    {
+      "block": 2,
+      "sign_variables": 309,
+      "status": "sat",
+      "integer_coefficients": 144,
+      "patch": "FMM-A504-escape8-all-four-local-frozen-ternary-patches-block2-PATCH.json",
+      "sha256": "b02da1d831808b33cd180b03df99ce75f37ed5ee0ce6ddffc9446afde57837c7"
+    },
+    {
+      "block": 3,
+      "sign_variables": 397,
+      "status": "sat",
+      "integer_coefficients": 252,
+      "patch": "FMM-A504-escape8-all-four-local-frozen-ternary-patches-block3-PATCH.json",
+      "sha256": "a81c6791c14c61ec786ca409a2aa72fee0f4564606abe1d4796e60c21656ad6a"
+    }
+  ],
+  "full_frozen": "FMM-A504-escape8-all-four-local-frozen-ternary-patches-ALL4-TERNARY-EXACT.json",
+  "full_sha256": "371a8426191f01e5f26348589136e4496fa6f2359e1fbb86ea2647a04ae5e518",
+  "scope": "Solve each 15-term signed subpacket against its own original integer coefficient tensor, freezing all other signed terms. A positive in all four disjoint blocks proves 16 arithmetic combinations, including original, with no global recertification assumptions."
+}

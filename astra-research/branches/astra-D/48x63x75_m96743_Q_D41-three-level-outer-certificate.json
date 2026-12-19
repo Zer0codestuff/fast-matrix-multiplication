@@ -1,0 +1,452 @@
+{
+  "shape": [
+    48,
+    63,
+    75
+  ],
+  "rank": 96743,
+  "old": 97913,
+  "artifact": "48x63x75_m96743_Q_D41-three-level-outer.txt.gz",
+  "sha256_uncompressed": "24e0e73edec41cc1cb43b63f356785fc4b38c4553b8608f723ccc7b8b7f01aa2",
+  "outer_rows": 324,
+  "outer": {
+    "shape": [
+      2,
+      3,
+      3
+    ],
+    "rank": 15,
+    "source": "Hopcroft-Kerr 1971 (constructive, this work)",
+    "file": "constructed/section3/2x3x3-r15-hk71-d169dc7.json",
+    "checks": 18
+  },
+  "outer_permutation": [
+    0,
+    1,
+    2
+  ],
+  "partitions": [
+    [
+      24,
+      24
+    ],
+    [
+      23,
+      22,
+      18
+    ],
+    [
+      25,
+      25,
+      25
+    ]
+  ],
+  "gauges": [
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ]
+  ],
+  "terms": [
+    {
+      "term": 0,
+      "effective_shape": [
+        24,
+        18,
+        25
+      ],
+      "active": 5870,
+      "expected": 5870,
+      "leaf": {
+        "source": "18x24x25-r5870.json",
+        "source_archive_sha256": "aba56906ff1ad1d822453e5258d1a8d50c8ebfd5ad8e9fcc5bf30c64c75ac688",
+        "source_published_factor_payload_sha256": null,
+        "shape": [
+          18,
+          24,
+          25
+        ],
+        "active": 5870,
+        "output": "18x24x25_m5870_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "bb0ebd535711799837abc8c24db9bba804aa058207717bce99b02d3f1513e959",
+        "denominator_lcm_bits": 4
+      }
+    },
+    {
+      "term": 1,
+      "effective_shape": [
+        24,
+        18,
+        25
+      ],
+      "active": 5870,
+      "expected": 5870,
+      "leaf": {
+        "source": "18x24x25-r5870.json",
+        "source_archive_sha256": "aba56906ff1ad1d822453e5258d1a8d50c8ebfd5ad8e9fcc5bf30c64c75ac688",
+        "source_published_factor_payload_sha256": null,
+        "shape": [
+          18,
+          24,
+          25
+        ],
+        "active": 5870,
+        "output": "18x24x25_m5870_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "bb0ebd535711799837abc8c24db9bba804aa058207717bce99b02d3f1513e959",
+        "denominator_lcm_bits": 4
+      }
+    },
+    {
+      "term": 2,
+      "effective_shape": [
+        24,
+        22,
+        25
+      ],
+      "active": 6615,
+      "expected": 6615,
+      "leaf": {
+        "source": "22x24x25_m6615_Q.json.gz",
+        "source_archive_sha256": "6df56ae4701caae5f20b5ce14dee238285689f44bea2be62db1e632c2643ff6f",
+        "source_published_factor_payload_sha256": "c0baf2f154e6ba173099d587d8ba13731baff0882c8dfbd9ce43f355fdfd7785",
+        "shape": [
+          22,
+          24,
+          25
+        ],
+        "active": 6615,
+        "output": "22x24x25_m6615_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "7e95ebb630355cf125b8b80b65069bc228da0a5b4e50a7d6f464c6f70faa72b4",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 3,
+      "effective_shape": [
+        24,
+        22,
+        25
+      ],
+      "active": 6615,
+      "expected": 6615,
+      "leaf": {
+        "source": "22x24x25_m6615_Q.json.gz",
+        "source_archive_sha256": "6df56ae4701caae5f20b5ce14dee238285689f44bea2be62db1e632c2643ff6f",
+        "source_published_factor_payload_sha256": "c0baf2f154e6ba173099d587d8ba13731baff0882c8dfbd9ce43f355fdfd7785",
+        "shape": [
+          22,
+          24,
+          25
+        ],
+        "active": 6615,
+        "output": "22x24x25_m6615_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "7e95ebb630355cf125b8b80b65069bc228da0a5b4e50a7d6f464c6f70faa72b4",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 4,
+      "effective_shape": [
+        24,
+        23,
+        25
+      ],
+      "active": 6698,
+      "expected": 6698,
+      "leaf": {
+        "source": "23x24x25_m6698_Q.json.gz",
+        "source_archive_sha256": "ee7c549d9a526aacf3f2be8de2c7bf0b2a5cbaa3eab8033445ad1bc0275c95e7",
+        "source_published_factor_payload_sha256": "8067079b22cbf8fcc9fc71379c4d837772ba0337d2b02cbfd77725e28bc00f79",
+        "shape": [
+          23,
+          24,
+          25
+        ],
+        "active": 6698,
+        "output": "23x24x25_m6698_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "be86fe318ec7d447f1e8cc39d449fbf939342818b89d6473bb298886dc004688",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 5,
+      "effective_shape": [
+        24,
+        23,
+        25
+      ],
+      "active": 6698,
+      "expected": 6698,
+      "leaf": {
+        "source": "23x24x25_m6698_Q.json.gz",
+        "source_archive_sha256": "ee7c549d9a526aacf3f2be8de2c7bf0b2a5cbaa3eab8033445ad1bc0275c95e7",
+        "source_published_factor_payload_sha256": "8067079b22cbf8fcc9fc71379c4d837772ba0337d2b02cbfd77725e28bc00f79",
+        "shape": [
+          23,
+          24,
+          25
+        ],
+        "active": 6698,
+        "output": "23x24x25_m6698_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "be86fe318ec7d447f1e8cc39d449fbf939342818b89d6473bb298886dc004688",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 6,
+      "effective_shape": [
+        24,
+        18,
+        25
+      ],
+      "active": 5870,
+      "expected": 5870,
+      "leaf": {
+        "source": "18x24x25-r5870.json",
+        "source_archive_sha256": "aba56906ff1ad1d822453e5258d1a8d50c8ebfd5ad8e9fcc5bf30c64c75ac688",
+        "source_published_factor_payload_sha256": null,
+        "shape": [
+          18,
+          24,
+          25
+        ],
+        "active": 5870,
+        "output": "18x24x25_m5870_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "bb0ebd535711799837abc8c24db9bba804aa058207717bce99b02d3f1513e959",
+        "denominator_lcm_bits": 4
+      }
+    },
+    {
+      "term": 7,
+      "effective_shape": [
+        24,
+        22,
+        25
+      ],
+      "active": 6615,
+      "expected": 6615,
+      "leaf": {
+        "source": "22x24x25_m6615_Q.json.gz",
+        "source_archive_sha256": "6df56ae4701caae5f20b5ce14dee238285689f44bea2be62db1e632c2643ff6f",
+        "source_published_factor_payload_sha256": "c0baf2f154e6ba173099d587d8ba13731baff0882c8dfbd9ce43f355fdfd7785",
+        "shape": [
+          22,
+          24,
+          25
+        ],
+        "active": 6615,
+        "output": "22x24x25_m6615_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "7e95ebb630355cf125b8b80b65069bc228da0a5b4e50a7d6f464c6f70faa72b4",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 8,
+      "effective_shape": [
+        24,
+        22,
+        25
+      ],
+      "active": 6615,
+      "expected": 6615,
+      "leaf": {
+        "source": "22x24x25_m6615_Q.json.gz",
+        "source_archive_sha256": "6df56ae4701caae5f20b5ce14dee238285689f44bea2be62db1e632c2643ff6f",
+        "source_published_factor_payload_sha256": "c0baf2f154e6ba173099d587d8ba13731baff0882c8dfbd9ce43f355fdfd7785",
+        "shape": [
+          22,
+          24,
+          25
+        ],
+        "active": 6615,
+        "output": "22x24x25_m6615_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "7e95ebb630355cf125b8b80b65069bc228da0a5b4e50a7d6f464c6f70faa72b4",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 9,
+      "effective_shape": [
+        24,
+        23,
+        25
+      ],
+      "active": 6698,
+      "expected": 6698,
+      "leaf": {
+        "source": "23x24x25_m6698_Q.json.gz",
+        "source_archive_sha256": "ee7c549d9a526aacf3f2be8de2c7bf0b2a5cbaa3eab8033445ad1bc0275c95e7",
+        "source_published_factor_payload_sha256": "8067079b22cbf8fcc9fc71379c4d837772ba0337d2b02cbfd77725e28bc00f79",
+        "shape": [
+          23,
+          24,
+          25
+        ],
+        "active": 6698,
+        "output": "23x24x25_m6698_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "be86fe318ec7d447f1e8cc39d449fbf939342818b89d6473bb298886dc004688",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 10,
+      "effective_shape": [
+        24,
+        22,
+        25
+      ],
+      "active": 6615,
+      "expected": 6615,
+      "leaf": {
+        "source": "22x24x25_m6615_Q.json.gz",
+        "source_archive_sha256": "6df56ae4701caae5f20b5ce14dee238285689f44bea2be62db1e632c2643ff6f",
+        "source_published_factor_payload_sha256": "c0baf2f154e6ba173099d587d8ba13731baff0882c8dfbd9ce43f355fdfd7785",
+        "shape": [
+          22,
+          24,
+          25
+        ],
+        "active": 6615,
+        "output": "22x24x25_m6615_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "7e95ebb630355cf125b8b80b65069bc228da0a5b4e50a7d6f464c6f70faa72b4",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 11,
+      "effective_shape": [
+        24,
+        23,
+        25
+      ],
+      "active": 6698,
+      "expected": 6698,
+      "leaf": {
+        "source": "23x24x25_m6698_Q.json.gz",
+        "source_archive_sha256": "ee7c549d9a526aacf3f2be8de2c7bf0b2a5cbaa3eab8033445ad1bc0275c95e7",
+        "source_published_factor_payload_sha256": "8067079b22cbf8fcc9fc71379c4d837772ba0337d2b02cbfd77725e28bc00f79",
+        "shape": [
+          23,
+          24,
+          25
+        ],
+        "active": 6698,
+        "output": "23x24x25_m6698_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "be86fe318ec7d447f1e8cc39d449fbf939342818b89d6473bb298886dc004688",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 12,
+      "effective_shape": [
+        24,
+        23,
+        25
+      ],
+      "active": 6698,
+      "expected": 6698,
+      "leaf": {
+        "source": "23x24x25_m6698_Q.json.gz",
+        "source_archive_sha256": "ee7c549d9a526aacf3f2be8de2c7bf0b2a5cbaa3eab8033445ad1bc0275c95e7",
+        "source_published_factor_payload_sha256": "8067079b22cbf8fcc9fc71379c4d837772ba0337d2b02cbfd77725e28bc00f79",
+        "shape": [
+          23,
+          24,
+          25
+        ],
+        "active": 6698,
+        "output": "23x24x25_m6698_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "be86fe318ec7d447f1e8cc39d449fbf939342818b89d6473bb298886dc004688",
+        "denominator_lcm_bits": 22
+      }
+    },
+    {
+      "term": 13,
+      "effective_shape": [
+        24,
+        18,
+        25
+      ],
+      "active": 5870,
+      "expected": 5870,
+      "leaf": {
+        "source": "18x24x25-r5870.json",
+        "source_archive_sha256": "aba56906ff1ad1d822453e5258d1a8d50c8ebfd5ad8e9fcc5bf30c64c75ac688",
+        "source_published_factor_payload_sha256": null,
+        "shape": [
+          18,
+          24,
+          25
+        ],
+        "active": 5870,
+        "output": "18x24x25_m5870_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "bb0ebd535711799837abc8c24db9bba804aa058207717bce99b02d3f1513e959",
+        "denominator_lcm_bits": 4
+      }
+    },
+    {
+      "term": 14,
+      "effective_shape": [
+        24,
+        23,
+        25
+      ],
+      "active": 6698,
+      "expected": 6698,
+      "leaf": {
+        "source": "23x24x25_m6698_Q.json.gz",
+        "source_archive_sha256": "ee7c549d9a526aacf3f2be8de2c7bf0b2a5cbaa3eab8033445ad1bc0275c95e7",
+        "source_published_factor_payload_sha256": "8067079b22cbf8fcc9fc71379c4d837772ba0337d2b02cbfd77725e28bc00f79",
+        "shape": [
+          23,
+          24,
+          25
+        ],
+        "active": 6698,
+        "output": "23x24x25_m6698_Q_D41-pinned-leaf.txt.gz",
+        "sha256_uncompressed": "be86fe318ec7d447f1e8cc39d449fbf939342818b89d6473bb298886dc004688",
+        "denominator_lcm_bits": 22
+      }
+    }
+  ]
+}

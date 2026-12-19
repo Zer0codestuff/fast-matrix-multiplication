@@ -1,0 +1,108 @@
+{
+  "source": "FMM-A443-first-hard-three-direction-export-wu-02-export.json",
+  "candidate": 2,
+  "keep_rank": true,
+  "require_all_classes": true,
+  "grade": "any",
+  "groups": [
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 144115188075855872,
+      "ref": 274894684168,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 145241096572633088,
+      "ref": 274894684168,
+      "dimension": 0,
+      "size": 1
+    },
+    {
+      "grade": 2,
+      "axis": 0,
+      "center": 144115188075855872,
+      "ref": 4398046511232,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 2,
+      "axis": 0,
+      "center": 145241088519569408,
+      "ref": 4398046511232,
+      "dimension": 0,
+      "size": 1
+    },
+    {
+      "grade": 3,
+      "axis": 0,
+      "center": 144115188075855872,
+      "ref": 4672941195400,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 3,
+      "axis": 0,
+      "center": 180143985094819968,
+      "ref": 4672941195400,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 3,
+      "axis": 0,
+      "center": 4755801206503260160,
+      "ref": 4398046511112,
+      "dimension": 2,
+      "size": 4
+    },
+    {
+      "grade": 4,
+      "axis": 0,
+      "center": 4611688767206473728,
+      "ref": 4398046511232,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 4,
+      "axis": 0,
+      "center": 4612814667650187264,
+      "ref": 256,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 4,
+      "axis": 0,
+      "center": 4755804024001806336,
+      "ref": 128,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 6,
+      "axis": 1,
+      "center": 4398046511232,
+      "ref": 4755803955282329600,
+      "dimension": 1,
+      "size": 2
+    }
+  ],
+  "dictionary": 135,
+  "slots": 41,
+  "target_rank": 27,
+  "ambient_rank": 47,
+  "variables": 5370,
+  "cnf": 8927,
+  "xors": 1350,
+  "status": "incomplete",
+  "witness": null,
+  "elapsed": 34.04862074999255,
+  "scope": "Complete three-dimensional exterior quotient model. Affine stars parameterize every actual atom; minimal exterior support is a matching within each coset since differences in the same class can be taken into S. Three binary grade equations hold across all opposite-mode coefficients. A433 excludes the three coordinate pair planes, and when exactly one available class lies outside such a plane, it cannot be absorbable into a rank-one anchor. Any positive expands and checks the full multiplication tensor."
+}

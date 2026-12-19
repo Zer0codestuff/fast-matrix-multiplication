@@ -1,0 +1,88 @@
+{
+  "source": "FMM-A449-equal-rank-mixed-seed-export-vw-01-export.json",
+  "candidate": 1,
+  "keep_rank": true,
+  "require_all_classes": false,
+  "force_classes": [
+    0,
+    1
+  ],
+  "grade": "any",
+  "groups": [
+    {
+      "grade": 0,
+      "axis": 0,
+      "center": 1125899906842624,
+      "ref": 137438953472,
+      "dimension": 3,
+      "size": 8
+    },
+    {
+      "grade": 0,
+      "axis": 1,
+      "center": 137438953472,
+      "ref": 2199023255552,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 2753074036736,
+      "ref": 137438953472,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 1,
+      "axis": 0,
+      "center": 1126449662656512,
+      "ref": 137438953472,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 1,
+      "axis": 1,
+      "center": 137438953472,
+      "ref": 2748779069440,
+      "dimension": 4,
+      "size": 16
+    },
+    {
+      "grade": 2,
+      "axis": 0,
+      "center": 549755813888,
+      "ref": 137438953472,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 2,
+      "axis": 0,
+      "center": 576461302059237376,
+      "ref": 137438953472,
+      "dimension": 1,
+      "size": 2
+    },
+    {
+      "grade": 2,
+      "axis": 1,
+      "center": 137438953472,
+      "ref": 549755813888,
+      "dimension": 4,
+      "size": 16
+    }
+  ],
+  "dictionary": 95,
+  "slots": 15,
+  "target_rank": 13,
+  "ambient_rank": 18,
+  "variables": 1450,
+  "cnf": 2483,
+  "xors": 273,
+  "status": "unsat",
+  "witness": null,
+  "elapsed": 2.1414374159940053,
+  "scope": "Every exterior atom belongs to a verified complete affine star. In a shortest cover with minimum exterior count the atoms in each coset are a matching, since their same-star differences are inside S. One affine parameter vector per star suffices. Shared outside quotient equation says sums of opposite-mode coefficient words in the three nonzero classes coincide. The previously excluded original pair-only cover forces at least one atom of the new class. Any positive is reexpanded to the full binary multiplication tensor."
+}

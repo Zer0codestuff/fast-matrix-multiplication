@@ -1,0 +1,116 @@
+{
+  "source_certificate": "16x17x17_m2401_Q_B-E35-previous-triple-gauge-with-C4x3-same-masks-arithmetic-input-certificate.json",
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "results": [
+    {
+      "mode": "same_masks_no_gauge",
+      "rank": 2522,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 6146,
+          "scalings": 419,
+          "inputs_reached": 264,
+          "transpose": 0,
+          "linear": 6565
+        },
+        {
+          "phase": 1,
+          "additions": 6369,
+          "scalings": 461,
+          "inputs_reached": 281,
+          "transpose": 0,
+          "linear": 6830
+        },
+        {
+          "phase": 2,
+          "additions": 6067,
+          "scalings": 723,
+          "inputs_reached": 252,
+          "transpose": 2270,
+          "linear": 9060
+        }
+      ],
+      "linear": 22455,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2522,
+        "nonzeros": 176836,
+        "hole_coordinates": [
+          152,
+          281,
+          205
+        ],
+        "denominator": 1360800,
+        "bound": 20265679947,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2401_Q_B-E35-previous-triple-gauge-with-C4x3-same-masks-arithmetic-input-same_masks_no_gauge.txt.gz",
+      "sha256_uncompressed": "ae1be4b85ac271c523b056c4e2d57a56a8029ad368160f8131b0fb072ae92190"
+    },
+    {
+      "mode": "structured_gauge",
+      "rank": 2401,
+      "phases": [
+        {
+          "phase": 0,
+          "additions": 6372,
+          "scalings": 439,
+          "inputs_reached": 264,
+          "transpose": 0,
+          "linear": 6811
+        },
+        {
+          "phase": 1,
+          "additions": 6345,
+          "scalings": 430,
+          "inputs_reached": 281,
+          "transpose": 0,
+          "linear": 6775
+        },
+        {
+          "phase": 2,
+          "additions": 6259,
+          "scalings": 711,
+          "inputs_reached": 252,
+          "transpose": 2149,
+          "linear": 9119
+        }
+      ],
+      "linear": 22705,
+      "verified_exact": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2401,
+        "nonzeros": 186259,
+        "hole_coordinates": [
+          152,
+          281,
+          205
+        ],
+        "denominator": 1360800,
+        "bound": 18328530666,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "16x17x17_m2401_Q_B-E35-previous-triple-gauge-with-C4x3-same-masks-arithmetic-input-structured_gauge.txt.gz",
+      "sha256_uncompressed": "22a98e8b55767c88f1c979f4b9d74fd29ede286c52206657a7b61cbd2a968fc7"
+    }
+  ],
+  "scope": "matched same projected tensor and structured native E35 DAG, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 7.447921999992104
+}

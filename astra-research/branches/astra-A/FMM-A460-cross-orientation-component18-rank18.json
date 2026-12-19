@@ -1,0 +1,34 @@
+{
+  "source": "FMM-A458-cross-component18-core-structure.json",
+  "sha256": "7668c5cfa6e26e3ef81fd9514126c27419de6980a78171352f722181c0bd1367",
+  "M3_multiplicity2_verified": true,
+  "rank15_reference": "https://doi.org/10.1515/dma-2026-0015",
+  "core_W_basis": [
+    64,
+    32,
+    16,
+    8,
+    4,
+    2
+  ],
+  "extra_W_basis": [
+    128,
+    1
+  ],
+  "extra_rankone": [
+    {
+      "u": 12,
+      "w": 128
+    },
+    {
+      "u": 6,
+      "w": 1
+    },
+    {
+      "u": 1,
+      "w": 1
+    }
+  ],
+  "full_rank": 18,
+  "scope": "The 18-term component has a slice basis consisting of the rank-15 <3,2,3> core and three independent scalar slices. Their W support is a two-dimensional complement to the six-dimensional core. Delete three actual outside-V factors and then project W onto core along this complement, which kills all modified scalar slices independently of how V was projected. Gives rank at least 18, original construction attains."
+}

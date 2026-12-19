@@ -1,0 +1,109 @@
+{
+  "shape": [
+    31,
+    31,
+    33
+  ],
+  "rank": 14576,
+  "source_cert": "31x31x33_m14576_Q_odd_LITA_E39-double-AB-fill-certificate.json",
+  "source_archive": "31x31x33_m14576_Q_odd_LITA_E39-double-AB-fill.txt.gz",
+  "source_sha256": "31904bfcee6dc442a8454731312018ebdb0c896881ac54222cfa6452f086ff6c",
+  "linear": 118434,
+  "cutlists": [
+    [
+      3
+    ],
+    [
+      3
+    ]
+  ],
+  "appended_cubic_pivots": 0,
+  "independent_cubic_pair_checks": 0,
+  "exact_output_checks": 3069,
+  "selected": {
+    "linear": 118434,
+    "scales": [
+      true,
+      true,
+      false
+    ],
+    "output_ops": {
+      "S": 2012,
+      "A": 46592
+    },
+    "direct": [
+      34137,
+      35693,
+      35051
+    ]
+  },
+  "physical_compilation_records": [
+    {
+      "leg": 0,
+      "pivots": 15,
+      "ghost_rows": 1,
+      "fill": 30,
+      "chosen": [
+        false,
+        true
+      ],
+      "direct": 34411,
+      "recipes": [
+        [
+          36794,
+          false,
+          false
+        ],
+        [
+          34411,
+          false,
+          true
+        ],
+        [
+          37082,
+          true,
+          false
+        ],
+        [
+          34570,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "leg": 1,
+      "pivots": 16,
+      "ghost_rows": 1,
+      "fill": 31,
+      "chosen": [
+        false,
+        true
+      ],
+      "direct": 35957,
+      "recipes": [
+        [
+          37849,
+          false,
+          false
+        ],
+        [
+          35957,
+          false,
+          true
+        ],
+        [
+          38142,
+          true,
+          false
+        ],
+        [
+          36116,
+          true,
+          true
+        ]
+      ]
+    }
+  ],
+  "seconds": 5.477547958027571
+}

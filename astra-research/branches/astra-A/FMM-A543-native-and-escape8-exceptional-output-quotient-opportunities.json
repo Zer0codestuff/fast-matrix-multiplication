@@ -1,0 +1,110 @@
+{
+  "source": "FMM-A467-local-mm-core-physical-gauge-orbits.json",
+  "family": 18,
+  "repeated_line_witnesses": [],
+  "exceptional_plane_optima": [
+    {
+      "orbit": 0,
+      "representative": [
+        1,
+        2,
+        8
+      ],
+      "kill": 3,
+      "source": "native-0",
+      "actual_plane": [
+        264,
+        288,
+        320
+      ]
+    },
+    {
+      "orbit": 1,
+      "representative": [
+        3,
+        9,
+        16
+      ],
+      "kill": 0,
+      "source": null,
+      "actual_plane": null
+    },
+    {
+      "orbit": 2,
+      "representative": [
+        4,
+        9,
+        16
+      ],
+      "kill": 3,
+      "source": "native-0",
+      "actual_plane": [
+        4,
+        72,
+        435
+      ]
+    },
+    {
+      "orbit": 3,
+      "representative": [
+        2,
+        12,
+        16
+      ],
+      "kill": 3,
+      "source": "native-0",
+      "actual_plane": [
+        136,
+        176,
+        448
+      ]
+    },
+    {
+      "orbit": 4,
+      "representative": [
+        13,
+        32,
+        66
+      ],
+      "kill": 3,
+      "source": "native-0",
+      "actual_plane": [
+        18,
+        328,
+        385
+      ]
+    },
+    {
+      "orbit": 5,
+      "representative": [
+        22,
+        97,
+        129
+      ],
+      "kill": 3,
+      "source": "native-0",
+      "actual_plane": [
+        265,
+        322,
+        368
+      ]
+    },
+    {
+      "orbit": 6,
+      "representative": [
+        17,
+        96,
+        132
+      ],
+      "kill": 3,
+      "source": "native-0",
+      "actual_plane": [
+        50,
+        136,
+        385
+      ]
+    }
+  ],
+  "exceptional_rank10_witnesses": [],
+  "scope": "Each seed independently reexpands the full core. Any repeated output gives an exact rank\u226413 one-line quotient; any 5 or more outputs in a 3-space gives rank\u226410 for that quotient. All seven exceptional binary GL3\u00d7GL3 and transpose classes independently orbit-recreated in Python; finite seed family only."
+}

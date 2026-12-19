@@ -1,0 +1,44 @@
+{
+  "source": "FMM-A305-D32-alt1-exact-minimum-local-ternary-TERNARY-EXACT-0.json",
+  "m": 313,
+  "modes": [
+    {
+      "fixed_axis": "u",
+      "blocks": {
+        "1": 300,
+        "2": 3,
+        "3": 1,
+        "4": 1
+      },
+      "columns": 337,
+      "rank_exact": 337,
+      "nullity": 0,
+      "relations": []
+    },
+    {
+      "fixed_axis": "v",
+      "blocks": {
+        "1": 298,
+        "2": 6,
+        "3": 1
+      },
+      "columns": 331,
+      "rank_exact": 331,
+      "nullity": 0,
+      "relations": []
+    },
+    {
+      "fixed_axis": "w",
+      "blocks": {
+        "1": 254,
+        "2": 28,
+        "3": 1
+      },
+      "columns": 375,
+      "rank_exact": 375,
+      "nullity": 0,
+      "relations": []
+    }
+  ],
+  "scope": "All simultaneous independent Q rebases on each exact same-factor group, then elimination via dependence of pair columns in the two opposite axes. A possible pair dependence corresponds exactly to a global dyad relation with split semisimple coefficient matrices in all blocks. Does not cover changing which slots share a factor, mixed-axis states or general rank reductions."
+}

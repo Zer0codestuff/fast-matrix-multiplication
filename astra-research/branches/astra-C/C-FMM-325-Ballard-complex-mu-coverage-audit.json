@@ -1,0 +1,365 @@
+{
+  "generic": [
+    {
+      "identity_constant": 1,
+      "identity_terms": 28,
+      "mu": "mu",
+      "order": 3,
+      "signs": "1,-1",
+      "special": "default",
+      "bad_squarefree": "mu*(mu + 1)*(mu**2 - mu + 1)",
+      "minor": "342764853755904*mu**13/(mu + 1)**14",
+      "matrix_chart": {
+        "P_basis": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Q_basis": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "free": [
+          60,
+          62,
+          67,
+          69,
+          71,
+          72,
+          74,
+          76,
+          79,
+          81,
+          83,
+          100,
+          102,
+          103,
+          104,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          121,
+          122,
+          123,
+          125,
+          128,
+          130,
+          131,
+          132,
+          135
+        ]
+      }
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 36,
+      "mu": "mu",
+      "order": 2,
+      "signs": "1,1",
+      "special": "default",
+      "bad_squarefree": "mu*(mu - 2)*(mu + 1)*(2*mu - 1)*(mu**2 - mu + 1)/2",
+      "minor": "-286654464*sqrt(3)*I*mu**12*(mu - 2)**13*(2*mu - 1)/(mu + 1)**13",
+      "matrix_chart": {
+        "P_basis": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Q_basis": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "free": [
+          60,
+          62,
+          67,
+          69,
+          71,
+          72,
+          74,
+          76,
+          79,
+          81,
+          83,
+          100,
+          102,
+          103,
+          104,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          121,
+          122,
+          123,
+          125,
+          128,
+          130,
+          131,
+          132,
+          135
+        ]
+      }
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 34,
+      "mu": "mu",
+      "order": 2,
+      "signs": "1,-1",
+      "special": "default",
+      "bad_squarefree": "mu*(mu + 1)*(mu**2 - mu + 1)",
+      "minor": "457019805007872*mu**22/(mu + 1)**12",
+      "matrix_chart": {
+        "P_basis": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Q_basis": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "free": [
+          60,
+          62,
+          67,
+          69,
+          71,
+          72,
+          74,
+          76,
+          79,
+          81,
+          83,
+          100,
+          102,
+          103,
+          104,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          121,
+          122,
+          123,
+          125,
+          128,
+          130,
+          131,
+          132,
+          135
+        ]
+      }
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 36,
+      "mu": "mu",
+      "order": 3,
+      "signs": "1,1",
+      "special": "default",
+      "bad_squarefree": "mu*(mu - 2)*(mu + 1)*(2*mu - 1)*(mu**2 - mu + 1)/2",
+      "minor": "-859963392*sqrt(3)*I*mu**12*(mu - 2)*(2*mu - 1)**12/(mu + 1)**13",
+      "matrix_chart": {
+        "P_basis": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "Q_basis": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "free": [
+          60,
+          62,
+          67,
+          69,
+          71,
+          72,
+          74,
+          76,
+          79,
+          81,
+          83,
+          100,
+          102,
+          103,
+          104,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          121,
+          122,
+          123,
+          125,
+          128,
+          130,
+          131,
+          132,
+          135
+        ]
+      }
+    }
+  ],
+  "exceptional": [
+    {
+      "identity_constant": 1,
+      "identity_terms": 2,
+      "mu": "1/2",
+      "order": 3,
+      "signs": "1,1",
+      "special": "default"
+    },
+    {
+      "linear_inconsistent": true,
+      "identity_constant": 1,
+      "identity_terms": 4,
+      "mu": "2",
+      "order": 2,
+      "signs": "1,1",
+      "special": "bothzero"
+    },
+    {
+      "linear_inconsistent": true,
+      "identity_constant": 1,
+      "identity_terms": 4,
+      "mu": "1/2",
+      "order": 3,
+      "signs": "1,1",
+      "special": "bothzero"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 36,
+      "mu": "1/2 - sqrt(3)*I/2",
+      "order": 3,
+      "signs": "1,1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 36,
+      "mu": "1/2",
+      "order": 2,
+      "signs": "1,1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 36,
+      "mu": "2",
+      "order": 3,
+      "signs": "1,1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 28,
+      "mu": "1/2 + sqrt(3)*I/2",
+      "order": 3,
+      "signs": "1,-1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 24,
+      "mu": "1/2 + sqrt(3)*I/2",
+      "order": 2,
+      "signs": "1,-1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 76,
+      "mu": "1/2 - sqrt(3)*I/2",
+      "order": 2,
+      "signs": "1,1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 36,
+      "mu": "1/2 - sqrt(3)*I/2",
+      "order": 3,
+      "signs": "1,-1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 3,
+      "mu": "1/2",
+      "order": 3,
+      "signs": "1,1",
+      "special": "Dzero"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 34,
+      "mu": "1/2 - sqrt(3)*I/2",
+      "order": 2,
+      "signs": "1,-1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 36,
+      "mu": "1/2 + sqrt(3)*I/2",
+      "order": 2,
+      "signs": "1,1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 3,
+      "mu": "2",
+      "order": 2,
+      "signs": "1,1",
+      "special": "Dzero"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 2,
+      "mu": "2",
+      "order": 2,
+      "signs": "1,1",
+      "special": "default"
+    },
+    {
+      "identity_constant": 1,
+      "identity_terms": 71,
+      "mu": "1/2 + sqrt(3)*I/2",
+      "order": 3,
+      "signs": "1,1",
+      "special": "default"
+    }
+  ],
+  "all_certificates_independently_replayed": true
+}

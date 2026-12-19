@@ -1,0 +1,1119 @@
+{
+  "exact_plans": {
+    "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz": {
+      "shape": [
+        2,
+        6,
+        12
+      ],
+      "rank": 111,
+      "source": "2x6x12_r111-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r12/2x6x12-r111.json",
+      "source_sha256": "f439e3860a07a5365c7afd56ea63c95feaa43f8d0a8efbf359cc7af260fc90ad",
+      "archive": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "2eb2a9aa26742ff59b7f98ab933ba507be1e255f6f14baba6d0cc3288d41309b"
+    },
+    "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz": {
+      "shape": [
+        2,
+        7,
+        12
+      ],
+      "rank": 128,
+      "source": "2x7x12_r128-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r12/2x7x12-r128.json",
+      "source_sha256": "4676ae77f4b00a4427bc851aeba801d8128398fb510d90a20974f8b33a48db28",
+      "archive": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "3e89610a2479accd41e9984126fcdcf7f1037691c4339380fa001a01ec0fd6d6"
+    },
+    "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz": {
+      "shape": [
+        2,
+        8,
+        12
+      ],
+      "rank": 144,
+      "source": "2x8x12_r144-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r12/2x8x12-r144.json",
+      "source_sha256": "392cbc2572a47f2440a3a467983d90f3e5ecb5596edad0cd8647439bc05c7474",
+      "archive": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "f6ce0e0b5242828c39525d4b0368c378b6792da9eb06faa587cc9d3df04cceee"
+    },
+    "6x36x37_m4593_Q_B-C-lower76-upper-anchor-strip.txt.gz": {
+      "shape": [
+        6,
+        36,
+        37
+      ],
+      "archive": "6x36x37_m4593_Q_B-C-lower76-upper-anchor-strip.txt.gz",
+      "rank": 4593,
+      "sha256_uncompressed": "6583504a0e679cf225997d1cb39376349b0f18e95dd010b538b6f097bdb079e6",
+      "outer_exact_entries": 2916,
+      "partitions": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          12,
+          12,
+          12
+        ],
+        [
+          7,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      ],
+      "outer_shape": [
+        3,
+        3,
+        6
+      ],
+      "leaves": [
+        {
+          "term": 0,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 1,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 2,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 3,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 4,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 5,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 6,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 7,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 8,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 9,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 10,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 11,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 12,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 13,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 14,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 15,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 16,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 17,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 18,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 19,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 20,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 21,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 22,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 23,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 24,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 25,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 26,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 27,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 28,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 29,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 30,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 31,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 32,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 33,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 34,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 35,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 36,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 37,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        },
+        {
+          "term": 38,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 39,
+          "source": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            6
+          ],
+          "count": 111
+        }
+      ]
+    },
+    "6x36x43_m5264_Q_B-C-lower76-upper-anchor-strip.txt.gz": {
+      "shape": [
+        6,
+        36,
+        43
+      ],
+      "archive": "6x36x43_m5264_Q_B-C-lower76-upper-anchor-strip.txt.gz",
+      "rank": 5264,
+      "sha256_uncompressed": "c1716957ef3c2b44c8799ce5d360414f89bd683faf6dabdcc833575b22554130",
+      "outer_exact_entries": 2916,
+      "partitions": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          12,
+          12,
+          12
+        ],
+        [
+          8,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      ],
+      "outer_shape": [
+        3,
+        3,
+        6
+      ],
+      "leaves": [
+        {
+          "term": 0,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 1,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 2,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 3,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 4,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 5,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 6,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 7,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 8,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 9,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 10,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 11,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 12,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 13,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 14,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 15,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 16,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 17,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 18,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 19,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 20,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 21,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 22,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 23,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 24,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 25,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 26,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 27,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 28,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 29,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 30,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 31,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 32,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 33,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 34,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 35,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 36,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 37,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        },
+        {
+          "term": 38,
+          "source": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            8
+          ],
+          "count": 144
+        },
+        {
+          "term": 39,
+          "source": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+          "shape": [
+            2,
+            12,
+            7
+          ],
+          "count": 128
+        }
+      ]
+    },
+    "36x43x43_m30943_Q_B-C-lower76-upper-anchor-three-block-split.txt.gz": {
+      "shape": [
+        36,
+        43,
+        43
+      ],
+      "archive": "36x43x43_m30943_Q_B-C-lower76-upper-anchor-three-block-split.txt.gz",
+      "rank": 30943,
+      "sha256_uncompressed": "2f3c48bed2d53483afd41d01e2f196b48d381427376458c5f9ae3e410e8e1b61",
+      "sources": [
+        {
+          "source": "36x37x37_m21086_Q_odd_LITA_successive_defect_fill.txt.gz",
+          "physical_leaf": [
+            36,
+            37,
+            37
+          ],
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "rank": 21086
+        },
+        {
+          "source": "6x36x37_m4593_Q_B-C-lower76-upper-anchor-strip.txt.gz",
+          "physical_leaf": [
+            36,
+            37,
+            6
+          ],
+          "offset": [
+            0,
+            0,
+            37
+          ],
+          "rank": 4593
+        },
+        {
+          "source": "6x36x43_m5264_Q_B-C-lower76-upper-anchor-strip.txt.gz",
+          "physical_leaf": [
+            36,
+            6,
+            43
+          ],
+          "offset": [
+            0,
+            37,
+            0
+          ],
+          "rank": 5264
+        }
+      ]
+    }
+  },
+  "target_archives": [
+    "36x43x43_m30943_Q_B-C-lower76-upper-anchor-three-block-split.txt.gz"
+  ],
+  "all_checked": [
+    {
+      "archive": "2x6x12_m111_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        6,
+        12
+      ],
+      "rank": 111,
+      "nonzeros": 1148,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 1,
+      "bound": 112,
+      "equations": 20736,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "2x7x12_m128_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        7,
+        12
+      ],
+      "rank": 128,
+      "nonzeros": 2346,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 1,
+      "bound": 256,
+      "equations": 28224,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "2x8x12_m144_Q_B-pinned-band-leaf.txt.gz",
+      "shape": [
+        2,
+        8,
+        12
+      ],
+      "rank": 144,
+      "nonzeros": 6808,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 1,
+      "bound": 2223,
+      "equations": 36864,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "6x36x37_m4593_Q_B-C-lower76-upper-anchor-strip.txt.gz",
+      "shape": [
+        6,
+        36,
+        37
+      ],
+      "rank": 4593,
+      "nonzeros": 571254,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 64,
+      "bound": 4952032,
+      "equations": 63872064,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "6x36x43_m5264_Q_B-C-lower76-upper-anchor-strip.txt.gz",
+      "shape": [
+        6,
+        36,
+        43
+      ],
+      "rank": 5264,
+      "nonzeros": 1493328,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 64,
+      "bound": 27964896,
+      "equations": 86266944,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "36x43x43_m30943_Q_B-C-lower76-upper-anchor-three-block-split.txt.gz",
+      "shape": [
+        36,
+        43,
+        43
+      ],
+      "rank": 30943,
+      "nonzeros": 4114348,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 14391705600,
+      "bound": 9719210241891840,
+      "equations": 4430766096,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "36x37x37_m21086_Q_odd_LITA_successive_defect_fill.txt.gz",
+      "shape": [
+        36,
+        37,
+        37
+      ],
+      "rank": 21086,
+      "nonzeros": 2049766,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 14391705600,
+      "bound": 2317196259171840,
+      "equations": 2428912656,
+      "violations": 0,
+      "block_trials": 3
+    }
+  ],
+  "seconds": 79.0592159999942
+}

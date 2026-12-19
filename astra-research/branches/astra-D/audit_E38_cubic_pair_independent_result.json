@@ -1,0 +1,108 @@
+{
+  "formal_identities": [
+    {
+      "pivot": [
+        "tri",
+        [
+          2,
+          0,
+          1
+        ],
+        1
+      ],
+      "coefficient_rows": 48,
+      "rational_pair_matrix_rank": 13
+    },
+    {
+      "pivot": [
+        "tri",
+        [
+          1,
+          0,
+          2
+        ],
+        1
+      ],
+      "coefficient_rows": 48,
+      "rational_pair_matrix_rank": 13
+    }
+  ],
+  "cohort_samples": [
+    [
+      [
+        3
+      ],
+      84
+    ],
+    [
+      [
+        4
+      ],
+      83
+    ],
+    [
+      [
+        5
+      ],
+      83
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      172
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      172
+    ],
+    [
+      [
+        4,
+        5
+      ],
+      170
+    ]
+  ],
+  "cubic_pivot_scope_checks": 52668,
+  "exact_physical_deltas": [
+    {
+      "shape": [
+        29,
+        32,
+        33
+      ],
+      "products_before": 14489,
+      "products_after": 14487,
+      "cuts": [
+        3,
+        4,
+        5
+      ],
+      "numerically_changed_nonpivots": 26,
+      "exact_sparse_pair_rows": 1024
+    },
+    {
+      "shape": [
+        53,
+        58,
+        59
+      ],
+      "products_before": 76472,
+      "products_after": 76452,
+      "cuts": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "numerically_changed_nonpivots": 180,
+      "exact_sparse_pair_rows": 11184
+    }
+  ]
+}

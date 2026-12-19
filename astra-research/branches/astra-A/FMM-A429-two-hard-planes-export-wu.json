@@ -1,0 +1,50 @@
+{
+  "source": "FMM-A425-third-coset-circuit-saturation-wu.json",
+  "pair": "wu",
+  "summary": {
+    "exported": 2
+  },
+  "cases": [
+    {
+      "candidate": 7,
+      "origins": [
+        [
+          11,
+          13
+        ]
+      ],
+      "status": "exported",
+      "slots": 19,
+      "target_rank": 12,
+      "quotient_dim": 6,
+      "quotient_classes": 38,
+      "augmented_dyads": 70,
+      "old_core_components": 2,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0018787499866448343
+    },
+    {
+      "candidate": 8,
+      "origins": [
+        [
+          10,
+          11
+        ]
+      ],
+      "status": "exported",
+      "slots": 41,
+      "target_rank": 27,
+      "quotient_dim": 13,
+      "quotient_classes": 91,
+      "augmented_dyads": 127,
+      "old_core_components": 7,
+      "bases": 0,
+      "flags": 0,
+      "elapsed": 0.0033052499929908663
+    }
+  ],
+  "witness": null,
+  "elapsed": 0.46803345798980445,
+  "scope": "Saturated two-dimensional exterior extension has exactly four affine classes. Test the full union without requiring all three external cosets to be used. Only one original component group can merge via the two common exterior directions and their cross-coset relation; all other saturated components keep the A390 lower bound. Exact quotient flags in merged component or explicit cutoff. Empty third classes use the prior exact named-pair proof. Any positive reexpands the full tensor before being accepted."
+}

@@ -1,0 +1,19 @@
+# C452 · Due eccezioni nel tipo duali×campo: tre sottocasi centrali esclusi
+
+F=⟨P,Q,n⟩, con le notazioni C361; D/n ha coordinate h,X,Y, ν=β_n=x₂⊗y₁, β_P=2h²+x₁⊗y₁+x₂⊗y₂ e β_Q=y₁⊗x₁+y₂⊗x₂. Quattro ordinarie. Alder–Strassen rango≥4 su F e l'eliminazione C186 danno h_out≤2. Una binaria ha uscita nel complemento F^⊥; una tripla (gamba media) o un cubo ha uscita la cui valutazione su F è multiplo nonzero del nodo centrale. Quindi un cubo o tripla con uscita in F non può vedere n, che è radicale.
+
+## h_out=0, e h_out=1 con eccezioni binarie
+
+Se tutti i cubi annullano n, le sole due eccezioni devono dare nI=n e n²=0; come C449 le loro uscite sono entrambe proporzionali a n e quindi sono binarie. Ogni binaria così ha un fattore che annulla F+D. Quando h_out=0, tutti i cubi annullano sia n sia D; allora la slice β_I di rango5 non può venire da quattro ordinarie.
+
+Per h_out=1, se i cubi vedono n, e assumendo entrambe le eccezioni binarie, le binarie hanno forzatamente uscite in F (perché F+w₀ con w₀ che vede n, mentre le binarie non vedono F). Dunque ancora sono sul radicale e muoiono su F+D; i cubi su F×D×D si cancellano come C450 usando n al posto di r, con n²=0. Segue la stessa contraddizione rank5.
+
+Rimane h_out=1 e nessun cubo che vede n: le binarie sono sul radicale, e i cubi sulla slice f∈F danno al più un aggiornamento u_f ζ², con una sola ζ su D (tutte le loro forme, a scala, giacciono in F+w₀). La slice n resta pura. S_I=β_I−u_Iζ² ha rango≥4, quindi esattamente4 e le due famiglie delle quattro gambe sono indipendenti. Poiché S_I è simmetrica, i due kernel ordinari su D/n coincidono e sono una retta r. Per Q, allora β_Q(r,·)=u_Q ζ(r)ζ=β_Q(·,r); i due covettori appartengono a X e Y disgiunti, perciò zero e r∥h. Da P, β_P(r,·)=2h a scala nonzero, quindi ζ∥h, u_Q=0. Segue S_P=x₁⊗y₁+x₂⊗y₂, S_Q=y₁⊗x₁+y₂⊗x₂, S_n=x₂⊗y₁. S_P e S_Q usano due coppie ciascuna, disgiunte. S_n ha sinistra in X e deve essere una delle due di S_P, ma sottrarre qualsiasi multiplo di x₂⊗y₁ non diminuisce il rango di S_P. Contraddizione. Dunque con h_out=1 occorre almeno una tripla e cubi che vedano n.
+
+## h_out=2, separazione 3+3 (duale+campo)
+
+Se h_out=2, ci sono esattamente sei contributi centrali nonzero e lo span delle uscite ha dim5, il kernel unico contiene il quadrato entrywise dei valori su n, nonzero. Le argomentazioni C358 per usare nQ=PQ=0 separano ogni nodo in duale o campo (la dimensione «6» o «5» non entra in quel passaggio). Se ci sono soltanto tre termini duali, i loro quadrati sono necessariamente indipendenti perché la moltiplicazione duale ha rango3. Quindi ciascuna delle tre uscite sta nella componente duale. I soli termini che possono vedere n sono allora le binarie; per nI≠0 e n²=0 ne occorrono entrambe, con uscite n. Il terzo prodotto duale è un cubo puro, in F. I tre prodotti sul campo sono cubi con centrale q. Scrivi w_i le restrizioni delle tre forme normalizzate a D e c_i i loro pesi; ∑ c_i=1 e ∑ c_i w_i=0 (dai coefficienti di Q², l'uscita è Q). I w_i generano un piano: tutto il difetto h_out=2 viene dai tre cubi sul campo e la restrizione a D ha kernel F. Quindi H=∑ c_i w_i² ha rango2 con supporto comune U (in una matrice 2×3 di rango2, il kernel è la retta dei c_i e non è isotropo per il bilineare con pesi c_i^{-1}, per ∑c_i=1).
+
+Le ordinarie danno β_P e β_n pure, S_Q=β_Q−H. Se lo span delle quattro sinistre ordinarie avesse dim3, sarebbe ⟨h,X⟩, il supporto di β_P rank3. Allora S_Q si annulla in prima gamba su Y (vettori), perciò H(Y,·)=β_Q(Y,·) ha immagine X tutta dim2. Ne segue U=X; ma H con sinistra X si annulla su Y, assurdo. Dualmente le destre sono indipendenti. Dunque la coppia β_n deve essere fra le tre di β_P (dal supporto sinistro), ma sottrarla non riduce il rango di β_P. Contraddizione.
+
+Restano h_out=1 con almeno una tripla (cubi vedono n) e h_out=2 con partizioni 4+2,5+1. Nessuna chiusura del tipo duale intero qui.

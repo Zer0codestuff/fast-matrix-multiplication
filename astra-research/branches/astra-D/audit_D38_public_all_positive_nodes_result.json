@@ -1,0 +1,799 @@
+[
+  {
+    "source_id": 1,
+    "source": {
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "rank": 23,
+      "source": "Laderman_1976",
+      "file": "known/section3/3x3x3-r23-laderman_1976-b173cf2.json",
+      "checks": 27
+    },
+    "axis": 0,
+    "tested_distinct_menu_rays": 133,
+    "exact_profiles": 56,
+    "missing_profiles": [
+      {
+        "i": 53,
+        "masks": [
+          86416,
+          82176
+        ],
+        "gauge": [
+          [
+            "1",
+            "1",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 1,
+        "killed": {}
+      },
+      {
+        "i": 50,
+        "masks": [
+          151938,
+          16642
+        ],
+        "gauge": [
+          [
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "-1",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 1), Fraction(-2, 1)),))": 1
+        }
+      },
+      {
+        "i": 47,
+        "masks": [
+          6374672,
+          82176
+        ],
+        "gauge": [
+          [
+            "1",
+            "1",
+            "-1"
+          ],
+          [
+            "1",
+            "-1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 1,
+        "killed": {}
+      },
+      {
+        "i": 45,
+        "masks": [
+          6440194,
+          16642
+        ],
+        "gauge": [
+          [
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "-1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 1), Fraction(-2, 1)),))": 1
+        }
+      }
+    ]
+  },
+  {
+    "source_id": 1,
+    "source": {
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "rank": 23,
+      "source": "Laderman_1976",
+      "file": "known/section3/3x3x3-r23-laderman_1976-b173cf2.json",
+      "checks": 27
+    },
+    "axis": 1,
+    "tested_distinct_menu_rays": 166,
+    "exact_profiles": 118,
+    "missing_profiles": [
+      {
+        "i": 90,
+        "masks": [
+          20738,
+          16386
+        ],
+        "gauge": [
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "-1",
+            "-1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 1), Fraction(-2, 1)),))": 1
+        }
+      },
+      {
+        "i": 95,
+        "masks": [
+          81938,
+          65552
+        ],
+        "gauge": [
+          [
+            "-1",
+            "1",
+            "0"
+          ],
+          [
+            "-1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 2), Fraction(1, 2)),))": 1
+        }
+      },
+      {
+        "i": 111,
+        "masks": [
+          82064,
+          65552
+        ],
+        "gauge": [
+          [
+            "-1",
+            "1/2",
+            "0"
+          ],
+          [
+            "-1",
+            "1/2",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 2), Fraction(1, 2)),))": 1
+        }
+      },
+      {
+        "i": 98,
+        "masks": [
+          82178,
+          16386
+        ],
+        "gauge": [
+          [
+            "1",
+            "-2",
+            "1"
+          ],
+          [
+            "-1",
+            "-1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 1), Fraction(-2, 1)),))": 1
+        }
+      },
+      {
+        "i": 99,
+        "masks": [
+          82178,
+          65792
+        ],
+        "gauge": [
+          [
+            "1",
+            "-1/2",
+            "0"
+          ],
+          [
+            "-1",
+            "1/2",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(1, 2), Fraction(-1, 2)),))": 1
+        }
+      },
+      {
+        "i": 115,
+        "masks": [
+          82304,
+          65792
+        ],
+        "gauge": [
+          [
+            "1",
+            "-1",
+            "0"
+          ],
+          [
+            "-1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(1, 2), Fraction(-1, 2)),))": 1
+        }
+      },
+      {
+        "i": 89,
+        "masks": [
+          135186,
+          4112
+        ],
+        "gauge": [
+          [
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 2), Fraction(-1, 2)),))": 1
+        }
+      },
+      {
+        "i": 105,
+        "masks": [
+          135312,
+          4112
+        ],
+        "gauge": [
+          [
+            "1",
+            "-1/2",
+            "0"
+          ],
+          [
+            "1",
+            "-1/2",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 2), Fraction(-1, 2)),))": 1
+        }
+      },
+      {
+        "i": 104,
+        "masks": [
+          135312,
+          131200
+        ],
+        "gauge": [
+          [
+            "1",
+            "-2",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 1,
+        "killed": {}
+      },
+      {
+        "i": 93,
+        "masks": [
+          135426,
+          4352
+        ],
+        "gauge": [
+          [
+            "-1",
+            "1/2",
+            "0"
+          ],
+          [
+            "1",
+            "-1/2",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(1, 2), Fraction(1, 2)),))": 1
+        }
+      },
+      {
+        "i": 109,
+        "masks": [
+          135552,
+          4352
+        ],
+        "gauge": [
+          [
+            "-1",
+            "-1",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "-1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(1, 2), Fraction(1, 2)),))": 1
+        }
+      },
+      {
+        "i": 112,
+        "masks": [
+          196752,
+          131200
+        ],
+        "gauge": [
+          [
+            "1",
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 1,
+        "killed": {}
+      },
+      {
+        "i": 78,
+        "masks": [
+          3227952,
+          65552
+        ],
+        "gauge": [
+          [
+            "-1",
+            "1",
+            "0"
+          ],
+          [
+            "-1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 2), Fraction(1, 2)),))": 1
+        }
+      },
+      {
+        "i": 79,
+        "masks": [
+          3227952,
+          65792
+        ],
+        "gauge": [
+          [
+            "1",
+            "-1",
+            "0"
+          ],
+          [
+            "-1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(1, 2), Fraction(-1, 2)),))": 1
+        }
+      },
+      {
+        "i": 76,
+        "masks": [
+          3281200,
+          4112
+        ],
+        "gauge": [
+          [
+            "1",
+            "-1",
+            "0"
+          ],
+          [
+            "1",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 2), Fraction(-1, 2)),))": 1
+        }
+      },
+      {
+        "i": 77,
+        "masks": [
+          3281200,
+          4352
+        ],
+        "gauge": [
+          [
+            "-1",
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(1, 2), Fraction(1, 2)),))": 1
+        }
+      },
+      {
+        "i": 83,
+        "masks": [
+          4874384,
+          131200
+        ],
+        "gauge": [
+          [
+            "1",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 1,
+        "killed": {}
+      },
+      {
+        "i": 72,
+        "masks": [
+          4874498,
+          16386
+        ],
+        "gauge": [
+          [
+            "1",
+            "-1",
+            "1"
+          ],
+          [
+            "-1",
+            "-1",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-1, 1), Fraction(-2, 1)),))": 1
+        }
+      }
+    ]
+  },
+  {
+    "source_id": 16,
+    "source": {
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "rank": 11,
+      "source": "Kauers-Moosbauer 2023",
+      "file": "known/section3/2x2x3-r11-flips_mod0-3b5c46a.json",
+      "checks": 12
+    },
+    "axis": 2,
+    "tested_distinct_menu_rays": 130,
+    "exact_profiles": 55,
+    "missing_profiles": [
+      {
+        "i": 31,
+        "masks": [
+          1231,
+          130
+        ],
+        "gauge": [
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 1,
+        "killed": {}
+      },
+      {
+        "i": 33,
+        "masks": [
+          1231,
+          1152
+        ],
+        "gauge": [
+          [
+            "-1",
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 1,
+        "killed": {}
+      },
+      {
+        "i": 23,
+        "masks": [
+          1339,
+          1280
+        ],
+        "gauge": [
+          [
+            "-1",
+            "-1",
+            "1"
+          ],
+          [
+            "-1",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-2, 1), Fraction(-1, 1)),))": 1
+        }
+      },
+      {
+        "i": 54,
+        "masks": [
+          1360,
+          1280
+        ],
+        "gauge": [
+          [
+            "-1",
+            "-1",
+            "1"
+          ],
+          [
+            "-1",
+            "-2",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "ambient_paths": 1,
+        "paths_surviving_necessary_rowspaces": 0,
+        "killed": {
+          "(1, ((Fraction(1, 1), Fraction(-2, 1), Fraction(-1, 1)),))": 1
+        }
+      }
+    ]
+  }
+]

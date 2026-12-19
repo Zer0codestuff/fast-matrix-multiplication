@@ -1,0 +1,111 @@
+{
+  "source": "FMM-A411-last-quadruple-double-shift-orbits.json",
+  "core": "FMM-A415-last-quadruple-Vquot-rank18-structural.json",
+  "transpose": true,
+  "records": [
+    {
+      "index": 3,
+      "representative": [
+        2,
+        1161
+      ],
+      "diagonal": 9,
+      "projected_V": 11,
+      "drop": 3,
+      "rank_one_inside": 6,
+      "zero_span": 4,
+      "required_lift": 11,
+      "covered": false,
+      "search": "incomplete",
+      "log": "FMM-A418-last-quadruple-diagonal-compact-six-flag-03.log",
+      "end": "DONE 1 1 0 312637 517041 57266698 9 seconds 16.0001"
+    },
+    {
+      "index": 7,
+      "representative": [
+        2,
+        3096
+      ],
+      "diagonal": 24,
+      "projected_V": 11,
+      "drop": 3,
+      "rank_one_inside": 6,
+      "zero_span": 4,
+      "required_lift": 11,
+      "covered": false,
+      "search": "incomplete",
+      "log": "FMM-A418-last-quadruple-diagonal-compact-six-flag-07.log",
+      "end": "DONE 1 1 0 347224 517041 62121207 9 seconds 16"
+    },
+    {
+      "index": 8,
+      "representative": [
+        2,
+        3225
+      ],
+      "diagonal": 25,
+      "projected_V": 11,
+      "drop": 3,
+      "rank_one_inside": 6,
+      "zero_span": 4,
+      "required_lift": 11,
+      "covered": false,
+      "search": "incomplete",
+      "log": "FMM-A418-last-quadruple-diagonal-compact-six-flag-08.log",
+      "end": "DONE 1 1 0 323316 517041 58821480 9 seconds 16"
+    },
+    {
+      "index": 10,
+      "representative": [
+        2,
+        8385
+      ],
+      "diagonal": 65,
+      "projected_V": 11,
+      "drop": 3,
+      "rank_one_inside": 6,
+      "zero_span": 4,
+      "required_lift": 11,
+      "covered": false,
+      "search": "incomplete",
+      "log": "FMM-A418-last-quadruple-diagonal-compact-six-flag-10.log",
+      "end": "DONE 1 1 0 306976 517041 56529369 9 seconds 16"
+    },
+    {
+      "index": 14,
+      "representative": [
+        2,
+        9546
+      ],
+      "diagonal": 74,
+      "projected_V": 11,
+      "drop": 3,
+      "rank_one_inside": 6,
+      "zero_span": 4,
+      "required_lift": 11,
+      "covered": false,
+      "search": "incomplete",
+      "log": "FMM-A418-last-quadruple-diagonal-compact-six-flag-14.log",
+      "end": "DONE 1 1 0 298771 517041 55271574 9 seconds 16.0001"
+    },
+    {
+      "index": 17,
+      "representative": [
+        2,
+        11352
+      ],
+      "diagonal": 88,
+      "projected_V": 11,
+      "drop": 3,
+      "rank_one_inside": 6,
+      "zero_span": 4,
+      "required_lift": 11,
+      "covered": false,
+      "search": "incomplete",
+      "log": "FMM-A418-last-quadruple-diagonal-compact-six-flag-17.log",
+      "end": "DONE 1 1 0 299327 517041 55340898 9 seconds 16.0072"
+    }
+  ],
+  "checked": 0,
+  "scope": "The projected slice matrix span has dimension k. Delete 14\u2212k terms along the V directions of the projection kernel (arbitrary decomposition factors independent modulo surviving V), then apply U/W projections. The latter annihilate those kernel slices independent of what the V elimination did. For k\u226410, known rank15 of the retained core suffices; otherwise exact no-rank-(k+4) in compact 6\u00d76 pair space proves original rank \u2265(14\u2212k)+(k+5)=19. A compact witness is not a viable original shortcut."
+}

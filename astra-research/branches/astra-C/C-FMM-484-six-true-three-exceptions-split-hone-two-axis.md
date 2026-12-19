@@ -1,0 +1,13 @@
+# C484 · e3 split h_out=1, tutti gli aggiornamenti su un piano coordinato
+
+Ramo p6+≤4, sei vere/attive, tre eccezioni e tre ordinarie. F split, h_out=1, tutte le direzioni eccezionali e la correzione delle medie G nel piano x₁,x₂, quindi Q pura. Sia w l'unica direzione esterna su D; ogni binaria, se presente, ha fattore inattivo su D proporzionale a w (in F sarebbe zero). Ogni tripla ha la sua centrata H_i oltre alle medie raccolte su w². I kernel ordinari K,L hanno dim≥3 e K⊂O₁+O₂, L⊂I₁+I₂. `K₀=K∩ker w` ha dim≥2, analogo L₀. Su r∈K₀, la cubica diagonale vera è zero, e le binarie, i cubi e le parti con medie w muoiono. Nelle equazioni quadratiche dei vertici 1,2 entrambe le vere valutazioni sono q=r₁₂r₂₁, e valgono soltanto i centrati tripli. Inoltre le mappe di una binaria su K₀ hanno immagine in ⟨w⟩ (la sua gamba inattiva non vede r, resta al più un multiplo di w).
+
+## Al più una tripla: impossibile
+
+Se non ci sono triple, entrambe β₁(K₀,·),β₂(K₀,·) starebbero nella retta w; ma β₁−β₂ è iniettiva su K₀⊂O₁+O₂ (immagini nei disgiunti I₁,I₂), contraddice dim K₀≥2. Se una tripla e il suo nodo non è proporzionale a (1,1), la differenza delle due equazioni quadratiche impone che la sua quadratica si annulli su K₀; il prodotto si annulla dalla cubica. Deviazioni di somma zero, quadratica e prodotto zero sono tutte zero. Si riduce al caso precedente. Se il nodo è proporzionale a (1,1), la differenza **delle mappe** sulle slice cancella direttamente il singolo aggiornamento triplo; β₁−β₂ su K₀ avrebbe immagine nella sola retta delle binarie w, di nuovo impossibile. Quindi almeno due triple sono necessarie qui.
+
+## Tre triple con nodi distinti: due basi ordinarie e w visibile su entrambi i kernel
+
+Su K₀ le sei forme di Fourier dei tre centrati generano K₀*: se tutte fossero zero in r, anche gli aggiornamenti medi vedrebbero zero, e il pairing delle vere slice annullerebbe r. Se dim K₀≥3 vale tutta la prova C483: identità di sei cubi, separazione Veronese costringe tre direzioni ciascuna due volte, e le due quadratiche vere vietano i tre grafi. I nodi sono distinti a ipotesi e le quadratiche sono immutate su K₀, dunque la contraddizione è esatta. Pertanto dim K₀=2 e dualmente dim L₀=2. Ne segue che `dim K=dim L=3`, w non si annulla su nessuno dei due, e le due famiglie delle tre ordinarie sono **indipendenti**. La slice Q usa esattamente due coppie, e resta un solo ordinario con coefficiente Q zero. Questa normale non è qui esclusa.
+
+Non si chiude due triple e una binaria, né i profili in cui la variance G o una direzione eccezionale esce dal piano coordinato. Nessun risultato globale.

@@ -1,0 +1,324 @@
+{
+  "direct_matches": {
+    "(6, 11, 24)": {
+      "MatMulCatalog-noncommutative-Q/Z": 968,
+      "MatMulCatalog-cited-Q/Z": 968,
+      "Orly-Q/Z": 950,
+      "Lille-digest-permissive": 990,
+      "Lille-permissive": 990,
+      "avivorly-filename-permissive": 950
+    },
+    "(6, 12, 24)": {
+      "MatMulCatalog-noncommutative-Q/Z": 1029,
+      "MatMulCatalog-cited-Q/Z": 1029,
+      "Lille-digest-permissive": 1040,
+      "Lille-permissive": 1040
+    },
+    "(6, 24, 34)": {},
+    "(6, 24, 35)": {},
+    "(6, 24, 36)": {},
+    "(5, 5, 12)": {
+      "Perminov-Q/Z": 204,
+      "MatMulCatalog-noncommutative-Q/Z": 204,
+      "Lille-digest-permissive": 204,
+      "Lille-permissive": 204
+    },
+    "(5, 5, 10)": {
+      "Perminov-Q/Z": 178,
+      "MatMulCatalog-noncommutative-Q/Z": 178,
+      "Lille-digest-permissive": 178,
+      "Lille-permissive": 178
+    },
+    "(6, 12, 20)": {
+      "MatMulCatalog-noncommutative-Q/Z": 892,
+      "MatMulCatalog-cited-Q/Z": 895,
+      "Orly-Q/Z": 887,
+      "Lille-digest-permissive": 909,
+      "Lille-permissive": 909,
+      "avivorly-filename-permissive": 887,
+      "aviv-stack-filename-permissive": 890
+    },
+    "(6, 12, 22)": {
+      "MatMulCatalog-noncommutative-Q/Z": 968,
+      "MatMulCatalog-cited-Q/Z": 968,
+      "Orly-Q/Z": 949,
+      "Lille-digest-permissive": 985,
+      "Lille-permissive": 985,
+      "avivorly-filename-permissive": 949
+    },
+    "(6, 11, 18)": {
+      "MatMulCatalog-noncommutative-Q/Z": 738,
+      "MatMulCatalog-cited-Q/Z": 738,
+      "Lille-digest-permissive": 754,
+      "Lille-permissive": 754
+    },
+    "(6, 10, 18)": {
+      "MatMulCatalog-noncommutative-Q/Z": 668,
+      "MatMulCatalog-cited-Q/Z": 668,
+      "Lille-digest-permissive": 684,
+      "Lille-permissive": 684
+    },
+    "(6, 18, 31)": {
+      "MatMulCatalog-noncommutative-Q/Z": 1988,
+      "Orly-Q/Z": 1961,
+      "Lille-digest-permissive": 1988,
+      "Lille-permissive": 1988,
+      "avivorly-filename-permissive": 1961
+    },
+    "(6, 18, 32)": {
+      "MatMulCatalog-noncommutative-Q/Z": 2048,
+      "Orly-Q/Z": 2021,
+      "Lille-digest-permissive": 2046,
+      "Lille-permissive": 2046,
+      "avivorly-filename-permissive": 2021
+    },
+    "(6, 10, 17)": {
+      "MatMulCatalog-noncommutative-Q/Z": 658,
+      "Orly-Q/Z": 650,
+      "Sidebottom-Q/Z": 653,
+      "Lille-digest-permissive": 653,
+      "Lille-permissive": 653,
+      "gsidebottom-filename-permissive": 653,
+      "avivorly-filename-permissive": 650
+    },
+    "(6, 9, 17)": {
+      "MatMulCatalog-noncommutative-Q/Z": 584,
+      "Lille-digest-permissive": 584,
+      "Lille-permissive": 584
+    },
+    "(6, 17, 28)": {
+      "MatMulCatalog-noncommutative-Q/Z": 1766,
+      "Orly-Q/Z": 1724,
+      "Sidebottom-Q/Z": 1741,
+      "Lille-digest-permissive": 1792,
+      "Lille-permissive": 1792,
+      "gsidebottom-filename-permissive": 1741,
+      "avivorly-filename-permissive": 1724,
+      "zortex-filename-permissive": 1784
+    },
+    "(6, 17, 29)": {
+      "MatMulCatalog-noncommutative-Q/Z": 1847,
+      "Orly-Q/Z": 1774,
+      "Sidebottom-Q/Z": 1794,
+      "Lille-digest-permissive": 1843,
+      "Lille-permissive": 1843,
+      "gsidebottom-filename-permissive": 1794,
+      "avivorly-filename-permissive": 1774,
+      "aviv-stack-filename-permissive": 1827
+    }
+  },
+  "targets": {
+    "(6, 11, 24)": 950,
+    "(6, 12, 24)": 1029,
+    "(6, 24, 34)": 2889,
+    "(6, 24, 35)": 2960,
+    "(6, 24, 36)": 2960,
+    "(5, 5, 12)": 204,
+    "(5, 5, 10)": 178,
+    "(6, 12, 20)": 887,
+    "(6, 12, 22)": 949,
+    "(6, 11, 18)": 738,
+    "(6, 10, 18)": 668,
+    "(6, 18, 31)": 1961,
+    "(6, 18, 32)": 2021,
+    "(6, 10, 17)": 650,
+    "(6, 9, 17)": 584,
+    "(6, 17, 28)": 1724,
+    "(6, 17, 29)": 1774
+  },
+  "adaptive": [
+    {
+      "shape": [
+        6,
+        9,
+        17
+      ],
+      "prior": 584,
+      "adaptive": 584,
+      "outer": {
+        "shape": [
+          2,
+          3,
+          3
+        ],
+        "rank": 15,
+        "source": "Hopcroft-Kerr 1971 (constructive, this work)",
+        "file": "constructed/section3/2x3x3-r15-hk71-d169dc7.json",
+        "checks": 18
+      },
+      "ordered_outer": [
+        2,
+        3,
+        3
+      ],
+      "outer_permutation": [
+        0,
+        1,
+        2
+      ],
+      "partitions": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          6,
+          6,
+          5
+        ]
+      ],
+      "leaves": [
+        {
+          "shape": [
+            3,
+            3,
+            5
+          ],
+          "count": 4,
+          "rank": 36
+        },
+        {
+          "shape": [
+            3,
+            3,
+            6
+          ],
+          "count": 11,
+          "rank": 40
+        }
+      ],
+      "outer_id": 30
+    },
+    {
+      "shape": [
+        6,
+        24,
+        35
+      ],
+      "prior": 2960,
+      "adaptive": 2960,
+      "outer": {
+        "shape": [
+          3,
+          3,
+          6
+        ],
+        "rank": 40,
+        "source": "unknown",
+        "file": "derived/section6/3x3x6-r40-derived-d246191.json",
+        "checks": 54
+      },
+      "ordered_outer": [
+        3,
+        3,
+        6
+      ],
+      "outer_permutation": [
+        0,
+        1,
+        2
+      ],
+      "partitions": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          8,
+          8,
+          8
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          5
+        ]
+      ],
+      "leaves": [
+        {
+          "shape": [
+            2,
+            6,
+            8
+          ],
+          "count": 40,
+          "rank": 74
+        }
+      ],
+      "outer_id": 66
+    },
+    {
+      "shape": [
+        6,
+        24,
+        36
+      ],
+      "prior": 2960,
+      "adaptive": 2960,
+      "outer": {
+        "shape": [
+          3,
+          3,
+          6
+        ],
+        "rank": 40,
+        "source": "unknown",
+        "file": "derived/section6/3x3x6-r40-derived-d246191.json",
+        "checks": 54
+      },
+      "ordered_outer": [
+        3,
+        3,
+        6
+      ],
+      "outer_permutation": [
+        0,
+        1,
+        2
+      ],
+      "partitions": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          8,
+          8,
+          8
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      ],
+      "leaves": [
+        {
+          "shape": [
+            2,
+            6,
+            8
+          ],
+          "count": 40,
+          "rank": 74
+        }
+      ],
+      "outer_id": 66
+    }
+  ],
+  "gauged_strassen": [],
+  "seconds": 3.5590227080101613
+}

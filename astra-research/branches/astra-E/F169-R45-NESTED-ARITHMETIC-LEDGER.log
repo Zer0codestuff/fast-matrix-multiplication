@@ -1,0 +1,8 @@
+/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F162_r45_hierarchical_arithmetic_ledger.py:34: SyntaxWarning: invalid decimal literal
+  prep=[dict(unique=len(V),uses=k,nonzeros=sum(len(L)for L in V),adds=sum(len(L)-1for L in V),scalings=sum(abs(q)!=1for L in V for _,q in L))for k,V in zip(Q,U,strict=True)]
+/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F162_r45_hierarchical_arithmetic_ledger.py:34: SyntaxWarning: invalid decimal literal
+  prep=[dict(unique=len(V),uses=k,nonzeros=sum(len(L)for L in V),adds=sum(len(L)-1for L in V),scalings=sum(abs(q)!=1for L in V for _,q in L))for k,V in zip(Q,U,strict=True)]
+{'archive': '12x96x82_m44753_Q_F145-multiple-nongauge-transfers.txt.gz', 'rank': 44753, 'signed_adds': 1520624, 'nonunit_scaling': 571320, 'outer_adds': 48672, 'outer_scaling': 24, 'children': 33}
+{'archive': '12x96x82_m44981_Q_F156-exact-any-two-level-no-transfer.txt.gz', 'rank': 44981, 'signed_adds': 1041744, 'nonunit_scaling': 351048, 'outer_adds': 46632, 'outer_scaling': 0, 'children': 33}
+{'archive': '12x96x82_m45069_Q_F139-exact-no-transfer.txt.gz', 'rank': 45069, 'signed_adds': 1339790, 'nonunit_scaling': 493984, 'outer_adds': 48210, 'outer_scaling': 0, 'children': 33}
+{'archive': '12x96x82_m44890_Q_F163-r6-shared-half-transfer.txt.gz', 'rank': 44890, 'signed_adds': 985206, 'nonunit_scaling': 331166, 'outer_adds': 48552, 'outer_scaling': 0, 'children': 33}

@@ -1,0 +1,1294 @@
+{
+  "15": {
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      13
+    ],
+    "modes": [
+      {
+        "mode": 0,
+        "coords": 7,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          [
+            3,
+            4,
+            6,
+            7,
+            8
+          ]
+        ],
+        "independent_minor_indices": [
+          1,
+          13,
+          31,
+          4,
+          10,
+          20,
+          8,
+          81,
+          16,
+          70,
+          80,
+          38,
+          34,
+          84,
+          94,
+          41,
+          5,
+          26,
+          30,
+          6,
+          85,
+          45,
+          95,
+          35
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 1,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a2": "1",
+                  "a3": "0",
+                  "a4": "0",
+                  "a5": "0",
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 2,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a3": "0",
+                  "a4": "0",
+                  "a5": "0",
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 5
+          },
+          {
+            "first_nonzero": 3,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 4,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a5": "0",
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 3
+          },
+          {
+            "first_nonzero": 5,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 6,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {}
+              }
+            ],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  },
+  "266": {
+    "ids": [
+      0,
+      5,
+      7,
+      8,
+      9,
+      14,
+      15,
+      16,
+      17
+    ],
+    "modes": [
+      {
+        "mode": 0,
+        "coords": 7,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            8
+          ]
+        ],
+        "independent_minor_indices": [
+          2,
+          10,
+          13,
+          21,
+          11,
+          20,
+          6,
+          16,
+          52,
+          9,
+          14,
+          25,
+          95,
+          55,
+          18,
+          96,
+          90,
+          57,
+          75,
+          27,
+          91,
+          98,
+          101
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "0",
+                  "a2": "0",
+                  "a4": "0",
+                  "a5": "0",
+                  "a3": "0",
+                  "a6": "0"
+                }
+              },
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "-1/2",
+                  "a2": "-1/2",
+                  "a4": "-1/2",
+                  "a5": "-1/2",
+                  "a3": "-1/2",
+                  "a6": "-1/2"
+                }
+              },
+              {
+                "tags": "linear",
+                "vars": [
+                  "a6"
+                ],
+                "subs": {
+                  "a1": "-a6 - 1",
+                  "a2": "-a6 - 1",
+                  "a4": "a6",
+                  "a5": "a6",
+                  "a3": "-a6 - 1"
+                }
+              }
+            ],
+            "calls": 13
+          },
+          {
+            "first_nonzero": 1,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a2": "1",
+                  "a3": "1",
+                  "a4": "-1",
+                  "a5": "-1",
+                  "a6": "-1"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 2,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 3,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 4,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a5": "0",
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 3
+          },
+          {
+            "first_nonzero": 5,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 6,
+            "components": [],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  },
+  "273": {
+    "ids": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      14,
+      15,
+      16,
+      17
+    ],
+    "modes": [
+      {
+        "mode": 0,
+        "coords": 6,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            8
+          ]
+        ],
+        "independent_minor_indices": [
+          5,
+          26,
+          2,
+          6,
+          24,
+          35,
+          125,
+          20,
+          28,
+          126,
+          65,
+          13,
+          21,
+          23,
+          18,
+          37,
+          7,
+          128,
+          67,
+          85
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "1",
+                  "a2": "1",
+                  "a3": "0",
+                  "a4": "0",
+                  "a5": "0"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 1,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 2,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 3,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 4,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 5,
+            "components": [],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  },
+  "352": {
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      18
+    ],
+    "modes": [
+      {
+        "mode": 1,
+        "coords": 6,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            1,
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "independent_minor_indices": [
+          52,
+          72,
+          53,
+          12,
+          15,
+          55,
+          122,
+          60,
+          20,
+          21,
+          92,
+          56,
+          13,
+          4,
+          61,
+          24,
+          32,
+          18,
+          95
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "1",
+                  "a2": "-1",
+                  "a3": "-1",
+                  "a4": "0",
+                  "a5": "0"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 1,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 2,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a3": "0",
+                  "a4": "-1",
+                  "a5": "0"
+                }
+              }
+            ],
+            "calls": 4
+          },
+          {
+            "first_nonzero": 3,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 4,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 5,
+            "components": [],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  },
+  "449": {
+    "ids": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      11,
+      13,
+      17,
+      18
+    ],
+    "modes": [
+      {
+        "mode": 0,
+        "coords": 6,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7
+          ]
+        ],
+        "independent_minor_indices": [
+          16,
+          11,
+          31,
+          17,
+          9,
+          39,
+          61,
+          76,
+          13,
+          62,
+          84,
+          138,
+          32,
+          77,
+          139,
+          21,
+          43,
+          66,
+          103,
+          148
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "1",
+                  "a2": "1",
+                  "a3": "-1",
+                  "a4": "-1",
+                  "a5": "-1"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 1,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 2,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 3,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 4,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 5,
+            "components": [],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  },
+  "513": {
+    "ids": [
+      5,
+      7,
+      8,
+      9,
+      14,
+      15,
+      16,
+      17,
+      19
+    ],
+    "modes": [
+      {
+        "mode": 0,
+        "coords": 7,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            8
+          ]
+        ],
+        "independent_minor_indices": [
+          10,
+          90,
+          13,
+          11,
+          91,
+          52,
+          6,
+          16,
+          9,
+          8,
+          14,
+          25,
+          95,
+          20,
+          18,
+          96,
+          55,
+          21,
+          31,
+          27,
+          57,
+          98,
+          75
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "0",
+                  "a2": "0",
+                  "a4": "0",
+                  "a5": "0",
+                  "a3": "0",
+                  "a6": "0"
+                }
+              },
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "-1/2",
+                  "a2": "-1/2",
+                  "a4": "-1/2",
+                  "a5": "-1/2",
+                  "a3": "-1/2",
+                  "a6": "-1/2"
+                }
+              },
+              {
+                "tags": "linear",
+                "vars": [
+                  "a6"
+                ],
+                "subs": {
+                  "a1": "-a6 - 1",
+                  "a2": "-a6 - 1",
+                  "a4": "a6",
+                  "a5": "a6",
+                  "a3": "-a6 - 1"
+                }
+              }
+            ],
+            "calls": 13
+          },
+          {
+            "first_nonzero": 1,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a2": "1",
+                  "a3": "1",
+                  "a4": "-1",
+                  "a5": "-1",
+                  "a6": "-1"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 2,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 3,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 4,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a5": "0",
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 3
+          },
+          {
+            "first_nonzero": 5,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 6,
+            "components": [],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  },
+  "537": {
+    "ids": [
+      2,
+      3,
+      7,
+      8,
+      9,
+      10,
+      14,
+      18,
+      19
+    ],
+    "modes": [
+      {
+        "mode": 0,
+        "coords": 7,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            6
+          ]
+        ],
+        "independent_minor_indices": [
+          72,
+          163,
+          70,
+          20,
+          21,
+          112,
+          62,
+          92,
+          65,
+          12,
+          15,
+          80,
+          203,
+          90,
+          40,
+          41,
+          132,
+          22,
+          4,
+          84,
+          30,
+          42,
+          25,
+          125
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "0",
+                  "a2": "0",
+                  "a3": "0",
+                  "a5": "0",
+                  "a6": "0",
+                  "a4": "0"
+                }
+              },
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "1",
+                  "a2": "1",
+                  "a3": "-1",
+                  "a5": "0",
+                  "a6": "0",
+                  "a4": "-1"
+                }
+              }
+            ],
+            "calls": 10
+          },
+          {
+            "first_nonzero": 1,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 2,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 3,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a4": "0",
+                  "a6": "0",
+                  "a5": "0"
+                }
+              },
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a4": "0",
+                  "a6": "0",
+                  "a5": "-1"
+                }
+              }
+            ],
+            "calls": 7
+          },
+          {
+            "first_nonzero": 4,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 5,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 6,
+            "components": [],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  },
+  "710": {
+    "ids": [
+      0,
+      3,
+      8,
+      10,
+      14,
+      18,
+      19,
+      20,
+      21
+    ],
+    "modes": [
+      {
+        "mode": 1,
+        "coords": 7,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            5
+          ]
+        ],
+        "independent_minor_indices": [
+          3,
+          2,
+          20,
+          6,
+          8,
+          10,
+          11,
+          5,
+          25,
+          52,
+          7,
+          14,
+          30,
+          65,
+          24,
+          94,
+          90,
+          55,
+          75,
+          21,
+          26,
+          91,
+          95,
+          100
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [
+                  "a6"
+                ],
+                "subs": {
+                  "a1": "-a6 - 1",
+                  "a2": "-a6 - 1",
+                  "a3": "-a6 - 1",
+                  "a4": "a6",
+                  "a5": "a6"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 1,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a2": "1",
+                  "a3": "1",
+                  "a4": "-1",
+                  "a5": "-1",
+                  "a6": "-1"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 2,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a3": "0",
+                  "a4": "0",
+                  "a5": "0",
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 5
+          },
+          {
+            "first_nonzero": 3,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 4,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 5,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 6,
+            "components": [],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  },
+  "718": {
+    "ids": [
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      14,
+      18,
+      22
+    ],
+    "modes": [
+      {
+        "mode": 0,
+        "coords": 7,
+        "minor_size": 2,
+        "projection_rows": [
+          [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "independent_minor_indices": [
+          16,
+          44,
+          86,
+          4,
+          17,
+          7,
+          70,
+          339,
+          423,
+          42,
+          151,
+          43,
+          315,
+          84,
+          193,
+          85,
+          378,
+          26,
+          63,
+          30,
+          177
+        ],
+        "strata": [
+          {
+            "first_nonzero": 0,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a1": "1",
+                  "a2": "1",
+                  "a3": "0",
+                  "a4": "-1",
+                  "a5": "0",
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 7
+          },
+          {
+            "first_nonzero": 1,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a2": "1",
+                  "a3": "0",
+                  "a4": "0",
+                  "a5": "0",
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 2,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 3,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [
+                  "a5"
+                ],
+                "subs": {
+                  "a4": "0",
+                  "a6": "-1"
+                }
+              },
+              {
+                "tags": "linear",
+                "vars": [
+                  "a6"
+                ],
+                "subs": {
+                  "a4": "0",
+                  "a5": "a6"
+                }
+              }
+            ],
+            "calls": 6
+          },
+          {
+            "first_nonzero": 4,
+            "components": [],
+            "calls": 1
+          },
+          {
+            "first_nonzero": 5,
+            "components": [
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a6": "1"
+                }
+              },
+              {
+                "tags": "linear",
+                "vars": [],
+                "subs": {
+                  "a6": "0"
+                }
+              }
+            ],
+            "calls": 5
+          },
+          {
+            "first_nonzero": 6,
+            "components": [],
+            "calls": 1
+          }
+        ]
+      }
+    ]
+  }
+}

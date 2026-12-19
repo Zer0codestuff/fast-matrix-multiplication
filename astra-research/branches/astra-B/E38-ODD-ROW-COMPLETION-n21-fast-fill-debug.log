@@ -1,0 +1,9 @@
+{'path': 0, 'independent': 30, 'fill_nonzero_rows': 30, 'fill_nonzero_coefficients': 63, 'physical_set_cost': 633, 'pivot_tags': [('cube', (0, 3, 10), 0), ('cube', (0, 4, 10), 0), ('cube', (0, 5, 10), 0), ('cube', (0, 1, 3), 0), ('cube', (3, 1, 0), 0), ('cube', (3, 2, 0), 0), ('cube', (0, 3, 6), 0), ('cube', (0, 3, 7), 0), ('cube', (0, 3, 8), 0), ('cube', (0, 3, 9), 0), ('cube', (0, 1, 4), 0), ('cube', (4, 1, 0), 0), ('cube', (4, 2, 0), 0), ('cube', (0, 4, 6), 0), ('cube', (0, 4, 7), 0), ('cube', (0, 4, 8), 0), ('cube', (0, 4, 9), 0), ('cube', (0, 1, 5), 0), ('cube', (5, 1, 0), 0), ('cube', (5, 2, 0), 0), ('cube', (0, 5, 6), 0), ('cube', (0, 5, 7), 0), ('cube', (0, 5, 8), 0), ('cube', (0, 5, 9), 0), ('cube', (0, 3, 4), 0), ('cube', (0, 3, 5), 0), ('cube', (4, 3, 0), 0), ('cube', (0, 4, 5), 0), ('cube', (5, 3, 0), 0), ('cube', (5, 4, 0), 0)]}
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E37_odd_deleted_row_fill.py", line 322, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]),tuple(map(int,next((w for w in sys.argv[2:] if not w.startswith('-')),'').split(','))) if any(not w.startswith('-') for w in sys.argv[2:]) else None)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E37_odd_deleted_row_fill.py", line 256, in run
+    assert not err,(I0,cutset[I0//(2*d)],I0%(2*d),err[:8],H[I0]);fast_fill_checks+=len(X)
+           ^^^^^^^
+AssertionError: (0, 3, 0, [(0, '-1', '0'), (3, '1', '0'), (21, '1', '2/3'), (22, '0', '1/3'), (32, '0', '-1/3'), (221, '1', '2/3'), (222, '0', '1/3'), (232, '0', '-1/3')], {16: Fraction(-1, 1), 352: Fraction(1, 1)})

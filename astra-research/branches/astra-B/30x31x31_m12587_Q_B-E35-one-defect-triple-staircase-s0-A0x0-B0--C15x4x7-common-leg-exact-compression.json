@@ -1,0 +1,100 @@
+{
+  "source": "30x31x31_m12587_Q_B-E35-one-defect-triple-staircase-s0-A0x0-B0--C15x4x7.txt.gz",
+  "shape": [
+    30,
+    31,
+    31
+  ],
+  "original": 12587,
+  "rank": 12583,
+  "stats": [
+    {
+      "round": 0,
+      "leg": 0,
+      "attempts": 436,
+      "matched_products": 872,
+      "biggest": 2,
+      "rank_before": 12587,
+      "rank_after": 12587,
+      "merged_classes": []
+    },
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 265,
+      "matched_products": 909,
+      "biggest": 15,
+      "rank_before": 12587,
+      "rank_after": 12583,
+      "merged_classes": [
+        [
+          9,
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "round": 0,
+      "leg": 2,
+      "attempts": 758,
+      "matched_products": 1756,
+      "biggest": 15,
+      "rank_before": 12583,
+      "rank_after": 12583,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 0,
+      "attempts": 436,
+      "matched_products": 872,
+      "biggest": 2,
+      "rank_before": 12583,
+      "rank_after": 12583,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 1,
+      "attempts": 265,
+      "matched_products": 905,
+      "biggest": 15,
+      "rank_before": 12583,
+      "rank_after": 12583,
+      "merged_classes": []
+    },
+    {
+      "round": 1,
+      "leg": 2,
+      "attempts": 758,
+      "matched_products": 1756,
+      "biggest": 15,
+      "rank_before": 12583,
+      "rank_after": 12583,
+      "merged_classes": []
+    }
+  ],
+  "successes": [
+    {
+      "round": 0,
+      "leg": 1,
+      "attempts": 265,
+      "matched_products": 909,
+      "biggest": 15,
+      "rank_before": 12587,
+      "rank_after": 12583,
+      "merged_classes": [
+        [
+          9,
+          8,
+          4
+        ]
+      ]
+    }
+  ],
+  "seconds": 13.164863915997557,
+  "scope": "complete exact common-single-leg cohort rank compression for up to named cyclic passes; fixed tensor projection, not full rank optimization",
+  "archive": "30x31x31_m12583_Q_B-compressed-common-leg-from12587.txt.gz",
+  "sha256_uncompressed": "627379f5f6fa87c4dfbd4fcb2b2677d3fb1252f79a235272c685ca90e7768179"
+}

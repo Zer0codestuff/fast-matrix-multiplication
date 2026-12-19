@@ -1,0 +1,3671 @@
+{
+  "tested": 116,
+  "recognized": 16,
+  "not_recognized": 100,
+  "scope": "full group matrix equalities in a one-sided C shear; not a rank impossibility result when absent",
+  "seconds": 23.535680500004673,
+  "fixtures": [
+    {
+      "fixture": 0,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 1,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        1,
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 2,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 3,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 4,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        1,
+        2,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 5,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2,
+        3,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 6,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        5,
+        2,
+        3
+      ],
+      "cut": [
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 7,
+      "method": "F98",
+      "source": "bud-bases/section5/2x3x5-r26-perminov_serbase_ZT-84e79b0.json",
+      "shape": [
+        5,
+        2,
+        3
+      ],
+      "cut": [
+        0
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 8,
+      "method": "F98",
+      "source": "bud-bases/section5/2x3x5-r26-perminov_serbase_ZT-84e79b0.json",
+      "shape": [
+        5,
+        2,
+        3
+      ],
+      "cut": [
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 9,
+      "method": "F98",
+      "source": "bud-bases/section5/2x3x5-r26-perminov_serbase_ZT-84e79b0.json",
+      "shape": [
+        5,
+        2,
+        3
+      ],
+      "cut": [
+        0,
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 10,
+      "method": "F98",
+      "source": "bud-bases/section5/2x3x5-r26-perminov_serbase_ZT-84e79b0.json",
+      "shape": [
+        5,
+        2,
+        3
+      ],
+      "cut": [
+        1,
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 11,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        1
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              3,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 12,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        0,
+        1
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              3,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 13,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        0,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 14,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        1,
+        2
+      ],
+      "exact_equivalent": [
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              4,
+              "-1"
+            ],
+            [
+              2,
+              0,
+              "1"
+            ],
+            [
+              2,
+              4,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "-1",
+              "0",
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 15,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        1,
+        4
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "-1"
+            ],
+            [
+              4,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1",
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              3,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 16,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2,
+        3
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              2,
+              0,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "-1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 17,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2,
+        4
+      ],
+      "exact_equivalent": [
+        {
+          "side": 1,
+          "parameters": [
+            [
+              4,
+              1,
+              "-1"
+            ],
+            [
+              4,
+              3,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "-1",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 18,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        0,
+        1,
+        4
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "-1"
+            ],
+            [
+              4,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "-1",
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              3,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 19,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        0,
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 20,
+      "method": "F98",
+      "source": "known/section5/2x3x5-r27-perminov_ZT-2054161.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        0,
+        2,
+        4
+      ],
+      "exact_equivalent": [
+        {
+          "side": 1,
+          "parameters": [
+            [
+              0,
+              1,
+              "-1"
+            ],
+            [
+              0,
+              3,
+              "1"
+            ],
+            [
+              4,
+              1,
+              "-1"
+            ],
+            [
+              4,
+              3,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "1",
+              "0",
+              "-1",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "-1",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 21,
+      "method": "F98",
+      "source": "bud-bases/section5/2x3x5-r27-perminov_serbase_ZT-a7593c2.json",
+      "shape": [
+        5,
+        2,
+        3
+      ],
+      "cut": [
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 22,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 23,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 24,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 25,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 26,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 27,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 28,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        1,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 29,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 30,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        2,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 31,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 32,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 33,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        3,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 34,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 35,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        1,
+        2,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 36,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 37,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 38,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 39,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        0,
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 40,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        1,
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 41,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 42,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 43,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        0,
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 44,
+      "method": "F98",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 45,
+      "method": "F98",
+      "source": "known/section5/3x3x5-r38-perminov_ZT-515fa88.json",
+      "shape": [
+        3,
+        3,
+        5
+      ],
+      "cut": [
+        0,
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 46,
+      "method": "F98",
+      "source": "known/section5/3x3x5-r38-perminov_ZT-515fa88.json",
+      "shape": [
+        3,
+        5,
+        3
+      ],
+      "cut": [
+        0
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 47,
+      "method": "F98",
+      "source": "known/section5/3x3x5-r38-perminov_ZT-515fa88.json",
+      "shape": [
+        3,
+        5,
+        3
+      ],
+      "cut": [
+        0,
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 48,
+      "method": "F98",
+      "source": "known/section7/2x2x7-r25-kauers_2026-a951e39.json",
+      "shape": [
+        2,
+        2,
+        7
+      ],
+      "cut": [
+        1,
+        5
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              6,
+              "1"
+            ],
+            [
+              5,
+              6,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 49,
+      "method": "F98",
+      "source": "known/section7/2x2x7-r25-kauers_2026-a951e39.json",
+      "shape": [
+        2,
+        2,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        5
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              6,
+              "1"
+            ],
+            [
+              5,
+              6,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 50,
+      "method": "F98",
+      "source": "known/section7/2x2x7-r25-kauers_2026-a951e39.json",
+      "shape": [
+        2,
+        2,
+        7
+      ],
+      "cut": [
+        1,
+        3,
+        5
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              6,
+              "1"
+            ],
+            [
+              5,
+              6,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 51,
+      "method": "F98",
+      "source": "known/section7/2x2x7-r25-kauers_2026-a951e39.json",
+      "shape": [
+        2,
+        2,
+        7
+      ],
+      "cut": [
+        1,
+        4,
+        5
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              6,
+              "1"
+            ],
+            [
+              5,
+              6,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 52,
+      "method": "F98",
+      "source": "known/section7/2x2x7-r25-kauers_2026-a951e39.json",
+      "shape": [
+        2,
+        2,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              6,
+              "1"
+            ],
+            [
+              5,
+              6,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 53,
+      "method": "F98",
+      "source": "known/section7/2x2x7-r25-kauers_2026-a951e39.json",
+      "shape": [
+        2,
+        2,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              6,
+              "1"
+            ],
+            [
+              5,
+              6,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 54,
+      "method": "F98",
+      "source": "known/section7/2x2x7-r25-kauers_2026-a951e39.json",
+      "shape": [
+        2,
+        2,
+        7
+      ],
+      "cut": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              6,
+              "1"
+            ],
+            [
+              5,
+              6,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 55,
+      "method": "F98",
+      "source": "known/section7/2x2x7-r25-kauers_2026-a951e39.json",
+      "shape": [
+        2,
+        2,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "exact_equivalent": [
+        {
+          "side": 0,
+          "parameters": [
+            [
+              1,
+              2,
+              "1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "parameters": [
+            [
+              1,
+              6,
+              "1"
+            ],
+            [
+              5,
+              6,
+              "-1"
+            ]
+          ],
+          "gauge": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": 56,
+      "method": "F98",
+      "source": "known/section7/2x3x7-r35-perminov_ZT_v2-129ebee.json",
+      "shape": [
+        7,
+        2,
+        3
+      ],
+      "cut": [
+        0
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 57,
+      "method": "F98",
+      "source": "known/section7/2x3x7-r35-perminov_ZT_v2-129ebee.json",
+      "shape": [
+        7,
+        2,
+        3
+      ],
+      "cut": [
+        0,
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 58,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 59,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 60,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 61,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 62,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 63,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 64,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 65,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 66,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 67,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 68,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 69,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 70,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 71,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        3,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 72,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        3,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 73,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        3,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 74,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        4,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 75,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        4,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 76,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        5,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 77,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 78,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 79,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 80,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 81,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 82,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 83,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 84,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 85,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 86,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 87,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 88,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 89,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 90,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 91,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 92,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 93,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        2,
+        4,
+        7
+      ],
+      "cut": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 94,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        7,
+        2,
+        4
+      ],
+      "cut": [
+        0
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 95,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        7,
+        2,
+        4
+      ],
+      "cut": [
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 96,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        7,
+        2,
+        4
+      ],
+      "cut": [
+        0,
+        1
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 97,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        7,
+        2,
+        4
+      ],
+      "cut": [
+        1,
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 98,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        7,
+        2,
+        4
+      ],
+      "cut": [
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 99,
+      "method": "F98",
+      "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+      "shape": [
+        7,
+        2,
+        4
+      ],
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 0,
+      "method": "F105",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 1,
+      "method": "F105",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        1,
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 2,
+      "method": "F105",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 3,
+      "method": "F105",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 4,
+      "method": "F105",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        1,
+        2,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 5,
+      "method": "F105",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        2,
+        3,
+        5
+      ],
+      "cut": [
+        2,
+        3,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 6,
+      "method": "F105",
+      "source": "known/section5/2x3x5-r26-perminov_ZT-c7f52a3.json",
+      "shape": [
+        5,
+        2,
+        3
+      ],
+      "cut": [
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 7,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 8,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 9,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 10,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 11,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        2,
+        4,
+        5
+      ],
+      "cut": [
+        0,
+        3,
+        4
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 12,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        2
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 13,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 14,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        2,
+        3
+      ],
+      "exact_equivalent": []
+    },
+    {
+      "fixture": 15,
+      "method": "F105",
+      "source": "known/section5/2x4x5-r34-perminov_ZT-ddb4fcf.json",
+      "shape": [
+        5,
+        2,
+        4
+      ],
+      "cut": [
+        0,
+        1,
+        3
+      ],
+      "exact_equivalent": []
+    }
+  ]
+}

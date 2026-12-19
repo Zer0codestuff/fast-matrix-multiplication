@@ -1,0 +1,65 @@
+{
+  "source": "FMM-A383-dyad-dictionary-complete-uv.json",
+  "pair": "uv",
+  "rank": 389,
+  "nonzero_coordinates": 1917,
+  "known_extra": 405,
+  "found": 11,
+  "status": "complete",
+  "timed_out": false,
+  "baseline_dictionary": 498,
+  "known_imports": [
+    "FMM-A386-dyad-two-component-closure-uv-recheck.json"
+  ],
+  "transpose": true,
+  "extra_dyads": [
+    [
+      16908296,
+      564055907500032
+    ],
+    [
+      927814438312,
+      1125899906842624
+    ],
+    [
+      927864779304,
+      1125899906842624
+    ],
+    [
+      927881559976,
+      1125899906842624
+    ],
+    [
+      3436058591184,
+      1125899906842624
+    ],
+    [
+      3436075364944,
+      1125899906842624
+    ],
+    [
+      3436125687248,
+      1125899906842624
+    ],
+    [
+      4363686903800,
+      1688849860263936
+    ],
+    [
+      4363771572808,
+      1125899906842624
+    ],
+    [
+      4363788353480,
+      1125899906842624
+    ],
+    [
+      4363855449544,
+      1125899906842624
+    ]
+  ],
+  "xor_count": 1528,
+  "clauses": 7826,
+  "elapsed": 3.024650333012687,
+  "scope": "Actual F2 rank-one factors over full mixed dictionary span, via exact XOR equations for pivot-monomial column-space membership. Full factor assignments blocked incrementally; only final UNSAT certifies enumeration complete. All returned dyads independently membership-checked."
+}

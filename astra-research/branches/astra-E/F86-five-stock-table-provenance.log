@@ -1,0 +1,70 @@
+{(15, 18, 18): [('MatMulCatalog-noncommutative-Q/Z', 2720), ('Lille-digest-permissive', 2720), ('Lille-permissive', 2720)], (18, 18, 18): [('MatMulCatalog-noncommutative-Q/Z', 3022), ('MatMulCatalog-cited-Q/Z', 3306), ('Lille-digest-permissive', 3022), ('Lille-permissive', 3022), ('lita-filename-permissive', 3022), ('LITA-pinned-even-Q', 3022)], (15, 15, 19): [('MatMulCatalog-noncommutative-Q/Z', 2545), ('Orly-Q/Z', 2482), ('Lille-digest-permissive', 2545), ('Lille-permissive', 2545), ('avivorly-filename-permissive', 2482)], (15, 18, 19): [('MatMulCatalog-noncommutative-Q/Z', 2990), ('Orly-Q/Z', 2918), ('Lille-digest-permissive', 2990), ('Lille-permissive', 2990), ('avivorly-filename-permissive', 2918)], (15, 15, 18): [('MatMulCatalog-noncommutative-Q/Z', 2320), ('Lille-digest-permissive', 2320), ('Lille-permissive', 2320)]}
+{
+  "cap": 64,
+  "mode": "permissive",
+  "all_sources_may_crop_in": true,
+  "include_55_and_formulas": true,
+  "rounds": 7,
+  "result": {
+    "15x18x18": {
+      "rank": 2720,
+      "comparison": {
+        "shape": [
+          15,
+          18,
+          18
+        ],
+        "source": "Lille-digest-permissive",
+        "count": 2720
+      }
+    },
+    "18x18x18": {
+      "rank": 3022,
+      "comparison": {
+        "shape": [
+          18,
+          18,
+          18
+        ],
+        "source": "LITA-pinned-even-Q",
+        "count": 3022
+      }
+    },
+    "15x15x19": {
+      "rank": 2482,
+      "comparison": {
+        "shape": [
+          15,
+          15,
+          19
+        ],
+        "source": "Orly-Q/Z",
+        "count": 2482
+      }
+    },
+    "15x18x19": {
+      "rank": 2918,
+      "comparison": {
+        "shape": [
+          15,
+          18,
+          19
+        ],
+        "source": "Orly-Q/Z",
+        "count": 2918
+      }
+    },
+    "15x15x18": {
+      "rank": 2320,
+      "comparison": {
+        "shape": [
+          15,
+          15,
+          18
+        ],
+        "source": "Lille-digest-permissive",
+        "count": 2320
+      }
+    }
+  }
+}

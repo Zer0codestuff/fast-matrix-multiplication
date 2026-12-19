@@ -1,0 +1,83 @@
+{
+  "sources": [
+    "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+    "../astra-D/binary312_A255_exact_ternary_group_rebase_baseline_all_result_scheme.json",
+    "FMM-A453-cross-orientation-first-sign-lift-uv-TERNARY-EXACT-0.json",
+    "FMM-A453-cross-orientation-first-sign-lift-vw-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-026-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-037-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-041-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-042-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-051-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-053-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-054-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-104-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-116-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-122-ternary-lift-TERNARY-EXACT-0.json",
+    "FMM-A340-D32-wide-support-207-ternary-lift-TERNARY-EXACT-0.json"
+  ],
+  "pair": "vw",
+  "dictionary": 1318,
+  "signed_dictionary_original": 1103,
+  "modular_span_rank": 777,
+  "component_options": [
+    {
+      "component": 1317,
+      "size": 1318,
+      "baseline": 313,
+      "exact_options": 15,
+      "minimum": 313,
+      "integer_heights": [
+        1
+      ]
+    }
+  ],
+  "results": [
+    {
+      "path": "FMM-A465-integer-cross-seed-component-mix-vw-Z-RANK313-VAR-00.json",
+      "rank": 313,
+      "height": 1,
+      "changed_pairs": 38,
+      "changed_opposite": 21,
+      "raw_add": 4175
+    },
+    {
+      "path": "FMM-A465-integer-cross-seed-component-mix-vw-Z-RANK313-VAR-01.json",
+      "rank": 313,
+      "height": 1,
+      "changed_pairs": 306,
+      "changed_opposite": 4,
+      "raw_add": 4685
+    },
+    {
+      "path": "FMM-A465-integer-cross-seed-component-mix-vw-Z-RANK313-VAR-02.json",
+      "rank": 313,
+      "height": 1,
+      "changed_pairs": 153,
+      "changed_opposite": 66,
+      "raw_add": 4455
+    },
+    {
+      "path": "FMM-A465-integer-cross-seed-component-mix-vw-Z-RANK313-VAR-05.json",
+      "rank": 313,
+      "height": 1,
+      "changed_pairs": 294,
+      "changed_opposite": 16,
+      "raw_add": 4482
+    },
+    {
+      "path": "FMM-A465-integer-cross-seed-component-mix-vw-Z-RANK313-VAR-06.json",
+      "rank": 313,
+      "height": 1,
+      "changed_pairs": 152,
+      "changed_opposite": 67,
+      "raw_add": 4461
+    }
+  ],
+  "summary": {
+    "exact-source-swaps": 14
+  },
+  "witness": null,
+  "elapsed": 4.305975041992497,
+  "scope": "Finite positive-only integer recombination. Modular elimination only suggests partitions and invertible pivot coordinates. Every combined component target and every saved full exact tensor is then checked over Z; two-scheme swaps or integer coefficient single replacements are considered. No rank lower is inferred from absence of a witness."
+}

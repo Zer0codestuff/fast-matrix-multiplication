@@ -1,0 +1,4769 @@
+{
+  "r": 5,
+  "source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+  "outer_exact": 3136,
+  "exact_ambient_pair_count": 128,
+  "fixtures": [
+    {
+      "shape": [
+        12,
+        96,
+        82
+      ],
+      "after": 44998,
+      "floor": 45006,
+      "exact_same_width_only": true,
+      "prior_lit": 45069
+    }
+  ],
+  "profile_floors": [
+    {
+      "left": 2,
+      "right": 12,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 13,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 15,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 19,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 3,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "prices": [
+            45006
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 5,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "prices": [
+            45006
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 7,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "prices": [
+            45006
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 9,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "prices": [
+            45006
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 10,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "prices": [
+            45006
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 12,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [
+            [
+              [
+                "0",
+                "1",
+                "1",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [
+                "1"
+              ],
+              "outcome": "zero-dimensional complete rational points",
+              "points": [
+                [
+                  "0",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "prices": [
+            45006
+          ]
+        },
+        {
+          "mask": [
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "group_ranks_actual": [
+            3,
+            2,
+            3,
+            3,
+            2,
+            1
+          ],
+          "prices": [
+            45077
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 13,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [
+            [
+              [
+                "0",
+                "1",
+                "1",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [
+                "1"
+              ],
+              "outcome": "zero-dimensional complete rational points",
+              "points": [
+                [
+                  "0",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "prices": [
+            45006
+          ]
+        },
+        {
+          "mask": [
+            [
+              "0",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ]
+          ],
+          "group_ranks_actual": [
+            2,
+            3,
+            3,
+            2,
+            3,
+            1
+          ],
+          "prices": [
+            45077
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 15,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [
+            [
+              [
+                "1",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [
+                "1"
+              ],
+              "outcome": "zero-dimensional complete rational points",
+              "points": [
+                [
+                  "0",
+                  "0"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "prices": [
+            45006
+          ]
+        },
+        {
+          "mask": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "group_ranks_actual": [
+            3,
+            2,
+            1,
+            3,
+            2,
+            3
+          ],
+          "prices": [
+            45077
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 17,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "prices": [
+            45006
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 18,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "prices": [
+            45006
+          ]
+        }
+      ]
+    },
+    {
+      "left": 0,
+      "right": 19,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45006
+      ],
+      "prior": [
+        45006
+      ],
+      "null_pairing_vector": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x - 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [
+            [
+              [
+                "1",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [
+                "1"
+              ],
+              "outcome": "zero-dimensional complete rational points",
+              "points": [
+                [
+                  "0",
+                  "0"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x + 1",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "1"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "empty"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [
+                "x",
+                "y"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [
+                "x"
+              ],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "prices": [
+            45006
+          ]
+        },
+        {
+          "mask": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "group_ranks_actual": [
+            2,
+            3,
+            1,
+            2,
+            3,
+            3
+          ],
+          "prices": [
+            45077
+          ]
+        }
+      ]
+    },
+    {
+      "left": 5,
+      "right": 4,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 5,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 5,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 10,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 10,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 10,
+      "right": 16,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 5,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45014
+      ],
+      "prior": [
+        45014
+      ],
+      "null_pairing_vector": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 3,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [],
+              "rank2_pairing_minors": [
+                "1"
+              ],
+              "outcome": "nonzero family not resolved",
+              "unknown": [
+                "1"
+              ]
+            },
+            {
+              "patch": 1,
+              "ideal": [],
+              "rank2_pairing_minors": [
+                "-x"
+              ],
+              "outcome": "nonzero family not resolved",
+              "unknown": [
+                "-x"
+              ]
+            },
+            {
+              "patch": 2,
+              "ideal": [],
+              "rank2_pairing_minors": [
+                "x"
+              ],
+              "outcome": "nonzero family not resolved",
+              "unknown": [
+                "x"
+              ]
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            2,
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "prices": [
+            44943
+          ]
+        }
+      ]
+    },
+    {
+      "left": 10,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45014
+      ],
+      "prior": [
+        45014
+      ],
+      "null_pairing_vector": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "closed_rankone_chart_certificates": [
+        {
+          "group": 0,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "ambient_rank": 3,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [],
+              "rank2_pairing_minors": [
+                "y"
+              ],
+              "outcome": "nonzero family not resolved",
+              "unknown": [
+                "y"
+              ]
+            },
+            {
+              "patch": 1,
+              "ideal": [],
+              "rank2_pairing_minors": [
+                "-y"
+              ],
+              "outcome": "nonzero family not resolved",
+              "unknown": [
+                "-y"
+              ]
+            },
+            {
+              "patch": 2,
+              "ideal": [],
+              "rank2_pairing_minors": [
+                "1"
+              ],
+              "outcome": "nonzero family not resolved",
+              "unknown": [
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        },
+        {
+          "group": 10,
+          "ambient_rank": 2,
+          "arbitrary": true,
+          "choices": [],
+          "charts": [
+            {
+              "conservative": "effective rank <=2, kernel line not explored"
+            }
+          ]
+        },
+        {
+          "group": 12,
+          "ambient_rank": 3,
+          "arbitrary": false,
+          "choices": [],
+          "charts": [
+            {
+              "patch": 0,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 1,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            },
+            {
+              "patch": 2,
+              "ideal": [],
+              "rank2_pairing_minors": [],
+              "outcome": "always singular"
+            }
+          ]
+        }
+      ],
+      "exact_rankone_options": [
+        {
+          "mask": null,
+          "group_ranks_lower": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "prices": [
+            44943
+          ]
+        }
+      ]
+    },
+    {
+      "left": 5,
+      "right": 13,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 5,
+      "right": 30,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 5,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 6,
+      "right": 15,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 6,
+      "right": 31,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 6,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 7,
+      "right": 12,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 7,
+      "right": 33,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 7,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 10,
+      "right": 19,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 10,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 10,
+      "right": 36,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45069
+      ],
+      "prior": [
+        45069
+      ],
+      "cert": []
+    },
+    {
+      "left": 6,
+      "right": 6,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 6,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 6,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 7,
+      "right": 8,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 7,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 7,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45077
+      ],
+      "prior": [
+        45077
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 0,
+      "ambient_dims": [
+        6,
+        7
+      ],
+      "prices": [
+        45083
+      ],
+      "prior": [
+        45083
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 35,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 1,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 2,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 4,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 6,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 8,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 16,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 3,
+      "right": 1,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 3,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 3,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 4,
+      "right": 2,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 4,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 4,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 6,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 7,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45085
+      ],
+      "prior": [
+        45085
+      ],
+      "cert": []
+    },
+    {
+      "left": 3,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45093
+      ],
+      "prior": [
+        45093
+      ],
+      "cert": []
+    },
+    {
+      "left": 4,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45093
+      ],
+      "prior": [
+        45093
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45144
+      ],
+      "prior": [
+        45144
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45144
+      ],
+      "prior": [
+        45144
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 0,
+      "ambient_dims": [
+        5,
+        7
+      ],
+      "prices": [
+        45144
+      ],
+      "prior": [
+        45144
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 3,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 22,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 26,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 22,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 23,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 25,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 26,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 30,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 31,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 33,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 36,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 3,
+      "right": 22,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 3,
+      "right": 23,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 3,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 4,
+      "right": 25,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 4,
+      "right": 26,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 4,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 10,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 31,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 33,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 18,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 30,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 35,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 36,
+      "ambient_dims": [
+        5,
+        5
+      ],
+      "prices": [
+        45148
+      ],
+      "prior": [
+        45148
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 20,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 21,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 22,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 23,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 24,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 25,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 26,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 27,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 28,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 29,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 30,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 31,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 32,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 33,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 34,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 36,
+      "ambient_dims": [
+        7,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 35,
+      "ambient_dims": [
+        6,
+        5
+      ],
+      "prices": [
+        45156
+      ],
+      "prior": [
+        45156
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 1,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 2,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 1,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 11,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 2,
+      "right": 14,
+      "ambient_dims": [
+        6,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 6,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 8,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 8,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 4,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 11,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 14,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 9,
+      "right": 16,
+      "ambient_dims": [
+        5,
+        6
+      ],
+      "prices": [
+        45164
+      ],
+      "prior": [
+        45164
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 0,
+      "ambient_dims": [
+        7,
+        7
+      ],
+      "prices": [
+        45223
+      ],
+      "prior": [
+        45223
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 1,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        45225
+      ],
+      "prior": [
+        45225
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 2,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        45225
+      ],
+      "prior": [
+        45225
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 4,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        45225
+      ],
+      "prior": [
+        45225
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 6,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        45225
+      ],
+      "prior": [
+        45225
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 8,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        45225
+      ],
+      "prior": [
+        45225
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 11,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        45225
+      ],
+      "prior": [
+        45225
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 14,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        45225
+      ],
+      "prior": [
+        45225
+      ],
+      "cert": []
+    },
+    {
+      "left": 0,
+      "right": 16,
+      "ambient_dims": [
+        7,
+        6
+      ],
+      "prices": [
+        45225
+      ],
+      "prior": [
+        45225
+      ],
+      "cert": []
+    }
+  ],
+  "seconds": 3.564657916984288,
+  "scope": "Rigorous all-GL_Q fixed-width catalogue price lower. Remaining fixed-side codim-two cells split by coefficient planes of each triple rank<=1. Rank two annihilator carriers must pair nondegenerately with kernel w. Enumerate patches of coefficient 2-planes, exact Groebner ideal of all 3\u00d73 stack minors, and saturated pairing minors. Finite rational point sets explicitly yield carrier options; unsolved families conservatively left unrestricted. Exact rational zero strata pre-bounded. No global rank lower."
+}

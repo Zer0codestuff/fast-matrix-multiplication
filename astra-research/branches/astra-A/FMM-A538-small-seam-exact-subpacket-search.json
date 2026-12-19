@@ -1,0 +1,123 @@
+{
+  "source": "FMM-A521-corrected-pair-seam-full-crossing-SEAM-RANK313-BINARY.json",
+  "base": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "results": [
+    {
+      "size": 3,
+      "helper": 0,
+      "subsets": 6545,
+      "low_modal_shapes": [],
+      "exact_trials": {},
+      "witness": null
+    },
+    {
+      "size": 3,
+      "helper": 1,
+      "subsets": 165410,
+      "low_modal_shapes": [],
+      "exact_trials": {},
+      "witness": null
+    },
+    {
+      "size": 4,
+      "helper": 0,
+      "subsets": 52360,
+      "low_modal_shapes": [],
+      "exact_trials": {},
+      "witness": null
+    },
+    {
+      "size": 4,
+      "helper": 1,
+      "subsets": 1819510,
+      "low_modal_shapes": [
+        [
+          3,
+          3,
+          3,
+          1
+        ]
+      ],
+      "exact_trials": {
+        "unsat": 1
+      },
+      "witness": null
+    },
+    {
+      "size": 5,
+      "helper": 0,
+      "subsets": 324632,
+      "low_modal_shapes": [
+        [
+          4,
+          3,
+          4,
+          1
+        ]
+      ],
+      "exact_trials": {
+        "unsat": 1
+      },
+      "witness": null
+    },
+    {
+      "size": 5,
+      "helper": 1,
+      "subsets": 14556080,
+      "low_modal_shapes": [
+        [
+          4,
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          4,
+          30
+        ]
+      ],
+      "exact_trials": {
+        "unsat": 35
+      },
+      "witness": null
+    },
+    {
+      "size": 6,
+      "helper": 0,
+      "subsets": 1623160,
+      "low_modal_shapes": [
+        [
+          4,
+          5,
+          5,
+          120
+        ],
+        [
+          5,
+          4,
+          5,
+          30
+        ],
+        [
+          5,
+          5,
+          4,
+          120
+        ],
+        [
+          5,
+          5,
+          5,
+          600
+        ]
+      ],
+      "exact_trials": {
+        "unsat": 870
+      },
+      "witness": null
+    }
+  ],
+  "scope": "For original pair columns independent in all three modes, actual modal ranks of each subpacket equal factor ranks. Screen rest exhaustively; each exact low-modal trial admits all rank-one dyads in its compact rectangle, not seed dyads. Whole known minimal core subpackets excluded only by true rank minimality. Covers one additional untouched helper where specified; call caps separately tracked."
+}

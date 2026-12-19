@@ -1,0 +1,62 @@
+{
+  "source": "FMM-A521-corrected-pair-seam-full-crossing-SEAM-RANK313-BINARY.json",
+  "base": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "packet": 35,
+  "modes": [
+    16,
+    21,
+    16
+  ],
+  "results": [
+    {
+      "status": "incomplete",
+      "result": null,
+      "dimension": 49,
+      "target": 21,
+      "iterations": 1605,
+      "cuts": {
+        "seed-low-dual": 485,
+        "independence-circuit": 1,
+        "quotient-rank": 1605
+      },
+      "species": {
+        "over_quotient_rank": 1605
+      },
+      "pair": "wu",
+      "saturation": "DONE 65535 65 129 3"
+    },
+    {
+      "status": "incomplete",
+      "result": null,
+      "dimension": 54,
+      "target": 16,
+      "iterations": 663,
+      "cuts": {
+        "seed-low-dual": 1681,
+        "quotient-rank": 663
+      },
+      "species": {
+        "over_quotient_rank": 663
+      },
+      "pair": "uv",
+      "saturation": "DONE 65535 58 98 3"
+    },
+    {
+      "status": "incomplete",
+      "result": null,
+      "dimension": 54,
+      "target": 16,
+      "iterations": 341,
+      "cuts": {
+        "seed-low-dual": 2749,
+        "quotient-rank": 341
+      },
+      "species": {
+        "over_quotient_rank": 341
+      },
+      "pair": "vw",
+      "saturation": "DONE 65535 67 97 3"
+    }
+  ],
+  "scope": "Independent lazy SAT with only dyad selection variables. All learned cuts are necessary for an independent short target span: dependence circuits can be excluded WLOG, quotient rank \u2264slack, and a dual/flat separation forces enough selected columns outside a failed span. Returns exact verified witness or scoped UNSAT, with bounded timeouts explicitly incomplete."
+}

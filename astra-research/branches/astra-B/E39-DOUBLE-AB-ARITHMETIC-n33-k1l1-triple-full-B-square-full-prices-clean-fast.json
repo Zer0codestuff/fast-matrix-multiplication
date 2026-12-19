@@ -1,0 +1,429 @@
+{
+  "shape": [
+    31,
+    31,
+    32
+  ],
+  "rank": 14060,
+  "full_B": true,
+  "square_full": true,
+  "fast": true,
+  "prior_defect_axes": [
+    0,
+    1,
+    2
+  ],
+  "clean_gamma": true,
+  "clean_new_zero_tags": [
+    [
+      [
+        "edge",
+        [
+          0,
+          3
+        ],
+        7
+      ],
+      [
+        0
+      ]
+    ]
+  ],
+  "clean_restored_tags": [
+    [
+      "cube",
+      [
+        0,
+        1,
+        2
+      ],
+      0
+    ],
+    [
+      "tri",
+      [
+        0,
+        2,
+        3
+      ],
+      1
+    ],
+    [
+      "edge",
+      [
+        3,
+        0
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        0
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        1
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        1
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        2,
+        3
+      ],
+      4
+    ],
+    [
+      "edge",
+      [
+        2,
+        3
+      ],
+      11
+    ],
+    [
+      "edge",
+      [
+        3,
+        2
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        2
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        4
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        4
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        5
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        5
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        6
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        6
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        7
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        7
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        8
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        8
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        9
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        9
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        10
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        10
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        11
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        11
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        12
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        12
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        13
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        13
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        14
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        14
+      ],
+      5
+    ],
+    [
+      "edge",
+      [
+        3,
+        15
+      ],
+      2
+    ],
+    [
+      "edge",
+      [
+        3,
+        15
+      ],
+      5
+    ],
+    [
+      "boundary",
+      [
+        3
+      ],
+      17
+    ]
+  ],
+  "source_cert": "31x31x32_m14046_Q_odd_LITA_E39-double-AB-fill-certificate.json",
+  "source_archive": "31x31x32_m14046_Q_odd_LITA_E39-double-AB-fill.txt.gz",
+  "source_sha256": "7dcb48c9e7c5a5ba1bba5ddc8700904f9b56cbeae3df67a824c69bb663d54af6",
+  "linear": 116365,
+  "cutlists": [
+    [
+      3
+    ],
+    [
+      3
+    ]
+  ],
+  "appended_cubic_pivots": 0,
+  "independent_cubic_pair_checks": 0,
+  "pair_install": {},
+  "exact_output_checks": 2976,
+  "selected": {
+    "linear": 116365,
+    "scales": [
+      true,
+      true,
+      false
+    ],
+    "output_ops": {
+      "A": 45908,
+      "S": 1891
+    },
+    "direct": [
+      33900,
+      34666,
+      34731
+    ]
+  },
+  "physical_compilation_records": [
+    {
+      "leg": 0,
+      "pivots": 16,
+      "ghost_rows": 1,
+      "fill": 31,
+      "chosen": [
+        2,
+        true
+      ],
+      "direct": 34219,
+      "fill_signal_coefficient_checks": 377,
+      "recipes": [
+        [
+          34957,
+          0,
+          false
+        ],
+        [
+          34233,
+          0,
+          true
+        ],
+        [
+          35258,
+          1,
+          false
+        ],
+        [
+          34451,
+          1,
+          true
+        ],
+        [
+          34943,
+          2,
+          false
+        ],
+        [
+          34219,
+          2,
+          true
+        ]
+      ]
+    },
+    {
+      "leg": 1,
+      "pivots": 32,
+      "ghost_rows": 1,
+      "fill": 104,
+      "chosen": [
+        0,
+        true
+      ],
+      "direct": 35106,
+      "fill_signal_coefficient_checks": 0,
+      "recipes": [
+        [
+          37480,
+          0,
+          false
+        ],
+        [
+          35106,
+          0,
+          true
+        ],
+        [
+          37945,
+          1,
+          false
+        ],
+        [
+          35243,
+          1,
+          true
+        ]
+      ]
+    }
+  ],
+  "seconds": 9.398867916985182
+}

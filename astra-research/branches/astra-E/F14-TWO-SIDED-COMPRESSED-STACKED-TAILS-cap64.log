@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F14_two_sided_rank_compressed_stacks.py", line 75, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]))
+                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F14_two_sided_rank_compressed_stacks.py", line 71, in run
+    Z=dict(n=N,wins=len(Y),stats=G,max=Y[:10],all=Y,sec=perf_counter()-tm)
+                                                        ^^^^
+NameError: name 'time' is not defined. Did you forget to import 'time'?

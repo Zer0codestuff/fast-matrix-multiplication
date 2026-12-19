@@ -1,0 +1,79 @@
+[
+  {
+    "source": "known/section7/2x4x7-r46-perminov_ZT-b97b60c.json",
+    "shape": [
+      32,
+      59,
+      64
+    ],
+    "orientation": [
+      32,
+      64,
+      59
+    ],
+    "tail_wide_count": 3,
+    "widths": [
+      9,
+      9,
+      9,
+      8,
+      8,
+      8,
+      8
+    ],
+    "rank_Q_exact_at_balanced_widths": 54384,
+    "incumbent": {
+      "shape": [
+        32,
+        59,
+        64
+      ],
+      "width_dims": [
+        32,
+        64,
+        59
+      ],
+      "ungrouped_from_prior": 55434,
+      "balanced_optimal_one_shear": 54384,
+      "perturbation": [
+        6,
+        1,
+        "1"
+      ],
+      "wide_mask": [
+        1,
+        2,
+        5
+      ],
+      "exact_outer_coefficient_count": 3136,
+      "leaf_hist": [
+        [
+          16,
+          16,
+          16,
+          3,
+          2228
+        ],
+        [
+          16,
+          16,
+          17,
+          20,
+          2385
+        ]
+      ]
+    },
+    "span_counts": [
+      3895,
+      697
+    ],
+    "mask_counts": [
+      3895,
+      697,
+      634
+    ],
+    "scored_mask_pairs": 634,
+    "tested_pairing_cells": 634,
+    "all_strict_candidates_excluded": true
+  }
+]

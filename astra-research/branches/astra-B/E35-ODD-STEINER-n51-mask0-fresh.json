@@ -10,14 +10,38 @@
   "mask": [
     0
   ],
+  "gamma_zero": false,
   "products": 52152,
-  "linear_upper": 399328,
-  "same_family_saving": 33847,
+  "linear_upper": 395781,
+  "best": {
+    "steiner": true,
+    "normalized_and_deferred": true,
+    "fused_basis": false,
+    "direct": [
+      {
+        "S": 2208,
+        "A": 113244
+      },
+      {
+        "A": 113369,
+        "S": 2269
+      },
+      {
+        "A": 110312,
+        "S": 4777
+      }
+    ],
+    "transposition_adjustment": 49602,
+    "output_unscale": 0,
+    "linear": 395781
+  },
+  "same_family_saving": 37393,
   "steiner_alone_saving": 11175,
   "precise_operations": [
     {
       "steiner": false,
       "normalized_and_deferred": false,
+      "fused_basis": false,
       "direct": [
         {
           "S": 7658,
@@ -28,17 +52,18 @@
           "S": 7047
         },
         {
-          "A": 117511,
+          "A": 117510,
           "S": 7723
         }
       ],
       "transposition_adjustment": 49602,
       "output_unscale": 2550,
-      "linear": 433175
+      "linear": 433174
     },
     {
       "steiner": true,
       "normalized_and_deferred": false,
+      "fused_basis": false,
       "direct": [
         {
           "S": 7658,
@@ -49,34 +74,57 @@
           "S": 7047
         },
         {
-          "A": 113786,
+          "A": 113785,
           "S": 7723
         }
       ],
       "transposition_adjustment": 49602,
       "output_unscale": 2550,
-      "linear": 422000
+      "linear": 421999
     },
     {
       "steiner": true,
       "normalized_and_deferred": true,
+      "fused_basis": false,
       "direct": [
         {
           "S": 2208,
-          "A": 114442
+          "A": 113244
         },
         {
-          "A": 114543,
+          "A": 113369,
           "S": 2269
         },
         {
-          "A": 111487,
+          "A": 110312,
           "S": 4777
         }
       ],
       "transposition_adjustment": 49602,
       "output_unscale": 0,
-      "linear": 399328
+      "linear": 395781
+    },
+    {
+      "steiner": true,
+      "normalized_and_deferred": true,
+      "fused_basis": true,
+      "direct": [
+        {
+          "S": 2208,
+          "A": 113988
+        },
+        {
+          "A": 114113,
+          "S": 2269
+        },
+        {
+          "A": 110433,
+          "S": 4777
+        }
+      ],
+      "transposition_adjustment": 49602,
+      "output_unscale": 0,
+      "linear": 397390
     }
   ],
   "explicit_zero_tags": 1407,
@@ -84,6 +132,7 @@
     25
   ],
   "full_exact_output_checks": [
+    7650,
     7650,
     7650,
     7650

@@ -1,0 +1,95 @@
+{
+  "source": "FMM-A413-last-quadruple-Vquot-rank17-main.txt",
+  "ordinary_rank_histogram": {
+    "0": 1,
+    "6": 912,
+    "2": 62,
+    "5": 1536,
+    "4": 636,
+    "3": 225,
+    "7": 720,
+    "1": 4
+  },
+  "coset_candidates": 104,
+  "intersections": [
+    [
+      5,
+      1,
+      48
+    ],
+    [
+      6,
+      4,
+      48
+    ],
+    [
+      7,
+      1,
+      7
+    ],
+    [
+      9,
+      1,
+      1
+    ]
+  ],
+  "all_rankone_U_span": [
+    124,
+    34
+  ],
+  "all_rankone_W_span": [
+    64,
+    130,
+    165
+  ],
+  "all_rankone_basis": [
+    "0x40004040404000",
+    "0xa527a5a5a58200",
+    "0xa500a5a5a5a500"
+  ],
+  "max_core_cases": [
+    {
+      "ucols": [
+        64,
+        32,
+        16,
+        8,
+        4,
+        1
+      ],
+      "wrows": [
+        32,
+        16,
+        8,
+        4,
+        2,
+        1
+      ],
+      "slice_count": 512,
+      "intersection_with_zero": 1,
+      "ambient_slice_basis": [
+        "0x30303008000000",
+        "0x17171704000000",
+        "0x22222221000000",
+        "0x38000000080000",
+        "0x13000000040000",
+        "0x3000000210000",
+        "0x38300000000008",
+        "0x13170000000004",
+        "0x3220000000021"
+      ],
+      "identity_matrix_slice": "0x39221229040008",
+      "six_dyad_matrix": "0x108952467",
+      "algebra_closed": true,
+      "algebra_center": 2,
+      "rank_two_idempotents": 28,
+      "ortho_idempotents": [
+        "0x208204004",
+        "0x30000005",
+        "0xa28000080"
+      ]
+    }
+  ],
+  "elapsed": 0.46385066700167954,
+  "scope": "Exhaust all row/col support pairs arising from rank-six slices. Identify actual intersections with S, and independently normalize the resulting 6\u00d76 slices by the invertible member before testing multiplication closure and rank-two orthogonal idempotents. Structure recognition does not itself establish a rank lower bound."
+}

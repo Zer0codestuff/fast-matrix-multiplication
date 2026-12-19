@@ -1,0 +1,234 @@
+{
+  "shape": [
+    12,
+    96,
+    82
+  ],
+  "base_widths": [
+    6,
+    24
+  ],
+  "outer_source": "known/section7/2x4x7-r45-perminov_ZT-bd4f4b3.json",
+  "no_transfer_floor_any_two_C_widths": 44818,
+  "no_transfer_optimum_pinned_C_widths": 45069,
+  "physical_after": 44753,
+  "fixed_gap": 316,
+  "broader_certified_gap": 65,
+  "witness": "12x96x82_m44753_Q_F145-multiple-nongauge-transfers.txt.gz",
+  "archive_sha": "f420fbb012fed559fc62b100eb002c1d1f88c9c45d0a17012b1828025036e742",
+  "full_exact_brent": {
+    "shape": [
+      12,
+      96,
+      82
+    ],
+    "rank": 44753,
+    "nonzeros": 12316126,
+    "denominator": 64,
+    "bound": 5077667,
+    "equations": 8923447296,
+    "violations": 0,
+    "block_trials": 3
+  },
+  "cases": [
+    {
+      "r": 1,
+      "proof": "exact aggregate bounded knapsack using Yang high tensor rank lower",
+      "cases": [
+        {
+          "base": 0,
+          "high": 82,
+          "floor": 52984
+        },
+        {
+          "base": 1,
+          "high": 75,
+          "floor": 53300
+        },
+        {
+          "base": 2,
+          "high": 68,
+          "floor": 52635
+        },
+        {
+          "base": 3,
+          "high": 61,
+          "floor": 52344
+        },
+        {
+          "base": 4,
+          "high": 54,
+          "floor": 51250
+        },
+        {
+          "base": 5,
+          "high": 47,
+          "floor": 51104
+        },
+        {
+          "base": 6,
+          "high": 40,
+          "floor": 50008
+        },
+        {
+          "base": 7,
+          "high": 33,
+          "floor": 49316
+        },
+        {
+          "base": 8,
+          "high": 26,
+          "floor": 48464
+        },
+        {
+          "base": 9,
+          "high": 19,
+          "floor": 47112
+        },
+        {
+          "base": 10,
+          "high": 12,
+          "floor": 46270
+        },
+        {
+          "base": 11,
+          "high": 5,
+          "floor": 45229
+        }
+      ],
+      "floor": 45229
+    },
+    {
+      "r": 2,
+      "proof": "exact aggregate bounded knapsack using Yang high tensor rank lower",
+      "cases": [
+        {
+          "base": 0,
+          "high": 41,
+          "floor": 46538
+        },
+        {
+          "base": 2,
+          "high": 34,
+          "floor": 47247
+        },
+        {
+          "base": 4,
+          "high": 27,
+          "floor": 47028
+        },
+        {
+          "base": 6,
+          "high": 20,
+          "floor": 46370
+        },
+        {
+          "base": 8,
+          "high": 13,
+          "floor": 46436
+        },
+        {
+          "base": 10,
+          "high": 6,
+          "floor": 45310
+        }
+      ],
+      "floor": 45310
+    },
+    {
+      "r": 3,
+      "proof": "exact aggregate bounded knapsack using Yang high tensor rank lower",
+      "cases": [
+        {
+          "base": 1,
+          "high": 25,
+          "floor": 45500
+        },
+        {
+          "base": 4,
+          "high": 18,
+          "floor": 45586
+        },
+        {
+          "base": 7,
+          "high": 11,
+          "floor": 45740
+        },
+        {
+          "base": 10,
+          "high": 4,
+          "floor": 45102
+        }
+      ],
+      "floor": 45102
+    },
+    {
+      "r": 4,
+      "cases": [
+        {
+          "base": 2,
+          "high": 17,
+          "floor": 45241,
+          "proof": "F146-R45-TWO-LEVEL-WIDTH-PRICE-FLOORS-r4.json"
+        },
+        {
+          "base": 6,
+          "high": 10,
+          "floor": 44818,
+          "proof": "F146-R45-TWO-LEVEL-WIDTH-PRICE-FLOORS-r4.json"
+        },
+        {
+          "base": 10,
+          "high": 3,
+          "floor": 45322,
+          "proof": "F146-R45-TWO-LEVEL-WIDTH-PRICE-FLOORS-r4.json"
+        }
+      ],
+      "floor": 44818
+    },
+    {
+      "r": 5,
+      "cases": [
+        {
+          "base": 1,
+          "high": 15,
+          "floor": 45265,
+          "proof": "F143-R45-TWO-LEVEL-WIDTH-PRICE-FLOORS-r5.json"
+        },
+        {
+          "base": 6,
+          "high": 8,
+          "floor": 45636,
+          "proof": "F143-R45-TWO-LEVEL-WIDTH-PRICE-FLOORS-r5.json"
+        },
+        {
+          "base": 11,
+          "high": 1,
+          "floor": 45069,
+          "proof": "F138-R45-JOINT-TWO-PENCIL-PRICE-FLOOR-r5.json",
+          "attainer": "12x96x82_m45069_Q_F139-exact-no-transfer-certificate.json"
+        }
+      ],
+      "floor": 45069
+    },
+    {
+      "r": 6,
+      "cases": [
+        {
+          "base": 4,
+          "high": 9,
+          "floor": 45990,
+          "proof": "F143-R45-TWO-LEVEL-WIDTH-PRICE-FLOORS-r6.json"
+        },
+        {
+          "base": 10,
+          "high": 2,
+          "floor": 44981,
+          "proof": "F143-R45-TWO-LEVEL-WIDTH-PRICE-FLOORS-r6.json"
+        }
+      ],
+      "floor": 44981
+    }
+  ],
+  "scope": "Same fixed common-A grouping/outer over Q, A/B widths 6,24 uniform and C widths at most two values summing exactly82 across seven axes (zero low allowed); arbitrary GL_7(Q) paired C gauge, independent grouped leaf price from pinned cap96 catalogue. Ordinary regrouping, a third width, width totals >82, nonuniform A/B, post-expansion factor deletion, or different prices are outside lower. Not a tensor/global rank lower."
+}

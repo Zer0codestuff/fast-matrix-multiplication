@@ -1,0 +1,179 @@
+{
+  "schemes": [
+    {
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/known/tensor/3x3x8_tensor.mpl",
+      "pair_rank": 55,
+      "colors_with_some_outer_fiber": 216,
+      "spectral_colors": 60,
+      "spectral_color_rank_hist": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          40
+        ]
+      ],
+      "spectral_cut_all_color_subspaces_min_residue": 6,
+      "certified_q_residue_lower_bound": 6,
+      "mandatory_extra_for_this_full_original_dyad_span": 6,
+      "scope_rank_lower_if_keep_full_span": 61,
+      "graded_checks": {
+        "passed_necessary": 78,
+        "color_outside_rk8_or_spectrum": 172
+      },
+      "best_necessaries": [
+        {
+          "P": "0x600000006",
+          "Q": "0x2800000028",
+          "joint": [
+            0,
+            0,
+            0,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "source": "../../../.local/ref/FastMatrixMultiplication/schemes/results/ZT/3x3x8_m56_ZT.json",
+      "pair_rank": 56,
+      "colors_with_some_outer_fiber": 256,
+      "spectral_colors": 72,
+      "spectral_color_rank_hist": [
+        [
+          0,
+          2
+        ],
+        [
+          8,
+          70
+        ]
+      ],
+      "spectral_cut_all_color_subspaces_min_residue": 16,
+      "certified_q_residue_lower_bound": 16,
+      "mandatory_extra_for_this_full_original_dyad_span": 16,
+      "scope_rank_lower_if_keep_full_span": 72,
+      "graded_checks": {
+        "color_outside_rk8_or_spectrum": 280,
+        "passed_necessary": 105
+      },
+      "best_necessaries": [
+        {
+          "P": "0x8040201",
+          "Q": "0x201000000a09",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x8040201",
+          "Q": "0x201000040009",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x8040201",
+          "Q": "0x201000040a00",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x8040201",
+          "Q": "0x40001000000a09",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x8040201",
+          "Q": "0x40001000040009",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x8040201",
+          "Q": "0x40001000040a00",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x8040201",
+          "Q": "0x40200000000a09",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x8040201",
+          "Q": "0x40200000040009",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x8040201",
+          "Q": "0x40200000040a00",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "P": "0x1000040a09",
+          "Q": "0x200008000201",
+          "joint": [
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "For any rational three-dimensional color span conjugate to the D4 macro color span, saturate its integer basis at 2; integral colors have rational 2-integral eigenvalues by monicity, evaluating affine functions on the four joint sites. Binary reduction is commuting and has only 0/1 generalized eigenvalues with joint multiplicities 8, 4+4, or 2+2+2+2. Any proposed small quotient rank \u22648 puts each residue color in the exhaustive outer-fiber census. Enumerating all reduced planes through identity obeying these necessary spectral tests gives a rigorous residual rank lower bound for all rational inner frames with the full referenced collapsed dyad span kept. Does not limit algorithms dropping/altering that span or unrelated algorithms."
+}

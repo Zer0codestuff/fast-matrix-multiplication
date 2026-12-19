@@ -1,0 +1,787 @@
+{
+  "source": "FMM-A480-heterogeneous-macro-exterior-size7.json",
+  "size": 7,
+  "results": [
+    {
+      "rep": [
+        0,
+        1,
+        2,
+        6,
+        10,
+        11,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            2,
+            6,
+            10,
+            11,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          [
+            1,
+            5,
+            0,
+            4,
+            2,
+            3,
+            6
+          ]
+        ]
+      ],
+      "prior": 27,
+      "bound": 27,
+      "certificate": null,
+      "usable_flags": 251,
+      "usable_kernels": 6,
+      "combinations_tested": 42
+    },
+    {
+      "rep": [
+        0,
+        1,
+        6,
+        7,
+        11,
+        12,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            6,
+            7,
+            11,
+            12,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            5,
+            8,
+            9,
+            12,
+            13
+          ],
+          [
+            2,
+            0,
+            6,
+            1,
+            4,
+            5,
+            3
+          ]
+        ]
+      ],
+      "prior": 27,
+      "bound": 27,
+      "certificate": null,
+      "usable_flags": 376,
+      "usable_kernels": 99,
+      "combinations_tested": 5253
+    },
+    {
+      "rep": [
+        0,
+        1,
+        6,
+        7,
+        12,
+        13,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            6,
+            7,
+            12,
+            13,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            5,
+            7,
+            8,
+            12,
+            13
+          ],
+          [
+            2,
+            0,
+            6,
+            5,
+            1,
+            4,
+            3
+          ]
+        ]
+      ],
+      "prior": 27,
+      "bound": 27,
+      "certificate": null,
+      "usable_flags": 376,
+      "usable_kernels": 100,
+      "combinations_tested": 3360
+    },
+    {
+      "rep": [
+        0,
+        1,
+        6,
+        10,
+        12,
+        13,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            6,
+            10,
+            12,
+            13,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10,
+            12
+          ],
+          [
+            2,
+            0,
+            6,
+            4,
+            1,
+            3,
+            5
+          ]
+        ]
+      ],
+      "prior": 27,
+      "bound": 27,
+      "certificate": null,
+      "usable_flags": 476,
+      "usable_kernels": 66,
+      "combinations_tested": 1155
+    },
+    {
+      "rep": [
+        0,
+        1,
+        6,
+        11,
+        12,
+        13,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            1,
+            6,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            12
+          ],
+          [
+            0,
+            2,
+            4,
+            3,
+            1,
+            5,
+            6
+          ]
+        ]
+      ],
+      "prior": 27,
+      "bound": 27,
+      "certificate": null,
+      "usable_flags": 374,
+      "usable_kernels": 99,
+      "combinations_tested": 5433
+    },
+    {
+      "rep": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        12,
+        13
+      ],
+      "members": [
+        [
+          [
+            0,
+            3,
+            4,
+            6,
+            7,
+            12,
+            13
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      ],
+      "prior": 26,
+      "bound": 27,
+      "certificate": {
+        "gain": 1,
+        "killed_block": 3,
+        "kernel_axis": 2,
+        "kernel": [
+          15
+        ],
+        "diminished_axis": 0,
+        "flag": {
+          "axis": 2,
+          "exterior": 2,
+          "compressed": 5,
+          "projection": [
+            6703,
+            21662,
+            44635,
+            56285,
+            58056
+          ],
+          "scale": 6
+        },
+        "flag_rank": 151,
+        "unprojected_flag_rank": 152
+      },
+      "usable_flags": 326,
+      "usable_kernels": 13,
+      "combinations_tested": 89
+    },
+    {
+      "rep": [
+        0,
+        3,
+        6,
+        7,
+        10,
+        12,
+        13
+      ],
+      "members": [
+        [
+          [
+            0,
+            3,
+            6,
+            7,
+            10,
+            12,
+            13
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            6,
+            7,
+            10,
+            12,
+            13
+          ],
+          [
+            2,
+            0,
+            1,
+            6,
+            4,
+            5,
+            3
+          ]
+        ]
+      ],
+      "prior": 26,
+      "bound": 27,
+      "certificate": {
+        "gain": 1,
+        "killed_block": 3,
+        "kernel_axis": 2,
+        "kernel": [
+          9
+        ],
+        "diminished_axis": 0,
+        "flag": {
+          "axis": 2,
+          "compressed": 5,
+          "exterior": 2,
+          "matrix_rank": 152,
+          "projection": [
+            5115,
+            29969,
+            27076,
+            7809,
+            47738
+          ],
+          "scale": 6
+        },
+        "flag_rank": 151,
+        "unprojected_flag_rank": 152
+      },
+      "usable_flags": 326,
+      "usable_kernels": 16,
+      "combinations_tested": 38
+    },
+    {
+      "rep": [
+        0,
+        4,
+        5,
+        7,
+        12,
+        13,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            4,
+            5,
+            7,
+            12,
+            13,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      ],
+      "prior": 26,
+      "bound": 27,
+      "certificate": {
+        "gain": 1,
+        "killed_block": 3,
+        "kernel_axis": 0,
+        "kernel": [
+          15
+        ],
+        "diminished_axis": 2,
+        "flag": {
+          "axis": 0,
+          "exterior": 2,
+          "compressed": 5,
+          "projection": [
+            17692,
+            35816,
+            44389,
+            41691,
+            48915
+          ],
+          "scale": 6
+        },
+        "flag_rank": 151,
+        "unprojected_flag_rank": 152
+      },
+      "usable_flags": 326,
+      "usable_kernels": 13,
+      "combinations_tested": 111
+    },
+    {
+      "rep": [
+        0,
+        5,
+        7,
+        10,
+        12,
+        13,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            5,
+            7,
+            10,
+            12,
+            13,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            5,
+            7,
+            10,
+            12,
+            13,
+            14
+          ],
+          [
+            0,
+            6,
+            5,
+            3,
+            4,
+            2,
+            1
+          ]
+        ]
+      ],
+      "prior": 26,
+      "bound": 27,
+      "certificate": {
+        "gain": 1,
+        "killed_block": 3,
+        "kernel_axis": 0,
+        "kernel": [
+          4
+        ],
+        "diminished_axis": 2,
+        "flag": {
+          "axis": 0,
+          "exterior": 2,
+          "compressed": 5,
+          "projection": [
+            56047,
+            18676,
+            7144,
+            9290,
+            38594
+          ],
+          "scale": 6
+        },
+        "flag_rank": 151,
+        "unprojected_flag_rank": 153
+      },
+      "usable_flags": 326,
+      "usable_kernels": 16,
+      "combinations_tested": 96
+    },
+    {
+      "rep": [
+        0,
+        6,
+        7,
+        10,
+        11,
+        12,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            6,
+            7,
+            10,
+            11,
+            12,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            5,
+            9,
+            10,
+            12,
+            13
+          ],
+          [
+            1,
+            0,
+            6,
+            4,
+            3,
+            2,
+            5
+          ]
+        ]
+      ],
+      "prior": 27,
+      "bound": 27,
+      "certificate": null,
+      "usable_flags": 476,
+      "usable_kernels": 66,
+      "combinations_tested": 843
+    },
+    {
+      "rep": [
+        0,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14
+      ],
+      "members": [
+        [
+          [
+            0,
+            6,
+            7,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            4,
+            5,
+            7,
+            9,
+            12,
+            13
+          ],
+          [
+            1,
+            0,
+            6,
+            5,
+            3,
+            4,
+            2
+          ]
+        ]
+      ],
+      "prior": 27,
+      "bound": 27,
+      "certificate": null,
+      "usable_flags": 375,
+      "usable_kernels": 100,
+      "combinations_tested": 3702
+    },
+    {
+      "rep": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        12,
+        13
+      ],
+      "members": [
+        [
+          [
+            1,
+            3,
+            6,
+            7,
+            8,
+            12,
+            13
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      ],
+      "prior": 26,
+      "bound": 26,
+      "certificate": null,
+      "usable_flags": 326,
+      "usable_kernels": 17,
+      "combinations_tested": 727
+    },
+    {
+      "rep": [
+        5,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "members": [
+        [
+          [
+            5,
+            7,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      ],
+      "prior": 26,
+      "bound": 26,
+      "certificate": null,
+      "usable_flags": 326,
+      "usable_kernels": 17,
+      "combinations_tested": 711
+    }
+  ],
+  "scope": "Certified lower bound from exact loss of opposite private modal rank in one block plus an exterior flattening of the whole projected macro. Projections are tried but certificates do not rely on randomness. Remaining open are not classified."
+}

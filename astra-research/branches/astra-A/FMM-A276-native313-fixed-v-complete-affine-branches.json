@@ -1,0 +1,377 @@
+{
+  "source": "FMM-A255-native313-fixed-W-tangent-ternary-EXACT.json",
+  "quadratic_source": "FMM-A274-native313-projective-tangent-quadratic-lines.json",
+  "quadratic_rank_exact": 7,
+  "quadratic_rref": [
+    [
+      [
+        [
+          1,
+          3
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          4
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          2,
+          5
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          2,
+          6
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          4,
+          4
+        ],
+        "1"
+      ],
+      [
+        [
+          6,
+          6
+        ],
+        "-1"
+      ]
+    ],
+    [
+      [
+        [
+          4,
+          6
+        ],
+        "1"
+      ],
+      [
+        [
+          6,
+          6
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          5,
+          6
+        ],
+        "1"
+      ]
+    ]
+  ],
+  "maximal_exact_affine_branches": [
+    {
+      "free_indices": [
+        0,
+        1,
+        2
+      ],
+      "parameters": "alpha4=-alpha6; all other omitted coordinates zero",
+      "projections": [
+        {
+          "projection": "vw",
+          "changed_pair_slots": [
+            301,
+            305,
+            307,
+            310
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 16
+        },
+        {
+          "projection": "wu",
+          "changed_pair_slots": [
+            290,
+            295,
+            300,
+            301,
+            305,
+            307,
+            310
+          ],
+          "determinant": "1 - y",
+          "rank_unconditional": false,
+          "quotient_rows": 102,
+          "symbolic_matrix": "FMM-A276-native313-fixed-v-complete-affine-branches-minor-012-1.json"
+        },
+        {
+          "projection": "uv",
+          "changed_pair_slots": [
+            290,
+            295,
+            300
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 0
+        }
+      ]
+    },
+    {
+      "free_indices": [
+        0,
+        1,
+        5
+      ],
+      "parameters": "alpha4=-alpha6; all other omitted coordinates zero",
+      "projections": [
+        {
+          "projection": "vw",
+          "changed_pair_slots": [
+            300,
+            301,
+            305,
+            307
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 16
+        },
+        {
+          "projection": "wu",
+          "changed_pair_slots": [
+            290,
+            295,
+            300,
+            301,
+            305,
+            307,
+            310
+          ],
+          "determinant": "-(y - 1)*(2*z + 1)",
+          "rank_unconditional": false,
+          "quotient_rows": 104,
+          "symbolic_matrix": "FMM-A276-native313-fixed-v-complete-affine-branches-minor-015-1.json"
+        },
+        {
+          "projection": "uv",
+          "changed_pair_slots": [
+            290,
+            295,
+            310
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 0
+        }
+      ]
+    },
+    {
+      "free_indices": [
+        0,
+        2,
+        3
+      ],
+      "parameters": "alpha4=-alpha6; all other omitted coordinates zero",
+      "projections": [
+        {
+          "projection": "vw",
+          "changed_pair_slots": [
+            295,
+            301,
+            307,
+            310
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 16
+        },
+        {
+          "projection": "wu",
+          "changed_pair_slots": [
+            290,
+            295,
+            300,
+            301,
+            305,
+            307,
+            310
+          ],
+          "determinant": "1 - z",
+          "rank_unconditional": false,
+          "quotient_rows": 121,
+          "symbolic_matrix": "FMM-A276-native313-fixed-v-complete-affine-branches-minor-023-1.json"
+        },
+        {
+          "projection": "uv",
+          "changed_pair_slots": [
+            290,
+            300,
+            305
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 0
+        }
+      ]
+    },
+    {
+      "free_indices": [
+        0,
+        3,
+        5
+      ],
+      "parameters": "alpha4=-alpha6; all other omitted coordinates zero",
+      "projections": [
+        {
+          "projection": "vw",
+          "changed_pair_slots": [
+            295,
+            300,
+            301,
+            307
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 16
+        },
+        {
+          "projection": "wu",
+          "changed_pair_slots": [
+            290,
+            295,
+            300,
+            301,
+            305,
+            307,
+            310
+          ],
+          "determinant": "-(y - 1)*(2*z + 1)",
+          "rank_unconditional": false,
+          "quotient_rows": 124,
+          "symbolic_matrix": "FMM-A276-native313-fixed-v-complete-affine-branches-minor-035-1.json"
+        },
+        {
+          "projection": "uv",
+          "changed_pair_slots": [
+            290,
+            305,
+            310
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 0
+        }
+      ]
+    },
+    {
+      "free_indices": [
+        0,
+        3,
+        6
+      ],
+      "parameters": "alpha4=-alpha6; all other omitted coordinates zero",
+      "projections": [
+        {
+          "projection": "vw",
+          "changed_pair_slots": [
+            275,
+            278,
+            279,
+            280,
+            283,
+            286,
+            291,
+            295,
+            296,
+            298,
+            299,
+            301,
+            303,
+            307,
+            309,
+            311
+          ],
+          "determinant": "z + 1",
+          "rank_unconditional": false,
+          "quotient_rows": 282,
+          "symbolic_matrix": "FMM-A276-native313-fixed-v-complete-affine-branches-minor-036-0.json"
+        },
+        {
+          "projection": "wu",
+          "changed_pair_slots": [
+            275,
+            278,
+            279,
+            280,
+            282,
+            283,
+            285,
+            286,
+            290,
+            291,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            305,
+            307,
+            309,
+            310,
+            311
+          ],
+          "determinant": "-(z + 1)**3*(y + z - 1)",
+          "rank_unconditional": false,
+          "quotient_rows": 137,
+          "symbolic_matrix": "FMM-A276-native313-fixed-v-complete-affine-branches-minor-036-1.json"
+        },
+        {
+          "projection": "uv",
+          "changed_pair_slots": [
+            275,
+            278,
+            280,
+            282,
+            283,
+            285,
+            286,
+            290,
+            291,
+            294,
+            296,
+            297,
+            300,
+            302,
+            305,
+            309,
+            310
+          ],
+          "determinant": "1",
+          "rank_unconditional": true,
+          "quotient_rows": 158
+        }
+      ]
+    }
+  ],
+  "scope": "Complete root locus of the exact 7-dimensional gauge-fixed affine tangent to the 38-slot fixed-V fiber, not all nonlinear solutions outside that affine tangent space. Each pair minor is independently computable as a relative change of the original full-rank column projection."
+}

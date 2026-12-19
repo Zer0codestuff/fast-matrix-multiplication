@@ -1,0 +1,166 @@
+{
+  "shape": [
+    31,
+    31,
+    32
+  ],
+  "rank": 14045,
+  "prior_defect_axes": [
+    0,
+    1,
+    2
+  ],
+  "clean_gamma": true,
+  "clean_new_zero_tags": [
+    [
+      [
+        "edge",
+        [
+          0,
+          3
+        ],
+        7
+      ],
+      [
+        0
+      ]
+    ]
+  ],
+  "clean_restored_tags": [
+    [
+      "cube",
+      [
+        0,
+        1,
+        2
+      ],
+      0
+    ],
+    [
+      "tri",
+      [
+        0,
+        2,
+        3
+      ],
+      1
+    ],
+    [
+      "edge",
+      [
+        2,
+        3
+      ],
+      4
+    ],
+    [
+      "edge",
+      [
+        2,
+        3
+      ],
+      11
+    ]
+  ],
+  "source_cert": "31x31x32_m14046_Q_odd_LITA_E39-double-AB-fill-certificate.json",
+  "source_archive": "31x31x32_m14046_Q_odd_LITA_E39-double-AB-fill.txt.gz",
+  "source_sha256": "7dcb48c9e7c5a5ba1bba5ddc8700904f9b56cbeae3df67a824c69bb663d54af6",
+  "linear": 116054,
+  "cutlists": [
+    [
+      3
+    ],
+    [
+      3
+    ]
+  ],
+  "appended_cubic_pivots": 0,
+  "independent_cubic_pair_checks": 0,
+  "exact_output_checks": 2976,
+  "selected": {
+    "linear": 116054,
+    "scales": [
+      true,
+      true,
+      false
+    ],
+    "output_ops": {
+      "A": 45920,
+      "S": 1891
+    },
+    "direct": [
+      33846,
+      34397,
+      34758
+    ]
+  },
+  "physical_compilation_records": [
+    {
+      "leg": 0,
+      "pivots": 16,
+      "ghost_rows": 1,
+      "fill": 31,
+      "chosen": [
+        false,
+        true
+      ],
+      "direct": 34261,
+      "recipes": [
+        [
+          34985,
+          false,
+          false
+        ],
+        [
+          34261,
+          false,
+          true
+        ],
+        [
+          35286,
+          true,
+          false
+        ],
+        [
+          34479,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "leg": 1,
+      "pivots": 16,
+      "ghost_rows": 1,
+      "fill": 31,
+      "chosen": [
+        false,
+        true
+      ],
+      "direct": 34837,
+      "recipes": [
+        [
+          36762,
+          false,
+          false
+        ],
+        [
+          34837,
+          false,
+          true
+        ],
+        [
+          37055,
+          true,
+          false
+        ],
+        [
+          34996,
+          true,
+          true
+        ]
+      ]
+    }
+  ],
+  "seconds": 11.803047334018629
+}

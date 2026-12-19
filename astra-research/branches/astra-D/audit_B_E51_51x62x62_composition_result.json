@@ -1,0 +1,138 @@
+{
+  "shape": [
+    51,
+    62,
+    62
+  ],
+  "outer": "Strassen rank7 exact",
+  "outer_coefficients": 64,
+  "partitions": [
+    [
+      26,
+      25
+    ],
+    [
+      31,
+      31
+    ],
+    [
+      31,
+      31
+    ]
+  ],
+  "rank": 86133,
+  "terms": [
+    {
+      "product": 1,
+      "source_rows": [
+        0,
+        1
+      ],
+      "target_rows": [
+        0,
+        1
+      ],
+      "local_shape": [
+        26,
+        31,
+        31
+      ],
+      "chosen_rank_bound": 12366
+    },
+    {
+      "product": 2,
+      "source_rows": [
+        1
+      ],
+      "target_rows": [
+        1
+      ],
+      "local_shape": [
+        25,
+        31,
+        31
+      ],
+      "chosen_rank_bound": 12223
+    },
+    {
+      "product": 3,
+      "source_rows": [
+        0
+      ],
+      "target_rows": [
+        0,
+        1
+      ],
+      "local_shape": [
+        26,
+        31,
+        31
+      ],
+      "chosen_rank_bound": 12366
+    },
+    {
+      "product": 4,
+      "source_rows": [
+        1
+      ],
+      "target_rows": [
+        0,
+        1
+      ],
+      "local_shape": [
+        25,
+        31,
+        31
+      ],
+      "chosen_rank_bound": 12223
+    },
+    {
+      "product": 5,
+      "source_rows": [
+        0
+      ],
+      "target_rows": [
+        0
+      ],
+      "local_shape": [
+        26,
+        31,
+        31
+      ],
+      "chosen_rank_bound": 12366
+    },
+    {
+      "product": 6,
+      "source_rows": [
+        0,
+        1
+      ],
+      "target_rows": [
+        1
+      ],
+      "local_shape": [
+        25,
+        31,
+        31
+      ],
+      "chosen_rank_bound": 12223
+    },
+    {
+      "product": 7,
+      "source_rows": [
+        0,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "local_shape": [
+        26,
+        31,
+        31
+      ],
+      "chosen_rank_bound": 12366
+    }
+  ],
+  "leaf_conditional_on_prior_E51_exact_formula_and_artifacts": true
+}

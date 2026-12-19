@@ -1,0 +1,574 @@
+{
+  "N": 33,
+  "mask": [
+    0,
+    1
+  ],
+  "shape": [
+    32,
+    32,
+    33
+  ],
+  "rank": 14753,
+  "old_best": 121943,
+  "new_best": 121303,
+  "improvement": 640,
+  "chosen_mode": "target",
+  "chosen_stages": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+  ],
+  "cases": [
+    {
+      "choices": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "source": 71806,
+      "mode_costs": {
+        "target": {
+          "linears": 121675,
+          "output": {
+            "S": 1932,
+            "A": 47937
+          }
+        },
+        "small": {
+          "linears": 121674,
+          "output": {
+            "S": 1931,
+            "A": 47937
+          }
+        },
+        "one": {
+          "linears": 121675,
+          "output": {
+            "S": 1931,
+            "A": 47938
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "source": 71806,
+      "mode_costs": {
+        "target": {
+          "linears": 121675,
+          "output": {
+            "S": 1932,
+            "A": 47937
+          }
+        },
+        "small": {
+          "linears": 121674,
+          "output": {
+            "S": 1931,
+            "A": 47937
+          }
+        },
+        "one": {
+          "linears": 121675,
+          "output": {
+            "S": 1931,
+            "A": 47938
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "source": 71538,
+      "mode_costs": {
+        "target": {
+          "linears": 121505,
+          "output": {
+            "S": 2030,
+            "A": 47937
+          }
+        },
+        "small": {
+          "linears": 121507,
+          "output": {
+            "S": 2032,
+            "A": 47937
+          }
+        },
+        "one": {
+          "linears": 121505,
+          "output": {
+            "S": 2030,
+            "A": 47937
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "source": 71538,
+      "mode_costs": {
+        "target": {
+          "linears": 121505,
+          "output": {
+            "S": 2030,
+            "A": 47937
+          }
+        },
+        "small": {
+          "linears": 121507,
+          "output": {
+            "S": 2032,
+            "A": 47937
+          }
+        },
+        "one": {
+          "linears": 121505,
+          "output": {
+            "S": 2030,
+            "A": 47937
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "source": 71526,
+      "mode_costs": {
+        "target": {
+          "linears": 121546,
+          "output": {
+            "S": 2082,
+            "A": 47938
+          }
+        },
+        "small": {
+          "linears": 121487,
+          "output": {
+            "A": 47938,
+            "S": 2023
+          }
+        },
+        "one": {
+          "linears": 121562,
+          "output": {
+            "S": 2098,
+            "A": 47938
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "source": 71526,
+      "mode_costs": {
+        "target": {
+          "linears": 121546,
+          "output": {
+            "S": 2082,
+            "A": 47938
+          }
+        },
+        "small": {
+          "linears": 121487,
+          "output": {
+            "A": 47938,
+            "S": 2023
+          }
+        },
+        "one": {
+          "linears": 121562,
+          "output": {
+            "S": 2098,
+            "A": 47938
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "source": 71258,
+      "mode_costs": {
+        "target": {
+          "linears": 121303,
+          "output": {
+            "S": 2107,
+            "A": 47938
+          }
+        },
+        "small": {
+          "linears": 121306,
+          "output": {
+            "S": 2110,
+            "A": 47938
+          }
+        },
+        "one": {
+          "linears": 121409,
+          "output": {
+            "S": 2213,
+            "A": 47938
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "source": 71258,
+      "mode_costs": {
+        "target": {
+          "linears": 121303,
+          "output": {
+            "S": 2107,
+            "A": 47938
+          }
+        },
+        "small": {
+          "linears": 121306,
+          "output": {
+            "S": 2110,
+            "A": 47938
+          }
+        },
+        "one": {
+          "linears": 121409,
+          "output": {
+            "S": 2213,
+            "A": 47938
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "source": 71806,
+      "mode_costs": {
+        "target": {
+          "linears": 121766,
+          "output": {
+            "S": 1947,
+            "A": 48013
+          }
+        },
+        "small": {
+          "linears": 121765,
+          "output": {
+            "S": 1946,
+            "A": 48013
+          }
+        },
+        "one": {
+          "linears": 121766,
+          "output": {
+            "S": 1946,
+            "A": 48014
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "source": 71806,
+      "mode_costs": {
+        "target": {
+          "linears": 121766,
+          "output": {
+            "S": 1947,
+            "A": 48013
+          }
+        },
+        "small": {
+          "linears": 121765,
+          "output": {
+            "S": 1946,
+            "A": 48013
+          }
+        },
+        "one": {
+          "linears": 121766,
+          "output": {
+            "S": 1946,
+            "A": 48014
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "source": 71538,
+      "mode_costs": {
+        "target": {
+          "linears": 121596,
+          "output": {
+            "S": 2045,
+            "A": 48013
+          }
+        },
+        "small": {
+          "linears": 121598,
+          "output": {
+            "S": 2047,
+            "A": 48013
+          }
+        },
+        "one": {
+          "linears": 121596,
+          "output": {
+            "S": 2045,
+            "A": 48013
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "source": 71538,
+      "mode_costs": {
+        "target": {
+          "linears": 121596,
+          "output": {
+            "S": 2045,
+            "A": 48013
+          }
+        },
+        "small": {
+          "linears": 121598,
+          "output": {
+            "S": 2047,
+            "A": 48013
+          }
+        },
+        "one": {
+          "linears": 121596,
+          "output": {
+            "S": 2045,
+            "A": 48013
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "source": 71526,
+      "mode_costs": {
+        "target": {
+          "linears": 121623,
+          "output": {
+            "S": 2083,
+            "A": 48014
+          }
+        },
+        "small": {
+          "linears": 121580,
+          "output": {
+            "A": 48014,
+            "S": 2040
+          }
+        },
+        "one": {
+          "linears": 121654,
+          "output": {
+            "S": 2114,
+            "A": 48014
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "source": 71526,
+      "mode_costs": {
+        "target": {
+          "linears": 121623,
+          "output": {
+            "S": 2083,
+            "A": 48014
+          }
+        },
+        "small": {
+          "linears": 121580,
+          "output": {
+            "A": 48014,
+            "S": 2040
+          }
+        },
+        "one": {
+          "linears": 121654,
+          "output": {
+            "S": 2114,
+            "A": 48014
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "source": 71258,
+      "mode_costs": {
+        "target": {
+          "linears": 121380,
+          "output": {
+            "S": 2108,
+            "A": 48014
+          }
+        },
+        "small": {
+          "linears": 121383,
+          "output": {
+            "S": 2111,
+            "A": 48014
+          }
+        },
+        "one": {
+          "linears": 121501,
+          "output": {
+            "S": 2229,
+            "A": 48014
+          }
+        }
+      }
+    },
+    {
+      "choices": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "source": 71258,
+      "mode_costs": {
+        "target": {
+          "linears": 121380,
+          "output": {
+            "S": 2108,
+            "A": 48014
+          }
+        },
+        "small": {
+          "linears": 121383,
+          "output": {
+            "S": 2111,
+            "A": 48014
+          }
+        },
+        "one": {
+          "linears": 121501,
+          "output": {
+            "S": 2229,
+            "A": 48014
+          }
+        }
+      }
+    }
+  ],
+  "exact_output_checks": 3168,
+  "scope": "All selected prefix maps are independently equivalent, followed by terminal scalar redistribution and a factored output adjoint.",
+  "runtime_seconds": 14.903818916005548
+}
