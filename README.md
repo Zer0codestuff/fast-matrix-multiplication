@@ -6,6 +6,11 @@ Flywheel writes are needed to reproduce any of the results.
 
 ## Research index
 
+- [Choosing Strassen signs](astra-research/branches/neon-continuation/SIGNING.md)
+  bounds the optimal first-order base between $2+2\sqrt2$ and $4.964$.
+  One signed tree works simultaneously for every input and depth.
+  The proof reduces the infimum to four scalar tests on unsigned supports.
+  Run `python3 -B signing.py` from the linked directory for the exact local checks.
 - [Adversarial Strassen error](astra-research/branches/neon-continuation/ADVERSARIAL.md):
   stationary Strassen has exact first-order base $4+4\sqrt2$ under
   independent relative perturbations. The six-level controller has

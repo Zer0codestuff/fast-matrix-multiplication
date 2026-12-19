@@ -15,6 +15,8 @@ python3 -B obstruction/transfer.py
 
 For Strassen error bounds, follow [the adversarial replay](astra-research/branches/neon-continuation/ADVERSARIAL.md#replay-and-context) with assertions enabled. It needs NumPy, SciPy and SymPy, but no LITA checkout.
 
+For the first-order signing theorem, run `python3 -B astra-research/branches/neon-continuation/signing.py` with assertions enabled. This standard-library replay checks the local inequalities in [the proof](astra-research/branches/neon-continuation/SIGNING.md).
+
 LARGE-FILES.sha256 lists large local artifacts by repository-relative path. Run `shasum -a 256 -c SHA256SUMS` inside the corresponding local archive to verify its contents. An archive can include partial outputs. A checksum establishes file integrity only.
 
 ## Do not
