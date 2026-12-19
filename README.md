@@ -6,6 +6,11 @@ Flywheel writes are needed to reproduce any of the results.
 
 ## Research index
 
+- [Sharp Schatten error exponents](astra-research/branches/neon-continuation/SCHATTEN.md).
+  For recursive real rank-seven trees with independent relative perturbations,
+  the optimal first-order exponent is $3/2$ in Frobenius norm and $2$ in
+  spectral norm. One deterministic family attains both up to logarithmic
+  factors. The lower bound allows a different exact formula at each node.
 - [Choosing Strassen signs](astra-research/branches/neon-continuation/SIGNING.md)
   bounds the optimal first-order base between $2+2\sqrt2$ and $4.964$.
   A [deterministic construction](astra-research/branches/neon-continuation/DETERMINISTIC.md)

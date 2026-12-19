@@ -17,6 +17,8 @@ For Strassen error bounds, follow [the adversarial replay](astra-research/branch
 
 For the first-order signing theorem, run `python3 -B astra-research/branches/neon-continuation/signing.py` with assertions enabled. This standard-library replay checks the local inequalities in [the proof](astra-research/branches/neon-continuation/SIGNING.md).
 
+For the [Schatten norm theorem](astra-research/branches/neon-continuation/SCHATTEN.md), run `python3 -B astra-research/branches/neon-continuation/schatten.py` with NumPy and assertions enabled. Keep the recursive rank-seven tree assumption explicit.
+
 LARGE-FILES.sha256 lists large local artifacts by repository-relative path. Run `shasum -a 256 -c SHA256SUMS` inside the corresponding local archive to verify its contents. An archive can include partial outputs. A checksum establishes file integrity only.
 
 ## Do not
