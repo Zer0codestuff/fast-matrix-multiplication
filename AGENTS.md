@@ -1,6 +1,6 @@
 # Fast matrix multiplication
 
-The root contains explicit bilinear schemes, construction scripts and an exact C++ verifier. The obstruction directory covers grouped lifting. The six astra-research branches contain experiments, including incomplete searches.
+The root contains explicit bilinear schemes, construction scripts and an exact C++ verifier. The obstruction directory covers grouped lifting. The astra-research branches contain experiments, including incomplete searches.
 
 ## Verify from the repository root
 
@@ -13,6 +13,8 @@ python3 -B obstruction/verify.py
 python3 -B obstruction/transfer.py
 ```
 
+For Strassen error bounds, follow [the adversarial replay](astra-research/branches/neon-continuation/ADVERSARIAL.md#replay-and-context) with assertions enabled. It needs NumPy, SciPy and SymPy, but no LITA checkout.
+
 LARGE-FILES.sha256 lists large local artifacts by repository-relative path. Run `shasum -a 256 -c SHA256SUMS` inside the corresponding local archive to verify its contents. An archive can include partial outputs. A checksum establishes file integrity only.
 
 ## Do not
@@ -20,3 +22,4 @@ LARGE-FILES.sha256 lists large local artifacts by repository-relative path. Run 
 - Do not commit .local, caches, secrets or blobs over 5,000,000 bytes. Check staged sizes because ignore rules list individual paths.
 - Do not overwrite archived evidence or publish research without explicit permission.
 - Do not claim a global rank bound from a restricted search or a performance gain from a product count alone.
+- Do not treat a lower bound on a certificate class as a lower bound on adversarial or observed IEEE error.

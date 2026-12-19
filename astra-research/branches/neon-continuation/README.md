@@ -4,6 +4,11 @@ These are independent results. The first changes an error bound, not the
 product count. The second rejects a proposed reduction of the 32 by 32
 product count, not every reduction.
 
+The [adversarial error analysis](ADVERSARIAL.md) gives the exact stationary
+rate and a separate lower bound for the six-level controller using one
+pair of inputs across all boundary states. Its [replay](ADVERSARIAL.md#replay-and-context)
+does not require LITA data.
+
 ## Replay
 
 From this directory, with Python 3.13, NumPy 2.5.5, SciPy 1.18.1 and
@@ -169,7 +174,7 @@ assume a one-word column cap or a particular suffix length.
 
 ## LITA: why the proposed 90-product saving fails
 
-The [reference construction](../neon-lita-omega/ref/lita-repo/scripts/lita.py)
+The [reference construction](https://github.com/khoruzhii/lita/blob/1486ce42b393f689f509ecd79717f8bc98a9d57b/scripts/lita.py)
 regenerates all 12 coefficient arrays of the 14,180-product catalog entry.
 The previous pair tests required literal equality before pooling. Even at
 the reference diagonal, the difference has 24 monomials. Writing

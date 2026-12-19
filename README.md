@@ -6,6 +6,11 @@ Flywheel writes are needed to reproduce any of the results.
 
 ## Research index
 
+- [Adversarial Strassen error](astra-research/branches/neon-continuation/ADVERSARIAL.md):
+  stationary Strassen has exact first-order base $4+4\sqrt2$ under
+  independent relative perturbations. The six-level controller has
+  first-order base strictly between 6.286228 and 6.444402. The proof
+  also covers fixed unit roundoff with balanced output sums.
 - [Six-level Strassen stability](astra-research/branches/neon-continuation/README.md):
   the leading max-entry error base is below 6.444402. The lower bound
   6.44342 concerns only the specified six-level diagonal analysis.
