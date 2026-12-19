@@ -1,0 +1,69 @@
+{
+  "native_examples": [
+    {
+      "q": 5,
+      "n": 2,
+      "resonant": false,
+      "products": 30,
+      "equations": 16,
+      "full_nonzero": true,
+      "factor_sha256": "d8147ef598fa6b876bb415c3af542c41817a56ce6bd40662b2c6eeb91126610e"
+    },
+    {
+      "q": 5,
+      "n": 4,
+      "resonant": true,
+      "products": 24336,
+      "equations": 256,
+      "full_nonzero": true,
+      "factor_sha256": "95cbc99b15071c53d0e469f7eea3af49a4725e8d49ea5922c5cbfed1971c81f5"
+    }
+  ],
+  "incident_square_spans": [
+    {
+      "q": 3,
+      "n": 3,
+      "incident_square_span": 27,
+      "symmetric_ambient": 36,
+      "symmetric_sum_in_span": false
+    },
+    {
+      "q": 3,
+      "n": 4,
+      "incident_square_span": 84,
+      "symmetric_ambient": 100,
+      "symmetric_sum_in_span": false
+    },
+    {
+      "q": 4,
+      "n": 3,
+      "incident_square_span": 27,
+      "symmetric_ambient": 36,
+      "symmetric_sum_in_span": true
+    },
+    {
+      "q": 5,
+      "n": 3,
+      "incident_square_span": 27,
+      "symmetric_ambient": 36,
+      "symmetric_sum_in_span": false
+    },
+    {
+      "q": 5,
+      "n": 4,
+      "incident_square_span": 84,
+      "symmetric_ambient": 100,
+      "symmetric_sum_in_span": true
+    }
+  ],
+  "affine_plane": {
+    "q": 3,
+    "chart_dimension": 7,
+    "points": 2187,
+    "basis": 36,
+    "distinct_planes": 36,
+    "targets": 3,
+    "coefficients": 108,
+    "all_weights_nonzero": true
+  }
+}

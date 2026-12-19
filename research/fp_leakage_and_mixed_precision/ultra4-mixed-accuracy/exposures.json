@@ -1,0 +1,218 @@
+{
+  "log2_interval": [
+    [
+      1302374561632216,
+      1878929321474205
+    ],
+    [
+      15628494739817537,
+      22547151857690460
+    ]
+  ],
+  "threshold_below_actual": {
+    "2": [
+      31089398870805281,
+      167590608829793
+    ],
+    "3": [
+      31213534594208705,
+      43454885426369
+    ],
+    "4": [
+      3230369512792650021913,
+      1134344559422103577
+    ],
+    "5": [
+      127943016617996350288119284477,
+      11257421755027728955413245
+    ],
+    "8": [
+      87326215182544108209329691429905208377567711641159290171202764829468673247550045113195311627220656639882114595616085709778215239331977991900723332410503917371922018813721447017344738993198725679,
+      120147319891128793203041636075614717615996394381679161340839801670496075258168586619399308120160913257378508508709765705922689141744725177869571896797984348680424807568388682800968991373871
+    ],
+    "11": [
+      29133618205571231324321,
+      626309773824735
+    ],
+    "24": [
+      84254450771581388169900365,
+      26990294067
+    ],
+    "53": [
+      563526278749885698886127567989923283330236487841,
+      626309773824735
+    ]
+  },
+  "schemes": {
+    "Strassen": {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "products": 7,
+      "minimum_dirty_output_bound": 1,
+      "total_factor_mass": [
+        32,
+        1
+      ],
+      "max_row_side_one_entry_exposure": [
+        3,
+        1
+      ],
+      "max_column_side_one_entry_exposure": [
+        3,
+        1
+      ],
+      "row_exposure_at": [
+        1,
+        1,
+        1
+      ],
+      "column_exposure_at": [
+        1,
+        1,
+        1
+      ],
+      "certified_min_product_precision_row": 2,
+      "certified_min_product_precision_column": 2,
+      "certified_min_product_precision_global": 2
+    },
+    "Wells 313 published": {
+      "shape": [
+        7,
+        7,
+        9
+      ],
+      "products": 313,
+      "minimum_dirty_output_bound": 19,
+      "total_factor_mass": [
+        7080257,
+        9
+      ],
+      "max_row_side_one_entry_exposure": [
+        1557,
+        1
+      ],
+      "max_column_side_one_entry_exposure": [
+        5611,
+        3
+      ],
+      "row_exposure_at": [
+        4,
+        2,
+        8
+      ],
+      "column_exposure_at": [
+        1,
+        0,
+        3
+      ],
+      "certified_min_product_precision_row": 4,
+      "certified_min_product_precision_column": 4,
+      "certified_min_product_precision_global": 9
+    },
+    "A255 ternary 313": {
+      "shape": [
+        7,
+        7,
+        9
+      ],
+      "products": 313,
+      "minimum_dirty_output_bound": 19,
+      "total_factor_mass": [
+        44937,
+        1
+      ],
+      "max_row_side_one_entry_exposure": [
+        147,
+        1
+      ],
+      "max_column_side_one_entry_exposure": [
+        85,
+        1
+      ],
+      "row_exposure_at": [
+        1,
+        1,
+        8
+      ],
+      "column_exposure_at": [
+        2,
+        5,
+        2
+      ],
+      "certified_min_product_precision_row": 2,
+      "certified_min_product_precision_column": 2,
+      "certified_min_product_precision_global": 6
+    },
+    "Ternary 314 reference": {
+      "shape": [
+        7,
+        7,
+        9
+      ],
+      "products": 314,
+      "minimum_dirty_output_bound": 19,
+      "total_factor_mass": [
+        69669,
+        1
+      ],
+      "max_row_side_one_entry_exposure": [
+        187,
+        1
+      ],
+      "max_column_side_one_entry_exposure": [
+        173,
+        1
+      ],
+      "row_exposure_at": [
+        1,
+        4,
+        8
+      ],
+      "column_exposure_at": [
+        1,
+        6,
+        8
+      ],
+      "certified_min_product_precision_row": 3,
+      "certified_min_product_precision_column": 2,
+      "certified_min_product_precision_global": 7
+    },
+    "Phase-controller ternary 313": {
+      "shape": [
+        7,
+        7,
+        9
+      ],
+      "products": 313,
+      "minimum_dirty_output_bound": 19,
+      "total_factor_mass": [
+        39761,
+        1
+      ],
+      "max_row_side_one_entry_exposure": [
+        177,
+        1
+      ],
+      "max_column_side_one_entry_exposure": [
+        85,
+        1
+      ],
+      "row_exposure_at": [
+        4,
+        1,
+        0
+      ],
+      "column_exposure_at": [
+        5,
+        2,
+        2
+      ],
+      "certified_min_product_precision_row": 2,
+      "certified_min_product_precision_column": 2,
+      "certified_min_product_precision_global": 6
+    }
+  }
+}

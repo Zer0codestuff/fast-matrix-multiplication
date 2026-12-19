@@ -1,0 +1,92 @@
+{
+  "tensorized_checks": [
+    {
+      "n": 2,
+      "block_equalities": 16,
+      "local_edge_rows": 1,
+      "anchor_kernel_checks": 2,
+      "example_dirty_edges": 1
+    },
+    {
+      "n": 4,
+      "block_equalities": 256,
+      "local_edge_rows": 8,
+      "anchor_kernel_checks": 16,
+      "example_dirty_edges": 1
+    },
+    {
+      "n": 8,
+      "block_equalities": 4096,
+      "local_edge_rows": 48,
+      "anchor_kernel_checks": 96,
+      "example_dirty_edges": 1
+    },
+    {
+      "n": 16,
+      "block_equalities": 65536,
+      "local_edge_rows": 256,
+      "anchor_kernel_checks": 512,
+      "example_dirty_edges": 1
+    }
+  ],
+  "base_rank_two_classification": [
+    {
+      "p": 2,
+      "full_support_cases": 1,
+      "rank_two_cases": 0
+    },
+    {
+      "p": 3,
+      "full_support_cases": 128,
+      "rank_two_cases": 0
+    },
+    {
+      "p": 5,
+      "full_support_cases": 16384,
+      "rank_two_cases": 24
+    }
+  ],
+  "exact_conservative_cube_bound_checks": {
+    "1": 4,
+    "2": 16,
+    "3": 256,
+    "4": 65536
+  },
+  "adaptive_lower_check_examples": [
+    {
+      "n": 16,
+      "unconditional_extra": 17,
+      "optimal_clean_extra": 17
+    },
+    {
+      "n": 128,
+      "unconditional_extra": 129,
+      "optimal_clean_extra": 133
+    },
+    {
+      "n": 1024,
+      "unconditional_extra": 1025,
+      "optimal_clean_extra": 1055
+    },
+    {
+      "n": 4096,
+      "unconditional_extra": 4099,
+      "optimal_clean_extra": 4207
+    },
+    {
+      "n": 65536,
+      "unconditional_extra": 65570,
+      "optimal_clean_extra": 67072
+    },
+    {
+      "n": 1048576,
+      "unconditional_extra": 1049004,
+      "optimal_clean_extra": 1070558
+    },
+    {
+      "n": 16777216,
+      "unconditional_extra": 16782915,
+      "optimal_clean_extra": 17098276
+    }
+  ]
+}

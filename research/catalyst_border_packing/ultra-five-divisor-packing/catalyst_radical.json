@@ -1,0 +1,60 @@
+{
+  "composition_fixtures": 17576,
+  "cyclic_4_example": {
+    "minimum_catalyst_dimension_each_at_least": 4,
+    "minimum_pair_commutant_dimension": 9,
+    "source": [
+      [
+        4,
+        4,
+        4
+      ]
+    ],
+    "target": [
+      [
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        3,
+        2,
+        2
+      ]
+    ]
+  },
+  "family_size_tests": [
+    2,
+    300
+  ],
+  "finite_examples": [
+    {
+      "lower_on_pair_commutant_dimension": 4,
+      "n": 2,
+      "required_catalyst_dimensions_each_at_least": 3
+    },
+    {
+      "lower_on_pair_commutant_dimension": 16,
+      "n": 4,
+      "required_catalyst_dimensions_each_at_least": 5
+    },
+    {
+      "lower_on_pair_commutant_dimension": 256,
+      "n": 16,
+      "required_catalyst_dimensions_each_at_least": 17
+    },
+    {
+      "lower_on_pair_commutant_dimension": 10201,
+      "n": 101,
+      "required_catalyst_dimensions_each_at_least": 102
+    }
+  ],
+  "minimum_codimension_margin": 0,
+  "valuation_checks": 5306,
+  "variable_dimensions_per_mode": "6*n*n"
+}

@@ -1,0 +1,77 @@
+{
+  "unique_leaf_sources": 56,
+  "tested": 6383,
+  "distinct_targets": 58,
+  "encoder_counts": {
+    "parity": 46,
+    "Vandermonde": 12
+  },
+  "square_targets": [],
+  "largest": [
+    {
+      "target": "26x45x78",
+      "reference": 43528,
+      "upper": 42125,
+      "saved": 1403,
+      "oriented": "45x26x78",
+      "leaf_oriented": "27x26x26",
+      "data_symbols": 3,
+      "calls": 5,
+      "leaf_price": 8425,
+      "encoder": "Vandermonde",
+      "leaf": "schemes/26x26x27_m8425_Q.txt.gz"
+    },
+    {
+      "target": "26x45x81",
+      "reference": 45397,
+      "upper": 44080,
+      "saved": 1317,
+      "oriented": "45x26x81",
+      "leaf_oriented": "27x26x27",
+      "data_symbols": 3,
+      "calls": 5,
+      "leaf_price": 8816,
+      "encoder": "Vandermonde",
+      "leaf": "schemes/26x27x27_m8816_Q.txt.gz"
+    },
+    {
+      "target": "28x42x58",
+      "reference": 32146,
+      "upper": 30831,
+      "saved": 1315,
+      "oriented": "42x28x58",
+      "leaf_oriented": "28x28x29",
+      "data_symbols": 2,
+      "calls": 3,
+      "leaf_price": 10277,
+      "encoder": "parity",
+      "leaf": "schemes/28x28x29_m10277_Q.txt.gz"
+    },
+    {
+      "target": "28x42x54",
+      "reference": 30425,
+      "upper": 29202,
+      "saved": 1223,
+      "oriented": "42x28x54",
+      "leaf_oriented": "28x28x27",
+      "data_symbols": 2,
+      "calls": 3,
+      "leaf_price": 9734,
+      "encoder": "parity",
+      "leaf": "schemes/27x28x28_m9734_Q.txt.gz"
+    },
+    {
+      "target": "26x39x54",
+      "reference": 26448,
+      "upper": 25275,
+      "saved": 1173,
+      "oriented": "39x26x54",
+      "leaf_oriented": "26x26x27",
+      "data_symbols": 2,
+      "calls": 3,
+      "leaf_price": 8425,
+      "encoder": "parity",
+      "leaf": "schemes/26x26x27_m8425_Q.txt.gz"
+    }
+  ]
+}

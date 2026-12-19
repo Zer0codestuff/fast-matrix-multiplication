@@ -1,0 +1,51 @@
+[
+  {
+    "n": 2,
+    "field": "F2",
+    "exhaustive": true,
+    "tested": 256,
+    "gap_histogram": {
+      "0": 169,
+      "1": 81,
+      "2": 6
+    }
+  },
+  {
+    "n": 3,
+    "field": "F2",
+    "exhaustive": true,
+    "tested": 4096,
+    "gap_histogram": {
+      "0": 4096
+    }
+  },
+  {
+    "n": 4,
+    "field": "F2",
+    "exhaustive": true,
+    "tested": 65536,
+    "gap_histogram": {
+      "0": 29185,
+      "3": 19080,
+      "2": 9294,
+      "1": 4617,
+      "6": 1536,
+      "5": 1152,
+      "4": 672
+    }
+  },
+  {
+    "n": 6,
+    "field": "F2",
+    "exhaustive": false,
+    "tested": 16384,
+    "gap_histogram": {
+      "0": 9486,
+      "1": 3702,
+      "3": 869,
+      "2": 2222,
+      "4": 97,
+      "5": 8
+    }
+  }
+]

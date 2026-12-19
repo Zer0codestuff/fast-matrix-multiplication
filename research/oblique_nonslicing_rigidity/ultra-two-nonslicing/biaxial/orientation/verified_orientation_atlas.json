@@ -1,0 +1,42 @@
+{
+  "supported_profile_patterns_checked": 512,
+  "all_three_nondivisible": {
+    "target": [
+      7168,
+      786432,
+      335544320
+    ],
+    "primitive": [
+      3,
+      5,
+      7
+    ],
+    "volume_tight_calls": 18014398509481984,
+    "border_in_all_fields_and_orientations": true,
+    "exact_bad": {
+      "3": [
+        1,
+        2
+      ],
+      "5": [
+        2,
+        3
+      ],
+      "7": [
+        1,
+        3
+      ]
+    },
+    "exact_allowed": {
+      "3": [
+        3
+      ],
+      "5": [
+        1
+      ],
+      "7": [
+        2
+      ]
+    }
+  }
+}

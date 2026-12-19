@@ -1,8 +1,32 @@
-# Local fast matrix multiplication research
+# Fast matrix multiplication research
 
 This directory contains explicit rational bilinear algorithms, an exact
 verifier, and a separate theorem about lifting binary algorithms. No
 Flywheel writes are needed to reproduce any of the results.
+
+## Research index
+
+- [Six-level Strassen stability](astra-research/branches/neon-continuation/README.md):
+  the leading max-entry error base is below 6.444402. The lower bound
+  6.44342 concerns only the specified six-level diagonal analysis.
+  [Earlier controllers and proofs](astra-research/branches/neon-stability-theorem/THEOREM.md)
+  include Winograd, Laderman, DPS and the two seven-square witnesses.
+  These are worst-case bounds, not measurements of actual IEEE errors.
+- [Ternary 7 by 7 in 248 products](astra-research/branches/neon-square-hunt/7x7x7_m248_ZT.fmm)
+  and [an integer construction](astra-research/branches/ultra1-square-seven/seam-round/INTEGER-248.md).
+  Both satisfy all 117,649 coefficient equations. The ternary witness
+  has 4,159 nonzero coefficients. Neither count beats 246 over the rationals.
+- [Signed-weight Pan](astra-research/branches/ultra-five-square-lifting/integral-lita/SIGNED-PAN-CHECKPOINT.md):
+  integer, division-free schemes of lengths 15,113, 36,133 and 103,433
+  at dimensions 32, 44 and 64. The last two are supplied by generator
+  rather than large binaries.
+- [Twelve replay packages](research/README.md) cover tensor reconstruction,
+  arithmetic, stability, restrictions, error correction and explicit schemes.
+
+The [LITA negative control](astra-research/branches/neon-continuation/lita_edges.py)
+is intentionally a rejected candidate. Its 14,090 terms do not multiply
+32 by 32 matrices. No priority or optimality claim follows from passing
+an artifact check. Read the scope of each argument separately.
 
 ## Rectangular multiplication
 

@@ -1,0 +1,91 @@
+{
+  "input_sha256": "3d628b407fbbae4dc43d768b86972fe7025342fc3dbd6e45d110894dcaff4eef",
+  "rank": 313,
+  "brent_equations": 194481,
+  "audits": [
+    {
+      "role_order": "ABC",
+      "shape": [
+        7,
+        7,
+        9
+      ],
+      "cyclic": {
+        "order": 7,
+        "displaced": 313,
+        "completed_lines": 2191,
+        "universal_displacement_lower_bound": 22
+      },
+      "all_fields": {
+        "singleton_output_by_support": 254,
+        "nondiagonal_displacement_lower_bound": 37
+      },
+      "characteristic_zero": {
+        "singleton_output_and_row_column_spaces": 309,
+        "nondiagonal_displacement_lower_bound": 80
+      },
+      "diagonal_exact": {
+        "odd_or_zero_characteristic_min_displaced": 131,
+        "mask_witness": 32,
+        "characteristic_two_extension_min_displaced": 131,
+        "char2_mask_witness": 32
+      }
+    },
+    {
+      "role_order": "BCA",
+      "shape": [
+        7,
+        9,
+        7
+      ],
+      "cyclic": {
+        "order": 9,
+        "displaced": 313,
+        "completed_lines": 2817,
+        "universal_displacement_lower_bound": 16
+      },
+      "all_fields": {
+        "singleton_output_by_support": 282,
+        "nondiagonal_displacement_lower_bound": 28
+      },
+      "characteristic_zero": {
+        "singleton_output_and_row_column_spaces": 309,
+        "nondiagonal_displacement_lower_bound": 41
+      },
+      "diagonal_exact": {
+        "odd_or_zero_characteristic_min_displaced": 128,
+        "mask_witness": 32,
+        "characteristic_two_extension_min_displaced": 128,
+        "char2_mask_witness": 32
+      }
+    },
+    {
+      "role_order": "CAB",
+      "shape": [
+        9,
+        7,
+        7
+      ],
+      "cyclic": {
+        "order": 7,
+        "displaced": 313,
+        "completed_lines": 2191,
+        "universal_displacement_lower_bound": 22
+      },
+      "all_fields": {
+        "singleton_output_by_support": 298,
+        "nondiagonal_displacement_lower_bound": 45
+      },
+      "characteristic_zero": {
+        "singleton_output_and_row_column_spaces": 313,
+        "nondiagonal_displacement_lower_bound": 86
+      },
+      "diagonal_exact": {
+        "odd_or_zero_characteristic_min_displaced": 155,
+        "mask_witness": 63,
+        "characteristic_two_extension_min_displaced": 155,
+        "char2_mask_witness": 63
+      }
+    }
+  ]
+}

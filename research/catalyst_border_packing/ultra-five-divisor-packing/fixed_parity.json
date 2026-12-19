@@ -1,0 +1,211 @@
+{
+  "all_k_exact_cost": "2k + (k mod 2)",
+  "complete_width_16_patterns": [
+    [
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      3,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      5,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "constant_row_count": 16,
+  "maximum_weight_patterns": [
+    [
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "per_job_widths": [
+    2,
+    2,
+    3,
+    7,
+    8,
+    10
+  ],
+  "primitive": "MM(16,16,16)",
+  "tested": [
+    {
+      "calls": 3,
+      "coefficients": 3680,
+      "k": 1,
+      "separate_calls": 3
+    },
+    {
+      "calls": 4,
+      "coefficients": 7360,
+      "k": 2,
+      "separate_calls": 6
+    },
+    {
+      "calls": 7,
+      "coefficients": 11040,
+      "k": 3,
+      "separate_calls": 9
+    },
+    {
+      "calls": 8,
+      "coefficients": 14720,
+      "k": 4,
+      "separate_calls": 12
+    },
+    {
+      "calls": 11,
+      "coefficients": 18400,
+      "k": 5,
+      "separate_calls": 15
+    },
+    {
+      "calls": 12,
+      "coefficients": 22080,
+      "k": 6,
+      "separate_calls": 18
+    },
+    {
+      "calls": 15,
+      "coefficients": 25760,
+      "k": 7,
+      "separate_calls": 21
+    },
+    {
+      "calls": 16,
+      "coefficients": 29440,
+      "k": 8,
+      "separate_calls": 24
+    },
+    {
+      "calls": 19,
+      "coefficients": 33120,
+      "k": 9,
+      "separate_calls": 27
+    },
+    {
+      "calls": 20,
+      "coefficients": 36800,
+      "k": 10,
+      "separate_calls": 30
+    },
+    {
+      "calls": 23,
+      "coefficients": 40480,
+      "k": 11,
+      "separate_calls": 33
+    },
+    {
+      "calls": 24,
+      "coefficients": 44160,
+      "k": 12,
+      "separate_calls": 36
+    }
+  ],
+  "total_integer_coefficients": 287040,
+  "types": [
+    2,
+    3,
+    7,
+    8,
+    10
+  ],
+  "weight": [
+    0,
+    0,
+    1,
+    1,
+    2
+  ]
+}

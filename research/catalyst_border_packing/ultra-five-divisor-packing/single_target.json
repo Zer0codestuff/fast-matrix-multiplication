@@ -1,0 +1,42 @@
+{
+  "adjacent_width_cases": 800,
+  "example_120x9x9_conditional_on_source": {
+    "dimension_only_upper_rows": 270,
+    "first_excluded": {
+      "T": 964,
+      "a": 120,
+      "b": 9,
+      "degrees": [
+        4
+      ],
+      "feasible_exponents": null,
+      "gate": "determinant_divisor",
+      "max_exponents": [
+        60
+      ],
+      "p": 4
+    },
+    "obtainable_rows": 240,
+    "target_width": 4,
+    "unattainable_rows": 241
+  },
+  "explicit_witnesses": 266,
+  "explicitly_checked_trace_monomials": 65415,
+  "max_concision_overestimate_within_scan": 10,
+  "remainders_with_matching_bounds": 1517,
+  "single_target_6_to_8_4_4": {
+    "T": 32,
+    "a": 6,
+    "b": 6,
+    "degrees": [
+      4
+    ],
+    "feasible_exponents": null,
+    "gate": "determinant_divisor",
+    "max_exponents": [
+      4
+    ],
+    "p": 2
+  },
+  "square_source_adjacent_cases_checked": 148
+}

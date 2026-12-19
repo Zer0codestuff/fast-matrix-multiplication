@@ -1,0 +1,170 @@
+{
+  "projective_polynomial_probes": [
+    {
+      "shape": [
+        3,
+        4,
+        1
+      ],
+      "prime": 0,
+      "faults": 2,
+      "clean": 17,
+      "worst": 19,
+      "physical_cases": [
+        17,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "shape": [
+        2,
+        3,
+        1
+      ],
+      "prime": 11,
+      "faults": 2,
+      "clean": 10,
+      "worst": 12,
+      "physical_cases": [
+        10,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "shape": [
+        1,
+        7,
+        1
+      ],
+      "prime": 0,
+      "faults": 3,
+      "clean": 16,
+      "worst": 19,
+      "physical_cases": [
+        16,
+        19,
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "shape": [
+        3,
+        1,
+        4
+      ],
+      "prime": 0,
+      "faults": 2,
+      "clean": 14,
+      "worst": 16,
+      "physical_cases": [
+        14,
+        16,
+        16,
+        16,
+        16
+      ]
+    }
+  ],
+  "finite_adaptive": [
+    {
+      "shape": [
+        1,
+        17,
+        1
+      ],
+      "p": 2,
+      "clean": 34,
+      "adaptive_worst": 35,
+      "physical_cases": [
+        34,
+        35,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "shape": [
+        3,
+        9,
+        1
+      ],
+      "p": 5,
+      "clean": 36,
+      "adaptive_worst": 37,
+      "physical_cases": [
+        36,
+        37,
+        37,
+        37,
+        37
+      ]
+    }
+  ],
+  "finite_fixed_inequalities": [
+    {
+      "shape": [
+        1,
+        64,
+        1
+      ],
+      "p": 2,
+      "minimum_fixed_lower": 132,
+      "adaptive_opt": 129,
+      "exact_large_field_fixed_threshold": 128
+    },
+    {
+      "shape": [
+        1,
+        1024,
+        1
+      ],
+      "p": 2,
+      "minimum_fixed_lower": 2056,
+      "adaptive_opt": 2049,
+      "exact_large_field_fixed_threshold": 2048
+    },
+    {
+      "shape": [
+        1,
+        1048576,
+        1
+      ],
+      "p": 2,
+      "minimum_fixed_lower": 2097168,
+      "adaptive_opt": 2097153,
+      "exact_large_field_fixed_threshold": 2097152
+    },
+    {
+      "shape": [
+        3,
+        64,
+        1
+      ],
+      "p": 5,
+      "minimum_fixed_lower": 259,
+      "adaptive_opt": 257,
+      "exact_large_field_fixed_threshold": 256
+    },
+    {
+      "shape": [
+        3,
+        1024,
+        1
+      ],
+      "p": 5,
+      "minimum_fixed_lower": 4101,
+      "adaptive_opt": 4097,
+      "exact_large_field_fixed_threshold": 4096
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "Strassen": {
+    "shape": [
+      2,
+      2,
+      2
+    ],
+    "rank": 7,
+    "coefficient_equations": 64,
+    "clean_outputs": 0,
+    "weighted_leakage": [
+      10,
+      1
+    ],
+    "directional_masses": {
+      "": [
+        8,
+        1
+      ],
+      "i": [
+        4,
+        1
+      ],
+      "ij": [
+        4,
+        1
+      ],
+      "ik": [
+        4,
+        1
+      ],
+      "j": [
+        4,
+        1
+      ],
+      "jk": [
+        4,
+        1
+      ],
+      "k": [
+        4,
+        1
+      ]
+    },
+    "anchor_union": 7,
+    "no_anchor": 1,
+    "uncovered_mass": [
+      1,
+      1
+    ],
+    "mismatch_masses": {
+      "0": [
+        8,
+        1
+      ],
+      "1": [
+        12,
+        1
+      ],
+      "2": [
+        12,
+        1
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "charged_and_secondary": {
+      "two_or_more_axes_secondary": [
+        1,
+        1
+      ],
+      "group_charged_mass": [
+        6,
+        1
+      ],
+      "charged_2_mismatches": [
+        3,
+        1
+      ]
+    },
+    "max_off": [
+      2,
+      1
+    ],
+    "max_off_witness_indices": [
+      3,
+      3,
+      0
+    ],
+    "max_near": [
+      2,
+      1
+    ],
+    "max_near_witness_indices": [
+      3,
+      3,
+      0
+    ],
+    "max_total_leak_by_output": [
+      10,
+      1
+    ]
+  },
+  "Wells 313 published": {
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "rank": 313,
+    "coefficient_equations": 194481,
+    "clean_outputs": 0,
+    "weighted_leakage": [
+      2962750,
+      27
+    ],
+    "directional_masses": {
+      "": [
+        26093,
+        9
+      ],
+      "i": [
+        12758,
+        1
+      ],
+      "ij": [
+        746114,
+        9
+      ],
+      "ijk": [
+        4301806,
+        9
+      ],
+      "ik": [
+        656560,
+        9
+      ],
+      "j": [
+        153022,
+        9
+      ],
+      "jk": [
+        928900,
+        9
+      ],
+      "k": [
+        50980,
+        3
+      ]
+    },
+    "anchor_union": 262,
+    "no_anchor": 179,
+    "uncovered_mass": [
+      8995,
+      9
+    ],
+    "mismatch_masses": {
+      "0": [
+        26093,
+        9
+      ],
+      "1": [
+        420784,
+        9
+      ],
+      "2": [
+        2331574,
+        9
+      ],
+      "3": [
+        4301806,
+        9
+      ]
+    },
+    "charged_and_secondary": {
+      "two_or_more_axes_secondary": [
+        9535,
+        9
+      ],
+      "single_axis_secondary": [
+        1057,
+        1
+      ],
+      "group_charged_mass": [
+        178144,
+        9
+      ],
+      "charged_1_mismatches": [
+        43859,
+        9
+      ],
+      "charged_2_mismatches": [
+        27310,
+        9
+      ]
+    },
+    "max_off": [
+      2534,
+      9
+    ],
+    "max_off_witness_indices": [
+      20,
+      3,
+      50
+    ],
+    "max_near": [
+      1330,
+      9
+    ],
+    "max_near_witness_indices": [
+      6,
+      3,
+      49
+    ],
+    "max_total_leak_by_output": [
+      131800,
+      3
+    ]
+  },
+  "A255 ternary 313": {
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "rank": 313,
+    "coefficient_equations": 194481,
+    "clean_outputs": 0,
+    "weighted_leakage": [
+      9355,
+      1
+    ],
+    "directional_masses": {
+      "": [
+        533,
+        1
+      ],
+      "i": [
+        1532,
+        1
+      ],
+      "ij": [
+        4636,
+        1
+      ],
+      "ijk": [
+        19088,
+        1
+      ],
+      "ik": [
+        7262,
+        1
+      ],
+      "j": [
+        1466,
+        1
+      ],
+      "jk": [
+        7920,
+        1
+      ],
+      "k": [
+        2500,
+        1
+      ]
+    },
+    "anchor_union": 290,
+    "no_anchor": 151,
+    "uncovered_mass": [
+      183,
+      1
+    ],
+    "mismatch_masses": {
+      "0": [
+        533,
+        1
+      ],
+      "1": [
+        5498,
+        1
+      ],
+      "2": [
+        19818,
+        1
+      ],
+      "3": [
+        19088,
+        1
+      ]
+    },
+    "charged_and_secondary": {
+      "two_or_more_axes_secondary": [
+        177,
+        1
+      ],
+      "group_charged_mass": [
+        1340,
+        1
+      ],
+      "charged_2_mismatches": [
+        435,
+        1
+      ],
+      "single_axis_secondary": [
+        43,
+        1
+      ],
+      "charged_1_mismatches": [
+        182,
+        1
+      ]
+    },
+    "max_off": [
+      14,
+      1
+    ],
+    "max_off_witness_indices": [
+      41,
+      25,
+      0
+    ],
+    "max_near": [
+      14,
+      1
+    ],
+    "max_near_witness_indices": [
+      11,
+      36,
+      57
+    ],
+    "max_total_leak_by_output": [
+      2142,
+      1
+    ]
+  },
+  "Ternary 314 reference": {
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "rank": 314,
+    "coefficient_equations": 194481,
+    "clean_outputs": 0,
+    "weighted_leakage": [
+      38789,
+      3
+    ],
+    "directional_masses": {
+      "": [
+        563,
+        1
+      ],
+      "i": [
+        2416,
+        1
+      ],
+      "ij": [
+        8550,
+        1
+      ],
+      "ijk": [
+        33830,
+        1
+      ],
+      "ik": [
+        11402,
+        1
+      ],
+      "j": [
+        1806,
+        1
+      ],
+      "jk": [
+        8298,
+        1
+      ],
+      "k": [
+        2804,
+        1
+      ]
+    },
+    "anchor_union": 294,
+    "no_anchor": 147,
+    "uncovered_mass": [
+      187,
+      1
+    ],
+    "mismatch_masses": {
+      "0": [
+        563,
+        1
+      ],
+      "1": [
+        7026,
+        1
+      ],
+      "2": [
+        28250,
+        1
+      ],
+      "3": [
+        33830,
+        1
+      ]
+    },
+    "charged_and_secondary": {
+      "two_or_more_axes_secondary": [
+        176,
+        1
+      ],
+      "group_charged_mass": [
+        1445,
+        1
+      ],
+      "charged_2_mismatches": [
+        416,
+        1
+      ],
+      "charged_1_mismatches": [
+        258,
+        1
+      ],
+      "single_axis_secondary": [
+        73,
+        1
+      ]
+    },
+    "max_off": [
+      16,
+      1
+    ],
+    "max_off_witness_indices": [
+      4,
+      39,
+      57
+    ],
+    "max_near": [
+      16,
+      1
+    ],
+    "max_near_witness_indices": [
+      4,
+      39,
+      57
+    ],
+    "max_total_leak_by_output": [
+      4686,
+      1
+    ]
+  },
+  "Phase-controller ternary 313": {
+    "shape": [
+      7,
+      7,
+      9
+    ],
+    "rank": 313,
+    "coefficient_equations": 194481,
+    "clean_outputs": 0,
+    "weighted_leakage": [
+      25537,
+      3
+    ],
+    "directional_masses": {
+      "": [
+        527,
+        1
+      ],
+      "i": [
+        1230,
+        1
+      ],
+      "ij": [
+        4078,
+        1
+      ],
+      "ijk": [
+        16272,
+        1
+      ],
+      "ik": [
+        6696,
+        1
+      ],
+      "j": [
+        1506,
+        1
+      ],
+      "jk": [
+        7038,
+        1
+      ],
+      "k": [
+        2414,
+        1
+      ]
+    },
+    "anchor_union": 289,
+    "no_anchor": 152,
+    "uncovered_mass": [
+      180,
+      1
+    ],
+    "mismatch_masses": {
+      "0": [
+        527,
+        1
+      ],
+      "1": [
+        5150,
+        1
+      ],
+      "2": [
+        17812,
+        1
+      ],
+      "3": [
+        16272,
+        1
+      ]
+    },
+    "charged_and_secondary": {
+      "two_or_more_axes_secondary": [
+        171,
+        1
+      ],
+      "group_charged_mass": [
+        1294,
+        1
+      ],
+      "charged_2_mismatches": [
+        419,
+        1
+      ],
+      "single_axis_secondary": [
+        43,
+        1
+      ],
+      "charged_1_mismatches": [
+        180,
+        1
+      ]
+    },
+    "max_off": [
+      12,
+      1
+    ],
+    "max_off_witness_indices": [
+      47,
+      0,
+      51
+    ],
+    "max_near": [
+      12,
+      1
+    ],
+    "max_near_witness_indices": [
+      45,
+      60,
+      34
+    ],
+    "max_total_leak_by_output": [
+      1578,
+      1
+    ]
+  }
+}

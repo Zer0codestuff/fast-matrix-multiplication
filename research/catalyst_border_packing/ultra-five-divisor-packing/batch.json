@@ -1,0 +1,40 @@
+{
+  "costs_proven_exact_including_border": {
+    "1": 9,
+    "2": 17
+  },
+  "general_constructive_upper": "ceil(17k/2)",
+  "general_lower": "8k+1",
+  "independent_batches": [
+    {
+      "MM4_calls": 9,
+      "batches": 1,
+      "matched_trace_terms": 304
+    },
+    {
+      "MM4_calls": 17,
+      "batches": 2,
+      "matched_trace_terms": 608
+    },
+    {
+      "MM4_calls": 26,
+      "batches": 3,
+      "matched_trace_terms": 912
+    },
+    {
+      "MM4_calls": 34,
+      "batches": 4,
+      "matched_trace_terms": 1216
+    },
+    {
+      "MM4_calls": 60,
+      "batches": 7,
+      "matched_trace_terms": 2128
+    },
+    {
+      "MM4_calls": 85,
+      "batches": 10,
+      "matched_trace_terms": 3040
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "hidden_polynomial_equality_fixtures": [
+    {
+      "p": 29,
+      "a": 4,
+      "b": 3,
+      "faults": 1,
+      "total": 8,
+      "puncture_controls": 1,
+      "full_kernel_dim": 2,
+      "Krylov_chain_dims": [
+        3,
+        2,
+        1
+      ],
+      "projective_cross_ratios": 3
+    },
+    {
+      "p": 13,
+      "a": 6,
+      "b": 3,
+      "faults": 2,
+      "total": 12,
+      "puncture_controls": 66,
+      "full_kernel_dim": 4,
+      "Krylov_chain_dims": [
+        3,
+        2,
+        1
+      ],
+      "projective_cross_ratios": 5
+    },
+    {
+      "p": 17,
+      "a": 3,
+      "b": 3,
+      "faults": 3,
+      "total": 11,
+      "puncture_controls": 330,
+      "full_kernel_dim": 6,
+      "Krylov_chain_dims": [
+        3,
+        2,
+        1
+      ],
+      "projective_cross_ratios": 2
+    }
+  ],
+  "binary_two_term_dot_exact_fixed": {
+    "4": {
+      "multisets_scanned": 495,
+      "witness": null
+    },
+    "5": {
+      "multisets_scanned": 1287,
+      "witness": null
+    },
+    "6": {
+      "multisets_scanned": 131,
+      "witness": [
+        1,
+        1,
+        1,
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "rank_one_matroid_controls": {
+    "subsets": 511,
+    "component_rank_bound_checks": 1204
+  }
+}

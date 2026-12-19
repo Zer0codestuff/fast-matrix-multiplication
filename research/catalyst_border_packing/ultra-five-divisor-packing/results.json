@@ -1,0 +1,189 @@
+{
+  "equation": "sum_s b_s e_s=b,  0<=e_s<=floor(a_s/p), for square slice blocks only",
+  "exact_dense_oracle": {
+    "compressions": 144,
+    "nonzero": 143
+  },
+  "examples": {
+    "2xMM2_in_MM3": {
+      "controls": {
+        "bounded_linear": true,
+        "concise": true,
+        "rank_interval": true,
+        "rank_one_forced_by_small_slack": true,
+        "section_codimension": false,
+        "target_locus_dimension": true
+      },
+      "new_gate": {
+        "T": 8,
+        "a": 3,
+        "b": 3,
+        "degrees": [
+          2,
+          2
+        ],
+        "feasible_exponents": null,
+        "gate": "determinant_divisor",
+        "max_exponents": [
+          1,
+          1
+        ],
+        "p": 2
+      }
+    },
+    "2xMM4_in_MM6": {
+      "controls": {
+        "bounded_linear": true,
+        "concise": true,
+        "rank_interval": true,
+        "rank_one_forced_by_small_slack": false,
+        "section_codimension": true,
+        "target_locus_dimension": true
+      },
+      "new_gate": {
+        "T": 32,
+        "a": 6,
+        "b": 6,
+        "degrees": [
+          4,
+          4
+        ],
+        "feasible_exponents": null,
+        "gate": "determinant_divisor",
+        "max_exponents": [
+          2,
+          2
+        ],
+        "p": 2
+      }
+    },
+    "3xMM13_in_MM23": {
+      "controls": {
+        "bounded_linear": true,
+        "concise": true,
+        "rank_interval": true,
+        "rank_one_forced_by_small_slack": false,
+        "section_codimension": true,
+        "target_locus_dimension": true
+      },
+      "new_gate": {
+        "T": 507,
+        "a": 23,
+        "b": 23,
+        "degrees": [
+          13,
+          13,
+          13
+        ],
+        "feasible_exponents": null,
+        "gate": "determinant_divisor",
+        "max_exponents": [
+          13,
+          13,
+          13
+        ],
+        "p": 1
+      }
+    },
+    "5xMM3_in_MM7": {
+      "controls": {
+        "bounded_linear": true,
+        "concise": true,
+        "rank_interval": true,
+        "rank_one_forced_by_small_slack": true,
+        "section_codimension": true,
+        "target_locus_dimension": true
+      },
+      "new_gate": {
+        "T": 45,
+        "a": 7,
+        "b": 7,
+        "degrees": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "feasible_exponents": null,
+        "gate": "determinant_divisor",
+        "max_exponents": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "p": 3
+      }
+    },
+    "7xMM4_in_MM11": {
+      "controls": {
+        "bounded_linear": true,
+        "concise": true,
+        "rank_interval": true,
+        "rank_one_forced_by_small_slack": false,
+        "section_codimension": true,
+        "target_locus_dimension": true
+      },
+      "new_gate": {
+        "T": 112,
+        "a": 11,
+        "b": 11,
+        "degrees": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "feasible_exponents": null,
+        "gate": "determinant_divisor",
+        "max_exponents": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 2
+      }
+    }
+  },
+  "knapsack_oracle_cases": 9216,
+  "main_controls": {
+    "bounded_linear": true,
+    "concise": true,
+    "rank_interval": true,
+    "rank_one_forced_by_small_slack": false,
+    "section_codimension": true,
+    "target_locus_dimension": true
+  },
+  "main_example": {
+    "T": 32,
+    "a": 6,
+    "b": 6,
+    "degrees": [
+      4,
+      4
+    ],
+    "feasible_exponents": null,
+    "gate": "determinant_divisor",
+    "max_exponents": [
+      2,
+      2
+    ],
+    "p": 2
+  },
+  "main_minor_full_block_histogram": {
+    "2": 25194240,
+    "3": 17496000,
+    "4": 1191375,
+    "5": 1350
+  },
+  "rank_profile_oracle_cases": 71
+}

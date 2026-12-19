@@ -1,0 +1,157 @@
+{
+  "checks_first_sixteen": [
+    {
+      "distance": 1,
+      "checks": 4,
+      "rank_one_min": 1,
+      "invertible_min": 2
+    },
+    {
+      "distance": 2,
+      "checks": 5,
+      "rank_one_min": 2,
+      "invertible_min": 2
+    },
+    {
+      "distance": 3,
+      "checks": 8,
+      "rank_one_min": 3,
+      "invertible_min": 5
+    },
+    {
+      "distance": 4,
+      "checks": 9,
+      "rank_one_min": 4,
+      "invertible_min": 6
+    },
+    {
+      "distance": 5,
+      "checks": 12,
+      "rank_one_min": 5,
+      "invertible_min": 6
+    },
+    {
+      "distance": 6,
+      "checks": 14,
+      "rank_one_min": 6,
+      "invertible_min": 8
+    },
+    {
+      "distance": 7,
+      "checks": 17,
+      "rank_one_min": 7,
+      "invertible_min": 11
+    },
+    {
+      "distance": 8,
+      "checks": 18,
+      "rank_one_min": 8,
+      "invertible_min": 12
+    },
+    {
+      "distance": 9,
+      "checks": 21,
+      "rank_one_min": 9,
+      "invertible_min": 12
+    },
+    {
+      "distance": 10,
+      "checks": 23,
+      "rank_one_min": 10,
+      "invertible_min": 14
+    },
+    {
+      "distance": 11,
+      "checks": 26,
+      "rank_one_min": 11,
+      "invertible_min": 17
+    },
+    {
+      "distance": 12,
+      "checks": 27,
+      "rank_one_min": 12,
+      "invertible_min": 18
+    },
+    {
+      "distance": 13,
+      "checks": 30,
+      "rank_one_min": 13,
+      "invertible_min": 18
+    },
+    {
+      "distance": 14,
+      "checks": 32,
+      "rank_one_min": 14,
+      "invertible_min": 20
+    },
+    {
+      "distance": 15,
+      "checks": 35,
+      "rank_one_min": 15,
+      "invertible_min": 23
+    },
+    {
+      "distance": 16,
+      "checks": 36,
+      "rank_one_min": 16,
+      "invertible_min": 24
+    }
+  ],
+  "symbolic_formula_replayed_to": 128,
+  "actual_prime_fields": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "brute_force_small_thresholds": {
+    "1/3": [
+      false,
+      165
+    ],
+    "1/4": [
+      true,
+      47
+    ],
+    "2/4": [
+      false,
+      495
+    ],
+    "2/5": [
+      true,
+      347
+    ],
+    "3/7": [
+      false,
+      6435
+    ],
+    "3/8": [
+      true,
+      4082
+    ],
+    "4/8": [
+      false,
+      12870
+    ],
+    "4/9": [
+      true,
+      15522
+    ],
+    "5/11": [
+      false,
+      75582
+    ],
+    "5/12": [
+      true,
+      68500
+    ],
+    "6/13": [
+      false,
+      203490
+    ],
+    "6/14": [
+      true,
+      156011
+    ]
+  }
+}

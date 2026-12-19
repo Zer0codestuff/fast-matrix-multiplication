@@ -1,0 +1,82 @@
+{
+  "C8": {
+    "nonzero": 6560,
+    "attains_required_valuation": 3326,
+    "period_histogram": {
+      "1": 4,
+      "8": 6400,
+      "4": 144,
+      "2": 12
+    }
+  },
+  "D8": {
+    "nonzero": 6560,
+    "attains_required_valuation": 3494,
+    "period_histogram": {
+      "1": 8,
+      "8": 5888,
+      "4": 608,
+      "2": 56
+    }
+  },
+  "audits": [
+    {
+      "shape": [
+        2,
+        8,
+        2
+      ],
+      "terms": 30,
+      "max_den_exp": 3,
+      "den_mass": 184,
+      "naive": 32,
+      "qualifying_orbits": 23,
+      "rows": [
+        {
+          "orbit_length": 1,
+          "den_exp": 3,
+          "min_rowsum_valuation": 3,
+          "orbits": 4
+        },
+        {
+          "orbit_length": 1,
+          "den_exp": 3,
+          "min_rowsum_valuation": null,
+          "orbits": 12
+        },
+        {
+          "orbit_length": 2,
+          "den_exp": 2,
+          "min_rowsum_valuation": null,
+          "orbits": 7
+        }
+      ]
+    },
+    {
+      "shape": [
+        4,
+        32,
+        4
+      ],
+      "terms": 436,
+      "max_den_exp": 3,
+      "den_mass": 3488,
+      "naive": 512,
+      "qualifying_orbits": 109,
+      "rows": [
+        {
+          "orbit_length": 4,
+          "den_exp": 3,
+          "min_rowsum_valuation": 3,
+          "orbits": 16
+        },
+        {
+          "orbit_length": 4,
+          "den_exp": 3,
+          "min_rowsum_valuation": null,
+          "orbits": 93
+        }
+      ]
+    }
+  ]
+}

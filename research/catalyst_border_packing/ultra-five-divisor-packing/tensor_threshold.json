@@ -1,0 +1,87 @@
+{
+  "checked_powers": 1258,
+  "examples": [
+    {
+      "first": 2,
+      "large_targets": 73,
+      "modulus": 3,
+      "primitive_width": 11,
+      "source_calls": 24,
+      "tested_impossible": [
+        1
+      ],
+      "tested_possible": [
+        2,
+        3,
+        4
+      ],
+      "width_one_targets": 45
+    },
+    {
+      "first": 3,
+      "large_targets": 1177,
+      "modulus": 7,
+      "primitive_width": 51,
+      "source_calls": 168,
+      "tested_impossible": [
+        1,
+        2
+      ],
+      "tested_possible": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "width_one_targets": 329
+    },
+    {
+      "first": 4,
+      "large_targets": 14401,
+      "modulus": 15,
+      "primitive_width": 227,
+      "source_calls": 960,
+      "tested_impossible": [
+        1,
+        2,
+        3
+      ],
+      "tested_possible": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "width_one_targets": 1905
+    },
+    {
+      "first": 5,
+      "large_targets": 153761,
+      "modulus": 31,
+      "primitive_width": 963,
+      "source_calls": 4960,
+      "tested_impossible": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tested_possible": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "width_one_targets": 9889
+    }
+  ],
+  "exhaustive_other_profiles": 9415,
+  "max_grouped_capacity_states": 73,
+  "thresholds": [
+    2,
+    35
+  ]
+}

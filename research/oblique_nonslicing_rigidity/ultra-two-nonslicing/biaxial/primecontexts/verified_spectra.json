@@ -1,0 +1,157 @@
+{
+  "subset_spectra": 255,
+  "exact_fields": "outside selected characteristics",
+  "sharp_projection_denominator_rule": true,
+  "all_two_three": {
+    "shape": [
+      48,
+      2849,
+      1
+    ],
+    "primitive": [
+      1,
+      6,
+      1
+    ],
+    "border_all_fields": 22792,
+    "exact_bad_between": [
+      22793,
+      22800
+    ],
+    "bad_coordinate_exact": 22800
+  },
+  "examples": [
+    {
+      "forbidden": [
+        2
+      ],
+      "m": 4,
+      "inner": 9,
+      "leaf_inner": 2,
+      "exact_good": 18,
+      "coordinate_exact_bad": 20,
+      "added_rational_blocks": [
+        [
+          2,
+          4,
+          9,
+          0
+        ]
+      ],
+      "copy_multiplier": 1
+    },
+    {
+      "forbidden": [
+        3
+      ],
+      "m": 12,
+      "inner": 512,
+      "leaf_inner": 3,
+      "exact_good": 2048,
+      "coordinate_exact_bad": 2052,
+      "added_rational_blocks": [
+        [
+          3,
+          12,
+          256,
+          0
+        ]
+      ],
+      "copy_multiplier": 2
+    },
+    {
+      "forbidden": [
+        2,
+        3
+      ],
+      "m": 48,
+      "inner": 16835,
+      "leaf_inner": 6,
+      "exact_good": 134680,
+      "coordinate_exact_bad": 134688,
+      "added_rational_blocks": [
+        [
+          2,
+          4,
+          13,
+          2
+        ],
+        [
+          3,
+          12,
+          259,
+          1
+        ]
+      ],
+      "copy_multiplier": 5
+    },
+    {
+      "forbidden": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19
+      ],
+      "m": 1271357767680,
+      "inner": 11995625822164865927539791876953493642517850423057831045568262079351608091207948142453004316966393825879,
+      "leaf_inner": 9699690,
+      "exact_good": 1572290667762793306854495600896048318712099690651036030804723247264773975730808178927600181833419171545612288,
+      "coordinate_exact_bad": 1572290667762793306854495600896048318712099690651036030804723247264773975730808178927600181833419171545743360,
+      "added_rational_blocks": [
+        [
+          2,
+          4,
+          9699691,
+          4849841
+        ],
+        [
+          3,
+          12,
+          9699691,
+          3233145
+        ],
+        [
+          5,
+          20,
+          9699691,
+          1926831
+        ],
+        [
+          7,
+          28,
+          19399381,
+          374595
+        ],
+        [
+          11,
+          44,
+          1099518059641,
+          584715
+        ],
+        [
+          13,
+          104,
+          2251799820678871,
+          537971
+        ],
+        [
+          17,
+          68,
+          18446744073711203251,
+          97155
+        ],
+        [
+          19,
+          152,
+          37778931862957165190311,
+          183197
+        ]
+      ],
+      "copy_multiplier": 392699
+    }
+  ]
+}

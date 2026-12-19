@@ -1,0 +1,221 @@
+{
+  "all_k_cost": "2k + indicator(m does not divide k)",
+  "all_periods": "m>=2",
+  "complete_small_bin_enumerations": [
+    {
+      "b": 16,
+      "full_patterns": 11,
+      "period": 2,
+      "tight_patterns": [
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "b": 42,
+      "full_patterns": 18,
+      "period": 3,
+      "tight_patterns": [
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "b": 88,
+      "full_patterns": 29,
+      "period": 4,
+      "tight_patterns": [
+        [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "b": 160,
+      "full_patterns": 45,
+      "period": 5,
+      "tight_patterns": [
+        [
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "b": 264,
+      "full_patterns": 67,
+      "period": 6,
+      "tight_patterns": [
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "independent_trace_checks": [
+    {
+      "k": 1,
+      "m": 2,
+      "trace_coeffs": 3680
+    },
+    {
+      "k": 2,
+      "m": 2,
+      "trace_coeffs": 7360
+    },
+    {
+      "k": 3,
+      "m": 2,
+      "trace_coeffs": 11040
+    },
+    {
+      "k": 4,
+      "m": 2,
+      "trace_coeffs": 14720
+    },
+    {
+      "k": 1,
+      "m": 3,
+      "trace_coeffs": 63168
+    },
+    {
+      "k": 2,
+      "m": 3,
+      "trace_coeffs": 126336
+    },
+    {
+      "k": 3,
+      "m": 3,
+      "trace_coeffs": 189504
+    }
+  ],
+  "labelled_schedule_checks": 957,
+  "primitive": "b=m*(m*m+m+2)",
+  "total_trace_coefficients": 415808
+}

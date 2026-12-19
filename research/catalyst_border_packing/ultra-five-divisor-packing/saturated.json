@@ -1,0 +1,118 @@
+{
+  "aspect_negative": {
+    "source": [
+      3,
+      7,
+      14
+    ],
+    "targets": [
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        5,
+        3,
+        6
+      ]
+    ],
+    "test": {
+      "T": 42,
+      "a": 3,
+      "b": 14,
+      "degrees": [
+        6,
+        6
+      ],
+      "feasible_exponents": null,
+      "gate": "determinant_divisor",
+      "max_exponents": [
+        0,
+        1
+      ],
+      "p": 3
+    }
+  },
+  "aspect_positive": {
+    "source": [
+      3,
+      7,
+      14
+    ],
+    "targets": [
+      [
+        6,
+        2,
+        4
+      ],
+      [
+        3,
+        3,
+        6
+      ]
+    ],
+    "trace_terms": 102
+  },
+  "matched_aspect_scan": {
+    "coefficient_checked_placements": 746,
+    "constructible": 3200,
+    "excluded_even_in_border": 1680,
+    "total_distinct_trace_terms_checked": 35758
+  },
+  "small_negative": {
+    "source": [
+      2,
+      8,
+      8
+    ],
+    "targets": [
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        4,
+        4
+      ]
+    ],
+    "test": {
+      "T": 16,
+      "a": 2,
+      "b": 8,
+      "degrees": [
+        2,
+        4
+      ],
+      "feasible_exponents": null,
+      "gate": "determinant_divisor",
+      "max_exponents": [
+        1,
+        1
+      ],
+      "p": 2
+    }
+  },
+  "small_positive": {
+    "source": [
+      2,
+      8,
+      8
+    ],
+    "targets": [
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        3
+      ]
+    ],
+    "trace_terms": 44
+  }
+}

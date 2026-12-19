@@ -1,0 +1,135 @@
+{
+  "arbitrary_ratio_rounding_checks": 2541,
+  "literal_traces": [
+    [
+      1,
+      4864
+    ],
+    [
+      2,
+      119808
+    ]
+  ],
+  "sharp_construction": [
+    {
+      "catalyst_packets": 20590,
+      "catalyst_u": 308767,
+      "catalyst_v": 308767,
+      "explicit_degree": 6,
+      "m": 1,
+      "mandatory_positive_run_length": 2,
+      "maximum_K": 4096,
+      "resource_calls": 4,
+      "target_calls": 19
+    },
+    {
+      "catalyst_packets": 124448,
+      "catalyst_u": 15288860,
+      "catalyst_v": 15288860,
+      "explicit_degree": 10,
+      "m": 2,
+      "mandatory_positive_run_length": 4,
+      "maximum_K": 16384,
+      "resource_calls": 8,
+      "target_calls": 39
+    },
+    {
+      "catalyst_packets": 280010,
+      "catalyst_u": 34401081,
+      "catalyst_v": 34401081,
+      "explicit_degree": 10,
+      "m": 3,
+      "mandatory_positive_run_length": 5,
+      "maximum_K": 36864,
+      "resource_calls": 12,
+      "target_calls": 59
+    },
+    {
+      "catalyst_packets": 1781298,
+      "catalyst_u": 665069685,
+      "catalyst_v": 665069685,
+      "explicit_degree": 12,
+      "m": 7,
+      "mandatory_positive_run_length": 8,
+      "maximum_K": 200704,
+      "resource_calls": 28,
+      "target_calls": 139
+    },
+    {
+      "catalyst_packets": 4681748,
+      "catalyst_u": 17577218620,
+      "catalyst_v": 17577218620,
+      "explicit_degree": 16,
+      "m": 10,
+      "mandatory_positive_run_length": 9,
+      "maximum_K": 409600,
+      "resource_calls": 40,
+      "target_calls": 199
+    },
+    {
+      "catalyst_packets": 56243596,
+      "catalyst_u": 7805612356098,
+      "catalyst_v": 7805612356098,
+      "explicit_degree": 22,
+      "m": 30,
+      "mandatory_positive_run_length": 17,
+      "maximum_K": 3686400,
+      "resource_calls": 120,
+      "target_calls": 599
+    },
+    {
+      "catalyst_packets": 938138238,
+      "catalyst_u": 241643493271716813,
+      "catalyst_v": 241643493271716813,
+      "explicit_degree": 34,
+      "m": 100,
+      "mandatory_positive_run_length": 31,
+      "maximum_K": 40960000,
+      "resource_calls": 400,
+      "target_calls": 1999
+    },
+    {
+      "catalyst_packets": 14547264444,
+      "catalyst_u": 85666408811808321104519826,
+      "catalyst_v": 85666408811808321104519826,
+      "explicit_degree": 60,
+      "m": 300,
+      "mandatory_positive_run_length": 54,
+      "maximum_K": 368640000,
+      "resource_calls": 1200,
+      "target_calls": 5999
+    },
+    {
+      "catalyst_packets": 276384793336,
+      "catalyst_u": 9830094168307043331207650293003749817155,
+      "catalyst_v": 9830094168307043331207650293003749817155,
+      "explicit_degree": 104,
+      "m": 1000,
+      "mandatory_positive_run_length": 99,
+      "maximum_K": 4096000000,
+      "resource_calls": 4000,
+      "target_calls": 19999
+    },
+    {
+      "catalyst_packets": 83442356596254,
+      "catalyst_u": 8587520167856529278443688022212057564417719099275249205115008811627928632634386921502249973515999373911264,
+      "catalyst_v": 8587520167856529278443688022212057564417719099275249205115008811627928632634386921502249973515999373911264,
+      "explicit_degree": 318,
+      "m": 10000,
+      "mandatory_positive_run_length": 314,
+      "maximum_K": 409600000000,
+      "resource_calls": 40000,
+      "target_calls": 199999
+    }
+  ],
+  "source_variable_dimensions": [
+    "400*m",
+    "100*m",
+    "6400*m"
+  ],
+  "target_variable_dimensions": [
+    "400*m",
+    "100*m",
+    "1280*m-64"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "menu": "Perminov Z; lower bounds transfer to ZT by per-entry dominance, and witnesses attain ZT fees",
+  "proofs": [
+    {
+      "budget": 313,
+      "required": 428,
+      "multiset_relaxation": 357,
+      "mixed_envelope": []
+    },
+    {
+      "budget": 319,
+      "required": 435,
+      "multiset_relaxation": 1905,
+      "mixed_envelope": [
+        [
+          435,
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              7,
+              4
+            ],
+            [
+              6,
+              7,
+              4
+            ],
+            [
+              6,
+              7,
+              5
+            ]
+          ]
+        ],
+        [
+          435,
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              7,
+              4
+            ],
+            [
+              5,
+              7,
+              4
+            ],
+            [
+              6,
+              7,
+              5
+            ]
+          ]
+        ],
+        [
+          435,
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              7,
+              2,
+              4
+            ],
+            [
+              7,
+              6,
+              4
+            ],
+            [
+              7,
+              6,
+              5
+            ]
+          ]
+        ],
+        [
+          435,
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              7,
+              3,
+              4
+            ],
+            [
+              7,
+              5,
+              4
+            ],
+            [
+              7,
+              6,
+              5
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "ranks": {
+    "313": 427,
+    "318": 434,
+    "319": 435
+  },
+  "oblique_witness": {
+    "prices": [
+      150,
+      45,
+      123
+    ],
+    "third_axis_forms": "first five coordinate vectors; last four; e_i+e_(i+5) for i=0..3",
+    "first_axis_sets": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "rank_without_singleton": 434,
+    "rank_with_singleton": 435
+  }
+}
