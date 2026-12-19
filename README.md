@@ -6,6 +6,11 @@ Flywheel writes are needed to reproduce any of the results.
 
 ## Research index
 
+- [Sharp stability for mixed product budgets](astra-research/branches/neon-continuation/HYBRID.md).
+  In seven-product recursion with classical fallback, allowing a vanishing
+  extra fraction of bilinear products lowers the optimal Frobenius-input,
+  spectral-output derivative exponent from $1$ to $0.678224648377\ldots$.
+  The proof also gives a threshold rule for every finite product budget.
 - [Sharp Schatten error exponents](astra-research/branches/neon-continuation/SCHATTEN.md).
   For recursive real rank-seven trees with independent relative perturbations,
   the optimal first-order exponent is $3/2$ in Frobenius norm and $2$ in

@@ -64,7 +64,7 @@ def moment(a, k):
     return (a*a).sum()
 
 
-def choose(n, p):
+def choose(n, p, scale=4):
     """Reference algorithm. Dense matrices have order 8**n."""
     k = 1 << (n-1).bit_length()
     prefixes = {(): np.ones((6, 1, 1), dtype=object)}
@@ -73,9 +73,9 @@ def choose(n, p):
     local_sum = p.sum(axis=2)
     for j in range(n):
         # All six matrices share this integer denominator.
-        den = 7*k*(j+1)*(j+2)*4**(j+1)
+        den = 7*k*(j+1)*(j+2)*scale**(j+1)
         old = np.kron(sum(prefixes.values()), eye)
-        matrix = den*np.eye(8**(j+1), dtype=object)[None, :, :] + 4*(j+2)*old
+        matrix = den*np.eye(8**(j+1), dtype=object)[None, :, :] + scale*(j+2)*old
         score = moment(matrix, k)
         children = {}
         for path, z in sorted(prefixes.items()):
@@ -84,7 +84,7 @@ def choose(n, p):
                 return np.stack([np.kron(a, b) for a, b in zip(z, x, strict=True)])
             best_score, best, chosen = None, None, None
             total = 0
-            remaining = matrix - 4*(j+2)*np.kron(z, eye)
+            remaining = matrix - scale*(j+2)*np.kron(z, eye)
             for code, local_frame in enumerate(local_sum):
                 trial = remaining + (j+1)*extend(local_frame)
                 cost = moment(trial, k)
