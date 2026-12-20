@@ -13,6 +13,13 @@ Flywheel writes are needed to reproduce any of the results.
   This existence proof uses
   [exact aggregation](astra-research/branches/neon-continuation/AGGREGATION.md)
   and [uniform random orientations](astra-research/branches/neon-continuation/UNIFORM.md).
+- [Sharp tradeoffs for a range of norms](astra-research/branches/neon-continuation/TRADEOFF.md).
+  The unrestricted result covers bilinear work exponents from $2.74$ to
+  $3$ on a range of Schatten balls. With each product's three operator
+  norms multiplying to at most one, the result covers every test triple
+  between nuclear and Frobenius.
+  [Coding the active indices](astra-research/branches/neon-continuation/CODING.md)
+  supplies the required low-rank factors.
 - [Finite roundoff and higher orders](astra-research/branches/neon-continuation/ROUNDING.md).
   At Strassen's product budget the sharp spectral exponent also holds for
   actual independent errors of size at most $N^{-0.097}$ on Frobenius inputs.
