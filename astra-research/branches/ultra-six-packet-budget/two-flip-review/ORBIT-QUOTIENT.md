@@ -1,0 +1,36 @@
+# The result survives the full ordinary flip-graph symmetry quotient over F2
+
+This note extends `TWO-FLIP-PSPACE.md` to the graph in [Kauers–Moosbauer, *Flip Graphs for Matrix Multiplication*](https://arxiv.org/abs/2212.01175), where vertices are orbits under the ordinary matrix-multiplication symmetry group. It answers the fixed-level component-decision question posed in their §6 (Question 4 in the arXiv version): the problem is PSPACE-complete on explicitly provided, equal-count square schemes over F2. It therefore has no polynomial-time decision algorithm unless P=PSPACE. The question about starting from the standard algorithm and the theorem about weak connectivity when reversed reductions are allowed are not settled or contradicted here.
+
+## Ranked, individually labelled guard products
+
+Use side n, large enough for each core factor space to be embedded in the first physical row of its matrix. Every nonzero core factor then has ordinary matrix rank one. Write ell=ceil(sqrt(n−1)); choose distinct pairs (p_i,q_i) in {0,...,ell−1}^2 for i=2,...,n. Add two families of fixed products with rank profiles
+
+    A-family i: (2, 3+p_i, 3+2 ell+q_i),
+    B-family i: (3+ell+p_i, 2, 3+2 ell+q_i).
+
+The rank-two factor in family A is D_i=E_11+E_ii in leg A; that of family B is D_i in leg B. For each of the other guard factors of rank d, use diagonal ones at positions 2,...,d+1, and one extra entry in row 2 beyond column d+1. Pick a different extra column for each occurrence of a given rank in a given leg. This keeps rank d and supplies pairwise distinct matrix factors of that rank; at most 2 ell choices are necessary at a given rank. Choose n such that these columns are available. All these higher-rank factors have zero first row. The rank-two guards in one leg have distinct projections after deleting the first row, since they project to distinct E_ii's. Those projections have rank one, unlike the higher-rank guard projections. Thus the original guard factors are pairwise nonproportional modulo the core in every leg. Over F2 this just says that their nonzero projections are distinct.
+
+## Pin the guards without spoiling the ordinary tensor
+
+Subtract both the core and the guard sum from the ordinary multiplication tensor, and expand the residual in ordinary elementary coordinate products. To each nonzero residual anchor assign its own t-bit tag g, where t=ceil(log2 M) and M is the number of anchors (take t>=1). At x in {0,1}^4 put the feature vector
+
+    f(g,x) = (x, coefficients of G(z) X(z)),
+
+where G and X are the tag and node polynomials of lengths t and 4 over F2. Its length D is t+7; it is linear in x at a fixed g, vanishes at x=0, and all nonzero nodes for all tags give distinct nonzero features. To see the last statement, the prefix recovers x; then the nonzero polynomial X can be cancelled in the polynomial domain. Let J be the n by n shift with ones on its first superdiagonal. Use the matrix f(J), with coefficients in feature-coordinate order, as each leg's perturbation. If f is nonzero its first nonzero coefficient has index nu<D, so f(J)=J^nu g(J) with g(0)=1. Consequently rank f(J)=n−nu>=n−D+1. The same holds for any difference of two distinct features.
+
+Make each perturbed factor equal to its anchor plus f(J), suppressing f(J)'s entry at the anchor coordinate. This differs from f(J) in at most one entry; its rank is at least n−D. Each coordinate is affine-linear in x for fixed g, so summing the three-factor product over the four-cube in F2 gives zero, and the 15 nonzero nodes sum to the original anchor. This is the same exact cubic cancellation as in the direct fixture; changing the feature embedding does not change it. Since M<=n^6 and D<=6 ceil(log2 n)+7, we can choose n polynomially large with
+
+    n−D > 3 ell+3.
+
+A perturbed factor's difference from any guard has rank at least (n−D)−(3 ell+2)>1. A difference of two perturbed factors has rank at least n−D−1>1, since at most two entry offsets are made. Both bounds rule out differences confined to the first physical row. The same rank bound rules out a perturbed factor supported there. Therefore all ballast factors, including guards, are nonzero and pairwise nonproportional modulo the core. Exactly the same isolation proof as §5 of `TWO-FLIP-PSPACE.md` pins every ballast term; in particular each guard remains literally present along every constant-count two-slot path. The whole tape is polynomial size, and the stencil identity verifies all coefficients, including zeros, at each endpoint.
+
+## An orbit path cannot jump between the pinned fibers
+
+A finite orbit path can be lifted one edge at a time to an ordinary fixed-coordinate flip path, starting at the specified representative: equivariance lets us transform the next representative to match the current one. Thus its endpoint is g(S_target) for some matrix-multiplication symmetry g. Because the fixed-coordinate path pins every guard, g(S_target) contains all the literal guards. Symmetries preserve matrix ranks in each mode up to the same mode permutation. The core factors have all ranks one, and residual-stencil factors all have rank above the maximum guard rank. Thus every pinned guard comes from another guard. There are exactly the same number at both endpoints, so g permutes the guard set.
+
+Every guard profile has a 2 in A or B and never in C, so its mode permutation must fix C. Exchanging A and B cannot preserve the rank profiles: the non-two rank in the first two positions would have to move between two disjoint intervals. Therefore there is no mode permutation, and profile uniqueness fixes every individual guard. With no mode permutation the group generated by the paper's cyclic symmetry, transpose-and-swap, and physical changes of bases acts just by left/right matrix sandwiches in each leg (the transpose-and-swap coset projects to an odd permutation). In F2 preserving an individual rank-one tensor preserves each nonzero factor as a matrix.
+
+In legs A and B the sandwich consequently fixes each D_i, hence fixes E_ii+E_jj for every pair i,j (add D_i+D_j if both exceed one). The images of these matrices are the two-coordinate planes. Intersections of those planes recover each physical row line, so the left multiplier preserves every line spanned by a coordinate unit. Likewise transposed images recover the column lines and the right multiplier preserves them. Over F2 a diagonal invertible multiplier is the identity. Fixing both A and B sandwiches fixes all three physical changes of basis and therefore the C sandwich too. Thus g is the identity action. The orbit path connects the specified fixed endpoints, so §3's NCL converse applies.
+
+Conversely the explicit fixed-coordinate paths are also valid orbit paths. Polynomial-space membership can simply guess an ordinary path from the given source through its finite fixed-coordinate state space and then test for a symmetry taking its endpoint to the target; guessing three invertible binary n×n matrices and a mode order uses polynomial space and checks exact ordinary product equality. This proves PSPACE-completeness in the actual finite-field orbit graph, not merely in a graph with labelled products or coordinate frames.

@@ -1,0 +1,12 @@
+factor recovered by exact Q factoring 1 degrees/multiplicities [(3, 1), (6, 1)] jets (219, 219)
+factor recovered by exact Q factoring 2 degrees/multiplicities [(3, 1), (6, 1)] jets (219, 219)
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/generic_replay_v2.py", line 101, in <module>
+    full()
+    ~~~~^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/generic_replay_v2.py", line 85, in full
+    U,e,z=recover(S%p,n,r,charts,R,p,generic=True)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/two_low_replay_v3.py", line 65, in recover
+    raise AssertionError('no verified two-chart decoder orientation')
+AssertionError: no verified two-chart decoder orientation

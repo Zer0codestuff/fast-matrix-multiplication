@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/oblique_triple_v3.py", line 110, in <module>
+    if __name__=='__main__':run(*map(int,__import__('sys').argv[1:]))
+                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/oblique_triple_v3.py", line 86, in run
+    verify(exact(H[-1][1],G0));verify(exact(H[0][1],G0))
+           ~~~~~^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/oblique_triple_v3.py", line 49, in exact
+    t=tuple(K);J[t]=J.get(t,0)+d
+                    ~~~~~^^^^^
+  File "/Users/gabrielemonni/.local/share/uv/python/cpython-3.13.14-macos-aarch64-none/lib/python3.13/fractions.py", line 963, in __hash__
+    return _hash_algorithm(self._numerator, self._denominator)
+  File "/Users/gabrielemonni/.local/share/uv/python/cpython-3.13.14-macos-aarch64-none/lib/python3.13/fractions.py", line 33, in _hash_algorithm
+    dinv = pow(denominator, -1, _PyHASH_MODULUS)
+TypeError: unsupported operand type(s) for ** or pow(): 'numpy.int64', 'int', 'int'

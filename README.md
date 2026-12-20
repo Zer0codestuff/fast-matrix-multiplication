@@ -6,6 +6,34 @@ Flywheel writes are needed to reproduce any of the results.
 
 ## Research index
 
+- [Flip-graph PSPACE-completeness, exponential diameter, and near-Strassen hardness](results/flip-graph-connectivity/README.md).
+  Fixed-level two-product flip connectivity and reachable reduction are
+  PSPACE-complete over every finite field and strict ternary integers,
+  including modulo physical symmetries, with explicit $2^{\Omega(n)}$
+  shortest paths
+  ([DIAMETER.md](astra-research/branches/ultra-six-packet-budget/two-flip-review/DIAMETER.md),
+  [ALL-FIELDS.md](astra-research/branches/ultra-six-packet-budget/two-flip-review/ALL-FIELDS.md),
+  [REACHABLE-REDUCTION.md](astra-research/branches/ultra-six-packet-budget/two-flip-review/REACHABLE-REDUCTION.md)),
+  near-Strassen product counts $7^{\log_2 n}+O(n)$
+  ([NEAR-STRASSEN.md](astra-research/branches/ultra-six-packet-budget/near-strassen-review/NEAR-STRASSEN.md)),
+  and bounded-coefficient NP-completeness
+  ([SMALL-INTEGER-REACHABILITY.md](astra-research/branches/ultra-six-packet-budget/finite-reach-review/SMALL-INTEGER-REACHABILITY.md)).
+- [Worst-case robust list decoding of matrix multiplication](astra-research/branches/ultra4-square-robust-decoder/README.md).
+  Polynomial-time list recovery under arbitrary two-marginal errors of rank
+  $r<n$ ([WORST-CASE-LIST-DECODER.md](astra-research/branches/ultra4-square-robust-decoder/WORST-CASE-LIST-DECODER.md))
+  and linear-in-cycle-length affine continuation
+  ([AFFINE-LIST-DECODER.md](astra-research/branches/ultra4-trace-list-recovery/AFFINE-LIST-DECODER.md)).
+- [Mixed-DAG viscosity PDE for recursive exponents and six-cycle rank-11 mask](astra-research/branches/ultra-five-square-lifting/integral-lita/mixed-dag-pressure/review/MIXED-DAG-PRESSURE.md).
+  Exact Hamilton-Jacobi viscosity characterization for multi-exit template
+  recursions
+  ([ENTROPY-SHAPE-LAW.md](astra-research/branches/ultra-five-square-lifting/integral-lita/mixed-dag-pressure/review/ENTROPY-SHAPE-LAW.md))
+  and exact all-field/integer rank 11 on the six-cycle output mask
+  ([cycle-mask-review](astra-research/branches/ultra-five-square-lifting/integral-lita/synchronized-pencils/cycle-mask-review/README.md)).
+- [144-branch local Brent scheme at a 6 by 6 rank-153 portal](astra-research/branches/ultra-two-square/portal9-six-germ-review/README.md),
+  [coupled multislice refund commutants](astra-research/branches/ultra1-square-seven/multislice-commutants/review-packet/README.md),
+  and [exact shared-leg carriers at widths three and four](astra-research/branches/ultra-three-square-composition/exact-carriers/README.md)
+  ([walsh-carriers](astra-research/branches/ultra-three-square-composition/walsh-carriers/README.md),
+  [pass-asynchronous](astra-research/branches/ultra-three-square-composition/pass-asynchronous/README.md)).
 - [Low-precision prefix invariance, erasure and program routing](research/low_precision_causality_and_routing/CAUSAL.md).
   Sharp precision laws for output prefix invariance in ternary and rank-seven
   recursive formulas ($p_{\max}=7+L$, mean $7+5L/7+o(1)$), finite BF16/FP16

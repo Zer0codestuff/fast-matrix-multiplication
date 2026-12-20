@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/oblique_triple_v2.py", line 108, in <module>
+    if __name__=='__main__':run(*map(int,__import__('sys').argv[1:]))
+                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/oblique_triple_v2.py", line 88, in run
+    w=modzero(U,G0)
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/oblique_triple_v2.py", line 52, in modzero
+    M=coarseg(G,False); K=[];w=T[0];live=np.ones(len(w),dtype=bool)
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra4-square-robust-decoder/oblique_triple_v2.py", line 32, in coarseg
+    M=np.array([[x.numerator*pow(x.denominator,-1,P)%P for x in row] for row in M],dtype=np.int64)
+                             ~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for ** or pow(): 'numpy.int64', 'int', 'int'
