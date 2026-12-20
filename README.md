@@ -13,6 +13,12 @@ Flywheel writes are needed to reproduce any of the results.
   This existence proof uses
   [exact aggregation](astra-research/branches/neon-continuation/AGGREGATION.md)
   and [uniform random orientations](astra-research/branches/neon-continuation/UNIFORM.md).
+- [Finite roundoff and higher orders](astra-research/branches/neon-continuation/ROUNDING.md).
+  At Strassen's product budget the sharp spectral exponent also holds for
+  actual independent errors of size at most $N^{-0.097}$ on Frobenius inputs.
+  A [general block rotation theorem](astra-research/branches/neon-continuation/ROTATIONS.md)
+  gives the optimal first-order exponent of any fixed formula under
+  orthogonal changes of the matrix indices at block boundaries.
 - [Sharp stability for mixed product budgets](astra-research/branches/neon-continuation/HYBRID.md).
   In seven-product recursion with classical fallback, allowing a vanishing
   extra fraction of bilinear products lowers the optimal Frobenius-input,

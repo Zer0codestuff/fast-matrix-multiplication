@@ -41,6 +41,21 @@ def check_parameters():
     print("3 - tau_0 - theta_0/2 > 0.1088878")
 
 
+def check_roundoff_parameters():
+    q = 20140
+    a = ln_bounds(Q(q))
+    b = ln_bounds(Q(q+2))
+    h = ln_bounds(Q(27, 4))
+    w = [(3*b[i]-h[1-i])/a[1-i] for i in (0, 1)]
+    t = [h[i]/a[1-i] for i in (0, 1)]
+    target = ln_bounds(Q(7))[0]/ln_bounds(Q(2))[1]
+    assert w[1] < target
+    assert t[1] < 1 and w[1]+t[1]/2 < 3
+    assert 3-w[0]+t[1]/2 < Q("0.289")
+    assert Q("0.192") < 3-ln_bounds(Q(7))[1]/ln_bounds(Q(2))[0]
+    print("q=20140, strict Strassen budget slack, Frobenius exponent < 0.289")
+
+
 def dot(x, y):
     return sum(a*b for a, b in zip(x, y, strict=True))
 
@@ -174,5 +189,6 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     check_parameters()
+    check_roundoff_parameters()
     check_embedding()
     check_promotion()

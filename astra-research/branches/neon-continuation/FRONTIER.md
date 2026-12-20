@@ -45,6 +45,10 @@ does not give a new bound on the matrix multiplication exponent, a
 practical implementation, or measured floating-point accuracy. This is
 a research proof with finite replay checks and no priority claim.
 
+The [finite-roundoff extension](ROUNDING.md) also controls the higher
+orders and gives a regime where the spectral exponent stays sharp for
+actual perturbations.
+
 ## 1. Model and lower bound
 
 A bilinear circuit forms linear functions of each input, multiplies
