@@ -1,0 +1,241 @@
+{
+  "child_tapes": [
+    {
+      "stock": "2x8x6_m74_Q_F300-3000-orly-leaf-0.txt.gz",
+      "rank": 2960,
+      "adds": 25174,
+      "scales": 1022,
+      "legs": [
+        {
+          "leg": 0,
+          "shape_in": [
+            9,
+            16
+          ],
+          "shape_out": [
+            40,
+            74
+          ],
+          "two_orders": [
+            {
+              "order": "outer-first",
+              "outer_copies": 16,
+              "inner_copies": 40,
+              "add": 3696,
+              "scale": 144
+            },
+            {
+              "order": "inner-first",
+              "outer_copies": 74,
+              "inner_copies": 9,
+              "add": 5478,
+              "scale": 666
+            }
+          ],
+          "best": {
+            "order": "outer-first",
+            "outer_copies": 16,
+            "inner_copies": 40,
+            "add": 3696,
+            "scale": 144
+          }
+        },
+        {
+          "leg": 1,
+          "shape_in": [
+            18,
+            48
+          ],
+          "shape_out": [
+            40,
+            74
+          ],
+          "two_orders": [
+            {
+              "order": "outer-first",
+              "outer_copies": 48,
+              "inner_copies": 40,
+              "add": 14448,
+              "scale": 488
+            },
+            {
+              "order": "inner-first",
+              "outer_copies": 74,
+              "inner_copies": 18,
+              "add": 12842,
+              "scale": 534
+            }
+          ],
+          "best": {
+            "order": "inner-first",
+            "outer_copies": 74,
+            "inner_copies": 18,
+            "add": 12842,
+            "scale": 534
+          }
+        },
+        {
+          "leg": 2,
+          "shape_in": [
+            40,
+            74
+          ],
+          "shape_out": [
+            18,
+            12
+          ],
+          "two_orders": [
+            {
+              "order": "outer-first",
+              "outer_copies": 74,
+              "inner_copies": 18,
+              "add": 13696,
+              "scale": 978
+            },
+            {
+              "order": "inner-first",
+              "outer_copies": 12,
+              "inner_copies": 40,
+              "add": 8636,
+              "scale": 344
+            }
+          ],
+          "best": {
+            "order": "inner-first",
+            "outer_copies": 12,
+            "inner_copies": 40,
+            "add": 8636,
+            "scale": 344
+          }
+        }
+      ]
+    },
+    {
+      "stock": "2x8x6_m74_Q_F300-3000-orly-leaf-1.txt.gz",
+      "rank": 2960,
+      "adds": 24772,
+      "scales": 942,
+      "legs": [
+        {
+          "leg": 0,
+          "shape_in": [
+            9,
+            16
+          ],
+          "shape_out": [
+            40,
+            74
+          ],
+          "two_orders": [
+            {
+              "order": "outer-first",
+              "outer_copies": 16,
+              "inner_copies": 40,
+              "add": 3696,
+              "scale": 144
+            },
+            {
+              "order": "inner-first",
+              "outer_copies": 74,
+              "inner_copies": 9,
+              "add": 5478,
+              "scale": 666
+            }
+          ],
+          "best": {
+            "order": "outer-first",
+            "outer_copies": 16,
+            "inner_copies": 40,
+            "add": 3696,
+            "scale": 144
+          }
+        },
+        {
+          "leg": 1,
+          "shape_in": [
+            18,
+            48
+          ],
+          "shape_out": [
+            40,
+            74
+          ],
+          "two_orders": [
+            {
+              "order": "outer-first",
+              "outer_copies": 48,
+              "inner_copies": 40,
+              "add": 14088,
+              "scale": 488
+            },
+            {
+              "order": "inner-first",
+              "outer_copies": 74,
+              "inner_copies": 18,
+              "add": 12680,
+              "scale": 534
+            }
+          ],
+          "best": {
+            "order": "inner-first",
+            "outer_copies": 74,
+            "inner_copies": 18,
+            "add": 12680,
+            "scale": 534
+          }
+        },
+        {
+          "leg": 2,
+          "shape_in": [
+            40,
+            74
+          ],
+          "shape_out": [
+            18,
+            12
+          ],
+          "two_orders": [
+            {
+              "order": "outer-first",
+              "outer_copies": 74,
+              "inner_copies": 18,
+              "add": 13588,
+              "scale": 942
+            },
+            {
+              "order": "inner-first",
+              "outer_copies": 12,
+              "inner_copies": 40,
+              "add": 8396,
+              "scale": 264
+            }
+          ],
+          "best": {
+            "order": "inner-first",
+            "outer_copies": 12,
+            "inner_copies": 40,
+            "add": 8396,
+            "scale": 264
+          }
+        }
+      ]
+    }
+  ],
+  "exact_current_child_sha": "71f161b4a600158b6eaca55b4140838125d4cc06fd73e8e87296136e7fde412b",
+  "f145_rank": 44753,
+  "children": 6,
+  "comparison": [
+    {
+      "stock": "2x8x6_m74_Q_F300-3000-orly-leaf-0.txt.gz",
+      "full_signed_adds": 1304132,
+      "full_nonunit_scales": 469068
+    },
+    {
+      "stock": "2x8x6_m74_Q_F300-3000-orly-leaf-1.txt.gz",
+      "full_signed_adds": 1301720,
+      "full_nonunit_scales": 468588
+    }
+  ],
+  "seconds": 127.32866658299463,
+  "scope": "Matched outer/inner weighted tape compilation and exact Kronecker linear maps (two separable orders per leg). Existing exact full 2960 child verification and F145 rank unchanged. No flattened file rewrite or runtime claim."
+}

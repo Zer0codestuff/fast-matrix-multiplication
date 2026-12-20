@@ -1,0 +1,70 @@
+{
+  "alpha0": {
+    "det": "p*x0*x3*(x0 - x1)*(x1 - x2)*(x3 + x4)*(x2 + x3 + x4)**2",
+    "proofs": [
+      {
+        "hyperplane": "x3 + x4",
+        "multiplicity": 1,
+        "orientation": 1,
+        "minors": [
+          [
+            [
+              0,
+              5,
+              7,
+              12,
+              14,
+              15,
+              24
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "-p"
+          ]
+        ],
+        "gcd": "p"
+      }
+    ]
+  },
+  "beta0": {
+    "det": "p*x0**2*x3*x4*(x0 - x2)*(x1 - x2)*(x2 + x3 + x4)",
+    "proofs": [
+      {
+        "hyperplane": "x4",
+        "multiplicity": 1,
+        "orientation": 1,
+        "minors": [
+          [
+            [
+              0,
+              1,
+              5,
+              7,
+              14,
+              21,
+              24
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "-p"
+          ]
+        ],
+        "gcd": "p"
+      }
+    ]
+  }
+}

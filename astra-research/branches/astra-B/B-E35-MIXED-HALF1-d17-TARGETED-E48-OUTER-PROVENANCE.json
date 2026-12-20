@@ -1,0 +1,50 @@
+{
+  "direct_matches": {
+    "(8, 19, 26)": {
+      "MatMulCatalog-noncommutative-Q/Z": 2419,
+      "Orly-Q/Z": 2389,
+      "Lille-digest-permissive": 2419,
+      "Lille-permissive": 2419,
+      "avivorly-filename-permissive": 2389
+    },
+    "(8, 18, 35)": {},
+    "(8, 19, 35)": {},
+    "(11, 11, 22)": {
+      "MatMulCatalog-noncommutative-Q/Z": 1647,
+      "Lille-digest-permissive": 1666,
+      "Lille-permissive": 1666
+    }
+  },
+  "targets": {
+    "(8, 19, 26)": 2389,
+    "(8, 18, 35)": 2949,
+    "(8, 19, 35)": 3181,
+    "(11, 11, 22)": 1647
+  },
+  "adaptive": [],
+  "gauged_strassen": [
+    [
+      11,
+      11,
+      22,
+      1648,
+      1647,
+      5,
+      5,
+      10,
+      0,
+      0,
+      4,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      2
+    ]
+  ],
+  "seconds": 1.3330053749959916
+}

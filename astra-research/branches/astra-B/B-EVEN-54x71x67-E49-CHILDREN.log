@@ -1,0 +1,16 @@
+18x31x35_m10108_Q_B-C-lower76-even-star-next-E49.txt.gz {'shape': [18, 31, 35], 'rank': 10108, 'nonzeros': 2821634, 'hole_coordinates': [-1, -1, -1], 'denominator': 4096, 'bound': 58306560, 'equations': 381420900, 'violations': 0, 'block_trials': 3}
+18x31x36_m10216_Q_B-C-lower76-even-star-next-E49.txt.gz {'shape': [18, 31, 36], 'rank': 10216, 'nonzeros': 2931786, 'hole_coordinates': [-1, -1, -1], 'denominator': 4096, 'bound': 46714880, 'equations': 403527744, 'violations': 0, 'block_trials': 3}
+2x14x31_m616_Q_B-pinned-band-leaf.txt.gz: invalid integer
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_even_star_outer36_children.py", line 28, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_even_star_outer36_children.py", line 25, in run
+    if not q.exists():q.write_text(subprocess.check_output(['./verify_full_or_staircase_FMMQ.run',p],text=True))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['./verify_full_or_staircase_FMMQ.run', '2x14x31_m616_Q_B-pinned-band-leaf.txt.gz']' returned non-zero exit status 1.

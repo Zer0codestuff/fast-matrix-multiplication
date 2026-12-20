@@ -1,0 +1,213 @@
+{
+  "shape": [
+    16,
+    16,
+    17
+  ],
+  "archive": "16x16x17_m2353_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s3.txt.gz",
+  "input_rank": 2353,
+  "rank": 2349,
+  "phases": [
+    {
+      "phase": 0,
+      "rank": 2353,
+      "kernel_modp": 0,
+      "supports": [],
+      "verified_relations": 0,
+      "seconds": 11.387139333994128
+    },
+    {
+      "phase": 1,
+      "rank": 2353,
+      "kernel_modp": 5,
+      "supports": [
+        4,
+        8,
+        8,
+        8,
+        1584
+      ],
+      "verified_relations": 4,
+      "seconds": 10.59545020799851
+    },
+    {
+      "phase": 2,
+      "rank": 2349,
+      "kernel_modp": 0,
+      "supports": [],
+      "verified_relations": 0,
+      "seconds": 10.635124291002285
+    }
+  ],
+  "relations": {
+    "1": [
+      [
+        2232,
+        [
+          [
+            2222,
+            "1"
+          ],
+          [
+            2224,
+            "1"
+          ],
+          [
+            2226,
+            "1"
+          ]
+        ]
+      ],
+      [
+        2248,
+        [
+          [
+            2234,
+            "1"
+          ],
+          [
+            2236,
+            "1"
+          ],
+          [
+            2238,
+            "1"
+          ],
+          [
+            2240,
+            "1"
+          ],
+          [
+            2242,
+            "1"
+          ],
+          [
+            2244,
+            "1"
+          ],
+          [
+            2246,
+            "1"
+          ]
+        ]
+      ],
+      [
+        2264,
+        [
+          [
+            2250,
+            "1"
+          ],
+          [
+            2252,
+            "1"
+          ],
+          [
+            2254,
+            "1"
+          ],
+          [
+            2256,
+            "1"
+          ],
+          [
+            2258,
+            "1"
+          ],
+          [
+            2260,
+            "1"
+          ],
+          [
+            2262,
+            "1"
+          ]
+        ]
+      ],
+      [
+        2280,
+        [
+          [
+            2266,
+            "1"
+          ],
+          [
+            2268,
+            "1"
+          ],
+          [
+            2270,
+            "1"
+          ],
+          [
+            2272,
+            "1"
+          ],
+          [
+            2274,
+            "1"
+          ],
+          [
+            2276,
+            "1"
+          ],
+          [
+            2278,
+            "1"
+          ]
+        ]
+      ]
+    ]
+  },
+  "scope": "same masks, full Gram over F65521 with exact integer dot-product bounds; positive relations proven coefficient-for-coefficient over Q, absence only if full Gram rank",
+  "seconds": 32.93938966700807,
+  "physical": {
+    "archive": "16x16x17_m2349_Q_B-ODD-POTENTIAL-STAR-EXACT-PAIR-from2353.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        16,
+        17
+      ],
+      "rank": 2349,
+      "nonzeros": 169080,
+      "hole_coordinates": [
+        0,
+        -1,
+        0
+      ],
+      "denominator": 1360800,
+      "bound": 18572214036,
+      "equations": 18939904,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "ced31e9bd5b5cacda732e2ec3048bd3e12ca2b9eac6843a93af2774e7964480e"
+  },
+  "A_holes": [
+    0,
+    1,
+    16,
+    17,
+    32,
+    33
+  ],
+  "B_holes": [],
+  "C_holes": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    16,
+    17,
+    19,
+    20,
+    21,
+    32,
+    33,
+    35,
+    36,
+    37
+  ]
+}

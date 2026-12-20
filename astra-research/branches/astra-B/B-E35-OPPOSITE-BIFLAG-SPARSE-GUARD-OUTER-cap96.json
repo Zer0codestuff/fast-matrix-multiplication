@@ -1,0 +1,213 @@
+{
+  "cap": 96,
+  "tested": 4660,
+  "same_stencil_gains": 2,
+  "strict": 0,
+  "wins": [],
+  "closest": [
+    [
+      -2252,
+      8728,
+      {
+        "shape": [
+          24,
+          24,
+          24
+        ],
+        "source": "Winograd",
+        "Vrow_singletons": [
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "Vcol_singletons": [
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "Wgroup": [
+          1,
+          2,
+          1
+        ],
+        "seeds": {
+          "n": 16,
+          "m": 1,
+          "l": 3,
+          "rank": 2138,
+          "archive": "16x16x16_m2138_Q_B-E35-OPPOSITE-BIFLAG-VWW-NONLOCAL-m1-l3-fullguard-v5-adapt-certificate.json"
+        },
+        "old_leaves": [
+          1230,
+          2228,
+          1230,
+          1230,
+          336,
+          2228,
+          336
+        ],
+        "new_leaves": [
+          1230,
+          2228,
+          1230,
+          1230,
+          336,
+          2138,
+          336
+        ],
+        "physical_leaf_dims": [
+          [
+            16,
+            8,
+            16
+          ],
+          [
+            16,
+            16,
+            16
+          ],
+          [
+            16,
+            16,
+            8
+          ],
+          [
+            8,
+            16,
+            16
+          ],
+          [
+            8,
+            8,
+            8
+          ],
+          [
+            16,
+            16,
+            16
+          ],
+          [
+            8,
+            8,
+            8
+          ]
+        ],
+        "changed": [
+          5
+        ]
+      }
+    ],
+    [
+      -3167,
+      8297,
+      {
+        "shape": [
+          22,
+          22,
+          22
+        ],
+        "source": "Winograd",
+        "Vrow_singletons": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "Vcol_singletons": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "Wgroup": [
+          1,
+          2,
+          1
+        ],
+        "seeds": {
+          "n": 18,
+          "m": 2,
+          "l": 5,
+          "rank": 2662,
+          "archive": "18x18x18_m2662_Q_B-E35-OPPOSITE-BIFLAG-VWW-NONLOCAL-m2-l5-certificate.json"
+        },
+        "old_leaves": [
+          839,
+          3022,
+          839,
+          839,
+          48,
+          3022,
+          48
+        ],
+        "new_leaves": [
+          839,
+          3022,
+          839,
+          839,
+          48,
+          2662,
+          48
+        ],
+        "physical_leaf_dims": [
+          [
+            18,
+            4,
+            18
+          ],
+          [
+            18,
+            18,
+            18
+          ],
+          [
+            18,
+            18,
+            4
+          ],
+          [
+            4,
+            18,
+            18
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            18,
+            18,
+            18
+          ],
+          [
+            4,
+            4,
+            4
+          ]
+        ],
+        "changed": [
+          5
+        ]
+      }
+    ]
+  ],
+  "seconds": 0.3013535419595428,
+  "scope": "complete Strassen/Winograd two-label layouts, one chosen VWW physical seed with sparse guards; choices for each diagonal guard coordinate independently optimized; lifting proof requires same injections per original label"
+}

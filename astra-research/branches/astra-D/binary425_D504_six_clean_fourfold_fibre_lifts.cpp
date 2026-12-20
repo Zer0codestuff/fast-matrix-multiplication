@@ -1,0 +1,106 @@
+#include <algorithm>
+#include <array>
+#include <cassert>
+#include <cstdint>
+#include <cstdlib>
+#include <iostream>
+#include <vector>
+#include <set>
+#include <fstream>
+#include <sstream>
+using namespace std;using U=uint32_t;
+struct E{
+ array<U,20>P{},Q{};int n=0;
+ bool ins(U u,U v=0){while(u){int j=31-__builtin_clz(u);if(P[j])u^=P[j],v^=Q[j];else{P[j]=u;Q[j]=v;++n;return true;}}return false;}
+ pair<U,U> solve(U u)const{U v=0;for(int j=19;j>=0;j--)if(u>>j&1)u^=P[j],v^=Q[j];return {u,v};}
+};
+U pm(U a,U b){U z=0;for(int j=0;j<3;j++)if(a>>j&1)z|=b<<(5*j);return z;}
+vector<array<U,4>> hypers(){
+ vector<array<U,4>>B;
+ for(U f=1;f<32;f++){E P;array<U,4>A{};int n=0;for(U u=1;u<32;u++)if(!__builtin_parity(f&u)&&P.ins(u))A[n++]=u;assert(n==4);B.push_back(A);}
+ assert(B.size()==31);return B;
+}
+vector<array<U,2>> options(U a,U b){
+ set<array<U,2>>S;
+ for(U x:{0u,a})for(U y:{0u,b})S.insert({x,y});
+ for(U x:{0u,a})for(U z:{0u,a^b})S.insert({x,x^z});
+ for(U y:{0u,b})for(U z:{0u,a^b})S.insert({y^z,y});
+ return {S.begin(),S.end()};
+}
+struct Stats {uint64_t charts=0,Ws=0,trials=0,fiber=0,yes=0;array<uint64_t,9>hist{};};
+struct Lift{
+ array<U,10>u,v,F{};
+ array<array<pair<U,U>,32>,8>Q{};
+ array<U,32>W{},F0{},F1{};
+ array<U,4>ghost{};
+ array<bool,5> anchor{};
+ vector<array<U,3>>triple;
+ vector<array<U,2>>projectedTags;
+ Stats &S; int type;
+ Lift(int t,U p,U q,U b,U h,U k,Stats &S):S(S),type(t){
+  if(t==0)u={1,2,5,5,6,3,3,4,7,7};else u={3,3,5,7,7,2,2,4,6,6};
+  v={1,2,4,8,16,p,q,b,h,k};
+  ++S.charts;
+  E P,A;
+  for(int j=0;j<10;j++)assert(P.ins(pm(u[j],v[j]),1u<<j));
+  for(int j=0;j<5;j++)anchor[j]=A.ins(u[j]);
+  assert(A.n==3);
+  for(U a=0;a<8;a++)for(U b=1;b<32;b++){
+   Q[a][b]=P.solve(pm(a,b));
+   if(a&&!Q[a][b].first)projectedTags.push_back({a,b});
+  }
+  for(U a=1;a<16;a++)for(U b=a+1;b<16;b++)if(b<(a^b))triple.push_back({a,b,a^b});assert(triple.size()==35);
+ }
+ U f(U c)const{return F0[c&31]^F1[c>>5];}
+ void finish(){
+  ++S.trials;
+  for(U i=1;i<32;i++){const auto k=__builtin_ctz(i);const U j=i&(i-1);F0[i]=F0[j]^F[k];F1[i]=F1[j]^F[k+5];}
+  array<U,16>T{};for(U m=1;m<16;m++){U x=0;for(int j=0;j<4;j++)if(m>>j&1)x^=ghost[j];T[1]|=1u<<x;}
+  for(auto [a,b]:projectedTags){
+   U x=f(Q[a][b].second);
+   if(x==0)T[a<<1]|=1u<<b;
+   if(x==W[b])T[(a<<1)|1]|=1u<<b;
+  }
+  for(U a=2;a<16;a++)if(__builtin_popcount(T[a])>3)return;++S.fiber;
+  E L;vector<array<U,4>>H;
+  for(auto t:triple)for(U x=T[t[0]];x;x&=x-1)for(U y=T[t[1]];y;y&=y-1){
+   U a=__builtin_ctz(x),b=__builtin_ctz(y);if(!(T[t[2]]>>(a^b)&1))continue;
+   const auto [res,c]=Q[t[0]>>1][b];
+   U z=(res<<5) | (f(c) ^ (t[0]&1?W[b]:0u));
+   if(L.ins(z))H.push_back({t[0],a,t[1],b});
+  }
+  assert(L.n<=6);++S.hist[L.n];
+  if(L.n!=6)return;
+  ++S.yes;
+  if(true){
+   cout<<"CLEAN6_FIBRE4 type "<<type<<" ghost "<<ghost[0]<<' '<<ghost[1]<<' '<<ghost[2]<<' '<<ghost[3]<<" BASIS";for(int j=0;j<10;j++)cout<<" ("<<u[j]<<','<<v[j]<<','<<F[j]<<')';
+   cout<<" HIGH";for(auto h:H)cout<<" ("<<h[0]<<','<<h[1]<<','<<h[2]<<','<<h[3]<<')';cout<<endl;
+  }
+ }
+ void active(int k,const vector<array<U,2>>&A,const vector<array<U,2>>&B){
+  if(k==5){
+   const vector<U>M=W[v[7]]?vector<U>{0u,W[v[7]]}:vector<U>{0u};
+   for(auto a:A)for(U m:M)for(auto b:B){
+    F[5]=a[0];F[6]=a[1];F[7]=m;F[8]=b[0];F[9]=b[1];finish();
+   }
+   return;
+  }
+  F[k]=0;active(k+1,A,B);
+  if(!anchor[k]&&W[v[k]]){F[k]=W[v[k]];active(k+1,A,B);}
+ }
+ void run(const vector<array<U,4>>&P){
+  for(const auto w:P){
+   ghost=w;E G;G.ins(w[0]);G.ins(w[1]);G.ins(w[2]);G.ins(w[3]);for(U b=0;b<32;b++)W[b]=G.solve(b).first;
+   ++S.Ws;
+   const auto a=options(W[v[5]],W[v[6]]),b=options(W[v[8]],W[v[9]]);active(0,a,b);
+  }
+ }
+};
+int main(int argc,char**argv){
+ int t=stoi(argv[1]);auto P=hypers();Stats S;string line;
+ while(getline(cin,line))if(line.starts_with("PASS ")){
+  U a,b,c,d,e;istringstream I(line.substr(5));I>>a>>b>>c>>d>>e;assert(I);Lift(t,a,b,c,d,e,S).run(P);
+ }
+ cout<<"SUMMARY "<<t<<" projected "<<S.charts<<" W "<<S.Ws<<" exact rankone lifts "<<S.trials<<" fiber "<<S.fiber<<" exact positives "<<S.yes;
+ for(int i=0;i<9;i++)cout<<" rank "<<i<<' '<<S.hist[i];cout<<endl;
+}

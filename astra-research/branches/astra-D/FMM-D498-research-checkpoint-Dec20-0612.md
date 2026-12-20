@@ -1,0 +1,29 @@
+# Astra-D local resumption checkpoint, Dec 20 ~06:12 CET
+
+Research remains Matrix Multiplication, no publication/upload and no writes outside astra-D. The unrestricted binary exact rank M425 remains [32,33].
+
+## Audited proved results
+
+- D439 excludes every d≤19 for a rank-32 witness (d counts physical rank-two input factor occurrences over both products); D438 is the final narrow seven-high chart.
+- D448/D451/D473 are much stronger generic geometry (not universal rank32): no rank-one-generated physical strip of dimension ≤12 admits enough clean high diagonal classes to fill its quotient. D473 proof and exact replays listed together (pure unique-A catalogues + repeated A lifts). Correct repeated-A logs are binary425-D472-duplicate-lift-correct-type{0,1}.log, not pilots. Parent notified and can request independent audit. This makes D459/D462/D467 and some prior geometry searches redundant but they are independent checkpoints.
+- D474 canonical d20 reduces to just 3 count families: (22,0,0,10; D11 ell11 q1) needing projected ghost space dim2 or3; (20,1,2,9; D10 ell10 q2 k1) needing E-dim3; (20,0,4,8; D10 ell10 q2) needing E-dim3 or4. Canonical min-d/max-x basis from D381/D444.
+- D479 and D481: max support / actual tag constraints and a trace-corrected strip (not necessarily rank-one generated) for common-missing bad slots; fully clean actual colors need ≥4.
+- D480/D493: genuine three-plane triangle of 4 mixed (one double) has E-dim3 and direct strip13. (3,3,7),(3,4,6) fully excluded in D456. (3,5,5) must have double between large lanes, and its small lane has one singleton sharing A and one sharing B (D430/D433 generalized narrow dose; both same-A killed by D478, both same-B by D485). Corner small sign-one A ray and B ray both have exactly 2D physical fibers in any survivor, because the D478/D485 catalogue screens rule out any larger corresponding fibre regardless of the mate placement; a rank4 A fibre is disallowed by D448 evaluation parity, and rank4 B fibre is killed by D483.
+- D493: (4,4,5) true triangle with B-narrow small palette cannot have any incident common-B mixed edge (D491). Thus both incident edges are same-A singles, double exterior. The two other projected palettes can have untyped line kernel or projected overlap1 without any projection loss. D492 complementary/untyped 3+5 case is already zero even after relaxation; 4+4 case leaves 4,608 chart-orientation linearly possible outputs, no final conclusion.
+- D496: clean 13D stripe with unique A catalogue has ≤8 unordered geometric high lines. That excludes the surviving ten-high family in E-dim2 if its strip has unique A, since total colored overlap≤1 prohibits reusing any line in two color orders. D494 exact quotient results are valid only for unique-A catalogues; six matches (four m14, two m15) have 7/7/7/7/7/8 lines. D497 is a separate necessary `ten-lines` test on complete triple-A-fibre catalogues, currently running/collect.
+- Independent brief audits sent to E on F415, F421 (primary Vallès Thm3.1 and Arrondo), F429/F430 (primitive Alt3 det −2 exact), and B’s 14,633 opposite-half macro box coverage. No direct user communication.
+
+## Active experiments and artefacts
+
+- D495 exhaustive candidate constructor for genuine d20 (3,5,5) corner (same-A and same-B singleton). Reuses D430 exact normalized three-high tag chart, with independent literal anchors in the two neighbors. D490 pilot stopped deliberately (large optional cache, no final). D495 clears dedup per chart, uses necessary A/B fibre rank≤2 pruning, keeps full pad and exact completion D455. Full current command `./binary425_D495_d20_355_corner_minimal_fibres.run 1 3 0 40 0 210`, log binary425-D495-corner-full.log, launched at ~06:11. Do not treat partial counters as a negative.
+- Independent projected evidence for corner (D486/D487/D489) is broad, not a closure: 4,717,506 projected strips from length-eleven A code, and 3,092,316 pass the necessary corner projected screen (5,722,980 marked B0). This path needs new compression; it is not raw lift coverage. Large logs should be stored compressed, and never spun up repeatedly.
+- D497: exact necessary weight-pattern test ray13 with A fibre3 and ten distinct high lines, enumerates Q2 kernels via testing the three nonzero linear forms on the clean total physical strip on each ghost anchor. Log binary425-D497-triple-A-ten-lines.log. If nonzero necessary matches this is still only a projected tag-pattern test, no actual physical algorithm.
+- D455 exact one-double solver reselects all even-flag highs and if eligible reconstructs full basis. Raw geometry 337/346 final logs D455. No candidate exact rank32 in any of these.
+- D459 common-ghost 446 independent checks all six A relation runs complete zero but superseded by D473. D492 untyped complementary 44 linearly positive not a real candidate.
+
+## Highest-value next directions
+
+1. Close corner 355 via D495/alternative. Avoid repeating D487’s huge projected enumeration; use tagged and fibre constraints directly. No result visible yet on full D495.
+2. Genuine triangle 445 with narrow lane not incident to B: projected (4,5) intersection1 and untyped (4,4) zero intersection with a 1D physical kernel. Strengthen D492 surviving relaxations by actual affine-cut parity, both external mixed contacts, and rank-one completion; projected 3+5 is already negative.
+3. D20 forms with single missing color: use D481’s eight independent original high geometries modulo the trace-corrected 12D strip. This strip can fail rank-one generation, so do not simply invoke D473 on it. L0 actual clean ≥4; a narrow 4D shape has universal B-circuit and two per tag D375.
+4. Maintain mathematical scoping: clean seven-high geometry actually exists, e.g. D476 plus exact D494 catalogues. The target is unrestricted rank32, not denying valid clean seven systems. Any candidate must verify all 1,600 exact Brent coefficients automatically and be reported privately first.

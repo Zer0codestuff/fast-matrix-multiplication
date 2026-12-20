@@ -1,0 +1,222 @@
+[
+  {
+    "bulk": false,
+    "rank": 9412,
+    "flattened_linear": 92283,
+    "linear": 86254,
+    "counts": [
+      {
+        "A": 24429,
+        "S": 692
+      },
+      {
+        "A": 27104,
+        "S": 396
+      },
+      {
+        "A": 32212,
+        "S": 1421
+      }
+    ],
+    "tape": "28x29x29_m9412_Q_B-E35-MIXED-HALF1-COMPILED-COMMON-CSE-m12-local-live-tape-lane-adjoint.json.gz",
+    "stages": [
+      {
+        "add_sub": 24429,
+        "nonunit": 2680
+      },
+      {
+        "add_sub": 27104,
+        "nonunit": 2488
+      },
+      {
+        "add_sub": 32213,
+        "nonunit": 3369
+      }
+    ],
+    "checks": [
+      [
+        65521,
+        39993
+      ],
+      [
+        65519,
+        6060
+      ],
+      [
+        65497,
+        62898
+      ]
+    ],
+    "physical": {
+      "archive": "28x29x29_m9412_Q_B-E35-MIXED-HALF1-COMPILED-COMMON-CSE-m12-local.txt.gz",
+      "verification": {
+        "shape": [
+          28,
+          29,
+          29
+        ],
+        "rank": 9412,
+        "nonzeros": 766357,
+        "hole_coordinates": [
+          0,
+          12,
+          12
+        ],
+        "denominator": 451630080,
+        "bound": 28834241248680,
+        "equations": 554508304,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "71986b7b87d8d471668d4fa2eb7739adaed8a5dc6dcaf26b3f80900f86f0ad91"
+    },
+    "compression": [
+      0,
+      12,
+      24,
+      0,
+      0,
+      0
+    ],
+    "before": {
+      "bulk": false,
+      "structured_inner": false,
+      "products": 9448,
+      "linear": 86739,
+      "stages": [
+        {
+          "add_sub": 24429,
+          "nonunit": 919,
+          "raw_gate_additions": 24429,
+          "active_free_inputs": 524,
+          "linear": 25348
+        },
+        {
+          "add_sub": 26792,
+          "nonunit": 659,
+          "raw_gate_additions": 26792,
+          "active_free_inputs": 697,
+          "linear": 27451
+        },
+        {
+          "add_sub": 32249,
+          "nonunit": 1691,
+          "raw_gate_additions": 23469,
+          "active_free_inputs": 668,
+          "linear": 33940
+        }
+      ]
+    },
+    "seconds": 127.30245233298047
+  },
+  {
+    "bulk": true,
+    "rank": 7598,
+    "flattened_linear": 89752,
+    "linear": 80499,
+    "counts": [
+      {
+        "A": 25664,
+        "S": 877
+      },
+      {
+        "A": 21576,
+        "S": 581
+      },
+      {
+        "A": 29675,
+        "S": 2126
+      }
+    ],
+    "tape": "28x29x29_m7598_Q_B-E35-MIXED-HALF1-COMPILED-COMMON-CSE-m12-bulk-live-tape-lane-adjoint.json.gz",
+    "stages": [
+      {
+        "add_sub": 25664,
+        "nonunit": 3304
+      },
+      {
+        "add_sub": 21576,
+        "nonunit": 3211
+      },
+      {
+        "add_sub": 31876,
+        "nonunit": 4121
+      }
+    ],
+    "checks": [
+      [
+        65521,
+        39993
+      ],
+      [
+        65519,
+        6060
+      ],
+      [
+        65497,
+        62898
+      ]
+    ],
+    "physical": {
+      "archive": "28x29x29_m7598_Q_B-E35-MIXED-HALF1-COMPILED-COMMON-CSE-m12-bulk.txt.gz",
+      "verification": {
+        "shape": [
+          28,
+          29,
+          29
+        ],
+        "rank": 7598,
+        "nonzeros": 694190,
+        "hole_coordinates": [
+          0,
+          12,
+          12
+        ],
+        "denominator": 144521625600,
+        "bound": 18474184704345600,
+        "equations": 554508304,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "4872902b7c3896f5c9fa09ed7e3a87b4ef666060b184e7de720350fd52f8345f"
+    },
+    "compression": [
+      10,
+      14,
+      156,
+      0,
+      0,
+      0
+    ],
+    "before": {
+      "bulk": true,
+      "structured_inner": true,
+      "products": 7778,
+      "linear": 83562,
+      "stages": [
+        {
+          "add_sub": 25809,
+          "nonunit": 1404,
+          "raw_gate_additions": 25809,
+          "active_free_inputs": 524,
+          "linear": 27213
+        },
+        {
+          "add_sub": 21132,
+          "nonunit": 966,
+          "raw_gate_additions": 21132,
+          "active_free_inputs": 697,
+          "linear": 22098
+        },
+        {
+          "add_sub": 32091,
+          "nonunit": 2160,
+          "raw_gate_additions": 24981,
+          "active_free_inputs": 668,
+          "linear": 34251
+        }
+      ]
+    },
+    "seconds": 262.9987129580113
+  }
+]

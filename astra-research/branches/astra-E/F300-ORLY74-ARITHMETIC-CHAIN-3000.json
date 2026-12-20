@@ -1,0 +1,75 @@
+{
+  "sources": [
+    "2x6x8_m74_Q_F135-Orly.txt.gz",
+    "2x6x8_m74_Q_F135-Orly_F258-s0-j0-449-6.txt.gz"
+  ],
+  "oriented": [
+    [
+      "2x8x6_m74_Q_F300-3000-orly-leaf-0.txt.gz",
+      "de9ab2d1ed69236ae023e741abde3bbfb00e82688072f04ca68f9c2a4b7d571a"
+    ],
+    [
+      "2x8x6_m74_Q_F300-3000-orly-leaf-1.txt.gz",
+      "4a7b2ed65ba81f34a3489309495c17916f17d7d521741635a97698e1d20546b7"
+    ]
+  ],
+  "leaf_archive": "6x24x36_m2960_Q_F300-Orly74-tape-3000.txt.gz",
+  "leaf_sha": "71f161b4a600158b6eaca55b4140838125d4cc06fd73e8e87296136e7fde412b",
+  "full_leaf_coefficients": {
+    "shape": [
+      6,
+      24,
+      36
+    ],
+    "rank": 2960,
+    "nonzeros": 386880,
+    "denominator": 64,
+    "bound": 312384,
+    "equations": 26873856,
+    "violations": 0,
+    "block_trials": 3
+  },
+  "best_stock_idx": 1,
+  "original": {
+    "file": "2x8x6_m74_Q_F300-3000-orly-leaf-0.txt.gz",
+    "shape": [
+      2,
+      8,
+      6
+    ],
+    "rank": 74,
+    "signed_adds": 455,
+    "scales": 10,
+    "checked": 9216
+  },
+  "new": {
+    "file": "2x8x6_m74_Q_F300-3000-orly-leaf-1.txt.gz",
+    "shape": [
+      2,
+      8,
+      6
+    ],
+    "rank": 74,
+    "signed_adds": 440,
+    "scales": 8,
+    "checked": 9216
+  },
+  "copies": 240,
+  "original_stock_previous": {
+    "rank": 74,
+    "adds": 948,
+    "scale": 106
+  },
+  "nested_control": {
+    "rank44753": 44753,
+    "adds": 1402304,
+    "scales": 548280
+  },
+  "nested_candidate": {
+    "rank44753": 44753,
+    "adds": 1398704,
+    "scales": 547800
+  },
+  "seconds": 222.31021487503313,
+  "scope": "Exact local tape and child Kronecker replacement in a previously verified F145 hierarchy. Same direct/adjoint and stochastic compilation budget oriented identically; no hardware claim or rank change."
+}

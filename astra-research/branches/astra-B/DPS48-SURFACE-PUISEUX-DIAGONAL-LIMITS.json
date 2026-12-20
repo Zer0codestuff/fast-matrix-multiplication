@@ -1,0 +1,259 @@
+[
+  {
+    "curve": [
+      "F37",
+      3,
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "s": "None",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 0,
+        "c": "-4",
+        "affected": 1,
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 0,
+        "c": "4",
+        "affected": 1,
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 2,
+        "c": "-1",
+        "affected": 1,
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 2,
+        "c": "1",
+        "affected": 1,
+        "feasible": "unsat"
+      }
+    ]
+  },
+  {
+    "curve": [
+      "F37",
+      3,
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "s": "1/2",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 0,
+        "c": "-4",
+        "affected": 1,
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 0,
+        "c": "4",
+        "affected": 1,
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 2,
+        "c": "-16",
+        "affected": 1,
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 2,
+        "c": "16",
+        "affected": 1,
+        "feasible": "unsat"
+      }
+    ]
+  },
+  {
+    "curve": [
+      "F37",
+      3,
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "s": "0",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "sat",
+        "any_drop": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": -1,
+        "c": "-1",
+        "affected": 2,
+        "feasible": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": -1,
+        "c": "1",
+        "affected": 2,
+        "feasible": "unsat"
+      }
+    ]
+  },
+  {
+    "curve": [
+      "F37",
+      3,
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "s": "2/7",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "sat",
+        "any_drop": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 0,
+        "c": "-49/10",
+        "affected": 1,
+        "feasible": "sat",
+        "any_drop": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 0,
+        "c": "-9/10",
+        "affected": 1,
+        "feasible": "sat",
+        "any_drop": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 0,
+        "c": "9/10",
+        "affected": 1,
+        "feasible": "sat",
+        "any_drop": "unsat"
+      },
+      {
+        "type": "tie",
+        "k": 0,
+        "c": "49/10",
+        "affected": 1,
+        "feasible": "sat",
+        "any_drop": "unsat"
+      }
+    ]
+  },
+  {
+    "curve": [
+      "linear",
+      3,
+      2,
+      1
+    ],
+    "s": "None",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "unsat"
+      }
+    ]
+  },
+  {
+    "curve": [
+      "linear",
+      3,
+      2,
+      1
+    ],
+    "s": "-1/8",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "unsat"
+      }
+    ]
+  },
+  {
+    "curve": [
+      "linear",
+      3,
+      2,
+      1
+    ],
+    "s": "1/8",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "unsat"
+      }
+    ]
+  },
+  {
+    "curve": [
+      "linear",
+      3,
+      2,
+      1
+    ],
+    "s": "0",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "sat",
+        "any_drop": "unsat"
+      }
+    ]
+  },
+  {
+    "curve": [
+      "linear",
+      3,
+      2,
+      1
+    ],
+    "s": "2/7",
+    "cases": [
+      {
+        "type": "generic",
+        "feasible": "sat",
+        "any_drop": "unsat"
+      }
+    ]
+  }
+]

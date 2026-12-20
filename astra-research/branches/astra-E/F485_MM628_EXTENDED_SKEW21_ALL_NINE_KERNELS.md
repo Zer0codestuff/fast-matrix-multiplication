@@ -1,0 +1,19 @@
+# Extended skew rank is exactly 21 in every hypothetical h=9 rank-68 chart
+
+Conditional 6×2×8 exact over Q, hypothetical R68. F483 shows for h=9 that D Z=P and the enlarged output W'=P/Z has dimension5 after the generic reference is normalized. The upper rank H_Z is21. Quotienting the original skew by the one added reference line loses at most five, so H_Z≥20 from the original H=25 or26. F485 eliminates 20 in both projected maximum ranks 4 and 5, extending the previous F449 commuting-only statement.
+
+## Projected max rank 4: uniform five-dimensional-kernel descent
+
+Suppose rank H_Z≤20 and choose F_1 of rank4, with fixed kernel K of dimension5. If all F_i kill K, its intersection with the physical J has dimension≥4, whose product is inside Z dim9. Strong normalization forces equality, hence D(K∩J)=Z contains J, forbidden by generic-pivot growth at dimension four (F432).
+
+Inductively take a restricted input V containing K with dim V=r+5, first map rank r and generic maximal rank r, and restricted skew bound 4r+4. The physical V∩J has dimension at least r+4, so its product has dimension at least r+9. In particular the restricted aggregate image mod Z must have dimension≥r+1: if it were≤r, the product would equal Z plus the aggregate image, containing J and achieving forbidden minimal growth. On the other hand image dimension≥r+2 costs at least 4r+5 by Cartan, so the aggregate dimension is exactly r+1.
+
+Modulo the first map image, the quotient is scalar, with covectors θ_i. The skew annihilator has dimension at least 5(r+1)−(4r+4)=r+1. If the θ_i span ≥2, projection to its first component is injective (zero there puts all other components in the scalar quotient line, then two independent covectors force them zero). It is therefore onto the (r+1)-dimensional dual. Taking skew identities on K implies all restricted F_i kill K, contradiction as above. Otherwise the scalar family shares exactly one nonzero row covector. It vanishes on K by the first coefficient of the bounded-rank augmented minor at F_1. Restrict to its kernel (reducing r by one); F_1 achieves rank r−1 there, while a generic full member already uses one quotient rank outside, so the new maximal rank is r−1. The scalar skew quotient rank is4, giving exactly the new bound 4(r−1)+4. Iteration terminates at V=K with all maps zero, contradiction.
+
+## Projected max rank 5: use the general form of F438–F449
+
+If H_Z=20, the skew annihilator dimension5 projects injectively onto the first component (choose F_1 onto W'), hence surjectively. It follows that all F_i kill K=ker F_1 dim4. If K⊂J, its product inside Z contradicts generic-pivot growth at dimension4. Otherwise N=K∩J has dimension3, so D N⊂Z has dimension8 or9. If it has dimension8, its intersection with J has dimension≥7. The minimal nonsingular 6×3 product cannot have this large physical intersection: the F438 proof uses just these two facts (Vallès binary convolution, ≥25 two-column shifts vs ≤10 after the support projection). Thus D N=Z.
+
+At this point both F449 alternatives depend only on K dim4, D K⊂Z, N=K∩J dim3, and D N=Z, not on the original H25 branch. If D×K is nonsingular, the minimal convolution plus 30 two-column shifts contradicts the small projected image bound. If it has a zero divisor, its orbit D w lies in Z and avoids J, so is a line on one left-ray group; outside that group the nonsingular minimal D×N product recovers the binary convolution and 35 shifts, which still exceed the projected bound after removing at most four slots. Thus 20 is impossible.
+
+Therefore H_Z=21 for all h=9 candidate charts. The same symmetric commutant restriction of F484 now applies also to original H25, since actual scalar Hessians factor through P/Z and satisfy its enlarged skew relations whether or not the original abstract annihilator is larger. No global exclusion of h=9 or advance past 68 yet.

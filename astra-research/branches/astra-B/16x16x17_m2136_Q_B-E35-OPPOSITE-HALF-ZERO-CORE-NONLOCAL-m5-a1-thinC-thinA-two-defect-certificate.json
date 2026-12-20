@@ -1,0 +1,85 @@
+{
+  "shape": [
+    16,
+    16,
+    17
+  ],
+  "native_unmerged": 2267,
+  "baseline_uncompressed": 2247,
+  "baseline": 2236,
+  "precompression": 2147,
+  "rank": 2136,
+  "both_compressions": [
+    [
+      0,
+      0,
+      11,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      11,
+      0,
+      0,
+      0
+    ]
+  ],
+  "removed_angular": 160,
+  "orientation_count": 20,
+  "directed_edge_count": 20,
+  "edge_updates": 80,
+  "additional_rebates": 40,
+  "recipient_unavailable": [],
+  "core_inner_rank": 0,
+  "actual_core": 0,
+  "archive": {
+    "archive": "16x16x17_m2136_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-NONLOCAL-m5-a1-thinC-thinA-two-defect.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        16,
+        17
+      ],
+      "rank": 2136,
+      "nonzeros": 160043,
+      "hole_coordinates": [
+        0,
+        -1,
+        5
+      ],
+      "denominator": 1360800,
+      "bound": 17289334137,
+      "equations": 18939904,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "e1a9b41af59c9a34d10e6fbcdfdb3260c621a83c2ace38b0b8ab09f983419d84"
+  },
+  "baseline_physical": {
+    "archive": "16x16x17_m2236_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-LOCAL-FACE-COMPRESSED-m5-a1-thinC-thinA-two-defect.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        16,
+        17
+      ],
+      "rank": 2236,
+      "nonzeros": 165125,
+      "hole_coordinates": [
+        0,
+        -1,
+        5
+      ],
+      "denominator": 1360800,
+      "bound": 17535638937,
+      "equations": 18939904,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "7efd60b443f74c20fec9883bd0c08fb5c11dbe5ecd4fe86ac1f866c46f2500f1"
+  },
+  "scope": "same three physical masked tensors, same exact common-leg compressor; no unmasked claim"
+}

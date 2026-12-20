@@ -1,0 +1,34 @@
+usable 10 need 120 21.64709091698751
+usable 20 need 120 36.15485512500163
+usable 30 need 120 50.995161708968226
+usable 40 need 120 65.16351354197832
+usable 50 need 120 76.50922466698103
+usable 60 need 120 89.2855762920226
+usable 70 need 120 101.95535804197425
+usable 80 need 120 115.65549987502163
+usable 90 need 120 131.57105654198676
+usable 100 need 120 149.46561299997848
+usable 110 need 120 169.02888412500033
+usable 120 need 120 188.31326487497427
+usable 130 need 120 207.5281437499798
+interpolation complete Counter({(-1, 0): 3170, (0, 0): 327, (1, 0): 73, (0, 1): 56, (2, 0): 35, (2, 1): 13, (0, 2): 12, (1, 1): 11, (1, 2): 10, (3, 1): 7, (3, 2): 5, (3, 0): 4, (2, 2): 3}) 216.3685890000197
+exact True checked 781 bad 0 216.79539362498326
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F261_grouped_chart_sparse_homogeneous_interpolation.py", line 186, in <module>
+    if __name__=='__main__':run(sys.argv[1],list(map(int,sys.argv[2].split(','))),int(sys.argv[3]),int(sys.argv[4]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F261_grouped_chart_sparse_homogeneous_interpolation.py", line 185, in run
+    dest.write_text(json.dumps(out,separators=(',',':'))+'\n')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

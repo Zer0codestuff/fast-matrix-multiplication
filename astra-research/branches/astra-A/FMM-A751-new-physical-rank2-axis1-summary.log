@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a751_new_raw_ranktwo_chords.py", line 104, in <module>
+    r,c0=qu(pair(x,u)^pair(y,v));assert not r and c0.bit_count()>=a.weight
+            ^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a751_new_raw_ranktwo_chords.py", line 103, in pair
+    def pair(x,u):return mask(i*e+j for i,j in itertools.product(bits(x),bits(u)))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a751_new_raw_ranktwo_chords.py", line 13, in mask
+    def mask(L):return sum(1<<j for j in L)
+                       ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a751_new_raw_ranktwo_chords.py", line 13, in <genexpr>
+    def mask(L):return sum(1<<j for j in L)
+                                         ^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a751_new_raw_ranktwo_chords.py", line 103, in <genexpr>
+    def pair(x,u):return mask(i*e+j for i,j in itertools.product(bits(x),bits(u)))
+                                ^
+NameError: name 'e' is not defined

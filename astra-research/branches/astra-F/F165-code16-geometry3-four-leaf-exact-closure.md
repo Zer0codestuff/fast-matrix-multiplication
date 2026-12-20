@@ -1,0 +1,7 @@
+# F165 — only one binary q4,k9 geometry/code cell remains
+
+Apply the F162 exact simultaneous rank-three four-leaf atlas to the six code16 triangles, rather than to the four code17 arms. All physically possible candidate maps must use the same compatible gauge of each singleton leaf for all their triangles. A triangle projecting to zero on the heavy rectangle remains unrestricted by this atlas. Exact map source is the intersection of prior simultaneous within-/cross-tile tests and the rank-three rectangle screen, not an arbitrary sample.
+
+Complete replay: **28,032 maps** across the two last code16 geometry cells, 57,409,536 heavy block scans, 82,785,852 four-leaf exact projection checks, 27,156 negatives, **876** survivors, none in geometry3. Thus geometry/code `(3,16)` is fully excluded, 108 physical weighted cases. **Only `(2,16)` remains** in the q4,k9 binary neighborhood (216 weighted). The exact physical native three-term network and five-leaf projection are separate follow-ups on its remaining 876 covariance maps. No rank48 integral result or unrestricted rank bound.
+
+Replay in `class-seeds/arbitrary-single`: `...quota4_nine_rank3_four_leaf_atlas.cpp` with `...triangle_network_fourleaf_c16_m0.in` (input constructed from `...rectangle3_c16_remaining_m0.txt`), and the complete row outputs plus the preserved pre-F165 ledger. Source-row and map-subset verification accompanies the live-ledger update.

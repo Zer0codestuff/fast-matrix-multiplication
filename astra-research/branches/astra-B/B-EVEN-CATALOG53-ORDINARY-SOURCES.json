@@ -1,0 +1,78 @@
+{
+  "direct": [
+    {
+      "shape": [
+        9,
+        17,
+        21
+      ],
+      "rank": 1879,
+      "source": "9x17x21_r1879-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r15/9x17x21-r1879.json",
+      "source_sha256": "ab8afa6633265597e28a60d2258bf19ab0066ef54cc79469c2dff596f1cd1bbb",
+      "archive": "9x17x21_m1879_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "e3bc4e1eea63d3022b829471a7ee844ffd08e1d6d8c5e2ecfed2a619c92458f3"
+    },
+    {
+      "shape": [
+        9,
+        21,
+        22
+      ],
+      "rank": 2388,
+      "source": "9x21x22_r2388-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r15/9x21x22-r2388.json",
+      "source_sha256": "1bef962296b082182dd4d40712818414118cf432ad66beaef5f876a6db0ce788",
+      "archive": "9x21x22_m2388_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "a0e76a5647690b588ca5a6d64fb30a8dd90f3110cc742cb9fd132e088c3cb066"
+    },
+    {
+      "shape": [
+        9,
+        22,
+        22
+      ],
+      "rank": 2541,
+      "source": "9x22x22_r2541-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r15/9x22x22-r2541.json",
+      "source_sha256": "594b037889d0ce44be9e98da6e2332494bbed8adf205a9555ea1df71d90895a9",
+      "archive": "9x22x22_m2541_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "3888d86545cf07783b655dd6e98f6cbd6ddacf9267f365ce4c99f8c7b4bef689"
+    },
+    {
+      "shape": [
+        4,
+        9,
+        17
+      ],
+      "rank": 425,
+      "source": "4x9x17_r425-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r18/4x9x17-r425.json",
+      "source_sha256": "09a1c116e95b22b2ef7428e250f4cc74538dd0e5acc1d99a560a890b7784a5da",
+      "archive": "4x9x17_m425_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "feddc9b84cc66c9a73f29fc96592992fb23ae5e13920ce3bfc332ac1e3afcb0e"
+    },
+    {
+      "shape": [
+        17,
+        22,
+        22
+      ],
+      "rank": 4674,
+      "source": "17x22x22_r4674-Orly-public-source.json",
+      "url": "https://raw.githubusercontent.com/avivorly/matmul-explicit-schemes/5409bc96ac7af970e59cacd66c7bc1a17c6e843f/r18/17x22x22-r4674.json",
+      "source_sha256": "e5555dce5d8f6d65d9958a8868f11e2b07c6e6647292eeab4a12fc1e31c6f983",
+      "archive": "17x22x22_m4674_Q_B-pinned-band-leaf.txt.gz",
+      "sha256_uncompressed": "b3e225d178e79e765c28c1c501b961d97d089c05f80ea2ebb2cb6ea6ffe21cd9"
+    }
+  ],
+  "sum_leaf": {
+    "archive": "9x17x22_m1989_Q_B-EVEN-STAR-CATALOG53-BLOCK-SUM.txt.gz",
+    "sha256_uncompressed": "389996180074d77caecc85fdab6d4ae93555d074b104fff90b0bd26a38970cfe",
+    "components": [
+      "9x17x18_m1564_Q_B-pinned-band-leaf.txt.gz",
+      "4x9x17_m425_Q_B-pinned-band-leaf.txt.gz"
+    ]
+  },
+  "seconds": 11.944804625003599
+}

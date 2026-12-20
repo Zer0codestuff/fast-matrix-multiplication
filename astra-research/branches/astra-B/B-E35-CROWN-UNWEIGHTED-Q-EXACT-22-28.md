@@ -1,0 +1,32 @@
+# The unweighted E35 crown separates rational from real rank at seven and nine names
+
+For l=7 its exact rational tensor rank is 22 and its exact real and complex tensor rank is 21. For l=9 its exact rational tensor rank is 28 and its exact real and complex tensor rank is 27. These are isolated packets, not globally new bounds on the full matrix multiplication tensor. As a secondary result l=10 has exact **rational symmetric** rank31, C/R (symmetric and ordinary) rank30; its rational ordinary rank is 30–31.
+
+## Localized slopes are necessary
+
+At l=7, the generic Koszul rank is at least124; 21 products leave gap two, forcing termwise symmetry. With one duplicated pair the rank is at least121, making the common symmetric image slack<=2. Duplication forces one-name locality exactly as in B-E35-CROWN-UNIFORM-SATURATION-AND-LOCALITY.md. The proof uses the fixed single-pair rank of this width rather than its l>=9 estimate. Both exact minors in B-E35-CROWN-LOW-WIDTH-UNWEIGHTED-7-8.json. At l=9 the two-duplicate rank is at least156; 27 products leave gap six and the same proofs as the weighted width nine apply (B-E35-CROWN9-WEIGHTED-EXACT-RANK29.md). The needed exact minor is in B-E35-CROWN-DOUBLE-DUPLICATE-UNWEIGHTED-9-10.json. This does require rational symmetric replacement of any binary asymmetric packet, justified below. At l=10 the two-duplicate rank 172 gives symmetric slack four for 30 products, making all terms one-name local since the double restriction has rank five. This does not imply symmetry of ordinary length30.
+
+The rational binary replacement is elementary: for a binary cubic sequence (A,B,C,D) choose a rational basis with A≠0 and use two finite slopes x and y=(x B−C)/(x A−B), together with infinity. Exclude denominator zero and x=y. With A,B determining the two finite weights, they then also reproduce C; the infinite weight gives D. Thus three rational cubes suffice. If the asymmetric packet had only two ordinary rational terms and is concise, each leg pair is independent, so each product in the other two legs belongs to the symmetric contracted image; cycling shows both terms already symmetric. Nonconcise symmetric binary cubics are one cube. Asymmetries can therefore be replaced without raising the rational length.
+
+Now every name has exactly three terms, all sharing a common set of three centered slopes because the two-mean moments pin the local palettes; see B-E35-CROWN-REAL-RANK-AND-LOCAL-RIGIDITY.md. For completeness, if the set contains infinity but not zero, interchange the colors to make its slopes all finite including zero. If both infinity and zero occur, the two nonzero cross moments −1 require the third slope to be 1 with weight −1, and the two other weights are both l. The one-mean moments force all three shifts to be 1, giving pure-mean coefficient 2l−1 instead of l−1. So the doubly boundary case cannot solve the identity.
+
+## Explicit congruences exclude three rational slopes
+
+With finite slopes let u be their sum plus l−1; the required pure mean identity fixes the slope polynomial as
+
+    t³ −(u−l+1)t² + [u+(l−1)u²/(l−4)]t + u²/(l−4).
+
+A zero slope would force u=0 and a repeated slope. One can thus choose a nonzero root t not equal to either −l+1 or −1/(l−1), since all three slopes are distinct. Solving this polynomial for u gives a rational point (t,Y) of the standard conic Y²=(1−t)²−4((l−1)t+1)(t+l−1)/(l−4). Parametrize by j=(Y−l)/(t+l−1). The discriminant of the other two slopes has square class equal to the homogeneous integer quartic
+
+    F(a,b) = l(l−4) · [(l−4)a²−l b²]
+                       · [(l³−10l²+29l−20)a²−8l(l−4)ab−(l³+2l²−27l)b²],
+
+for j=a/b. This follows by the literal symbolic substitution verified by audit_crown_unweighted_local_square_obstruction.py; the remaining factors of the discriminant are rational squares, nonzero on the distinct-root chart. A rational square value of F at primitive integer a,b would have to be an integer square. For l=7 modulo 7^4, l=9 modulo 5^4 and l=10 modulo 2^8 there are no primitive pairs giving a square. Replay takes the two complete charts (a:1) and (1:b) with b divisible by the prime; square membership is invariant under scaling by a unit. Counts and symbolic formula in B-E35-CROWN-UNWEIGHTED-PROJECTIVE-LOCAL-OBSTRUCTIONS.json; for l=9 the counts in these charts go (5,1),(0,5),(0,25),(0,0) at powers 5,25,125,625. The same congruence method also excludes the common palette at l=6,11,13, where the corresponding full locality needed for a rational rank separation is not proved.
+
+Finally the 3l+1 rational symmetric shifted fold is explicit: write A=sum a_i, B=sum b_i and use l copies weighted l of each of the forms a_i+B/l and b_i+A/l, minus each (a_i+b_i) cube, minus (A+B)^3/l. The exact emitter verifies every entry for the three asserted widths (including the symmetric-only conclusion at l=10). This proves sharpness over the stated fields.
+
+## Width eight: Q rank25, C/R rank24
+
+At width eight the generic and single-duplicate minors are both 140 (B-E35-CROWN-LOW-WIDTH-UNWEIGHTED-7-8.json), so length24 is forced symmetric (gap4) and one-name-local (symmetric duplicate slack2). The same rational slope condition applies. Here the homogeneous quartic has square class 2 P Q for P=a²−2b², Q=21a²−64ab−106b². An elementary two-factor descent works even though a single local test on 2PQ does not. The resultant of the two dehomogenized quadratics is −4096; their leading coefficients are coprime. A common prime divisor of P,Q at a primitive pair (a,b) must therefore be 2, using the usual resultant identity when b is a unit and the leading coefficients when b is not. Hence the square class of P must be d in {−2,−1,1,2}, and that of Q must be the squarefree part of 2d. If a is odd, both P and Q are odd, making v₂(2PQ)=1. Otherwise b is odd; P≡Q≡2 mod4, so their two square classes are both even, contradicting that their product has square class 2. Therefore no rational 24-term decomposition exists at all. The rational 25-term shifted fold is verified on all 4096 coordinates in B-E35-CROWN8-UNWEIGHTED-TWO-FACTOR-LOCAL-DESCENT.json.
+
+The same two-square-class test also excludes a rational regular three-slope palette for l=12 (two-factor resultant −73728, square-class constants in B-E35-CROWN12-UNWEIGHTED-TWO-FACTOR-LOCAL-DESCENT.json), but the complete rational rank-36 locality question there is open. No field separation for width12 is claimed.

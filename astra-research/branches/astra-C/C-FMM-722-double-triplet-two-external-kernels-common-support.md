@@ -1,0 +1,9 @@
+# C722 · Due ali singolari W5: lo stesso paio ordinario, assi incidenti
+
+Aggiunta al ramo C721. Se W5 e sia x₀∈X sia y₀∈Y spengono le sei coordinate raw, entrambe le immagini unilaterali sono 4D e quindi si applica al tempo stesso l'unica carta residua C714 e la sua duale. Sia S=supp(a_i(x₀)) e S'=supp(b_i(y₀)), due sottoinsiemi da due posti tra le tre ordinarie P. Allora **S=S'** e **y₀x₀=0**.
+
+Infatti su R, per gli indici in S le b_i sono proporzionali alla forma β, e β è una combinazione delle due a_i con coefficienti entrambi nonzero (C708 Type I); per gli indici in S' le a_i sono proporzionali alla forma duale δ, e δ è combinazione delle due b_i con coefficienti entrambi nonzero. Sia S≠S', rinomina S={1,2}, S'={1,3}. Allora b₁,b₂∈Cβ e dalla combinazione di b₁,b₃ per δ segue b₃∈span(β,δ). Similmente a₁,a₃∈Cδ e a₂∈span(β,δ). In R dimensione3 esiste dunque una retta nonzero che annulla **tutte** le a_i,b_i. È fisicamente in K∩L, contro C694 per W5. La conclusione non usa la possibile indipendenza di β,δ.
+
+Ora S=S'={1,2}. Dunque β|R e δ|R sono entrambe nonzero e proporzionali: infatti β è combinazione di a₁,a₂, che su R sono entrambe proporzionali a δ. Per C710 e duale, sono le normali delle condizioni `r x₀∈Cx₀` e `y₀ r∈Cy₀`. Relativamente al pairing trace su sl₂, la prima normale corrisponde al nilpotente rank1 con immagine e kernel Cx₀, la seconda al nilpotente immagine e kernel ker y₀. Per vederlo, scegli un complemento x₁ a x₀: il coefficiente che r manda da x₀ a x₁ è r_{21}, accoppiato per traccia con E₁₂, il cui kernel e immagine sono entrambi x₀; il caso covettore y₀ è duale. L'uguaglianza delle normali forza ker y₀=Cx₀, quindi y₀x₀=0. Equivalentemente, i due assi fisici sono incidenti e la slice P impone `α₁·b₁(y₀)+α₂·b₂(y₀)=0`.
+
+Rimane il caso stesso supporto e λ≠1; la conclusione non chiude le ali individuali, W4 o il rango22 senza simmetrie.

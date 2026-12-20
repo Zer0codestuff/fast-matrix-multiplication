@@ -1,0 +1,13 @@
+# F179 — correction of 10-column formal-kernel embeddings
+
+The earlier q4/k10 code embedding implementation allocated only nine pivots for ten-bit formal exterior words. The missing tenth pivot also affected the encoding loop and made the former s12 counts unsafe. The audited version uses ten pivots, asserts every eliminated low word is in the formal kernel with a nonzero six-bit encoding, and runs with UBSan and no continuation on error. The q3 k10 engine was independently inspected; it already used ten pivots and did not inherit this issue. Older genuine nine-exterior inputs use nine bits and are unaffected by this particular issue.
+
+## F174 is reproduced
+
+For s13, corrected coarse one-word screening yields 48 instead of 54 cells, but not a single new cell. All 432 exact gauge/code rows at the next stage are reproduced exactly and comprise precisely the same code196 at geometry 12 and geometry 13. The exact literal-bridge exclusion then checks the same 10,368 anchor/gauge cases; the direct physical projection verifier reproduces 864 basis images and 2,700 anchor tuples. F174's length≤46 theorem is intact; the corrected preliminary count is 48. Replay strassen_nested_quota4_ten_d6_s13_verify_corrected.py and _m0.log.
+
+## Corrected F178 frontier
+
+For s12 the corrected coarse search yields **2,597** plausible code/geometry cells (old 2,994: 416 unsafe positives removed and 19 unsafe negatives restored). All physically required outer-line gauge rows for the corrected 231 geometry orbits were exhaustively present in the prior bottom-up line catalogue; no atlas assumption is borrowed from the invalid formal search. Filtering the verified tile bank and rebuilding compatible common central-gauge domains covers each corrected case exactly. The corrected same-gauge pairs use 33,078 literal records, 10,738 compressed pair/mask signatures. The independent physical rank3 atlas is unchanged: 10,803,204 rank-three arrays; on the corrected domain they add 1,355 feasible covariances. Rerunning the combined constrained, corrected embedding leaves **922 mask/code cells over 377 geometry/code cells and 92 geometry orbits**. Codes (and counts): 167(28),172(73),174(69),176(1),182(94),185(53),186(21),187(80),188(16),189(95),193(83),194(108),196(192),198(6),199(3). The former F178 claim of 241 cells and only one nondoubled code is superseded. No binary length47 or integral rank48 result yet.
+
+Artifacts in class-seeds/arbitrary-single use *_corrected_m0.* names. The invalid width programs are retained as *_original_9bit_untrusted.cpp for traceability. The raw physical independently generated rank-three atlas already applies to the wider corrected ledger. Further common-gauge rectification and literal networks continue.

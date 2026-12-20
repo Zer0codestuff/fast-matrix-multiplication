@@ -1,0 +1,19 @@
+{
+  "weight": 1,
+  "binary_coefficients": [
+    "-243*(3*h**2 + 20*h + k + 30)/(16*(2*h + k + 3)**2)",
+    "-81*(11*h**2 + h*k + 65*h + 4*k + 93)/(16*(2*h + k + 3)**2)",
+    "-27*(35*h**2 + 2*h*k + 198*h - k**2 + 9*k + 279)/(16*(2*h + k + 3)**2)",
+    "-81*(11*h**2 - h*k + 63*h - k**2 + 90)/(16*(2*h + k + 3)**2)"
+  ],
+  "minors": [
+    "-729*(34*h**2 + h*k + 195*h + k**2 + 12*k + 279)/(256*(2*h + k + 3)**2)",
+    "2187*(22*h**2 - h*k + 127*h + 5*k + 183)/(256*(2*h + k + 3)**2)",
+    "-6561*(4*h**2 + 22*h + k + 31)/(256*(2*h + k + 3)**2)"
+  ],
+  "saturation": "(2*h + k + 3)*(2*h**3 - 3*h**2*k + 3*h**2 - 6*h*k + 12*k**2 - 27*k + 27)",
+  "basis": [
+    "1"
+  ],
+  "scope": "exact quotient residue derivation, assumes three distinct finite centered slopes and nonzero weights; rank10 would require binary rank\u22641 after those nine orbit terms, not unconstrained"
+}

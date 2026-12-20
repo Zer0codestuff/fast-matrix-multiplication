@@ -1,0 +1,49 @@
+{
+  "certificate": "16x16x16_m1840_Q_B-EVEN-TRIANGLE-STAR-PAIR-s7wide-14x10x7-tail-certificate.json",
+  "matched": [
+    {
+      "after": false,
+      "rank": 1910,
+      "native": 16869,
+      "adjoint": 16432,
+      "counts": [
+        {
+          "A": 4251,
+          "S": 208
+        },
+        {
+          "A": 5331,
+          "S": 216
+        },
+        {
+          "A": 5880,
+          "S": 546
+        }
+      ],
+      "tape": "16x16x16_m1840_Q_B-EVEN-TRIANGLE-STAR-PAIR-s7wide-14x10x7-tail-before-pair-matched-structured-live-tape-lane-adjoint.json.gz"
+    },
+    {
+      "after": true,
+      "rank": 1840,
+      "native": 17304,
+      "adjoint": 16867,
+      "counts": [
+        {
+          "A": 4181,
+          "S": 208
+        },
+        {
+          "A": 5941,
+          "S": 216
+        },
+        {
+          "A": 5775,
+          "S": 546
+        }
+      ],
+      "tape": "16x16x16_m1840_Q_B-EVEN-TRIANGLE-STAR-PAIR-s7wide-14x10x7-tail-matched-structured-live-tape-lane-adjoint.json.gz"
+    }
+  ],
+  "seconds": 94.14161470800173,
+  "scope": "same source, exact same two masks, even full structured layout, left/right basis pullback, signed/projective quotients and factored reverse output on both routes; no timings/optimality claim"
+}

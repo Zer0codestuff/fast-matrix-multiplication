@@ -1,0 +1,13 @@
+# A nine-grid exclusion with one orthogonal ghost
+
+In D301's (22,1,0,9), D=11 case suppose an affected color has dimension two, the unaffected color dimension three, and the other affected color dimension six. This specific placement is impossible both for q=0 and q=1.
+
+Normalize the first affected wrong test to a⊗b and its ghost to E01⊗x. Its enlarged physical palette has exactly three matched rays (a_i,b_i) including x, by D301. The unaffected color can be chosen as the second off-diagonal test (u⊗v); its dimension-three palette likewise has exactly three matched rays (u_j,v_j) with independent factors. Indeed the nine diagonals require both three-dimensional supports as in D297. The orthogonal ghost has zero physical diagonal, so the two diagonal representatives still agree modulo the original L after cleaning. A repeated pair of tags gives repeated diagonal class, hence all nine cells of the 3×3 tag grid occur. In particular all u_j lie outside U0=span(a_i), since L contains their nonzero tags in U1⊗B1 and the nine diagonal representatives a_i⊗v_j are independent modulo L.
+
+The corrected third-color tags are
+   Xij=(a_i+u_j)⊗(b_i+v_j)+ε_i x,
+where ε_i is one exactly at the ghost row (the sole rank-one ray in its outside coset for the first affected color). All lie in the dimension-six third palette. Project A by U0. Because all u_j are outside the hyperplane U0, they all have the same nonzero image; the ghost term vanishes. The column support of the image contains both difference spaces B0'=span(b_i+b_0), B1'=span(v_j+v_0) and b_0+v_0.
+
+If B0+B1 is proper, project outside that B strip instead. All diagonals, all first and second palette factors, and all Xij lie inside it. If its dimension is ≤3, the third palette cannot fill the required ≥8 dimensions outside. If dimension four, it must fill the four outside dimensions, leaving at most two inside; but the A projection just described shows at least three inside (if B0'=B1' then b_0+v_0 must be outside their common difference space, else B0=B1). Thus B0+B1=F₂⁵, and the A projection of Xij has rank at least four, exactly by the column-space argument of D297.
+
+The four double differences of Xij cancel the row-only ghost flags. They are s⊗F1(t)+t⊗F0(s) for bases s of span(a_i+a_0) and t of span(u_j+u_0), both two-dimensional and both contained in U0. F0,F1 are the injective maps to B0',B1'. Projection outside B0' and B1' gives kernel dimension at most one as in D297 since dim(B0'∩B1')≤1. Their rank at least three contributes in the kernel of projection outside U0, hence the third palette dimension is at least 3+4=7, contradiction. This does not exclude the other placement of dimensions 2,3,6 in which clean has dimension six.

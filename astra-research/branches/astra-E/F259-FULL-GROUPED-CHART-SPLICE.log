@@ -1,0 +1,10 @@
+loaded [63, 73, 74, 91, 96, 105, 127, 182] [{73, 74, 63}, {91, 127, 63}, {96}, {105}] 1.3415933750220574
+joined sparse 1760 1010516 5.315335083054379
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F259_grouped_chart_sparse_splice.py", line 83, in <module>
+    v+=w*ref[e]
+             ^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F259_grouped_chart_sparse_splice.py", line 71, in run
+    if any(set(U)<=set(S)for U in bad):continue
+                                         ^^^^^^^
+KeyboardInterrupt

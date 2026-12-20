@@ -1,0 +1,9 @@
+finite subsets Q 8 ceiling 4 eligible 0 prefixes [1, 56, 1596, 30856, 455126, 1, 0, 0, 0] 1.1463218749850057
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F297_detect_isolated_strassen_packets.py", line 55, in <module>
+    if __name__=='__main__':run(sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F297_detect_isolated_strassen_packets.py", line 54, in run
+    (p/f'F297-STRASSEN-PACKET-CENSUS-{field}-{k}-{Path(name).stem}.json').write_text(json.dumps(out,indent=2)+'\n');print({a:b if a!='strassen_possible'else len(b)for a,b in out.items()},flush=True)
+                                                  ^^^^
+NameError: name 'Path' is not defined. Did you mean: 'path'?

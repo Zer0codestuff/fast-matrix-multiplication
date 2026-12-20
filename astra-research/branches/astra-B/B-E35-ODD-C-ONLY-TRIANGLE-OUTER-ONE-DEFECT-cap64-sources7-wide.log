@@ -1,0 +1,11 @@
+Strassen cases 96036 profiles 4 local 10628 frontier_updates 4 1.9471376669825986
+Winograd cases 192072 profiles 8 local 10628 frontier_updates 3 3.034174750035163
+known/section4/3x3x4-r29-perminov_cr92_cn134_ZT_reduced-199f3fe.json cases 1270952 profiles 257 local 35370 frontier_updates 0 9.127964084036648
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_E35_one_defect_C_only_triangle_outer.py", line 76, in <module>
+    if __name__=='__main__':run(int(sys.argv[1])if len(sys.argv)>1 else 96,int(sys.argv[2])if len(sys.argv)>2 else 10)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_E35_one_defect_C_only_triangle_outer.py", line 62, in run
+    D=tuple(q*n0-(q-o)*u for q,o,u,n0 in zip(Q,counts,B,U,strict=True));K=tuple(sorted(D))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

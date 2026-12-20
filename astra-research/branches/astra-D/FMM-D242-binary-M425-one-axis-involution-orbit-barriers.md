@@ -1,0 +1,13 @@
+# Any single-outer-axis involution forces rank >32 for binary ⟨4,2,5⟩
+
+Let a decomposition be invariant as a multiset under an involution acting on just one physical outer axis; the inner axis and the other outer axis are fixed. Every nontrivial binary involution is conjugate to a permutation of disjoint coordinate pairs, with singleton coordinates on its remaining Jordan blocks. This conjugacy is an ordinary physical gauge of matrix multiplication. Break the invariant multiset into fixed terms and exchanged term pairs.
+
+On the moving physical coordinates, restrict the corresponding input to constant values on each moved pair, with all fixed coordinates zero, and retain one output coordinate per pair. All fixed terms evaluate to zero because their input coefficient on each moved pair is repeated and characteristic is two. Each exchanged pair evaluates the same scalar product twice and contributes at most one multiplication after combining its different output factors. If the moving side has t pairs, the pair count is therefore at least R(⟨t,2,other⟩).
+
+On the fixed physical coordinates restrict the input to only those coordinates and project the output to only those coordinates. Every exchanged pair now cancels exactly, because the projected third factors agree as well as both restricted input factors. Thus the fixed-slot count is at least R(⟨fixed dimension,2,other⟩). These lower bounds charge disjoint term orbits, so add.
+
+For action on the four-row side, t=1 gives 2·10+18=38, and t=2 gives 2·18=36. For action on the five-column side, t=1 gives 2·8+20=36, and t=2 gives 2·14+8=36. The elementary sizes with side 1 are exact by flattening, the 2×2×b lower comes from Shitov as cited in Yang §2, and Yang §2/Theorem 2 gives the 3×2×4 lower 20. This generalizes the row-only special involution obstruction D145.
+
+Consequently any symmetry of exact order four under the physical group GL₄(F₂)×GL₂(F₂)×GL₅(F₂) in a rank≤32 decomposition must have order-four action on **both** outer axes. The square of the inner GL₂ action is identity, since its 2-power order is at most two. If exactly one outer action has order four the square is a nontrivial barred single-outer-axis involution. Hence only 12 of the 42 order-four physical Jordan action classes are candidates at all (2 left partitions, 2 inner partitions, 3 right partitions); an additional transfer-image census D240 distinguishes impossible full/mixed orbit profiles and the pure eight-orbit profiles. This is no statement about a decomposition with no such symmetry.
+
+Primary rank source: https://arxiv.org/html/2609.14393v3. Kaporin's characteristic-zero root-of-unity ansatz (not implied to reduce at 2): https://doi.org/10.31857/S2686954324040056.

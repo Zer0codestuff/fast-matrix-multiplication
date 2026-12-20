@@ -1,0 +1,402 @@
+{
+  "directions": [
+    {
+      "leg": 0,
+      "forms": 44753,
+      "nonzero_physical_entries": 2644248,
+      "preceding_local_entries": 944496
+    },
+    {
+      "leg": 1,
+      "forms": 44753,
+      "nonzero_physical_entries": 7347204,
+      "preceding_local_entries": 2292894
+    },
+    {
+      "leg": 2,
+      "forms": 44753,
+      "nonzero_physical_entries": 2300548,
+      "preceding_local_entries": 1022930
+    }
+  ],
+  "checked_simultaneous_product_gauge": 0,
+  "independent_arithmetic_core_verification": [
+    {
+      "rank": 950,
+      "shape": [
+        6,
+        24,
+        11
+      ],
+      "raw_sha": "4d5a5bc3ba76d1346a9e185e068f3db7d6af29b8d4e26b0e0af5cc78e038a099",
+      "exact_verify": {
+        "shape": [
+          6,
+          24,
+          11
+        ],
+        "rank": 950,
+        "nonzeros": 70928,
+        "denominator": 64,
+        "bound": 80960,
+        "equations": 2509056,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "6x24x11_m950_Q_F320-exact-arithmetic-core-stock2.txt.gz"
+    },
+    {
+      "rank": 1029,
+      "shape": [
+        6,
+        24,
+        12
+      ],
+      "raw_sha": "b0ada7ef7d395aca0505468b1330e4363356a091feb3be6338f02acada15d52a",
+      "exact_verify": {
+        "shape": [
+          6,
+          24,
+          12
+        ],
+        "rank": 1029,
+        "nonzeros": 75456,
+        "denominator": 64,
+        "bound": 90399,
+        "equations": 2985984,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "6x24x12_m1029_Q_F320-exact-arithmetic-core-stock2.txt.gz"
+    },
+    {
+      "rank": 2960,
+      "shape": [
+        6,
+        24,
+        36
+      ],
+      "raw_sha": "f71c2563ee19f461761686067cbc333debb7324411e50c85be87ed83ba726131",
+      "exact_verify": {
+        "shape": [
+          6,
+          24,
+          36
+        ],
+        "rank": 2960,
+        "nonzeros": 378048,
+        "denominator": 64,
+        "bound": 261184,
+        "equations": 26873856,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "6x24x36_m2960_Q_F320-exact-arithmetic-core-stock2.txt.gz"
+    }
+  ],
+  "global_DAG": {
+    "shape": [
+      12,
+      96,
+      82
+    ],
+    "products": 44753,
+    "ledger": {
+      "adds": 444399,
+      "scales": 18688
+    },
+    "orly74": "2x8x6_m74_Q_F317-best-0.txt.gz",
+    "stock_cap": 2,
+    "r950_tapes": "F313-R950-BALANCED-BLOCK-ARITHMETIC-0.json",
+    "post_scale": null,
+    "per_leg": [
+      {
+        "mode": 0,
+        "n": 1152,
+        "adds": 107168,
+        "scales": 7200,
+        "zeros": 0,
+        "raw_stages": [
+          [
+            [
+              "1029",
+              "a"
+            ],
+            60588
+          ],
+          [
+            [
+              "1029",
+              "s"
+            ],
+            4896
+          ],
+          [
+            [
+              "2960",
+              "a"
+            ],
+            22176
+          ],
+          [
+            [
+              "2960",
+              "s"
+            ],
+            864
+          ],
+          [
+            [
+              "950",
+              "a"
+            ],
+            19940
+          ],
+          [
+            [
+              "950",
+              "s"
+            ],
+            1440
+          ],
+          [
+            [
+              "outer",
+              "a"
+            ],
+            4464
+          ]
+        ],
+        "unpruned": 114368,
+        "exact_semantic_aliases": [
+          [
+            [
+              "1029",
+              "all-but-one"
+            ],
+            1683
+          ],
+          [
+            [
+              "1029",
+              "complete-sum"
+            ],
+            918
+          ],
+          [
+            [
+              "outer",
+              "all-but-one"
+            ],
+            1728
+          ],
+          [
+            [
+              "outer",
+              "complete-sum"
+            ],
+            720
+          ]
+        ]
+      },
+      {
+        "mode": 1,
+        "n": 7872,
+        "adds": 212165,
+        "scales": 6964,
+        "zeros": 0,
+        "raw_stages": [
+          [
+            [
+              "1029",
+              "a"
+            ],
+            66665
+          ],
+          [
+            [
+              "1029",
+              "s"
+            ],
+            2444
+          ],
+          [
+            [
+              "2960",
+              "a"
+            ],
+            75204
+          ],
+          [
+            [
+              "2960",
+              "s"
+            ],
+            2880
+          ],
+          [
+            [
+              "950",
+              "a"
+            ],
+            48160
+          ],
+          [
+            [
+              "950",
+              "s"
+            ],
+            1750
+          ],
+          [
+            [
+              "outer",
+              "a"
+            ],
+            22536
+          ]
+        ],
+        "unpruned": 219639,
+        "exact_semantic_aliases": [
+          [
+            [
+              "1029",
+              "all-but-one"
+            ],
+            1074
+          ],
+          [
+            [
+              "1029",
+              "complete-sum"
+            ],
+            1386
+          ],
+          [
+            [
+              "2960",
+              "all-but-one"
+            ],
+            3
+          ],
+          [
+            [
+              "2960",
+              "complete-sum"
+            ],
+            6
+          ],
+          [
+            [
+              "950",
+              "a"
+            ],
+            310
+          ],
+          [
+            [
+              "outer",
+              "all-but-one"
+            ],
+            2856
+          ],
+          [
+            [
+              "outer",
+              "complete-sum"
+            ],
+            576
+          ]
+        ]
+      },
+      {
+        "mode": 2,
+        "n": 984,
+        "adds": 81297,
+        "scales": 4524,
+        "zeros": 0,
+        "raw_stages": [
+          [
+            [
+              "1029",
+              "a"
+            ],
+            31263
+          ],
+          [
+            [
+              "1029",
+              "s"
+            ],
+            3672
+          ],
+          [
+            [
+              "2960",
+              "a"
+            ],
+            30304
+          ],
+          [
+            [
+              "2960",
+              "s"
+            ],
+            852
+          ],
+          [
+            [
+              "950",
+              "a"
+            ],
+            16490
+          ],
+          [
+            [
+              "outer",
+              "a"
+            ],
+            3240
+          ]
+        ],
+        "unpruned": 85821,
+        "exact_semantic_aliases": [
+          [
+            [
+              "1029",
+              "all-but-one"
+            ],
+            1224
+          ],
+          [
+            [
+              "1029",
+              "complete-sum"
+            ],
+            459
+          ],
+          [
+            [
+              "outer",
+              "all-but-one"
+            ],
+            222
+          ],
+          [
+            [
+              "outer",
+              "complete-sum"
+            ],
+            138
+          ]
+        ]
+      }
+    ],
+    "dag": "F333-F145-GLOBAL-SIGNED-DAG-stock2.json.gz",
+    "raw_sha": "f9130ba47a183e525bd757e2bd6b19ef72f94e2345c886bf4a0fc66adfca63d9",
+    "seconds": 21.243632666999474,
+    "scope": "Exact compositional execution of previously verified weighted tapes and blocked stencil under rational signed-alias hash-consing. Includes precise final C transposition add correction. Not a flattened hardware measurement."
+  },
+  "seconds": 63.953851165948436,
+  "scope": "Every core complete Brent; every row of the global circuit evaluated in the rational sparse linear-form algebra and matched to separately composed leaf/stencil coefficients. F145 exact outer transfer/stratum identities remain fixed."
+}

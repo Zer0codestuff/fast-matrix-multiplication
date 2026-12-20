@@ -1,0 +1,14 @@
+# The h=8,H25 conic must multiply its physical four-space onto J
+
+Conditional exact 6×2×8 over Q, hypothetical R68. This eliminates the minimal-product option from F494; the near-minimal case remains, not a global lower.
+
+In the surviving H25 profile, F494 gives D' of dimension4, a physical V⊂J of dimension4, and P₀=D' V⊂J with dimension7 or8. Suppose dimension7. On the outside support S of P₀, the product is the minimal nonsingular 4×4→7. Every nonzero P₀ word occupies at least four distinct D'-evaluation groups (strong normalization still holds on S because those words are zero outside); as P₀ dimension7, the number g of groups is at least 7+4−1=10. Thus Vallès Thm 3.1 with n=3,k=4 applies on S, giving D' of polynomial degrees≤3 and P₀ of degrees≤6, with weighted evaluation at the distinct g nodes.
+
+Let G be the complement of S. Its physical right evaluation pencils all annihilate P₀, a hyperplane of J, and therefore are projectively proportional at the generic contracted parameter. We work generically so the slot labels G remain fixed and all such physical pencil proportionalities hold as polynomial equalities across the parameter. In particular |G|≤4:
+
+* If the common right pencil has rank2, projectively proportional pencils are constant scalar multiples of that full right factor. The generic left evaluation fibre has dimension≤2 by minimal product growth on a right hyperplane, since dim P=14 and the product on a 7-dimensional physical right hyperplane already has dimension at least12. Evaluating at two generic contracted parameters bounds the full physical left coefficient span on G by4. The packet with its fixed right factor is a matrix of rank≤4, so minimality forces ≤4 terms.
+* If the common right pencil has rank1, its physical right ray is constant; the left evaluation fibre has dimension1 by F424. Its full left coefficient span therefore has dimension≤2; the full right factors along a fixed right ray span at most2. Expanding in these two-by-two coordinates replaces the packet with at most4 products. Again minimality gives the bound.
+
+Project output modulo W_G, the span of the at most four omitted slot outputs. Put T equal to the node values on S. Three consecutive D' left shifts and six common P₀ right shifts give 18 independent differences before projection (as in F438), so at least 14 survive in Wbar T ker Wbar. However D' P₀ on S contains the weighted evaluations through degree9, all in ker Wbar. The degree≤8 subspace (dimension9) stays in this kernel after T. Because dim ker Wbar≤20, one obtains dim Wbar T ker Wbar≤20−9=11. Contradiction.
+
+Thus the only possible H25 conic product is D' V=J, dimension8, exactly one above the minimal nonsingular (4,4) product size. Every slot is then on its support. The remaining near-minimal product and the H26 family are not excluded by this argument.

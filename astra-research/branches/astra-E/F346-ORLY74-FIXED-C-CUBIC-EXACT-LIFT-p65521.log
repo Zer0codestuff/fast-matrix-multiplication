@@ -1,0 +1,13 @@
+exact cubic coefficients 100 10.050413666991517
+exact cubic coefficients 200 11.159654291986953
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F346_orly74_fixed_C_exact_cubic_lifts.py", line 104, in <module>
+    if __name__=='__main__':run(sys.argv[1],sys.argv[2],sys.argv[3],int(sys.argv[4]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F346_orly74_fixed_C_exact_cubic_lifts.py", line 96, in run
+    if c0:Z0.append((v,fmpq(str(rr(c0,pr)))))
+                                ^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F193_nine_column_exact_tangent_lift.py", line 20, in rr
+    if not y or abs(y)>bound:raise ValueError((z,p,b,y))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: (65288, 65521, 48, 281)

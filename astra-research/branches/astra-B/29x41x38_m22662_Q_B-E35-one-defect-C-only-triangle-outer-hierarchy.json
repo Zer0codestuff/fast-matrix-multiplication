@@ -1,0 +1,309 @@
+{
+  "shape": [
+    29,
+    41,
+    38
+  ],
+  "rank": 22662,
+  "prior": 22673,
+  "saving": 11,
+  "widths": [
+    [
+      20,
+      9
+    ],
+    [
+      21,
+      20
+    ],
+    [
+      17,
+      21
+    ]
+  ],
+  "source": "Strassen",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        20,
+        21,
+        21
+      ],
+      "shape_in_archive": [
+        20,
+        21,
+        21
+      ],
+      "rank": 4264,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/20x21x21_m4264_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s3-analytic-pairs-C-only-cohort-w11-Bband4-one-defect-gamma-multipivot-tail-29x41x38.txt.gz",
+      "source_hash": "cc791783267aaecab243967af74585e8d099dddebaa48e3efa2a02a13f9d2594",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [
+          437,
+          438,
+          439,
+          440
+        ],
+        "2": [
+          349,
+          350,
+          351,
+          352,
+          353,
+          354,
+          355,
+          356,
+          357,
+          358,
+          359,
+          369,
+          370,
+          371,
+          372,
+          373,
+          374,
+          375,
+          376,
+          377,
+          378,
+          379,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          418,
+          419
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          20,
+          21,
+          21
+        ],
+        "rank": 4264,
+        "nonzeros": 379217,
+        "hole_coordinates": [
+          -1,
+          437,
+          349
+        ],
+        "denominator": 46563328,
+        "bound": 1274645695024,
+        "equations": 77792400,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        9,
+        21,
+        17
+      ],
+      "shape_in_archive": [
+        9,
+        17,
+        21
+      ],
+      "rank": 1879,
+      "source": "9x17x21_m1879_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "e3bc4e1eea63d3022b829471a7ee844ffd08e1d6d8c5e2ecfed2a619c92458f3",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        20,
+        21,
+        21
+      ],
+      "shape_in_archive": [
+        20,
+        21,
+        21
+      ],
+      "rank": 4462,
+      "source": "20x21x21_m4462_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.txt.gz",
+      "source_hash": "bd1e6636056586a21f3357abfe9b83dd8dd6a5a9c227d05a300a5561157485ee",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        9,
+        20,
+        17
+      ],
+      "shape_in_archive": [
+        9,
+        17,
+        20
+      ],
+      "rank": 1787,
+      "source": "9x17x20_m1787_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "a275a9610bc6c5ce6410be066b95ca9621df5da577471ec0ab1ce9d10c68509d",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        20,
+        20,
+        21
+      ],
+      "shape_in_archive": [
+        20,
+        20,
+        21
+      ],
+      "rank": 4221,
+      "source": "20x20x21_m4221_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.txt.gz",
+      "source_hash": "b2197938676aa0164b92eae08b59ba656e2e594eb08afefe0e4ddb36fde85c75",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        9,
+        21,
+        21
+      ],
+      "shape_in_archive": [
+        9,
+        21,
+        21
+      ],
+      "rank": 2296,
+      "source": "9x21x21_m2296_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "545bb5a2241e69675afe7757a8c3349254686f9b99b4b8e859fdf02f97d02d61",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        20,
+        20,
+        17
+      ],
+      "shape_in_archive": [
+        17,
+        20,
+        20
+      ],
+      "rank": 3753,
+      "source": "../astra-C/17x20x20_m3753_triangle_bridge_Q.txt.gz",
+      "source_hash": "1667663b19878916f9610128f5f739c5d412ba808a221864a79a8c4ecb736f0c",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 3306,
+  "seconds": 1.8017411670298316,
+  "exact_inventory": "B-E35-ODD-C-ONLY-ONE-DEFECT-EXACT-OUTER-29x41x38-INVENTORY.json",
+  "normal_exact_verification": [
+    {
+      "leaf": 1,
+      "source": "9x17x21_m1879_Q_B-pinned-band-leaf.txt.gz",
+      "rank": 1879,
+      "exact_log": "9x17x21_m1879_Q_B-pinned-band-leaf.verify.log"
+    },
+    {
+      "leaf": 2,
+      "source": "20x21x21_m4462_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.txt.gz",
+      "rank": 4462,
+      "exact_log": "20x21x21_m4462_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.verify.log"
+    },
+    {
+      "leaf": 3,
+      "source": "9x17x20_m1787_Q_B-pinned-band-leaf.txt.gz",
+      "rank": 1787,
+      "exact_log": null
+    },
+    {
+      "leaf": 4,
+      "source": "20x20x21_m4221_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.txt.gz",
+      "rank": 4221,
+      "exact_log": "20x20x21_m4221_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.verify.log"
+    },
+    {
+      "leaf": 5,
+      "source": "9x21x21_m2296_Q_B-pinned-band-leaf.txt.gz",
+      "rank": 2296,
+      "exact_log": null
+    },
+    {
+      "leaf": 6,
+      "source": "../astra-C/17x20x20_m3753_triangle_bridge_Q.txt.gz",
+      "rank": 3753,
+      "exact_log": null
+    }
+  ],
+  "old_portfolio": {
+    "prices": 22673,
+    "prior_verified": [],
+    "scout": "B-E35-ODD-C-ONLY-TRIANGLE-OUTER-ONE-DEFECT-cap64-sources7-wide-v2.json"
+  }
+}

@@ -1,0 +1,17 @@
+exact point 3x3x9_m63_Q_F274-c411-pair-split-t1.txt.gz c744e64ee9af0bd289fb725532b651b9720ffee4b1553fcef436ab852d206b40 0.4484214999829419
+matrix 6561 3969 nonzero 83547
+modular nullity 256
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F274_split_c411_exact_tangent_and_gauges.py", line 65, in <module>
+    if __name__=='__main__':run(sys.argv[1],sys.argv[2],sys.argv[3],int(sys.argv[4]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F274_split_c411_exact_tangent_and_gauges.py", line 29, in run
+    V,cert=rational_lift(q,T0,pr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F193_nine_column_exact_tangent_lift.py", line 50, in rational_lift
+    z=[(i,rr(a,prime))for i in range(N)if (a:=int(J[i,j]))];assert len(z)>0
+          ^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F193_nine_column_exact_tangent_lift.py", line 20, in rr
+    if not y or abs(y)>bound:raise ValueError((z,p,b,y))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: (1474383441, 2147483629, 195, 50176)

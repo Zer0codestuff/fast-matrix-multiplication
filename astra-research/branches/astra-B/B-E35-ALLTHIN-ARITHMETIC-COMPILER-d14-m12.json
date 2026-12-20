@@ -1,0 +1,101 @@
+{
+  "shape": [
+    28,
+    29,
+    29
+  ],
+  "m": 12,
+  "mask_counts": [
+    144,
+    144,
+    144
+  ],
+  "stages": [
+    {
+      "bulk": false,
+      "products": 9890,
+      "linear": 89279,
+      "stages": [
+        {
+          "add_sub": 24702,
+          "nonunit": 943,
+          "raw_gate_additions": 24702,
+          "active_free_inputs": 668,
+          "linear": 25645
+        },
+        {
+          "add_sub": 27851,
+          "nonunit": 971,
+          "raw_gate_additions": 27851,
+          "active_free_inputs": 697,
+          "linear": 28822
+        },
+        {
+          "add_sub": 33049,
+          "nonunit": 1763,
+          "raw_gate_additions": 23827,
+          "active_free_inputs": 668,
+          "linear": 34812
+        }
+      ],
+      "checks": [
+        [
+          65521,
+          32346
+        ],
+        [
+          65519,
+          40725
+        ],
+        [
+          65497,
+          7319
+        ]
+      ]
+    },
+    {
+      "bulk": true,
+      "products": 9630,
+      "linear": 141582,
+      "stages": [
+        {
+          "add_sub": 41699,
+          "nonunit": 2227,
+          "raw_gate_additions": 41699,
+          "active_free_inputs": 668,
+          "linear": 43926
+        },
+        {
+          "add_sub": 41636,
+          "nonunit": 3187,
+          "raw_gate_additions": 41636,
+          "active_free_inputs": 697,
+          "linear": 44823
+        },
+        {
+          "add_sub": 49786,
+          "nonunit": 3047,
+          "raw_gate_additions": 40824,
+          "active_free_inputs": 668,
+          "linear": 52833
+        }
+      ],
+      "checks": [
+        [
+          65521,
+          32346
+        ],
+        [
+          65519,
+          40725
+        ],
+        [
+          65497,
+          7319
+        ]
+      ]
+    }
+  ],
+  "scope": "same source gauge and literal masks, same structural/pinned block circuit convention; exact zero filter, signed adds and nonunit scales, output transposition ledger; no elapsed-time speedup claim",
+  "seconds": 24.470347708032932
+}

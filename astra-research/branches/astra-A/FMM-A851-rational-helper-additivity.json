@@ -1,0 +1,80 @@
+{
+  "packet": [
+    30,
+    39,
+    128,
+    140,
+    142,
+    161,
+    167,
+    169,
+    182,
+    186,
+    235,
+    239,
+    250,
+    252
+  ],
+  "result": {
+    "2": {
+      "stats": {
+        "peel": 44551
+      },
+      "exceptional": [],
+      "open": []
+    },
+    "3": {
+      "stats": {
+        "peel": 3584,
+        "open": 3
+      },
+      "exceptional": [
+        [
+          [
+            113,
+            172,
+            180
+          ],
+          "open",
+          null
+        ],
+        [
+          [
+            113,
+            178,
+            187
+          ],
+          "open",
+          null
+        ],
+        [
+          [
+            170,
+            181,
+            188
+          ],
+          "open",
+          null
+        ]
+      ],
+      "open": [
+        [
+          113,
+          172,
+          180
+        ],
+        [
+          113,
+          178,
+          187
+        ],
+        [
+          170,
+          181,
+          188
+        ]
+      ]
+    }
+  },
+  "binary_prefilter_soundness": "Full binary modal rank of packet+helpers bounds rational modal rank, while base modal ranks agree. Two full binary quotient modes make every helper peelable over the rationals."
+}

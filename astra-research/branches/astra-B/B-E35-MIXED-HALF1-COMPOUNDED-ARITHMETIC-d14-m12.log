@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/compile_E35_mixed_half_compounded_arithmetic.py", line 83, in <module>
+    if __name__=='__main__':run(*map(int,sys.argv[1:]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/compile_E35_mixed_half_compounded_arithmetic.py", line 80, in run
+    source_audit(tape);adjoint(tape);rev=tape.removesuffix('.json.gz')+'-lane-adjoint.json.gz';reverse_audit(rev);R0=json.load(gzip.open(rev,'rt'))
+    ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/audit_E35_compiled_tape.py", line 43, in run
+    assert w==b[0]*c[0]*d[0] and list(map(tuple,V))==list(map(tuple,(b[1],c[1],d[1]))),i
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2

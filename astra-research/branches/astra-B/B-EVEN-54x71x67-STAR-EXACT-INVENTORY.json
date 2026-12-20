@@ -1,0 +1,334 @@
+[
+  {
+    "shape": [
+      54,
+      71,
+      67
+    ],
+    "widths": [
+      [
+        36,
+        18
+      ],
+      [
+        36,
+        35
+      ],
+      [
+        31,
+        36
+      ]
+    ],
+    "outer": "Strassen",
+    "old": 108931,
+    "new": 108743,
+    "gain": 188,
+    "repairs": [
+      {
+        "j": 0,
+        "leaf": [
+          36,
+          36,
+          36
+        ],
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "rank": 19460,
+        "stem": "36x36x36_m19460_Q_B-EVEN-LITA-OUTER-Strassen-54x71x67-slot0"
+      }
+    ],
+    "other": [
+      [
+        [
+          18,
+          36,
+          31
+        ],
+        10216,
+        [
+          "18x31x36_m10216_Q_B-C-lower76-even-star-next-E49.txt.gz"
+        ]
+      ],
+      [
+        [
+          36,
+          36,
+          36
+        ],
+        19648,
+        [
+          "36x36x36_m19648_Q_B-EVEN-STAR-stock-adapted.txt.gz"
+        ]
+      ],
+      [
+        [
+          18,
+          35,
+          31
+        ],
+        10108,
+        [
+          "18x31x35_m10108_Q_B-C-lower76-even-star-next-E49.txt.gz"
+        ]
+      ],
+      [
+        [
+          36,
+          35,
+          36
+        ],
+        19522,
+        [
+          "35x36x36_m19522_Q_B-EVEN-STAR-PRIMARY-ONE-CUT.txt.gz"
+        ]
+      ],
+      [
+        [
+          18,
+          36,
+          36
+        ],
+        11200,
+        [
+          "18x36x36_m11200_Q_B-C-lower76-wide113325-strassen11200.txt.gz"
+        ]
+      ],
+      [
+        [
+          36,
+          35,
+          31
+        ],
+        18589,
+        [
+          "31x35x36_m18589_Q_B-EVEN-STAR-BLOCK-SUM.txt.gz"
+        ]
+      ]
+    ],
+    "normal_exact_verification": [
+      {
+        "verification_file": "18x31x36_m10216_Q_B-C-lower76-even-star-next-E49.verify.log",
+        "shape": [
+          18,
+          31,
+          36
+        ],
+        "rank": 10216,
+        "nonzeros": 2931786,
+        "hole_coordinates": [
+          -1,
+          -1,
+          -1
+        ],
+        "denominator": 4096,
+        "bound": 46714880,
+        "equations": 403527744,
+        "violations": 0,
+        "block_trials": 3
+      },
+      {
+        "verification_file": "36x36x36_m19648_Q_B-EVEN-STAR-stock-adapted.verify.log",
+        "shape": [
+          36,
+          36,
+          36
+        ],
+        "active": 19648,
+        "clearing_D": 6489600222560256,
+        "bound": 1063615577550187659264,
+        "Brent": 2176782336,
+        "violations": 0,
+        "updates": 411046680,
+        "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+        "seconds": 4.36789
+      },
+      {
+        "verification_file": "18x31x35_m10108_Q_B-C-lower76-even-star-next-E49.verify.log",
+        "shape": [
+          18,
+          31,
+          35
+        ],
+        "rank": 10108,
+        "nonzeros": 2821634,
+        "hole_coordinates": [
+          -1,
+          -1,
+          -1
+        ],
+        "denominator": 4096,
+        "bound": 58306560,
+        "equations": 381420900,
+        "violations": 0,
+        "block_trials": 3
+      },
+      {
+        "verification_file": "35x36x36_m19522_Q_B-EVEN-STAR-PRIMARY-ONE-CUT.verify.log",
+        "shape": [
+          35,
+          36,
+          36
+        ],
+        "active": 19522,
+        "clearing_D": 6489600222560256,
+        "bound": 1048100367243094917120,
+        "Brent": 2057529600,
+        "violations": 0,
+        "updates": 385882533,
+        "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+        "seconds": 5.1625
+      },
+      {
+        "verification_file": "18x36x36_m11200_Q_B-C-lower76-wide113325-strassen11200.verify.log",
+        "shape": [
+          18,
+          36,
+          36
+        ],
+        "rank": 11200,
+        "nonzeros": 3538944,
+        "hole_coordinates": [
+          -1,
+          -1,
+          -1
+        ],
+        "denominator": 4096,
+        "bound": 45879296,
+        "equations": 544195584,
+        "violations": 0,
+        "block_trials": 3
+      },
+      {
+        "verification_file": "31x35x36_m18589_Q_B-EVEN-STAR-BLOCK-SUM.verify.log",
+        "shape": [
+          31,
+          35,
+          36
+        ],
+        "archive": "31x35x36_m18589_Q_B-EVEN-STAR-BLOCK-SUM.txt.gz",
+        "rank": 18589,
+        "violations": 0,
+        "verification": "exact disjoint block-routed full multiplication from three independently verified rational leaves; all coefficient maps independently inverted",
+        "source": [
+          {
+            "archive": "2x14x31_m616_Q_B-pinned-band-leaf.txt.gz",
+            "proof": "2x14x31_m616_Q_B-pinned-band-leaf.verify.log",
+            "axes": [
+              0,
+              2,
+              1
+            ],
+            "oriented_shape": [
+              2,
+              31,
+              14
+            ],
+            "checks": {
+              "shape": [
+                2,
+                14,
+                31
+              ],
+              "rank": 616,
+              "denominator": "192750314158203748799143967840438255931532844579505976388372607968",
+              "bound": "3545153775454959076413708047019878166619728692853720013708634340094498",
+              "crt_product": "5234032081914077301396392448306842997330211043988086634164905496350499535187",
+              "primes": [
+                7647763,
+                7647749,
+                7647743,
+                7647733,
+                7647701,
+                7647691,
+                7647683,
+                7647667,
+                7647659,
+                7647643,
+                7647617
+              ],
+              "sha256_uncompressed": "005cd5e429fce538322004aeee8e5f2c51f549ac2f9019b33b12be1ad888bb03",
+              "equations": 753424,
+              "violations": 0,
+              "verification": "deterministic full CRT; exact bounded-integer binary64 dot products",
+              "seconds": 1.9088480829959735
+            }
+          },
+          {
+            "archive": "2x21x31_m895_Q_B-pinned-band-leaf.txt.gz",
+            "proof": "2x21x31_m895_Q_B-pinned-band-leaf.verify.log",
+            "axes": [
+              0,
+              2,
+              1
+            ],
+            "oriented_shape": [
+              2,
+              31,
+              21
+            ],
+            "checks": {
+              "shape": [
+                2,
+                21,
+                31
+              ],
+              "rank": 895,
+              "denominator": "83067490402202349278762232494571",
+              "bound": "1681253910927227353467377230608546771",
+              "crt_product": "65231152535641341691415560046950159355591",
+              "primes": [
+                6344729,
+                6344687,
+                6344669,
+                6344659,
+                6344647,
+                6344641
+              ],
+              "sha256_uncompressed": "1f33fdfa423559479006fcfb3ccde24f4120f6a035711fcc88e8bf0242abf10e",
+              "equations": 1695204,
+              "violations": 0,
+              "verification": "deterministic full CRT; exact bounded-integer binary64 dot products",
+              "seconds": 2.2247874589520507
+            }
+          },
+          {
+            "archive": "31x34x35_m17078_Q_E38_B_E_combined.txt.gz",
+            "proof": "31x34x35_m17078_Q_E38_B_E_combined.verify.log",
+            "axes": [
+              0,
+              2,
+              1
+            ],
+            "oriented_shape": [
+              31,
+              35,
+              34
+            ],
+            "checks": {
+              "shape": [
+                31,
+                34,
+                35
+              ],
+              "active": 17078,
+              "clearing_D": 22623300000,
+              "bound": 2951400779645310,
+              "Brent": 1360872100,
+              "violations": 0,
+              "updates": 743393027,
+              "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+              "seconds": 6.38051
+            }
+          }
+        ],
+        "physical_factor_entries": 2301288,
+        "sha256_uncompressed": "38dfff640de86e4e81a40b232b343d045fd777c26bbd1b04a6da5371fc1f9f65",
+        "seconds": 12.40901208302239
+      }
+    ],
+    "old_portfolio": "B-EVEN-LITA-SHARED-STAR-MASK-OUTER-cap96-expanded2.json"
+  }
+]

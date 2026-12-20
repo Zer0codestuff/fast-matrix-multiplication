@@ -1,0 +1,10 @@
+{'archive': '3x3x5_m36_Q_B-C-lower76-CSTAR-CAP96-r36.txt.gz', 'sha256_uncompressed': '29febb1222d5411e9b3349b6af9416e086f50d9b134720ad84e556196b15342c', 'verification': {'shape': [3, 3, 5], 'active': 36, 'clearing_D': 1, 'bound': 37, 'Brent': 2025, 'violations': 0, 'updates': 465, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.00143892}, 'seconds': 0.009676499990746379}
+{'archive': '9x15x18_m1440_Q_B-C-lower76-CSTAR-CAP96-r40x36.txt.gz', 'sha256_uncompressed': 'dd4b482b2588041507535c64c98d19d717662f7f2f935cc1464d24c764fc80fb', 'verification': {'shape': [9, 15, 18], 'active': 1440, 'clearing_D': 64, 'bound': 92224, 'Brent': 5904900, 'violations': 0, 'updates': 8079840, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.0171349}, 'seconds': 0.02533091598888859}
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_E35_Cstar_cap96_nested.py", line 141, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_E35_Cstar_cap96_nested.py", line 122, in run
+    E=stencil(0,f)[0];Z=incomp(*E,W,L,r,'E49-NESTED');assert Z is not None,(W,r);O[Z['archive']]=Z
+                                                             ^^^^^^^^^^^^^
+AssertionError: (((9, 9), (16, 11), (16, 16)), 8965)

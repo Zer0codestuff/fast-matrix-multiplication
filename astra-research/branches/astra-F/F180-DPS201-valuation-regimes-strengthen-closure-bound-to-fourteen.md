@@ -1,0 +1,13 @@
+# F180 — fourteen non-2-integral terms on the 5D gauge-saturated closure
+
+The exact five-dimensional DPS201 rank48 chart of Astra-B and every ordered finite-summand point of its physical-isotopy-saturated Zariski closure over Q₂ have **at least fourteen** non-2-integral summand tensors. The bound is uniform even at parameter limits where individual summands happen to remain finite after a varying gauge. This is a local-family lower bound for termwise arithmetic, not an assertion that fourteen is attained or an obstruction to unrelated rational rank48 or integer decompositions.
+
+In F177 a single support had to represent both A=(1+εx)/2 and B=−4x/(x²−1). Instead, for each x=8s,8t,8u,8w, pick just one such globally polynomial A as a reference and set X=ε(2A−1). It agrees with x on the dense chart. Any other exact support certificate for A or B satisfies 2A=1+εX or (X²−1)B+4X=0 on the entire closure; these are polynomial identities in the ambient slot tensors. For each of the four coordinates at every point:
+- If X is **not** a 2-adic unit (including non-integral X), every polynomial support representing (1±X)/2 contains a nonintegral slot.
+- If X **is** a 2-adic unit, then X≠±1 by the B identity. The denominator X²−1 has valuation≥3, so every support representing B contains a nonintegral slot.
+
+Choose the resulting one-sided bad-slot hypergraph in each of the 16 unit/nonunit regimes. The exact transversal numbers for the frozen 131-cut snapshot in binary order (bits s,t,u,w) are recorded in the machine file and all are at least 14. They are counts of the computed hypergraph, not a proof of feasibility of a specialization or sharpness of the arithmetic bound.
+
+The independent checker reconstructs 229 scalar contractions by direct full cycle expansion. It verifies all 458 two-sided records, their individual rational target identities, all 131 new single-sided linear combinations, every coefficient's 2-integrality, and each regime's exact minimum transversal with independent branching. Replay strassen_nested_five_parameter_closure_regime_verify.py on *_adaptive_support_packing_10_m0.json plus *_regime_adaptive_131_m0.json; results *_closure_regime_verify_458plus131_m0.{json,log} under class-seeds/arbitrary-single. The optional adaptive search remains active. All research and certificates local only.
+
+**Strengthening:** The immutable 180-cut snapshot raises the uniform lower bound to **15**. The 16 exact transversal numbers in binary order are 16,17,18,19,17,16,17,16,16,16,16,16,18,15,17,15. Replay independently rebuilt 255 scalar contractions. See *_regime_adaptive_180_m0.json and *_closure_regime_verify_458plus180_m0.{json,log}.

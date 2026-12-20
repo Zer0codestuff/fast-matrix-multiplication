@@ -1,0 +1,1 @@
+Do not use the .INVALID witness. The first exporter mistakenly chose identity permutation because the two long dimensions were numerically equal, so it applied the C mask on the wrong physical leg. An independent Brent test rejected the residue. The corrected file uses explicit native (0,2,1) and independent exact replay.

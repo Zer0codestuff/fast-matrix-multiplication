@@ -1,0 +1,63 @@
+{
+  "records": [
+    {
+      "move": [
+        2,
+        3,
+        2,
+        -1
+      ],
+      "cost": [
+        272,
+        1
+      ],
+      "naive": [
+        122,
+        295,
+        184
+      ],
+      "scales": [
+        0,
+        3,
+        0
+      ],
+      "archive": "2x8x5_m63_Q_F234-global-arith-272-1.txt.gz",
+      "raw_sha": "82692b3ba030a2a9bfb97746228ce9248ebd3817fdfe887d97475624b93ae85b"
+    },
+    {
+      "move": [
+        1,
+        4,
+        3,
+        1
+      ],
+      "cost": [
+        268,
+        1
+      ],
+      "naive": [
+        121,
+        315,
+        184
+      ],
+      "scales": [
+        0,
+        3,
+        0
+      ],
+      "archive": "2x8x5_m63_Q_F234-global-arith-268-1.txt.gz",
+      "raw_sha": "86985cd53a1166d2e54bfa8dbbaa8762e099ff027f05f7fd5dccd4cbc358a676"
+    }
+  ],
+  "source": "2x8x5_m63_Q_F135-KauersWood63.txt.gz",
+  "baseline": [
+    277,
+    0
+  ],
+  "best": [
+    268,
+    1
+  ],
+  "seconds": 27.134067208040506,
+  "scope": "Same signed shared-pair arithmetic ledger; elementary exact matrix-product isotropy moves (coupled adjacent legs). No global circuit claim."
+}

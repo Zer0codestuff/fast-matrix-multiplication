@@ -17,7 +17,7 @@ def substitute(S,O,K,coords):
     def a(i):return V[i]if i>=0 else -V[-i]
     for k,i,j in S.code[S.n+1:]:V.append(a(i)+a(j)if k=='A'else a(i)*j)
     return T,[a(u).x for u in O]
-def substitute_axis_factored(S,O,K0,K1,H,A,masks,order):
+def substitute_axis_factored(S,O,K0,K1,H,A,masks,order,gamma_shift=None):
     """Same masked Kronecker pullback, exposing one-axis sums before the other."""
     from functools import cache
     T=Tape(K0*K1)
@@ -35,6 +35,7 @@ def substitute_axis_factored(S,O,K0,K1,H,A,masks,order):
     else:
         assert order=='right'
         V=[T.zero,*[sum((right(i,y)*u for i,u in H[x]),T.zero)for x in range(K0)for y in range(K1)]]
+    if gamma_shift is not None:V.append(sum((T.atom(i)*v for i,v in gamma_shift),T.zero))
     assert len(V)==S.n+1
     def a(i):return V[i]if i>=0 else -V[-i]
     for k,i,j in S.code[S.n+1:]:V.append(a(i)+a(j)if k=='A'else a(i)*j)

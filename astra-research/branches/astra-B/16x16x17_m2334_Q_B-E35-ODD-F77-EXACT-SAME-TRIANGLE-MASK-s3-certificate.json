@@ -1,0 +1,80 @@
+{
+  "shape": [
+    16,
+    16,
+    17
+  ],
+  "rank": 2334,
+  "rank_predicted": 2336,
+  "source": "../astra-E/16x16x17_m2385_Q_odd_LITA_successive_defect_fill.txt.gz",
+  "mask_certificate": "16x16x17_m2353_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s3-certificate.json",
+  "selected_A_star_rows": [
+    2,
+    0
+  ],
+  "all_A_rows": [
+    0,
+    1,
+    2
+  ],
+  "C_row": 0,
+  "C_columns": [
+    0,
+    1,
+    3,
+    4,
+    5
+  ],
+  "overlap": 1,
+  "omission_count": 51,
+  "physical": {
+    "archive": "16x16x17_m2334_Q_B-E35-ODD-F77-EXACT-SAME-TRIANGLE-MASK-s3.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        16,
+        17
+      ],
+      "rank": 2334,
+      "nonzeros": 185345,
+      "hole_coordinates": [
+        0,
+        -1,
+        0
+      ],
+      "denominator": 1360800,
+      "bound": 19704923223,
+      "equations": 18939904,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "eeb5764e39830c76b30f3c94261008031820d428fd91e170859eb2548df6ed45"
+  },
+  "seconds": 1.0009927909704857,
+  "A_holes": [
+    0,
+    1,
+    16,
+    17,
+    32,
+    33
+  ],
+  "B_holes": [],
+  "C_holes": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    16,
+    17,
+    19,
+    20,
+    21,
+    32,
+    33,
+    35,
+    36,
+    37
+  ]
+}

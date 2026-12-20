@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/certify_E35_Cstar_hybrid_colour.py", line 80, in <module>
+    E,W,T,k=valid_formulas();R=Random(89231);N=[]
+            ^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/certify_E35_Cstar_hybrid_colour.py", line 53, in valid_formulas
+    assert inc0[j]==sum((lift(j,a,b,d)for j,a,b,c,d in X),Matrix.zeros(24,1)),('in',j)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('in', 2)

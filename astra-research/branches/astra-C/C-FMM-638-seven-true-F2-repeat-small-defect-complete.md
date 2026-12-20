@@ -1,0 +1,7 @@
+# C638 · Due triple sul Q piccolo: chiuso anche il difetto h_out=1
+
+p7 F2 split all-active, due eccezioni triple entrambe sul nodo Q rank1, cubo singleton sul P rank2. C637 lascia solo W=X+Y e rank H_Q=3, quindi S_Q ha rango1 e supporto X×Y. La slice P pura ha rango5, dunque le cinque coppie ordinarie sono biortogonali per l'inverso di β_P; la sola coppia Q-attiva ha sinistra a₀∈X* e destra b₀∈Y*, con pairing inverso nonzero. Scegli la coppia fisica di rette complementari X₀,X₁ e Y₀,Y₁ in modo che β_P accoppi X_i con Y_i, a₀ sia supportata su X₀, b₀ su Y₀. Allora tutte le altre sinistre annullano X₀, e tutte le altre destre annullano Y₀. Inoltre **ogni** sinistra annulla Y e **ogni** destra annulla X, perché fattorizzano β_P con rango esattamente saturo.
+
+Valuta in ordine (r,x₀,y₁), con r∈R, 0≠x₀∈X₀ e 0≠y₁∈Y₁. Centrate e cubo si annullano: le sei forme delle due triple stanno in W=X+Y, e x₀,y₁ sono fuori F. Per ogni ordinaria sopravvive al più la rotazione `a_i(x₀)b_i(y₁)g_i(r)` (le altre interrogano x₀ con una destra oppure y₁ con una sinistra). Ma perfino questa rotazione muore: per lo slot 0, b₀(y₁)=0; per gli altri, a_i(x₀)=0. Dunque T(r,x₀,y₁)=0. La vera traccia y₁ r x₀ non è identicamente zero su sl₂ (prendi l'elemento che manda x₀ in X₁). Contraddizione.
+
+Con C493 e C637, questo chiude il nodo piccolo con doppia tripla e cubo opposto sia con sia senza difetto centrale. Restano nodo grande doppia tripla con h_out=1 (C636 riduce a kernel piani), la ripetizione eccezione/cubo e altri profili.

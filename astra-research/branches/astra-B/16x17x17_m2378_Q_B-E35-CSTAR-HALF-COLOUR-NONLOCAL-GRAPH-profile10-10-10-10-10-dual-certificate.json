@@ -1,0 +1,133 @@
+{
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "native_unmerged": 2346,
+  "baseline_local_face": 2338,
+  "rank": 2378,
+  "removed_angular": 64,
+  "orientation_count": 8,
+  "directed_edge_count": 12,
+  "explicit_graph": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "orientations": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      3,
+      4
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      1,
+      4,
+      3
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      2,
+      4,
+      3
+    ]
+  ],
+  "edge_updates": 24,
+  "additional_rebates": 48,
+  "recipient_unavailable": [],
+  "elementary_core": 48,
+  "archive": {
+    "archive": "16x17x17_m2378_Q_B-E35-CSTAR-HALF-COLOUR-NONLOCAL-GRAPH-profile10-10-10-10-10-dual.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        17,
+        17
+      ],
+      "rank": 2378,
+      "nonzeros": 213521,
+      "hole_coordinates": [
+        0,
+        -1,
+        0
+      ],
+      "denominator": 2721600,
+      "bound": 171096420380,
+      "equations": 21381376,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "ab885b898ebfa78219e3041c26bd5883a8249f85d2a8019837d4ae054cd8f573"
+  },
+  "scope": "independent all physical Brent on finite non-clique graph; elementary core here deliberately exact, not priced optimized inner leaf, no rank win claimed for this finite check"
+}

@@ -1,0 +1,495 @@
+{
+  "records": [
+    {
+      "probe": 0,
+      "poles": [
+        "-1",
+        "-1/2",
+        "1/2"
+      ],
+      "coordinate_breakpoints": 10,
+      "boundary_solves": [
+        {
+          "parameter": "infinity",
+          "leg": 0,
+          "dyad_rank": 44,
+          "consistent": false
+        },
+        {
+          "parameter": "infinity",
+          "leg": 1,
+          "dyad_rank": 35,
+          "consistent": false
+        },
+        {
+          "parameter": "infinity",
+          "leg": 2,
+          "dyad_rank": 40,
+          "consistent": false
+        },
+        {
+          "parameter": "-1",
+          "leg": 0,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1",
+          "leg": 1,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1",
+          "leg": 2,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 0,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 1,
+          "dyad_rank": 58,
+          "consistent": false
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 2,
+          "dyad_rank": 53,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 0,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 1,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 2,
+          "dyad_rank": 56,
+          "consistent": false
+        }
+      ],
+      "best_reg_arith": [
+        221,
+        [
+          221,
+          0
+        ]
+      ],
+      "improvements": [
+        {
+          "param": "-3",
+          "operations": [
+            523,
+            374
+          ],
+          "naive": [
+            220,
+            191,
+            326
+          ],
+          "scales": [
+            233,
+            140,
+            212
+          ],
+          "archive": "3x3x9_m63_Q_F256-split-curve-p0-523-374.txt.gz",
+          "raw_sha": "e78c82bb40b7621a7b6bf7b19ec09510ce53aa916173e6c6c33830979b034342"
+        },
+        {
+          "param": "-3/2",
+          "operations": [
+            519,
+            364
+          ],
+          "naive": [
+            220,
+            191,
+            326
+          ],
+          "scales": [
+            232,
+            140,
+            212
+          ],
+          "archive": "3x3x9_m63_Q_F256-split-curve-p0-519-364.txt.gz",
+          "raw_sha": "0a06c3b3ac954c5b21c854b7f1538c09e71d3534693045de118f56464f5d3fb7"
+        },
+        {
+          "param": "0",
+          "operations": [
+            221,
+            0
+          ],
+          "naive": [
+            100,
+            118,
+            185
+          ],
+          "scales": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "probe": 1,
+      "poles": [
+        "-1",
+        "-1/2",
+        "1/2"
+      ],
+      "coordinate_breakpoints": 10,
+      "boundary_solves": [
+        {
+          "parameter": "infinity",
+          "leg": 0,
+          "dyad_rank": 44,
+          "consistent": false
+        },
+        {
+          "parameter": "infinity",
+          "leg": 1,
+          "dyad_rank": 35,
+          "consistent": false
+        },
+        {
+          "parameter": "infinity",
+          "leg": 2,
+          "dyad_rank": 40,
+          "consistent": false
+        },
+        {
+          "parameter": "-1",
+          "leg": 0,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1",
+          "leg": 1,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1",
+          "leg": 2,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 0,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 1,
+          "dyad_rank": 58,
+          "consistent": false
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 2,
+          "dyad_rank": 53,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 0,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 1,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 2,
+          "dyad_rank": 56,
+          "consistent": false
+        }
+      ],
+      "best_reg_arith": [
+        221,
+        [
+          221,
+          0
+        ]
+      ],
+      "improvements": [
+        {
+          "param": "-3",
+          "operations": [
+            524,
+            376
+          ],
+          "naive": [
+            220,
+            191,
+            326
+          ],
+          "scales": [
+            233,
+            140,
+            212
+          ],
+          "archive": "3x3x9_m63_Q_F256-split-curve-p1-524-376.txt.gz",
+          "raw_sha": "e9650d4c703cb8ce632f64286e5195fddbe5b45e9785b917ffc68c80bd31374d"
+        },
+        {
+          "param": "-2",
+          "operations": [
+            523,
+            374
+          ],
+          "naive": [
+            220,
+            191,
+            326
+          ],
+          "scales": [
+            233,
+            140,
+            212
+          ],
+          "archive": "3x3x9_m63_Q_F256-split-curve-p1-523-374.txt.gz",
+          "raw_sha": "bfbc7051a6913e530592047e92505b5bdf4fe464a36e2c553175dd296b53d480"
+        },
+        {
+          "param": "-3/2",
+          "operations": [
+            520,
+            366
+          ],
+          "naive": [
+            220,
+            191,
+            326
+          ],
+          "scales": [
+            232,
+            140,
+            212
+          ],
+          "archive": "3x3x9_m63_Q_F256-split-curve-p1-520-366.txt.gz",
+          "raw_sha": "619ea16502b4280b15599ad0172c75ba0834b0110e80e84fa5d3398e9a4bbdd0"
+        },
+        {
+          "param": "0",
+          "operations": [
+            221,
+            0
+          ],
+          "naive": [
+            100,
+            118,
+            185
+          ],
+          "scales": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "probe": 2,
+      "poles": [
+        "-1",
+        "-1/2",
+        "1/2"
+      ],
+      "coordinate_breakpoints": 10,
+      "boundary_solves": [
+        {
+          "parameter": "infinity",
+          "leg": 0,
+          "dyad_rank": 44,
+          "consistent": false
+        },
+        {
+          "parameter": "infinity",
+          "leg": 1,
+          "dyad_rank": 35,
+          "consistent": false
+        },
+        {
+          "parameter": "infinity",
+          "leg": 2,
+          "dyad_rank": 40,
+          "consistent": false
+        },
+        {
+          "parameter": "-1",
+          "leg": 0,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1",
+          "leg": 1,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1",
+          "leg": 2,
+          "dyad_rank": 63,
+          "consistent": true,
+          "products": 63
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 0,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 1,
+          "dyad_rank": 58,
+          "consistent": false
+        },
+        {
+          "parameter": "-1/2",
+          "leg": 2,
+          "dyad_rank": 53,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 0,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 1,
+          "dyad_rank": 59,
+          "consistent": false
+        },
+        {
+          "parameter": "1/2",
+          "leg": 2,
+          "dyad_rank": 56,
+          "consistent": false
+        }
+      ],
+      "best_reg_arith": [
+        221,
+        [
+          221,
+          0
+        ]
+      ],
+      "improvements": [
+        {
+          "param": "-3",
+          "operations": [
+            524,
+            376
+          ],
+          "naive": [
+            220,
+            191,
+            326
+          ],
+          "scales": [
+            233,
+            140,
+            212
+          ],
+          "archive": "3x3x9_m63_Q_F256-split-curve-p2-524-376.txt.gz",
+          "raw_sha": "fb64713249701ef6d9535c49f25df8ff873ca10868419a6570a6f1ab48684d53"
+        },
+        {
+          "param": "-2",
+          "operations": [
+            523,
+            374
+          ],
+          "naive": [
+            220,
+            191,
+            326
+          ],
+          "scales": [
+            233,
+            140,
+            212
+          ],
+          "archive": "3x3x9_m63_Q_F256-split-curve-p2-523-374.txt.gz",
+          "raw_sha": "4e2461a643a368f2165f7ac6edc865a12fa9c90153b945d848f4c4fdf070c624"
+        },
+        {
+          "param": "-3/2",
+          "operations": [
+            520,
+            366
+          ],
+          "naive": [
+            220,
+            191,
+            326
+          ],
+          "scales": [
+            232,
+            140,
+            212
+          ],
+          "archive": "3x3x9_m63_Q_F256-split-curve-p2-520-366.txt.gz",
+          "raw_sha": "3cfbd32d6355c1ebb7d73682d47571b66435fedc82f67933094c43b69b85e870"
+        },
+        {
+          "param": "0",
+          "operations": [
+            221,
+            0
+          ],
+          "naive": [
+            100,
+            118,
+            185
+          ],
+          "scales": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "best_physical_rank": 63,
+  "seconds": 3.5663075000047684,
+  "scope": "All rational poles, infinity, and all rational individual coefficient zero/unit breakpoints of each displayed curve. Receiver solves for primitive projective lines before specialized dyad contraction. Finite per-curve contraction model, not global."
+}

@@ -1,0 +1,7 @@
+# C694 · Doppia tripla P con difetto: kernel disgiunti nella carta piena
+
+Contesto C636/C641, F2 split h_out=1 e due triple sul P grande. Su D le 6 forme raw hanno span W, massimo 5. Scrivi la skew del bilineare H_P in coordinate delle due triplette: ciascun blocco ciclico ha radicale esattamente il vettore costante e immagine nel piano a somma zero. Le due deviazioni di ogni tripla sono i fattori del suo wedge contratto con I.
+
+Se r∈K∩L allora r∈R=sl₂, perché `K⊂R+X, L⊂R+Y`; inoltre H_P(r,·)=β_P(r,·)=β_P(·,r)=H_P(·,r). Nel caso dim W=5 l'unica relazione fra le 6 forme è il bilancio centrato `(Γ₁,Γ₁,Γ₁,Γ₂,Γ₂,Γ₂)`. Il vettore delle sei coordinate ottenuto contraendo la skew con r appartiene allo spazio delle relazioni e ha somma zero in ciascun blocco. Non può essere un multiplo nonzero del bilancio, quindi è zero. Questo obbliga a tutte le deviazioni di entrambe le triple nulle in r. Poiché r è nel doppio kernel, annulla anche entrambe le gambe di ogni ordinaria. Queste forme generano D dall'argomento C319, e r starebbe in F=D^⊥. Siccome F split ha traccia nondegenere, F∩D=0; dunque **K∩L=0**.
+
+La stessa conclusione vale ogni volta che le quattro forme Fourier delle deviazioni siano indipendenti (anche W=4): la skew è nondegenere sul loro supporto comune, e la contrazione nulla forza nuovamente r ad annullarle tutte. Restano da esaminare le carte con Fourier dipendenti, oltre alle posizioni reciproche dei piani disgiunti. Non esclude il profilo h_out=1.

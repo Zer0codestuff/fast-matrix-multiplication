@@ -1,0 +1,70 @@
+===8 4 10 8
+chart compared 2277 2219 degrees used [0, 4] 2.500437917013187
+zero delta 67 9 {'boundary': 4, 'edge': 47, 'vert': 16} {'boundary': 1, 'edge': 8}
+analytic extra relations [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 1533, 'checked_coefficient_pairs': 35333, 'summands': 1416892}]
+exact pair installed 2210 before 2219 prior 2277 checks 2775 dead pair factors 0
+{'shape': (16, 16, 17), 'rank': 2210, 'before_potential_and_pair': 2277, 'before_pair': 2219, 'after_pair': 2210, 'prior': {'archive': '16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8-same-masks-no-potential.txt.gz', 'verification': {'shape': [16, 16, 17], 'rank': 2277, 'nonzeros': 170185, 'hole_coordinates': [-1, 0, 0], 'denominator': 1360800, 'bound': 19046765379, 'equations': 18939904, 'violations': 0, 'block_trials': 3}, 'sha256_uncompressed': 'db4b7514d1d88b09f5f5ee7d0841bf35227cf39e284dba558fda7cdc6a69e76b'}, 'physical': {'archive': '16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8.txt.gz', 'verification': {'shape': [16, 16, 17], 'rank': 2210, 'nonzeros': 176043, 'hole_coordinates': [-1, 0, 0], 'denominator': 680400, 'bound': 9855180560, 'equations': 18939904, 'violations': 0, 'block_trials': 3}, 'sha256_uncompressed': 'da22ae85e9794a0c65d4a6593f141a17884401fa9ce4afe1ee9cd6d06b6f3718'}, 'source': 'E35 raw pinned odd coefficient chart with two explicit defect fills, Gamma fixed', 'cutset': [1, 2, 3, 4], 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (), 'cube_pivot': False, 'residual_choices': {}, 'pair_coefficients_checked': 2775, 'relations': 9, 'analytic_extra': [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 1533, 'checked_coefficient_pairs': 35333, 'summands': 1416892}], 'c_only': True, 'cohort': True, 'cohort_width': 10, 'b_band': 8, 'one_defect': False, 'b_rows': 0, 'Bmark': (), 'Bleft': (), 'gamma_override': {}, 'initially_absent_pair_terms': 0, 'seconds': 3.32031616702443}
+0 group sizes [(1, 1504), (2, 57)]
+1 group sizes [(1, 1504), (2, 57)]
+2 group sizes [(1, 1482), (2, 68)]
+cover 6 14 1 3.7816423749900423
+{'shape': (16, 16, 17), 'd': 8, 's': 4, 'w': 10, 'u': 1, 'one_defect': False, 'b_rows': 0, 'original_after_single_gamma': 2210, 'fixed_already_killed': 506, 'variable_covered': 6, 'candidate_raw': 2217, 'candidate_after_face_bound': 2209, 'exhaustive_group_combinations_considered': 108596, 'seconds': 4.632278874982148}
+===8 6 14 7 --one-defect --b-rows=4
+chart compared 2305 2191 degrees used [0, 6] 2.558486249996349
+zero delta 134 20 {'boundary': 6, 'edge': 107, 'vert': 21} {'boundary': 1, 'column': 7, 'edge': 12}
+analytic extra relations [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 1279, 'checked_coefficient_pairs': 25121, 'summands': 1033700}]
+exact pair installed 2150 before 2191 prior 2305 checks 22316 dead pair factors 0
+{'shape': (16, 17, 17), 'rank': 2150, 'before_potential_and_pair': 2305, 'before_pair': 2191, 'after_pair': 2150, 'prior': {'archive': '16x17x17_m2150_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s6-analytic-pairs-C-only-cohort-w14-Bband7-Brows4-one-defect-same-masks-no-potential.txt.gz', 'verification': {'shape': [16, 17, 17], 'rank': 2305, 'nonzeros': 166412, 'hole_coordinates': [-1, 0, 0], 'denominator': 1360800, 'bound': 18125813361, 'equations': 21381376, 'violations': 0, 'block_trials': 3}, 'sha256_uncompressed': 'afafa88174583b4b877e009d29744f66bbb34ce85789cd38d9e2d9c61d4c5376'}, 'physical': {'archive': '16x17x17_m2150_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s6-analytic-pairs-C-only-cohort-w14-Bband7-Brows4-one-defect.txt.gz', 'verification': {'shape': [16, 17, 17], 'rank': 2150, 'nonzeros': 167172, 'hole_coordinates': [-1, 0, 0], 'denominator': 680400, 'bound': 8883704621, 'equations': 21381376, 'violations': 0, 'block_trials': 3}, 'sha256_uncompressed': '098a87777af0d52762a12df83b7c72b2fd90f988c8ed11e5c28e8d92efa4f297'}, 'source': 'E35 raw pinned odd coefficient chart with two explicit defect fills, Gamma fixed', 'cutset': [1, 2, 3, 4, 5, 6], 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (), 'cube_pivot': False, 'residual_choices': {}, 'pair_coefficients_checked': 22316, 'relations': 41, 'analytic_extra': [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 1279, 'checked_coefficient_pairs': 25121, 'summands': 1033700}], 'c_only': True, 'cohort': True, 'cohort_width': 14, 'b_band': 7, 'one_defect': True, 'b_rows': 4, 'Bmark': (0, 1, 2, 4, 5, 6), 'Bleft': (0, 1, 2, 4), 'gamma_override': {}, 'initially_absent_pair_terms': 0, 'seconds': 3.523838499968406}
+0 group sizes [(1, 1506), (2, 56)]
+1 group sizes [(1, 1506), (2, 56)]
+2 group sizes [(1, 1494), (2, 62)]
+cover 6 10 1 4.120414124976378
+{'shape': (16, 17, 17), 'd': 8, 's': 6, 'w': 14, 'u': 1, 'one_defect': True, 'b_rows': 4, 'original_after_single_gamma': 2150, 'fixed_already_killed': 534, 'variable_covered': 6, 'candidate_raw': 2189, 'candidate_after_face_bound': 2149, 'exhaustive_group_combinations_considered': 53320, 'seconds': 4.6321268329629675}
+===11 3 13 0 --one-defect
+chart compared 5552 5507 degrees used [0, 3] 7.919697584002279
+zero delta 56 11 {'boundary': 3, 'edge': 41, 'vert': 12} {'boundary': 1, 'column': 4, 'edge': 6}
+analytic extra relations [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 3936, 'checked_coefficient_pairs': 122012, 'summands': 5452377}]
+exact pair installed 5504 before 5507 prior 5552 checks 455 dead pair factors 0
+{'shape': (22, 23, 23), 'rank': 5504, 'before_potential_and_pair': 5552, 'before_pair': 5507, 'after_pair': 5504, 'prior': {'archive': '22x23x23_m5504_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s3-analytic-pairs-C-only-cohort-w13-one-defect-same-masks-no-potential.txt.gz', 'verification': {'shape': [22, 23, 23], 'rank': 5552, 'nonzeros': 500282, 'hole_coordinates': [-1, -1, 0], 'denominator': 332563968, 'bound': 12000893374971, 'equations': 135443044, 'violations': 0, 'block_trials': 3}, 'sha256_uncompressed': '2924150bfdd0124db7721fb63bd769f19d6b108069764ff4bc48c6e4fa88bbdb'}, 'physical': {'archive': '22x23x23_m5504_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s3-analytic-pairs-C-only-cohort-w13-one-defect.txt.gz', 'verification': {'shape': [22, 23, 23], 'rank': 5504, 'nonzeros': 556541, 'hole_coordinates': [-1, -1, 0], 'denominator': 55427328, 'bound': 2091719530964, 'equations': 135443044, 'violations': 0, 'block_trials': 3}, 'sha256_uncompressed': '3b8acf0b4ee236c5184aa8c0ec59fa3f23d6bb48cfaeb61bd203abf7448c231a'}, 'source': 'E35 raw pinned odd coefficient chart with two explicit defect fills, Gamma fixed', 'cutset': [1, 2, 3], 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (), 'cube_pivot': False, 'residual_choices': {}, 'pair_coefficients_checked': 455, 'relations': 3, 'analytic_extra': [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 3936, 'checked_coefficient_pairs': 122012, 'summands': 5452377}], 'c_only': True, 'cohort': True, 'cohort_width': 13, 'b_band': 0, 'one_defect': True, 'b_rows': 0, 'Bmark': (), 'Bleft': (), 'gamma_override': {}, 'initially_absent_pair_terms': 0, 'seconds': 11.805070124974009}
+0 group sizes [(1, 3742), (2, 110)]
+1 group sizes [(1, 3742), (2, 110)]
+2 group sizes [(1, 3700), (2, 131)]
+cover 6 14 1 13.555114625021815
+{'shape': (22, 23, 23), 'd': 11, 's': 3, 'w': 13, 'u': 1, 'one_defect': True, 'b_rows': 0, 'original_after_single_gamma': 5504, 'fixed_already_killed': 504, 'variable_covered': 6, 'candidate_raw': 5505, 'candidate_after_face_bound': 5503, 'exhaustive_group_combinations_considered': 1362793, 'seconds': 26.725040833989624}
+===15 4 15 0 --one-defect
+chart compared 12656 12583 degrees used [0, 4] 22.559742624987848
+zero delta 87 14 {'boundary': 4, 'edge': 67, 'vert': 16} {'boundary': 1, 'column': 5, 'edge': 8}
+analytic extra relations [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 9605, 'checked_coefficient_pairs': 373057, 'summands': 15758126}]
+exact pair installed 12574 before 12583 prior 12656 checks 3176 dead pair factors 0
+{'shape': (30, 31, 31), 'rank': 12574, 'before_potential_and_pair': 12656, 'before_pair': 12583, 'after_pair': 12574, 'prior': {'archive': '30x31x31_m12574_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w15-one-defect-same-masks-no-potential.txt.gz', 'verification': {'shape': [30, 31, 31], 'rank': 12656, 'nonzeros': 1267199, 'hole_coordinates': [-1, -1, 0], 'denominator': 20958747264, 'bound': 1908162439222117, 'equations': 831168900, 'violations': 0, 'block_trials': 3}, 'sha256_uncompressed': '3bab2a0b37b31aeaa6f84eec41e2443a8de9b9f553e7d4be6b608f82e5d339bd'}, 'physical': {'archive': '30x31x31_m12574_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w15-one-defect.txt.gz', 'verification': {'shape': [30, 31, 31], 'rank': 12574, 'nonzeros': 1481276, 'hole_coordinates': [-1, -1, 0], 'denominator': 806105664, 'bound': 75957205466580, 'equations': 831168900, 'violations': 0, 'block_trials': 3}, 'sha256_uncompressed': '0f9a1d7af7d96528d4ab914edda35ec80d05e56a8d5351c518181ff20360f595'}, 'source': 'E35 raw pinned odd coefficient chart with two explicit defect fills, Gamma fixed', 'cutset': [1, 2, 3, 4], 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (), 'cube_pivot': False, 'residual_choices': {}, 'pair_coefficients_checked': 3176, 'relations': 9, 'analytic_extra': [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 9605, 'checked_coefficient_pairs': 373057, 'summands': 15758126}], 'c_only': True, 'cohort': True, 'cohort_width': 15, 'b_band': 0, 'one_defect': True, 'b_rows': 0, 'Bmark': (), 'Bleft': (), 'gamma_override': {}, 'initially_absent_pair_terms': 0, 'seconds': 32.36062845896231}
+0 group sizes [(1, 9262), (2, 210)]
+1 group sizes [(1, 9262), (2, 210)]
+2 group sizes [(1, 9182), (2, 250)]
+cover 6 14 1 36.00204220804153
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_triangle_star_joint_gamma_cover.py", line 57, in <module>
+    if __name__=='__main__':run(*map(int,sys.argv[1:5]),'--one-defect'in sys.argv,next((int(v.split('=')[1])for v in sys.argv if v.startswith('--b-rows=')),0))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_triangle_star_joint_gamma_cover.py", line 51, in run
+    Path(name+'-sweep.json').write_text(json.dumps(R0,indent=2)+'\n');print({k:v for k,v in R0.items()if k not in ('formulas','choice_kills')},flush=True)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Fraction is not JSON serializable

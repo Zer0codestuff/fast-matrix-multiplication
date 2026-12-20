@@ -1,0 +1,111 @@
+{
+ "identities": [
+  {
+   "name": "u_half",
+   "integral_combination": [
+    [
+     1,
+     0,
+     11,
+     2
+    ]
+   ],
+   "numerator": "8*u + 1",
+   "denominator": "2",
+   "required_slots": [
+    0,
+    11
+   ]
+  },
+  {
+   "name": "u_recip",
+   "integral_combination": [
+    [
+     -1,
+     1,
+     6,
+     2
+    ],
+    [
+     -1,
+     1,
+     22,
+     2
+    ],
+    [
+     1,
+     2,
+     26,
+     2
+    ],
+    [
+     1,
+     2,
+     30,
+     2
+    ]
+   ],
+   "numerator": "-32*u",
+   "denominator": "64*u^2 - 1",
+   "required_slots": [
+    1,
+    2,
+    6,
+    22,
+    26,
+    30
+   ]
+  },
+  {
+   "name": "s_half",
+   "integral_combination": [
+    [
+     1,
+     1,
+     11,
+     4
+    ]
+   ],
+   "numerator": "8*s + 1",
+   "denominator": "2",
+   "required_slots": [
+    1,
+    11
+   ]
+  },
+  {
+   "name": "s_recip",
+   "integral_combination": [
+    [
+     1,
+     0,
+     12,
+     4
+    ],
+    [
+     1,
+     0,
+     22,
+     4
+    ],
+    [
+     1,
+     2,
+     9,
+     4
+    ]
+   ],
+   "numerator": "64*s^2 - 32*s - 1",
+   "denominator": "64*s^2 - 1",
+   "required_slots": [
+    0,
+    2,
+    9,
+    12,
+    22
+   ]
+  }
+ ],
+ "five_dimensional_chart": true,
+ "arithmetic_note": "(1+x)/2 integral makes x an odd unit, then 4x/(x^2-1) has v2\u2264-1. Set x=8u or x=8s."
+}

@@ -1,0 +1,23 @@
+# A750 · complete scoped F₂ exclusions for the A675 physical scheme
+
+All dimensions and membership computations here use the known exact A675 313-product integer scheme reduced mod 2. This is not a rank lower bound for arbitrary 312 decompositions, and no unresolved Q/C claim follows from F₂.
+
+## Any one literal group: no affine matrix-rank saving
+For each of the four common free-factor groups of size 3 or 4, A730 constructs two native retractions preserving the complete paired helper bases and annihilating the frozen 313−|H| original pairs. Independently replayed in physical coordinates by A750. Any matrix in the full affine raw paired span with at least three coefficients fixed to one on one of these groups projects to a diagonal matrix with at least three ones. Likewise, the full group cannot have rank below its group size. The concrete negative affine minrank checks A728 agree; even the larger free-group-rectangle relaxations A741 are negative. A735/A740 independently verify all raw rank-one paired atoms; none has coefficient support containing two slots sharing an identical literal free factor.
+
+## Simultaneous four-helper, two-dimensional literal free span
+For any selected H of size 4 with raw free-factor rank 2, freeze the two paired factors of the remaining 309 original terms, and allow arbitrary changes to their free factors. The four terms' contribution is a two-slice pencil in the raw paired span modulo the frozen paired span. There is no loss taking the three prospective paid terms' free factors in the original two-dimensional span: project that mode onto the two-dimensional span after taking the pair quotient, then restore the frozen terms to the original free-coordinate environment. Scope: the two **new paid paired factors themselves are unrestricted**.
+
+There are exactly 1,792 / 371 / 835 such H for the three free axes. Their intrinsic rank is 4 by a flattening (A733). Let p be any of the three nonzero scalar probes on the free plane. If three paid terms did suffice, the sum of ranks of the three scalar matrix slices is at most 6, since every nonzero dual coefficient vector is hit by exactly two probes. The literal multiplicities are (3,1), (2,2), or (2,1,1):
+- (3,1) has slice support sizes 4,3,1. If all high slices had rank at least 3, the sum is ≥7.
+- (2,2) has sizes 4,2,2. The two literal pairs have rank at least 2 by complete raw rank-one census A735/A740; again the sum is ≥7 if the high slice has rank ≥3.
+- (2,1,1) has sizes 3,3,2. If the high slices have rank ≥3, the sum is ≥7.
+This uses raw coefficient patterns fixed to the indicated 0 or 1 **on the four slots**; all other coefficients are free. The first common-group certificate removes high slices supported on three identical labels. Any remaining high slice contains a pair with the same literal free factor, so its rank cannot be one. Thus some high slice must have rank exactly two.
+
+A738 enumerated matrices, not rank-two factorizations, by sampling only all 313 raw paired-span coefficients. Complete after terminal UNSAT: five matrices on axis 0, one on axis 1, three found on axis 2 before timeout. Independent reduced membership with canonical rank-two bases in A744 blocks the three known axis-2 matrices and terminates UNSAT after exactly one more. Every returned matrix and its pattern is replayed exactly in raw physical coordinates.
+
+For each of those ten matrices, the other two probe patterns are checked for a raw rank-one affine solution against the independently certified raw rank-one list; none applies. The conjectural rank-three pencil would therefore have three rank-two probes. The three paid free factors must have three distinct nonzero patterns. Consequently, writing the selected first slice M=d1+d3, the second is d2+d3. A737 tries all six ordered rank-one decompositions of M, and exact single-atom affine feasibility for the second probe in each case. All are UNSAT. Both independent other probe patterns are checked for the simpler rank-one-tail possibility.
+
+Reproduction: fmm_a733_intrinsic_four_helper_pencils.py; fmm_a735_full_physical_raw_rankone_census.py and fmm_a740_independent_full_physical_raw_rankone_cadical.py; fmm_a738_critical_scalar_matrix_enumeration.py (mode critical-high); fmm_a744_independent_critical_scalar_membership.py; fmm_a737_affine_rankone_pencil_tail.py against each verified scalar matrix. FMM-A750-independent-common-group-separation.json has the separately checked retractions.
+
+The surviving direction is larger helper geometry, changed raw factor bases outside this fixed family, or a more global rank reduction. A742 commuting rebases, A746–A749 basis switches and exterior coset chords are exploratory, not covered by this theorem.

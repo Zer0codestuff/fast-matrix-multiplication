@@ -1,0 +1,11 @@
+# No rank-32 binary ⟨4,2,5⟩ symmetric under a one-axis order-three action
+
+On one physical outer axis only, let g∈GL_d(F₂) have order three. Its physical space splits into a fixed summand of dimension f and q irreducible two-dimensional summands, with d=f+2q. The moved summand is F₄^q, letting multiplication by a root of X²+X+1 act as g. Every invariant multiset of nonzero products splits into S singleton orbits and H triples.
+
+Restrict the acted input and output to the moved physical summand, leaving the other input unrestricted; no singleton contributes. In a triple all three terms have the same second input factor because g acts trivially there. Their aggregate for that input factor is a g-equivariant F₂-linear map on the moved module. It therefore is F₄-linear. Its image lies in the span of one g-orbit output vector, an F₄-line, so each triple contributes at most one F₄-rank-one operator. Extending the other input from binary to F₄ gives the *ordinary* multiplication problem involving q rows (if rows were acted) or q columns (if columns were acted), because multiplication by a binary matrix on a shared coordinate commutes with the physical F₄-scalar on the moved dimensions. Thus H≥R_F4(moved shape).
+
+On the fixed physical summand a triple's three terms restrict to identical contributions (three=one in characteristic two), so the fixed shape uses at most S+H products: S+H≥R_F2(fixed shape). The resulting lower is max(3H, R_F2(fixed shape)+2H).
+
+For four rows: q=1 has H≥R(1,2,5)=10 and R(fixed)≥R(2,2,5)=18, giving ≥38; q=2 has H≥18 and gives ≥54. For five columns: q=1 has H≥R(4,2,1)=8 and R(fixed)≥R(4,2,3)=20, giving ≥36; q=2 has H≥R(4,2,2)=14, giving ≥42. For an order-three action exclusively on the two-dimensional inner space, it has no nonzero invariant A or B factor at all, so the active term count is divisible by three. The public all-field lower 32 plus divisibility rules out rank≤32 in that template.
+
+These are scope-specific exact bounds; order-three simultaneous actions on two or three physical axes remain unclassified, and no global lower is implied. Local rank inputs Shitov/Yang https://arxiv.org/html/2609.14393v3 and public checked lower 32 https://github.com/Justus42/matmul-rank-n2m/tree/8b2ee0288343be4470f21c7d3177c7a513337194 .

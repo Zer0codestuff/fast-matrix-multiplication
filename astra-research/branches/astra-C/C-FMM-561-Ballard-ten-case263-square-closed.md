@@ -1,0 +1,9 @@
+# C561 · Il decuple 263 è di rango ordinario 10 su C (e Q)
+
+Formula Ballard S2fix fissata; non lower bound globale di MM3. Il registro delle 306 classi residue arriva a **293/306**, 13 aperte. Modalità 0, normalizza a₂−a₁=1. I minori di rango ≤3 spingono l'anchor in 7 strati affini (4 punti e 3 rette); l'auditor completo C559 verifica ricostruendo **tutti** i minori 4×4 e copre i complementi con 77 stati nonzero, senza residui finali. C557 ha 12 witness esatti di singolo quadrato (inclusi i punti eccezionali dei pivot delle 3 rette), rigiocati indipendentemente da C560. Il passo strutturale è C536/C543, non una deduzione da campioni modulari.
+
+## Checkpoint costruttivo, nessuna formula rank22
+
+- C552/C556: per tutte le 306 residue e 400 ulteriori scelte, nessuna compensazione **tra** prodotti trattenuti al di fuori del sottospazio di riparazione; ogni coefficiente liberamente modificabile è quello di un termine già interamente nel supporto. C556 controlla che non vi sia caduta di rango nei supporti mod p e che le colonne nulle siano esattamente nulle. Il fatto vale anche allentando a ciascuna coppia di modalità per queste 706 scelte. Questo rende la ricerca di reweight concreta, ma non vieta di modificare i fattori.
+- Tra le 14 residue prima di 263, il solo 118 offre un coefficiente libero nei tre supporti: termine 3. C554 ha assorbito linearmente il suo peso durante l'omotopia rank9, 33 prove; migliore residuo circa 1 (controllare JSON per decimali), nessun candidato esatto.
+- C553/C555: per 115 e 119, enumerazione geometrica parziale delle osservazioni rank-one e test esatto dell'identità finale. C555 ammette anche le completazioni affini del blocco non osservato e cerca un pencil commutante. Nei campioni non ha trovato una formula; gli esiti sono negativi e limitati ai campioni, non lower bound globali.

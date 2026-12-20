@@ -28,8 +28,10 @@ def run(name,agg,use_quotient=False,use_separable=False,export_tape=False,merge2
     masks=[frozenset(J.get(k+'_holes',[]))for k in 'ABC'];assert any(masks)
     root=f.name.removesuffix('-certificate.json')+'-column-aggregate-structured'+('-quotient' if use_quotient else '')+('-separable' if use_separable else '')+('-merge2' if merge2 else '');results=[]
     expected=J['rank'];P,Q=rebase(n);Fill,S=explicit_completion(n,(0,));assert tuple(S)==K
-    d0=drops(d,(0,),True)
-    R=[[build_map(n,k,S,Fill,P,Q,True,True,d0,tuned=True,fused=v,column_aggregates=agg)for v in (False,True)]for k in range(3)]
+    gamma=J.get('chosen_gamma_shifts');d0=drops(d,(0,),True,gamma is not None)
+    if gamma is not None:
+        assert not agg;gamma=[tuple((i,F(v))for i,v in L)for L in gamma];source=J['formal_source_rank']
+    R=[[build_map(n,k,S,Fill,P,Q,True,True,d0,tuned=True,fused=v,column_aggregates=agg,free_gamma=gamma is not None)for v in (False,True)]for k in range(3)]
     def inv(X):return [[F(str(z))for z in R]for R in zip(*Matrix(X).inv().tolist())]
     for mode in ('structured_gauge',):
         I=[[[F(i==j)for j in range(k)]for i in range(k)]for k in K]
@@ -43,11 +45,13 @@ def run(name,agg,use_quotient=False,use_separable=False,export_tape=False,merge2
             v=(k+1)%3;Z=[]
             for x,y in product(range(K[k]),range(K[v])):
                 Z.append(tuple((i*K[v]+j,u*w)for i,u in H[k][x]for j,w in A[v][y]if i*K[v]+j not in masks[k]))
+            if gamma is not None:
+                assert all(i not in masks[k]for i,v in gamma[k]);Z.append(gamma[k])
             Q1=[]
             for fused,(A0,O0) in enumerate(Q0):
                 assert len(O0)==source
                 for order in (('flat','left','right')if use_separable else ('flat',)):
-                    S0,S1=substitute(A0,O0,K[k]*K[v],Z)if order=='flat'else substitute_axis_factored(A0,O0,K[k],K[v],H[k],A[v],masks[k],order)
+                    S0,S1=substitute(A0,O0,K[k]*K[v],Z)if order=='flat'else substitute_axis_factored(A0,O0,K[k],K[v],H[k],A[v],masks[k],order,None if gamma is None else gamma[k])
                     L0=rows(S0);D=[L0(v)if v else {} for v in S1];Q1.append((S0,S1,D,bool(fused),order))
             assert all(q[2]==Q1[0][2]for q in Q1),f'Fused/axis factored form mismatch phase {k}'
             C.append(Q1)

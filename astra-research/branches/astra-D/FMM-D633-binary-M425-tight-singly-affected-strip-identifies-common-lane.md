@@ -1,0 +1,7 @@
+# A one-extra-direction strip identifies the only possible common lane
+
+In the independent-ghost chart, suppose a full enlarged singly affected palette P has a physical A or B support slab N with S′∩N exactly dim(P)+1. Its incident double must connect it to the common affected palette C; one actual partner from C is in N, supplied by the same-A (row slab) or same-B (column slab) orientation of that double. Directness of the three enlarged palettes implies
+  S′∩N = P ⊕ span(g)
+for that literal common-lane ghost partner g. In particular any other full known palette Q intersects N either in zero, or in one dimension whose generator is itself literal rank one and forces Q to be C. Conversely if Q∩N=0, Q cannot be C, since it has no such literal partner. No assumption that known third high tags already span the third palette is needed.
+
+This applies at A-width2 for a size-three palette and at B-width3 for a size-five palette (D629: both must be singly affected, with their respective exact intersection dimensions four and six). In the (3,5,6) two-small-palette enumeration, compute the intersections of the other known complete palette with these tight slabs. The two tight conditions, when simultaneously present, must identify the same common lane. Also combine with D628: if the size-five palette has full B width5 then the two known small palettes cannot be joined by a double, forcing the size-six palette to be common. These are exact chart cuts, not an unrestricted lower bound.

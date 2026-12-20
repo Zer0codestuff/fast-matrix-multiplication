@@ -1,0 +1,29 @@
+piv (0, 1, 2, 3)
+pivot (0, 1, 2, 3) -2*(q - 1)**7*(-q**3 + sqrt(3)*I*q**3 - q**2 - 5*sqrt(3)*I*q**2 + 7*q + 3*sqrt(3)*I*q - 2)/(q**2*(-1 + sqrt(3)*I))
+pivot (0, 1, 2, 4) -2*(q - 1)**7*(-q**2 + sqrt(3)*I*q**2 + 4*q - 3 + sqrt(3)*I)/(q**2*(-1 + sqrt(3)*I))
+V built
+F,G built
+mean equations built
+resultant 0 1 degree -oo
+resultant 0 2 degree 8
+resultant 1 2 degree -oo
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_double_triplet_pencil_equilateral_mean_resultants.py", line 33, in <module>
+    print('mean resultant gcd',factor(gcd_list(R0).as_expr(),extension=ext),flush=True)
+                                      ^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 5575, in gcd_list
+    result = try_non_polynomial_gcd(seq)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 5558, in try_non_polynomial_gcd
+    domain, numbers = construct_domain(seq)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/constructor.py", line 363, in construct_domain
+    result = _construct_simple(coeffs, opt)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/constructor.py", line 37, in _construct_simple
+    is_complex = pure_complex(coeff)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/core/evalf.py", line 170, in pure_complex
+    h, t = v.as_coeff_Add()
+           ^^^^^^^^^^^^^^
+AttributeError: 'Poly' object has no attribute 'as_coeff_Add'

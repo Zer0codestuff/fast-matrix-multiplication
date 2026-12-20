@@ -6,6 +6,11 @@ Flywheel writes are needed to reproduce any of the results.
 
 ## Research index
 
+- [Astra A through F, 20 December 2026](astra-research/2026-12-20.md).
+  Matched masked products, a sharp 2-adic obstruction in a five-parameter
+  family, rational lower-bound arguments and the scope of the replays.
+- [Nine Flywheel contributions and attachment hashes](publication/FLYWHEEL.md).
+  The [original packages](publication/packages/) are grouped by contribution.
 - [Product count and first-order stability](astra-research/branches/neon-continuation/FRONTIER.md).
   For bilinear circuits with Frobenius inputs and spectral output,
   $R D \ge N^3$. The exponent is attained for work exponents from

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/construct_crown_weighted_algebraic_rank3l_plus1.py", line 37, in <module>
+    O.extend(run(l,p))
+             ^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/construct_crown_weighted_algebraic_rank3l_plus1.py", line 13, in run
+    N=s.Poly(lam*t*t-(lam*H+1)*t+H+lam*k0-1,t,domain=F);assert P.gcd(N).degree()==0
+                                                               ^^^^^^^^^^^^^^^^^^^^
+AssertionError

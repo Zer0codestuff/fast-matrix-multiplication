@@ -1,0 +1,546 @@
+{
+  "source": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-certificate.json",
+  "shape": [
+    32,
+    33,
+    33
+  ],
+  "axes": [
+    {
+      "axis": 0,
+      "incoming_vectors": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      ],
+      "outgoing_covectors": [],
+      "choices": [
+        {
+          "mode": "original",
+          "stats": {
+            "nnz": 62,
+            "inverse_nnz": 62,
+            "total": 124,
+            "nonunit": 0,
+            "max_support": 16
+          },
+          "compatibility": null
+        },
+        {
+          "mode": "prefer_literal_units",
+          "stats": {
+            "nnz": 32,
+            "inverse_nnz": 32,
+            "total": 64,
+            "nonunit": 0,
+            "max_support": 1
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                30,
+                30
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                32,
+                32
+              ]
+            ],
+            "mismatches": [],
+            "support": 32,
+            "det": "-1",
+            "nonempty_split_cells": 2
+          }
+        },
+        {
+          "mode": "simple_intersections",
+          "stats": {
+            "nnz": 32,
+            "inverse_nnz": 32,
+            "total": 64,
+            "nonunit": 0,
+            "max_support": 1
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                30,
+                30
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                32,
+                32
+              ]
+            ],
+            "mismatches": [],
+            "support": 32,
+            "det": "-1",
+            "nonempty_split_cells": 2
+          }
+        }
+      ]
+    },
+    {
+      "axis": 1,
+      "incoming_vectors": [],
+      "outgoing_covectors": [
+        [
+          32
+        ]
+      ],
+      "choices": [
+        {
+          "mode": "original",
+          "stats": {
+            "nnz": 33,
+            "inverse_nnz": 33,
+            "total": 66,
+            "nonunit": 0,
+            "max_support": 1
+          },
+          "compatibility": null
+        },
+        {
+          "mode": "prefer_literal_units",
+          "stats": {
+            "nnz": 33,
+            "inverse_nnz": 33,
+            "total": 66,
+            "nonunit": 0,
+            "max_support": 1
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                33,
+                33
+              ]
+            ],
+            "mismatches": [],
+            "support": 33,
+            "det": "1",
+            "nonempty_split_cells": 2
+          }
+        },
+        {
+          "mode": "simple_intersections",
+          "stats": {
+            "nnz": 33,
+            "inverse_nnz": 33,
+            "total": 66,
+            "nonunit": 0,
+            "max_support": 1
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                33,
+                33
+              ]
+            ],
+            "mismatches": [],
+            "support": 33,
+            "det": "1",
+            "nonempty_split_cells": 2
+          }
+        }
+      ]
+    },
+    {
+      "axis": 2,
+      "incoming_vectors": [
+        [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      ],
+      "outgoing_covectors": [
+        [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      ],
+      "choices": [
+        {
+          "mode": "original",
+          "stats": {
+            "nnz": 62,
+            "inverse_nnz": 62,
+            "total": 124,
+            "nonunit": 0,
+            "max_support": 16
+          },
+          "compatibility": null
+        },
+        {
+          "mode": "prefer_literal_units",
+          "stats": {
+            "nnz": 49,
+            "inverse_nnz": 57,
+            "total": 106,
+            "nonunit": 0,
+            "max_support": 10
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                16,
+                16
+              ],
+              [
+                1,
+                2,
+                16,
+                16
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                16,
+                16
+              ],
+              [
+                2,
+                2,
+                33,
+                33
+              ]
+            ],
+            "mismatches": [],
+            "support": 49,
+            "det": "1",
+            "nonempty_split_cells": 2
+          }
+        },
+        {
+          "mode": "simple_intersections",
+          "stats": {
+            "nnz": 49,
+            "inverse_nnz": 57,
+            "total": 106,
+            "nonunit": 0,
+            "max_support": 10
+          },
+          "compatibility": {
+            "rank_checks": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                16,
+                16
+              ],
+              [
+                1,
+                2,
+                16,
+                16
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                16,
+                16
+              ],
+              [
+                2,
+                2,
+                33,
+                33
+              ]
+            ],
+            "mismatches": [],
+            "support": 49,
+            "det": "-1",
+            "nonempty_split_cells": 2
+          }
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "label": "sos",
+      "gauge_support": 236,
+      "nonunit": 0,
+      "proof": 1711,
+      "certificate": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-sos-certificate.json"
+    },
+    {
+      "label": "sou",
+      "gauge_support": 236,
+      "nonunit": 0,
+      "proof": 1711,
+      "certificate": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-sou-certificate.json"
+    },
+    {
+      "label": "sss",
+      "gauge_support": 236,
+      "nonunit": 0,
+      "proof": 1711,
+      "certificate": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-sss-certificate.json"
+    },
+    {
+      "label": "ssu",
+      "gauge_support": 236,
+      "nonunit": 0,
+      "proof": 1711,
+      "certificate": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-ssu-certificate.json"
+    },
+    {
+      "label": "uos",
+      "gauge_support": 236,
+      "nonunit": 0,
+      "proof": 1711,
+      "certificate": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-uos-certificate.json"
+    },
+    {
+      "label": "uou",
+      "gauge_support": 236,
+      "nonunit": 0,
+      "proof": 1711,
+      "certificate": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-uou-certificate.json"
+    }
+  ],
+  "total_compatible": 18,
+  "seconds": 1.9288075000513345,
+  "scope": "the simultaneous flag compatibility is exact; every changed basis verified on all masked coordinate dyads; chosen by support proxy before arithmetic compilation"
+}

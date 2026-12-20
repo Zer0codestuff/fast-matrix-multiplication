@@ -1,0 +1,13 @@
+# A dirty three-corner contact forces a rank-one intersection relation in the old colours
+
+In the ten-high one-outside-flag chart, call a high dirty when its raw outside flag is the nonzero class. There are at least two dirty highs. If there were exactly one, the other nine highs would be fully clean and their nine non-low projections would span all nine identity directions modulo the old physical L (one cannot use the unique dirty slot in a zero-wrong sum). That contradicts D451/D473's clean-strip theorem. Distinct highs can have matching literal wrong tags in at most one colour: two ordered wrong tags determine the third via the simultaneous projective A/B sums, and hence determine the entire high dyad.
+
+Suppose three actual dirty highs pairwise share a literal tag in three distinct colours. Relabel colours to get high wrong triples
+   (X_0,Y_0,Z_0), (X_0,Y_1,Z_1), (X_1,Y_0,Z_1).
+Write X_0=a⊗b, Y_0=u⊗v and let the A/B directions of Y_1 differ by d,e from u,v. The A/B line incidence of the shared Z_1 forces X_1's directions to be a+d,b+e. The candidate fourth corner with X_1,Y_1 and Z_0 is also a valid dirty high: for the fourth the two wrong A/B directions are distinct because their componentwise sums are the original nonzero sums a+u,b+v. It uses the same raw flag because each tag is chosen among those present in its colour for that flag.
+
+The differences X_0+X_1, Y_0+Y_1, Z_0+Z_1 belong to the three respective old palettes L_X,L_Y,L_Z by equality of the raw flags. In physical coordinates each difference is the corresponding cross linear terms plus d⊗e. Adding the three cancels the linear terms, hence
+  d⊗e=(X_0+X_1)+(Y_0+Y_1)+(Z_0+Z_1)∈L.
+If both d,e are nonzero, this is a literal rank-one atom whose direct decomposition across old palettes has all three components nonzero (each shared-tag relation uses a genuinely changed tag). If either d or e vanishes, the analogous sum is zero with three nonzero palette components, already impossible by canonical directness. Thus the raw pattern needs a physically spread rank-one atom across all three old palette components.
+
+Correspondingly summing the four high input dyads gives I₂⊗(d⊗e), already in the canonical low span. Hence no independent canonical rank32 witness can include **all four** corners. Moreover if the old L catalogue consists of exactly eleven independent rank-one atoms (e.g. the size-eleven unique-A option of D565), each old rank-one-generated direct palette is spanned by a subset of those atoms, so every literal atom belongs to just one palette. The spread-atom condition then rejects even the **three** corners. This does not exclude other dirty tag coincidences or larger catalogues.

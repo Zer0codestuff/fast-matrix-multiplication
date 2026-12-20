@@ -1,0 +1,145 @@
+{
+  "shape": [
+    16,
+    16,
+    17
+  ],
+  "s": 4,
+  "source": "16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8.txt.gz",
+  "candidates": [
+    {
+      "gamma_first": false,
+      "receivers_rebased": false,
+      "rank": 2210,
+      "linear": 21022,
+      "counts": [
+        {
+          "A": 5448,
+          "S": 220
+        },
+        {
+          "A": 7243,
+          "S": 339
+        },
+        {
+          "A": 7139,
+          "S": 633
+        }
+      ],
+      "tape": "16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8-gammalate-live-tape-lane-adjoint.json.gz",
+      "source": {
+        "archive": "16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8-gammalate.txt.gz",
+        "verification": {
+          "shape": [
+            16,
+            16,
+            17
+          ],
+          "rank": 2210,
+          "nonzeros": 176043,
+          "hole_coordinates": [
+            -1,
+            0,
+            0
+          ],
+          "denominator": 680400,
+          "bound": 9855180560,
+          "equations": 18939904,
+          "violations": 0,
+          "block_trials": 3
+        },
+        "sha256_uncompressed": "da22ae85e9794a0c65d4a6593f141a17884401fa9ce4afe1ee9cd6d06b6f3718"
+      }
+    },
+    {
+      "gamma_first": true,
+      "receivers_rebased": false,
+      "rank": 2210,
+      "linear": 19561,
+      "counts": [
+        {
+          "A": 5448,
+          "S": 220
+        },
+        {
+          "A": 5785,
+          "S": 304
+        },
+        {
+          "A": 7150,
+          "S": 654
+        }
+      ],
+      "tape": "16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8-gammafirst-live-tape-lane-adjoint.json.gz",
+      "source": {
+        "archive": "16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8-gammafirst.txt.gz",
+        "verification": {
+          "shape": [
+            16,
+            16,
+            17
+          ],
+          "rank": 2210,
+          "nonzeros": 176043,
+          "hole_coordinates": [
+            -1,
+            0,
+            0
+          ],
+          "denominator": 680400,
+          "bound": 9855180560,
+          "equations": 18939904,
+          "violations": 0,
+          "block_trials": 3
+        },
+        "sha256_uncompressed": "da22ae85e9794a0c65d4a6593f141a17884401fa9ce4afe1ee9cd6d06b6f3718"
+      }
+    },
+    {
+      "gamma_first": true,
+      "receivers_rebased": true,
+      "rank": 2210,
+      "linear": 19573,
+      "counts": [
+        {
+          "A": 5448,
+          "S": 220
+        },
+        {
+          "A": 5797,
+          "S": 304
+        },
+        {
+          "A": 7150,
+          "S": 654
+        }
+      ],
+      "tape": "16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8-gammafirst-rebase-live-tape-lane-adjoint.json.gz",
+      "source": {
+        "archive": "16x16x17_m2210_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8-gammafirst-rebase.txt.gz",
+        "verification": {
+          "shape": [
+            16,
+            16,
+            17
+          ],
+          "rank": 2210,
+          "nonzeros": 175577,
+          "hole_coordinates": [
+            -1,
+            0,
+            0
+          ],
+          "denominator": 680400,
+          "bound": 9855180560,
+          "equations": 18939904,
+          "violations": 0,
+          "block_trials": 3
+        },
+        "sha256_uncompressed": "5c0578d0eed9f56897834fe8683ea0d6b17adb03fc34faa1b08756b46be64929"
+      }
+    }
+  ],
+  "seconds": 174.02544537500944,
+  "scope": "same literal masks and rank, three transfer schedules independent exact replay of every factor and complete Brent"
+}

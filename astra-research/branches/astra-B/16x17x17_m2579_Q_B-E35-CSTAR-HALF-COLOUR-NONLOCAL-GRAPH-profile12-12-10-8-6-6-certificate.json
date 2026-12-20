@@ -1,0 +1,173 @@
+{
+  "shape": [
+    16,
+    17,
+    17
+  ],
+  "native_unmerged": 2395,
+  "baseline_local_face": 2383,
+  "rank": 2579,
+  "removed_angular": 96,
+  "orientation_count": 12,
+  "directed_edge_count": 17,
+  "explicit_graph": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ]
+  ],
+  "orientations": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      2,
+      5
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      3,
+      4
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      1,
+      4,
+      3
+    ],
+    [
+      1,
+      5,
+      2
+    ],
+    [
+      1,
+      5,
+      3
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      2,
+      4,
+      3
+    ],
+    [
+      2,
+      5,
+      3
+    ]
+  ],
+  "edge_updates": 68,
+  "additional_rebates": 136,
+  "recipient_unavailable": [],
+  "elementary_core": 144,
+  "archive": {
+    "archive": "16x17x17_m2579_Q_B-E35-CSTAR-HALF-COLOUR-NONLOCAL-GRAPH-profile12-12-10-8-6-6.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        17,
+        17
+      ],
+      "rank": 2579,
+      "nonzeros": 229749,
+      "hole_coordinates": [
+        -1,
+        -1,
+        0
+      ],
+      "denominator": 2721600,
+      "bound": 181483600748,
+      "equations": 21381376,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "57653a1b2a8337b12a1f679e4b8f5895e92a6e648f80847c1fc016ff43b5866a"
+  },
+  "scope": "independent all physical Brent on finite non-clique graph; elementary core here deliberately exact, not priced optimized inner leaf, no rank win claimed for this finite check"
+}

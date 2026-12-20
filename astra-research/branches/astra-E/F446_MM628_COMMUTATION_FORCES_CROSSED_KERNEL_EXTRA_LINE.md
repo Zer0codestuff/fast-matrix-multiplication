@@ -1,0 +1,11 @@
+# Additional crossed-kernel constraints in the rho=6, skew-rank26 chart
+
+Conditional only, 6×2×8 exact, char0, l=6, ρ=6, R≤68. For rank H=26 take F₁ onto W0 dim6, K=ker F₁ dim2. Let I=Σ_i F_i(K)⊂W0. The left annihilator projects injectively onto a four-dimensional subspace of W0* that annihilates I, so dim I≤2 and F339 gives dim I≥1. Choose term-space lifts of I in P, and for each diagonal ratio d put B_d:K→I from the image mod J, and M_d:I→k^R/P from pointwise multiplying a lift by d and projecting. This is well-defined because dJ⊂P. Diagonal commutation gives
+
+  M_d B_e = M_e B_d.
+
+If dim I=1 and the row functionals of B_d span dimension2, this forces every M_d=0, hence a lift of the nonzero line lies in the extended saturation D⁻¹P. In physical unnormalized notation, Z_t contains an extra direction, so its dimension is exactly9 by F445.
+
+For dim I=2 and an invertible B_e, identify K with I via B_e. Then M_d=M_e B_d, and M_e[B_d,B_f]=0 for every d,f. If the B_d do not all commute, M_e has rank ≤1. If its rank is 0, both saturation directions survive, contradicting F445. If rank1, set N=ker M_e (a line of I). Every commutator [B_d,B_f] has image in N and trace zero, so it kills N. The commutators span a nonzero line of nilpotents of order two. Modulo scalars the traceless parts of B_d span exactly a two-dimensional plane in sl2: commutator is an isomorphism Λ²sl2→sl2, so dimension3 is impossible, and noncommutation rules out ≤1. This plane is the Borel subalgebra preserving N. One direct check: using the trace pairing in sl2, its orthogonal complement is the line of [B_d,B_f] (cyclic trace); for an order-two nilpotent with image/kernel N, this orthogonal complement defines the matrices preserving N. Hence all B_d preserve N, all M_d annihilate N, and a lift of N again supplies one extra crossed-kernel dimension, giving exactly9.
+
+Thus any surviving rho=6, H=26, crossed-nullity8 chart has: if dim I=1, rank at most one for the span of the rows B_d; if dim I=2 and some B_e invertible, then every B_d (after identifying by B_e) must commute. An injectivity conclusion for M_e does not follow from commutativity alone: its kernel line need not be invariant. If all B_d on the 2-space have rank≤1, they have a common input covector (aggregate image2), and remain a separate case.

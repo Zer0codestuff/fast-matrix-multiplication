@@ -1,0 +1,887 @@
+[
+  {
+    "ray": 3,
+    "fixed_leg": 1,
+    "linear_leg": 2,
+    "events": 45,
+    "arithmetic": [
+      {
+        "t": "0",
+        "local_arithmetic": 201,
+        "slot_costs": [
+          55,
+          57,
+          57
+        ],
+        "event": 535,
+        "frozen_changes": 0,
+        "nnz": 696
+      },
+      {
+        "t": "1/4",
+        "local_arithmetic": 320,
+        "slot_costs": [
+          102,
+          57,
+          129
+        ],
+        "event": 304,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          64
+        ],
+        "physical": {
+          "archive": "4x4x4_m48_Q_B-DPS201-FIXED-LEG1-RAY3-LEAD2-t1-d4.txt.gz",
+          "verification": {
+            "shape": [
+              4,
+              4,
+              4
+            ],
+            "rank": 48,
+            "nonzeros": 754,
+            "hole_coordinates": [
+              -1,
+              -1,
+              -1
+            ],
+            "denominator": 12,
+            "bound": 1080,
+            "equations": 4096,
+            "violations": 0,
+            "block_trials": 3
+          },
+          "sha256_uncompressed": "73ee895937c6d3bd36d0ee960af1d384eff2ef66ead01421f916d2295d94d905"
+        }
+      },
+      {
+        "t": "-1/4",
+        "local_arithmetic": 321,
+        "slot_costs": [
+          102,
+          57,
+          130
+        ],
+        "event": 302,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          64
+        ]
+      },
+      {
+        "t": "-1/16",
+        "local_arithmetic": 336,
+        "slot_costs": [
+          112,
+          57,
+          135
+        ],
+        "event": 252,
+        "frozen_changes": 16,
+        "nnz": 753,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      },
+      {
+        "t": "1/16",
+        "local_arithmetic": 337,
+        "slot_costs": [
+          114,
+          57,
+          134
+        ],
+        "event": 252,
+        "frozen_changes": 16,
+        "nnz": 753,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      },
+      {
+        "t": "-3/8",
+        "local_arithmetic": 344,
+        "slot_costs": [
+          114,
+          57,
+          141
+        ],
+        "event": 79,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          72
+        ]
+      },
+      {
+        "t": "3/8",
+        "local_arithmetic": 346,
+        "slot_costs": [
+          116,
+          57,
+          141
+        ],
+        "event": 138,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          72
+        ]
+      },
+      {
+        "t": "3/16",
+        "local_arithmetic": 346,
+        "slot_costs": [
+          117,
+          57,
+          140
+        ],
+        "event": 94,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      },
+      {
+        "t": "-3/16",
+        "local_arithmetic": 346,
+        "slot_costs": [
+          116,
+          57,
+          141
+        ],
+        "event": 94,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      },
+      {
+        "t": "-1/24",
+        "local_arithmetic": 348,
+        "slot_costs": [
+          119,
+          57,
+          140
+        ],
+        "event": 71,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      },
+      {
+        "t": "1/32",
+        "local_arithmetic": 349,
+        "slot_costs": [
+          119,
+          57,
+          141
+        ],
+        "event": 10,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      },
+      {
+        "t": "1/24",
+        "local_arithmetic": 350,
+        "slot_costs": [
+          121,
+          57,
+          140
+        ],
+        "event": 128,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      },
+      {
+        "t": "-1/12",
+        "local_arithmetic": 350,
+        "slot_costs": [
+          120,
+          57,
+          141
+        ],
+        "event": 88,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      },
+      {
+        "t": "1/12",
+        "local_arithmetic": 350,
+        "slot_costs": [
+          120,
+          57,
+          141
+        ],
+        "event": 87,
+        "frozen_changes": 16,
+        "nnz": 754,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          40
+        ]
+      }
+    ],
+    "first_new_archive": {
+      "archive": "4x4x4_m48_Q_B-DPS201-FIXED-LEG1-RAY3-LEAD2-t1-d4.txt.gz",
+      "verification": {
+        "shape": [
+          4,
+          4,
+          4
+        ],
+        "rank": 48,
+        "nonzeros": 754,
+        "hole_coordinates": [
+          -1,
+          -1,
+          -1
+        ],
+        "denominator": 12,
+        "bound": 1080,
+        "equations": 4096,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "73ee895937c6d3bd36d0ee960af1d384eff2ef66ead01421f916d2295d94d905"
+    }
+  },
+  {
+    "ray": 6,
+    "fixed_leg": 2,
+    "linear_leg": 0,
+    "events": 18,
+    "arithmetic": [
+      {
+        "t": "0",
+        "local_arithmetic": 201,
+        "slot_costs": [
+          55,
+          57,
+          57
+        ],
+        "event": 237,
+        "frozen_changes": 0,
+        "nnz": 696
+      },
+      {
+        "t": "1/4",
+        "local_arithmetic": 238,
+        "slot_costs": [
+          76,
+          73,
+          57
+        ],
+        "event": 222,
+        "frozen_changes": 16,
+        "nnz": 696
+      },
+      {
+        "t": "-1/8",
+        "local_arithmetic": 240,
+        "slot_costs": [
+          74,
+          77,
+          57
+        ],
+        "event": 187,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ],
+        "physical": {
+          "archive": "4x4x4_m48_Q_B-DPS201-FIXED-LEG2-RAY6-LEAD0-t-1-d8.txt.gz",
+          "verification": {
+            "shape": [
+              4,
+              4,
+              4
+            ],
+            "rank": 48,
+            "nonzeros": 696,
+            "hole_coordinates": [
+              -1,
+              -1,
+              -1
+            ],
+            "denominator": 4,
+            "bound": 280,
+            "equations": 4096,
+            "violations": 0,
+            "block_trials": 3
+          },
+          "sha256_uncompressed": "f364afb738a619c4ec0775b4cd7bd82cd0d342378d4fb640cd1db5ccba925456"
+        }
+      },
+      {
+        "t": "1/16",
+        "local_arithmetic": 242,
+        "slot_costs": [
+          76,
+          77,
+          57
+        ],
+        "event": 100,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "3/16",
+        "local_arithmetic": 247,
+        "slot_costs": [
+          79,
+          79,
+          57
+        ],
+        "event": 82,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "3/8",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 170,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "5/8",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 36,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-3/8",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 36,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "5/32",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 6,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-1/4",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 4,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "1",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-1",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "2",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-2",
+        "local_arithmetic": 249,
+        "slot_costs": [
+          81,
+          79,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "3/32",
+        "local_arithmetic": 250,
+        "slot_costs": [
+          81,
+          80,
+          57
+        ],
+        "event": 6,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      }
+    ],
+    "first_new_archive": {
+      "archive": "4x4x4_m48_Q_B-DPS201-FIXED-LEG2-RAY6-LEAD0-t-1-d8.txt.gz",
+      "verification": {
+        "shape": [
+          4,
+          4,
+          4
+        ],
+        "rank": 48,
+        "nonzeros": 696,
+        "hole_coordinates": [
+          -1,
+          -1,
+          -1
+        ],
+        "denominator": 4,
+        "bound": 280,
+        "equations": 4096,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "f364afb738a619c4ec0775b4cd7bd82cd0d342378d4fb640cd1db5ccba925456"
+    }
+  },
+  {
+    "ray": 6,
+    "fixed_leg": 2,
+    "linear_leg": 1,
+    "events": 19,
+    "arithmetic": [
+      {
+        "t": "0",
+        "local_arithmetic": 201,
+        "slot_costs": [
+          55,
+          57,
+          57
+        ],
+        "event": 237,
+        "frozen_changes": 0,
+        "nnz": 696
+      },
+      {
+        "t": "-1/4",
+        "local_arithmetic": 238,
+        "slot_costs": [
+          76,
+          73,
+          57
+        ],
+        "event": 222,
+        "frozen_changes": 16,
+        "nnz": 696
+      },
+      {
+        "t": "1/8",
+        "local_arithmetic": 245,
+        "slot_costs": [
+          82,
+          74,
+          57
+        ],
+        "event": 102,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-1/16",
+        "local_arithmetic": 260,
+        "slot_costs": [
+          86,
+          85,
+          57
+        ],
+        "event": 185,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ],
+        "physical": {
+          "archive": "4x4x4_m48_Q_B-DPS201-FIXED-LEG2-RAY6-LEAD1-t-1-d16.txt.gz",
+          "verification": {
+            "shape": [
+              4,
+              4,
+              4
+            ],
+            "rank": 48,
+            "nonzeros": 696,
+            "hole_coordinates": [
+              -1,
+              -1,
+              -1
+            ],
+            "denominator": 4,
+            "bound": 280,
+            "equations": 4096,
+            "violations": 0,
+            "block_trials": 3
+          },
+          "sha256_uncompressed": "f364afb738a619c4ec0775b4cd7bd82cd0d342378d4fb640cd1db5ccba925456"
+        }
+      },
+      {
+        "t": "-3/8",
+        "local_arithmetic": 260,
+        "slot_costs": [
+          87,
+          84,
+          57
+        ],
+        "event": 82,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-5/32",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 36,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-3/32",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 36,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "3/8",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 6,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-5/8",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 6,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "1",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-1",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "2",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-2",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "1/2",
+        "local_arithmetic": 261,
+        "slot_costs": [
+          87,
+          85,
+          57
+        ],
+        "event": 2,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      },
+      {
+        "t": "-3/16",
+        "local_arithmetic": 263,
+        "slot_costs": [
+          89,
+          85,
+          57
+        ],
+        "event": 170,
+        "frozen_changes": 16,
+        "nnz": 696,
+        "nonisotopy_witness": [
+          "-1",
+          48,
+          32
+        ]
+      }
+    ],
+    "first_new_archive": {
+      "archive": "4x4x4_m48_Q_B-DPS201-FIXED-LEG2-RAY6-LEAD1-t-1-d16.txt.gz",
+      "verification": {
+        "shape": [
+          4,
+          4,
+          4
+        ],
+        "rank": 48,
+        "nonzeros": 696,
+        "hole_coordinates": [
+          -1,
+          -1,
+          -1
+        ],
+        "denominator": 4,
+        "bound": 280,
+        "equations": 4096,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "f364afb738a619c4ec0775b4cd7bd82cd0d342378d4fb640cd1db5ccba925456"
+    }
+  }
+]

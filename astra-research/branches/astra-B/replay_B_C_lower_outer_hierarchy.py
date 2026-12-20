@@ -17,16 +17,21 @@ def run(D,inventory=None,suffix='C-lower'):
         I=json.loads((HERE/'B-E35-C-LOWER-EXACT-LEAF-INVENTORY.json').read_text())
         I.extend(json.loads((HERE/'B-E35-THREE-BAND-EXACT-LEAF-INVENTORY.json').read_text())if (HERE/'B-E35-THREE-BAND-EXACT-LEAF-INVENTORY.json').exists()else [])
     J=next(W for W in I if tuple(W['shape'])==D)
-    if J['outer']=='Strassen':T=RULES
-    else:assert J['outer']=='Winograd';T=winograd_certificate()['outer_signs']
-    T=[(a,b,(c[0],c[2],c[1],c[3]))for a,b,c in T]
-    B=defaultdict(int)
+    if 'outer_coefficients' in J:
+        Q=tuple(J['outer_axes']);T=tuple(tuple(tuple(F(v)for v in R)for R in W)for W in J['outer_coefficients'])
+    else:
+        Q=(2,2,2)
+        if J['outer']=='Strassen':T=RULES
+        else:assert J['outer']=='Winograd';T=winograd_certificate()['outer_signs']
+        T=[(a,b,(c[0],c[2],c[1],c[3]))for a,b,c in T]
+    Sz=[Q[i]*Q[(i+1)%3]for i in range(3)];B=defaultdict(F)
     for W in T:
-        for i,j,k in product(range(4),repeat=3):B[i,j,k]+=W[0][i]*W[1][j]*W[2][k]
-    target={(i*2+j,j*2+k,k*2+i):1 for i,j,k in product(range(2),repeat=3)}
+        assert list(map(len,W))==Sz
+        for i,j,k in product(*map(range,Sz)):B[i,j,k]+=W[0][i]*W[1][j]*W[2][k]
+    target={(i*Q[1]+j,j*Q[2]+k,k*Q[0]+i):1 for i,j,k in product(*map(range,Q))}
     assert {q:z for q,z in B.items()if z}==target
-    outer_equations=len(B);assert outer_equations==64
-    T=[tuple(tuple((i//2,i%2,v)for i,v in enumerate(R)if v)for R in W)for W in T]
+    outer_equations=len(B);assert outer_equations==Sz[0]*Sz[1]*Sz[2]
+    T=[tuple(tuple((i//Q[(j+1)%3],i%Q[(j+1)%3],v)for i,v in enumerate(R)if v)for j,R in enumerate(W))for W in T]
     widths=J['widths'];pref=[list(accumulate((0,*U)))for U in widths];assert tuple(map(sum,widths))==D
     ex=[tuple(min(max(widths[j][a]for a,b,v in O[j]),max(widths[j][b]for a,b,v in O[(j+2)%3]))for j in range(3))for O in T]
     omitted={W['j']:W for W in J['repairs']};normals=iter(J['other']);n=J['new'];sizes=[]
@@ -53,7 +58,7 @@ def run(D,inventory=None,suffix='C-lower'):
     def make(M,N):
         ids=array('i');vals=array('q');P0=array('i',[0])
         for W in M:
-            for i,v in W:ids.append(i);vals.append(v%P)
+            for i,v in W:ids.append(i);vals.append((v.numerator*pow(v.denominator,-1,P))%P if isinstance(v,F) else v%P)
             P0.append(len(ids))
         return csr_matrix((np.frombuffer(vals,dtype=np.int64),np.frombuffer(ids,dtype=np.int32),np.frombuffer(P0,dtype=np.int32)),shape=(len(M),N))
     for j,(A,K)in enumerate(zip(T,ex,strict=True)):

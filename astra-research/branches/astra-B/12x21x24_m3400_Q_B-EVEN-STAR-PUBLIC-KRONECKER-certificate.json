@@ -1,0 +1,50 @@
+{
+  "shape": [
+    12,
+    21,
+    24
+  ],
+  "archive": "12x21x24_m3400_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz",
+  "rank": 3400,
+  "components": [
+    {
+      "source": "Smirnov 2013",
+      "catalogued_file": "known/section6/3x3x6-r40-smirnov13-d246191.json",
+      "shape": [
+        3,
+        3,
+        6
+      ],
+      "rank": 40
+    },
+    {
+      "file": "known/section7/4x4x7-r85-perminov_cr319_fv119_cn631_ZT_reduced-08511ba.json",
+      "rank": 85,
+      "axes": [
+        0,
+        2,
+        1
+      ]
+    }
+  ],
+  "sha256_uncompressed": "8235a2d6c6abb61e9bf9e4f69da3591462cbcc4ca4105255b08713f7a8daf814",
+  "verification": {
+    "shape": [
+      12,
+      21,
+      24
+    ],
+    "rank": 3400,
+    "nonzeros": 261504,
+    "hole_coordinates": [
+      -1,
+      -1,
+      -1
+    ],
+    "denominator": 64,
+    "bound": 217664,
+    "equations": 36578304,
+    "violations": 0,
+    "block_trials": 3
+  }
+}

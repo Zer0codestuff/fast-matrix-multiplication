@@ -1,0 +1,16 @@
+alpha0 det p*x0*x3*(x0 - x1)*(x1 - x2)*(x3 + x4)*(x2 + x3 + x4)**2
+alpha0 x1 - x2 1 0 gcd 0
+alpha0 x1 - x2 1 1 gcd 0
+alpha0 x3 1 0 gcd 0
+alpha0 x3 1 1 gcd 0
+alpha0 x3 + x4 1 0 gcd 0
+alpha0 x3 + x4 1 1 gcd p
+beta0 det p*x0**2*x3*x4*(x0 - x2)*(x1 - x2)*(x2 + x3 + x4)
+beta0 x1 - x2 1 0 gcd 0
+beta0 x1 - x2 1 1 gcd 0
+beta0 x2 + x3 + x4 1 0 gcd 0
+beta0 x2 + x3 + x4 1 1 gcd 0
+beta0 x3 1 0 gcd 0
+beta0 x3 1 1 gcd 0
+beta0 x4 1 0 gcd 0
+beta0 x4 1 1 gcd p

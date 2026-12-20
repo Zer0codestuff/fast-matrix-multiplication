@@ -1,0 +1,303 @@
+{
+  "shape": [
+    12,
+    96,
+    82
+  ],
+  "products": 44753,
+  "ledger": {
+    "adds": 444399,
+    "scales": 18688
+  },
+  "orly74": "2x8x6_m74_Q_F317-best-0.txt.gz",
+  "stock_cap": 2,
+  "r950_tapes": "F313-R950-BALANCED-BLOCK-ARITHMETIC-0.json",
+  "post_scale": null,
+  "per_leg": [
+    {
+      "mode": 0,
+      "n": 1152,
+      "adds": 107168,
+      "scales": 7200,
+      "zeros": 0,
+      "raw_stages": [
+        [
+          [
+            "1029",
+            "a"
+          ],
+          60588
+        ],
+        [
+          [
+            "1029",
+            "s"
+          ],
+          4896
+        ],
+        [
+          [
+            "2960",
+            "a"
+          ],
+          22176
+        ],
+        [
+          [
+            "2960",
+            "s"
+          ],
+          864
+        ],
+        [
+          [
+            "950",
+            "a"
+          ],
+          19940
+        ],
+        [
+          [
+            "950",
+            "s"
+          ],
+          1440
+        ],
+        [
+          [
+            "outer",
+            "a"
+          ],
+          4464
+        ]
+      ],
+      "unpruned": 114368,
+      "exact_semantic_aliases": [
+        [
+          [
+            "1029",
+            "all-but-one"
+          ],
+          1683
+        ],
+        [
+          [
+            "1029",
+            "complete-sum"
+          ],
+          918
+        ],
+        [
+          [
+            "outer",
+            "all-but-one"
+          ],
+          1728
+        ],
+        [
+          [
+            "outer",
+            "complete-sum"
+          ],
+          720
+        ]
+      ]
+    },
+    {
+      "mode": 1,
+      "n": 7872,
+      "adds": 212165,
+      "scales": 6964,
+      "zeros": 0,
+      "raw_stages": [
+        [
+          [
+            "1029",
+            "a"
+          ],
+          66665
+        ],
+        [
+          [
+            "1029",
+            "s"
+          ],
+          2444
+        ],
+        [
+          [
+            "2960",
+            "a"
+          ],
+          75204
+        ],
+        [
+          [
+            "2960",
+            "s"
+          ],
+          2880
+        ],
+        [
+          [
+            "950",
+            "a"
+          ],
+          48160
+        ],
+        [
+          [
+            "950",
+            "s"
+          ],
+          1750
+        ],
+        [
+          [
+            "outer",
+            "a"
+          ],
+          22536
+        ]
+      ],
+      "unpruned": 219639,
+      "exact_semantic_aliases": [
+        [
+          [
+            "1029",
+            "all-but-one"
+          ],
+          1074
+        ],
+        [
+          [
+            "1029",
+            "complete-sum"
+          ],
+          1386
+        ],
+        [
+          [
+            "2960",
+            "all-but-one"
+          ],
+          3
+        ],
+        [
+          [
+            "2960",
+            "complete-sum"
+          ],
+          6
+        ],
+        [
+          [
+            "950",
+            "a"
+          ],
+          310
+        ],
+        [
+          [
+            "outer",
+            "all-but-one"
+          ],
+          2856
+        ],
+        [
+          [
+            "outer",
+            "complete-sum"
+          ],
+          576
+        ]
+      ]
+    },
+    {
+      "mode": 2,
+      "n": 984,
+      "adds": 81297,
+      "scales": 4524,
+      "zeros": 0,
+      "raw_stages": [
+        [
+          [
+            "1029",
+            "a"
+          ],
+          31263
+        ],
+        [
+          [
+            "1029",
+            "s"
+          ],
+          3672
+        ],
+        [
+          [
+            "2960",
+            "a"
+          ],
+          30304
+        ],
+        [
+          [
+            "2960",
+            "s"
+          ],
+          852
+        ],
+        [
+          [
+            "950",
+            "a"
+          ],
+          16490
+        ],
+        [
+          [
+            "outer",
+            "a"
+          ],
+          3240
+        ]
+      ],
+      "unpruned": 85821,
+      "exact_semantic_aliases": [
+        [
+          [
+            "1029",
+            "all-but-one"
+          ],
+          1224
+        ],
+        [
+          [
+            "1029",
+            "complete-sum"
+          ],
+          459
+        ],
+        [
+          [
+            "outer",
+            "all-but-one"
+          ],
+          222
+        ],
+        [
+          [
+            "outer",
+            "complete-sum"
+          ],
+          138
+        ]
+      ]
+    }
+  ],
+  "dag": "F333-F145-GLOBAL-SIGNED-DAG-stock2.json.gz",
+  "raw_sha": "f9130ba47a183e525bd757e2bd6b19ef72f94e2345c886bf4a0fc66adfca63d9",
+  "seconds": 21.243632666999474,
+  "scope": "Exact compositional execution of previously verified weighted tapes and blocked stencil under rational signed-alias hash-consing. Includes precise final C transposition add correction. Not a flattened hardware measurement."
+}

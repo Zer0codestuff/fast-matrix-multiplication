@@ -1,0 +1,22 @@
+geom 183 foot [68, 0, 4, 4, 68, 0, 84] gauges [6, 36, 24, 24, 6, 36, 6] cnf 9963 14805 8201
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_quota3_eight_allgauge_fano_sat.py", line 202, in <module>
+    if __name__=='__main__':
+     ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_quota3_eight_allgauge_fano_sat.py", line 171, in main
+    try:
+    
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1221, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 2154, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.4_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1268, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/sat-local/cms/build/cryptominisat5', '--verb=0', '--threads=1', '--maxtime=65', '/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/class-seeds/arbitrary-single/strassen_nested_quota3_eight_allgauge_fano_sat_geom183_d1.xcnf']' timed out after 80 seconds

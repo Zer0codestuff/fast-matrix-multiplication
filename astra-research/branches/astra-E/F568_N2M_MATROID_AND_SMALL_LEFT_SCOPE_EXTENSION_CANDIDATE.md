@@ -1,0 +1,44 @@
+# Sharp-width refinement of the large two-column family (candidate)
+
+Private extension of F565, not a basis for a user-facing claim pending audit. It keeps the same target exact rational R_Q⟨n,2,m⟩≥(n+2)m+n−1 and tentatively reaches every n≥7 with
+
+    m ≥ max(n, floor((B(n)+n)/(n−1))+1),
+    B(n)=max(n, binom(n−1,floor((n−1)/2))).
+
+Thus n7 and n8 have every m≥n, n9 starts m10, n10 starts m16, n11 starts m27. The F566 n6 formula is independently consolidated. No arbitrary-field or border claim. This note replaces three conservatisms of the broader F565 argument and explicitly treats n7,8 chart exceptions; it does not claim that F565 by itself transports to these sizes.
+
+## Finite linear Segre bound in every dimension
+
+Let the projective rank-one locus of a vector s-space be finite. Choose representatives of all such points and partition them into matroid connected components (iteratively split their direct-sum spans). For a component with span dimension r and side spans dimensions a,b, the [Lovitz–Petrov splitting theorem, Theorem 6](https://arxiv.org/abs/2103.15633) gives a+b≤r+1; a singleton has r=a=b=1. The intersection with the Segre P^(a−1)×P^(b−1) in this component span is finite. Choose a+b−2 hyperplanes containing the component span whose zero-dimensional intersection with this Segre contains it: at each step no positive-dimensional component is contained in the finite base. Degree gives at most binom(a+b−2,a−1)≤binom(r−1,floor((r−1)/2)) points. Sum over components. If all are singletons there are ≤s. Otherwise the central binomial C_k=binom(k,floor(k/2)) satisfies C_{i+j+1}≥C_i+C_j when max(i,j)≥1: for i,j≥1 use C_{k+2}≥2C_k at k=max(i,j), and if one is zero use C_{k+1}≥C_k+1 for k≥1. Combining from a nonsingleton gives ≤C_{s−1}. Thus the bound B(s)=max(s,C_{s−1}) holds even when the point span is a proper subspace of the supplied space. This recovers F562's ten at s6. Only a theorem about connected sets of product tensors, and ordinary finite linear sections of Segre, enter. With s=n this replaces crude 2^(n−1) in F565's conic count.
+
+## Uniform scalar Gale prerequisite down to m=n
+
+As in F565 active span n is necessary. A scalar-rank deficit gives a balanced partition with g≥2, side support ranks u_j≥2 and M=sum u_j≤n−2+g by the FI-decomposition. Individual projected output ranks r_j satisfy Σr_j≥nm−e for inactive output rank e. By exact projected-output restoration, block j costs at least R⟨u_j,2,m⟩−2(u_j m−r_j). The unprojected lower is at least (u_j+1.5)m for every u_j≥2: for u_j=2 use Shitov's 7m/2 as proved in [Yang v3 §2](https://arxiv.org/html/2609.14393v3), for 3 Yang 24m/5, and for larger use v3 Theorem 2. Thus summing, even when the left supports overlap, and adding inactive cost≥2e gives
+
+    R ≥ (2n−M+1.5g)m ≥ (n+2+g/2)m ≥ (n+3)m > (n+2)m+n−2.
+
+This is strictly stronger than averaging projection bounds and needs no rational rank equality for 2-row blocks; rationality still comes from the generic Gale partition, not from these numerical bounds.
+
+## Growth when m is not much larger than n
+
+If a minimal physical V of dimension v≥2 has DV containing J, then v≤m−1, its paired full support code has g≥p≥m+n≥v+n+1, the Vallès threshold. Binary convolution gives right J∩T^−1J dimension ≥2m−v−n and n−1 left shifts, against upper on WT ker W at most 2m−v from stable degrees≤v+n−3. The lower is strict when 2m−v≥n+2 because (n−2)(n+2)>n(n−1) for n≥5. This covers all m≥n+1; at m=n it covers v≤n−2, and minimals of dimension n−1 have unique proper maximal sum avoided by a generic pivot. Thus the same physical growth of F565 holds for all relevant subspaces of dim≥m−n+2, without a pairwise-intersection premise at small dimensions. The weighted groups are justified as in F558.
+
+## Additional physical Cartan at n=7 and 8
+
+Set d=n−1 and ρ=d+a,l=d+b, (da+(d−4)b≤2d). Exclude minimal l=d by F421. For ρ=n the first-image Cartan count rules out l>n at d6 and d7 too: a first extra direction costs d−2, larger than allowed for b2, and the sole b3 possibility d6 costs at least 2d−5>4. For ρ=d:
+
+- n8,d7: only l9 escapes the original high-d numeric test. It has e₂=1 and two projected rows in aggregate modulo S=im F1. The common input hyperplane reduces rank to6, its quotient skew is 11, and H′≤40 vs Cartan cost41 to have aggregate dimension≥7. Thus aggregate dimension6; its physical product in J+6 would be minimal containing J (dim input m−1), impossible.
+- n7,d6: l12 cannot satisfy Cartan (six additional increments in five positions force cost≥14, against allowance l12). At l9,10,11, any e₂≥2 costs respectively at least 11,13,14 > the allowances 9,10,11, so e₂=1. The projected rank-one family has aggregate k=l−6=3,4,5 and common input hyperplane. This lowers maximal rank to5, leaves skew upper 27,26,26, while aggregate dimension≥6 would cost29. Thus total image5, yielding minimal product containing J as above.
+- n7,l8,e₂1: rank-one hyperplane projected quotient skew9 leaves upper29, first rank5 and aggregate at most6. Aggregate5 impossible by growth. For aggregate6 the restricted skew annihilator has dimension≥7; first-component projection kernel has dim0 with independent scalar rows, dim1 if shared, forcing the latter and projecting onto the whole 6-space. Then the original physical first kernel of dimension m−6≥1 is killed, impossible by F555 quantitative derivative (p=m+8). At l8,e₂2 the quotient has an onto rank2 first map and five rows, skew rank≥8 (annihilator injects into a 2-dimensional first component). Last-five-row bound 30+8 saturates H≤38, leaving first kernel image zero, same contradiction.
+
+Hence l=n throughout n≥7. For ρ=d original H=d²+1, the F565 descent still has 2d−5>d at d6,7. At m=n its physical first kernel has only one dimension; the line possibility is now excluded by F561 (aggregate rank1 gives e≥n−1, p≥binom(n,2)>2n), not by claiming ker≥m−n=0 is forbidden. When m≥n+1 the common-kernel sizes in that descent are positive and F555's quantitative cap applies exactly as before.
+
+## Additional crossed q1 at n=7/8, and square-width terminal fixes
+
+The F565 q≥3 proof is valid at d6,7 by directly checking b: at q3,a0, possible b≥1 have original l_Z=d−2+b but required b+1 extra image directions cost at least 2d−5 (and b=2 requires one more), exceeding l_Z. At q≥4,a0,b≤1 possible, each nonzero has two extra directions exceeding allowance. At q2,a0 possible b≤3, and each b≥1 has extra cost at least 2d−5 plus successive positive terms, exceeding l_Z=d−1+b at d6,7. The a1 q2 saturation and cyclic proof are unchanged. At q1, projected ρ_Z=d,l_Z>d is possible numerically only at d6 with l_Z7; Cartan one extra costs4>the budget2, impossible. With projected ρ_Z=d−1, the only extras at d6,7 that have enough Cartan budget are d6,l_Z=7 or10; both use e₂=1. On the common input hyperplane the restricted rank is4, quotient skew is respectively9 or15, leaving H′≤23 or20, whereas aggregate additional dimension would cost24. Its physical intersection dim≥m−1 has product in J_Z+4 of dim m+5, exactly minimal and containing J, contrary to pivot growth. Thus l_Z=d always.
+
+F565 q1 zero-image and all weighted band inequalities work even with m=n≥7: in the F438 partial support, (n−2)m−4n+3>m+2 already at n7,m7 (10>9). For the large-group D′=n−2 case use **min(g,m+n−3)** stable directions, hence conservative upper m+n−5 (strict). For D′=3 and m=n there is the tie 2(m−2)=m+n−4. Break it by the same F563 Krylov shift lemma: Z=w·<1,T,…,T^m>, P=w S_m, (S_i=sum_{j=0}^i T^jD). Initial dimension n, final m+n. A flat step gives T-invariant P and upper m−2, already below 2(m−2); otherwise every step adds exactly one, producing n−1 left shiftable directions, ≥m−2 right directions, and injectivity of the entrywise difference as no physical row can be supported on a single D′ group. This strictly beats the tied bound.
+
+In original ρ=n at m=n, the first map is an isomorphism: if H=d²−1 or d², the joint commutator image has dimension≤1 (same skew dual computation as F563 but square dimension n), so the linear span triangularizes by Omladič–Radjavi–Šivic Theorem 6, giving a common eigenline. Its aggregate rank1 gives p≥binom(n,2)>2n by F561, contradiction. At m=n+1 the first kernel is a line, so either low H endpoint under discussion supplies a physical rank≤1 vector, forcing p≥binom(n,2)>2n+1. For m≥n+2 old full-kernel threshold m−n−1 is positive, as needed. Thus the polar H=d²+1 endpoint transports down to the displayed widths; the improved finite-intersection limit B(n) now applies.
+
+Scope remains candidate. F565's original n≥9/m≥5n+threshold proof does not depend on these additional refinements; F568 inherits and strengthens the same method. The external splitting theorem is primary and its hypotheses apply separately to each connected finite point component. No claim for n<6 or n≥9 below this new width threshold.

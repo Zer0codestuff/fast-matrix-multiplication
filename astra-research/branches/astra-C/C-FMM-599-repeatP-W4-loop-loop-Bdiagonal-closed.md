@@ -1,0 +1,11 @@
+# C599 · Doppio P W4 e due cappi invertibile: B diagonale interamente esclusa
+
+Migliora C598: esclude sia due sia **una sola** entrata diagonale nel matching N di C591 (e qualunque altra occorrenza di B diagonale), senza valutare il ciclo misto direttamente.
+
+Supponi B diagonale, quindi G delle proiezioni interne tra K,L diagonale. Se R_K=R_L vale già C591. Altrimenti almeno una coppia di assi r_i,s_i è collineare: ordina la Gram complessiva in due blocchi per moduli, e usa che quattro vettori in sl₂ dim3 sono dipendenti. L'affermazione resta su C, perché la normale a ciascun piano interno nondegenere è nonisotropa e il quadrato della componente ortogonale deve essere zero nel modulo allineato. Il modulo interno i ha dunque dimensione1, l'altro j dimensione2, e sono ortogonali tra loro. Le immagini Fourier di tutte le coordinate interne/esterne si separano per modulo (le covarianti da K,L e i loro blocchi Gram sono diagonali, C598). Quindi S_P, e in particolare la restrizione a V×W con V=R+X, W=R+Y, è a **blocchi separati** per i,j. Su V×W le due ordinarie Q scompaiono.
+
+Usa la ricostruzione delle gamme P-only C590. A sinistra, nelle coordinate su V, i tre vettori sono `−C₁+Z/t`, `C₂+t Z`, `−Z/t` a scale nonzero, con t finito nonzero. C_k è interamente nel modulo k, mentre Z (normale di R_K) è interamente nel modulo j (il modulo allineato i sta in R_K). **Uno solo** dei tre fattori sinistri vede il modulo i e la sua componente lì è nonzero. A destra, su W, la formula duale è dello stesso tipo con C′_k pure di modulo k e Z′ nel modulo j. Perciò **nessuno** dei tre fattori destri è puramente del modulo i: l'unico a vedere i ha anche la componente nonzero Z′ nel modulo j; gli altri due sono tutti in j.
+
+Ora la proiezione della matrice S_P|V×W sul solo modulo sinistro i è un unico prodotto nonzero (tutti e tre g(P) sono nonzero per i P-only), pertanto il suo fattore destro dovrebbe essere interamente nel modulo i, per la separazione a blocchi. Impossibile. Nessun bisogno di fare un'ipotesi sul matching tra le due stelle.
+
+**Residuo cappio-cappio invertibile:** il matching N deve essere puramente fuori diagonale, con uno o due posti; equivalentemente `(B⁻¹)_{ii}=h_i` e almeno un fuori diagonale nonzero. Gli scambiati e la carta di mappe esterne singolari non sono qui affrontati.

@@ -1,0 +1,12 @@
+nonzero degree in Y 1
+Y² coefficient 0
+Q1= 3*(-2*X*l*t + 2*X*l - 2*X*t**2 + 2*X*t + l*s + s)*(2*X*l**2*t**2 - 2*X*l**2 - 2*X*t**4 + 2*X*t**2 - 3*l**2*s*t - l**2*s + l*s*t**2 - l*s + s*t**2 + 3*s*t)/(4*(l - 1)*(l + 1)*(l + t)*(t - 1))
+discQ1= 9*X**2*t**2
+first jet= -3*(-2*X*l*t + 2*X*l - 2*X*t**2 + 2*X*t + l*s + s)*(2*X*l*t + 2*X*l - 2*X*t**2 - 2*X*t + l*s + s)/(4*(l - 1)*(l + 1))
+cross 0 1 -18*t*(-l + t)*(l + t)*(t - 1)*(t + 1)/((l - 1)*(l + 1))
+cross 0 2 9*t*(-l + t)*(t + 1)/(l - 1)
+cross 1 2 -9*t*(-l + t)*(l + 1)*(t + 1)/(2*(l - 1)*(l + t)*(t - 1))
+Q1 t=0: 3*(2*X*l + l*s + s)**2/(4*(l - 1)*(l + 1))
+jet 0 at Q1 t=0: 0
+F0 t=0 beta plane: (2*X*l + l*s + s)*(8*X**2*l**4 - 4*X**2*l**2 + 8*X*l**4*s + 2*X*l**3*s - 4*X*l**2*s + 2*X*l*s + 8*l**4*s**2 + l**3*s**2 - 14*l**2*s**2 + l*s**2 + 8*s**2)/(8*l*(l - 1)**2*(l + 1)**2)
+first derivative along s at t=0 double line: 3*X**2*l/(l + 1)

@@ -1,0 +1,15 @@
+# The residual m7 conic needs a zero divisor in its nine-space multiplication
+
+Follow-up to F558, hypothetical exact rational R60, no global lower. In the last physical H25 chart set B=J+I=D V, dim B=9, and P2=D B. Diagonal commutation in F558 shows P⊂P2, dim(P2/P)≤1, so dim P2≤14. The physical output image W(P2) is at most one line, and is exactly one because actual moments separate I. If D×B→P2 is nonsingular, the lower ≥6+9−1=14 gives equality, hence paired coordinate rays on full support (J⊂B) as in F421. This is impossible in both group cases.
+
+## At least 16 paired rays
+
+Vallès (base P^8, k=6) implies D is degree≤5 binary evaluation and B degree≤8 with fixed amplitudes. Take an affine node chart. The physical J7 has ≥2·7−10=4 T-shiftable right directions since B+TB has dimension≤10. Five consecutive left shifts give ≥20 independent output differences in W T ker W. All P=D J lies in a fixed-amplitude degree≤13 code, hence P+TP in degree≤14 dimension≤15; P has dimension13. This supplies upper dim ker W−13+2=7. No projective output quotient needed. Contradiction.
+
+## 14 or 15 paired rays
+
+The group partition is the left first-column projective partition and therefore independent of generic t. The physical right evaluations of J are proportional within each group because B has paired rays (unnormalize weights by the reference slotwise factors). The span of these *physical* paired pure rows has dimension p=13. Thus their group relations have dimension ≤2. The exact cross equation, separating each output covector, says that the grouped residue output vectors at a generic t span at most this relation dimension.
+
+Choose one generic right input independently for each of two suitable groups with residues (or fewer when rank lower); their polynomial output vectors span the whole generic residue image over the function field. The polynomial degree is at most two: within each moving left rank-two group use constant proportional scales, while for a stationary left line use its linear scalar factors. Coefficients of at most two such polynomial output vectors span a fixed physical output space of dimension≤6. Hence all generic residues die after projecting away that space. Restoration costs ≤12 length-two raw output coordinates (using a complement spanned by original output basis coordinates as in F402/F421). The lifted scheme with restoration has identically zero moments; F350 costs ≥2·6·7=84. Thus original R≥72>60. Generic assumptions over the function field are fine because the polynomial grouping comes from fixed original factors, and all selected rank/zero restrictions can be checked on the generic t.
+
+Thus any physical H25 conic survivor has a nonzero b∈B killed by some nonzero d∈D. Since D×J is physically nonsingular, b∉J. The residual chart is not globally excluded: the zero-divisor block must be handled without assuming normalization extends to B or that D·b stays in B. In general only D·b⊂P2 is known; F449's one-dimensional orbit argument for an invariant extended kernel cannot be applied directly.

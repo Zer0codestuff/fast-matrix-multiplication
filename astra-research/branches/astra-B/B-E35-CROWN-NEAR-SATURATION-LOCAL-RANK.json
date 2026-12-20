@@ -1,0 +1,57 @@
+{
+  "generic": {
+    "generic_gcd": "1",
+    "only_a_rank": 3,
+    "only_b_rank": 3
+  },
+  "cases": [
+    {
+      "l": 10,
+      "bound": 1,
+      "restricted_wedge": "Matrix([[x*(-10*m + x), x*(-10*m + x), x*(-10*m + x)/10, x*(-10*m + x)/10], [-y*(-10*m + y), -y*(-10*m + y), -y*(-10*m + y)/10, -y*(-10*m + y)/10], [-2*(5*m*x + 5*m*y + 4*x*y), -2*(5*m*x + 5*m*y + 4*x*y), -(5*m*x + 5*m*y + 4*x*y)/5, -(5*m*x + 5*m*y + 4*x*y)/5], [10*(10*m*x + 8*x*y + y**2), 10*(10*m*x + 8*x*y + y**2), 10*m*x + 8*x*y + y**2, 10*m*x + 8*x*y + y**2]])",
+      "generator_minors": [],
+      "x_nonzero_groebner": [],
+      "y_nonzero_groebner": []
+    },
+    {
+      "l": 11,
+      "bound": 2,
+      "restricted_wedge": "Matrix([[x*(-11*m + x), x*(-11*m + x), x*(-11*m + x)/11, x*(-11*m + x)/11], [-y*(-11*m + y), -y*(-11*m + y), -y*(-11*m + y)/11, -y*(-11*m + y)/11], [-11*m*x - 11*m*y - 9*x*y, -11*m*x - 11*m*y - 9*x*y, -(11*m*x + 11*m*y + 9*x*y)/11, -(11*m*x + 11*m*y + 9*x*y)/11], [11*(11*m*x + 9*x*y + y**2), 11*(11*m*x + 9*x*y + y**2), 11*m*x + 9*x*y + y**2, 11*m*x + 9*x*y + y**2]])",
+      "generator_minors": [],
+      "x_nonzero_groebner": [],
+      "y_nonzero_groebner": []
+    },
+    {
+      "l": 13,
+      "bound": 1,
+      "restricted_wedge": "Matrix([[x*(-13*m + x), x*(-13*m + x), x*(-13*m + x)/13, x*(-13*m + x)/13], [-y*(-13*m + y), -y*(-13*m + y), -y*(-13*m + y)/13, -y*(-13*m + y)/13], [-13*m*x - 13*m*y - 11*x*y, -13*m*x - 13*m*y - 11*x*y, -(13*m*x + 13*m*y + 11*x*y)/13, -(13*m*x + 13*m*y + 11*x*y)/13], [13*(13*m*x + 11*x*y + y**2), 13*(13*m*x + 11*x*y + y**2), 13*m*x + 11*x*y + y**2, 13*m*x + 11*x*y + y**2]])",
+      "generator_minors": [],
+      "x_nonzero_groebner": [],
+      "y_nonzero_groebner": []
+    },
+    {
+      "l": 14,
+      "bound": 2,
+      "restricted_wedge": "Matrix([[x*(-14*m + x), x*(-14*m + x), x*(-14*m + x)/14, x*(-14*m + x)/14], [-y*(-14*m + y), -y*(-14*m + y), -y*(-14*m + y)/14, -y*(-14*m + y)/14], [-2*(7*m*x + 7*m*y + 6*x*y), -2*(7*m*x + 7*m*y + 6*x*y), -(7*m*x + 7*m*y + 6*x*y)/7, -(7*m*x + 7*m*y + 6*x*y)/7], [14*(14*m*x + 12*x*y + y**2), 14*(14*m*x + 12*x*y + y**2), 14*m*x + 12*x*y + y**2, 14*m*x + 12*x*y + y**2]])",
+      "generator_minors": [],
+      "x_nonzero_groebner": [],
+      "y_nonzero_groebner": []
+    },
+    {
+      "l": 16,
+      "bound": 1,
+      "restricted_wedge": "Matrix([[x*(-16*m + x), x*(-16*m + x), x*(-16*m + x)/16, x*(-16*m + x)/16], [-y*(-16*m + y), -y*(-16*m + y), -y*(-16*m + y)/16, -y*(-16*m + y)/16], [-2*(8*m*x + 8*m*y + 7*x*y), -2*(8*m*x + 8*m*y + 7*x*y), -(8*m*x + 8*m*y + 7*x*y)/8, -(8*m*x + 8*m*y + 7*x*y)/8], [16*(16*m*x + 14*x*y + y**2), 16*(16*m*x + 14*x*y + y**2), 16*m*x + 14*x*y + y**2, 16*m*x + 14*x*y + y**2]])",
+      "generator_minors": [],
+      "x_nonzero_groebner": [],
+      "y_nonzero_groebner": []
+    },
+    {
+      "l": 17,
+      "bound": 2,
+      "restricted_wedge": "Matrix([[x*(-17*m + x), x*(-17*m + x), x*(-17*m + x)/17, x*(-17*m + x)/17], [-y*(-17*m + y), -y*(-17*m + y), -y*(-17*m + y)/17, -y*(-17*m + y)/17], [-17*m*x - 17*m*y - 15*x*y, -17*m*x - 17*m*y - 15*x*y, -(17*m*x + 17*m*y + 15*x*y)/17, -(17*m*x + 17*m*y + 15*x*y)/17], [17*(17*m*x + 15*x*y + y**2), 17*(17*m*x + 15*x*y + y**2), 17*m*x + 15*x*y + y**2, 17*m*x + 15*x*y + y**2]])",
+      "generator_minors": [],
+      "x_nonzero_groebner": [],
+      "y_nonzero_groebner": []
+    }
+  ]
+}

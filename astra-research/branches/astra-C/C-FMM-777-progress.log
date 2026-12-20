@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_p7_large_repeat_triplet_cube_rank4_constructive.py", line 70, in <module>
+    z=S.x if not a.complex else S.x[:n]+1j*S.x[n:];e=float(np.linalg.norm(rf(S.x)));Q,c,d=tensors(z,0);norm=float(np.max(np.linalg.norm(Q,axis=2).prod(axis=1)))
+                                                                                          ^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_p7_large_repeat_triplet_cube_rank4_constructive.py", line 39, in tensors
+    ix=V if i==0 else E;A0=arow(c.get(len(ix)),ix);B0=arow(c.get(len(ix)),ix);g=arow(c.get(6),V)
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_p7_large_repeat_triplet_cube_rank4_constructive.py", line 19, in arow
+    z=np.zeros(9,dtype=v.dtype);z[ids]=v;return z
+                                ~^^^^^
+ValueError: shape mismatch: value array of shape (2,) could not be broadcast to indexing result of shape (4,)

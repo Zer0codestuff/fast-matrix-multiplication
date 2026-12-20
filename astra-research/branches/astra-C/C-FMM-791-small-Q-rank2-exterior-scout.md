@@ -1,0 +1,14 @@
+# C791 · Piccolo Q con H_Q rank2 puro esterno: unico residuo binario a S_Q rank1
+
+Contesto C787/C790, singleton P a proiezioni indipendenti. La proof C765 che la frontiera fisica x=x₀ o y=y₀ ha dimensione tre usa solo due fatti: gambe Q-active nulle su R e rank S_Q=2. Vale quindi anche se raw Q ha dim2 o viene da binaria. E rank S_Q≤2 ogni volta che raw Q esterno: gli a,b Q-active muoiono su R, ma S_P ha rango3 su R e occorrono ≥3 P-only. H_Q rank2 implica inoltre rank S_Q≥1 (se S_Q=0, H_Q=β_Q avrebbe gambe entrambe pure esterne e la relativa formula non sarebbe di tipo Q tripla o binaria con wedge vero: nella tripla i due supporti coincidono, nella binaria l'intersezione contiene v).
+
+Se rank S_Q=1, la disuguaglianza dei supporti applicata a β_Q,H_Q forza somma delle intersezioni pure ≥3. Uno dei due supporti H_Q è quindi interamente Y* (sinistro) o X* (destro). La tripla+cubo rank2 non può: i due supporti sono lo stesso piano, e le covarianti da y₀,x₀ lo rendono span(a∈X*,b∈Y*). A dualità (trasposizione fisica e inversione dell'ordine) rimane binaria con H_Q=f⊗v+v⊗g+v⊗v, f,v in Y*, e g con parte Y* proporzionale a v perché il supporto destro contiene una retta X pura.
+
+Da H_Q(·,x₀)=β_Q(·,x₀) segue che v è proporzionale a y↦y x₀. Da H_Q(y₀,·)=β_Q(y₀,·) segue v(y₀)≠0 e x₀,y₀ sono fisicamente accoppiati. Scegli come in C782 h=x_H, k=y_H, x=x_S,y=y_S; riscalando h,k reciprocamente normalizza v=k*. Quindi
+`f=τ y*−(η+1)k*, g=h*+η k*, S_Q=y*⊗(x*−τ k*)`, τ≠0. Dalla cubica pura k³ (a_i(k)=0, singleton P spento) si ottiene η²+η+1/3=0. I raw Q completi sono le tre rotazioni di f⊗v⊗g meno v³.
+
+Sottratta λ S_Q da S_P, il complemento di Schur sul 4D esterno ha già riga h*(output y_H) nonzero e senza colonne S. Essendo rango1 (quattro P-only, 3D interno invertibile dal solito circuito α·β=1), tutte le colonne S sono zero. Di fatto resta `(h*+λτ y*)⊗k*`. Si ricava **lo stesso** H effettivo e lo stesso Gram C788, e rispetto a C788 cambia soltanto `a_i(y)=λ a_i(r_u)+λτ a_i(h)` per le quattro P-only. Per il nuovo blocco a una rotazione, le prime direzioni sono `x−λr_v,y+r_u,h`, le seconde `x+r_v,y−λr_u−λτh,k`.
+
+L'identità su k e due volte x+r_v dà φ(r_v)=0; su h e due volte y+r_u dà ψ(r_u)=0. Gli stessi ordini con i due generatori distinti danno g₀(k)=−λu_b, g₀(h)=−λv_c, con r_u superiore e r_v inferiore. Le cubiche pure sui quattro generatori hanno raw Q e quinta ordinaria nulle; nella nuova seconda direzione col tilt h l'unico termine fisico potenziale è un multiplo di ψ(r_u)=0. Dunque si ottengono le stesse radici raw, orientamenti e Gram effettivo di C789/C790. Le cubiche miste danno come prima `g₀(x)=0,g₀(r_v)=−d_v−λκ²`; sul secondo generatore con tilt compare il vero termine addizionale −λτ v_c xy² (cubico /3). Questo impone `g₀(y)=−λτ v_c,g₀(r_u)=−d+λbκ²+λτ v_c`.
+
+La carta è esattamente normalizzata, non ancora esclusa. Le altre carte Q con covariante interna restano (binaria rank2, tripla raw3 di C766).

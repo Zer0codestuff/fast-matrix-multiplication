@@ -1,0 +1,71 @@
+det system 0
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_double_triplet_pencil_pureY_sixth_weights.py", line 10, in <module>
+    V=[f(z.subs(S)) for z in [x1,x2,x3,y1,y2,y3]];print('weights',V,flush=True)
+       ^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_double_triplet_pencil_pureY_sixth_weights.py", line 5, in f
+    def f(z):return D.to_sympy(expr_to_frac(z,D,b))
+                               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_double_triplet_pencil_algebraic_util.py", line 9, in expr_to_frac
+    z=cancel(z,extension=sqrt(-3));N,D=z.as_numer_denom();N=Poly(N,var,extension=sqrt(-3));D=Poly(D,var,extension=sqrt(-3));r=d.field.ring
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 190, in __new__
+    return cls._from_expr(rep, opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 320, in _from_expr
+    return cls._from_dict(rep, opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 267, in _from_dict
+    rep[monom] = domain.convert(coeff)
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 456, in convert
+    return self.from_sympy(element)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/domains/algebraicfield.py", line 369, in from_sympy
+    return self(to_number_field(a, self.ext).native_coeffs())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/numberfields/subfield.py", line 510, in to_number_field
+    coeffs = field_isomorphism(root, theta)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/numberfields/subfield.py", line 239, in field_isomorphism
+    return field_isomorphism_factor(a, b)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/numberfields/subfield.py", line 140, in field_isomorphism_factor
+    _, factors = factor_list(a.minpoly, extension=b)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6641, in factor_list
+    return _generic_factor_list(f, gens, args, method='factor')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6379, in _generic_factor_list
+    cp, fp = _symbolic_factor_list(numer, opt, method)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6312, in _symbolic_factor_list
+    poly, _ = _poly_from_expr(base, opt)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 4650, in _poly_from_expr
+    poly = expr.__class__._from_poly(expr, opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 310, in _from_poly
+    rep = rep.set_domain(domain)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polytools.py", line 559, in set_domain
+    return f.per(f.rep.convert(opt.domain))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polyclasses.py", line 245, in convert
+    return f._convert(dom)
+           ^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/polyclasses.py", line 1299, in _convert
+    return f._new(dmp_convert(f._rep, f.lev, f.dom, dom), dom, f.lev)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/densebasic.py", line 564, in dmp_convert
+    return dup_convert(f, K0, K1)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/densebasic.py", line 541, in dup_convert
+    return dup_strip([ K1.convert(c, K0) for c in f ])
+                       ^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 409, in convert
+    return self.convert_from(element, base)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 401, in convert_from
+    raise CoercionFailed("Cannot convert %s of type %s from %s to %s" % (element, type(element), base, self))
+sympy.polys.polyerrors.CoercionFailed: Cannot convert 1 of type <class 'sympy.polys.fields.FracElement'> from ZZ(c) to QQ<sqrt(3)*I>

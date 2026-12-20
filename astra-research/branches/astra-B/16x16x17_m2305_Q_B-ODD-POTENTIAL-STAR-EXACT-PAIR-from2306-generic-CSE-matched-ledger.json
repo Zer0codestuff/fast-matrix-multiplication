@@ -1,0 +1,53 @@
+{
+  "shape": [
+    16,
+    16,
+    17
+  ],
+  "products": 2305,
+  "results": [
+    {
+      "mode": 1,
+      "rank": 2305,
+      "linear": 39336,
+      "counts": [
+        {
+          "A": 11580,
+          "S": 2222
+        },
+        {
+          "A": 10337,
+          "S": 1858
+        },
+        {
+          "A": 11717,
+          "S": 1622
+        }
+      ],
+      "tape": "16x16x17_m2305_Q_B-ODD-POTENTIAL-STAR-EXACT-PAIR-from2306-generic-cse1-live-tape-lane-adjoint.json.gz"
+    },
+    {
+      "mode": 2,
+      "rank": 2305,
+      "linear": 31353,
+      "counts": [
+        {
+          "A": 8129,
+          "S": 2048
+        },
+        {
+          "A": 7903,
+          "S": 2052
+        },
+        {
+          "A": 9665,
+          "S": 1556
+        }
+      ],
+      "tape": "16x16x17_m2305_Q_B-ODD-POTENTIAL-STAR-EXACT-PAIR-from2306-generic-cse2-live-tape-lane-adjoint.json.gz"
+    }
+  ],
+  "certificate": "16x16x17_m2305_Q_B-ODD-POTENTIAL-STAR-EXACT-PAIR-from2306-certificate.json",
+  "seconds": 128.81622954201885,
+  "scope": "same modes1/2 exact generic input+CSE pipeline and exact output lane compiler, same explicit holes, independently replayed every live rational factor; no timing claim"
+}

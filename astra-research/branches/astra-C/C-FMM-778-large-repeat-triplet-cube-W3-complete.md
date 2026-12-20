@@ -1,0 +1,19 @@
+# C778 · Chiusura completa del grande P ripetuto dalla tripla e dal cubo
+
+Completa il profilo p7 F2 split h_out=1, **tripla+cubo al nodo grande P e tripla singleton al Q piccolo**, sopra C. W_P≤2 chiuso C646/C772. Per W_P3, C773/C775 danno necessariamente rankS_P=4, due Q-active (un misto, un Q-only), due proiezioni raw P esterne di rank1 con **rango congiunto2**, e n∈K∩L comune semisemplice Γ=δ=1. In `D_s=n^⊥` a dim6 vale la slice pura `S_n−S_P=β_{n−P}=−2 β_-` di rango2; il Q-only ha coefficiente zero in essa (C773). Qui β_-,β_+ sono i due blocchi fisici di rango2 associati agli autovalori −1,+1 di n sulla 2×2, e `β_P=β_-+β_+` su D_s.
+
+## La slice pura coincide esattamente col blocco ordinario −
+
+I cinque fattori ordinari restano indipendenti in D_s (tutti annullano n). I quattro P-active sono normalizzati con g_i(P)=1; due di essi partecipano a β_- con coefficienti λ_i=−(g_i(n)−1)/2 nonzero. Considera il pencil ordinario `S_P+t β_-`. In basi ordinarie diagonali il suo rango scende sotto 4 ai valori `t=−1/λ_i` (il Q-only ha coefficiente zero ovunque).
+
+D'altro lato `S_P+tβ_-=(β_+ +(1+t)β_-)−H_P|D_s`. Per t≠−1 la parte fisica ha rango4, con supporti `A_phys=R'^*+X*`, `B_phys=R'^*+Y*`. Il raw dopo rimuovere n usa precisamente i due Fourier (rank H=2), con supporto comune W_F di dimensione2. Le sue intersezioni con A_phys e B_phys hanno entrambe dim1: il suo supporto proietta nontrivialmente su ciascuna ala (e tutta l'ala fornisce rango1 per volta). Pertanto la disuguaglianza di supporti di C767 dà `rank(S_P+tβ_-)≥4+2−1−1=4` **per ogni t≠−1**. Così λ_i=1 per entrambi, cioè le due dyadi ordinate di S_P che partecipano a n−P sommano **esattamente β_-**, non una sua versione con pesi differenti.
+
+## Il blocco ordinario + e la traccia incrociata
+
+Le due rimanenti P-active hanno somma `S_+=β_+−H_P|D_s`, a rango2. I supporti di β_+ sono `A_+=(r₁₂*,x_+*)`, `B_+=(r₂₁*,y_+*)` (le due unità interne dipendono dalla convenzione, le ali sono quelle +). Dalla stessa disuguaglianza `2≥2+2−dim(A_+∩W_F)−dim(B_+∩W_F)` segue che ciascuna intersezione è una retta: al più1 ciascuna perché W_F ha rispettivamente parte nonzero in Y e X. Sono **distinte**: se coincidessero sarebbero puramente interne (A_+∩B_+=0 su R' 2D con le due unità opposte), e in ogni caso non vi è retta pura interna in W_F perché il rango esterno congiunto è 2. Quindi `W_F=(A_+∩W_F)⊕(B_+∩W_F)`, e tutte le raw P annullano le ali −. Inoltre S_+ ha supporti contenuti in A_+,B_+, così i due P-active rimasti hanno entrambe le gambe nel proprio settore +; i primi due sono entrambi nel settore −, dalla purezza di β_-.
+
+Il **misto** è uno di questi quattro P-active, e anche Q-active, perciò le sue due gambe sono puramente esterne e nella **stessa ala propria**: X_±×Y_±. Le due assi del singleton Q devono essere questo stesso paio (intersezioni esterne fisiche di S_Q con X a sinistra e Y a destra); nel blocco locale della slice Q, rango complessivo2 e dyade mista puramente forward implicano che l'unico Q-only sia esattamente il reverse dell'altro asse. Infatti, come C771/C776: S_Q è somma della reverse sull'altro tipo più la matrice locale 2×2; il misto è una dyade forward pura, quindi sottrarlo deve lasciare una sola dyade reverse sull'altro asse. In particolare il Q-only non può contribuire in orientamento positivo R',X,Y.
+
+Ora scegli `r=E₂₁∈R'`, `x=x_+`, `y=y_-`: il vero `T(r,x,y)=y r x` è nonzero. Nessuna ordinaria P-active sopravvive: a|Y e b|X sono zero per i due settori fisici, e la sola orientazione rimasta a(x)b(y)g(r) è una coppia **incrociata**. Q-only è reverse puro; raw singleton Q muore su r. Raw P muore su y, asse −. Contraddizione.
+
+Quindi **tutto il nodo grande ripetuto da tripla+cubo** è escluso su C, incluso W_P3; prima C640 aveva escluso binaria+cubo, C764 doppia tripla P. Resta il nodo piccolo Q ripetuto dall’eccezione+cubo, e restano altre firme rank22 generali. Nessuna affermazione globale di impossibilità rank22.

@@ -1,0 +1,28 @@
+1 0 {'A': 8402, 'S': 1652} 2.8013944170088507
+1 1 {'S': 3130, 'A': 11235} 8.341852749988902
+1 2 {'A': 8978, 'S': 1836} 11.45473179203691
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_triangle_star_matched_fully_generic_CSE.py", line 35, in <module>
+    if __name__=='__main__':run(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_triangle_star_matched_fully_generic_CSE.py", line 31, in run
+    source_audit(tape);adjoint(tape);rev=tape.removesuffix('.json.gz')+'-lane-adjoint.json.gz';reverse_audit(rev);D=json.load(gzip.open(rev,'rt'))
+    ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/audit_E35_compiled_tape.py", line 47, in run
+    linear=sum(sum(ops.values())for _,ops,_ in Z)+rank-Z[2][2];assert linear==J['linear']
+                                                                      ^^^^^^^^^^^^^^^^^^^
+AssertionError
+1 0 {'A': 11580, 'S': 2222} 6.458214042009786
+1 1 {'S': 2896, 'A': 10337} 11.586299791990314
+1 2 {'A': 9862, 'S': 1832} 15.611570374981966
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_triangle_star_matched_fully_generic_CSE.py", line 35, in <module>
+    if __name__=='__main__':run(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_triangle_star_matched_fully_generic_CSE.py", line 31, in run
+    source_audit(tape);adjoint(tape);rev=tape.removesuffix('.json.gz')+'-lane-adjoint.json.gz';reverse_audit(rev);D=json.load(gzip.open(rev,'rt'))
+    ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/audit_E35_compiled_tape.py", line 47, in run
+    linear=sum(sum(ops.values())for _,ops,_ in Z)+rank-Z[2][2];assert linear==J['linear']
+                                                                      ^^^^^^^^^^^^^^^^^^^
+AssertionError

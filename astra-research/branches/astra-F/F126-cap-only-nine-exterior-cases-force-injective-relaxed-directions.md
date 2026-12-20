@@ -1,0 +1,29 @@
+# F126 — complete rank-two relaxed-direction exclusion on the nine cap-only cases
+
+**Scope.** The nine F125/F123 geometry representatives of the universal binary, independently gauged nested Strassen² q4,k9 minimum that admit only code 13; they represent 1,512 physical footprints. The relaxed projection is injective on the three-dimensional affine-cap direction subgroup. This neither closes q4,k9 nor gives an integer rank48 construction.
+
+## Why the rank-two test is necessary
+
+By F125 the nine left and nine right endpoints are each pairwise distinct and the relaxed direction rank is at least two. If it is two, its one-dimensional kernel has direction delta. The eight distinct cap classes split into four relaxed fibers of two classes. Pick one endpoint from each true class. The within-fiber sums `A0,A1,A2,A3` are genuine rank-two matrices in W* (the relaxed native pairspace). Use the alternate duplicated endpoint in its own fiber to obtain `A0'`, also rank two. All five matrices have the same **true** quotient class delta, so have the same actual native coset, even though their relaxed classes are zero as matrices. The two sums in the duplicate fiber share one physical exterior dyad.
+
+The native differences `A0+A0'` and `A0+Ai` for i=1,2,3 are four independent binary relations on the nine literal endpoints, by their supports. F106 identifies the five-dimensional formal kernel with the selected incidence code; the raw ten-bit patterns of the five matrices lie in a single affine incidence coset with affine rank at least four. The difference `A0+A0'` must have the unique allowed nonzero rank-two incidence ell of this footprint. This independence does not require the nonempty leaves to be consecutive: exact packing uses their ascending physical indices and ascending output masks within each.
+
+## Exhaustive check (including physical ends)
+
+1. `strassen_nested_quota4_nine_cap_fiber_input.py` recomputes all possible three occupied inner gauges by exact zero-augmented-residue duplicate pairs. There are exactly 2,160 gauge triples. Any feasible actual duplicate is in this atlas by F77 and has one of these triples; the 36 choices per unoccupied leaf are not narrowed at this step.
+2. The complete F99 rank-two W* atlas contains 2,069,925 matrices. On each of the three possible occupied outer lines it projects to exactly 319,726 block triples. For every candidate gauge tuple, `strassen_nested_quota4_nine_cap_fiber_bounds.cpp` buckets by the three literal native residues and the raw trace's incidence coset. Each bucket stores a mask of the 32 translated incidence words. A surviving bucket must contain words separated by ell and have affine rank at least four. Exactly 156 of the 2,160 gauge tuples survive, in 216 buckets. The projection forgets unoccupied leaves and actual endpoint pairs, hence is only a necessary filter.
+3. `strassen_nested_quota4_nine_cap_fiber_refine.cpp` restores all seven blocks (1,464 full matrix occurrences) and enumerates all three unordered two-dyad factorizations of every rank-two matrix over F2. It joins duplicate-fiber candidates via their shared literal endpoint and difference ell. The four unoccupied leaves are handled by exact gauge membership on each matrix difference with the first; their bitsets are intersected when choosing the three other fibers. Requiring that no physical factor repeats, that all four actual relaxed endpoint labels are distinct and XOR to zero, and that the four incidence differences are independent is necessary. It is not assumed that such partial checks suffice for a solution. Exactly 36 literal shared-end anchors reach the DFS, 1,404 search nodes, **zero** complete four-fiber cores (thus the optional final fifth-incidence test is unused). Zero budget cutoffs and no cases left at rank two.
+
+Replay in `class-seeds/arbitrary-single/`:
+
+```sh
+python3 -B strassen_nested_quota4_nine_cap_fiber_input.py >strassen_nested_quota4_nine_cap_fiber_input.replay
+cmp strassen_nested_quota4_nine_cap_fiber_input.replay strassen_nested_quota4_nine_cap_fiber_bounds_m0.in
+for p in bounds refine; do clang++ -O3 -std=c++17 strassen_nested_quota4_nine_cap_fiber_$p.cpp -o strassen_nested_quota4_nine_cap_fiber_$p.run; done
+./strassen_nested_quota4_nine_cap_fiber_bounds.run strassen_nested_quota4_rank2_outer_all_m0.txt strassen_nested_quota4_nine_cap_fiber_bounds_m0.in <strassen_nested_quota3_minimal_rank2_rectangle_m0.in >strassen_nested_quota4_nine_cap_fiber_bounds_m0.txt 2>strassen_nested_quota4_nine_cap_fiber_bounds_m0.log
+./strassen_nested_quota4_nine_cap_fiber_refine.run strassen_nested_quota4_rank2_outer_all_m0.txt strassen_nested_quota4_nine_cap_fiber_bounds_m0.in strassen_nested_quota4_nine_cap_fiber_bounds_m0.txt 5000000 <strassen_nested_quota3_minimal_rank2_rectangle_m0.in >strassen_nested_quota4_nine_cap_fiber_refine_m0.txt 2>strassen_nested_quota4_nine_cap_fiber_refine_m0.log
+```
+
+The SAT flag `--capinjective` compiles the seven zero-image exclusions. The remaining injective (direction rank three) case stays open unless the corresponding exact SAT/endpoint replay terminates negatively.
+
+An independently written Python checker (`strassen_nested_quota4_nine_cap_fiber_verify.py`) replays the second stage's 216 complete hard buckets, constructs all factorizations by **column** bases rather than C++ row pivots, directly verifies all 16 outer sections and raw incidence differences, and tries all distinct relaxed-fiber triples under the exact four-gauge intersection. It confirms 1,464 full matrix occurrences, 36 shared anchors and zero survivors. To generate its small replay input, pass `strassen_nested_quota4_nine_cap_fiber_refine_m0.buckets` as an extra positional argument to the C++ driver. Discard the explicitly marked layout-failed historical ledgers: an initially inverted nibble convention changed the DFS node count, so only corrected replay plus the independent checker are used here.

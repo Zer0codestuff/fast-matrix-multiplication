@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a738_critical_scalar_matrix_enumeration.py", line 110, in <module>
+    rows=[(raw>>(i*e))&((1<<e)-1)for i in range(d)]
+                   ^
+NameError: name 'e' is not defined. Did you mean: 'E'?

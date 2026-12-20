@@ -1,0 +1,135 @@
+{
+  "shape": [
+    16,
+    16,
+    16
+  ],
+  "V": [
+    1
+  ],
+  "W": [
+    2,
+    3,
+    4
+  ],
+  "native_rank": 2174,
+  "cut_angles": 48,
+  "face_count": 6,
+  "local_tail": 48,
+  "before_compression": 2138,
+  "old_rank": 2174,
+  "new_rank": 2138,
+  "folded_cross_moments": true,
+  "both_compressions": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "additional_rebates": 12,
+  "updated_receivers": 36,
+  "recipient_unavailable": [],
+  "physical": {
+    "archive": "16x16x16_m2138_Q_B-E35-OPPOSITE-BIFLAG-VWW-NONLOCAL-m1-l3-fullguard-v5-adapt.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2138,
+      "nonzeros": 208974,
+      "hole_coordinates": [
+        0,
+        0,
+        0
+      ],
+      "denominator": 341397504,
+      "bound": 5403914514432,
+      "equations": 16777216,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "1382c4ae440b58d8b0d857fb140293997378e1d85f2083768cd7f23b72dacd55"
+  },
+  "baseline": {
+    "archive": "16x16x16_m2174_Q_B-E35-OPPOSITE-BIFLAG-VWW-LOCAL-m1-l3-fullguard-v5-adapt.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2174,
+      "nonzeros": 212526,
+      "hole_coordinates": [
+        0,
+        0,
+        0
+      ],
+      "denominator": 341397504,
+      "bound": 5417570414592,
+      "equations": 16777216,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "c9f581d37d30a0d8ba2e5c9d9495d15f0e9ba3b275897629e46333f713c8c578"
+  },
+  "masks": [
+    [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      17,
+      33,
+      49,
+      65,
+      81,
+      97,
+      113
+    ],
+    [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      17,
+      33,
+      49,
+      65,
+      81,
+      97,
+      113
+    ],
+    [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      17,
+      33,
+      49,
+      65,
+      81,
+      97,
+      113
+    ]
+  ],
+  "scope": "same literal cyclic masks, strongest completed common-leg local face baseline plus same global compressor; no unmasked frontier claim"
+}

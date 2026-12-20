@@ -1,0 +1,30 @@
+{'archive': '3x4x7_m63_Q_B-C-lower76-CSTAR-MIXED-d17-DPS63.txt.gz', 'sha256_uncompressed': '3b6fd563b2cf80adb84757cefd008753ee8ae194d204455181f23b69a7285db1', 'verification': {'shape': [3, 4, 7], 'active': 63, 'clearing_D': 4, 'bound': 250, 'Brent': 7056, 'violations': 0, 'updates': 2877, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.00190562}, 'seconds': 0.014882625022437423}
+{'archive': '4x4x7_m85_Q_B-C-lower76-CSTAR-CAP96-PUBLIC-local-pinned.txt.gz', 'sha256_uncompressed': 'ead307a177fb2833d287f82322cf2655c79886f3325df39d746ba03670b65593', 'verification': {'shape': [4, 4, 7], 'active': 85, 'clearing_D': 1, 'bound': 86, 'Brent': 12544, 'violations': 0, 'updates': 2262, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.00245162}, 'seconds': 0.011165374948177487}
+{'archive': '4x6x7_m123_Q_B-C-lower76-CSTAR-CAP96-PUBLIC-local-pinned.txt.gz', 'sha256_uncompressed': '55ccc88473c66a55c424c6d7dd9f1de78e34efa610e046b37ce159603df03372', 'verification': {'shape': [4, 6, 7], 'active': 123, 'clearing_D': 1, 'bound': 124, 'Brent': 28224, 'violations': 0, 'updates': 15174, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.00268225}, 'seconds': 0.01215704099740833}
+{'archive': '8x19x35_m3181_Q_B-C-lower76-CSTAR-CAP96-MIXED-d17-ordinary-macro-R3181.txt.gz', 'sha256_uncompressed': '7a37076c1f1c966533fae9646252ab64a7cff2c71bde6a14e03ffcaba2a78679', 'verification': {'shape': [8, 19, 35], 'active': 3181, 'clearing_D': 4, 'bound': 12506, 'Brent': 28302400, 'violations': 0, 'updates': 3162690, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.0421233}, 'seconds': 0.05748987500555813}
+nested (8, 19, 35) 3181 8x19x35_m3181_Q_B-C-lower76-CSTAR-CAP96-MIXED-d17-ordinary-macro-R3181.txt.gz
+{'archive': '8x35x18_m2949_Q_B-C-lower76-CSTAR-MIXED-d17-grouped-macro-R2949.txt.gz', 'sha256_uncompressed': '2c3283a27c417050608a126bfa4d5d29c7d7cf9bb6b3a00d997bbeac8aaa7237', 'verification': {'shape': [8, 35, 18], 'active': 2949, 'clearing_D': 4, 'bound': 33838, 'Brent': 25401600, 'violations': 0, 'updates': 29211949, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.108574}, 'seconds': 0.1256301249959506}
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_Cstar_mixed_d17_macro_split.py", line 97, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_Cstar_mixed_d17_macro_split.py", line 69, in run
+    Q,sha=open_source(q,url)
+          ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_E35_Cstar_cap96_nested.py", line 18, in open_source
+    if not p.is_file():p.write_bytes(urllib.request.urlopen(url,timeout=18).read())
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 499, in open
+    req = Request(fullurl, data)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 318, in __init__
+    self.full_url = url
+    ^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 344, in full_url
+    self._parse()
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 373, in _parse
+    raise ValueError("unknown url type: %r" % self.full_url)
+ValueError: unknown url type: '5409bc96ac7af970e59cacd66c7bc1a17c6e843fr15/8x19x26-r2389.json'

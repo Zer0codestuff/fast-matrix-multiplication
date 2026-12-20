@@ -1,0 +1,368 @@
+{
+  "shape": [
+    36,
+    47,
+    45
+  ],
+  "rank": 35689,
+  "prior": 35764,
+  "saving": 75,
+  "widths": [
+    [
+      24,
+      12
+    ],
+    [
+      24,
+      23
+    ],
+    [
+      21,
+      24
+    ]
+  ],
+  "source": "Strassen",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        24,
+        24,
+        24
+      ],
+      "shape_in_archive": [
+        24,
+        24,
+        24
+      ],
+      "rank": 6401,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/24x24x24_m6401_Q_B-EVEN-LITA-OUTER-Strassen-36x47x45-slot0.txt.gz",
+      "source_hash": "53e0c1cfb3d80fcc8f8c9332ed114f0ba6a5cd63fd871c60f7750d064e016f51",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [
+          573,
+          574,
+          575
+        ],
+        "2": [
+          516,
+          517,
+          518,
+          519,
+          520,
+          521,
+          522,
+          523,
+          524,
+          525,
+          526,
+          527,
+          540,
+          541,
+          542,
+          543,
+          544,
+          545,
+          546,
+          547,
+          548,
+          549,
+          550,
+          551,
+          564,
+          565,
+          566,
+          567,
+          568,
+          569,
+          570,
+          571,
+          572,
+          573,
+          574,
+          575
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          24,
+          24,
+          24
+        ],
+        "rank": 6401,
+        "nonzeros": 719379,
+        "hole_coordinates": [
+          -1,
+          573,
+          516
+        ],
+        "denominator": 1241982720000,
+        "bound": 243990896561280000,
+        "equations": 191102976,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        12,
+        24,
+        21
+      ],
+      "shape_in_archive": [
+        12,
+        21,
+        24
+      ],
+      "rank": 3400,
+      "source": "12x21x24_m3400_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz",
+      "source_hash": "8235a2d6c6abb61e9bf9e4f69da3591462cbcc4ca4105255b08713f7a8daf814",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        24,
+        24,
+        24
+      ],
+      "shape_in_archive": [
+        24,
+        24,
+        24
+      ],
+      "rank": 6476,
+      "source": "../astra-E/24x24x24_m6476_Q_even_F07S-inner-LITA.txt.gz",
+      "source_hash": "1ea235533a7c984a3c13b5bd17e33b00bce345ee5e5ec4e63a16c6630f33d3a7",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        12,
+        23,
+        21
+      ],
+      "shape_in_archive": [
+        12,
+        21,
+        23
+      ],
+      "rank": 3230,
+      "source": "../astra-E/12x21x23_m3230_Q_F46-Orly-public.txt.gz",
+      "source_hash": "d9c52eea40c06ef1b9386b094832ed6565aed4385b95d2001be43d12bc21e4a4",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        24,
+        23,
+        24
+      ],
+      "shape_in_archive": [
+        23,
+        24,
+        24
+      ],
+      "rank": 6392,
+      "source": "../../../.local/primary/23x24x24_m6392_Q.txt.gz",
+      "source_hash": "3b9574e00ad6b770f11aa2e81944d1ea7729f699a419aa4bed52904be743bad1",
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        12,
+        24,
+        24
+      ],
+      "shape_in_archive": [
+        12,
+        24,
+        24
+      ],
+      "rank": 3800,
+      "source": "12x24x24_m3800_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz",
+      "source_hash": "fcfc79f97d4503998dbba312ba5d50b1f9a340ed067250a1673f77b76cb8d3aa",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        24,
+        23,
+        21
+      ],
+      "shape_in_archive": [
+        21,
+        23,
+        24
+      ],
+      "rank": 5990,
+      "source": "21x23x24_m5990_Q_B-EVEN-STAR-BLOCK-SUM.txt.gz",
+      "source_hash": "fb3ed851ad18b1771d0ad86244bdafeac1fb2f03029cbddca64c0192a86a7497",
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 4860,
+  "seconds": 5.552330749982502,
+  "exact_inventory": "B-EVEN-36x47x45-STAR-EXACT-INVENTORY.json",
+  "normal_exact_verification": [
+    {
+      "archive": "12x21x24_m3400_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz",
+      "verification": "12x21x24_m3400_Q_B-EVEN-STAR-PUBLIC-KRONECKER.verify.log",
+      "shape": [
+        12,
+        21,
+        24
+      ],
+      "rank": 3400,
+      "nonzeros": 261504,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 64,
+      "bound": 217664,
+      "equations": 36578304,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "../astra-E/24x24x24_m6476_Q_even_F07S-inner-LITA.txt.gz",
+      "verification": "../astra-D/audit_E_F12S_leaf_24x24x24_m6476_verify_exact.json",
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "active": 6476,
+      "clearing_D": 6209913600000,
+      "bound": 314731141135488000,
+      "Brent": 191102976,
+      "violations": 0,
+      "updates": 99850380,
+      "backend": "direct compressed FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.815153
+    },
+    {
+      "archive": "../astra-E/12x21x23_m3230_Q_F46-Orly-public.txt.gz",
+      "verification": "../astra-E/F46-ALL-LEAVES-EXACT.log",
+      "shape": [
+        12,
+        21,
+        23
+      ],
+      "rank": 3230,
+      "nonzeros": 813392,
+      "denominator": 64,
+      "bound": 671939072,
+      "equations": 33593616,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "../../../.local/primary/23x24x24_m6392_Q.txt.gz",
+      "verification": "../astra-D/audit_D64_leaf_23x24x24_m6392_verify_exact.json",
+      "shape": [
+        23,
+        24,
+        24
+      ],
+      "active": 6392,
+      "clearing_D": 6209913600000,
+      "bound": 307145265929568000,
+      "Brent": 175509504,
+      "violations": 0,
+      "updates": 90229905,
+      "backend": "direct compressed FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.635473
+    },
+    {
+      "archive": "12x24x24_m3800_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz",
+      "verification": "12x24x24_m3800_Q_B-EVEN-STAR-PUBLIC-KRONECKER.verify.log",
+      "shape": [
+        12,
+        24,
+        24
+      ],
+      "rank": 3800,
+      "nonzeros": 460224,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 92160,
+      "bound": 1142999040,
+      "equations": 47775744,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "archive": "21x23x24_m5990_Q_B-EVEN-STAR-BLOCK-SUM.txt.gz",
+      "verification": "21x23x24_m5990_Q_B-EVEN-STAR-BLOCK-SUM.verify.log",
+      "shape": [
+        21,
+        23,
+        24
+      ],
+      "rank": 5990,
+      "nonzeros": 919171,
+      "denominator": 867268231901619939629568,
+      "bound": 2051637136713226522410295484622,
+      "equations": 134374464,
+      "violations": 0,
+      "block_trials": 3
+    }
+  ],
+  "old_portfolio": "B-EVEN-LITA-SHARED-STAR-MASK-OUTER-cap96-expanded2.json"
+}

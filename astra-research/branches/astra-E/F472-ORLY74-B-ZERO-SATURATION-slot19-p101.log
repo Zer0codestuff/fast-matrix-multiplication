@@ -1,0 +1,9 @@
+slot 19 prime 101 vars [2, 3, 4, 5, 6, 7, 8] stripped [(2, 6), (2, 9), (2, 11), (2, 13), (2, 13), (3, 15), (3, 16), (3, 25), (4, 70), (4, 75)] den (51422017416287688817342786954917203280710495801049370729644032, [(x8 - 1, 1), (x2 - x7 - 1, 1), (2*x2^2 - 4*x2*x3 - x2*x6 - x2*x7 + x2*x8 - 3*x2 + 2*x3^2 + 2*x3*x6 + x3*x7 - x3*x8 + x3 + x6 + x7 - x8 + 1, 1)]) 2.5896296669961885
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F472_orly74_A_locked_B_zero_ideals.py", line 42, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]),int(sys.argv[2]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F472_orly74_A_locked_B_zero_ideals.py", line 40, in run
+    print('complete',case,mod,out['unit'],[(p.total_degree(),len(p))for p in rs],time.perf_counter()-t,flush=True)
+                                            ^^^^^^^^^^^^^^
+AttributeError: 'PolyElement' object has no attribute 'total_degree'. Did you mean: 'tail_degree'?

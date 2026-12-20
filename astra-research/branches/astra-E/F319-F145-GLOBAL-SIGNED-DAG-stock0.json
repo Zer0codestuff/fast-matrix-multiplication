@@ -1,0 +1,190 @@
+{
+  "shape": [
+    12,
+    96,
+    82
+  ],
+  "products": 44753,
+  "ledger": {
+    "adds": 471645,
+    "scales": 24572
+  },
+  "orly74": "2x8x6_m74_Q_F300-3000-orly-leaf-0.txt.gz",
+  "stock_cap": 0,
+  "per_leg": [
+    {
+      "mode": 0,
+      "n": 1152,
+      "adds": 112218,
+      "scales": 10240,
+      "zeros": 0,
+      "raw_stages": [
+        [
+          [
+            "1029",
+            "a"
+          ],
+          64566
+        ],
+        [
+          [
+            "1029",
+            "s"
+          ],
+          4896
+        ],
+        [
+          [
+            "2960",
+            "a"
+          ],
+          22176
+        ],
+        [
+          [
+            "2960",
+            "s"
+          ],
+          864
+        ],
+        [
+          [
+            "950",
+            "a"
+          ],
+          19860
+        ],
+        [
+          [
+            "950",
+            "s"
+          ],
+          4480
+        ],
+        [
+          [
+            "outer",
+            "a"
+          ],
+          5616
+        ]
+      ],
+      "unpruned": 122458
+    },
+    {
+      "mode": 1,
+      "n": 7872,
+      "adds": 226927,
+      "scales": 8608,
+      "zeros": 0,
+      "raw_stages": [
+        [
+          [
+            "1029",
+            "a"
+          ],
+          74324
+        ],
+        [
+          [
+            "1029",
+            "s"
+          ],
+          2444
+        ],
+        [
+          [
+            "2960",
+            "a"
+          ],
+          76923
+        ],
+        [
+          [
+            "2960",
+            "s"
+          ],
+          3204
+        ],
+        [
+          [
+            "950",
+            "a"
+          ],
+          48080
+        ],
+        [
+          [
+            "950",
+            "s"
+          ],
+          2960
+        ],
+        [
+          [
+            "outer",
+            "a"
+          ],
+          27600
+        ]
+      ],
+      "unpruned": 235535
+    },
+    {
+      "mode": 2,
+      "n": 984,
+      "adds": 88731,
+      "scales": 5724,
+      "zeros": 0,
+      "raw_stages": [
+        [
+          [
+            "1029",
+            "a"
+          ],
+          32487
+        ],
+        [
+          [
+            "1029",
+            "s"
+          ],
+          3672
+        ],
+        [
+          [
+            "2960",
+            "a"
+          ],
+          35344
+        ],
+        [
+          [
+            "2960",
+            "s"
+          ],
+          2052
+        ],
+        [
+          [
+            "950",
+            "a"
+          ],
+          16490
+        ],
+        [
+          [
+            "outer",
+            "a"
+          ],
+          4410
+        ]
+      ],
+      "unpruned": 94455
+    }
+  ],
+  "dag": "F319-F145-GLOBAL-SIGNED-DAG-stock0.json.gz",
+  "raw_sha": "4ceefdff3bd5e8cfe3955be7a312e1ab3ed56480603a3ccf7cf26dc4531a4893",
+  "seconds": 5.120154583011754,
+  "scope": "Exact compositional execution of previously verified weighted tapes and blocked stencil under rational signed-alias hash-consing. Includes precise final C transposition add correction. Not a flattened hardware measurement."
+}

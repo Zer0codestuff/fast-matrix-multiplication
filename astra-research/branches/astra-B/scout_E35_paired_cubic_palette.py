@@ -3,6 +3,7 @@ from fractions import Fraction as F
 from pathlib import Path
 from math import comb
 from E35_lambda_ferrers_price import price as ferrers_price
+from E35_lambda_cubic_hybrid_price import price as hybrid_price
 import json,sys,time
 from scout_E35_A_C_biaggregate_outer import term as pterm,support,r1,RULES,winograd_certificate,rank_table,HERE,ROOT,read,check
 from scout_E35_double_staircase_outer_palette import fields
@@ -28,7 +29,30 @@ def candidate(V,U,refined=False):
             cur=base-D0
             if cur<best:best=cur;R=dict(leaf=K,native_axes=(s,a,b),d=d,u=u,B_width=q,C_width=2*u,C_rows=2*u,defects=2 if c2 else 1,rank=cur)
             break
+        if refined=='two-defect' and c2 and band(b,s,K[b]):
+            for w in range(1,min(d-2,band(b,s,K[b]))+1):
+              H=min(2*d-1,sum(band(b,s,j)>=w for j in range(1,K[b]+1)))
+              if not H:continue
+              cPrice=H*w+w*min(H,2*w)
+              for k in range(min(d-4,band(s,a,K[s])), -1,-1):
+                W0=min(d-1,band(s,a,K[s]-k+1))if k else 0
+                if W0<k:continue
+                share=min(k,w);cur=base-cPrice-k*(3*W0-1)+share
+                if cur<best:best=cur;R=dict(leaf=K,native_axes=(s,a,b),d=d,C_width=w,C_rows=H,A_width=W0,A_rows=k,shared=share,defects=2,rank=cur,new_mask='two-defect-F66-A-lambda')
         if refined and not c2:
+            if refined=='gamma0':
+                for u0 in range(3,min(d-1,band(b,s,K[b])//2)+1):
+                    if band(b,s,K[b]-u0+1)<2*u0:continue
+                    gain=2*d*u0+2*comb(u0,3)+3*u0*u0-4*u0-1-int(u0==d-1)
+                    if q:gain+=d*q-(u0-1)*min(q-1,u0-1)
+                    cur=base-gain
+                    if cur<best:best=cur;R=dict(leaf=K,native_axes=(s,a,b),d=d,u=u0,B_width=q,C_width=2*u0,C_rows=u0,defects=1,rank=cur,new_mask='gamma0-lower-cubic')
+            if refined=='hybrid':
+                for w0 in range(6,min(2*d,band(b,s,K[b]))+1):
+                    h0=sum(band(b,s,j)>=w0 for j in range(1,K[b]+1))
+                    for u0 in range(3,min(d-1,h0//2,w0//2)+1):
+                        Q0=hybrid_price(d,u0,h0,w0);cur=base-Q0['rebate']
+                        if cur<best:best=cur;R=dict(leaf=K,native_axes=(s,a,b),d=d,u=u0,B_width=0,C_width=Q0['guaranteed_width'],C_rows=Q0['guaranteed_height'],defects=1,rank=cur,new_mask='hybrid-cubic-lambda',hybrid=Q0)
             if refined=='ferrers' and band(b,s,K[b]):
                 W0=tuple(band(b,s,j)for j in range(1,K[b]+1));F0=ferrers_price(d,W0)
                 if F0:
@@ -49,6 +73,33 @@ def candidate(V,U,refined=False):
                     delta=d*W+(2*T+1)*w+2*w*w-2*(w==d-1);cur=base-delta
                     if cur<best:best=cur;R=dict(leaf=K,native_axes=(s,a,b),d=d,u=T,B_width=W,C_width=w,C_rows=W,defects=1,rank=cur,new_mask='lambda-only-plus-B')
     return K,R
+
+def two_defect_old(V,U):
+    K=tuple(min(max(U[i][a]for a,b in V[i]),max(U[i][b]for a,b in V[(i+2)%3]))for i in range(3));X=tuple(sorted(K))
+    n=X[-1];d=n//2
+    if n%2==0 or X[:2]!=(n-1,n-1) or d<5:return None
+    base=(8*d**3+54*d*d+76*d+9)//3-4*d*(d+1)-6*d-2;b=K.index(n);best=0
+    def band(k,j,t):
+        if j==(k+1)%3:h=max(U[j][y]for x,y in V[k]if U[k][x]>=t)
+        else:h=max(U[j][x]for x,y in V[j]if U[k][y]>=t)
+        return max(0,K[j]-h)
+    for s in range(3):
+      if s==b:continue
+      a=3-b-s;C=band(b,s,K[b]);U0=band(b,a,K[b]);best=max(best,d*C)
+      for w in range(1,min(d-2,C)+1):
+        H=min(2*d-1,sum(band(b,s,j)>=w for j in range(1,K[b]+1)));best=max(best,H*w+w*min(H,2*w))
+      for k in range(1,min(d-4,band(s,a,K[s]))+1):
+        W=band(s,a,K[s]-k+1)
+        for w in range(k,W+1):
+            stars=k*(3*w-1)+(k if w==d-1 else 0)if w<d else k*(3*d+1)+int(w>=d+1)
+            best=max(best,stars)
+            for v in range(1,C+1):
+                h=min(k,v) # both fixed suffixes; do not fictitiously disjoin
+                n0=stars+d*v-h*(w-1+int(w==d-1)if w<d else d)
+                if w<d and U0>w:
+                    u=U0-w;n0+=2*min(u,d)+int(u>=d)
+                best=max(best,n0)
+    return K,base-best
 
 def run(budget=4,refined=False,fullmatch=False):
  t0=time.monotonic();L=rank_table();S=json.loads((HERE/'B-E35-OUTER-RECTANGULAR-MASKS-sources.json').read_text());lib={r['file']:r for r in json.loads((ROOT/'.local/ref/renew/solven.json').read_text())['schemes']if r.get('file')}
@@ -90,6 +141,10 @@ def run(budget=4,refined=False,fullmatch=False):
             _,o,_=pterm(L,V,W)
             if refined:
                 _,Q0=candidate(V,W,False)
+                if refined in ('two-defect','hybrid','gamma0'):
+                    _,Q0=candidate(V,W,True)
+                    old2=two_defect_old(V,W)
+                    if old2:o=min(o,old2[1])
                 if Q0:o=min(o,Q0['rank'])
             n=min(o,J['rank'])if J else o;prices.append((o,n))
             if n<o:repairs.append(dict(term=i,**J))
@@ -101,5 +156,5 @@ def run(budget=4,refined=False,fullmatch=False):
     if e:print(f,len(A),e,z,count,elig,hit,round(time.monotonic()-t0,1),flush=True)
  V=[dict(sorted_shape=K,old=o,new=n,gain=o-n,**W)for K,(o,n,P,W)in base.items()if n<o];V.sort(key=lambda t:(-t['gain'],t['sorted_shape']))
  O=dict(placements=count,eligible=elig,formats=len(base),same_stencil_local_gains=hit,strict=len(V),wins=V,verified_sources=ok,seconds=time.monotonic()-t0,scope=('all placements matched with the same outer palette and old and new exact leaf prices; no literature-global claim' if fullmatch else 'same older partial/upper anchor and irregular A/B/C rankings; screened only placements with a slotwise winning paired cubic lemma; complete full-shape claims still require stronger same-shape old replay'))
- (HERE/f'B-E35-C-{"FERRERS" if refined=="ferrers" else "REFINED-V3" if refined else "PAIRED-CUBIC"}-PALETTE-cap96-budget{budget}{"-fullmatched" if fullmatch else ""}.json').write_text(json.dumps(O,indent=2)+'\n');print({k:v if k not in ('wins','verified_sources')else v[:4]for k,v in O.items()},flush=True)
-if __name__=='__main__':run(int(sys.argv[1])if len(sys.argv)>1 else 4,'ferrers' if '--ferrers' in sys.argv[2:] else '--refined' in sys.argv[2:],'--fullmatch' in sys.argv[2:])
+ (HERE/f'B-E35-C-{"GAMMA0-LOWER-CUBIC" if refined=="gamma0" else "HYBRID-CUBIC-LAMBDA" if refined=="hybrid" else "TWO-DEFECT-ALAMBDA-MATCHEDF77" if refined=="two-defect" else "FERRERS" if refined=="ferrers" else "REFINED-V3" if refined else "PAIRED-CUBIC"}-PALETTE-cap96-budget{budget}{"-fullmatched" if fullmatch else ""}.json').write_text(json.dumps(O,indent=2)+'\n');print({k:v if k not in ('wins','verified_sources')else v[:4]for k,v in O.items()},flush=True)
+if __name__=='__main__':run(int(sys.argv[1])if len(sys.argv)>1 else 4,'gamma0' if '--gamma0' in sys.argv[2:] else 'hybrid' if '--hybrid' in sys.argv[2:] else 'two-defect' if '--two-defect' in sys.argv[2:] else 'ferrers' if '--ferrers' in sys.argv[2:] else '--refined' in sys.argv[2:],'--fullmatch' in sys.argv[2:])

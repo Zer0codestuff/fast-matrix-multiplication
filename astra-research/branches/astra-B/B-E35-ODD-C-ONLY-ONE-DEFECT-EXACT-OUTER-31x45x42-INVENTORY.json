@@ -1,0 +1,156 @@
+[
+  {
+    "shape": [
+      31,
+      45,
+      42
+    ],
+    "widths": [
+      [
+        22,
+        9
+      ],
+      [
+        23,
+        22
+      ],
+      [
+        23,
+        19
+      ]
+    ],
+    "new": 28681,
+    "old": 28710,
+    "gain": 29,
+    "outer": "Winograd",
+    "repairs": [
+      {
+        "j": 5,
+        "leaf": [
+          22,
+          23,
+          23
+        ],
+        "rank": 5503,
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "stem": "22x23x23_m5503_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s3-analytic-pairs-C-only-cohort-w13-one-defect-gamma-multipivot-tail-31x45x42"
+      }
+    ],
+    "other": [
+      [
+        [
+          22,
+          23,
+          23
+        ],
+        5700,
+        [
+          "22x23x23_m5700_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          22,
+          22,
+          23
+        ],
+        5413,
+        [
+          "../astra-E/22x22x23_m5413_Q_odd_LITA_successive_defect_fill.txt.gz"
+        ]
+      ],
+      [
+        [
+          22,
+          22,
+          19
+        ],
+        4876,
+        [
+          "../astra-C/19x22x22_m4876_triangle_bridge_Q.txt.gz"
+        ]
+      ],
+      [
+        [
+          9,
+          22,
+          23
+        ],
+        2631,
+        [
+          "9x22x23_m2631_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ],
+      [
+        [
+          9,
+          23,
+          19
+        ],
+        2279,
+        [
+          "9x19x23_m2279_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ],
+      [
+        [
+          9,
+          23,
+          19
+        ],
+        2279,
+        [
+          "9x19x23_m2279_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ]
+    ],
+    "normal_exact_verification": [
+      {
+        "leaf": 0,
+        "source": "22x23x23_m5700_Q_odd_LITA_successive_defect_fill.txt.gz",
+        "rank": 5700,
+        "exact_log": null
+      },
+      {
+        "leaf": 1,
+        "source": "../astra-E/22x22x23_m5413_Q_odd_LITA_successive_defect_fill.txt.gz",
+        "rank": 5413,
+        "exact_log": null
+      },
+      {
+        "leaf": 2,
+        "source": "../astra-C/19x22x22_m4876_triangle_bridge_Q.txt.gz",
+        "rank": 4876,
+        "exact_log": null
+      },
+      {
+        "leaf": 3,
+        "source": "9x22x23_m2631_Q_B-pinned-band-leaf.txt.gz",
+        "rank": 2631,
+        "exact_log": null
+      },
+      {
+        "leaf": 4,
+        "source": "9x19x23_m2279_Q_B-pinned-band-leaf.txt.gz",
+        "rank": 2279,
+        "exact_log": null
+      },
+      {
+        "leaf": 6,
+        "source": "9x19x23_m2279_Q_B-pinned-band-leaf.txt.gz",
+        "rank": 2279,
+        "exact_log": null
+      }
+    ],
+    "old_portfolio": {
+      "prices": 28710,
+      "prior_verified": [],
+      "scout": "B-E35-ODD-C-ONLY-TRIANGLE-OUTER-ONE-DEFECT-cap64-sources7-wide-v2.json"
+    },
+    "symbolic_forecast": 28681
+  }
+]

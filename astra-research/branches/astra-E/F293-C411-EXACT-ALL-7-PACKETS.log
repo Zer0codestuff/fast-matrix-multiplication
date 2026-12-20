@@ -1,0 +1,17 @@
+modular candidates 3x3x9_m63_Q_F217-global-arith-221-0-matched-c411.txt.gz 7 42587 [1, 57, 1653, 32509, 487635, 5949147, 61474519, 42587] 76.01333975000307
+{'source': '3x3x9_m63_Q_F217-global-arith-221-0-matched-c411.txt.gz', 'terms': 7, 'initial_subsets': 553270671, 'modular_candidates': 42587, 'stats': Counter({'Koszul closes': 42587, 'exact factor rank [6, 6, 6]': 33181, 'exact factor rank [5, 6, 6]': 8131, 'exact factor rank [4, 6, 6]': 1028, 'exact factor rank [6, 5, 6]': 148, 'exact factor rank [3, 6, 6]': 37, 'exact factor rank [6, 6, 5]': 30, 'exact factor rank [5, 5, 6]': 16, 'exact factor rank [5, 6, 5]': 16}), 'unclosed': 0} 447.20027954201214
+modular candidates 3x3x9_m63_Q_F274-c411-pair-split-t1.txt.gz 7 35474 [1, 57, 1653, 32509, 487635, 5949147, 61474519, 35474] 518.5592560420046
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F293_c411_packet_minima_exact.py", line 56, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]),sys.argv[2:])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F293_c411_packet_minima_exact.py", line 50, in run
+    F={z:w for z,w in F.items()if w};rank,C1=koszul(F)
+                                             ^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F293_c411_packet_minima_exact.py", line 27, in koszul
+    M[i,q]=(int(M[i,q])+(-1)**sum(x>y for y in L)*w)%251
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F293_c411_packet_minima_exact.py", line 27, in <genexpr>
+    M[i,q]=(int(M[i,q])+(-1)**sum(x>y for y in L)*w)%251
+
+KeyboardInterrupt

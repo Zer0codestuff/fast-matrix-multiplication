@@ -1,0 +1,18 @@
+{'archive': '3x3x5_m36_Q_B-C-lower76-CSTAR-CAP96-r36.txt.gz', 'sha256_uncompressed': '29febb1222d5411e9b3349b6af9416e086f50d9b134720ad84e556196b15342c', 'verification': {'shape': [3, 3, 5], 'active': 36, 'clearing_D': 1, 'bound': 37, 'Brent': 2025, 'violations': 0, 'updates': 465, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.00135462}, 'seconds': 0.007493000011891127}
+{'archive': '9x15x18_m1440_Q_B-C-lower76-CSTAR-CAP96-r40x36.txt.gz', 'sha256_uncompressed': 'dd4b482b2588041507535c64c98d19d717662f7f2f935cc1464d24c764fc80fb', 'verification': {'shape': [9, 15, 18], 'active': 1440, 'clearing_D': 64, 'bound': 92224, 'Brent': 5904900, 'violations': 0, 'updates': 8079840, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.014052}, 'seconds': 0.02103237499250099}
+{'archive': '18x29x32_m8965_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz', 'sha256_uncompressed': '98e29617cdb2201c7fdf6e12888f0556852fd7d5488b7748c3735c725099a3c2', 'verification': {'shape': [18, 29, 32], 'active': 8965, 'clearing_D': 4096, 'bound': 99041088, 'Brent': 279023616, 'violations': 0, 'updates': 9821820044, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 11.2862}, 'seconds': 11.327921916963533}
+nested (18, 29, 32) 8965 18x29x32_m8965_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz
+{'archive': '18x29x33_m9204_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz', 'sha256_uncompressed': '5b86ac59f5fb3073e2e2a37da2af115882becf69007d6b8ca208af64058cfc3b', 'verification': {'shape': [18, 29, 33], 'active': 9204, 'clearing_D': 4096, 'bound': 195484672, 'Brent': 296735076, 'violations': 0, 'updates': 9341598632, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 11.6934}, 'seconds': 11.741669500013813}
+nested (18, 29, 33) 9204 18x29x33_m9204_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz
+{'archive': '18x33x33_m10152_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz', 'sha256_uncompressed': 'd51a19544844dab6ced50f289c9f5f0a4a8c82fe6198c5d67efa1c67017dc099', 'verification': {'shape': [18, 33, 33], 'active': 10152, 'clearing_D': 4096, 'bound': 43235840, 'Brent': 384238404, 'violations': 0, 'updates': 10632166477, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 14.2707}, 'seconds': 14.326791957952082}
+nested (18, 33, 33) 10152 18x33x33_m10152_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz
+{'archive': '6x7x12_m336_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz', 'sha256_uncompressed': '8b72e0ad3400cb5cd9ea0d9a8a4084dace57596f9980e6e268f86ecccc53c6c9', 'verification': {'shape': [6, 7, 12], 'active': 336, 'clearing_D': 64, 'bound': 21568, 'Brent': 254016, 'violations': 0, 'updates': 404660, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.00274575}, 'seconds': 0.01084250002168119}
+nested (6, 7, 12) 336 6x7x12_m336_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_E35_Cstar_cap96_nested.py", line 141, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_E35_Cstar_cap96_nested.py", line 129, in run
+    assert Z;O[Z['archive']]=Z
+           ^
+AssertionError

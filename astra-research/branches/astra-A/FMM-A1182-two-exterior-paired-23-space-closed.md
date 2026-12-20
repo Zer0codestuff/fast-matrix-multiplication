@@ -1,0 +1,14 @@
+# A1182 — Two exterior dyads cannot compress the 21-slot packet to 20
+
+Scope: same 14+7 packet and complete rational 23-dimensional paired space L as A1173/A1175, with its frozen 292-term complement and middle factor free. The earlier finite 43-atom result A1161 was over Q/C for a different scope. This result excludes using all but at most two dyads in the **entire** L over Q or Q2; it imposes no claim outside this chart or over C.
+
+A1175 gives 12 disjoint cut quotients π_i with target maps M_i=π_i:S→Q_i all onto, sum of ranks 21. For e=2 exterior dyads, they must have a dependent nonzero image in ambient/L; thus their combination contributes at most one direction D∈L of matrix rank≤2, with a single coefficient c∈S* in every projected slice. At most 18 terms in L must cover the remainder M_i−π_i(D)c in each cut; each cut can lose at most one rank. Hence at least three cuts are deficient. In a deficient cut pick a nonzero row ℓ_i annihilating the remainder. By surjectivity ℓ_i M_i≠0, so ℓ_iπ_i(D)≠0 and c lies in row(M_i). Thus the *same* c must lie in an intersection of three cut rowspaces. Exact rational intersection census: the only nonzero triple is cut indices (9,10,11), a one-dimensional common rowspace; no quadruple. Normalize c on this line and absorb its scalar into D. For each of these cuts there is a unique linear functional f_i on L lifting c from Q_i, and its value on D must be 1. Thus D lies in the 21-dimensional subspace f_9=f_10=f_11 with nonzero common value.
+
+A1179 exports a basis of that subspace; A1182 independently rebuilds all 220 triple intersections, derives the three f_i from the exact slice projection maps, and checks the basis spans the two kernels. In convenient linear gauge x, the common value is −x₈; two actual 3×3 physical minors are
+
+    rows [1,3,10], columns [2,6,10] :       x₁₃ x₈²
+    rows [1,3, 6], columns [4,6,10] : −x₁₃ x₈² − x₈³ .
+
+Rows and columns are zero-based. Their sum is −x₈³. Rank≤2 forces both zero, so x₈=0, contrary to the necessary nonzero common value. This is a polynomial identity over Q, not a local-density or finite-field exclusion. A1181 found it by a linear search in exact cubic minors and A1182 verified the two small determinant formulas directly, without the A1180/A1181 catalog. The A1179 binary census was useful orientation but is not used as a proof.
+
+Therefore every hypothetical ≤20 repair has ≥3 dyads outside L. If exactly three dyads are outside, their images mod L must all lie on one line: if their quotient span has rank ≥2 their correction space inside L has dimension ≤1, yet the budget would require four deficient cut rows and there is no nonzero quadruple intersection. The remaining three-exterior case needs a shared **two-dimensional** coefficient space to pay at least four deficiencies, plus a two-dimensional matrix pencil in L cut out from three actual outside rank-one dyads. That case has not been excluded.

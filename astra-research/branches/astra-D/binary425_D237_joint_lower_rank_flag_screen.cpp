@@ -28,11 +28,12 @@ bool flags(const Good&G,int ell,int aim,const function<bool(const vector<U>&)>&a
 }
 uint64_t total0=0,weight0=0,ambient0=0,project0=0,exact0=0,repeated0=0,below0=0;
 array<map<int,uint64_t>,3> typ;
+int budget=32;
 bool probe(const Alg&T,int h,U x,U y,Alg&O,set<tuple<Alg,int,U,U>>&seen){
  int p=low(x),q=low(y);assert(p!=q&&!(y>>p&1));if(x>>q&1)x^=y;
  Alg A=T;for(auto&t:A){if(t[h]>>p&1)t[h]^=x;if(t[h]>>q&1)t[h]^=y;}tidy(A);
- int n=A.size(),cap=32-n;if(cap<3)return false;
- ++typ[h][n];if(cap>5){++below0;return false;}
+ int n=A.size(),cap=budget-n;if(cap<3)return false;
+ ++typ[h][n];if(cap>6){++below0;return false;}
  if(p>q){swap(p,q);swap(x,y);}
  sort(A.begin(),A.end());if(!seen.emplace(A,h,x,y).second){++repeated0;return false;}
  ++total0;
@@ -111,7 +112,7 @@ bool probe(const Alg&T,int h,U x,U y,Alg&O,set<tuple<Alg,int,U,U>>&seen){
      for(int l=0;l<2;l++){
        B u=0;assert(base.solve(Z[l],u));for(B s=u;s;s&=s-1)O[low(s)][h]^=(l==0?x:y);
      }
-     assert(O.size()<=32&&replay(O));return true;
+     assert(O.size()<=budget&&replay(O));return true;
    };
    for(int a=0;a<=cap;a++)for(int b=0;a+b<=cap;b++){
      int c=cap-a-b;
@@ -136,10 +137,11 @@ bool probe(const Alg&T,int h,U x,U y,Alg&O,set<tuple<Alg,int,U,U>>&seen){
  if(entered&&!project_entered)++project0;
  return hit;
 }
+#ifndef D237_LIBRARY
 int main(int argc,char**argv){
  ios::sync_with_stdio(false);int lo=stoi(argv[1]),hi=stoi(argv[2]),mode=stoi(argv[3]),emit=stoi(argv[4]);
 
- set<tuple<Alg,int,U,U>> seen;int id=0,read=0;uint64_t planes=0,tries=0;string l,q;
+ set<tuple<Alg,int,U,U>> seen;if(argc>5)budget=stoi(argv[5]); assert(budget==32||budget==33); int id=0,read=0;uint64_t planes=0,tries=0;string l,q;
  while(getline(cin,l)){
    if(!l.starts_with("NEUTRAL "))continue;
    istringstream L0(l);int seed,a,b,c,r;L0>>q>>seed>>a>>b>>c>>r;assert(r==33);
@@ -171,3 +173,5 @@ int main(int argc,char**argv){
  for(int h=0;h<3;h++)for(auto [k,v]:typ[h])cout<<h<<' '<<k<<' '<<v<<'\n';
 }
 
+
+#endif

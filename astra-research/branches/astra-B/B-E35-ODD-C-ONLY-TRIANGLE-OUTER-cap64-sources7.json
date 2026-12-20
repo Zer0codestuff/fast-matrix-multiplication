@@ -1,0 +1,21 @@
+{
+  "cap": 64,
+  "tested": 10690858,
+  "local_wins": 221254,
+  "positive_leaf_geometries": 24412,
+  "shapes": 20805,
+  "strict": 0,
+  "sources": [
+    "Strassen",
+    "Winograd",
+    "known/section4/3x3x4-r29-perminov_cr92_cn134_ZT_reduced-199f3fe.json",
+    "known/section4/2x4x4-r26-perminov_ZT-a4ed740.json",
+    "known/section4/2x3x4-r20-perminov_cr58_cn82_ZT_reduced-a9fd3b4.json",
+    "known/section5/3x4x5-r47-perminov_c277_ZT-81f2a2f.json",
+    "bud-bases/section4/fmm-lille_3x4x4_r38_a192.json"
+  ],
+  "profiles": 2970,
+  "results": [],
+  "seconds": 224.89983574999496,
+  "scope": "same odd 2d\u00d72d\u00d7(2d+1) high-leaf stencils across all sampled balanced high placements including known exact one-row cohorts, optional opposite B band, ordinary split controls of whole literal C rectangle, and pinned earlier intrinsic/masked portfolios"
+}

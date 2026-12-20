@@ -1,0 +1,24 @@
+{'shape': (50, 65, 62), 'widths': [[32, 18], [33, 32], [29, 33]], 'new': 87200, 'old': 87257, 'gain': 57, 'outer': 'Strassen', 'repairs': [{'j': 0, 'leaf': (32, 33, 33), 'rank': 14985, 'axis_to_native': [0, 1, 2], 'stem': '32x33x33_m14985_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s3-analytic-pairs-C-only-cohort-w14-Bband4-one-defect-gamma-multipivot-tail-50x65x62'}], 'other': [((18, 33, 29), 9204, ['18x29x33_m9204_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz']), ((32, 33, 33), 15330, ['../astra-E/32x33x33_m15330_Q_odd_LITA_successive_defect_fill.txt.gz']), ((18, 32, 29), 8965, ['18x29x32_m8965_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz']), ((32, 32, 33), 14753, ['../astra-E/32x32x33_m14753_Q_odd_LITA_successive_defect_fill.txt.gz']), ((18, 33, 33), 10152, ['18x33x33_m10152_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz']), ((32, 32, 29), 13811, ['../astra-C/29x32x32_m13811_triangle_bridge_Q.txt.gz'])], 'old_portfolio': {'prices': 87257, 'prior_verified': [], 'scout': 'B-E35-ODD-C-ONLY-TRIANGLE-OUTER-ONE-DEFECT-cap96-sources7-wide-v2.json'}, 'symbolic_forecast': 87200}
+replayed 1 (32, 33, 33) 14985 1.93
+replayed 2 (18, 33, 29) 9204 4.52
+replayed 3 (32, 33, 33) 15330 6.19
+replayed 4 (18, 32, 29) 8965 8.86
+replayed 5 (32, 32, 33) 14753 10.46
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_E35_one_defect_Cstar_outer.py", line 90, in <module>
+    if __name__=='__main__':run(tuple(map(int,sys.argv[1:4])),sys.argv[4])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_E35_one_defect_Cstar_outer.py", line 89, in run
+    replay(target,src,'one-defect-C-only-triangle')
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_B_C_lower_outer_hierarchy.py", line 105, in run
+    for line in f:
+                ^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/gzip.py", line 351, in read1
+    return self._buffer.read1(size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/_compression.py", line 68, in readinto
+    data = self.read(len(byte_view))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/gzip.py", line 564, in read
+    raise EOFError("Compressed file ended before the "
+EOFError: Compressed file ended before the end-of-stream marker was reached

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a848_rational_core_additive_split.py", line 16, in <module>
+    K=[list(v)for v in E0.nullspace()];assert len(K)==6,(len(K),K)
+                                              ^^^^^^^^^
+AssertionError: (4, [[0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, -1, 1, 0, 0, 0, 0], [1/2, 1/2, 0, -1/2, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]])

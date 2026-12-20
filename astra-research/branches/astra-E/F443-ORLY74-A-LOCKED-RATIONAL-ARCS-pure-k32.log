@@ -1,0 +1,24 @@
+{'direction': {0: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 11, 'max_den': 0, 'common_den': 0}, 'exact': True, 'exact_replay_touched_rows': 3492, 'denominator': ['1'], 'numerators': 5624} 89.89997904200573
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F443_orly74_A_locked_rational_arcs.py", line 76, in <module>
+    if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]),sys.argv[3])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/F443_orly74_A_locked_rational_arcs.py", line 47, in run
+    U,V=Q.Coeff(dirs([u]));assert U.tolist()[g]==U.tolist()[h];M=Q.MD(U,V)
+                                                 ~~~~~~~~~~^^^
+TypeError: list indices must be integers or slices, not dict
+{'direction': {1: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 12, 'max_den': 0, 'common_den': 0}, 'exact': True, 'exact_replay_touched_rows': 3578, 'denominator': ['1'], 'numerators': 5624} 68.46951837500092
+{'direction': {2: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 29, 'max_den': 1, 'common_den': 1}, 'exact': True, 'exact_replay_touched_rows': 3477, 'denominator': ['1', '1'], 'numerators': 5624} 90.5400724170031
+{'direction': {3: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 24, 'max_den': 1, 'common_den': 1}, 'exact': True, 'exact_replay_touched_rows': 3477, 'denominator': ['1', '1'], 'numerators': 5624} 111.12397349998355
+{'direction': {4: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 29, 'max_den': 1, 'common_den': 1}, 'exact': True, 'exact_replay_touched_rows': 3477, 'denominator': ['1', '-1'], 'numerators': 5624} 132.04698666697368
+{'direction': {5: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 21, 'max_den': 1, 'common_den': 1}, 'exact': True, 'exact_replay_touched_rows': 3477, 'denominator': ['1', '-1'], 'numerators': 5624} 155.06057912501274
+{'direction': {6: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 17, 'max_den': 1, 'common_den': 1}, 'exact': True, 'exact_replay_touched_rows': 3477, 'denominator': ['1', '1'], 'numerators': 5624} 176.43185574997915
+{'direction': {7: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 166, 'max_den': 2, 'common_den': 4}, 'exact': True, 'exact_replay_touched_rows': 3716, 'denominator': ['1', '-5/2', '0', '5/2', '-1'], 'numerators': 5624} 197.6121196669992
+{'direction': {8: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 295, 'max_den': 4, 'common_den': 5}, 'exact': True, 'exact_replay_touched_rows': 4514, 'denominator': ['1', '-2', '-1', '-2', '4', '8'], 'numerators': 5624} 221.53867354197428
+{'direction': {9: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 59, 'max_den': 1, 'common_den': 1}, 'exact': True, 'exact_replay_touched_rows': 3688, 'denominator': ['1', '1'], 'numerators': 5624} 243.36999924998963
+{'direction': {10: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 83, 'max_den': 2, 'common_den': 2}, 'exact': True, 'exact_replay_touched_rows': 3553, 'denominator': ['1', '2', '1'], 'numerators': 5624} 266.5646849999903
+{'direction': {11: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 94, 'max_den': 1, 'common_den': 1}, 'exact': True, 'exact_replay_touched_rows': 3596, 'denominator': ['1', '1'], 'numerators': 5624} 294.4525395000237
+{'direction': {12: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 83, 'max_den': 2, 'common_den': 2}, 'exact': True, 'exact_replay_touched_rows': 3606, 'denominator': ['1', '2', '1'], 'numerators': 5624} 322.45827125001233
+{'direction': {13: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 99, 'max_den': 2, 'common_den': 2}, 'exact': True, 'exact_replay_touched_rows': 3649, 'denominator': ['1', '-2', '1'], 'numerators': 5624} 343.1002935830038
+{'direction': {14: 1}, 'formal_order': 32, 'pade': {'distinct_tracks': 118, 'max_den': 2, 'common_den': 3}, 'exact': True, 'exact_replay_touched_rows': 4487, 'denominator': ['1', '3/4', '-3/8', '-1/8'], 'numerators': 5624} 372.8639753750176
+complete Counter({'formal order 32': 15}) 372.91679491702234

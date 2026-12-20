@@ -54,7 +54,21 @@
     "baseline_linear": 201,
     "new_world_record": false,
     "fixed_DAG_scale_lower_bound": 4,
-    "certificate": "gauge-obstruction.json"
+    "certificate": "gauge-obstruction.json",
+    "ambient_geometry": {
+      "exact_jacobian_rank": 2153,
+      "kernel_dimension": 151,
+      "infinitesimal_quotient_dimension": 10,
+      "integrable_lower_dimension": 5,
+      "exact_rational_curves_anchor_moving": 2,
+      "exact_mixed_surfaces": 2,
+      "exact_jet_degree": 5,
+      "proved_pair_rank_48_parameterizations": 8,
+      "research_note": "DPS48-AMBIENT-MULTIPARAMETER-RESEARCH.md",
+      "status": "no rank47 or new linears record",
+      "exact_three_parameter_families": 2,
+      "exact_five_parameter_chart": "DPS48-FIVE-PARAMETER-CHART-EXACT.json"
+    }
   },
   "parametric_sub_seven": {
     "E12": {
@@ -1122,13 +1136,19 @@
         "canonical_subset_search_count": 2917200,
         "canonical_only": true,
         "circuit_products_after_merges": 2106,
-        "circuit_linears": 17538,
-        "circuit_audit": "B-E35-FULL-PAIRED-d8-chart-merged-tape-audit.log",
+        "circuit_linears": 17229,
+        "circuit_audit": "B-E35-FULL-PAIRED-d8-DELAYED-ADJOINT.log",
         "canonical_pair_ranks_before_merges": [
           2115,
           2106,
           2115
-        ]
+        ],
+        "gamma_optimized_raw": 2113,
+        "gamma_optimized_after_merges": 2104,
+        "gamma_optimized_archive": "16x17x17_m2104_Q_B-compressed-common-leg-from2113.txt.gz",
+        "low_rank_tape_products": 2104,
+        "low_rank_tape_linears": 17266,
+        "low_rank_tape_audit": "B-E35-FULL-PAIRED-d8-GAMMA-COVER-DELAYED.log"
       },
       {
         "shape": [
@@ -1145,8 +1165,14 @@
         "old_cubic": 12985,
         "rank_minimum_certified": false,
         "circuit_products": 12831,
-        "circuit_linears": 108136,
-        "previous_matched_linears": 114014
+        "circuit_linears": 91928,
+        "previous_matched_linears": 96529,
+        "audit": "B-E35-FULL-PAIRED-d8-d16-LANE-ADJOINT-INDEPENDENT-AUDIT.log",
+        "gamma_optimized_raw": 12829,
+        "gamma_optimized_archive": "32x33x33_m12829_Q_B-E35-gamma-exact-cover-from12831.txt.gz",
+        "low_rank_tape_products": 12829,
+        "low_rank_tape_linears": 91969,
+        "low_rank_tape_audit": "B-E35-FULL-PAIRED-d16-GAMMA-COVER-ADJOINT.log"
       }
     ],
     "hierarchies": [
@@ -1156,9 +1182,10 @@
           85,
           67
         ],
-        "rank": 182604,
-        "prev": 182643,
-        "manifest": "78x85x67_m182604_Q_B-E35-anchor-refined-outer-hierarchy.json"
+        "rank": 182600,
+        "prev": 182604,
+        "manifest": "78x85x67_m182600_Q_B-E35-anchor-refined-outer-hierarchy.json",
+        "strong_matched_comparator": 182643
       },
       {
         "shape": [
@@ -1179,8 +1206,680 @@
         "rank": 164207,
         "prev": 164213,
         "manifest": "76x81x65_m164207_Q_B-E35-lambda-only-outer-hierarchy.json"
+      },
+      {
+        "shape": [
+          64,
+          69,
+          53
+        ],
+        "rank": 100405,
+        "prev": 100427,
+        "manifest": "64x69x53_m100405_Q_B-E35-lambda-only-outer-hierarchy.json"
+      },
+      {
+        "shape": [
+          66,
+          73,
+          55
+        ],
+        "rank": 113321,
+        "prev": 113325,
+        "manifest": "66x73x55_m113321_Q_B-E35-wide-paired-outer-hierarchy.json",
+        "strong_matched_comparator": 113364
       }
     ],
-    "uniform_scan": "B-E35-C-REFINED-PALETTE-cap96-budget4.json"
+    "uniform_scan": "B-E35-C-REFINED-V3-PALETTE-cap96-budget4-fullmatched.json",
+    "same_stencil_witness_nonfrontier": [
+      {
+        "shape": [
+          58,
+          61,
+          33
+        ],
+        "rank": 53828,
+        "prev_same_stencil": 53893,
+        "manifest": "58x61x33_m53828_Q_B-E35-lambda-only-outer-hierarchy.json",
+        "note": "Verified witness, not a strict shape-wise win against full matched scan."
+      }
+    ],
+    "two_defect_masked": [
+      {
+        "shape": [
+          16,
+          16,
+          17
+        ],
+        "rank": 2296,
+        "unmasked_source": 2385,
+        "mask": {
+          "A": [
+            2,
+            4
+          ],
+          "C": [
+            9,
+            4
+          ]
+        },
+        "independent_overlap": 1,
+        "exact_fixture": "16x16x17_m2296_Q_B-E35-two-defect-F66-A-lambda-q9-w4-k2-wa4-r1-certificate.json",
+        "scope": "No full-shape wins against matched F66/F75/F77/F80."
+      }
+    ]
+  },
+  "uniform_logical_potential_one_mode": {
+    "proof": "B-E35-LOGICAL-POTENTIAL-DERIVATIVE-THEOREM.md",
+    "certificate": "B-E35-LOGICAL-POTENTIAL-DERIVATIVE-ORBITS-d11-42.json",
+    "scope": "2d reciprocal potentials after the following mode row deficiency; independent gamma, not a rank reduction",
+    "tested_values": 32,
+    "equations_per_differential": 3530,
+    "contributions_per_differential": 2473894
+  },
+  "uniform_joint_logical_potentials": {
+    "proof": "B-E35-LOGICAL-POTENTIAL-DERIVATIVE-THEOREM.md",
+    "certificate": "B-E35-LOGICAL-POTENTIAL-CROSS-ORBITS-d11-42.json",
+    "mixed_generator_pairs": 2,
+    "mixed_values": 32,
+    "equations_per_pair": 47,
+    "contributions": 1676992,
+    "dual_potential_dimensions": "4d with two erased axes; 6d with three, apart from gamma",
+    "scope": "Construction invariance, no rank claim. Common-pattern and triple cancellation are algebraic."
+  },
+  "three_defect_triple_star_bands": {
+    "proof": "B-E35-THREE-DEFECT-TRIPLE-STARS.md",
+    "uniform": "Rodd(2d+1) - 6d(d+1) - 6d - 3 - 2*sum(k_p*w_p), with shared pairing overlap",
+    "d8": {
+      "odd": 2156,
+      "even_independently_gauged": 2144,
+      "comparison": "no rank win",
+      "physical": "16x16x16_B-E35-THREE-DEFECT-TRIPLE-STARS-df8969b91b-certificate.json",
+      "control": "16x16x16_B-E35-THREE-DEFECT-TRIPLE-STARS-df8969b91b-even-optimized-certificate.json",
+      "structured_arithmetic": {
+        "odd": 18955,
+        "even": 18943,
+        "scope": "same three masks and independent exact tape audit; odd loses both criteria"
+      }
+    },
+    "d12": {
+      "odd": 6232,
+      "brent": 191102976,
+      "comparison": "no rank win",
+      "even_adapted": 6212,
+      "proof": "24x24x24_B-E35-THREE-DEFECT-TRIPLE-STARS-7c4e29ea21-even-optimized-certificate.json"
+    }
+  },
+  "even_LITA_shared_star_masks": {
+    "proof": "B-EVEN-LITA-SHARED-STAR-MASK-THEOREM.md",
+    "scope": "exact compatible three-mask pricing, not rank of full matrices",
+    "d8": [
+      {
+        "widths": [
+          8,
+          10,
+          15
+        ],
+        "stars": [
+          2,
+          2,
+          2
+        ],
+        "rank": 2120,
+        "proof": "16x16x16_m2120_Q_B-EVEN-LITA-SHARED-STARS-981f1709b4-certificate.json"
+      },
+      {
+        "widths": [
+          7,
+          8,
+          15
+        ],
+        "stars": [
+          8,
+          7,
+          6
+        ],
+        "rank": 1855,
+        "guaranteed": 1884,
+        "proof": "16x16x16_m1855_Q_B-EVEN-LITA-SHARED-STARS-ad09632227-certificate.json"
+      },
+      {
+        "widths": [
+          7,
+          8,
+          15
+        ],
+        "stars": [
+          8,
+          7,
+          6
+        ],
+        "rank": 1847,
+        "phase_drops": [
+          119,
+          106,
+          156
+        ],
+        "matched_previous": 1855,
+        "proof": "16x16x16_m1847_Q_B-EVEN-LITA-SHARED-STARS-ad09632227-certificate.json",
+        "scope": "same masked input/output support, not full square rank"
+      }
+    ],
+    "verified_outer": {
+      "shape": [
+        36,
+        47,
+        45
+      ],
+      "rank": 35689,
+      "matched_prior": 35764,
+      "masked_leaf": 6401,
+      "outer_entries": 64,
+      "noncommutative_output_entries": 4860,
+      "manifest": "36x47x45_m35689_Q_B-E35-even-shared-stars-outer-hierarchy.json"
+    },
+    "sweep": {
+      "placements": 154890,
+      "formats": 3066,
+      "strict": 105,
+      "max_saved": 185,
+      "scope": "scoped priced forecast, not each materialized"
+    },
+    "verified_outer_top": {
+      "shape": [
+        54,
+        71,
+        67
+      ],
+      "rank": 108743,
+      "matched_prior": 108931,
+      "masked_leaf": 19460,
+      "masked_Brent": 2176782336,
+      "outer_entries": 64,
+      "noncommutative_output_entries": 10854,
+      "manifest": "54x71x67_m108743_Q_B-E35-even-shared-stars-tradeoff-outer-hierarchy.json",
+      "independent_routing": "D292"
+    },
+    "Ferrers_triple": {
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "rank": 2077,
+      "rectangle_price": 2104,
+      "widths": [
+        [
+          12,
+          9,
+          7
+        ],
+        [
+          11,
+          10,
+          8
+        ],
+        [
+          14,
+          11,
+          6
+        ]
+      ],
+      "verified": "16x16x16_m2077_Q_B-EVEN-STAR-FERRERS-FLAGS-b703a8713b-certificate.json",
+      "scope": "same masked coordinate profiles, not full rank; rectangular ledger only"
+    },
+    "d8_exact_pair_refined": {
+      "public_rank": null,
+      "physical_masks": "8x7/7x8/6x15",
+      "before": 1847,
+      "after": 1807,
+      "independent_relations": 40,
+      "verification": "16x16x16_m1807_Q_B-EVEN-STAR-EXACT-PAIR-from1847-certificate.json",
+      "scope": "same masks, not full rank"
+    },
+    "uniform_triangle_star": {
+      "proof": "B-EVEN-LITA-TRIANGLE-STAR-FUSION-THEOREM.md",
+      "d8": 1984,
+      "before_pairs": 2024,
+      "cubic_delta": 40,
+      "source": "16x16x16_m1984_Q_B-EVEN-TRIANGLE-STAR-PAIR-s6-certificate.json",
+      "outer_scope": "7 palettes, 7,612,904 cases, 17,236 same-stencil gains, no full-shape strict"
+    },
+    "full_masked_outer_scan": {
+      "data": "B-EVEN-LITA-SHARED-STAR-MASK-FAST-cap96-outer5-sourcesALL.json",
+      "catalog": 64,
+      "aggregated_numeric_cases": 127671220,
+      "shapes": 50270,
+      "strict": 431,
+      "maximum_forecast": 234
+    }
+  },
+  "later_masked_even_odd": {
+    "catalog29_global_upper": {
+      "shape": [
+        53,
+        65,
+        83
+      ],
+      "products": 124117,
+      "matched_archived_portfolio": 124375,
+      "same_stencil_control": 124613,
+      "cert": "53x65x83_m124117_Q_B-E35-even-shared-stars-catalog29-outer-hierarchy.json"
+    },
+    "even_star_wide_triple_mask": {
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "products": 1807,
+      "from": 1847,
+      "cert": "16x16x16_m1807_Q_B-EVEN-STAR-EXACT-PAIR-from1847-certificate.json"
+    },
+    "even_ferrers_triple_mask": {
+      "products": 2076,
+      "from": 2077,
+      "cert": "16x16x16_m2076_Q_B-EVEN-STAR-EXACT-PAIR-from2077-certificate.json"
+    },
+    "even_face_pair_arithmetic_same_two_masks": {
+      "tri_pivot": [
+        1840,
+        16867
+      ],
+      "cube_pivot": [
+        1840,
+        16972
+      ],
+      "baseline": [
+        1910,
+        16432
+      ]
+    },
+    "odd_potential_face_proof": "B-E35-ODD-POTENTIAL-TRIANGLE-STAR-THEOREM.md",
+    "odd_matching_controls": {
+      "s3": {
+        "r": 2348,
+        "F77_physical": 2334,
+        "split_price": 2385
+      },
+      "s4": {
+        "r": 2305,
+        "F77_physical": 2305,
+        "split_price": 2364,
+        "generic_CSE_mode2_odd": 29013,
+        "generic_CSE_mode2_F77": 31353
+      },
+      "s7": {
+        "r": 2061,
+        "even_plus_strip": 2120,
+        "split_price": 1597
+      },
+      "s8": {
+        "r": 1934,
+        "even_plus_strip": 1959,
+        "split_price": 1237
+      },
+      "d12s11": {
+        "r": 5825,
+        "split_price": 4425
+      }
+    },
+    "scope": "Strong masked-family structures; no frontier claim on odd. The catalog29 full product is an exact finite matched-portfolio improvement.",
+    "one_sided_odd_theorem": "B-E35-ONE-SIDED-FACE-COHORT-THEOREM.md",
+    "same_mask_two_defect_rank_and_linears": {
+      "shape": [
+        16,
+        16,
+        17
+      ],
+      "old": [
+        2277,
+        19830
+      ],
+      "new": [
+        2209,
+        19541
+      ],
+      "products_saved": 68,
+      "linears_saved": 289,
+      "certificate": "16x16x17_m2209_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s4-analytic-pairs-C-only-cohort-w10-Bband8-gamma-multipivot-edge-rebased-circuit-ledger.json"
+    },
+    "ordinary_recursive_closure": "B-E35-CSTAR-ONE-DEFECT-6-VERIFIED-CLOSURE-cap96-adaptive.json",
+    "exact_full_wrappers": [
+      {
+        "shape": [
+          45,
+          61,
+          57
+        ],
+        "products": 69770,
+        "prior": 69779,
+        "prior_before_exact_reprojection": 69780,
+        "leaf_masks_matched": true
+      },
+      {
+        "shape": [
+          45,
+          61,
+          58
+        ],
+        "products": 70290,
+        "prior": 70350
+      },
+      {
+        "shape": [
+          31,
+          45,
+          42
+        ],
+        "products": 28681,
+        "prior": 28710
+      },
+      {
+        "shape": [
+          29,
+          41,
+          38
+        ],
+        "products": 22662,
+        "prior": 22672
+      },
+      {
+        "shape": [
+          50,
+          65,
+          61
+        ],
+        "products": 86351,
+        "prior": 86441,
+        "seven_exact_leaves": true,
+        "outer_exact_entries": 64,
+        "integrated_outputs": 9150
+      },
+      {
+        "shape": [
+          50,
+          65,
+          62
+        ],
+        "products": 87200,
+        "prior": 87257,
+        "seven_exact_leaves": true,
+        "outer_exact_entries": 64,
+        "integrated_outputs": 9300
+      }
+    ],
+    "matched_grouped_pilot": {
+      "cases": 71344,
+      "qualifying_group_geometries": 2824,
+      "strict_portfolio_wins": 0,
+      "archive": "B-E35-CSTAR-ONE-DEFECT-RAGGED-GROUPED-CAP64-SOURCE28.json"
+    }
+  },
+  "Cstar_ferrers_and_nonlocal": {
+    "Ferrers": [
+      {
+        "shape": [
+          24,
+          25,
+          25
+        ],
+        "same_compressed": 6789,
+        "stronger_reprojected_prior": 6810,
+        "Brent": 225000000
+      },
+      {
+        "shape": [
+          32,
+          33,
+          33
+        ],
+        "same_compressed": 14467,
+        "stronger_reprojected_prior": 14672,
+        "Brent": 1214383104
+      }
+    ],
+    "dual_half": {
+      "shape": [
+        28,
+        29,
+        29
+      ],
+      "exact": 8147,
+      "same_compressed_local_prior": 8825,
+      "stronger_ordinary_split": 5851,
+      "ledger": "B-E35-CSTAR-DUAL-HALF-d14-MATCHED-COMPRESSED-AND-SPLIT.json"
+    },
+    "allthin": {
+      "shape": [
+        28,
+        29,
+        29
+      ],
+      "exact": 9568,
+      "same_compressed_prior": 9854,
+      "Brent": 554508304,
+      "corrected_masked_macro_palette": "B-E35-CSTAR-ALLTHIN-EXACT-MACRO-PARTITION-MATCHED-cap96.json",
+      "masked_analytic_price_gains": 70,
+      "unmasked_full_restoration_gains": 0,
+      "hierarchy": {
+        "shape": [
+          50,
+          51,
+          51
+        ],
+        "rank_upper": 51056,
+        "matched_macro_optimum": 51296,
+        "integrated_traces": 3,
+        "inner_rank_per_square": 1014,
+        "manifest": "50x51x51_m51056_Q_B-E35-ALLTHIN-NONLOCAL-m12-HIERARCHICAL.json"
+      }
+    }
+  },
+  "opposite_half_zero_core_latest": {
+    "proof": "B-E35-CSTAR-OPPOSITE-HALF-ZERO-CORE.md",
+    "wide_32x33x33": {
+      "products": 14031,
+      "local_control": 14703,
+      "Brent": 1214383104,
+      "certificate": "32x33x33_m14031_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-NONLOCAL-m8-a1-certificate.json"
+    },
+    "narrow_16x16x17": {
+      "products": 2136,
+      "local_control": 2236,
+      "Brent": 18939904,
+      "certificate": "16x16x17_m2136_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-NONLOCAL-m5-a1-thinC-thinA-two-defect-certificate.json"
+    },
+    "arithmetic_wide_16x17x17": {
+      "products": 2226,
+      "linear": 21439,
+      "local_products": 2326,
+      "local_linear": 21964,
+      "certificate": "B-E35-OPPOSITE-HALF-ARITHMETIC-d8-m5-000-tape.json"
+    },
+    "scope": "same masks per comparison; no unconditional full-rank claim",
+    "physical_macro_control_32x33x33": 14633,
+    "proof_minimal_colour": "B-E35-ZERO-COLOUR-MINIMAL-COVER-THEOREM.md",
+    "directed_null_angles": "B-E35-OPPOSITE-NULL-ANGLE-DIRECTED-GRAPH.md",
+    "extra_b_36x37x37": {
+      "products": 19675,
+      "same_face": 20403,
+      "same_mask_ordinary_reprojection": 20697,
+      "Brent": 2428912656,
+      "certificate": "36x37x37_m19675_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-NONLOCAL-m8-a1-B1-certificate.json"
+    }
+  },
+  "latest_cyclic_biflag_checkpoint": {
+    "nested_physical": {
+      "shape": [
+        16,
+        16,
+        16
+      ],
+      "new_rank": 1756,
+      "matched_chart": 2012,
+      "holes_each": 54,
+      "brent": 16777216,
+      "macro_partition": 1558,
+      "prior_nonlocal": 1757
+    },
+    "even_triangular_same_mask": {
+      "shape": [
+        30,
+        30,
+        30
+      ],
+      "new_rank": 10752,
+      "matched_chart": 11478,
+      "holes_each": 144,
+      "brent": 729000000,
+      "macro_partition": 7822
+    },
+    "large_masked_overlap": {
+      "shape": [
+        28,
+        28,
+        28
+      ],
+      "new_rank": 9306,
+      "matched_chart": 9555,
+      "holes_each": 63,
+      "brent": 481890304,
+      "macro_palette_dual": 9648,
+      "prior_nonlocal": 9309
+    },
+    "d9_circuit": {
+      "shape": [
+        18,
+        18,
+        18
+      ],
+      "nonlocal": [
+        2550,
+        24608
+      ],
+      "local": [
+        2818,
+        25882
+      ],
+      "brent": 34012224,
+      "artifact": "B-E35-BIFLAG-VWW-ARITHMETIC-d9-m2-l5-unadapted-pinned.json"
+    },
+    "local_moment_theory": {
+      "unweighted_uniform": "3*l-2 for l>=4",
+      "positive_weight_uniform": "3*l-1 for l>=3",
+      "positive_weight_all_integers": {
+        "3": 9,
+        "4": 13,
+        "5": 16,
+        "6": 19,
+        "7": 22,
+        "8": 25
+      },
+      "proof": "B-E35-NESTED-BIFLAG-AND-CROSS-BOUNDS.md"
+    },
+    "scope": "exact Q masked channels, no new ordinary frontier from recent two-label tests, no publication",
+    "d13_circuit": {
+      "shape": [
+        26,
+        26,
+        26
+      ],
+      "nonlocal": [
+        7668,
+        70826
+      ],
+      "local": [
+        7788,
+        71450
+      ],
+      "brent": 308915776,
+      "matched_masks_each": 54,
+      "artifact": "B-E35-BIFLAG-VWW-ARITHMETIC-d13-m3-l3-adapt.json"
+    },
+    "weighted_crown_Sl": {
+      "p1_p2_rank_upper": 11,
+      "pPell_rank_upper": 11,
+      "general_price": "3*l+2 when rational conic glue",
+      "S3_equivariant_lower": 11,
+      "unrestricted_l3_p_positive_koszul_lower": 9,
+      "proof": "B-E35-WEIGHTED-CROWN-ORBIT-BOUND.md",
+      "centered_l3_rank_upper": 7,
+      "centered_l3_p_gt1_exact_rank": 7,
+      "monogenic_gluing_blocker": "B-E35-CROWN3-CENTERED-FIELD-AND-HANKEL.md",
+      "Sl_l_ge8_equivariant_lower": "3*l+2 for integral p>0; equality l10,p16",
+      "S5_unweighted_equivariant_exact": 16
+    },
+    "overlap_l7_p1": {
+      "shape": [
+        34,
+        34,
+        34
+      ],
+      "new_rank": 15752,
+      "matched_chart": 16448,
+      "holes_each": 68,
+      "macro_dual_lower": 15918,
+      "brent": 1544804416,
+      "source": "B-E35-OVERLAP-CROWN-l7-p1-34cubed-MATCHED-CONTROL.json"
+    }
+  },
+  "isolated_E35_crown": {
+    "weighted_scope": "all p positive integer",
+    "weighted_exact_real_complex": "3l+2 for l=5..9",
+    "weighted_border_real_complex": "3l+1 for l=4..9",
+    "weighted_Q_exact_example": {
+      "l": 5,
+      "p": 2,
+      "rank": 17
+    },
+    "matched_guarded_20cubed": [
+      "2935",
+      "2932"
+    ],
+    "certificate": "B-E35-OVERLAP-CROWN-l5-p2-20cubed-MATCHED.json",
+    "no_unmasked_claim": true,
+    "weighted_l9_exact_proof": "B-E35-CROWN9-WEIGHTED-EXACT-RANK29.md",
+    "weighted_l10_symmetric_exact_proof": "B-E35-CROWN10-WEIGHTED-SYMMETRIC-RANK32.md",
+    "unweighted_l12_exact_proof": "B-E35-CROWN-UNWEIGHTED12-EXACT-RANK36.md",
+    "weighted_l9_Q_exact_certificates": "B-E35-CROWN9-WEIGHTED-RATIONAL-RANK29-EXACT.json",
+    "unweighted_Q_exact_l7_l8_l9": {
+      "rank": [
+        22,
+        25,
+        28
+      ],
+      "real_complex_rank": [
+        21,
+        24,
+        27
+      ],
+      "note": "B-E35-CROWN-UNWEIGHTED-Q-EXACT-22-28.md"
+    },
+    "matched_guarded_28cubed": [
+      7179,
+      7176
+    ],
+    "matched_guarded_28cubed_certificate": "B-E35-OVERLAP-CROWN-l9-p2-28cubed-MATCHED.json",
+    "unweighted_l6_two_exception_exact": "B-E35-CROWN6-TWO-EXCEPTION-DELETE-TERM-EXACT.md",
+    "unweighted_l6_Q_exact_19": "B-E35-CROWN6-UNWEIGHTED-Q-RANK19.md",
+    "unweighted_Q_exact_l6_l7_l8_l9": {
+      "rank": [
+        19,
+        22,
+        25,
+        28
+      ],
+      "real_complex_rank": [
+        18,
+        21,
+        24,
+        27
+      ],
+      "notes": [
+        "B-E35-CROWN6-UNWEIGHTED-Q-RANK19.md",
+        "B-E35-CROWN-UNWEIGHTED-Q-EXACT-22-28.md"
+      ]
+    },
+    "unweighted_l5_open_projection": "B-E35-CROWN5-Q7-DELETION-RESEARCH.md"
   }
 }

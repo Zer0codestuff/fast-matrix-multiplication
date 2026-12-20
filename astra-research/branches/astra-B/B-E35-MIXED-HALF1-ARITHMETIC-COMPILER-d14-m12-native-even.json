@@ -1,0 +1,103 @@
+{
+  "shape": [
+    28,
+    29,
+    29
+  ],
+  "m": 12,
+  "mask_counts": [
+    288,
+    144,
+    144
+  ],
+  "stages": [
+    {
+      "bulk": false,
+      "structured_inner": false,
+      "products": 9448,
+      "linear": 86739,
+      "stages": [
+        {
+          "add_sub": 24429,
+          "nonunit": 919,
+          "raw_gate_additions": 24429,
+          "active_free_inputs": 524,
+          "linear": 25348
+        },
+        {
+          "add_sub": 26792,
+          "nonunit": 659,
+          "raw_gate_additions": 26792,
+          "active_free_inputs": 697,
+          "linear": 27451
+        },
+        {
+          "add_sub": 32249,
+          "nonunit": 1691,
+          "raw_gate_additions": 23469,
+          "active_free_inputs": 668,
+          "linear": 33940
+        }
+      ],
+      "checks": [
+        [
+          65521,
+          35156
+        ],
+        [
+          65519,
+          29506
+        ],
+        [
+          65497,
+          27812
+        ]
+      ]
+    },
+    {
+      "bulk": true,
+      "structured_inner": true,
+      "products": 7778,
+      "linear": 83562,
+      "stages": [
+        {
+          "add_sub": 25809,
+          "nonunit": 1404,
+          "raw_gate_additions": 25809,
+          "active_free_inputs": 524,
+          "linear": 27213
+        },
+        {
+          "add_sub": 21132,
+          "nonunit": 966,
+          "raw_gate_additions": 21132,
+          "active_free_inputs": 697,
+          "linear": 22098
+        },
+        {
+          "add_sub": 32091,
+          "nonunit": 2160,
+          "raw_gate_additions": 24981,
+          "active_free_inputs": 668,
+          "linear": 34251
+        }
+      ],
+      "checks": [
+        [
+          65521,
+          35156
+        ],
+        [
+          65519,
+          29506
+        ],
+        [
+          65497,
+          27812
+        ]
+      ]
+    }
+  ],
+  "scope": "same source gauge and literal masks, same structural/pinned block circuit convention; exact zero filter, signed adds and nonunit scales, output transposition ledger; no elapsed-time speedup claim",
+  "seconds": 31.99820887495298
+}

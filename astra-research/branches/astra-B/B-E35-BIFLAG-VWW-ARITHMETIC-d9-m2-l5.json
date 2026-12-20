@@ -1,0 +1,104 @@
+[
+  {
+    "rank": 2818,
+    "linear": 28000,
+    "counts": [
+      {
+        "A": 7991,
+        "S": 301
+      },
+      {
+        "A": 7991,
+        "S": 301
+      },
+      {
+        "A": 10389,
+        "S": 1027
+      }
+    ],
+    "tape": "18x18x18_m2818_Q_B-E35-BIFLAG-VWW-COMPILED-LOCAL-m2-l5-adapt-tape-lane-adjoint.json.gz",
+    "range_factored": true,
+    "bulk": false,
+    "physical": {
+      "archive": "18x18x18_m2818_Q_B-E35-BIFLAG-VWW-COMPILED-LOCAL-m2-l5-adapt.txt.gz",
+      "verification": {
+        "shape": [
+          18,
+          18,
+          18
+        ],
+        "rank": 2818,
+        "nonzeros": 279423,
+        "hole_coordinates": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 1355006693376,
+        "bound": 29442635054965440,
+        "equations": 34012224,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "aac5b6fba9f4b5c7fd7a3fee45a6a3dd2e7d9e27cc28d22b7171a48b5059fd61"
+    },
+    "comparison_source": "18x18x18_m2818_Q_B-E35-OPPOSITE-BIFLAG-VWW-LOCAL-m2-l5-fullguard-v4-adapt.txt.gz",
+    "compression": [
+      0,
+      0,
+      0
+    ],
+    "seconds": 120.20352395804366
+  },
+  {
+    "rank": 2550,
+    "linear": 26726,
+    "counts": [
+      {
+        "A": 7619,
+        "S": 385
+      },
+      {
+        "A": 7619,
+        "S": 385
+      },
+      {
+        "A": 9749,
+        "S": 969
+      }
+    ],
+    "tape": "18x18x18_m2550_Q_B-E35-BIFLAG-VWW-COMPILED-NONLOCAL-m2-l5-adapt-tape-lane-adjoint.json.gz",
+    "range_factored": true,
+    "bulk": true,
+    "physical": {
+      "archive": "18x18x18_m2550_Q_B-E35-BIFLAG-VWW-COMPILED-NONLOCAL-m2-l5-adapt.txt.gz",
+      "verification": {
+        "shape": [
+          18,
+          18,
+          18
+        ],
+        "rank": 2550,
+        "nonzeros": 251343,
+        "hole_coordinates": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 33875167334400,
+        "bound": 733030661380973760,
+        "equations": 34012224,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "94ce8cd21fa03c6ac2ae43648d173fbf5ac07b7e1fd00cf0154a57029b2c6acc"
+    },
+    "comparison_source": "18x18x18_m2550_Q_B-E35-OPPOSITE-BIFLAG-VWW-NONLOCAL-m2-l5-fullguard-v4-adapt.txt.gz",
+    "compression": [
+      0,
+      0,
+      0
+    ],
+    "seconds": 182.00413362501422
+  }
+]

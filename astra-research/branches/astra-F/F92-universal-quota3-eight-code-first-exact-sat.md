@@ -1,0 +1,20 @@
+# F92 — exact all-gauge SAT via the known five-dimensional relation code
+
+A machine-checkable **per-footprint** exclusion method for the two q=3,k=8 occupancies left by F90. This is separate from the endpoint graph joins of F91 and does not by itself claim that every remaining footprint is closed. No integer rank48 or new rank48 certificate was produced.
+
+The nine omitted outputs span five, with basis H. The 3×8 parity matrix Q of true quotient classes can be put in one of two exact forms by ordering the exterior dyads and choosing a true quotient basis:
+
+  - one double: columns (1,1,2,3,4,5,6,7);
+  - two doubles: columns (1,1,2,2,4,5,6,7), since the sum of doubled directions is the missing direction by F90.
+
+The relation space K=ker Q is five-dimensional. Choose a basis starting with the one or two doubled-class difference words and complete it with exact weight-three line words. The unknowns are the eight binary pairs of 16-dimensional rank-one factors, one independently selected gauge in each of the seven leaves (all choices consistent with its selected output slots), and the five-dimensional incidence covector for each formal relation. The rank-one product matrices use shared AND variables, not trilinear products in 16×16×5 variables.
+
+For each of the five formal relation basis words, require that the sum of the corresponding pair dyads belongs to the outer relaxed W*: every contracted 4×4 pair matrix must lie in the independent outer Strassen pair span. Its exact seven inner coefficient matrices are then obtained linearly by outer coordinate decoding. A leaf gauge selector imposes membership of all five matrices in the same actual seven-dimensional inner pair space, and the prescribed coordinate evaluation on every omitted output direction. The incidence covectors must be independent; enforce nonzero for every nonzero linear combination. The one or two difference relations must have one of the rank-two incidence covectors in the exact relaxed F86 bound. In the optional catalogue version, require each oriented doubled pair and its incidence vector and gauge masks to match one **complete** F77-derived pair option for the footprint. Orientation only sorts the two left masks; these are distinct for rank-two differences.
+
+Every actual q=3,k=8 candidate realizes these equations; arbitrary isotopes at the seven leaves are represented by their complete binary Strassen gauge possibilities. Thus UNSAT truly closes this occupancy on the full geometric orbit, not just a fixed gauge. A positive SAT model, if encountered, is recovered by inverting the five-by-five map from correction relation basis to incidence coordinates and using that inverse to recover the eight exterior output factors. Exact decoding then adjusts the original 40 retained native coefficients, caps total product count at 48, and replays all 4,096 tensor entries against the native matrix multiplication decomposition. Integration of any positive with a separate exact integral-lift search would still be needed.
+
+## Verified baseline
+
+Footprint index **30** in the exact F86 representative ordering, one double, all compatible independently chosen gauges: **UNSAT** both in CryptoMiniSat's native XOR formulation and in a plain CNF proof run. The latter uses **33,849 variables**, **117,725 clauses**, a CaDiCaL DRAT certificate, independently verified by drat-trim (`s VERIFIED`). The 216 footprints in that orbit are closed for this occupancy. Files: strassen_nested_quota3_eight_allgauge_fano_sat_geom30_d1.cnf, matching .drat and .check.log. Other completed cases are included by the coverage ledger, with native-XOR solver results separately labeled from independent DRAT verification. Timeouts and unfinished stages do not change coverage.
+
+Exact encoding and batch source under class-seeds/arbitrary-single: strassen_nested_quota3_eight_allgauge_fano_sat.py, strassen_nested_quota3_eight_sat_batch.py, and strassen_nested_quota3_eight_coverage.py. The independent graph closures and structural F89 exclusions are tracked separately in the aggregate ledger.

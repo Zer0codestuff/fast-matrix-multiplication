@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_E35_hybrid_half_thin_hierarchical.py", line 123, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]),int(sys.argv[2])if len(sys.argv)>2 else 11)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_E35_hybrid_half_thin_hierarchical.py", line 116, in run
+    A=modular(d,m,D,p,s);t.append(A);print(A,flush=True)
+      ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/replay_E35_hybrid_half_thin_hierarchical.py", line 70, in modular
+    outs.append(dict(zip(tags,z[:k0])));met.append(dict(zip(Y,z[k0:])))
+                                 ^^
+NameError: name 'k0' is not defined. Did you mean: 'k'?

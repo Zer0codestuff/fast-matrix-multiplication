@@ -1,0 +1,40 @@
+=== 8 7 --cutset 0,1,2,3,4,5,6
+chart compared 2331 2138 degrees used [6, 6] 4.380197875027079
+zero delta 220 27 {'edge': 190, 'vert': 30} {'boundary': 2, 'column': 7, 'edge': 18}
+exact pair installed 2068 before 2138 prior 2331 checks 20990 dead pair factors 0
+{'rank': 2068, 'prior': 2331, 'before_pair': 2138, 'removed': 220, 'revived': 27, 'cutset': (0, 1, 2, 3, 4, 5, 6), 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (), 'cube_pivot': False}
+=== 8 8 --cutset 0,1,2,3,4,5,6,7
+chart compared 2314 2046 degrees used [7, 7] 4.840521333971992
+zero delta 300 32 {'boundary': 8, 'edge': 257, 'vert': 35} {'boundary': 3, 'column': 8, 'edge': 21}
+exact pair installed 1934 before 2046 prior 2314 checks 43021 dead pair factors 0
+{'rank': 1934, 'prior': 2314, 'before_pair': 2046, 'removed': 300, 'revived': 32, 'cutset': (0, 1, 2, 3, 4, 5, 6, 7), 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (), 'cube_pivot': False}
+=== 8 7 --zero-gamma 0
+chart compared 2346 2141 degrees used [7, 7] 5.541868250002153
+zero delta 243 38 {'edge': 208, 'vert': 35} {'boundary': 2, 'column': 8, 'edge': 28}
+exact pair installed 2071 before 2141 prior 2346 checks 21997 dead pair factors 0
+{'rank': 2071, 'prior': 2346, 'before_pair': 2141, 'removed': 243, 'revived': 38, 'cutset': (1, 2, 3, 4, 5, 6, 7), 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (0,), 'cube_pivot': False}
+=== 8 7 --zero-gamma 2
+chart compared 2346 2140 degrees used [7, 7] 6.150422249978874
+zero delta 244 38 {'edge': 209, 'vert': 35} {'boundary': 2, 'column': 8, 'edge': 28}
+exact pair installed 2070 before 2140 prior 2346 checks 17485 dead pair factors 0
+{'rank': 2070, 'prior': 2346, 'before_pair': 2140, 'removed': 244, 'revived': 38, 'cutset': (1, 2, 3, 4, 5, 6, 7), 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (2,), 'cube_pivot': False}
+=== 8 7 --zero-gamma 02
+chart compared 2348 2142 degrees used [7, 7] 6.099636874976568
+zero delta 244 38 {'edge': 209, 'vert': 35} {'boundary': 2, 'column': 8, 'edge': 28}
+exact pair installed 2072 before 2142 prior 2348 checks 14835 dead pair factors 0
+{'rank': 2072, 'prior': 2348, 'before_pair': 2142, 'removed': 244, 'revived': 38, 'cutset': (1, 2, 3, 4, 5, 6, 7), 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (0, 2), 'cube_pivot': False}
+=== 8 6 --anchors 0,7:2,3:0,7
+chart compared 2357 2211 degrees used [6, 6] 6.8129791670362465
+zero delta 179 33 {'edge': 149, 'vert': 30} {'boundary': 2, 'column': 7, 'edge': 24}
+exact pair installed 2171 before 2211 prior 2357 checks 39520 dead pair factors 0
+{'rank': 2171, 'prior': 2357, 'before_pair': 2211, 'removed': 179, 'revived': 33, 'cutset': (1, 2, 3, 4, 5, 6), 'anchors': ((0, 7), (2, 3), (0, 7)), 'zero_gamma': (), 'cube_pivot': False}
+=== 8 6 --anchors 0,7:0,7:0,7
+chart compared 2357 2210 degrees used [6, 6] 7.15723283297848
+zero delta 180 33 {'edge': 150, 'vert': 30} {'boundary': 2, 'column': 7, 'edge': 24}
+exact pair installed 2170 before 2210 prior 2357 checks 39520 dead pair factors 0
+{'rank': 2170, 'prior': 2357, 'before_pair': 2210, 'removed': 180, 'revived': 33, 'cutset': (1, 2, 3, 4, 5, 6), 'anchors': ((0, 7), (0, 7), (0, 7)), 'zero_gamma': (), 'cube_pivot': False}
+=== 8 6 --anchors 7,0:7,0:7,0
+chart compared 2355 2208 degrees used [6, 6] 8.15597608400276
+zero delta 180 33 {'edge': 150, 'vert': 30} {'boundary': 2, 'column': 7, 'edge': 24}
+exact pair installed 2168 before 2208 prior 2355 checks 27920 dead pair factors 0
+{'rank': 2168, 'prior': 2355, 'before_pair': 2208, 'removed': 180, 'revived': 33, 'cutset': (1, 2, 3, 4, 5, 6), 'anchors': ((7, 0), (7, 0), (7, 0)), 'zero_gamma': (), 'cube_pivot': False}

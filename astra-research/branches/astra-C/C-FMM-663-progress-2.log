@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_Ballard_ten_rankone_shift_hyperplanes.py", line 7, in <module>
+    T=list(map(s.sympify,Z['core']));R=list(map(s.sympify,Z['rankone_matrices']));d=len(T);nr=len(R);n=T[0].rows;assert T[0].cols==n and Z['target']==n and Z['left_kernel_ub']==Z['right_kernel_ub']==0
+                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

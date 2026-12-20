@@ -1,0 +1,39 @@
+{
+  "shape": [
+    16,
+    16,
+    17
+  ],
+  "rank": 2120,
+  "exact_square": 1906,
+  "strip_products": 214,
+  "physical": {
+    "archive": "16x16x17_m2120_Q_B-EVEN-TRIANGLE-STAR-PLUS-STRIP-s7.txt.gz",
+    "verification": {
+      "shape": [
+        16,
+        16,
+        17
+      ],
+      "rank": 2120,
+      "nonzeros": 219554,
+      "hole_coordinates": [
+        0,
+        -1,
+        0
+      ],
+      "denominator": 341397504,
+      "bound": 5193286813876,
+      "equations": 18939904,
+      "violations": 0,
+      "block_trials": 3
+    },
+    "sha256_uncompressed": "e721c05ce2a25fcc728dcc46b53fdd5af94a769c321a87042c30fe0b2083843f"
+  },
+  "source_even": "16x16x16_m1906_Q_B-EVEN-TRIANGLE-STAR-PAIR-s7-inside-certificate.json",
+  "comparison_odd": "16x16x17_m2069_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s7-certificate.json",
+  "odd_products": 2069,
+  "saving_of_odd": 51,
+  "scope": "same A/B/C masks, even masked square with same exact triangle rule and independent final-column strip, not optimum",
+  "seconds": 0.7952642500167713
+}

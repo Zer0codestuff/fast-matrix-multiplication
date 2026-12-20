@@ -1,0 +1,21 @@
+# C548 · Jordan(2)+1 con due triple visibili: da piani a rette invarianti
+
+Contesto C540. N non sta in K,L; assume almeno una tripla con u_i(N) o v_i(N) nonzero. Siano f_i le slice isolanti, entrambe invertibili; le equazioni su D0 sono `β_{f_i}=S_{f_i}+λ_i(f_i)H_i`.
+
+## Una tripla visibile forza indipendenza ordinaria e una propria slice satura
+
+La tripla i visibile deve avere Fourier indipendenti su D0. Se una delle due forme mancasse, H_i|D0²=0 e K∩D0 sarebbe nel radicale n, contraddizione. Se proporzionali entrambe nonzero, H_i sarebbe il quadrato di una forma che vede N. Da `H_i(K∩D0,N)=0` seguirebbe `H_i(K∩D0,D0)=0` e la medesima contraddizione. Quindi H_i ha rank2 su D0 e vede N su entrambi i lati. L'immagine iniettiva `H_i(K∩D0,·)` è contenuta nella **retta** di U_i che annulla N, perché la vera β_f annulla N su D0; dualmente per L. Dunque K∩D0 e L∩D0 sono rette, mentre K,L dimensione proprio2 e nessuno contenuto in D0. Le cinque sinistre e le cinque destre sono indipendenti su D0: sulla loro span il passaggio a D0 non ha kernel, essendo K e L fuori dall'iperpiano w=0.
+
+In particolare `S_{f_i}` della tripla visibile ha rango5 su D0 e ciascuno dei cinque g_j(f_i) nonzero. Per verificarlo, prendi la direzione N della base e il quoziente M con β_f invertibile 5×5. Se `H_i(N,N)≠0`, eliminare la riga/colonna N lascia una correzione di rango1 sul blocco invertibile, quindi rango residuo ≥4 e totale ≥5. Se `H_i(N,N)=0`, una sola delle due forme è nonzero su N, e la riga/colonna N sottili sono multipli nonzero della medesima forma v che annulla N. Elimina un blocco 2×2 tra N e un vettore che v vede. Il residuo sulla dimensione4 `ker v∩M` coincide con β_f ivi ristretta (i termini di H_i vi muoiono, e la formula di Schur non aggiunge nulla perché riga e colonna N sono nulle sul complemento). Un pairing invertibile 5D ristretto a un iperpiano su ambo i lati ha rango ≥3; totale ≥5.
+
+Se l'altra tripla è silente su N, la sua slice isolante ha rango 3 o 4 su D0 (uccide N oltre alle rette comuni, e rimuove un aggiornamento di rango≤2 da rank5). Quindi esattamente due o un coefficiente ordinario g_j vi si annullano, e tutte le valutazioni a_j(N),b_j(N) devono essere su questi indici. Se H_i(N,N)=0 per la tripla visibile, deve trattarsi di **due** indici: con un solo indice entrambe le valutazioni sarebbero nonzero al medesimo indice, dando `S_{f_i}(N,N)≠0`, contro la vera slice e H_i(N,N)=0.
+
+## Due triple visibili: proiezioni dei kernel su auto-rette
+
+Per r,s generatori di K∩D0,L∩D0, le immagini `H_i(r,·),H_i(·,s)` sono nonzero e stanno sulla stessa retta di U_i che annulla N. Dunque `f_i r̄∥s̄ f_i` in M=D0/n. Segue che r̄ è un autovettore di Ad(B), B=f₂⁻¹f₁. I blocchi X,Y sono Jordan2 nonbanali, quindi se ρ≠−1 le sole possibilità sono le tre rette h, X₁, Y₂; se ρ=−1 compare anche il piano misto ⟨X₁,Y₂⟩. (Rho≠1 dalle direzioni isolanti distinte.) Non si possono usare vettori generalizzati X₂ o Y₁.
+
+Se r̄=h, anche s̄=h. Normalizza r,s con la stessa coordinata h. Le due covarianti `β_{f_i}(r,·),β_{f_i}(·,s)` coincidono su D0 e sono nonzero. Come in C538, l'uguaglianza `H_i(r,·)=H_i(·,s)` dà `u_i(s)=ω²u_i(r), v_i(s)=ωv_i(r)`. Entrambe le valutazioni su r sono nonzero, dalla quadratica vera. Pertanto `s−r=δN`, δ≠0, e H_i(N,N)≠0 per entrambe. Una traslazione unipotente interna (che fissa N,F) può rendere r=h. Sia t_i la seconda forma del piano Fourier su D0 normalizzata da `t_i(h)=0,t_i(N)=1`. Il profilo è allora esattamente
+`H_i/α_i = (h^*)² − (3/δ)t_i⊗h^*+(3/δ²)t_i²`, `α_i=2p(f_i)/λ_i(f_i)`,
+per la riga/colonna vincolate e `H_i(N,N)=3 H_i(h,h)/δ²` dai due rapporti Fourier. Se t₁=t₂, sulla slice A i due aggiornamenti si cancellano (la somma dei coefficienti α_iλ_i dà 2p per interpolazione sulle due slice isolanti). Subito la prova finale a supporti di C538 si trasferisce: sulla slice complementare il supporto riga di `R_A` è `⟨H(N,·),Y₁^*⟩` con H il centrato aggregato, contro indipendenza delle destre. Dunque nel ramo h servono **due** forme esterne distinte t₁,t₂, con differenza nonzero che annulla ⟨h,N⟩.
+
+Il caso d'una sola tripla visibile e il ramo di autorette fuori diagonale non sono qui esclusi. Le condizioni sono esatte su C, non una formula/rango globale.

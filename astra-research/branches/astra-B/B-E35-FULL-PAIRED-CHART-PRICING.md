@@ -218,3 +218,192 @@ rectangle the guaranteed removal count is
 Choose w≤d−2 names avoiding both anchors. Widths can be thin
 or odd, and adding a single even-height row gives 2w extra
 when q≥2w. Earlier 4tw+2w² is the q=2t+1≥2w+1 case.
+
+## Ferrers flags and comparison against *all* outer placements
+
+For general C suffix width ρ(x) on each row, choose λ columns
+at suffix ordinals p_j. For lower ray l_i and upper companion
+U_i ordered so ρ(l_i)≥ρ(U_i), the basic contribution equals
+2ρ(l_i)+2ρ(U_i) (widths capped to the λ subset), because the
+vertex tags restore precisely the two exclusions at j=i.
+A separate U₀ contributes 2ρ(U₀). Edge4 contributes
+
+    sum_i [p_i≤ρ(l_i)](ρ(l_i)−1),
+
+and edge11 contributes one per ordered i≠j when its three
+supporting row rays all cover max(p_i,p_j). `E35_lambda_ferrers_price.py`
+constructively arranges lower rays before the upper companions.
+For the d8 profile (1,2,2,4,5,6), it guarantees 40+12+2=54
+omissions, all physically verified (2,492 products, same
+profile, 21,381,376 exact coefficients and 3 blocks); the best
+contained λ-only rectangle guarantees 33. This is a fixed
+family price, not a global assignment optimality claim.
+
+The strongest current portfolio comparison prices **all** 7,550
+placements, including those with no eligible new repair. It
+compares the same outer palette and same old leaf portfolio:
+104 reductions on a fixed stencil, 8 strict full-shape
+improvements over 4,600 formats, maximum39. The optional
+Ferrers price makes no additional strict full-shape win in
+that finite scan. Manifests `B-E35-C-REFINED-V3-PALETTE-cap96-budget4-fullmatched.json`
+and `B-E35-C-FERRERS-PALETTE-cap96-budget4-fullmatched.json`.
+
+The exact 58×61×33/53,828 hierarchy materializes the recipe of
+53,893 on the same stencil with a 65-product leaf improvement
+(12,837→12,772), and beats the earlier filtered comparison
+53,889, but is **not** a strict shape-wise win against the all-
+placements control above. The rational 1,253-product Orly
+ordinary leaf has coefficients beyond signed64 (up to 131 bits):
+all 3,240,000 Brent coordinates were checked by seven exact
+centered integer-valued binary64 products with a deterministic
+CRT absolute-sum bound. The ordinary 12,142-product Sidebottom
+leaf is Git-blob- and coefficient-payload-pinned, with a classic
+exact full verifier (678,081,600 coordinates). Seven exact
+leaves, 64 Winograd identities and 5,742 integrated blocks
+in `58x61x33_m53828_Q_B-E35-lambda-only-outer-hierarchy.json`.
+
+`64x69x53_m100405_Q_B-E35-lambda-only-outer-hierarchy.json` is
+also completely replayed, −22 versus the all-placements
+control (prior100,427), changing to the 17,896 d17 C17×4
+leaf (1,734,722,500 exact coefficients). The 9,764-product
+normal subleaf uses exact 7-term E49 packing with explicit
+public Orly and 40×29 small leaves, and the 16,954-product
+ordinary subleaf uses E38 d17 four-ghost completion.
+
+## Two-defect λ-only and the independent F66 A-star band
+
+On the exact (2d,2d,2d+1) E35 source, C's factors keep the
+one-defect gauge. The additional middle cut already removed
+all C column slots 2/5, and its remaining row0 omissions use
+other λ-only tags. In the rectangular λ count, taking out
+these two column families changes the base from 2qw to
+qw+r_s+p_s. The same edge count remains. At the explicit
+choices of r,p above this gives
+
+    C₂λ = qw + w min(q,2w),
+
+less at most the two original fresh-anchor slots if both
+names 2 and 3 are chosen. Use d−2 or fewer λ names to avoid
+the pair.
+
+F66 A-star rows have vector r_h=e_d−e_(d+h) in the shared
+short axis, with h ordinary ≥3. The C λ_j are covectors in
+that axis. Their pairing is diagonal up to sign on ordinary
+h=j≠0, and pairs to zero for λ_L. Thus by assigning exactly
+a prescribed intersection count of star labels to λ labels,
+one packs the two independent physical sets via the exact
+dual-flag lemma. The other coordinates of A (middle) and C
+(long) are independent. Standard F66 for k≤w_A≤d−1 gives
+k(3w_A−1) A omissions; only vertex slot1 of an intersecting
+name can overlap Cλ, and only if its C upper companion is
+part of the masked long rows. Subtracting the shared-label
+count is safe and exact in the d8 test.
+
+Fixture: (16,16,17), C9×4, A2×4 with one shared short slot,
+drops 22+68−1=89 products, giving **2,296** over Q from 2,385.
+All exact 18,939,904 Brent coordinates and three noncommuting
+blocks checked. `materialize_B_E35_two_defect_A_lambda.py`.
+
+## Exact hybrid and zero-gamma experiments (no added full-shape wins)
+
+A paired cubic packet on `S` of u names (including 0,2,3) uses
+2u columns and 2u long rows. Add v λ-only columns and more
+lower rows/upper companions while retaining the whole original
+footprint. The λ-only family on `J=(S\{0})∪extra`, with q−1
+non-e_X long axes, has price
+
+    2(q−1)|J| + r_s(|J|−1)+p_s(r_s−1) − 2.
+
+Its intersection with the counted old cubic packet is exactly
+its old restriction to J₀=S\{0}, worth
+2(2u−1)(u−1)+2(u−1)(u−2)−2: the old strong terms use columns
+1/4 whereas λ-only uses 2/5, and the original non-column terms
+eligible for both are wholly among the old names. Thus add the
+price difference rather than double count the old packet.
+Physical d8 (u3, q10, w8) exact rank 2,322, validating this
+fixed-u overlap calculation; it is not better than every
+other packing on those same holes. At all 7,550 matched
+outer placements there was one same-stencil improvement and
+no new shape-wise win (already priced against the other leaves).
+
+The independently formal gamma variable theorem E35 permits
+setting gamma_C=0 while keeping fresh (2,3) anchors in A/B.
+This restores only two old cyclic edge terms (5,9), raising the
+raw one-defect source count by two. The E35 star fill is unchanged:
+its pivots are in gamma-invariant sums, the vertex ell, and
+column defect factors. Thus C can use 2u paired columns and
+just u long lower/e_X rows, with **no** upper U_i and no need
+to occupy row U_2 for the gamma anchor. Strong C gives 2du;
+barred cubes 2*C(u,3); edge1/4 give 2u(u−1)−2(u−1); lower
+vertices give 2u−2; col5 gives (u−1)². Deduct one additional
+already absent edge(2,3)/4 iff both names are used. Relative to
+the old fresh-gamma source, after the two revived terms this is
+
+    2du + 2*C(u,3) + 3u²−4u−1 − [both 2,3 in S].
+
+The same B paired suffix cost adds dW−(u−1)min(W−1,u−1) for
+W>0. d8 u6, avoid name3, C6×12: ranks 2,327 and 2,280 adding
+B width9, all physical coefficients and blocks exact. The
+full matched sweep observed no new full-shape win for this
+restricted family.
+
+## New local verification checkpoint
+
+66×73×55/113,325 is fully exact, versus 113,364 in the 7,550
+all-placement comparator; seven normal/masked leaves, 64
+Strassen identities and 10,890 integrated block outputs.
+`66x73x55_m113325_Q_B-E35-wide-paired-outer-hierarchy.json`.
+The nested 19,983 normal leaf is itself physically verified
+on 1,686,744,900 Brent equations, including an explicit
+long-axis transposition for its inner mask; the earlier
+wrong-permutation file is isolated under `.INVALID`.
+
+Strong d16 fixed-mask arithmetic across the same exact quotient
+compiler: old 12,985+98,005, full paired 12,831+93,336, and
+new stabilizer simplification 12,831+92,777. The latter tape
+was independently compared on all 38,493 factor coefficients.
+
+## Exact terminal-scale transfer and independent reverse-tape replay
+
+The factored adjoint transports all removable terminal scales
+from A/B into C and factors the reverse linear channels. Each
+of 40 policies is priced interchangeably on the same live
+tape. The selected C map is checked on every nonzero dual
+coefficient; then an independent archive reader expands the
+three executable maps and verifies every original product
+factor and weight against the already Brent-verified archive.
+
+- d8 C8×14+B8, rank2106: **17,268**, then exact projective CSE
+  on the explicit reverse DAG yields **17,229**; all 6,318
+  factors independently replayed (`B-E35-FULL-PAIRED-d8-DELAYED-ADJOINT.log`).
+- d16 C16×30+B16, rank12831: **91,928** with all 38,493
+  factors replayed. Prior cubic chart under identical CSE and
+  terminal-channel policy has rank12985 and **96,641** linears;
+  its additional flag stabilizer comparison is separate.
+  `B-E35-FULL-PAIRED-d8-d16-LANE-ADJOINT-INDEPENDENT-AUDIT.log`.
+
+## Three independent optimal formal-gamma choices in a fixed chart
+
+The E35 independent gamma-shift theorem allows one arbitrary
+linear form per phase. On a fully fixed chart and physical
+mask, expand each rank factor as F_i(X)+q_i δ(X). A zero with
+q_i≠0 forces precisely δ=−F_i/q_i; a zero with q_i=0 is
+fixed. Thus all possible rank reductions for this family are
+an exact maximum union of one coefficient-equality class per
+phase, plus the fixed zeros. Classes are grouped over Q, and
+the complete union search is pruned only by the sum-of-cardinalities
+bound. This does not lower-bound unrestricted tensor rank.
+`E35_masked_gamma_exact_cover.py` verifies the old source count
+at δ=0, then materializes and independently checks the winner.
+
+- d8 raw canonical chart 2,115→2,113, then the same nine
+  common-leg merges give **2,104**, independently full Brent
+  checked on the same C8×14+B8 masks. Three phase class counts
+  1,561/1,560/1,149 before duplicate effect removal. The
+  unconstrained zero-cover theorem concerns the raw chart; it
+  does not jointly optimize extra nonlocal merges.
+- d16 previous arithmetically stabilized 12,831→**12,829**,
+  all 1,214,383,104 exact coefficients checked +3 blocks.
+  Phase candidate counts 11,441/11,440/7,073. In both tests
+  the cardinality upper bound is attained by the first sorted
+  triple, so the complete exact optimum certificate is cheap.

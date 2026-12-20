@@ -1,0 +1,174 @@
+[
+  {
+    "bulk": false,
+    "rank": 2326,
+    "linear": 21964,
+    "stages": [
+      {
+        "add_sub": 5730,
+        "nonunit": 1107
+      },
+      {
+        "add_sub": 6792,
+        "nonunit": 1190
+      },
+      {
+        "add_sub": 8315,
+        "nonunit": 1347
+      }
+    ],
+    "checks": [
+      [
+        65521,
+        36196
+      ],
+      [
+        65519,
+        4768
+      ],
+      [
+        65497,
+        2102
+      ]
+    ],
+    "order": [
+      0,
+      0,
+      0
+    ],
+    "source_archive": "16x17x17_m2326_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-LOCAL-FACE-COMPRESSED-m5-a1.txt.gz",
+    "compression": [
+      0,
+      11,
+      10,
+      0,
+      0,
+      0
+    ],
+    "seconds": 6.423693500051741,
+    "counts": [
+      {
+        "A": 5730,
+        "S": 276
+      },
+      {
+        "A": 6792,
+        "S": 261
+      },
+      {
+        "A": 8294,
+        "S": 611
+      }
+    ],
+    "tape": "16x17x17_m2326_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-LOCAL-FACE-COMPRESSED-m5-a1-opp-moment-000-tape-lane-adjoint.json.gz",
+    "replay_archive": {
+      "archive": "16x17x17_m2326_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-LOCAL-FACE-COMPRESSED-m5-a1-opp-moment-000.txt.gz",
+      "verification": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2326,
+        "nonzeros": 182925,
+        "hole_coordinates": [
+          0,
+          -1,
+          5
+        ],
+        "denominator": 1360800,
+        "bound": 17302257516,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "7cce0038c6d6cea136e8253a704ed8b4ba51cf41f347e65cc1f48fa944b57664"
+    }
+  },
+  {
+    "bulk": true,
+    "rank": 2226,
+    "linear": 21439,
+    "stages": [
+      {
+        "add_sub": 5750,
+        "nonunit": 1127
+      },
+      {
+        "add_sub": 6352,
+        "nonunit": 1190
+      },
+      {
+        "add_sub": 8195,
+        "nonunit": 1367
+      }
+    ],
+    "checks": [
+      [
+        65521,
+        36196
+      ],
+      [
+        65519,
+        4768
+      ],
+      [
+        65497,
+        2102
+      ]
+    ],
+    "order": [
+      0,
+      0,
+      0
+    ],
+    "source_archive": "16x17x17_m2226_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-NONLOCAL-m5-a1.txt.gz",
+    "compression": [
+      0,
+      11,
+      10,
+      0,
+      0,
+      0
+    ],
+    "seconds": 27.107270459004212,
+    "counts": [
+      {
+        "A": 5750,
+        "S": 296
+      },
+      {
+        "A": 6352,
+        "S": 261
+      },
+      {
+        "A": 8149,
+        "S": 631
+      }
+    ],
+    "tape": "16x17x17_m2226_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-NONLOCAL-m5-a1-opp-moment-000-tape-lane-adjoint.json.gz",
+    "replay_archive": {
+      "archive": "16x17x17_m2226_Q_B-E35-OPPOSITE-HALF-ZERO-CORE-NONLOCAL-m5-a1-opp-moment-000.txt.gz",
+      "verification": {
+        "shape": [
+          16,
+          17,
+          17
+        ],
+        "rank": 2226,
+        "nonzeros": 178306,
+        "hole_coordinates": [
+          0,
+          -1,
+          5
+        ],
+        "denominator": 1360800,
+        "bound": 17166177516,
+        "equations": 21381376,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "sha256_uncompressed": "8a02161da660351e08a0145e17cf60b8bf4411e6acc98acbb4eb9c11d45a51f4"
+    }
+  }
+]

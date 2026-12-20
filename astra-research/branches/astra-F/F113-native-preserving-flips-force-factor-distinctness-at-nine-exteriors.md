@@ -1,0 +1,9 @@
+# F113 — native-preserving elementary flips give many exact factor inequalities
+
+Fix a minimum-exterior binary candidate with chosen native omission geometry and full exterior coefficient rank, with k=9. If two exterior dyads P,Q share either of their pair factors, P+Q is a nonzero dyad. Rewrite
+[
+ P⊗c+Q⊗d=(P+Q)⊗c+Q⊗(d+c)
+]
+or the corresponding rewrite exchanging P and Q. Identical dyads, terms which become zero, or a zero quotient label would reduce the number of exteriors within the length bound; this is impossible by minimality (a new native term consumes only the removed slot). Otherwise the exterior coefficient rank is preserved by the elementary invertible change. Native terms were not touched. On the quotient columns this replaces one of x,y by x+y and preserves the quotient span. **Both orientations must be feasible on the same omission geometry.** If either transformed quotient code is already analytically impossible there, the original dyads cannot share either factor.
+
+Both GL label action atlases are replayed in `class-seeds/arbitrary-single/strassen_nested_quota_nine_flip_cuts.py`. The table uses only earlier finite relaxed incidence conditions and proved F112 class constraints, not bounded SAT runs and not other cases depending on these flip cuts. 50,486 full-coefficient-rank q3 geometry/code cells and 637 q4 cells remain from the inputs, with 209 q3 cells forced to have all 36 unordered pairs distinct in both factors. In particular every survivor with a tripled class and six singleton classes has all nine left factors pairwise different and all nine right factors pairwise different (nine exact geometry orbits before F114). At these geometries a second independent within-class relation outside the tripled class is impossible; an equal-factor flip would either make a four-point class or create such a relation. This is a finite binary constraint generator, not a rank48 exclusion.

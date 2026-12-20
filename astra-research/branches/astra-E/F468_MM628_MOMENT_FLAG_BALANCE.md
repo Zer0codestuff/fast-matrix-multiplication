@@ -1,0 +1,13 @@
+# Laurent flag limits impose vector-valued balance constraints
+
+Exact 6×2×8, characteristic zero. In a rank-68 chart with l=6 and skew rank26, the quadratic moment output span has dimension at most4 (F350). The following flag consequence gives a useful finite geometry condition, not a new unconditional lower.
+
+At fixed generic contracted parameter t, write the physical moment as Σ_G λ_G⊗λ_G⊗S_G(t)/(a·λ_G), with S_G and λ_G as in F350. Take any full flag in the left covector space, with E_j spanned by λ-coordinate directions of index ≤j in a chosen basis. Let a_j be the dual left directions, and a(ε)=Σ_j ε^(7−j) a_j. On the stratum G_j with λ in E_j\E_(j−1), the denominator has leading term ε^(7−j) λ(a_j), nonzero. For every i≤j, the scaled column of the moment at (a_i,a_j) converges exactly to
+
+  Σ_(G∈G_j) λ_G(a_i) S_G(t),
+
+since earlier strata vanish on a_j and later strata give higher ε-valuation after the chosen rescaling. This is an exact Laurent limit on each finite family of output columns, so its concatenated rank does not exceed the generic output moment rank e. (As a polynomial rank bound the latter holds even along this curve where defined.) Varying the physical right input gives all output directions of the stratum first-moment tensors B_j(t)=Σ_(G∈G_j) λ_G⊗S_G(t). Thus the output span of **all stratum first moments together** has dimension ≤e. The last stratum's moments are redundant because the full first moment vanishes by exactness.
+
+In particular, if throughout a generic t the active left rays can be partitioned by a flag into strata that each consist of linearly independent rays, then the span of *all individual residues* has dimension ≤e at this t: the corresponding B_j can be contracted by dual vectors of each independent stratum. With e≤4, choose at most four coefficientwise quadratic residue polynomials whose values at fixed generic right evaluations span the residues at a generic t. Their coefficients span a fixed output space of dimension≤12. Quotient it away and restore using at most24 balanced coordinate products as in F421, to get generic zero moments and hence R≥96−24=72 by F350. Such flag-sparse configurations are therefore impossible at R≤68 in this chart. A fixed flag over the function field k(t), finite and stable stratum membership off a proper algebraic set, is sufficient; there is no assumption the flag must be independent of t.
+
+For configurations with dense/dependent strata the exact limit still gives the stated joint balance rank. It does not imply the needed spread of the supporting rays, or classify such dense arrangements. This is distinct from scalar Gale non-splitting flags (here the whole vector-valued first-moment tensors of every stratum are controlled simultaneously).

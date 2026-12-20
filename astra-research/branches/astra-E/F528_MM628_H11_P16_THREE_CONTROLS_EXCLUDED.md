@@ -1,0 +1,15 @@
+# The h=11,p_Z=16 symmetric chart needs exactly four controls
+
+Hypothetical rational exact R69 for ⟨6,2,8⟩ in the original orientation. Completes the three-control exclusion begun in F526; the four-control case remains, as do other h,p_Z charts. No unconditional rank70.
+
+Use F526 generic notation: N dim8, its physical J intersection dim5, the stabilizing left subfamily D' dim4, and minimal nonsingular pointwise product
+    D' · (J∩N) = N,       dim N=4+5−1.
+Actual stabilizer cannot have dim≥5, since its physical nonsingular product with this 5-space would have dim≥9 in N. Use pivot transport, A=Stab_diag N and its invariant blocks C, and J_dagger as in F526, now at every generic pivot.
+
+**Each nonzero N_C is a line.** At the normalization pivot every diagonal of D' is constant on C and defines there one left scalar functional ℓ_C≠0 (identity is included). The entire projected physical product over C therefore uses a single left ray. More concretely restricting the left family to ker ℓ_C leaves its cross product in the kernel of projection N→N_C. Strong nonsingular growth on the physical dimensions 3 and 5 says this product has dimension at least 3+5−1=7. Since dim N=8, dim N_C≤1. This proof includes all C, with N_C=0 only if the block has no support in N. In a multiray block N_C is nonzero and its line generator is nonzero in every coordinate of that block: any coordinate where all N vectors vanish has its own diagonal projector in A, and is a singleton block. At a new pivot T the same minimal-product argument gives that the projection of U_T=J∩T N is exactly T N_C: normalize N_T=T² N and J_T∩N_T=T U_T, and use that the stabilizing product spans N_T.
+
+If a block C spans three physical left covector directions, the span of T N_C over all generic T has dimension3, since its generator has full coordinate support and the restricted diagonal family has that rank. But J_dagger projects onto a space containing all T N_C and U_I has dimension5 and projects onto N_C dim1. If J_dagger were dimension6, its projection could have dimension at most2. Thus J_dagger≥7 whenever there is a three-space block. By F526 all multiray blocks then have left supports inside the same 3-space E. A fixed right 5-space arises exactly as in F526 from the common kernel of the degree≤2 rows outside E, and deleting 18 output factors gives rank≥2·(6−3)·5+25=55 on 6×2×5 (Yang rank25 for 3×2×5). Original R≥73.
+
+If all multiray blocks use 2-planes, two distinct such spans are already excluded in F526. If every multiray block uses the same physical E of dimension2, the stabilizer has codimension only one: to be in S_left∩T A, a diagonal must restrict to E as a scalar multiple of the restriction of T, a single condition independent of the block; single-ray blocks add no conditions. Hence five directions stabilize N, impossible by the product dimension. With no multiray block all six directions stabilize N, equally impossible.
+
+So dim S=3 is fully excluded, alongside dimensions one and two. The four-control case in F525 is forced and still open.

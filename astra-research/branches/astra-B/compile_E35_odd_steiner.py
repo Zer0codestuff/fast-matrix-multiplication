@@ -89,7 +89,7 @@ def seven_cube_tree(phase):
     assert all(tuple(x) in P for x in e['targets']) and e['optimal_gates']==13
     return tuple(L),P
 
-def build_map(n,p,M,FILL,P,Q,steiner,fresh,dead,tuned=False,fused=False,external=False,gamma_zero=False,project=None,ghost=None,row_ghost=False,gamma_anchor=None,metadata_K=None,column_ghost=None,balanced_cols=None,balance_drops=None,balance_exclude=None,high_balance_rows=None,balance_cube_pivots=False,seven_on=None,synthetic_column_ghost=False,metadata_diagonal=False,free_gamma=False,high_balance_arcs=None,column_aggregates=None):
+def build_map(n,p,M,FILL,P,Q,steiner,fresh,dead,tuned=False,fused=False,external=False,gamma_zero=False,project=None,ghost=None,row_ghost=False,gamma_anchor=None,metadata_K=None,column_ghost=None,balanced_cols=None,balance_drops=None,balance_exclude=None,high_balance_rows=None,balance_cube_pivots=False,seven_on=None,synthetic_column_ghost=False,metadata_diagonal=False,free_gamma=False,high_balance_arcs=None,column_aggregates=None,linear_metadata=False):
     U=raw_module(n,False);d=n//2;t0=d-2;k0=d+1
     m,z=M[p],M[(p+1)%3];phys=list(M);projections={}
     if project is not None:
@@ -286,7 +286,15 @@ def build_map(n,p,M,FILL,P,Q,steiner,fresh,dead,tuned=False,fused=False,external
                     assert i<d and j<d and i!=j
                     O.append((v.entry(1,i,j)-v.entry(1,i,d)).x);continue
             O.append(M0[p].x)
-    if metadata_K is not None:return T,O,{(k,i,j):v.entry(k,i,j).x for k,i,j in product(range(4),metadata_K,metadata_K) if i!=j or metadata_diagonal}
+    if metadata_K is not None:
+        Z={(k,i,j):v.entry(k,i,j).x for k,i,j in product(range(4),metadata_K,metadata_K) if i!=j or metadata_diagonal}
+        if linear_metadata:
+            assert ghost is None and not fused and all(i<d for i in metadata_K)
+            for i,j in product(metadata_K,repeat=2):
+                if i==j and not metadata_diagonal:continue
+                Z[4,i,j]=(c.entry(0,i,j)+c.entry(2,i,j)).x
+                Z[5,i,j]=(c.entry(0,i,j)+c.entry(1,i,j)+c.entry(3,j,j)-c.entry(0,j,j)).x
+        return T,O,Z
     return T,O
 
 def run(n,mask=(0,),fresh=True,trials=3,gamma_zero=False):

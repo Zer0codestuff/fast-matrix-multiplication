@@ -1,0 +1,29 @@
+root dimensions [4, 4, 5]
+rank1 root 0 []
+rank1 root 1 []
+rank1 root 2 [(1, 0, 0, 0, 0), (0, 0, 0, 1, 1)]
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_Ballard_ten_case0_fixedcore_peel.py", line 98, in <module>
+    res=dfs(T,6,5,[]);print('nodes',count[0],res,flush=True)
+        ^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_Ballard_ten_case0_fixedcore_peel.py", line 92, in dfs
+    R=dfs(Z,cap-1,depth-1,[*steps,step])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_Ballard_ten_case0_fixedcore_peel.py", line 92, in dfs
+    R=dfs(Z,cap-1,depth-1,[*steps,step])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_Ballard_ten_case0_fixedcore_peel.py", line 92, in dfs
+    R=dfs(Z,cap-1,depth-1,[*steps,step])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-C/fmm_Ballard_ten_case0_fixedcore_peel.py", line 88, in dfs
+    B=Matrix.hstack(*u.T.nullspace()).T;Z=[B*y for y in Y]
+                                           ~^~
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/core/decorators.py", line 118, in binary_op_wrapper
+    return func(self, other)
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/matrices/matrixbase.py", line 2819, in __mul__
+    return self.multiply(other)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/sympy/matrices/matrixbase.py", line 2846, in multiply
+    raise ShapeError(f"Matrix size mismatch: {self.shape} * {other.shape}.")
+sympy.matrices.exceptions.ShapeError: Matrix size mismatch: (0, 0) * (1, 2).

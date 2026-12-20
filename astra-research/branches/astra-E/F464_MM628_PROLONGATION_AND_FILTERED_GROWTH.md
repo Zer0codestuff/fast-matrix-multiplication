@@ -1,0 +1,13 @@
+# The extended-21 chart lifts a codimension-one subspace of the physical first prolongation
+
+Conditional 6×2×8 exact over Q, hypothetical R≤68. Scope: a Hilbert-function restriction in the surviving commuting skew25 branch, not its elimination.
+
+Fix generic t and write V=im μ*⊂D*⊗U* where μ:D×U→P and dim P=14. The first prolongation is V^(1)=(D*⊗V)∩(Sym²D*⊗U*). Write its elements as linear maps λ:D→V satisfying λ(a)(b,u)=λ(b)(a,u). For a reference direction a0 with all physical diagonal entries nonzero, evaluation of such maps at a0 is **onto V**: each coordinate pure row α_r⊗β_r that spans V has the square prolongation α_r²⊗β_r, and α_r(a0)≠0. The kernel consists exactly of tuples λ with λ(a0)=0, whose other five components then automatically lie in the annihilator of D₀U by the same symmetry. The remaining relations are precisely the usual skew-annihilator equations. Thus
+
+  dim V^(1) = dim P + 5l − rank H = 14+30−rank H.
+
+This also proves the skew rank constant across **all** invertible pivots at a fixed strongly normalized t (not just across a particular generic choice). In particular H25 gives dim V^(1)=19 and H26 gives 18. Since the pure coordinate squares span the dual of the coordinatewise second product D²U, dim(D²U)≤dim V^(1). In H26, F415 and the original P⊂ker W bound this dimension to be 17 or18 (dim moment output≥3), after the invertible diagonal normalization relating the products.
+
+In the commuting skew25 chart, full crossed kernel Z has dim9 and D Z=P (F444–F445). Its rowspace Vext⊂D*⊗Z* restricts isomorphically to V because μ on original U already surjects onto P. The extension similarly gives dim Vext^(1)=14+25−rank H_Z, hence 18 after F449 forces H_Z=21. Restriction Vext^(1)→V^(1) is injective (evaluation on the D index already has injective restriction Vext→V), with codimension one rather than equality: original dim19 versus extended18. In terms of the extra functional ν annihilating the original U in Z, Vext is a graph of a linear map V→D*; this map sends the first prolongation to alternating obstruction of rank exactly one. This is equivalent to the original H25→H_Z21 dimension ledger but independent of a single inverse matrix on the pivot chart.
+
+In all rational rank68 candidates the physical product filtration along left coordinate rays starts dimensions 8,14,≤19 (≤18 if H26). The eventual stabilized dimension is the sum, over distinct left projective coordinate groups, of the dimensions of their right evaluation spans. Each such fibre dimension is at most2 when l=6, by the strong growth bound on a left hyperplane; fixed left rays have span≤1 by F424. This does not by itself control eventual growth after order2. No projective curve or Hilbert-polynomial classification is asserted.

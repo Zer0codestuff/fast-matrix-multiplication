@@ -1,0 +1,9 @@
+# Every incident double consumes an additional physical strip direction
+
+Within the independent-residual-ghost d20/w8 chart, let P_i be one actual enlarged direct palette of dimension d_i, with full physical A and B support widths a_i,b_i. Every clean high's diagonal has a representative in its row slab U_i⊗B, and also a representative in its column slab U⊗V_i, by using one of the opposite cross dyads relative to its selected wrong tag in P_i. Their images in M/S′ have full dimension six, so the exact physical strip intersections with S′ have dimensions 5a_i−6 and 4b_i−6 respectively.
+
+For every doubled flag incident to lane i, its same-A mixed orientation uses a literal tag in the *other* enlarged palette whose A ray lies in U_i, adding a direction to S′∩(U_i⊗B) outside P_i. Its same-B orientation similarly adds a direction in S′∩(U⊗V_i) outside P_i. If lane i is the common affected lane, its two doubled flags connect it to two different neighboring palettes. The two extra directions are linearly independent modulo P_i, since the three enlarged palettes are physically direct. Thus for δ_i=2 common, 1 otherwise,
+  5a_i ≥ 6+d_i+δ_i, and 4b_i ≥ 6+d_i+δ_i.
+No assumptions on the active high-tag span beyond the full clean quotient were used; this uses the support of the *full* enlarged palette, so it remains valid even when a mixed tag was not seen in any high.
+
+Consequences for the remaining (3,5,6), (4,4,6), (4,5,5) profiles: every palette of size≥4 has A width≥3. A size-three palette of A width2 cannot be common. A size-six B-width3 palette is impossible regardless of lane. A size-five B-width3 palette cannot be common; when singly affected its same-B neighbor tag exhausts the one extra column-strip direction. This applies jointly with D628's fixed-ray no-double theorem for two full independent support palettes, and D621's two-palette joint-width constraints. It proves no entire remaining profile by itself.

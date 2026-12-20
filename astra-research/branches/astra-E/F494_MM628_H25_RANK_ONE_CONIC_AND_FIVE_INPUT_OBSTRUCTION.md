@@ -1,0 +1,23 @@
+# The remaining skew-25 chart forces a genuine rank-one conic
+
+Conditional 6×2×8 exact over Q, hypothetical R68. This substantially narrows the h=8,H25,ρ6 profile, not a global elimination. Definitions as in F493: W0=P/J dim6, nonreference L dim5, and actual skew-annihilator tuples have zero common kernel in W0 because h=8.
+
+At a generic d∈L, F_d is onto with kernel K_d of dimension2. Its skew annihilator (dim5) injects into the evaluated component, with five-dimensional image; this forces I_d=Σ F_x(K_d) to be at most a line. By F339 it is not zero. The rows of the maps K_d→I_d cannot span two, because the skew identities would force every component of every annihilator to kill I_d, contradicting h8. Therefore they span one and the original common F kernel N has dimension exactly one, independent of d.
+
+Let S={ F(y): L→W0 : y∈J }, a seven-dimensional space (kernel N). For a generic d, evaluation S→W0 is onto, and its one-dimensional kernel consists of a rank-one tensor (the image of K_d). In the projective rank-one locus R⊂P(S) project to the left row factor [q]∈P(L*). Generic hyperplanes q(d)=0 meet this locus in exactly one point, because they parametrize the kernel of evaluation at d. Any component with nonconstant projection must project to a curve, birationally (otherwise such a hyperplane gives more than one rank-one projective point). Its image has reduced degree one by generic transverse hyperplane section, so is a projective line P(E₀), E₀ dim2. Only one such component exists; components with constant projection can be avoided by a generic hyperplane. This component's W0 projection is nonconstant too: if it were the same line kv for all q in the line, skew symmetry for each v⊗q forces λ(v)∈kq for every annihilator λ, hence λ(v)=0 on all components, again contradicting h8.
+
+Let m be the vector-space span dimension of the main rank-one curve. It is at least3 because a line in a Segre has one constant projection. Its full preimage V in physical J has dimension m+1. The four-dimensional diagonal space D' from the reference identity and annihilator of E₀ kills the projected family on V, i.e. D' V⊂J. Strong normalization gives m+1+4−1≤8, so m≤4.
+
+## m=4 is impossible
+
+It would give a minimal nonsingular D' (4) × V (5) product onto J dim8. Its projective pure groups are bijective, all slots covered, and J an amplitude-weighted code on the g≥8 groups with D' within-group constant.
+
+* g≥10: Vallès with n=4,k=4 gives outside-free binary evaluation (D' degrees≤3, J degrees≤7). Three left shifts and seven common right shifts give 21 independent output differences in W T ker W. But P contains D' J, weighted evaluations through degree10; the degree≤9 subspace shifts inside P and has dimension10, so dim W T ker W≤10.
+* g=8: J is the full group code, so a nonconstant T∈D' preserves J and P=D J. One left shift and all eight right words then give eight independent differences, against upper6.
+* g=9: J is a hyperplane with parity supported on all g groups, by the minimal-product rank support proof of F490 with input dimensions 4+5=9. Thus D' J fills the full weighted group code of dimension nine. In P, the aggregate within-group deviation dimension is then ≤14−9=5. The same joint-annihilator formula as F490 bounds the sum of individual full-D deviations by 5+dim(D/D')=7. But every pair of groups supports a nonzero physical J word, so the two groups' full D ranks must sum to at least six. Averaging the pair constraints gives total deviation ≥2g=18, contradiction.
+
+## Only m=3, a fixed binary conic
+
+The main rank-one curve spans a projective plane. The Segre is defined by quadrics; some quadric does not vanish identically on this plane, since a plane of rank-one matrices has one fixed factor. An irreducible nonline curve in the plane cut by that quadric is a nondegenerate conic. Both projections on its smooth normalization P¹ are nonconstant; their degrees add to two by the Segre embedding, so both have degree one. Consequently the curve is projectively the squares of a two-dimensional space after identifying the left line E₀ with a fixed two-dimensional output image I₀. Its span is the entire Sym² binary plane (vector dimension3), with physical preimage dimension4, and D' times that physical preimage lies in J, of dimension7 or8.
+
+Additionally each skew annihilator evaluated on I₀ is a scalar times the same inverse identification I₀→E₀: it sends every point of the output line to its corresponding q on the left line. At least one actual scalar is nonzero, else h8 would fail. This identifies a fixed binary block but does not yet rule out either 7/8 product case.

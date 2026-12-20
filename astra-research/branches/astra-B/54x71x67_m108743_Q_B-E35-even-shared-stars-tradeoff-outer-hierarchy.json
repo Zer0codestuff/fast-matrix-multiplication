@@ -1,0 +1,535 @@
+{
+  "shape": [
+    54,
+    71,
+    67
+  ],
+  "rank": 108743,
+  "prior": 108931,
+  "saving": 188,
+  "widths": [
+    [
+      36,
+      18
+    ],
+    [
+      36,
+      35
+    ],
+    [
+      31,
+      36
+    ]
+  ],
+  "source": "Strassen",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        36,
+        36,
+        36
+      ],
+      "shape_in_archive": [
+        36,
+        36,
+        36
+      ],
+      "rank": 19460,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/36x36x36_m19460_Q_B-EVEN-LITA-OUTER-Strassen-54x71x67-slot0.txt.gz",
+      "source_hash": "646f51fa58a27a46315a0a964e704f3ffd0bee3e93501a4252fef8ff7c89b6e9",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [
+          1291,
+          1292,
+          1293,
+          1294,
+          1295
+        ],
+        "2": [
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1143,
+          1144,
+          1145,
+          1146,
+          1147,
+          1148,
+          1149,
+          1150,
+          1151,
+          1170,
+          1171,
+          1172,
+          1173,
+          1174,
+          1175,
+          1176,
+          1177,
+          1178,
+          1179,
+          1180,
+          1181,
+          1182,
+          1183,
+          1184,
+          1185,
+          1186,
+          1187,
+          1206,
+          1207,
+          1208,
+          1209,
+          1210,
+          1211,
+          1212,
+          1213,
+          1214,
+          1215,
+          1216,
+          1217,
+          1218,
+          1219,
+          1220,
+          1221,
+          1222,
+          1223,
+          1242,
+          1243,
+          1244,
+          1245,
+          1246,
+          1247,
+          1248,
+          1249,
+          1250,
+          1251,
+          1252,
+          1253,
+          1254,
+          1255,
+          1256,
+          1257,
+          1258,
+          1259,
+          1278,
+          1279,
+          1280,
+          1281,
+          1282,
+          1283,
+          1284,
+          1285,
+          1286,
+          1287,
+          1288,
+          1289,
+          1290,
+          1291,
+          1292,
+          1293,
+          1294,
+          1295
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          36,
+          36,
+          36
+        ],
+        "rank": 19460,
+        "nonzeros": 2591635,
+        "hole_coordinates": [
+          -1,
+          1291,
+          1134
+        ],
+        "denominator": 6489600222560256,
+        "bound": 1285280559262894915584,
+        "equations": 2176782336,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        18,
+        36,
+        31
+      ],
+      "shape_in_archive": [
+        18,
+        31,
+        36
+      ],
+      "rank": 10216,
+      "source": "18x31x36_m10216_Q_B-C-lower76-even-star-next-E49.txt.gz",
+      "source_hash": "9fe86c1970defac2c74f6269ca34ca55ccf7080a3e6fe7e5eabb7ad1688dffb0",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        36,
+        36,
+        36
+      ],
+      "shape_in_archive": [
+        36,
+        36,
+        36
+      ],
+      "rank": 19648,
+      "source": "36x36x36_m19648_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "2f18fc38b091a9af5ff663dd8105d7437385d055065f9cb3613db181cbdd5080",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        18,
+        35,
+        31
+      ],
+      "shape_in_archive": [
+        18,
+        31,
+        35
+      ],
+      "rank": 10108,
+      "source": "18x31x35_m10108_Q_B-C-lower76-even-star-next-E49.txt.gz",
+      "source_hash": "4809ea82dc2e17f929d2739e5b7b6c42deb87bcae9dc77ed0af4bf6fd8bada7c",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        36,
+        35,
+        36
+      ],
+      "shape_in_archive": [
+        35,
+        36,
+        36
+      ],
+      "rank": 19522,
+      "source": "35x36x36_m19522_Q_B-EVEN-STAR-PRIMARY-ONE-CUT.txt.gz",
+      "source_hash": "99ae40cf58f0df431469f21f70569f2cf3d4333f085064b8dd6d948d05356e35",
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        18,
+        36,
+        36
+      ],
+      "shape_in_archive": [
+        18,
+        36,
+        36
+      ],
+      "rank": 11200,
+      "source": "18x36x36_m11200_Q_B-C-lower76-wide113325-strassen11200.txt.gz",
+      "source_hash": "5c92ea820aa4dcec1dfa7c2e9637c31bf485c161930712385ba5a31366c06f7d",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        36,
+        35,
+        31
+      ],
+      "shape_in_archive": [
+        31,
+        35,
+        36
+      ],
+      "rank": 18589,
+      "source": "31x35x36_m18589_Q_B-EVEN-STAR-BLOCK-SUM.txt.gz",
+      "source_hash": "38dfff640de86e4e81a40b232b343d045fd777c26bbd1b04a6da5371fc1f9f65",
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 64,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 10854,
+  "seconds": 23.383479625044856,
+  "exact_inventory": "B-EVEN-54x71x67-STAR-EXACT-INVENTORY.json",
+  "normal_exact_verification": [
+    {
+      "verification_file": "18x31x36_m10216_Q_B-C-lower76-even-star-next-E49.verify.log",
+      "shape": [
+        18,
+        31,
+        36
+      ],
+      "rank": 10216,
+      "nonzeros": 2931786,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 46714880,
+      "equations": 403527744,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "verification_file": "36x36x36_m19648_Q_B-EVEN-STAR-stock-adapted.verify.log",
+      "shape": [
+        36,
+        36,
+        36
+      ],
+      "active": 19648,
+      "clearing_D": 6489600222560256,
+      "bound": 1063615577550187659264,
+      "Brent": 2176782336,
+      "violations": 0,
+      "updates": 411046680,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 4.36789
+    },
+    {
+      "verification_file": "18x31x35_m10108_Q_B-C-lower76-even-star-next-E49.verify.log",
+      "shape": [
+        18,
+        31,
+        35
+      ],
+      "rank": 10108,
+      "nonzeros": 2821634,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 58306560,
+      "equations": 381420900,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "verification_file": "35x36x36_m19522_Q_B-EVEN-STAR-PRIMARY-ONE-CUT.verify.log",
+      "shape": [
+        35,
+        36,
+        36
+      ],
+      "active": 19522,
+      "clearing_D": 6489600222560256,
+      "bound": 1048100367243094917120,
+      "Brent": 2057529600,
+      "violations": 0,
+      "updates": 385882533,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 5.1625
+    },
+    {
+      "verification_file": "18x36x36_m11200_Q_B-C-lower76-wide113325-strassen11200.verify.log",
+      "shape": [
+        18,
+        36,
+        36
+      ],
+      "rank": 11200,
+      "nonzeros": 3538944,
+      "hole_coordinates": [
+        -1,
+        -1,
+        -1
+      ],
+      "denominator": 4096,
+      "bound": 45879296,
+      "equations": 544195584,
+      "violations": 0,
+      "block_trials": 3
+    },
+    {
+      "verification_file": "31x35x36_m18589_Q_B-EVEN-STAR-BLOCK-SUM.verify.log",
+      "shape": [
+        31,
+        35,
+        36
+      ],
+      "archive": "31x35x36_m18589_Q_B-EVEN-STAR-BLOCK-SUM.txt.gz",
+      "rank": 18589,
+      "violations": 0,
+      "verification": "exact disjoint block-routed full multiplication from three independently verified rational leaves; all coefficient maps independently inverted",
+      "source": [
+        {
+          "archive": "2x14x31_m616_Q_B-pinned-band-leaf.txt.gz",
+          "proof": "2x14x31_m616_Q_B-pinned-band-leaf.verify.log",
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "oriented_shape": [
+            2,
+            31,
+            14
+          ],
+          "checks": {
+            "shape": [
+              2,
+              14,
+              31
+            ],
+            "rank": 616,
+            "denominator": "192750314158203748799143967840438255931532844579505976388372607968",
+            "bound": "3545153775454959076413708047019878166619728692853720013708634340094498",
+            "crt_product": "5234032081914077301396392448306842997330211043988086634164905496350499535187",
+            "primes": [
+              7647763,
+              7647749,
+              7647743,
+              7647733,
+              7647701,
+              7647691,
+              7647683,
+              7647667,
+              7647659,
+              7647643,
+              7647617
+            ],
+            "sha256_uncompressed": "005cd5e429fce538322004aeee8e5f2c51f549ac2f9019b33b12be1ad888bb03",
+            "equations": 753424,
+            "violations": 0,
+            "verification": "deterministic full CRT; exact bounded-integer binary64 dot products",
+            "seconds": 1.9088480829959735
+          }
+        },
+        {
+          "archive": "2x21x31_m895_Q_B-pinned-band-leaf.txt.gz",
+          "proof": "2x21x31_m895_Q_B-pinned-band-leaf.verify.log",
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "oriented_shape": [
+            2,
+            31,
+            21
+          ],
+          "checks": {
+            "shape": [
+              2,
+              21,
+              31
+            ],
+            "rank": 895,
+            "denominator": "83067490402202349278762232494571",
+            "bound": "1681253910927227353467377230608546771",
+            "crt_product": "65231152535641341691415560046950159355591",
+            "primes": [
+              6344729,
+              6344687,
+              6344669,
+              6344659,
+              6344647,
+              6344641
+            ],
+            "sha256_uncompressed": "1f33fdfa423559479006fcfb3ccde24f4120f6a035711fcc88e8bf0242abf10e",
+            "equations": 1695204,
+            "violations": 0,
+            "verification": "deterministic full CRT; exact bounded-integer binary64 dot products",
+            "seconds": 2.2247874589520507
+          }
+        },
+        {
+          "archive": "31x34x35_m17078_Q_E38_B_E_combined.txt.gz",
+          "proof": "31x34x35_m17078_Q_E38_B_E_combined.verify.log",
+          "axes": [
+            0,
+            2,
+            1
+          ],
+          "oriented_shape": [
+            31,
+            35,
+            34
+          ],
+          "checks": {
+            "shape": [
+              31,
+              34,
+              35
+            ],
+            "active": 17078,
+            "clearing_D": 22623300000,
+            "bound": 2951400779645310,
+            "Brent": 1360872100,
+            "violations": 0,
+            "updates": 743393027,
+            "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+            "seconds": 6.38051
+          }
+        }
+      ],
+      "physical_factor_entries": 2301288,
+      "sha256_uncompressed": "38dfff640de86e4e81a40b232b343d045fd777c26bbd1b04a6da5371fc1f9f65",
+      "seconds": 12.40901208302239
+    }
+  ],
+  "old_portfolio": "B-EVEN-LITA-SHARED-STAR-MASK-OUTER-cap96-expanded2.json"
+}

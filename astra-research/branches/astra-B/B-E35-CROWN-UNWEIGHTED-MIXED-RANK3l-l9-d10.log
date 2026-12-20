@@ -1,0 +1,12 @@
+5 distinct delta 3798 237 0.7415495829773135
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/construct_crown_mixed_rational_rank3l.py", line 77, in <module>
+    if __name__=='__main__':run(int(sys.argv[1]),int(sys.argv[2]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/construct_crown_mixed_rational_rank3l.py", line 75, in run
+    W=emit(l,Q);R.append(W);print('FOUND',l,[str(x)for x,R in Q],time.monotonic()-tt,flush=True)
+      ^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/construct_crown_mixed_rational_rank3l.py", line 39, in emit
+    q=sum(w*x[i]*x[j]*x[k]for w,x in H);assert q==Y.get((i,j,k),0)
+                                               ^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,42 @@
+===8 3
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 181, in <module>
+    R=run(q.d,q.s,C,A,tuple(map(int,q.zero_gamma)),q.cube_pivot,q.scan_only,q.residual_gauge,q.analytic_pairs)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 43, in run
+    j=(k+1)%3;maps=[tuple((a*S[j]+b,x*y)for a,x in G[k][i]for b,y in H[j][r]if a*S[j]+b not in M[k])for i,r in product(range(S[k]),range(S[j]))];
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 43, in <genexpr>
+    j=(k+1)%3;maps=[tuple((a*S[j]+b,x*y)for a,x in G[k][i]for b,y in H[j][r]if a*S[j]+b not in M[k])for i,r in product(range(S[k]),range(S[j]))];
+                                                                     ~^^^
+TypeError: 'functools._lru_cache_wrapper' object is not subscriptable
+===8 4
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 181, in <module>
+    R=run(q.d,q.s,C,A,tuple(map(int,q.zero_gamma)),q.cube_pivot,q.scan_only,q.residual_gauge,q.analytic_pairs)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 43, in run
+    j=(k+1)%3;maps=[tuple((a*S[j]+b,x*y)for a,x in G[k][i]for b,y in H[j][r]if a*S[j]+b not in M[k])for i,r in product(range(S[k]),range(S[j]))];
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 43, in <genexpr>
+    j=(k+1)%3;maps=[tuple((a*S[j]+b,x*y)for a,x in G[k][i]for b,y in H[j][r]if a*S[j]+b not in M[k])for i,r in product(range(S[k]),range(S[j]))];
+                                                                     ~^^^
+TypeError: 'functools._lru_cache_wrapper' object is not subscriptable
+===8 7
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 181, in <module>
+    R=run(q.d,q.s,C,A,tuple(map(int,q.zero_gamma)),q.cube_pivot,q.scan_only,q.residual_gauge,q.analytic_pairs)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 43, in run
+    j=(k+1)%3;maps=[tuple((a*S[j]+b,x*y)for a,x in G[k][i]for b,y in H[j][r]if a*S[j]+b not in M[k])for i,r in product(range(S[k]),range(S[j]))];
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_odd_triangle_star_potential_materialize.py", line 43, in <genexpr>
+    j=(k+1)%3;maps=[tuple((a*S[j]+b,x*y)for a,x in G[k][i]for b,y in H[j][r]if a*S[j]+b not in M[k])for i,r in product(range(S[k]),range(S[j]))];
+                                                                     ~^^^
+TypeError: 'functools._lru_cache_wrapper' object is not subscriptable
+===12 6
+chart compared 6780 6635 degrees used [6, 6] 12.602507667033933
+zero delta 178 33 {'edge': 148, 'vert': 30} {'boundary': 2, 'column': 7, 'edge': 24}
+analytic extra relations [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 4713, 'checked_coefficient_pairs': 145314, 'summands': 4644831}, {'label': 'row-1', 'pivot': ('column', (1, 0), 4), 'support': 12, 'checked_coefficient_pairs': 87, 'summands': 174}, {'label': 'row-2', 'pivot': ('column', (2, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}, {'label': 'row-3', 'pivot': ('column', (3, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}, {'label': 'row-4', 'pivot': ('column', (4, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}, {'label': 'row-5', 'pivot': ('column', (5, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}, {'label': 'row-6', 'pivot': ('column', (6, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}]
+exact pair installed 6588 before 6635 prior 6780 checks 11052 dead pair factors 0
+{'rank': 6588, 'prior': 6780, 'before_pair': 6635, 'removed': 178, 'revived': 33, 'cutset': (1, 2, 3, 4, 5, 6), 'anchors': ((2, 3), (2, 3), (2, 3)), 'zero_gamma': (), 'cube_pivot': False, 'residual_gauge': False, 'analytic_extra': [{'label': 'gamma', 'pivot': ('boundary', (0,), 0), 'support': 4713, 'checked_coefficient_pairs': 145314, 'summands': 4644831}, {'label': 'row-1', 'pivot': ('column', (1, 0), 4), 'support': 12, 'checked_coefficient_pairs': 87, 'summands': 174}, {'label': 'row-2', 'pivot': ('column', (2, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}, {'label': 'row-3', 'pivot': ('column', (3, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}, {'label': 'row-4', 'pivot': ('column', (4, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}, {'label': 'row-5', 'pivot': ('column', (5, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}, {'label': 'row-6', 'pivot': ('column', (6, 0), 4), 'support': 12, 'checked_coefficient_pairs': 116, 'summands': 232}]}

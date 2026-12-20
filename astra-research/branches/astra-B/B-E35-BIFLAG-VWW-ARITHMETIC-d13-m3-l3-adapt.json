@@ -1,0 +1,124 @@
+[
+  {
+    "rank": 7788,
+    "linear": 71450,
+    "counts": [
+      {
+        "A": 20349,
+        "S": 545
+      },
+      {
+        "A": 20349,
+        "S": 545
+      },
+      {
+        "A": 27377,
+        "S": 2285
+      }
+    ],
+    "tape": "26x26x26_m7788_Q_B-E35-BIFLAG-VWW-COMPILED-LOCAL-m3-l3-adapt-tape-lane-adjoint.json.gz",
+    "range_factored": true,
+    "bulk": false,
+    "physical": {
+      "shape": [
+        26,
+        26,
+        26
+      ],
+      "archive": "26x26x26_m7788_Q_B-C-lower76-VWW-TAPE-GAUGE-LOCAL-m3-l3-adapt.txt.gz",
+      "rank": 7788,
+      "sha256_uncompressed": "1ddb0c9403841262cec13c4d349dd826ffd17ff56301d2be2666ba58d1dc7b7d",
+      "exact_multiset_identity": "26x26x26_m7788_Q_B-E35-OPPOSITE-BIFLAG-VWW-LOCAL-m3-l3-fullguard-v5-adapt.txt.gz",
+      "source_verification": {
+        "shape": [
+          26,
+          26,
+          26
+        ],
+        "rank": 7788,
+        "nonzeros": 928341,
+        "hole_coordinates": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 4891332745728,
+        "bound": 299241346907776416,
+        "equations": 308915776,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    "comparison_source": "26x26x26_m7788_Q_B-E35-OPPOSITE-BIFLAG-VWW-LOCAL-m3-l3-fullguard-v5-adapt.txt.gz",
+    "compression": [
+      16,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "seconds": 571.4657406660262
+  },
+  {
+    "rank": 7668,
+    "linear": 70826,
+    "counts": [
+      {
+        "A": 20169,
+        "S": 569
+      },
+      {
+        "A": 20169,
+        "S": 569
+      },
+      {
+        "A": 27077,
+        "S": 2273
+      }
+    ],
+    "tape": "26x26x26_m7668_Q_B-E35-BIFLAG-VWW-COMPILED-NONLOCAL-m3-l3-adapt-tape-lane-adjoint.json.gz",
+    "range_factored": true,
+    "bulk": true,
+    "physical": {
+      "shape": [
+        26,
+        26,
+        26
+      ],
+      "archive": "26x26x26_m7668_Q_B-C-lower76-VWW-TAPE-GAUGE-NONLOCAL-m3-l3-adapt.txt.gz",
+      "rank": 7668,
+      "sha256_uncompressed": "648456fabd45fffbffb1de56c8c74116c9d44dfc5ae21d754a5f688172e0a3bf",
+      "exact_multiset_identity": "26x26x26_m7668_Q_B-E35-OPPOSITE-BIFLAG-VWW-NONLOCAL-m3-l3-fullguard-v5-adapt.txt.gz",
+      "source_verification": {
+        "shape": [
+          26,
+          26,
+          26
+        ],
+        "rank": 7668,
+        "nonzeros": 916113,
+        "hole_coordinates": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 4891332745728,
+        "bound": 298654386978289056,
+        "equations": 308915776,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    "comparison_source": "26x26x26_m7668_Q_B-E35-OPPOSITE-BIFLAG-VWW-NONLOCAL-m3-l3-fullguard-v5-adapt.txt.gz",
+    "compression": [
+      16,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "seconds": 1008.6075322080287
+  }
+]

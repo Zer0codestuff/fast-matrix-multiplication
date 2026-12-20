@@ -1,0 +1,85 @@
+{
+  "case": "239:2",
+  "det": "-x0*(-s0 + x3)*(-s1 + x3)*(x0 - x1)*(x1 - x2)*(x1 + x3)*(x2 + x3)",
+  "tests": [
+    {
+      "hyperplane": "x1 - x2",
+      "side": "left",
+      "candidate_kernel_dimension": 2,
+      "equations": []
+    },
+    {
+      "hyperplane": "x1 - x2",
+      "side": "right",
+      "candidate_kernel_dimension": 1,
+      "equations": []
+    },
+    {
+      "hyperplane": "x1 + x3",
+      "side": "left",
+      "candidate_kernel_dimension": 1,
+      "equations": [
+        "a1",
+        "a5",
+        "a3 - a7"
+      ]
+    },
+    {
+      "hyperplane": "x1 + x3",
+      "side": "right",
+      "candidate_kernel_dimension": 1,
+      "equations": []
+    },
+    {
+      "hyperplane": "x2 + x3",
+      "side": "left",
+      "candidate_kernel_dimension": 1,
+      "equations": [
+        "1"
+      ]
+    },
+    {
+      "hyperplane": "x2 + x3",
+      "side": "right",
+      "candidate_kernel_dimension": 1,
+      "equations": [
+        "a0 + 1",
+        "a2",
+        "a4 - a6"
+      ]
+    },
+    {
+      "hyperplane": "x0",
+      "side": "left",
+      "candidate_kernel_dimension": 1,
+      "equations": [
+        "a2",
+        "a4",
+        "a6"
+      ]
+    },
+    {
+      "hyperplane": "x0",
+      "side": "right",
+      "candidate_kernel_dimension": 1,
+      "equations": []
+    },
+    {
+      "hyperplane": "x0 - x1",
+      "side": "left",
+      "candidate_kernel_dimension": 1,
+      "equations": []
+    },
+    {
+      "hyperplane": "x0 - x1",
+      "side": "right",
+      "candidate_kernel_dimension": 0,
+      "equations": [
+        "1"
+      ]
+    }
+  ],
+  "basis": [
+    "1"
+  ]
+}

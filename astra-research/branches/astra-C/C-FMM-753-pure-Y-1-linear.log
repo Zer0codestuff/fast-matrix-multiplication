@@ -1,0 +1,6 @@
+K and tau -(a - b)*(c - d) (a + b)*(c - d)
+cofactor kernel [2*(c - d)**3*(a**3*c - 2*a**2*b*d - b**3*c), 2*(c - d)**3*(a**3*d + 2*a*b**2*c - b**3*d), -4*a*b*(c - d)**3*(a*c - b*d), 2*(c - d)**3*(a**3*d - 2*a**2*b*c - b**3*d), 2*(c - d)**3*(a**3*c + 2*a*b**2*d - b**3*c), -4*a*b*(c - d)**3*(a*d - b*c)]
+common cofactor 2*(c - d)**3
+primitive candidate kernel [a**3*c - 2*a**2*b*d - b**3*c, a**3*d + 2*a*b**2*c - b**3*d, -2*a*b*(a*c - b*d), a**3*d - 2*a**2*b*c - b**3*d, a**3*c + 2*a*b**2*d - b**3*c, -2*a*b*(a*d - b*c)]
+d0,HZZ,prod diff (a - b)*(a + b)*(c - d)*(a**2 - a*b + b**2) -2*a*b*c*d*(a + b)*(c - d) -2*a*b*c*d*(a + b)**3*(c - d)*(a**2 - a*b - b**2)*(a**2 + a*b - b**2)
+Gram defect -4*a*b*c*d*(a - b)**2*(a + b)**3*(c - d)**3*(a**4 + a**3*b - 6*a**2*b**2 + a*b**3 + b**4)

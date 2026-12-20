@@ -1,0 +1,6 @@
+axis 2 all certified rational dyad families 297 dimensions {1: 284, 2: 10, 4: 1, 3: 2} unique exact generators 357
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a876_complete_rational_dyad_atlas.py", line 74, in <module>
+    with open(f'FMM-A876-complete-rational-dyad-atlas-free{a.axis}.json','x')as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: 'FMM-A876-complete-rational-dyad-atlas-free2.json'

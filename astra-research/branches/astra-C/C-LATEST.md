@@ -205,3 +205,391 @@ Vincoli: scrivere solo in questo ramo sul Mac. Nessun upload, Flywheel, utente o
 - **C503:** p7 F2 doppio P, i kernel sono grafici sopra piani nondegeneri di sl₂, non solo dim2. Fourier sceglie cappi o basi scambiate; W dim2 già impossibile, W dim4 impone intersezione nulla.
 
 - **C510:** p7 F2 doppio P, escluso W dim3: un r nel doppio kernel dà le stesse relazioni dallo skew e dalla cubica. La slice aggiunta h risolve il piano interno, e le coppie non possono produrre il ciclo. Resta W dim4 con kernel disgiunti.
+
+- **C530/531:** tre decuple ulteriori chiusi esattamente (139,164,113): sostituzione con punto forzato, proiettori collegati per span riga in Q e due involucri Koszul complementari. **288/306** residue certificate; 18 aperte; non è rango 22 globale.
+
+- **C535:** Jordan(2)+1 p7 F2 nonalgebra con una binaria: tripla sul nodo piccolo chiusa. La slice pura confina un vettore del kernel nell'inviluppo isotropo ⟨N⟩+Y, cubica e quadratica spengono il centrato e forzano N; a quel punto la binaria avrebbe nodo spettrale sbagliato.
+
+- **C536:** nuovo metodo anchor a due lati, dopo auditor separato: chiusi i decuple 206 e 254. La base duale di una formula ≤9 dovrebbe dare anchor massimali; i rettangoli off-block li costringono in un iperpiano grazie ai quadrati di Veronese dei generatori. **290/306** residue chiuse, 16 aperte.
+
+- **C538:** profilo Jordan(2)+1 p7 F2 nonalgebra con qualsiasi binaria ora interamente chiuso su C. Al nodo grande il confronto Fourier forza r,s nella stessa copia ⟨h,N⟩; la slice pura rank3 e la slice opposta costringono due gruppi di gambe destre necessariamente indipendenti a condividere Y₁^*. Restano due triple nonassi.
+
+- **C540:** Jordan(2)+1 due triple: N non appartiene a nessun kernel comune per qualsiasi profilo; impossibile che tutti e quattro i Fourier annullino N. Nel residuo silente le due slice isolanti forzano un piano invariante, e anche all'autovalore collidente −1 il Jordan rende la forma simmetrica degenere. Resta almeno una forma centrata visibile su N.
+
+- **C543:** nuovo test per residui di anchor nonconcisi: se m=dim proiezione e R limita le direzioni simultaneamente diagonalizzabili nel blocco spento, lo span dei generatori proiettati ha dim≤m−1+R. Per R=1 i generatori devono direttamente generare Z; un solo quadrato nella span dei minori elimina l’anchor.
+
+- **C548:** almeno un Fourier visibile su N costringe entrambe le famiglie ordinarie a essere indipendenti già su D0. Con due triple visibili, le rette dei kernel proiettati sono autorette della coniugazione: h, X₁, Y₂ o il piano collidente ⟨X₁,Y₂⟩. Nel ramo h due diverse forme esterne centrate sono necessarie.
+
+- **C549:** 203 e 294 provati esattamente dal singolo quadrato nella span dei minori, con audit indipendente di tutti i minori delle slice, copertura e rami eccezionali. **292/306** residue chiuse; 14 aperte.
+
+- **C558:** Jordan(2)+1 con due triple visibili: escluse le autorette pure X₁,Y₂. Le slice su tutto D forzano un kernel comune quadrato-zero; la cubica derivata rende comune il piano centrato, poi i gruppi 3+2 condividono una gamba destra contro indipendenza. Restano h e il caso misto a collisione, più una sola tripla visibile.
+
+- **C561:** decuple 263 provato con 12 witness di un solo quadrato e audit esatto dell'atlante a 7 strati. **293/306**, 13 residue. Il pilot costruttivo reweight (C552/C554/C556) e completazioni flessibili (C553/C555) non ha prodotto una rank22.
+
+- **C563:** anche l'autoretta h nel ramo Jordan(2)+1 a due triple visibili è impossibile. L'uguaglianza delle due righe sul quoziente si solleva alle forme indipendenti su D, dove i diversi rapporti spettrali forzano due scarti diversi sul medesimo N. Resta solo l'autoretta mista a collisione, o una sola visibile.
+
+- **C564/C565:** 212 provato globalmente nel chart da un pivot unitario e da due righe che rendono sempre lo stesso quadrato, senza atlante. **294/306**. Il criterio algebrico generalizzato rimuove persino la necessità di concisione residua tramite una pura potenza nella span dei minori e il lemma C543.
+
+- **C567:** chiusa anche la retta mista alla collisione Jordan(2)+1 con due triple visibili. Il rapporto cubico delle valutazioni sui due kernel è t_i³; i due t_i sono opposti, dunque le due cancellazioni cubiche forzano l'annullamento individuale. Resta esattamente una tripla visibile su N.
+
+- **C568:** chiuso l’intero profilo Jordan(2)+1 nonalgebra p7 F2 e2+cubo. Nell’ultima classe una tripla sola vede N: la slice che la spegne è ordinaria sulla riga N, invisibile su D0 ma non su D. L’indipendenza delle cinque gambe su D0 rende impossibile il salto. Resta nonalgebra solo la diagonale a tre autovalori con due triple.
+
+- **C569:** nel diagonale nonalgebra p7 con due triple, due isolanti invertibili, kernel piani e coniugazione semplice sono impossibili. Gli archi reciproci forzano due unità opposte in uno stesso blocco 2×2; una compressione 5→4 non può coprirle e in più la diagonale distinta e il secondo blocco scalare di dimensione2.
+
+- **C570:** senza spettro semplice, nel caso diagonale con due isolanti invertibili e kernel piani la sola collisione residua è uno spettro di coniugazione γ{1,ω,ω²} e due rette di ciclo reciproco, almeno una mista. Il rapporto cubico delle valutazioni su r e sulla coniugata forza λ³=1; i parametri centrali residui sono espliciti.
+
+- **C572:** 149 provato con il criterio della potenza pura anche nonconciso. Quattro minori di ordine3 con coefficienti ±1 danno x₃³, e due righe ripetono lo stesso covettore nei due archi osservati. Totale **295/306**, 11 aperte.
+
+- **C573:** diagonale nonalgebra p7, F con traccia nondegenere, due isolanti invertibili e spettro semplice ora chiusi **senza assumere dimensioni dei kernel**. L'errore dei tre medi sul diagonale impedisce J nei kernel; le proiezioni sono piani reciproci, e il blocco scalare residuo δ forza o kernel puri o quattro coppie esterne disgiunte. Resta collisione/f_i singolare/traccia degenere.
+
+- **C574:** diagonale p7, F trace-nondegenere e isolanti invertibili: con qualunque kernel, resta solo la collisione a 3-ciclo genuinamente mista C570. Se una δ è zero, si confrontano i due sollevamenti coniugati che hanno identica coordinata diagonale J e quindi cubiche vere uguali; anche lì λ³=1. Sopra R con tre autovalori reali questo regime è interamente chiuso.
+
+- **C575:** quando i tre nodi coincidono coi valori spettrali nel diagonale p7, sopra R con tutti e tre gli autovalori reali e F nondegenere il profilo è escluso. Sopra C sopravvive soltanto l’asimmetria dim3/2, un solo kernel contenente J e proiezioni nei due rettangoli opposti; con J in entrambi è C333.
+
+- **C576:** tre nodi spettrali e F nondegenere impossibili anche su C. Nell'asimmetria C575, la relazione unica fra le sinistre vive in un solo nodo; sollevare lungo J sopprime le contaminazioni. Un ciclo impone una collisione incrociata e il blocco misto 2×2 richiede più matrici indipendenti dei posti del suo nodo.
+
+- **C577:** chiuso su C anche il diagonale p7 con esattamente un nodo spettrale condiviso da una tripla (F nondegenere). La singolare ha δ=0, l’altra δ≠0; le due cubiche coniugate escludono perdite sui kernel e forzano la radice pura comune. Le sole due ordinarie attive non possono dare la sua slice fuori diagonale. Resta il 3-ciclo di C574 o traccia degenere.
+
+- **C578:** il passaggio a un complemento diagonale J arbitrario elimina l'ipotesi trace-nondegenere da C573–C577. Nell'intero diagonale p7 F2 nonalgebra resta solo la collisione a 3-ciclo di C570/C574; il profilo trace-degenere è escluso perché nel residuo il determinante della traccia è nonzero.
+
+- **C579:** il 3-ciclo residuo del diagonale p7 si restringe a **un solo punto spettrale**: z=−1, nodi 1,−1,0, autovalori 0,±i√3, pesi −3,−3,9 e uno specifico orientamento Fourier. I due blocchi 2×2 devono condividere nodo, ed entrambi devono permettere la collisione del nodo −1 del diagonale; altrimenti una retta mista forzerebbe J∈F. Il nodo triplo resta aperto.
+
+- **C580:** chiuso l’intero p7 F2 **nonalgebra**, e2 e un cubo, su C. Al singolo punto spettrale diagonale residuo il prodotto delle due derivate cubiche è quattro volte troppo piccolo nei due supporti possibili. Controllo esatto in Q[ω]. Restano F algebrica e altri profili: nessun lower bound globale rank22.
+
+- **C584:** W4 doppio P attivo, parametri geometrici espliciti dai piani Fourier e nuove condizioni di commutazione sul blocco delle 2 coppie Q. Il minimo rilassato C582 tende a un M con due singolari quasi nulle; C583 cerca la formula vera con gauge sul blocco P, nessun risultato esatto fin qui.
+
+- **C590:** W4 doppio P in carta φ,ψ invertibili: le 3 coppie P-only sono ricostruibili da una cubica sul cono rank-one della slice K²×(R+X), senza gauge GL3. I tre parametri sono esatti: 0,∞,−c₁/c₂ per due cappi, oppure 1,ω,ω² per lo scambiato. Niente formula nei pilot.
+
+- **C591:** due cappi W4: nelle coordinate naturali su X×Y, S_P è B⁻¹−diag(h) e il suo supporto è un matching (al più un posto per riga e colonna). Se i due piani proiettati in R coincidono, già un kernel di tipo cappio è impossibile (nella carta φ,ψ invertibili). Restano piani diversi e strati singolari.
+
+- **C597:** 265 e 268 chiusi esattamente (retta + punto su ciascun chart; audit C592/593/595/596 di tutti i minori, dei complementi e dei quadrati). **297/306** residue chiuse, 9 aperte.
+
+- **C598:** chiuso su C il matching diagonale pieno nel doppio P W4 con due cappi e mappe esterne invertibili. L'allineamento di un asse fa vedere al posto star solo l'altro modulo esterno; il ciclo misto vero è un covettore isotropo, ma l'unica gamba candidata è la normale nonisotropa di un piano sl₂.
+
+- **C599:** doppio P W4 due cappi invertibile, **qualsiasi B diagonale** è impossibile. Dopo l'allineamento di un asse, la slice P separa i due moduli; il solo fattore sinistro sul modulo allineato richiederebbe una destra pura lì, mentre la ricostruzione conica impone anche la normale dell'altro modulo. Restano matching puramente fuori diagonale.
+
+- **C604:** due cappi invertibili W4, esclusi tutti i 00 a due archi e 01/10/11 a un arco con compatibilità sulla retta comune e traccia di sl₂; restano 00 a un arco e tre fasi a due archi.
+
+- **C613:** chiuso il doppio cappio W4 con mappe esterne invertibili, inclusi tutti i matching antidiagonali (ricostruzione duale coniche + momenti di traccia su retta comune). Scambiati/singolari restano aperti.
+
+- **C625:** chiusi tutti e 12 i punti cappio/scambiato W4 a estensioni invertibili, via concordanza della retta comune e due coniche; con C613 esclude almeno un cappio invertibile.
+
+- **C627:** Ballard 276 chiuso su ℂ (298/306); audit separato del chart a 10 componenti, 31 test da minori/quadrati, 2 anchor residui espulsi con radicale lineare del luogo di rango uno.
+
+- **C630:** escluse φ=0 o ψ=0 nel doppio P W4 senza ipotesi di tipo; quando una mappa ha rango 1, esattamente due dei tre nodi conici e la colonna canonica del terzo si annulla del tutto.
+
+- **C634:** escluse TUTTE le mappe esterne singolari nel doppio P W4: il nodo mancante obbliga una retta fisica invariante per tutto sl₂. Resta in replay solo doppio scambiato invertibile.
+
+- **C635:** chiuso integralmente p7 F2 h_out=0 e2+cubo, sette wedge veri attivi, sopra ℂ; C628/C631 esauriscono entrambe scambiate. Con C580 resta, per F2 della medesima firma, solo l’algebra con uscite centrali fuori F.
+
+- **C636/C637:** nuovo h_out=1, doppia tripla: sul nodo grande tutti i kernel sono piani (contraddizione Gram–alternanza in dim3); sul nodo piccolo resta solo W4 con rank H_Q=3/una Q attiva (commutazione elimina W5 e rango4).
+
+- **C638:** chiuso il nodo piccolo doppia tripla anche con h_out=1: il residuo ad una sola Q-attiva non può dare il blocco fisico R×X₀×Y₁.
+
+- **C639:** quando il nodo grande è ripetuto da eccezione e cubo, la singleton Q ha un asse in X e uno in Y e i kernel sono piani, sia con binaria sia con tripla.
+
+- **C640:** escluso anche grande P ripetuto da binaria+cubo con h_out=1: il complemento rango1 produce n nilpotente comune, il ciclo binario forzerebbe v=0.
+
+- **C641:** per il grande P a doppia tripla con difetto, le rette centrali si riducono a 9 famiglie con radicale nonisotropo o grafici con due prodotti di tre scalari; rimane il collegamento al blocco fisico.
+
+- **C644:** piccolo Q ripetuto da eccezione e cubo: U_P proietta con rango1 su entrambi X*,Y*; kernel piani con esattamente una retta pura ciascuno.
+
+- **C646:** grande P tripla+cubo, W_P tutto interno (incluso dim2/rank2) escluso: le valutazioni R²×X/Y collassano le direzioni esterne a tre contro quattro.
+
+- **C655:** Ballard 118, scambio delle 3 slice rank1 riduce a core shiftato rank6; due carte nonconcise escluse, due carte concise con termine comune fissato danno core rank5 da testare.
+
+- **C658:** Ballard 118 chiuso (299/306): scambio delle 3 slice rank1, rank6 shiftato, poi sottrazione di una dyade forzata e kernel comuni impossibili nel rank5.
+
+- **C665:** Ballard 239 e 258 chiusi con scambio di slice rank1 e kernel comuni impossibili nel core saturo; totale 301/306. 239 ha anche una seconda prova a commutatori.
+
+- **C667:** Ballard 292 e 295 chiusi col core shiftato: iperpiano rank-one nella modalità 7D satura, e carta nonconcisa 295 con Koszul 22>21. Totale 303/306.
+
+- **C673:** Ballard 0 chiuso: core shiftato nonconciso, estensione commutante e doppio scambio rank1. Totale 304/306; solo 115,119 aperti.
+
+- **C677:** Ballard 119 chiuso con sostituzione a blocchi e tre ulteriori slice rank1 nella carta fissa; totale 305/306, resta solo 115.
+
+- **C686:** Ballard 115 chiuso: coloop forzato, tre scambi rank1 e minore Koszul 16>15 det1. **COMPLETO 306/306**, tutte le 1.144.066 decuple della fissata Ballard S2fix sono rank10; ricompressione singola verso rank22 richiede almeno 11 prodotti, non è un bound globale.
+
+- **C694:** doppia tripla P con difetto: i kernel sono disgiunti in W5 e, più in generale, se i quattro Fourier sono indipendenti.
+
+- **C695:** doppia tripla P, anche con h_out=1: un asse esterno raw spento implica `rank(b_i|K)≤1` per irriducibilità fisica di sl₂; se α triangolare pieno e dim B=2, implica addirittura b_i|K tutti zero. Duale su Y.
+
+- **C696:** doppia tripla P, se l’immagine raw di V ha dim4 allora b(K) non può essere tutto zero: il radicale contiene la media e i momenti simmetrici eν e ν² cadrebbero su due rette Fourier opposte. Con C695 esclude supporto tre e dim B=2 sotto un asse esterno spento.
+
+- **C698:** quando rank b(K)=1 e im raw(V)=4, la retta nulla si parametrizza con λ e μ:t più radici cubiche: sulle due triple b²=(m+t)a, a²=(m−t)b; la proiezione fisica sl₂ ha spettro ±t.
+
+- **C704:** lemma telescopico r(T)≥r(T')+rank(T_A)−rank(T'_A) per proiezioni solo sulle gambe opposte. È più largo dello scambio coi coloops; un taglio può far perdere ≥2 prodotti. C703 lo applica ai residui Ballard usando cadute intere esatte; C702 aggiunge il certificato quadratico in carta satura.
+
+- **C708:** doppia tripla P raw(V)=4, un iperpiano senza ordinarie contraddice la stessa identità Gram–alternanza di C636. Di conseguenza dim B≥2 e, sotto un asse spento, rimane solo supporto 2 con β∥a₁+c a₂ e γ₃=0.
+
+- **C710:** nell’ultima carta singolare di C708, le due ordinarie accoppiate collassano su V+P a un cubico tangente β²u; β|R è la normale al Borel fisico di x₀. Se le due triple raw rimangono di rango3, la loro retta comune dev’essere puramente interna R*.
+
+- **C712:** chiusa la tripla debole nell’ultima carta con asse spento. Il wedge forza i Fourier della tripla piena a essere puramente interni; se β|X=0 resta un cubo Fourier nonzero, altrimenti il bidegree misto forza uv e non può cancellare i due cubi puri. Rimangono entrambe le triple piene con retta interna.
+
+- **C713:** nell’ultima carta con due triple piene, β annulla necessariamente un punto singolare del cubico raw sul piano radicale N=ker a₃∩ker b₃. Sono al massimo due punti esatti: la media (λ=1) e un solo punto visibile se coincidono due rapporti Fourier. β non può annullare tutto N.
+
+- **C714:** ultima carta singolare a due triple piene: Hessiana del cubico raw fissa β a scala salvo la carta media con due Fourier opposti. Nel punto visibile λ≠1 e μ≠0. In tutti i casi β deve vedere X: altrimenti il vettore radicale fisico è Fourier puro in ogni blocco e la sua derivata quadratica è sulla retta opposta a ℓ.
+
+- **C715:** entrambe le centrali G_j delle ordinarie Q devono vedere x₀ nella carta C714. Se entrambe le B_j(x₀) nonzero, G₁(x₀)=G₂(x₀)=−γ e G₁−G₂ sul V è proporzionale a β; se una B_j(x₀)=0, il suo centro resta nonzero e determinato dall’ordine opposto.
+
+- **C721:** se W=5 e risultano spenti sia un asse X sia un asse Y, λ=1 è impossibile: entrambe le ali dovrebbero usare la stessa media, da cui una retta comune fisica in K∩L contro C694. Restano due punti visibili distinti λ≠1.
+
+- **C722:** in W5 con due ali raw spente, i due supporti ordinari devono coincidere (se distinti, tutte le sei gambe ordinarie interne starebbero in span(β,δ), dando K∩L nonzero). Le normali Borel allora coincidono e forzano y₀x₀=0.
+
+- **C723:** C722 chiude in realtà tutta la carta W5 con **due** ali raw spente: stesso supporto e y₀x₀=0 danno cc'=−1, annullano sul R la combinazione duale delle b che dovrebbe essere la sua normale Borel nonzero. Rimane al più un’ala singolare.
+
+- **C724:** la carta Hessiana piatta (λ=1, Fourier opposti) è impossibile: dal coefficiente di m si forza la terza dyade cubica a contenere s, quindi su s=0 un cubico binario squarefree dovrebbe avere una radice doppia. β è sempre la retta Hessiana determinata da U. In W4 con entrambe le immagini raw unilaterali 4D, due ali spente condividerebbero β, poi la contraddizione C723.
+
+- **C725:** λ=1 escluso anche con una sola ala spenta raw 4D. Nella carta Hessiana nonpiatta, il coefficiente della media obbliga `a₃b₃∝(A(x−y)+s)(B(x−y)+s)`; sul primo fattore il cubico dovrebbe essere divisibile per y² ma ha coefficiente x²y nonzero. Resta λ≠1 al suo unico punto visibile.
+
+- **C726:** COMPLETA l’ala singolare raw 4D nel doppio P e2+cubo. λ=1 chiuso C725; per λ≠1 il punto visibile dà due quadrati nonproporzionali (minore esatto ∝t), e t=0 un quadrato richiesto con derivata nonzero. Restano raw unilaterali ≤3 o ali iniettive, nessuna tesi globale rank22.
+
+- **C727:** impossibile anche un’intera ala raw zero, senza limiti su W: A_X ha rango2, forza b(V) al più una retta; sulla sua iperpiano sl₂ traceless l’azione fisica dovrebbe entrare in uno span di dim≤2 contenente I. Rimane solo rank raw(X)=1 con im raw(R+X)≤3.
+
+- **C728:** anche nella carta raw unilaterale ≤3, dim B≤1 è impossibile. Il rango1 di S è un proiettore su un r₀ nonisotropo, così U è un Lagrangiano: due blocchi pieni danno un volume raw incompatibile, due rette danno un cubo Fourier sull’asse X che dovrebbe essere zero. Rimane dim B=2.
+
+- **C729:** se im raw(V)=2, la cubica raw nulla rende S simmetrico, e i tre quadrati ordinari devono essere dipendenti. Supporto tre impossibile; supporto due forza una matita pura fuori diagonale p=r=0 sul piano interno a₁−a₂,a₃. Rimane solo questa carta raw 2D.
+
+- **C731:** raw(V)=3, supporto α tre completamente impossibile. La derivata della relazione sui tre quadrati ordinari in α dà z costante; il loro span non contiene il quadrato della retta raw di K. I g ordinari starebbero allora in A, e due wedge coi supporti che si toccano in una sola retta non possono dare la vera alternanza decomponibile.
+
+- **C732:** in raw≤3 e supporto α due, Type I interamente esclusa (una riga raw nulla renderebbe la normale Borel nonisotropa). Per Type II restano le carte simmetriche e alcune skew: l’esclusione skew richiede controllare β∈U* e il caso prodotti raw nulli.
+
+- **C732 corretto:** nella Type II skew, β appartiene necessariamente alle forme raw U*, r₀ è nilpotente, e il cubico raw deve avere fattore β ma non essere zero. I casi cubico nullo hanno H senza radicale comune e wedge raw zero, da cui contraddizione.
+
+- **C733:** Type II skew raw3: la decomposizione mod U* elimina i misti e forza F_raw∥β·w·g₂₀, due fattori esattamente lo skew. Il wedge ordinario e il wedge raw condividono β,g₂₀, che quindi sono entrambe forme interne e generano il piano ann(r₀).
+
+- **C734:** il pencil a cubico raw ∝XYZ, con fattori indipendenti e tutte le coordinate raw nonzero, ha forma esatta a=(1,p,q), b=(1,p/q,p), seconda tripla con ciclo in b. Resta risolvere bilancio/H e le carte coordinate nulle.
+
+- **C735:** C734 con stessa orientazione, i momenti H(Y,Y),H(Y,Z),H(Z,Y) impongono p²+q²+1−pq−p−q=0; se il determinante è nonzero i rapporti dei pesi danno t²=t³=−λ e λ=−1, vietato.
+
+- **C739:** il pencil Type II ha due identità fisiche nuove, radicale e Gram (3dτ=K(Hxy+Hyx), 2K²=9d²Hzz). La famiglia razionale opposta trovata in 12 specializzazioni è esclusa simbolicamente: la differenza Gram è un prodotto nonzero. Unicità generica non ancora provata.
+
+- **C744:** chiusa tutta l’ala singolare raw2. I due ordini con i vettori x₀,x₁ forzano le centrali P a zero su x₁ e relegano C_raw(x₁,x₁,Y) alle Q inattive su x₀; il nilpotente fisico N duale a u deve invece mandare x₁ nella retta x₀ attiva, assurdo. Rimane esclusivamente rank raw(X)=1 e im raw(V)=3 sotto un asse spento.
+
+- **C746:** raw3 Type II simmetrica con cubico raw nonzero impossibile. La fisica impone F=β²L con β,L interne, e la forma Gram raw separa la media: λ≠1 forza entrambe le quadratiche polarizzate nulle su xvis, λ=1 un termine u²v che non può cancellarsi.
+
+- **C747:** chiusa anche Type II simmetrica raw3 con F=0. La differenza delle due 3-forme contiene il supporto 2D della differenza Gram; questo rende invariato il rapporto alternante²/determinante in dim4, mentre raw=6 e fisico=−2. Resta soltanto Type II skew nonzero C733 quando un’ala è spenta.
+
+- **C748:** Type II skew con fattori raw dipendenti: se le sei valutazioni sull’asse X visibile sono tutte nonzero, i momenti H e Ω fanno d³=1 lungo le due terne centrate e quindi F=0; anche due modi puri falliscono. Restano coordinate nulle o fattori indipendenti.
+
+- **C749:** chiude anche tutte le carte F=β·w·L con fattori dipendenti e coordinate raw nulle sull’asse visibile. Due mobili→riga H incompatibile con β; uno mobile→alternante² 4/9 contro −4/3 di Gram. Con C748, il cubico residuo ha obbligatoriamente tre fattori indipendenti.
+
+- **C750:** nel cubico indipendente, due raw attivi sull’asse per tripla impossibili senza genericità: alternante rad dà F²=D², Gram vero impone F²=−3D². Restano uno o tre attivi per tripla (più eventuale tripla con prodotti nulli da trattare separatamente).
+
+- **C751:** nel cubico indipendente, chiuso anche il grado uno sull’asse Y e la tripla con prodotto raw nullo. Con C750, tutti e sei i fattori raw devono vedere Y; restano zeri nelle altre coordinate o la carta generica C734.
+
+- **C755:** generico C734, orientamenti opposti: chiusa tutta la carta via pesi reciproci. Il sistema 5×6 di momenti+radicale fisico ha kernel (q,p,pq;p,pq,q), e su esso h_ZZ=0 e ∏x=∏y, entrambi impossibili. Restano orientamento uguale e le coordinate nulle.
+
+- **C758:** chiuse tutte le coordinate raw nulle fuori Y. I tre triangoli con zeri riducono a un fattore comune Y; i pesi reciproci risolvono entrambi gli orientamenti, incluse b=d=−1 e d²−d+1=0. Resta solo il pencil generico senza zeri a orientamento uguale.
+
+- **C762:** COMPLETA l’esclusione di tutte le ali raw singolari nel doppio P e2+cubo con difetto: nell’ultimo pencil equilatero, bilancio raw forza reciprocali A±Bωⁱ, poi il radicale vero ha difetto esatto ∝B D V² nonzero. Restano entrambe le ali iniettive (oltre altre firme), non un lower bound globale rank22.
+
+- **C763:** la chiusura delle ali singolari elimina automaticamente W≤3: i due pairing di K obbligano raw(X) in un annullatore di dim W−2. In W4 raw(X),raw(Y) sono esattamente gli annullatori e la loro intersezione ha dim K∩L; quattro Fourier indipendenti ⇒ X⊕Y identifica tutto W4.
+
+- **C764:** COMPLETO doppio P con due triplette e difetto. Dopo C762, le 7−W righe del kernel raw sono indipendenti nella slice P e annullano X; quindi H|D×X ha rango ≤W−4, contro la bilineare raw invertibile in dim5 (restrizione W4 di rango≥3). Restano i nodi ripetuti eccezione+cubo e le altre firme, non rank22 globale.
+
+- **C765:** Q piccolo tripla+cubo raw3, singleton P ha proiezioni esterne congiunte rank2: se rank S_Q≤2 allora il raw Q è puro esterno, e le due Q-only non possono coprire la riga+colonna fisica 3D che le P-only e le eccezioni non vedono. Resta dimostrare la condizione sul rango per le carte con proiezione interna.
+
+- **C766:** Q tripla+cubo raw3, singleton P con assi congiunti rank2: C644 forza due direzioni raw Q pure, e il caso tutto esterno è C765. Rimane esattamente un covettore interno, tre Q-active e due P-only, con le restrizioni Q ai piani fissate da span(a,c) e span(b,c).
+
+- **C767:** P grande tripla+cubo raw3 e W_P∩R*=0: esattamente due Q-active, tre P-only; le ali raw P hanno ranghi (1,2) o (2,1) e tutte le cinque ordinarie sono P-attive. La disuguaglianza di rango sul kernel raw esclude somme grandi, la riga+colonna fisica esclude entrambe singolari.
+
+- **C768:** chiusa tutta W_P3∩R*=0 per la tripla+cubo grande. Un asse raw P spento uccide le P-only; la singleton Q fa sì che tutte le b_Q|Y coprano al più una retta, mentre z x₀ percorre due dimensioni. Restano covettori puri interni o W_P dim2/rango1.
+
+- **C769:** grande P tripla+cubo, W_P∩R*=1 e tre Q-active: una retta comune n∈K∩L forza Γ=δ=1, n semisemplice, e la slice ordinaria n−P è puramente fisica a rango2. Il singleton Q deve allineare precisamente entrambe le ali sull’autoretta −1; una P-only è la dyade interna off-diagonale.
+
+- **C770:** chiusa tutta la carta grande P tripla+cubo con W_P∩R*=1 e tre Q-active. Dopo l’allineamento C769, Fourier su R′ ha rango≤1: rango1 rende simmetrica la seconda P-only ma non la prima; rango0 lascia scoperto E₂₁×x₁×Y.
+
+- **C771:** tripla+cubo grande, W_P2/H_P1: esattamente quattro P-active (un misto), una Q-only. Il singleton Q deve vedere gli assi fisici x₀,y₀ che le ordinarie non vedono; entrambi hanno cubica raw P nonzero. Resta compatibilità con H_P simmetrica o skew.
+
+- **C772:** chiusa tutta la tripla+cubo grande W_P≤2. Sym H_P dà due gruppi semisemplici ±1: i due blocchi esterni incrociati dovrebbero essere proporzionali. Skew H_P, determinanti sul R e sul 5D danno u_X·v_Y=0, contro le due rette kernel allineate dal singleton.
+
+- **C773:** grande P tripla+cubo W_P3: K∩Y=L∩X=0 per due momenti del singleton; rank S_P5 impossibile. A rank4 resta soltanto (x,y)=(1,1), W_P∩R*=1, tre P-only, un misto e un Q-only non attivo su n−P. Ramo rank3 ancora (1,0) o duale.
+
+- **C775:** grande P tripla+cubo W_P3, rank S_P3 chiuso. L’asse Y raw zero e k=E₁₂ in K forzano entrambi i due slot della slice pura n−P, con uguale rapporto −2/(1−ω) via colonna k. Sul pairing esterno essi devono invece avere rapporto −2. Resta soltanto rank S_P4 e due Q-active.
+
+- **C776:** rank4 residuo grande P: se il misto partecipasse a n−P, il singleton si allineerebbe all’asse − e le raw K/L pure imporrebbero U,V sul settore +; gli assi − diventerebbero kernel ordinari puri, assurdo. Quindi i due indici di n−P sono entrambi P-only.
+
+- **C778:** COMPLETO grande P tripla+cubo con difetto. Nell’ultima rank4, il pencil S_P+tβ_- non può perdere rango eccetto t=−1, quindi separa esattamente le due dyadi −. La disuguaglianza di supporti forza le altre due nel settore +; il vero termine incrociato E₂₁,x_+,y_- resta scoperto. Rimane il nodo piccolo Q eccezione+cubo.
+
+- **C779:** nel Q piccolo ripetuto, una retta comune n∈K∩L con raw Q tutto spento è impossibile (il singleton P avrebbe valori 0,t,−t, e la traccia n²· forza il fattore corrispondente a zero identico). Quindi raw Q puro esterno ⇒ rank S_Q≤2, raw Q con un asse interno ⇒ rank≤3.
+
+- **C782:** Q piccolo H_Q rank1: Q-only puro reverse dell’asse opposto; nella binaria il raw sulla coppia visibile è esattamente 3γ x²y con γ²+γ+1/3=0; nella tripla i due misti sono entrambi nonzero. Con assi indipendenti del singleton P, la binaria richiede un supporto ordinario β nonpieno.
+
+- **C783:** in Q rank1 e U_P∩R*=0, tutte le cinque sono P-active e i supporti puri X*,Y* della slice P sono le rette corrispondenti x_H*,y_H*. Il tentativo di applicarlo a una slice interna raw nulla richiede ancora di controllare le due rotazioni ordinate con g esterno.
+
+- **C784:** con singleton a un asse misto e n interno in un solo kernel, raw Q spento, il pencil n−aP può ridurre il raw P a una dyade fuori da entrambi i supporti, dando slice fisica residua rank6. In un solo kernel resta una rotazione ordinaria noncentrale, quindi non basta per escludere.
+
+- **C785:** Q piccolo H_Q rank1, singleton P con un asse misto chiuso. L’unico Q-active reverse fa K⊂R+Cy₀ e L⊂R+Cx₀; le rette interne sono la stessa covariante pura del singleton, e C779 la vieta. Resta rank1 con assi P indipendenti.
+
+- **C786:** Q piccolo con raw puramente esterno, singleton a un asse misto chiuso in entrambi i tipi. S_Q non può annullare tutta Y a sinistra o X a destra: il pairing fisico sarebbe rank2 ma il raw di quella ala rank≤1. Quindi emerge la retta interna comune vietata C779.
+
+- **C787:** COMPLETA tutta la carta singleton P con un asse esterno congiunto misto nel piccolo Q ripetuto. I kernel di S_Q si scindono come kernel raw (o v) sul lato + asse puro; ne deriva una retta comune interna invisibile a Q, vietata C779. Restano solo assi P congiunti indipendenti.
+
+- **C788:** Q rank1, singleton a due assi indipendenti: Schur esatto impone Ĥ=[[0,1],[−λ,0]], determina il Gram fisico delle due forme interne e i lifts P-only su X_S/Y_S. Due formule sui covettori off-diagonali obbligano λ≠−1 e entrambe le forme interne nonzero.
+
+- **C789:** Q rank1 assi indipendenti: i due kernel delle P-only obbligano r_u superiore/r_v inferiore. Le quattro pure cubic costringono F,G a due differenze delle tre raw singleton e le due componenti diagonali nonzero; nella tripla+cube entrambi i supporti sono propri, con uno slot a centro zero fuori supporto ciascuno.
+
+- **C790:** COMPLETO piccolo Q con rank H_Q=1, binaria o tripla+cubo. Una sola rotazione sopravvive in un blocco 3×3 residuale con 4 dyadi; otto certificati Gröbner esatti e i tre residui esclusi da determinanti 24, −8, −4. Rimane H_Q≥2 per questa firma.
+
+- **C791:** rank H_Q2 puro esterno, rank S_Q2 escluso dalla frontiera 3D C765; unico residuo rank S_Q1 è binario, con S_Q=y_S*⊗(x_S*−τ y_H*) e tilt di una direzione nel blocco a una rotazione. Normalizzati raw e centri, carta non ancora esclusa.
+
+- **C792:** COMPLETO anche H_Q rank2 puro esterno. Nella binaria rank S_Q1, u_b è imposto dai due ordini con k ripetuto e la restrizione a una rotazione ha 4 pivot più uno scarto Schur sempre nonzero. Rimangono soltanto Q con una covariante interna (binaria rank2 e tripla raw3).
+
+- **C793:** binaria Q con v_R≠0: le pure cubiche separano coppia accoppiata (radici uguali) e incrociata (opposte). Nella prima, H_P torna discreto/triangolare, e proiezioni P-only esplicite danno un blocco 2×4×4 a rank≤3 senza alcuna variabile ordinaria.
+
+- **C794:** nella binaria Q interna con rette incrociate, entrambe le covarianti singleton sono triangolari superiori. Il Gram esclude uno dei due orientamenti e forza ξ=3κ nell’unico superstite; nessuna chiusura ancora.
+
+- **C795:** nella binaria interna corrispondente, le due frontiere del blocco a una rotazione impongono a·u(r)=9A e b·w(r)=−9A al centro nonzero invisibile. Altri due ordini legano le entrate fuori diagonale di r a Z=A+r₁₁−(α+1)n(r); prepara un certificato a due incognite centrali.
+
+- **C796:** chiusa tutta la binaria Q interna con rette incrociate. Il centro invisibile dovrebbe essere ζE₁₂ dopo tre ordini raw nulli, ma il margine fisico residuo vale ζξ²≠0. Restano binaria accoppiata e tripla raw3 interna.
+
+- **C797:** tripla Q interna raw3: le due P-only impongono t=A P+r₀ nonzero, raw Q spento e due margini fisici puri. Se entrambe proiezioni sono suriettive, t è il rank1 fissato dai due assi; condizioni Gram esatte caratterizzano le proiezioni eccezionali.
+
+- **C798:** nella binaria Q interna accoppiata, A=0 e ξ≠0 esclusi. La cubica forza N=0, e i margini impongono ⟨n,n⟩=−(1+1/ξ)UV; Gram nondegenere dà −2UV, Gram degenere riduce a due valori discreti incompatibili.
+
+- **C799:** a ξ=0, A=0 forza N=0 e t un nilpotente interno proporzionale al duale n, invisibile a entrambi i raw. Rimane solo rot0 κ=1/3 in questo caso; A≠0 resta, così come la tripla raw3.
+
+- **C800:** escluso anche ogni centro A=0 nella binaria accoppiata. Per t nilpotente raw-null, la slice completa ha due rotazioni P-only: r₁₁≠0 forza intersezione dei supporti dim≥2 contro 1; r₁₁=0 forza skew rank4 contro 2 o lascia scoperta una cubica pura. Resta A≠0.
+
+- **C801:** affine A=1: il centro invisibile è unico e le tre centrali P-only sono base su R′. Ricostruzione esatta S′_P dal pencil P/Q; se lo spettro Q del centro è separato, la verifica residua è un test di commutatori con due dyadi Q note per centro.
+
+- **C803:** affine binaria accoppiata, N=0 con n dipendente da u,w escluso. I margini fissano κ a −1/3 o −1/6 e due formule per Δ danno quattro gcd univarianti 1; gestiti anche G=κ e ξ=0.
+
+- **C804:** nella tripla Q interna raw3, le due P-only annullano h,k anche nella g (due dyadi su R₀ indipendenti). I due ordini fisici puri hanno rango≤1 ciascuno, forzando Z=ker(k·h), quindi kh=0 e n duale nilpotente E₁₂. Esclusa tutta la carta accoppiata. Lo stesso controllo g chiarisce C765/C792.
+
+- **C805:** COMPLETA tripla+cubo Q raw3 interna. In Z triangolare i supporti Q delle due righe h,k sono disgiunti perché g_i(P)=1 e g_i|Z non può essere sia z₁₁ sia z₂₂. Il raw polarizzato comune deve appartenere ai due span e ha entrambi i coefficienti puri nonzero (Fourier), quindi ogni supporto contiene ≥2 impossibili in tre. Rimane solo binaria Q affine interna accoppiata per questa firma.
+
+- **C806:** nell’ultimo residuo binario, ogni centro sugli assi puri è imposto dalla sua quota μ sulla slice Q: c g(h)=α+1+αμ quando a(h)≠0, d g(k) duale. Derivato dalla polarizzazione raw in h²/k² e dai due supporti Q.
+
+- **C807:** affine N=0: le tre P-only hanno entrambi i supporti puri propri (al più due slot). Il centro t=P+r impone g_i(r)=−1; la cubica di r dà A_r·B_r=−54m≠0, incompatibile con un supporto pieno via i due ordini C806.
+
+- **C808:** m del singleton P esattamente 2/3 dalla purezza della slice P³; dunque d_u²=−3/4 a a=1, non parametro. I certificati precedenti erano su una famiglia più larga. Cubico affine tr(r²)=−54−cd N² Z; pairing P-only esatto −36+cd N²(1−Z).
+
+- **C809:** nella binaria affine ξ=0 o Z=0 impossibili. Dal peso m=2/3 e 4 margini: sei gcd esatti nel campo quadratico per Z=0 e quattro difetti espliciti per ξ=0; restano soltanto ξZ≠0.
+
+- **C810:** affine N=0 COMPLETAMENTE escluso. I margini misti danno o contraddizione della traccia alternante (B=0), o B(1+G−κ)=L(G−κ) con due casi UV e 8 gcd κ. Rimane A,N,ξ,Z tutti nonzero nell’ultima carta della firma.
+
+- **C811:** nella carta binaria residua sono nonzero anche U,V,r₁₂,r₂₁. Per p,B≠0, le coordinate di n si eliminano linearmente; le condizioni restano quadratiche in due gauge χ,ψ su una curva in κ,r₁₁,N. Nessun candidato valido dal pilot a peso libero.
+
+- **C812:** escluso p=u_bv_c=0 nel residuo affine. Le due gambe interne dovrebbero essere entrambe diagonali; somma dei due margini dà un quadratico nel rapporto N/(2n_D), incompatibile in tutte le quattro carte per gcd esatto. Resta p≠0.
+
+- **C815:** affina residua B=0 completamente esclusa. Due margini fissano una coordinata n e il gauge; risultanti esatti su Q(√−3) rimuovono otto carte, separata la coefficiente zero con 4 gcd. Restano p,B,A,N,ξ,Z,U,V nonzero.
+
+- **C819:** nella carta binaria generica la slice Q del centro è obbligata a essere scalare Z·S_Q: due autovalori diversi allineerebbero le dyadi, contro le fuori-diagonali nonzero del pairing P inverso. La somma dei due gauge è esplicita, il cubico elimina κ; resta un sistema exact in sole r₁₁,N fra poche carte.
+
+- **C822:** COMPLETA tutta la ripetizione eccezione+cubo sul piccolo Q anche nella carta binaria affine generica. Quattro polinomi bivariati; otto risultanti/gcd condizionali exact e tutti i fattori spuri rimossi solo da denominatori obbligati. Non rank22 globale; da auditare separatamente il doppio nodo eccezione tripla+binaria (non due triplette).
+
+- **C823:** nuova carta audit distinta: tripla+binaria entrambe sul Q piccolo e cubo puro P. Il blocco H_Q reverse separato forza rank S_Q≤2 e al più una covariante interna. A rank2 esclusi raw puro esterno e una sola ala interna; rimangono entrambe interne oppure rank≤1 puro esterno.
+
+- **C824:** COMPLETA ripetizione tripla+binaria sul piccolo Q. Sul piano puro Y, H_Q è totalmente isotropo ma ha rango di uscita 2; v=0 impone u=w=0 via cubica e quadratica, poi H_Q|Y²=0 rende tutti i raw proporzionali, assurdo. Resta la ripetizione mista sul P grande.
+
+- **C825:** nella ripetizione mista sul grande P, singoletto Q puro, entrambi i kernel sono piani: simmetria costringe f−g nello span Fourier e un f indipendente darebbe monomio f²v impossibile. Normali esatte cubica+Gram sul kernel; il residuo resta.
+
+- **C826:** misto grande P: esclusi raw tutto interno (tre dyadi contro blocco fisico 4D) e v cieco su entrambi K,L (retta nilpotente comune, termine binario f(r)g(r)v scoperto). Residuo con proiezione esterna e v attivo su almeno un kernel.
+
+- **C827:** gate differenziale misto grande P: nel modello raw 5D, i punti del kernel comune hanno simultaneamente (Q_z|U=Omega_z|U=0). Su ala unilaterale raw 5D rango b|K=2; su 4D è ≥1 e con asse spento esattamente 1. Forme normali chiuse per il punto visibile nell'iperpiano.
+
+- **C828:** per dim raw(R+X)=4, escluso b unilaterale di rango ≤1. L'ala forzata solo-f rende la frontiera Mat₂ rappresentata da tre dyadi, assurdo. Con asse spento resta esattamente la carta C708 a due slot collassati, un terzo ciclo e il punto differenziale di C827.
+
+- **C829:** chiusa tutta l'ala singolare raw4 di **tipo I** misto P (due cicli accoppiati): GCD nei punti v nonzero; con v=0 un residuo cade per jet e l'ultimo chiede quadrato alternante 9 contro −3. Tipo II distinto non ancora chiuso (correzione nella nota C828).
+
+- **C830:** chiuso anche il tipo II: sul Borel la proiezione bilineare mod A,B forza f oppure g a ignorare X; le identità di frontiera danno rango ≤2 contro 3, o rank ≤1 contro 2 quando v|V=0. Nessun asse spento con raw unilaterale 4D. Restano raw ≤3 e ali iniettive.
+
+- **C831:** se esiste un asse spento con raw unilaterale ≤3, anche qui rank b=2: in raw3 isotropo, alternante zero separa i due piani e il radicale è Fourier puro, con cubico proibito. C729/731/732 trasferiscono supporto due e solo tipo II; con raw3 resta β raw e dim M(ker β)=2.
+
+- **C832:** escluse integralmente raw2 (trasferimento esatto C744) e raw3 simmetrica in Type II: il cubico isotropo ha solo il termine p²v e la parte centrata; nel caso cubico zero il blocco positivo ha rango ≤1 contro 2. Resta l'eventuale unica ala singolare raw3 con skew nonzero e β interna/raw.
+
+- **C833:** chiusa anche la carta raw3 skew. Sul piano Borel il cubico e il Gram riducono a (r,t); la coordinata residua W nonzero richiede da cubico e alternanza −1/3=1, W=0 fallisce due invarianti fisici. **Entrambe le ali raw necessariamente iniettive** in tutta la firma mista grande P. Rimane il caso a due ali iniettive.
+
+- **C834:** nelle due ali iniettive W∈{4,5}, rank H≥3; W4/J0 escluso. W4/J1 forza i due radicali ristretti nelle due ali; W5/J0 forza e_f,e_g puri sulle rispettive ali. Rimangono le classi J>0 e W5/J0.
+
+- **C835:** in W4/J1 con un solo radicale ambiente nell'iperpiano, il kernel raw è un grafico su R: proibisce covarianti puramente esterne nelle righe/colonne che annullano l'ala opposta. Sul puro-f x₀ si annulla il centro Q-only e ogni centro P che lo vede in a. Residuo non escluso.
+
+- **C836:** in W4/J1 con un solo radicale ambiente, sia a sia b P-only sono basi su R. La maschera a(x₀) del puro-f è nonvuota e v|R≠0; maschere γ disgiunte, e se a sostegno pieno tutte le centrali P coincidono con g sull'ala X.
+
+- **C837:** in W4/J1 con un solo radicale ambiente, la maschera piena a(x₀) del puro-f è esclusa: tre centri uguali raw imporrebbero al Gram fisico di dimenticare il kernel raw interno. Restano supporti 1–2; nel supporto 2 e γ₃=0, un fattore ordinario residuo deve essere g a scala.
+
+- **C838:** W4/J1 con un solo radicale: il puro-f x₀ richiede esattamente un centro γ nonzero fuori dalla maschera a, sottoinsieme prima aperto. Il b di quel centro è la normale precisa del Borel di x₀ e g|R ha norma duale 1/2; restano i supporti uno/due accoppiati all'ala opposta.
+
+- **C839:** W4/J1 a un radicale, maschera due: la normale Borel b₃ deve annullare X, e l'immagine raw di Borel+X è ≤3. Se fosse suriettiva sull'iperpiano raw, un fattore tripletta k·g dà -(k−1)^3/(4k³)=0 al radicale y₀ e il Gram collassa a −2g²/3 incompatibile con la traccia.
+
+- **C840:** maschera due W4/J1: Borel+X ha raw esattamente 3D, con a₁−a₂∥b₃ e Gram F equivalente a un piano (s,t,B) esatto. Primo momento esterno collega g₁−g₂ al centro Q-only in N; resta da usare il radicale y₀.
+
+- **C841:** in W4/J1 con un solo radicale ambiente, chiusa **tutta la maschera due**: il piano C840 obbliga g|X=Bv≠0, mentre il momento contrario T(x₁,x₀,z)=0 divide i due assi Q e forza g(x₁)=0. Resta in questa carta soltanto maschera uno.
+
+- **C842:** chiusa anche la maschera uno, quindi **tutta W4/J1 con un solo radicale ambiente**. La slice ker v impone un secondo Borel distinto; il suo nilpotente produce una frontiera che dovrebbe mandare x₀ simultaneamente sulle due rette diverse. Resta W4/J1 con entrambi i radicali, oltre W4/J2 e W5.
+
+- **C843:** W4/J1 con due radicali: un kernel comune K∩L è possibile solo nella fase \((\ell_u/\ell_w)^3=1\), ed è una sola retta semisemplice. Fuori da queste fasi il kernel raw è ancora grafico, con due maschere (puro f e puro g) e un solo centro visibile per ala.
+
+- **C844:** chiusa tutta W4/J1 a due radicali fuori dalle tre fasi Fourier. Quando il kernel raw è un grafico, i due supporti devono entrambi avere due slot; il taglio Borel+X riusa C840/C841 a meno che l'iperpiano sia esattamente una delle tre pareti L_j=0. Restano tali pareti e le fasi con kernel non grafico.
+
+- **C845:** nella parete W4/J1 a grafico, la cubica forza a₃ proporzionale a una sola b attiva e dà un d₀ dark nilpotente con centro Q-only spento. Il momento d₀,x₀,y₀ esclude il caso in cui i due centri P visibili coincidano. Restano distinti.
+
+- **C846:** chiuse anche tutte le pareti W4/J1 **a grafico**. Con centri diversi, l'accoppiamento reciproco fallisce sul nilpotente dark; l'altro imporrebbe aᵢ∥bᵢ∥bₖ su R, contro la base. Rimane in W4/J1 solo la fase speciale con kernel non grafico.
+
+- **C847:** nell'ultima W4/J1 non grafica, il centro comune forza w=−u e f(r)=g(r)=±1. Alla slice P−εr il raw è il solo quadrato interno di rango1, e sopravvivono esattamente due P-only sui due supporti fisici eigen−ε; il Q misto scompare. Residuo molto ristretto, non ancora escluso.
+
+- **C848:** **tutta W4/J1 è esclusa su R e Q**. Nel residuo non grafico, r reale avrebbe u(r) immaginario puro (w=−u e sono Fourier coniugate), quindi dopo scala u=1 f(r) immaginario, contro ±1 obbligato. Non è una chiusura del residuo complesso.
+
+- **C849:** reale: un kernel K che annulla v forza v pura Y e almeno una b P-only pura Y; duale su L. Questo esclude tali kernel nei grafici con margini saturi. Registrate pure le normali reali su K quando v attivo.
+
+- **C850:** W4/J2 a grafico: tre basi interne + Schur obbligano il raw invertibile (rank4) e danno l'inversa esterna rettificata \([0,-D^{-1};I,0]\) con differenza di Gram simmetrica. Entrambi i rapporti −1 impossibili su ℂ, entrambi +1 impossibili su R; uno +1 forza l'iperpiano contenere il radicale simmetrico.
+
+- **C851:** J2/W4 **non grafico escluso su R/Q** (e il nilpotente anche su ℂ): le righe/colonne raw spente sono invarianti sotto un diagonale di centri; questo non può agire come il nonzero nilpotente fisico. Il semisemplice reale sarebbe ellittico ma la retta dark gli impone un autovettore reale.
+
+- **C852:** J2/W4 grafico e rapporti misti uguali: la slice che li spegne satura rank7. Il cosquare raw B⁻¹Bᵗ realizza la coniugazione fisica e manda ciascuno dei due kernel su un altro piano che deve essere ancora cubicamente nullo; formula esatta e parametro e≠1. Non è ancora chiusura del pencil.
+
+- **C853:** W4/J2 reale con rapporti uguali: un kernel reale a Gram rank1 dà una retta pura che è autolinea del cosquare. Entrambi rank1 impossibile (+1/−1 già esclusi); lato unico rank1 fissa e=−1/d oppure −d, e il duale interno di v ha raw su una sola ala.
+
+- **C854:** J2/W4 grafico reale: impossibile un puro x∈K∩X che annulla anche le b P-only. Tre covarianti esterne lo pongono in un autospazio del cosquare; la realtà forza f=g=0,u=w=−1/2 quasi senza variabili, e il raw positivo scende a rank1 contro 2. Nel pencil a rapporti uguali, **nessuno** dei due Gram kernel può avere rango1.
+
+- **C855:** **tutta W4/J2 coi rapporti misti uguali è esclusa su R/Q**. Il cosquare del caso grafico forza due piani reali indefiniti; nel caso generico il residuo razionale forza e=1 vietato, quello eccezionale torna rank1 già escluso. Restano W4/J2 grafico con rapporti distinti e W5.
+
+- **C856:** J2/W4 grafico con rapporti distinti: ricombinare le due slice che spengono uno slot ripristina l'intero piano cosquare. Le carte con almeno un Gram indefinito reale cadono: il residuo e=1 impone autopairing inverso zero della derivata pura-Y, ma il raw esplicito dà ±1. Restano **entrambi i Gram rank1** e W5.
+
+- **C857:** **tutto W4 escluso sopra Q** nella ripetizione mista grande P. L'ultimo J2/grafico con entrambi i Gram rank1 ha due piani compatibili solo in pochi rami saturati; tutti richiedono e oppure γ irrazionali. Certificato Gröbner razionale 3 fasi verificato. Rimane W5 e nessun rank22 globale.
+
+- **C858:** W5/J0 grafico: nessuna maschera singleton (il secondo Borel funziona con sollevamento puro-g invece di dark), e nel caso maschera due la normale del centro visibile deve vedere l'ala. Rimangono due maschere di cardinalità due con entrambi i Borel inclinati.
+
+- **C859:** **W5/J0 a grafico chiuso su R/Q**. Sul taglio Borel inclinato di C858 la tripla ha un fattore k·g: in coordinate fisiche reali il determinante del Gram è positività forzata (la Fourier u−w è immaginaria), contro firma (2,1). Resta J0 non grafico, J1/J2.
+
+- **C860:** primo replay J0/W5 non grafico (intersezione raw alare una retta): tutta la frontiera esterna usa un solo asse centrato, e le due maschere possono violarsi soltanto lungo l'unica relazione dark e con supporto Q pieno. Nessuna chiusura ancora.
+
+- **C861:** in W5/J0 anche la coincidenza delle ali raw è vietata su ℂ: il kernel esterno darebbe entrambe le y/x pure nei supporti ordinari e quindi K,L piani interni con retta comune, incompatibile con il gradiente di e nel raw pieno. Resta rigorosamente la sola intersezione alare di dimensione uno.
+
+- **C862:** W5/J0 non grafico reale: v non annulla K né L e almeno una delle due famiglie ordinarie su R ha rango esattamente 2. Schur mostra che un blocco interno P invertibile imporrebbe il grafico per ogni J, via assenza di radicale comune esterno.
+
+- **C863:** **W5/J1 con blocco interno P invertibile escluso su R/Q**. Schur conserva i radicali raw e forza un asse puro Q-only nell'ala; da lì entrambe le maschere si chiudono con i Borel e il momento contrario. Resta J1 con A singolare, oltre J0 non grafico e J2.
+
+- **C864:** nessuna coincidenza delle due ali raw in W5 per alcun J (i supporti Q puri lascerebbero rank interno ≤1 e K∩L comune). In J2 grafico singolare una famiglia interna è base e l'altra rank2; in J2 non grafico entrambe ≤2. Rami ora separati.
+
+- **C865:** in W5/J0 non grafico reale con v cieco sulle ali, le rette K,L in ker v sono entrambe timelike: il caso isotropo imporrebbe un nilpotente comune. Esattamente una famiglia interna perde rango; dopo dualità r∈K∩R e l=r+y∈L, con y puro Y nonzero, annulla x₀ ma vede χ, e la fase esterna u₁³ è reale. Ramo non ancora escluso.
+
+- **C866:** **tutto W5/J0 non grafico (quindi tutto J0/W5) chiuso su R/Q.** Su ker v, se v è cieco sulle ali il Gram reale interno nondegenere e le due intersezioni dei supporti danno rank S_P≥4. Se v le vede, la caduta 5→3 richiede che l'inversa raw nonsimmetrica coincida con l'inversa fisica su due covettori puramente interni, simmetrica (questa parte vale già su ℂ). Restano W5/J1 A singolare e W5/J2.
+
+- **C867:** sottraendo prima le dyadi Q, J1 forza almeno un asse Q-only puro f/g anche senza Schur interno; se entrambi, il difetto di compressione raw è rank≤1. J2 forza invece compressione inversa esatta 4×4, ricostruisce gli spazi P-only e vieta d₁=d₂=−1 (ℂ) o +1 (R/Q), anche W5 non grafico. Non ancora chiuso.
+
+- **C868:** le maschere J1 di C863 si trasferiscono al singolare quando il puro f ha b_P|R pieno (duale g/a). Il grafico singolare richiede un solo asse puro, sul lato deficiente. Non grafico a due assi puri e v cieco escluso per timelike C865. J2 non grafico: le tre coordinate centrate sono indipendenti sulle ali e parametrizzano tutto M(E), iniezione da C867 e K∩L=0.
+
+- **C869:** J1 non grafico a due assi puri: il difetto rank1 con skew centrata forza riga e colonna v nulle per intero. Ne seguono vᵗB⁻¹v=0, due accoppiamenti inversi di valore 1 e il residuo reale ristretto a v_R=0,d=1 oppure v_R spacelike,d≠1. Non ancora escluso.
+
+- **C870:** nel J1 grafico singolare orientato, basta b_P piena su R+X per trasferire la chiusura delle maschere. Il residuo richiede dunque una retta Y pura nei b_P, che non può coincidere con Q-only α₅ (altrimenti v|L=0 contro a_P interna piena). La maschera sul primo asse resta nonvuota e separata dal centro Q-only.
+
+- **C871:** J1 a un solo asse puro ha sempre difetto inverso 4×4 rango1; un completamento invertibile e la sua perturbazione esatta provano che **la riga del difetto è precisamente la valutazione raw del Q-only opposto**, quindi tre direzioni esatte e non un errore arbitrario. Vale già su ℂ.
+
+- **C872:** J2 non grafico: v esterna è il duale simplettico della retta dark, o sta nella coppia d=−1. La parte v interna è nonzero e valuta 1 sulle due normali r∈K,s∈L. Dal blocco inverso razionale e dalla cubica sulle due rette si ottiene direttamente il Gram interno in funzione di a,b,c,e, salvo due carte eccezionali. Non chiusura.
+
+- **C873:** J2 non grafico: v_E deve vedere ambedue le ali (se un kernel avesse h=v, il raw e_f+e_g violerebbe la derivata del suo cubico). Le due cubiche K,L, con i kernel ricostruiti dall'inversa, sono risolte ciascuna in tre fasi e due rami lineari più ν=0,3; identità verificate esattamente. Resta l'accoppiamento fisico fra i due piani.
+
+- **C874:** J2 non grafico a rapporti uguali: fase relativa 1 impossibile (il pairing interno forzerebbe v_R=0), e per d>0 restano solo d≤1/2 o d≥2 in due fasi distinte. v_R è spacelike e i quattro Gram interni obbediscono a due equazioni esplicite fuori dagli estremi. Continuo sull'accoppiamento.
+
+- **C875:** J2 non grafico a rapporti uguali, lontano dai due estremi ed eccezioni cubiche: il completamento esatto dei quadrati di Gram impone **un solo segno (+) su ciascuno dei due cubici**, e n,m≠−3. Vertex del segno opposto è sempre 0, ma serve stretta positività. Restano due equazioni di Gram più eccezioni.
+
+- **C877:** nuova necessità razionale scalar: (d−2)/d per fase0, oppure 1−2d per fase2, deve essere norma Q(√−3). La sola compatibilità reale di Gram NON chiude: pilot algebrico esatto d=−7/2,n=m=−2, ρ=σ=η>0, non soddisfa però la nuova norma razionale e non è un tensore.
+
+- **C878:** costruito il modello fisico esatto del pilot reale C877: la slice e i cubici sopravvivono, il tensore NO. Anche concedendo un tensore P-only arbitrario nello spazio forzato (63 colonne) e 14 centri Q, il residuo ha un minore aumentato 78×78 nonzero mod13 quindi esatto. È solo un pilot; prossimo obiettivo ridurlo a pochi momenti parametrici.
+
+- **C879:** trovato il singolo momento parametrico dietro C878: T(B⁻ᵗv,r,r) forza f(r)+g(r)=0, duale per s; l'esempio C877 lo viola esattamente. In generale il raw cubico è singolare su entrambe le ipersuperfici K₀,L₀, e questo fissa i due parametri lineari dei cubici generici del C873.
+
+- **C880:** **J2/W5 non grafico scalar generico escluso su Q**. Due piani cubicamente nulli ulteriori riducono a tre carte n,m; una viola il Gram già su R e le due rimanenti hanno risultanti esatti senza radici razionali ammissibili. Restano scalar con ν=0/3 o Gram estremo, e rapporti distinti.

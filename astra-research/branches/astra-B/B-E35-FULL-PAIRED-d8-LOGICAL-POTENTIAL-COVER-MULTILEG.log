@@ -1,0 +1,33 @@
+trial 0 mode 2 new 0 lost 0 base 2115 free 8
+trial 1 mode 2 new 0 lost 0 base 2115 free 8
+trial 2 mode 2 new 0 lost 0 base 2115 free 8
+trial 3 mode 2 new 0 lost 0 base 2115 free 8
+trial 4 mode 2 new 0 lost 0 base 2115 free 8
+trial 5 mode 2 new 0 lost 0 base 2115 free 8
+trial 6 mode 2 new 0 lost 0 base 2115 free 8
+trial 7 mode 2 new 0 lost 0 base 2115 free 8
+trial 8 mode 2 new 0 lost 0 base 2115 free 8
+trial 9 mode 2 new 0 lost 0 base 2115 free 8
+trial 10 mode 2 new 0 lost 0 base 2115 free 8
+trial 11 mode 2 new 0 lost 0 base 2115 free 8
+trial 12 mode 2 new 0 lost 0 base 2115 free 8
+trial 13 mode 2 new 5 lost 54 base 2115 free 8
+trial 14 mode 2 new 0 lost 0 base 2115 free 8
+trial 15 mode 2 new 0 lost 0 base 2115 free 8
+trial 16 mode 2 new 0 lost 0 base 2115 free 8
+trial 17 mode 2 new 0 lost 0 base 2115 free 8
+trial 18 mode 2 new 0 lost 0 base 2115 free 8
+trial 19 mode 2 new 0 lost 0 base 2115 free 8
+{'shape': (16, 17, 17), 'rank': 2115, 'prior': 2115, 'phase': 2, 'formerly_zero_foregone': 0, 'extra_rank_gain': 0, 'source_certificate': '16x17x17_m2115_Q_B-E35-C-full-paired-chart-5-C-gamma0-paired-cubic-s0_1_2_3_4_5_6-e2-paired-B-prior-chart-certificate.json', 'proof': 'B-E35-LOGICAL-POTENTIALS-EXACT-d8-leg2-defect1.json', 'candidates': 0, 'unrestricted_candidates': 1708, 'old_zero_constraints': 418, 'old_zero_rank': 9, 'free': 8, 'revived_tags': [], 'scope': 'exact cover of each greedily fitted feasible set of potential equations, not proved optimum; uses only the independently proved one-mode freedom', 'seconds': 4.29281620902475}
+expanded 8 0 0 den 42
+expanded 8 0 1 den 180
+expanded 8 0 2 den 180
+{'d': 8, 'shape': (16, 17, 17), 'phase': 0, 'defect': True, 'potential_directions': 17, 'verified_exact': False, 'invalid': [(0, 17, [(73993, 1360800), (74281, 1360800), (76585, 1360800)]), (1, 17, [(73994, 1360800), (74282, 1360800), (76586, 1360800)]), (2, 17, [(73995, 1360800), (74283, 1360800), (76587, 1360800)]), (3, 17, [(73996, 1360800), (74284, 1360800), (76588, 1360800)]), (4, 17, [(73997, 1360800), (74285, 1360800), (76589, 1360800)]), (5, 17, [(73998, 1360800), (74286, 1360800), (76590, 1360800)]), (6, 136, [(73999, 1360800), (73998, -1360800), (73997, -1360800)]), (7, 17, [(73999, -1360800), (74287, -1360800), (76591, -1360800)]), (8, 68, [(73984, -1360800), (78600, 1360800), (78592, -1360800)]), (9, 68, [(73993, 1360800), (73985, -1360800), (78593, -1360800)]), (10, 68, [(73994, 1360800), (73986, -1360800), (78594, -1360800)]), (11, 68, [(73995, 1360800), (73987, -1360800), (78595, -1360800)]), (12, 68, [(78599, -1360800), (73996, 1360800), (73988, -1360800)]), (13, 68, [(78599, -1360800), (73997, 1360800), (73989, -1360800)]), (14, 68, [(78599, -1360800), (73998, 1360800), (73990, -1360800)]), (15, 153, [(78599, -1360800), (73999, 1134000), (73998, -1360800)])], 'trilinear_contributions': 6680825, 'derivative_active_rank_terms': 2325, 'max_directions_per_term': 10, 'seconds': 6.676524667011108, 'scope': 'all rational coefficients of each additive potential direction in one mode, other two fixed; no assumption of integrability across multiple simultaneous modes'}
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/apply_E35_logical_potential_cover.py", line 113, in <module>
+    if __name__=='__main__':run(sys.argv[1],int(sys.argv[2])if len(sys.argv)>2 else 8,int(sys.argv[3])if len(sys.argv)>3 else 2)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/apply_E35_logical_potential_cover.py", line 47, in run
+    assert json.loads(check.read_text())['verified_exact'];t0=time.monotonic();S2,tag,T=data(d,mode);assert S2==S;D=[]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError

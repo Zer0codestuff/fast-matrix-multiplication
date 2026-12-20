@@ -1,0 +1,109 @@
+{
+  "case": "258:0",
+  "det": "-x0*x3*(x1 - x2)*(x2 + x3 + x4)*(-s0*s1*x0 + s0*s1*x2 - s0*s1*x3 - s0*s1*x4 + s0*x3*x4 + s0*x4**2 - s1*x0*x3 - s1*x0*x4 + s1*x1*x3 + s1*x1*x4 + x0*x3*x4 + x0*x4**2 - x1*x3*x4 - x1*x4**2)",
+  "tests": [
+    {
+      "hyperplane": "x1 - x2",
+      "side": "left",
+      "candidate_kernel_dimension": 2,
+      "equations": [
+        "a0*a1",
+        "a0*a3 + a0*a5",
+        "a0*a7",
+        "a0*a9 - a0",
+        "a1*a2 + a1*a4",
+        "a1*a6",
+        "a1*a8",
+        "a2*a3 + a2*a5 + a3*a4 + a4*a5",
+        "a2*a7 + a4*a7",
+        "a2*a9 - a2 + a4*a9 - a4",
+        "a3*a6 + a5*a6",
+        "a3*a8 + a5*a8",
+        "a6*a7",
+        "a6*a9 - a6",
+        "a7*a8",
+        "a8*a9 - a8"
+      ]
+    },
+    {
+      "hyperplane": "x1 - x2",
+      "side": "right",
+      "candidate_kernel_dimension": 1,
+      "equations": []
+    },
+    {
+      "hyperplane": "x2 + x3 + x4",
+      "side": "left",
+      "candidate_kernel_dimension": 1,
+      "equations": [
+        "a1",
+        "a3",
+        "a5 - a7",
+        "a5 - a9 + 1"
+      ]
+    },
+    {
+      "hyperplane": "x2 + x3 + x4",
+      "side": "right",
+      "candidate_kernel_dimension": 1,
+      "equations": []
+    },
+    {
+      "hyperplane": "x3",
+      "side": "left",
+      "candidate_kernel_dimension": 1,
+      "equations": []
+    },
+    {
+      "hyperplane": "x3",
+      "side": "right",
+      "candidate_kernel_dimension": 2,
+      "equations": [
+        "a0*a1",
+        "a0*a3",
+        "a0*a5",
+        "a0*a9 - a0",
+        "a1*a2",
+        "a1*a4",
+        "a1*a8",
+        "a2*a3",
+        "a2*a5",
+        "a2*a9 - a2",
+        "a3*a4",
+        "a3*a8",
+        "a4*a5",
+        "a4*a9 - a4",
+        "a5*a8",
+        "a8*a9 - a8"
+      ]
+    },
+    {
+      "hyperplane": "x0",
+      "side": "left",
+      "candidate_kernel_dimension": 1,
+      "equations": []
+    },
+    {
+      "hyperplane": "x0",
+      "side": "right",
+      "candidate_kernel_dimension": 1,
+      "equations": [
+        "a2",
+        "a4",
+        "a6",
+        "a8"
+      ]
+    }
+  ],
+  "basis": [
+    "a0*a9 - a0",
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5 - a9 + 1",
+    "a6",
+    "a7 - a9 + 1",
+    "a8"
+  ]
+}

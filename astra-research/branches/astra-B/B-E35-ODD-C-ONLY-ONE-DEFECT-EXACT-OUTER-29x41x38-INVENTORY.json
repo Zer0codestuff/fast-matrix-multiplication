@@ -1,0 +1,156 @@
+[
+  {
+    "shape": [
+      29,
+      41,
+      38
+    ],
+    "widths": [
+      [
+        20,
+        9
+      ],
+      [
+        21,
+        20
+      ],
+      [
+        17,
+        21
+      ]
+    ],
+    "new": 22662,
+    "old": 22673,
+    "gain": 11,
+    "outer": "Strassen",
+    "repairs": [
+      {
+        "j": 0,
+        "leaf": [
+          20,
+          21,
+          21
+        ],
+        "rank": 4264,
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "stem": "20x21x21_m4264_Q_B-E35-ODD-POTENTIAL-TRIANGLE-STAR-s3-analytic-pairs-C-only-cohort-w11-Bband4-one-defect-gamma-multipivot-tail-29x41x38"
+      }
+    ],
+    "other": [
+      [
+        [
+          9,
+          21,
+          17
+        ],
+        1879,
+        [
+          "9x17x21_m1879_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ],
+      [
+        [
+          20,
+          21,
+          21
+        ],
+        4462,
+        [
+          "20x21x21_m4462_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.txt.gz"
+        ]
+      ],
+      [
+        [
+          9,
+          20,
+          17
+        ],
+        1787,
+        [
+          "9x17x20_m1787_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ],
+      [
+        [
+          20,
+          20,
+          21
+        ],
+        4221,
+        [
+          "20x20x21_m4221_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.txt.gz"
+        ]
+      ],
+      [
+        [
+          9,
+          21,
+          21
+        ],
+        2296,
+        [
+          "9x21x21_m2296_Q_B-pinned-band-leaf.txt.gz"
+        ]
+      ],
+      [
+        [
+          20,
+          20,
+          17
+        ],
+        3753,
+        [
+          "../astra-C/17x20x20_m3753_triangle_bridge_Q.txt.gz"
+        ]
+      ]
+    ],
+    "normal_exact_verification": [
+      {
+        "leaf": 1,
+        "source": "9x17x21_m1879_Q_B-pinned-band-leaf.txt.gz",
+        "rank": 1879,
+        "exact_log": "9x17x21_m1879_Q_B-pinned-band-leaf.verify.log"
+      },
+      {
+        "leaf": 2,
+        "source": "20x21x21_m4462_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.txt.gz",
+        "rank": 4462,
+        "exact_log": "20x21x21_m4462_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.verify.log"
+      },
+      {
+        "leaf": 3,
+        "source": "9x17x20_m1787_Q_B-pinned-band-leaf.txt.gz",
+        "rank": 1787,
+        "exact_log": null
+      },
+      {
+        "leaf": 4,
+        "source": "20x20x21_m4221_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.txt.gz",
+        "rank": 4221,
+        "exact_log": "20x20x21_m4221_Q_B-E35-ODD-STOCK-FOR-CSTAR-OUTER.verify.log"
+      },
+      {
+        "leaf": 5,
+        "source": "9x21x21_m2296_Q_B-pinned-band-leaf.txt.gz",
+        "rank": 2296,
+        "exact_log": null
+      },
+      {
+        "leaf": 6,
+        "source": "../astra-C/17x20x20_m3753_triangle_bridge_Q.txt.gz",
+        "rank": 3753,
+        "exact_log": null
+      }
+    ],
+    "old_portfolio": {
+      "prices": 22673,
+      "prior_verified": [],
+      "scout": "B-E35-ODD-C-ONLY-TRIANGLE-OUTER-ONE-DEFECT-cap64-sources7-wide-v2.json"
+    },
+    "symbolic_forecast": 22662
+  }
+]

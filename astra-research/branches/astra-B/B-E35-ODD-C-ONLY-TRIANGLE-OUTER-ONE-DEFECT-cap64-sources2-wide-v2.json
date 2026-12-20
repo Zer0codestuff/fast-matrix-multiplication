@@ -1,0 +1,225 @@
+{
+  "cap": 64,
+  "tested": 288108,
+  "local_wins": 20796,
+  "positive_leaf_geometries": 18446,
+  "shapes": 5436,
+  "strict": 4,
+  "sources": [
+    "Strassen",
+    "Winograd"
+  ],
+  "profiles": 12,
+  "results": [
+    {
+      "sorted_shape": [
+        45,
+        58,
+        61
+      ],
+      "control": 70350,
+      "rank": 70290,
+      "gain": 60,
+      "outer": "Winograd",
+      "shape": [
+        45,
+        61,
+        58
+      ],
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          27
+        ]
+      ],
+      "penalties": [
+        15,
+        1,
+        4
+      ],
+      "same_stencil": 70350,
+      "leaf_terms": [
+        [
+          4,
+          1,
+          [
+            12607,
+            [
+              "one-defect-cohort",
+              3,
+              15,
+              0,
+              0
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        45,
+        57,
+        61
+      ],
+      "control": 69829,
+      "rank": 69770,
+      "gain": 59,
+      "outer": "Winograd",
+      "shape": [
+        45,
+        61,
+        57
+      ],
+      "widths": [
+        [
+          30,
+          15
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          26
+        ]
+      ],
+      "penalties": [
+        15,
+        1,
+        5
+      ],
+      "same_stencil": 69864,
+      "leaf_terms": [
+        [
+          4,
+          1,
+          [
+            12573,
+            [
+              "one-defect-cohort",
+              4,
+              15,
+              0,
+              0
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        31,
+        42,
+        45
+      ],
+      "control": 28710,
+      "rank": 28681,
+      "gain": 29,
+      "outer": "Winograd",
+      "shape": [
+        31,
+        45,
+        42
+      ],
+      "widths": [
+        [
+          22,
+          9
+        ],
+        [
+          23,
+          22
+        ],
+        [
+          23,
+          19
+        ]
+      ],
+      "penalties": [
+        13,
+        1,
+        4
+      ],
+      "same_stencil": 28735,
+      "leaf_terms": [
+        [
+          4,
+          1,
+          [
+            5503,
+            [
+              "one-defect-cohort",
+              3,
+              13,
+              0,
+              0
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "sorted_shape": [
+        29,
+        38,
+        41
+      ],
+      "control": 22673,
+      "rank": 22662,
+      "gain": 11,
+      "outer": "Strassen",
+      "shape": [
+        29,
+        41,
+        38
+      ],
+      "widths": [
+        [
+          20,
+          9
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          17,
+          21
+        ]
+      ],
+      "penalties": [
+        11,
+        1,
+        4
+      ],
+      "same_stencil": 22710,
+      "leaf_terms": [
+        [
+          6,
+          1,
+          [
+            4264,
+            [
+              "one-defect-cohort",
+              3,
+              11,
+              4,
+              0
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "seconds": 3.2337295829784125,
+  "scope": "same odd 2d\u00d7(2d+1)\u00d7(2d+1) high-leaf stencils across all sampled balanced high placements including known exact one-row cohorts, optional opposite B band, ordinary split controls of whole literal C rectangle, and pinned earlier intrinsic/masked portfolios"
+}

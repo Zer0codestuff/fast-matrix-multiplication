@@ -1,0 +1,24 @@
+{
+  "exceptional_core": "Matrix([[t + x, -t + z, 0, 0, 0, 0], [t + y, -t, t, 0, 0, 0], [0, 0, 0, x, z, 0], [0, 0, 0, y, t, 0], [-t - x, 0, 0, -x, -t, -x + y]])",
+  "nested_det": "(C*p - q*r)*(A*p + p*r - q*r)",
+  "proofs": {
+    "right": {
+      "rows": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "minor": "1"
+    },
+    "left": {
+      "rows": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "minor": "1"
+    }
+  }
+}

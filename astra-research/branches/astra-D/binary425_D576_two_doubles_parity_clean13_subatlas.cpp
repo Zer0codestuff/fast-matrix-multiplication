@@ -1,0 +1,142 @@
+#define main d529_main
+#include "binary425_D529_width3_trace_graph.cpp"
+#undef main
+#include <map>
+#include <set>
+#include <regex>
+#include <string>
+using W=uint64_t;
+
+struct E20{array<U,20>P{};int r=0;void ins(U a){while(a){int j=31-__builtin_clz(a);if(P[j])a^=P[j];else{P[j]=a;++r;return;}}}U rem(U a)const{for(int j=19;j>=0;j--)if(a>>j&1)a^=P[j];return a;}};
+U dy(U a,U b){U z=0;for(int j=0;j<4;j++)if(a>>j&1)z|=b<<(5*j);return z;}
+U pi(U t){U z=0;for(int i=0;i<4;i++){z|=((t>>(5*i+3))&1)<<i;z|=((t>>(5*i+4))&1)<<(4+i);}return z;}
+array<U,8> rref(array<U,8>R){for(int j=0;j<8;j++)if(R[j])for(int i=j+1;i<8;i++)if(R[i]>>j&1)R[i]^=R[j];return R;}
+U lift(const array<U,8>&X,U y){U z=0;for(;y;y&=y-1)z^=X[__builtin_ctz(y)];return z;}
+W key(U a,U b){return W(a)|(W(b)<<20);}
+
+
+struct St534{uint64_t read=0,charts=0,catcut=0,trace=0,low=0,wrong=0,geom=0,hn=0,h8=0,mn=0,ok=0;array<uint64_t,3> types{},passing{};};
+struct Atom { U x,c,y,d,q,f,ty; };
+struct C2{
+ array<U,2>p{},w{};
+ E20 l;
+ bool add(U f,U x,E20&R,const E20&L){
+  while(f){int k=31-__builtin_clz(f);if(p[k]){f^=p[k];x^=w[k];}else{p[k]=f;w[k]=x;return true;}}
+  assert(!L.rem(x));
+  if(!l.rem(x))return true;if(!R.rem(x))return false;l.ins(x);R.ins(x);return true;
+ }
+};
+struct Three{
+ array<C2,3>C;E20 R;
+ bool add(const Atom&z,const E20&L){return C[0].add(z.f,z.x,R,L)&&C[1].add(z.f,z.c,R,L)&&C[2].add(z.f,z.y,R,L);}
+};
+
+
+struct Lift{
+ const E20&LT,&L;St534&S;
+ vector<Atom>H;array<vector<Atom>,4>M;
+ Lift(const E20&LT,const E20&L,St534&S):LT(LT),L(L),S(S){}
+ void mixed(U i,Three C){
+  ++S.mn;
+  if(i==4){++S.ok;if(S.ok<=25)cout<<"FIBER "<<S.charts<<' '<<S.low<<" rank "<<C.R.r<<endl;return;}
+  for(Atom a:M[i]){Three R=C;if(R.add(a,L))mixed(i+1,R);}
+ }
+ void high(size_t i,const E20&D,Three C){
+  ++S.hn;if(D.r==20){++S.h8;mixed(0,C);return;}
+  if(H.size()-i < (size_t)(20-D.r))return;
+  E20 possible=D;for(size_t j=i;j<H.size();j++)possible.ins(H[j].d);if(possible.r<20)return;
+  for(size_t j=i;j<H.size();j++){
+   E20 R=D;R.ins(H[j].d);if(R.r==D.r)continue;
+   Three V=C;if(!V.add(H[j],L))continue;
+   high(j+1,R,V);
+  }
+ }
+};
+W tri(U a,U b,U c){return W(a)|(W(b)<<20)|(W(c)<<40);}
+void test(const E20&L,const E20&LT,const vector<array<U,2>>&C,const vector<Atom>&H,St534&S){
+  ++S.low;array<U,4>T{};
+  for(auto [a,b]:C){U z=L.rem(dy(a,b));if(!z)continue;if(!T[1])T[1]=z;else if(!T[2]&&z!=T[1])T[2]=z;}
+  assert(T[1]&&T[2]);T[3]=T[1]^T[2];
+  auto tp=[&](U x){for(int s=0;s<4;s++)if(T[s]==x)return s;assert(false);return -1;};
+  array<U,4>N0{};for(auto [a,b]:C)++N0[tp(L.rem(dy(a,b)))];
+  int doubled=0;for(U f=1;f<=3;f++)if(N0[f]>=2)++doubled;if(doubled<2)return;
+  struct G0{array<vector<Atom>,2>P;U t=0;};
+  map<W,G0>M;
+  for(auto [a,b]:C){const U t=L.rem(dy(a,b));if(!t||N0[tp(t)]<2)continue;
+    for(U c=1;c<32;c++)if(c!=b){U X=dy(a,c),Y=dy(a,b^c),x=L.rem(X),y=x^t;W k=key(x,y);M[k].t=t;M[k].P[0].push_back({X,0,Y,0,0,0,0});}
+    for(U c=1;c<16;c++)if(c!=a){U X=dy(c,b),Y=dy(a^c,b),x=L.rem(X),y=x^t;W k=key(x,y);M[k].t=t;M[k].P[1].push_back({X,0,Y,0,0,0,1});}
+  }
+  vector<pair<W,G0>>X;for(auto &[k,F]:M)if(!F.P[0].empty()&&!F.P[1].empty())X.push_back({k,F});
+  if(X.size()<2)return;
+  map<W,vector<Atom>>HM;
+  for(Atom a:H)HM[tri(L.rem(a.x),L.rem(a.c),L.rem(a.y))].push_back(a);
+  for(auto &[p,A]:X)for(auto &[q,B]:X)if(A.t!=B.t){
+   const U p0=p&((1u<<20)-1),p1=p>>20,q0=q&((1u<<20)-1),q1=q>>20;
+   const U d=LT.rem(p0),e=LT.rem(q0);
+   if(!d||d!=e)continue;const U mode=1;++S.wrong;++S.types[mode];
+   const W z=tri(0,p0,p1),w=tri(q0,0,q1);array<W,4>K{0,z,w,z^w};
+   E20 Y=LT;vector<Atom>G;
+   for(U j=0;j<4;j++){
+    // The full-soft-atlas coverage with independent d,e is only guaranteed if
+    // none of the actual highs use the fourth flag. Test that exact subcase.
+    if(mode==2&&j==3)continue;
+    auto it=HM.find(K[j]);if(it==HM.end())continue;
+    for(Atom a:it->second){a.f=j;Y.ins(a.d);G.push_back(a);}
+   }
+   if(Y.r<20)continue;++S.geom;++S.passing[mode];
+   Lift D(LT,L,S);D.H.swap(G);
+   for(U i=0;i<2;i++){
+    for(Atom a:A.P[i]){a.f=1;swap(a.x,a.c);D.M[i].push_back(a);}
+    for(Atom a:B.P[i]){a.f=2;D.M[i+2].push_back(a);}
+   }
+   D.high(0,LT,Three{});
+  }
+}
+array<U,20> rref20(array<U,20>R){for(int j=0;j<20;j++)if(R[j])for(int i=j+1;i<20;i++)if(R[i]>>j&1)R[i]^=R[j];return R;}
+void sub(size_t i,const vector<U>&Z,E20 L,set<array<U,20>>&S){
+ if(L.r==10){S.insert(rref20(L.P));return;}
+ if(Z.size()-i < (size_t)(10-L.r))return;
+ for(size_t j=i;j<Z.size();j++)if(L.rem(Z[j])){E20 R=L;R.ins(Z[j]);sub(j+1,Z,R,S);}
+}
+
+void chart(const E20&L13,const vector<array<U,2>>&C,St534&S){
+  ++S.charts;if(C.size()<15){++S.catcut;return;}vector<U>Z;vector<Atom>topH;array<U,20>I{};
+  U k=0;for(U i=0;i<20;i++)if(L13.P[i])I[i]=1u<<k++;
+  assert(k==13);
+  vector<U>V;
+  for(auto [a,b]:C){
+   U v=dy(a,b),z=0;Z.push_back(v);
+   for(int i=19;i>=0;i--)if(v>>i&1)v^=L13.P[i],z^=I[i];assert(!v);V.push_back(z);
+  }
+  for(size_t i=0;i<C.size();i++)for(size_t j=0;j<C.size();j++)if(i!=j){
+   auto [a,b]=C[i];auto [u,v]=C[j];if(a==u||b==v)continue;
+   U Y=dy(a^u,b^v);if(!L13.rem(Y))topH.push_back({dy(a,b),dy(u,v),Y,dy(a,v),0,0,0});
+  }
+  for(U phi=1;phi<(1u<<13);phi++){
+   E20 LT;vector<array<U,2>>D;vector<U>B;
+   for(size_t j=0;j<V.size();j++)if(!__builtin_parity(phi&V[j])){LT.ins(Z[j]);D.push_back(C[j]);B.push_back(Z[j]);}
+   if(D.size()<14||LT.r!=12)continue;++S.trace;
+   vector<Atom>H;E20 P=LT;
+   for(Atom a:topH){
+    U r=LT.rem(a.d);if(!r||LT.rem(a.x^a.c^a.y))continue;
+    H.push_back(a);P.ins(a.d);
+   }
+   if(P.r<20)continue;
+   set<array<U,20>>W;sub(0,B,E20{},W);
+   for(auto R:W){E20 L;L.P=R;L.r=10;test(L,LT,D,H,S);}
+  }
+  if(S.charts%16==0)cout<<"progress read "<<S.read<<" unique "<<S.charts<<" catcut "<<S.catcut<<" trace "<<S.trace<<" old "<<S.low<<" flags "<<S.wrong<<" geom "<<S.geom<<" hnodes "<<S.hn<<" h8 "<<S.h8<<" mixednodes "<<S.mn<<" survive "<<S.ok<<endl;
+}
+int main(){
+ St534 S;string line;regex get("([0-9]+),([0-9]+)");set<array<U,20>>seen;
+ while(getline(cin,line)){
+  if(!line.starts_with("CLEAN13 "))continue;++S.read;
+  auto X=line.substr(line.find(" ATOMS")+6);vector<array<U,2>>C;E20 L;
+  for(sregex_iterator i(X.begin(),X.end(),get),j;i!=j;i++){
+   U a=stoul((*i)[1]),b=stoul((*i)[2]);C.push_back({a,b});L.ins(dy(a,b));
+  }
+  assert(L.r==13);if(!seen.insert(rref20(L.P)).second)continue;
+  chart(L,C,S);
+ }
+ cout<<"SUMMARY read "<<S.read<<" unique "<<S.charts<<" catcut "<<S.catcut<<" trace "<<S.trace<<" old "<<S.low<<" flagpairs "<<S.wrong<<" geom "<<S.geom<<" hnodes "<<S.hn<<" h8 "<<S.h8<<" mixednodes "<<S.mn<<" survive "<<S.ok<<endl;
+}

@@ -1,0 +1,14 @@
+# C801 · Ultima binaria Q: riduzione affine e test di diagonalizzazione con due incognite Q
+
+Dopo C800, per le tre centrali P-only la restrizione a R' è **un isomorfismo**: due centri comuni indipendenti in span(P,R') produrrebbero un centro nonzero con A=0. Quindi il centro invisibile t=P+r−N(ch+dk) è unico. I suoi due momenti u(r)=9/a, w(r)=−9/b sono fissi, e il raw P vi ha valori (4,−5,4). Nessuna conclusione di impossibilità ancora per A=1.
+
+## Vincoli scalari immediati
+La cubica su t elimina tutte le ordinarie e dà `2+3 tr(r²)+240m+3cd N² Z=0`, Z=1+r₁₁−(α+1)N. Le coppie (L₂,k) e (h,W₂) di C798 danno
+`c V r₁₂−c² N₀ Z=α²N/d²`, `d U r₂₁−d² N₀ Z=α²N/c²`, con N₀=⟨n,n⟩+2UV. Per ξ≠0, Z=0 darebbe r₁₂=r₂₁=N=0, r₁₁=−1, 2a d_u=−9, m=−1/(2a²d_u²), incompatibili con la cubica (che imporrebbe a²d_u²=15). Quindi Z≠0 nella carta ξ≠0. Per ξ=0 e Z=0, N=0 è anche impossibile: U,V non entrambi zero se questo è il ramo imposto dai margini; allora almeno uno r₁₂,r₂₁ è zero, e una delle due relazioni u,w forza ancora a²d_u²=81/4 contro 15. Non è stato valutato il ramo in cui U=V=0 e Z=0.
+
+## Ricostruzione delle dyadi e commutatori
+Tutte le cinque ordinarie P-attive sono indipendenti (duali, 5D). La slice P-only `S'_P` è ricavabile **senza nessuna gamba incognita**: come mappe D→D*, `A_P=S_P(ker S_Q)`, `B_P=S_P^T(ker S_Q^T)`; i complementi sono A_Q,B_Q (i due supporti di S_Q), quindi `S'_P` si ottiene proiettando S_P parallelamente ad A_Q. Queste identità seguono dalla diagonalizzazione simultanea P,Q con pesi P tutti 1 e pesi Q zero precisamente sulle P-only.
+
+Per ogni s∈span(P,R'), calcola la matrice fisica meno entrambi i raw su L_P×K_P (dimensioni 4×4). Restano solo le rotazioni con centro s: le altre P-only muoiono sulle due gambe, le altre Q sul centro, che annulla le loro a,b. Nel centro t, la parte P-only è zero; perciò il 2×2 residuo relativo alla slice Q (invertibile sui due supporti Q ristretti) può separare le due Q-active: se ha autovalori distinti, le dyadi Q sono proprio i due proiettori spettrali, senza ipotesi sulle forme individuali.
+
+L_P+K_P contiene h,k,x,y e la span(r_u,r_w,r_n) perché ξ≠1. Se i tre duali sono indipendenti, le restrizioni A_P|L_P, B_P|K_P hanno dimensione3 (intersezione A_P·B_P zero), e si può invertire l'immersione delle matrici P-only nelle 4×4. Le immagini Q nei due lati si sovrappongono alle immagini P; si tiene il quoziente noto e si sottraggono le due dyadi Q appena identificate, con solo due coefficienti incogniti per centro. Dopo normalizzare per la matrice P-only di riferimento `S'_P`, le tre matrici devono **commutare** e avere un sistema comune di autovettori (centrali P-only indipendenti su R'). Questa è una prova necessaria riutilizzabile per il residuo; manca ancora una certificazione uniforme di commutatore o una costruzione, e occorre trattare esplicitamente le celle n dipendente e spettro Q ripetuto.

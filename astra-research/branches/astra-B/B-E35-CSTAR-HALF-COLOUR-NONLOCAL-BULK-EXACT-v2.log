@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/certify_E35_Cstar_nonlocal_bulk.py", line 111, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/certify_E35_Cstar_nonlocal_bulk.py", line 95, in run
+    D,r=solve();ledger=edge_ledger();guards=[check_sinks(d)for d in (5,8,12,16)];print('repeat12 exact 32 coefficients rank',r,D,guards,flush=True)
+                                             ^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/certify_E35_Cstar_nonlocal_bulk.py", line 74, in check_sinks
+    assert z,(d,i,j,k,b,slot);v[slot]=str(z)
+           ^
+AssertionError: (5, 1, 2, 2, 0, 8)

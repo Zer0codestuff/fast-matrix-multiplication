@@ -1,0 +1,89 @@
+12 0 204 79 0.11389500001678243
+12 1 204 158 0.3403274589800276
+12 2 204 214 0.5757999169873074
+12 3 204 244 0.823657542001456
+12 4 204 250 1.1056755420286208
+12 5 204 250 1.3577798749902286
+12 6 204 250 1.6115075839916244
+12 7 204 250 1.8678786670207046
+12 8 204 250 2.144025292014703
+12 9 204 250 2.3846645840094425
+12 10 204 250 2.6482243339996785
+12 11 204 250 2.9236161669832654
+12 12 204 250 3.2057050419971347
+12 13 204 250 3.456074916990474
+12 14 204 250 3.712040500016883
+12 15 204 250 3.975609000015538
+12 16 204 250 4.238135583989788
+12 17 204 250 4.506172041990794
+12 18 204 250 4.7574622919783
+12 19 204 250 5.034625084022991
+{'seed': 3128155, 'rank_exact': 204, 'quad_rows': 260, 'identity_checks': 6760} 1.9419144159764983
+{'seed': 3128156, 'rank_exact': 204, 'quad_rows': 260, 'identity_checks': 6760} 3.564691125007812
+{'seed': 3128157, 'rank_exact': 204, 'quad_rows': 260, 'identity_checks': 6760} 5.432131165987812
+{'seed': 3128158, 'rank_exact': 204, 'quad_rows': 260, 'identity_checks': 6760} 7.145788165973499
+{'seed': 3128159, 'rank_exact': 204, 'quad_rows': 260, 'identity_checks': 6760} 8.962505874980707
+at mean local chart derivative rank 22
+local quads exact [1485, 1485] 66 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] 18.110959040990565
+15 0 252 103 0.33180066698696464
+15 1 252 206 0.751006459002383
+15 2 252 298 1.2109208749607205
+15 3 252 358 1.7212628339766525
+15 4 252 393 2.2858239169581793
+15 5 252 403 2.8454053339664824
+15 6 252 403 3.3850241669570096
+15 7 252 403 3.9912152499891818
+15 8 252 403 4.5332990839960985
+15 9 252 403 5.075302999990527
+15 10 252 403 5.6061834169668145
+15 11 252 403 6.144648791989312
+15 12 252 403 6.695935541996732
+15 13 252 403 7.293759583961219
+15 14 252 403 7.814094875007868
+15 15 252 403 8.353874791995622
+15 16 252 403 8.916409708966967
+15 17 252 403 9.532378416974097
+15 18 252 403 10.079969208978582
+15 19 252 403 10.6032769169542
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/audit_E35_crown_general_saturated_exact.py", line 89, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/audit_E35_crown_general_saturated_exact.py", line 26, in run
+    R=[[ff(frac(int(K[i,j]),p))for i in range(Nq)]for j in range(k)]
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/reconstruct_DPS48_full_tangent.py", line 63, in frac
+    if not v or abs(v)>B or gcd(j,v)!=1:raise ArithmeticError
+                                        ^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError
+18 0 300 127 0.4752273340127431
+18 1 300 254 1.09860241698334
+18 2 300 381 1.8792609170195647
+18 3 300 472 2.7572426249971613
+18 4 300 537 3.7094009169959463
+18 5 300 577 4.638427792000584
+18 6 300 592 5.523167875013314
+18 7 300 592 6.519967500003986
+18 8 300 592 7.528940874966793
+18 9 300 592 8.430769916973077
+18 10 300 592 9.315690874995198
+18 11 300 592 10.208537083992269
+18 12 300 592 11.155629666987807
+18 13 300 592 12.124564249999821
+18 14 300 592 13.14569258398842
+18 15 300 592 14.14678491698578
+18 16 300 592 15.263319749967195
+18 17 300 592 16.356167958991136
+18 18 300 592 17.44313762499951
+18 19 300 592 18.509431375015993
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/audit_E35_crown_general_saturated_exact.py", line 89, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/audit_E35_crown_general_saturated_exact.py", line 26, in run
+    R=[[ff(frac(int(K[i,j]),p))for i in range(Nq)]for j in range(k)]
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/reconstruct_DPS48_full_tangent.py", line 63, in frac
+    if not v or abs(v)>B or gcd(j,v)!=1:raise ArithmeticError
+                                        ^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError

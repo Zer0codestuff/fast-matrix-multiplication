@@ -1,0 +1,72 @@
+In file included from binary425_D516_d20_445_injective_signed_exact_lifts.cpp:5:
+In file included from ./binary425_D455_one_double_triangle_exact.cpp:2:
+In file included from ./binary425_D359_d19_triangle_from_rank33_palettes.cpp:2:
+In file included from ./binary425_D282_two_mixed_seed_completion_search.cpp:2:
+In file included from ./binary425_D270_rank33_color_hyperplane_rank32.cpp:2:
+In file included from ./binary425_D232_all_three_legs_oblique_rank_screen.cpp:2:
+In file included from ./binary425_D197_one_color_partial_bridge_search.cpp:2:
+In file included from ./binary425_D196_rank32_one_color_partial_generation.cpp:2:
+In file included from ./binary425_D194_bulk_rank32_shared_orphan_kernel.cpp:2:
+In file included from ./binary425_D181_rank28_physical_column_projection.cpp:2:
+In file included from ./binary425_D161_near_residual_pairspan_recovery.cpp:2:
+./binary425_D134_restricted_flip_lift.cpp:142:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  142 | }
+      | ^
+In file included from binary425_D516_d20_445_injective_signed_exact_lifts.cpp:5:
+In file included from ./binary425_D455_one_double_triangle_exact.cpp:2:
+In file included from ./binary425_D359_d19_triangle_from_rank33_palettes.cpp:2:
+In file included from ./binary425_D282_two_mixed_seed_completion_search.cpp:2:
+In file included from ./binary425_D270_rank33_color_hyperplane_rank32.cpp:2:
+./binary425_D232_all_three_legs_oblique_rank_screen.cpp:18:55: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   18 |    assert(int(C.u.size())==ell-r);X[ell][r].push_back(move(C));
+      |                                                       ^
+      |                                                       std::
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:124:11: error: no member named 'ins' in 'E'
+  124 |    else T.ins(pm(u,q,2));
+      |         ~ ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:126:8: error: no member named 'r' in 'E'
+  126 |   if(T.r+1==unsigned(d))C.push_back(C0);
+      |      ~ ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:152:5: error: no viable conversion from 'const E12' to 'E'
+  152 |   E K=N.K;for(auto u:J.A)if(u)K.ins(u);assert(K.r==11);U f=0;for(int u=0;u<12;u++)if(K.rem(1u<<u))f|=1u<<u;
+      |     ^ ~~~
+./binary425_D134_restricted_flip_lift.cpp:29:8: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'const E12' to 'const E &' for 1st argument
+   29 | struct E{
+      |        ^
+./binary425_D134_restricted_flip_lift.cpp:29:8: note: candidate constructor (the implicit move constructor) not viable: no known conversion from 'const E12' to 'E &&' for 1st argument
+   29 | struct E{
+      |        ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:152:24: error: no member named 'A' in 'E'
+  152 |   E K=N.K;for(auto u:J.A)if(u)K.ins(u);assert(K.r==11);U f=0;for(int u=0;u<12;u++)if(K.rem(1u<<u))f|=1u<<u;
+      |                      ~ ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:152:33: error: no member named 'ins' in 'E'
+  152 |   E K=N.K;for(auto u:J.A)if(u)K.ins(u);assert(K.r==11);U f=0;for(int u=0;u<12;u++)if(K.rem(1u<<u))f|=1u<<u;
+      |                               ~ ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:152:49: error: no member named 'r' in 'E'
+  152 |   E K=N.K;for(auto u:J.A)if(u)K.ins(u);assert(K.r==11);U f=0;for(int u=0;u<12;u++)if(K.rem(1u<<u))f|=1u<<u;
+      |                                               ~ ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:152:92: error: no viable conversion from 'unsigned int' to 'V'
+  152 |   E K=N.K;for(auto u:J.A)if(u)K.ins(u);assert(K.r==11);U f=0;for(int u=0;u<12;u++)if(K.rem(1u<<u))f|=1u<<u;
+      |                                                                                            ^~~~~
+./binary425_D134_restricted_flip_lift.cpp:14:8: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'unsigned int' to 'const V &' for 1st argument
+   14 | struct V {array<B,4>a{};
+      |        ^
+./binary425_D134_restricted_flip_lift.cpp:14:8: note: candidate constructor (the implicit move constructor) not viable: no known conversion from 'unsigned int' to 'V &&' for 1st argument
+   14 | struct V {array<B,4>a{};
+      |        ^
+./binary425_D134_restricted_flip_lift.cpp:35:10: note: passing argument to parameter 'x' here
+   35 |  V rem(V x)const{V y;for(int k;(k=x.hi())>=0;){int p=P[k];if(p<0){x.clear(k);y.set(k);}else x.add(Q[p]);}return y;}
+      |          ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:152:86: error: value of type 'V' is not contextually convertible to 'bool'
+  152 |   E K=N.K;for(auto u:J.A)if(u)K.ins(u);assert(K.r==11);U f=0;for(int u=0;u<12;u++)if(K.rem(1u<<u))f|=1u<<u;
+      |                                                                                      ^~~~~~~~~~~~
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:179:47: error: no member named 'ins' in 'E'
+  179 |   auto P=J;for(size_t i=p;i<menu.size();i++)P.ins(menu[i].z);if(P.r<7)return;
+      |                                             ~ ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:179:67: error: no member named 'r' in 'E'
+  179 |   auto P=J;for(size_t i=p;i<menu.size();i++)P.ins(menu[i].z);if(P.r<7)return;
+      |                                                                 ~ ^
+binary425_D516_d20_445_injective_signed_exact_lifts.cpp:181:19: error: no member named 'ins' in 'E'
+  181 |    auto Q=J;if(!Q.ins(menu[i].z))continue;
+      |                 ~ ^
+2 warnings and 11 errors generated.

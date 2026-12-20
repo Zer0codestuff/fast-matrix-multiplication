@@ -66,7 +66,7 @@ def rearrange(src,target,cert,materialize=True):
         if not c0:dead.append(h);break
         scale*=c0;rows.append(U0)
     else:seq.append((scale,rows))
- n=len(seq);assert n==K['rank'],(n,K['rank']);print('count',S,n,len(dead),flush=True)
+ n=len(seq);assert (n<=K['rank'] if K.get('allowed_incidental_deletions')else n==K['rank']),(n,K['rank']);print('count',S,n,len(dead),flush=True)
  if not materialize:return
  stem=f'{a}x{b}x{c}_m{n}_Q_B-E35-C-full-paired-chart-'+Path(target).name.removesuffix('-certificate.json').split('_Q_',1)[-1][-62:]
  fn=stem+'.txt.gz';h=hashlib.sha256()

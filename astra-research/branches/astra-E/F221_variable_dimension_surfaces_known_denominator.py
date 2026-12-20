@@ -80,7 +80,9 @@ def run(file,prime,tries):
     with f0.open('rb') as Q:D0.fromfile(Q,len(u)**2)
     inv=nmod_mat(len(u),len(u),D0.tolist(),prime);del D0
     v,JC=jac_columns(q,T);J0=[JC[i]for i in I];Jm=[[(i,rational_mod(x,prime))for i,x in U if rational_mod(x,prime)]for U in J0]
-    D=[];sign=[1,1,0,1,-1,-1,1]
+    dest=p/'F221-C411-HIGHER-DIMENSION-EXACT-SURFACES.json'
+    D=json.loads(dest.read_text())['records']if dest.exists()else[]
+    sign=[1,1,0,1,-1,-1,1]
     for order,subset in tries:
       k=len(subset);ids=[S[i]for i in subset];R=[cols(VV,[i]).entries()for i in ids]
       Seq,ob=solve_formal(R,T,Jm,r,u,inv,prime,d,order)
@@ -109,6 +111,6 @@ def run(file,prime,tries):
            a=dict(denominator=[[list(map(int,a)),str(v)]for a,v in Dz.to_dict().items()],checked_polynomial_tensor_entries=count,numerators=[[[list(map(int,x)),str(w)]for x,w in P.to_dict().items()]for P in W]);rec['surfaces'].append(a)
            print('exact verified dimension',k,'ids',ids,'denominator',str(Dz),'coeffs',count,flush=True);break
       D.append(rec)
-      (p/'F221-C411-HIGHER-DIMENSION-EXACT-SURFACES.json').write_text(json.dumps(dict(records=D,source=J['source'],seconds=time.perf_counter()-t0,scope='Known candidate denominators, modular formal series followed by exact rational polynomial tensor verification. Existence certified only for displayed families, no finite-order inferential claim. Fixed A and independently verified derivative vectors.'),separators=(',',':'))+chr(10))
+      dest.write_text(json.dumps(dict(records=D,source=J['source'],seconds=time.perf_counter()-t0,scope='Known candidate denominators, modular formal series followed by exact rational polynomial tensor verification. Existence certified only for displayed families, no finite-order inferential claim. Fixed A and independently verified derivative vectors.'),separators=(',',':'))+chr(10))
 if __name__=='__main__':
     run(sys.argv[1],int(sys.argv[2])if len(sys.argv)>2 else 65521,[(int(x.split(':')[0]),list(map(int,x.split(':')[1].split(','))))for x in sys.argv[3:]]or [(6,[0,1,2]),(7,[0,1,2,3]),(7,[0,1,2,3,4]),(8,[0,1,2,3,4,5])])

@@ -1,0 +1,364 @@
+{
+  "aggregate_rows": {},
+  "exact_two_fixed_leg_merges": [],
+  "source_certificate": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-sos-certificate.json",
+  "shape": [
+    32,
+    33,
+    33
+  ],
+  "results": [
+    {
+      "mode": "structured_gauge",
+      "rank": 12831,
+      "phases": [
+        {
+          "phase": 0,
+          "fused": false,
+          "substitution_order": "flat",
+          "quotient": "projective",
+          "quotient_stats": {
+            "exact_aliases": 1033,
+            "scalar_aliases": 931,
+            "exact_zero": 16
+          },
+          "additions": 30739,
+          "scalings": 863,
+          "inputs_reached": 1056,
+          "transpose": 0,
+          "linear": 31602,
+          "alternatives": [
+            {
+              "phase": 0,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 31824,
+              "scalings": 895,
+              "inputs_reached": 1056,
+              "transpose": 0,
+              "linear": 32719
+            },
+            {
+              "phase": 0,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 1100,
+                "scalar_aliases": 0,
+                "exact_zero": 16
+              },
+              "additions": 30740,
+              "scalings": 863,
+              "inputs_reached": 1056,
+              "transpose": 0,
+              "linear": 31603
+            },
+            {
+              "phase": 0,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 1033,
+                "scalar_aliases": 931,
+                "exact_zero": 16
+              },
+              "additions": 30739,
+              "scalings": 863,
+              "inputs_reached": 1056,
+              "transpose": 0,
+              "linear": 31602
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 32187,
+              "scalings": 895,
+              "inputs_reached": 1056,
+              "transpose": 0,
+              "linear": 33082
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 1448,
+                "scalar_aliases": 0,
+                "exact_zero": 16
+              },
+              "additions": 30755,
+              "scalings": 863,
+              "inputs_reached": 1056,
+              "transpose": 0,
+              "linear": 31618
+            },
+            {
+              "phase": 0,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 1381,
+                "scalar_aliases": 931,
+                "exact_zero": 16
+              },
+              "additions": 30754,
+              "scalings": 863,
+              "inputs_reached": 1056,
+              "transpose": 0,
+              "linear": 31617
+            }
+          ]
+        },
+        {
+          "phase": 1,
+          "fused": false,
+          "substitution_order": "flat",
+          "quotient": "signed",
+          "quotient_stats": {
+            "exact_aliases": 1436,
+            "scalar_aliases": 0,
+            "exact_zero": 1
+          },
+          "additions": 30176,
+          "scalings": 731,
+          "inputs_reached": 1073,
+          "transpose": 0,
+          "linear": 30907,
+          "alternatives": [
+            {
+              "phase": 1,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 31915,
+              "scalings": 763,
+              "inputs_reached": 1073,
+              "transpose": 0,
+              "linear": 32678
+            },
+            {
+              "phase": 1,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 1436,
+                "scalar_aliases": 0,
+                "exact_zero": 1
+              },
+              "additions": 30176,
+              "scalings": 731,
+              "inputs_reached": 1073,
+              "transpose": 0,
+              "linear": 30907
+            },
+            {
+              "phase": 1,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 1373,
+                "scalar_aliases": 811,
+                "exact_zero": 1
+              },
+              "additions": 30176,
+              "scalings": 731,
+              "inputs_reached": 1073,
+              "transpose": 0,
+              "linear": 30907
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 32287,
+              "scalings": 763,
+              "inputs_reached": 1073,
+              "transpose": 0,
+              "linear": 33050
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 1743,
+                "scalar_aliases": 0,
+                "exact_zero": 1
+              },
+              "additions": 30241,
+              "scalings": 731,
+              "inputs_reached": 1073,
+              "transpose": 0,
+              "linear": 30972
+            },
+            {
+              "phase": 1,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 1680,
+                "scalar_aliases": 811,
+                "exact_zero": 1
+              },
+              "additions": 30241,
+              "scalings": 731,
+              "inputs_reached": 1073,
+              "transpose": 0,
+              "linear": 30972
+            }
+          ]
+        },
+        {
+          "phase": 2,
+          "fused": true,
+          "substitution_order": "flat",
+          "quotient": "projective",
+          "quotient_stats": {
+            "exact_aliases": 9174,
+            "scalar_aliases": 1872,
+            "exact_zero": 538
+          },
+          "additions": 16599,
+          "scalings": 1414,
+          "inputs_reached": 576,
+          "transpose": 12255,
+          "linear": 30268,
+          "alternatives": [
+            {
+              "phase": 2,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 27012,
+              "scalings": 1554,
+              "inputs_reached": 576,
+              "transpose": 12255,
+              "linear": 40821
+            },
+            {
+              "phase": 2,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 9516,
+                "scalar_aliases": 0,
+                "exact_zero": 525
+              },
+              "additions": 16707,
+              "scalings": 1354,
+              "inputs_reached": 576,
+              "transpose": 12255,
+              "linear": 30316
+            },
+            {
+              "phase": 2,
+              "fused": false,
+              "substitution_order": "flat",
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 9081,
+                "scalar_aliases": 1862,
+                "exact_zero": 525
+              },
+              "additions": 16639,
+              "scalings": 1414,
+              "inputs_reached": 576,
+              "transpose": 12255,
+              "linear": 30308
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "none",
+              "quotient_stats": {},
+              "additions": 27102,
+              "scalings": 1580,
+              "inputs_reached": 576,
+              "transpose": 12255,
+              "linear": 40937
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "signed",
+              "quotient_stats": {
+                "exact_aliases": 9619,
+                "scalar_aliases": 0,
+                "exact_zero": 538
+              },
+              "additions": 16667,
+              "scalings": 1354,
+              "inputs_reached": 576,
+              "transpose": 12255,
+              "linear": 30276
+            },
+            {
+              "phase": 2,
+              "fused": true,
+              "substitution_order": "flat",
+              "quotient": "projective",
+              "quotient_stats": {
+                "exact_aliases": 9174,
+                "scalar_aliases": 1872,
+                "exact_zero": 538
+              },
+              "additions": 16599,
+              "scalings": 1414,
+              "inputs_reached": 576,
+              "transpose": 12255,
+              "linear": 30268
+            }
+          ]
+        }
+      ],
+      "exported_live_tape": {
+        "file": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-sos-column-aggregate-structured-quotient-structured_gauge-live-tape.json.gz",
+        "sha256_uncompressed": "0dd3347ca0e6d46c31a00a1e04f7ea81c98b25525fee102e216ca744242e0b0a"
+      },
+      "linear": 92777,
+      "verified_exact": {
+        "shape": [
+          32,
+          33,
+          33
+        ],
+        "rank": 12831,
+        "nonzeros": 1154893,
+        "hole_coordinates": [
+          -1,
+          1073,
+          546
+        ],
+        "denominator": 4817289568,
+        "bound": 475211408395052,
+        "equations": 1214383104,
+        "violations": 0,
+        "block_trials": 3
+      },
+      "archive": "32x33x33_m12831_Q_B-E35-C-full-paired-chart-ic-s0_1_2_3_4_5_6_7_8_9_10_11_12_13_14-e2-paired-B-prior-chart-flag-sos-column-aggregate-structured-quotient-structured_gauge.txt.gz",
+      "sha256_uncompressed": "bd2899d407a043dbaba959f5bd78f2aa0d2f2c80df712eb903981007442fd257"
+    }
+  ],
+  "scope": "with exact signed/projective coefficient CSE; matched same projected tensor and per-phase minimum of coefficient-identical structured E35 DAGs with diagonal-to-synthetic column aggregates, all exact Brent coefficients; additions/subtractions plus nonunit scales, signs and copies free",
+  "seconds": 105.96817712497432
+}

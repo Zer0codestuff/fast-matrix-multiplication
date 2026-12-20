@@ -1,0 +1,78 @@
+{
+  "helpers": [
+    17,
+    236,
+    242,
+    243,
+    245,
+    248,
+    249
+  ],
+  "axis": 1,
+  "stats": {
+    "columns": 43,
+    "rank": 23,
+    "slice_rank": 13,
+    "budget": 7,
+    "zero": 6,
+    "components": [
+      {
+        "quotient_dim": 10,
+        "directions": 30,
+        "atoms": 37,
+        "visited": 28002,
+        "positive": 42,
+        "complete": false
+      }
+    ],
+    "dp": [
+      1,
+      19
+    ],
+    "complete": false
+  },
+  "witness": null,
+  "seeds": [
+    "FMM-A993-Q-full-rank313-sixth242-seed4.json",
+    "FMM-A993-Q-full-rank313-sixth248-seed5.json",
+    "FMM-A1077-Q-full-rank313-crossed-pair-seed-1-0.json",
+    "FMM-A1072-Q-full-rank313-crossed-pair-seed-0.json"
+  ],
+  "additional_rankone": [
+    {
+      "tested": 27664,
+      "dimension_survivors": 7,
+      "kernel2": 4,
+      "fresh": 8,
+      "kernel3": 3
+    },
+    {
+      "tested": 27664,
+      "dimension_survivors": 5,
+      "kernel2": 2,
+      "fresh": 8,
+      "kernel3": 3
+    },
+    {
+      "tested": 27664,
+      "dimension_survivors": 5,
+      "kernel2": 2,
+      "fresh": 8,
+      "kernel3": 3
+    },
+    {
+      "tested": 27664,
+      "dimension_survivors": 2,
+      "kernel2": 1,
+      "fresh": 4,
+      "kernel3": 1
+    },
+    {
+      "tested": 27664,
+      "dimension_survivors": 2,
+      "kernel2": 1,
+      "fresh": 4,
+      "kernel3": 1
+    }
+  ]
+}

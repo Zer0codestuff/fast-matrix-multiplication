@@ -1,0 +1,20 @@
+{'shape': (16, 16, 16), 'products': 2156, 'linear': 30370, 'checked_factors': 6468, 'phase_counts': [{'A': 7249, 'S': 2840}, {'A': 7165, 'S': 1888}, {'A': 7386, 'S': 1928}], 'adjoint_adds': 1914, 'seconds': 2.07895399996778, 'scope': 'independent live tape exact Q expansion against every factor of already independently Brent-verified archive'}
+{'shape': (16, 16, 16), 'products': 2156, 'prior': 30370, 'linear': 28934, 'terminal_policy': (1, 0, 0), 'output_mode': 'max', 'verified_adjoint_nonzeros': 56376, 'verified_source_tape': '16x16x16_B-E35-THREE-DEFECT-TRIPLE-STARS-df8969b91b-m2156-matched-live-tape.json.gz', 'source_archive': '16x16x16_B-E35-THREE-DEFECT-TRIPLE-STARS-df8969b91b-m2156.txt.gz', 'source_archive_digest': '2b1f801a77dd38e4507a4b0ab9270cd53814603d56fe94a52ffb1c54f13e609e', 'counts': [{'A': 7249, 'S': 1863}, {'A': 7165, 'S': 1888}, {'A': 9299, 'S': 1470}], 'seconds': 11.394240166002419}
+{'shape': (16, 16, 16), 'products': 2156, 'linear': 28934, 'verified_factors': 6468, 'counts': [{'A': 7249, 'S': 1863}, {'A': 7165, 'S': 1888}, {'A': 9299, 'S': 1470}], 'physical_unmasked_outputs': 242, 'seconds': 3.4059847919852473, 'scope': 'independent exact expansion of the archived forward A/B and factored reverse output maps, all normalized factors/weights compared to the independently Brent-verified archive'}
+{'archive': '16x16x16_B-E35-THREE-DEFECT-TRIPLE-STARS-df8969b91b-m2156.txt.gz', 'native_cost': 30370, 'weights_in_phase': 0, 'CSE_modes': (1, 1, 1), 'adjoint': 28934, 'counts': [{'A': 7249, 'S': 1863}, {'A': 7165, 'S': 1888}, {'A': 9299, 'S': 1470}], 'tape': '16x16x16_B-E35-THREE-DEFECT-TRIPLE-STARS-df8969b91b-m2156-matched-live-tape-lane-adjoint.json.gz'}
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_compile_fmmq_matched_masks.py", line 38, in <module>
+    if __name__=='__main__':run(sys.argv[1],sys.argv[2:])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_compile_fmmq_matched_masks.py", line 27, in run
+    H=[compile(DD[k],n[k],s)for s in (1,2)];C.append(H)
+       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/E35_compile_fmmq_matched_masks.py", line 16, in compile
+    J=optimize(V,n,mode,2);T=Tape(n);P=[T.atom(i)for i in range(n)]
+      ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/rectangular_cse.py", line 39, in optimize
+    x=subprocess.run(['./cse_ratio.run'],input='\n'.join(z)+'\n',stdout=subprocess.PIPE,text=True,check=True)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['./cse_ratio.run']' died with <Signals.SIGTERM: 15>.

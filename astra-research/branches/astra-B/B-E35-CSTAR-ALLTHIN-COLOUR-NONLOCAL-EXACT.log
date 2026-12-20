@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/certify_E35_Cstar_allthin_nonlocal.py", line 84, in <module>
+    rebase_rows();nn=same();R=Random(471512);T=[]
+                     ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/certify_E35_Cstar_allthin_nonlocal.py", line 44, in same
+    a=li(*(C[i]for i in ((u,)if mode=='row'else aa)));b=li(*(C[i]for i in (bb if mode=='row'else (u,))))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: li() missing 1 required positional argument: 'B'

@@ -1,0 +1,1171 @@
+{
+  "shape": [
+    53,
+    65,
+    83
+  ],
+  "rank": 124117,
+  "prior": 124375,
+  "saving": 258,
+  "widths": [
+    [
+      22,
+      22,
+      9
+    ],
+    [
+      22,
+      22,
+      21
+    ],
+    [
+      22,
+      17,
+      22,
+      22
+    ]
+  ],
+  "source": "known/section4/3x3x4-r29-perminov_cr92_cn134_ZT_reduced-199f3fe.json",
+  "leaves": [
+    {
+      "id": 0,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 1,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 2,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5006,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/22x22x22_m5006_Q_B-EVEN-LITA-OUTER-134_ZT_reduced-199f3fe-53x65x83-slot2.txt.gz",
+      "source_hash": "775e5838cef8a36b87fc112b267a31b372d31a4200ff2ad29bb378708f0659d9",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [],
+        "2": [
+          383,
+          384,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          449,
+          450,
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460,
+          461,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480,
+          481,
+          482,
+          483
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          22,
+          22,
+          22
+        ],
+        "rank": 5006,
+        "nonzeros": 498164,
+        "hole_coordinates": [
+          -1,
+          -1,
+          383
+        ],
+        "denominator": 628753752000,
+        "bound": 24030592419398400,
+        "equations": 113379904,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 3,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5006,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/22x22x22_m5006_Q_B-EVEN-LITA-OUTER-134_ZT_reduced-199f3fe-53x65x83-slot2.txt.gz",
+      "source_hash": "775e5838cef8a36b87fc112b267a31b372d31a4200ff2ad29bb378708f0659d9",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [],
+        "2": [
+          383,
+          384,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          449,
+          450,
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460,
+          461,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480,
+          481,
+          482,
+          483
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          22,
+          22,
+          22
+        ],
+        "rank": 5006,
+        "nonzeros": 498164,
+        "hole_coordinates": [
+          -1,
+          -1,
+          383
+        ],
+        "denominator": 628753752000,
+        "bound": 24030592419398400,
+        "equations": 113379904,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 4,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5006,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/22x22x22_m5006_Q_B-EVEN-LITA-OUTER-134_ZT_reduced-199f3fe-53x65x83-slot2.txt.gz",
+      "source_hash": "775e5838cef8a36b87fc112b267a31b372d31a4200ff2ad29bb378708f0659d9",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [],
+        "2": [
+          383,
+          384,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          449,
+          450,
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460,
+          461,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480,
+          481,
+          482,
+          483
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          22,
+          22,
+          22
+        ],
+        "rank": 5006,
+        "nonzeros": 498164,
+        "hole_coordinates": [
+          -1,
+          -1,
+          383
+        ],
+        "denominator": 628753752000,
+        "bound": 24030592419398400,
+        "equations": 113379904,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 5,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5006,
+      "source": "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/22x22x22_m5006_Q_B-EVEN-LITA-OUTER-134_ZT_reduced-199f3fe-53x65x83-slot2.txt.gz",
+      "source_hash": "775e5838cef8a36b87fc112b267a31b372d31a4200ff2ad29bb378708f0659d9",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {
+        "0": [],
+        "1": [],
+        "2": [
+          383,
+          384,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          449,
+          450,
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460,
+          461,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480,
+          481,
+          482,
+          483
+        ]
+      },
+      "projection_exact_verify": {
+        "shape": [
+          22,
+          22,
+          22
+        ],
+        "rank": 5006,
+        "nonzeros": 498164,
+        "hole_coordinates": [
+          -1,
+          -1,
+          383
+        ],
+        "denominator": 628753752000,
+        "bound": 24030592419398400,
+        "equations": 113379904,
+        "violations": 0,
+        "block_trials": 3
+      }
+    },
+    {
+      "id": 6,
+      "local_shape": [
+        9,
+        21,
+        22
+      ],
+      "shape_in_archive": [
+        9,
+        21,
+        22
+      ],
+      "rank": 2388,
+      "source": "9x21x22_m2388_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "a0e76a5647690b588ca5a6d64fb30a8dd90f3110cc742cb9fd132e088c3cb066",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 7,
+      "local_shape": [
+        22,
+        22,
+        17
+      ],
+      "shape_in_archive": [
+        17,
+        22,
+        22
+      ],
+      "rank": 4674,
+      "source": "17x22x22_m4674_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "b3e225d178e79e765c28c1c501b961d97d089c05f80ea2ebb2cb6ea6ffe21cd9",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 8,
+      "local_shape": [
+        22,
+        22,
+        17
+      ],
+      "shape_in_archive": [
+        17,
+        22,
+        22
+      ],
+      "rank": 4674,
+      "source": "17x22x22_m4674_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "b3e225d178e79e765c28c1c501b961d97d089c05f80ea2ebb2cb6ea6ffe21cd9",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 9,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 10,
+      "local_shape": [
+        22,
+        21,
+        22
+      ],
+      "shape_in_archive": [
+        21,
+        22,
+        22
+      ],
+      "rank": 5053,
+      "source": "../../../.local/primary/21x22x22_m5053_Q.txt.gz",
+      "source_hash": "a1397ad4d12bdd6152fcc31dce3fc41902d418357f15be81b7a8b4b2b6516750",
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 11,
+      "local_shape": [
+        22,
+        21,
+        22
+      ],
+      "shape_in_archive": [
+        21,
+        22,
+        22
+      ],
+      "rank": 5053,
+      "source": "../../../.local/primary/21x22x22_m5053_Q.txt.gz",
+      "source_hash": "a1397ad4d12bdd6152fcc31dce3fc41902d418357f15be81b7a8b4b2b6516750",
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 12,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 13,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 14,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 15,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 16,
+      "local_shape": [
+        9,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        9,
+        22,
+        22
+      ],
+      "rank": 2541,
+      "source": "9x22x22_m2541_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "3888d86545cf07783b655dd6e98f6cbd6ddacf9267f365ce4c99f8c7b4bef689",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 17,
+      "local_shape": [
+        9,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        9,
+        22,
+        22
+      ],
+      "rank": 2541,
+      "source": "9x22x22_m2541_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "3888d86545cf07783b655dd6e98f6cbd6ddacf9267f365ce4c99f8c7b4bef689",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 18,
+      "local_shape": [
+        22,
+        21,
+        22
+      ],
+      "shape_in_archive": [
+        21,
+        22,
+        22
+      ],
+      "rank": 5053,
+      "source": "../../../.local/primary/21x22x22_m5053_Q.txt.gz",
+      "source_hash": "a1397ad4d12bdd6152fcc31dce3fc41902d418357f15be81b7a8b4b2b6516750",
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 19,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 20,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 21,
+      "local_shape": [
+        22,
+        21,
+        22
+      ],
+      "shape_in_archive": [
+        21,
+        22,
+        22
+      ],
+      "rank": 5053,
+      "source": "../../../.local/primary/21x22x22_m5053_Q.txt.gz",
+      "source_hash": "a1397ad4d12bdd6152fcc31dce3fc41902d418357f15be81b7a8b4b2b6516750",
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 22,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 23,
+      "local_shape": [
+        22,
+        22,
+        22
+      ],
+      "shape_in_archive": [
+        22,
+        22,
+        22
+      ],
+      "rank": 5130,
+      "source": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.txt.gz",
+      "source_hash": "38f4af323ad0ee58523ab8a2595ab9b4dc206c1e852de0a538ce8e58ae2a658f",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 24,
+      "local_shape": [
+        9,
+        22,
+        17
+      ],
+      "shape_in_archive": [
+        9,
+        17,
+        22
+      ],
+      "rank": 1989,
+      "source": "9x17x22_m1989_Q_B-EVEN-STAR-CATALOG53-BLOCK-SUM.txt.gz",
+      "source_hash": "389996180074d77caecc85fdab6d4ae93555d074b104fff90b0bd26a38970cfe",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 25,
+      "local_shape": [
+        9,
+        22,
+        17
+      ],
+      "shape_in_archive": [
+        9,
+        17,
+        22
+      ],
+      "rank": 1989,
+      "source": "9x17x22_m1989_Q_B-EVEN-STAR-CATALOG53-BLOCK-SUM.txt.gz",
+      "source_hash": "389996180074d77caecc85fdab6d4ae93555d074b104fff90b0bd26a38970cfe",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 26,
+      "local_shape": [
+        9,
+        21,
+        17
+      ],
+      "shape_in_archive": [
+        9,
+        17,
+        21
+      ],
+      "rank": 1879,
+      "source": "9x17x21_m1879_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "e3bc4e1eea63d3022b829471a7ee844ffd08e1d6d8c5e2ecfed2a619c92458f3",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 27,
+      "local_shape": [
+        9,
+        21,
+        22
+      ],
+      "shape_in_archive": [
+        9,
+        21,
+        22
+      ],
+      "rank": 2388,
+      "source": "9x21x22_m2388_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "a0e76a5647690b588ca5a6d64fb30a8dd90f3110cc742cb9fd132e088c3cb066",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    },
+    {
+      "id": 28,
+      "local_shape": [
+        9,
+        21,
+        22
+      ],
+      "shape_in_archive": [
+        9,
+        21,
+        22
+      ],
+      "rank": 2388,
+      "source": "9x21x22_m2388_Q_B-pinned-band-leaf.txt.gz",
+      "source_hash": "a0e76a5647690b588ca5a6d64fb30a8dd90f3110cc742cb9fd132e088c3cb066",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "holes": {},
+      "projection_exact_verify": null
+    }
+  ],
+  "outer_exact_entries": 1296,
+  "noncommutative_prime": 65521,
+  "noncommutative_checks": 3,
+  "noncommutative_entries": 13197,
+  "seconds": 24.61274150002282,
+  "exact_inventory": "B-EVEN-53x65x83-STAR-EXACT-INVENTORY.json",
+  "normal_exact_verification": [
+    {
+      "verification_file": "22x22x22_m5130_Q_B-EVEN-STAR-stock-adapted.verify.log",
+      "shape": [
+        22,
+        22,
+        22
+      ],
+      "active": 5130,
+      "clearing_D": 628753752000,
+      "bound": 24803919508642560,
+      "Brent": 113379904,
+      "violations": 0,
+      "updates": 73716456,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.212839
+    },
+    {
+      "verification_file": "9x21x22_m2388_Q_B-pinned-band-leaf.verify.log",
+      "shape": [
+        9,
+        21,
+        22
+      ],
+      "active": 2388,
+      "clearing_D": 128,
+      "bound": 482432,
+      "Brent": 17288964,
+      "violations": 0,
+      "updates": 25169116,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.0587054
+    },
+    {
+      "verification_file": "17x22x22_m4674_Q_B-pinned-band-leaf.verify.log",
+      "shape": [
+        17,
+        22,
+        22
+      ],
+      "active": 4674,
+      "clearing_D": 64,
+      "bound": 623792,
+      "Brent": 67699984,
+      "violations": 0,
+      "updates": 395328508,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.996025
+    },
+    {
+      "verification_file": "21x22x22_m5053_Q.verify.log",
+      "shape": [
+        21,
+        22,
+        22
+      ],
+      "active": 5053,
+      "clearing_D": 628753752000,
+      "bound": 24136300165570560,
+      "Brent": 103306896,
+      "violations": 0,
+      "updates": 65919169,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.19479
+    },
+    {
+      "verification_file": "9x22x22_m2541_Q_B-pinned-band-leaf.verify.log",
+      "shape": [
+        9,
+        22,
+        22
+      ],
+      "active": 2541,
+      "clearing_D": 128,
+      "bound": 586368,
+      "Brent": 18974736,
+      "violations": 0,
+      "updates": 33626873,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.0777448
+    },
+    {
+      "verification_file": "9x17x22_m1989_Q_B-EVEN-STAR-CATALOG53-BLOCK-SUM.verify.log",
+      "shape": [
+        9,
+        17,
+        22
+      ],
+      "active": 1989,
+      "clearing_D": 4096,
+      "bound": 27889664,
+      "Brent": 11329956,
+      "violations": 0,
+      "updates": 297523696,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.68687
+    },
+    {
+      "verification_file": "9x17x21_m1879_Q_B-pinned-band-leaf.verify.log",
+      "shape": [
+        9,
+        17,
+        21
+      ],
+      "active": 1879,
+      "clearing_D": 4096,
+      "bound": 84297728,
+      "Brent": 10323369,
+      "violations": 0,
+      "updates": 227053378,
+      "backend": "direct compressed masked FMMQ1 exact u128 (strict bound)",
+      "seconds": 0.40774
+    }
+  ],
+  "old_portfolio": "B-EVEN-LITA-SHARED-STAR-MASK-FAST-cap96-outer5-sourcesALL.json"
+}

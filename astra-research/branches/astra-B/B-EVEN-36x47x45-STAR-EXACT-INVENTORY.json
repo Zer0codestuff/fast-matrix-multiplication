@@ -1,0 +1,223 @@
+[
+  {
+    "shape": [
+      36,
+      47,
+      45
+    ],
+    "widths": [
+      [
+        24,
+        12
+      ],
+      [
+        24,
+        23
+      ],
+      [
+        21,
+        24
+      ]
+    ],
+    "outer": "Strassen",
+    "old": 35764,
+    "new": 35689,
+    "gain": 75,
+    "repairs": [
+      {
+        "j": 0,
+        "leaf": [
+          24,
+          24,
+          24
+        ],
+        "axis_to_native": [
+          0,
+          1,
+          2
+        ],
+        "rank": 6401,
+        "stem": "24x24x24_m6401_Q_B-EVEN-LITA-OUTER-Strassen-36x47x45-slot0"
+      }
+    ],
+    "other": [
+      [
+        [
+          12,
+          24,
+          21
+        ],
+        3400,
+        [
+          "12x21x24_m3400_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz"
+        ]
+      ],
+      [
+        [
+          24,
+          24,
+          24
+        ],
+        6476,
+        [
+          "../astra-E/24x24x24_m6476_Q_even_F07S-inner-LITA.txt.gz"
+        ]
+      ],
+      [
+        [
+          12,
+          23,
+          21
+        ],
+        3230,
+        [
+          "../astra-E/12x21x23_m3230_Q_F46-Orly-public.txt.gz"
+        ]
+      ],
+      [
+        [
+          24,
+          23,
+          24
+        ],
+        6392,
+        [
+          "../../../.local/primary/23x24x24_m6392_Q.txt.gz"
+        ]
+      ],
+      [
+        [
+          12,
+          24,
+          24
+        ],
+        3800,
+        [
+          "12x24x24_m3800_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz"
+        ]
+      ],
+      [
+        [
+          24,
+          23,
+          21
+        ],
+        5990,
+        [
+          "21x23x24_m5990_Q_B-EVEN-STAR-BLOCK-SUM.txt.gz"
+        ]
+      ]
+    ],
+    "normal_exact_verification": [
+      {
+        "archive": "12x21x24_m3400_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz",
+        "verification": "12x21x24_m3400_Q_B-EVEN-STAR-PUBLIC-KRONECKER.verify.log",
+        "shape": [
+          12,
+          21,
+          24
+        ],
+        "rank": 3400,
+        "nonzeros": 261504,
+        "hole_coordinates": [
+          -1,
+          -1,
+          -1
+        ],
+        "denominator": 64,
+        "bound": 217664,
+        "equations": 36578304,
+        "violations": 0,
+        "block_trials": 3
+      },
+      {
+        "archive": "../astra-E/24x24x24_m6476_Q_even_F07S-inner-LITA.txt.gz",
+        "verification": "../astra-D/audit_E_F12S_leaf_24x24x24_m6476_verify_exact.json",
+        "shape": [
+          24,
+          24,
+          24
+        ],
+        "active": 6476,
+        "clearing_D": 6209913600000,
+        "bound": 314731141135488000,
+        "Brent": 191102976,
+        "violations": 0,
+        "updates": 99850380,
+        "backend": "direct compressed FMMQ1 exact u128 (strict bound)",
+        "seconds": 0.815153
+      },
+      {
+        "archive": "../astra-E/12x21x23_m3230_Q_F46-Orly-public.txt.gz",
+        "verification": "../astra-E/F46-ALL-LEAVES-EXACT.log",
+        "shape": [
+          12,
+          21,
+          23
+        ],
+        "rank": 3230,
+        "nonzeros": 813392,
+        "denominator": 64,
+        "bound": 671939072,
+        "equations": 33593616,
+        "violations": 0,
+        "block_trials": 3
+      },
+      {
+        "archive": "../../../.local/primary/23x24x24_m6392_Q.txt.gz",
+        "verification": "../astra-D/audit_D64_leaf_23x24x24_m6392_verify_exact.json",
+        "shape": [
+          23,
+          24,
+          24
+        ],
+        "active": 6392,
+        "clearing_D": 6209913600000,
+        "bound": 307145265929568000,
+        "Brent": 175509504,
+        "violations": 0,
+        "updates": 90229905,
+        "backend": "direct compressed FMMQ1 exact u128 (strict bound)",
+        "seconds": 0.635473
+      },
+      {
+        "archive": "12x24x24_m3800_Q_B-EVEN-STAR-PUBLIC-KRONECKER.txt.gz",
+        "verification": "12x24x24_m3800_Q_B-EVEN-STAR-PUBLIC-KRONECKER.verify.log",
+        "shape": [
+          12,
+          24,
+          24
+        ],
+        "rank": 3800,
+        "nonzeros": 460224,
+        "hole_coordinates": [
+          -1,
+          -1,
+          -1
+        ],
+        "denominator": 92160,
+        "bound": 1142999040,
+        "equations": 47775744,
+        "violations": 0,
+        "block_trials": 3
+      },
+      {
+        "archive": "21x23x24_m5990_Q_B-EVEN-STAR-BLOCK-SUM.txt.gz",
+        "verification": "21x23x24_m5990_Q_B-EVEN-STAR-BLOCK-SUM.verify.log",
+        "shape": [
+          21,
+          23,
+          24
+        ],
+        "rank": 5990,
+        "nonzeros": 919171,
+        "denominator": 867268231901619939629568,
+        "bound": 2051637136713226522410295484622,
+        "equations": 134374464,
+        "violations": 0,
+        "block_trials": 3
+      }
+    ],
+    "old_portfolio": "B-EVEN-LITA-SHARED-STAR-MASK-OUTER-cap96-expanded2.json"
+  }
+]

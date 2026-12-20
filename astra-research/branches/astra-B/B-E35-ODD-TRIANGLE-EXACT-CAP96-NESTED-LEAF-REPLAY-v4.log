@@ -1,0 +1,32 @@
+{'archive': '3x3x5_m36_Q_B-C-lower76-CSTAR-CAP96-r36.txt.gz', 'sha256_uncompressed': '29febb1222d5411e9b3349b6af9416e086f50d9b134720ad84e556196b15342c', 'verification': {'shape': [3, 3, 5], 'active': 36, 'clearing_D': 1, 'bound': 37, 'Brent': 2025, 'violations': 0, 'updates': 465, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.00198788}, 'seconds': 0.013059499964583665}
+{'archive': '9x15x18_m1440_Q_B-C-lower76-CSTAR-CAP96-r40x36.txt.gz', 'sha256_uncompressed': 'dd4b482b2588041507535c64c98d19d717662f7f2f935cc1464d24c764fc80fb', 'verification': {'shape': [9, 15, 18], 'active': 1440, 'clearing_D': 64, 'bound': 92224, 'Brent': 5904900, 'violations': 0, 'updates': 8079840, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 0.020361}, 'seconds': 0.02921779203461483}
+{'archive': '18x29x32_m8965_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz', 'sha256_uncompressed': '98e29617cdb2201c7fdf6e12888f0556852fd7d5488b7748c3735c725099a3c2', 'verification': {'shape': [18, 29, 32], 'active': 8965, 'clearing_D': 4096, 'bound': 99041088, 'Brent': 279023616, 'violations': 0, 'updates': 9821820044, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 18.8443}, 'seconds': 18.90760441700695}
+nested (18, 29, 32) 8965 18x29x32_m8965_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz
+{'archive': '18x29x33_m9204_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz', 'sha256_uncompressed': '5b86ac59f5fb3073e2e2a37da2af115882becf69007d6b8ca208af64058cfc3b', 'verification': {'shape': [18, 29, 33], 'active': 9204, 'clearing_D': 4096, 'bound': 195484672, 'Brent': 296735076, 'violations': 0, 'updates': 9341598632, 'backend': 'direct compressed masked FMMQ1 exact u128 (strict bound)', 'seconds': 17.4876}, 'seconds': 17.56325329100946}
+nested (18, 29, 33) 9204 18x29x33_m9204_Q_B-C-lower76-CSTAR-CAP96-E49-NESTED.txt.gz
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_E35_Cstar_cap96_nested.py", line 146, in <module>
+    H=B.cat('constructed/section3/2x3x3-r15-hk71-d169dc7.json')
+                    ^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_E35_Cstar_cap96_nested.py", line 122, in run
+    N=B.emit(D,W,'CSTAR-CAP96-15bud2-plus-15bud3');assert N['rank']==8610;verify_many([N['archive']]);N.update(outer='Perminov 3x4x8/r75',bud_sizes={2:15,3:15},inners=inners)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/materialize_E35_Cstar_cap96_nested.py", line 76, in incomp
+    TT.append([tuple(((pr[k][a]+x)*D[n]+pr[n][b]+y,c)for a,b,c in AA if x<W[k][a]and y<W[n][b])for x,y in product(range(K[k]),range(K[n]))])
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/verify_even_star_large_ordinary.py", line 16, in run
+    R=subprocess.run(['./verify_even_star_masked_u128.run',str(p),str(D)],text=True,capture_output=True,check=False)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 2115, in _communicate
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

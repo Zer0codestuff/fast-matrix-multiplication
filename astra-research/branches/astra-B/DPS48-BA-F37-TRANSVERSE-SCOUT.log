@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_DPS48_BA_F37_transverse.py", line 36, in <module>
+    if __name__=='__main__':go()
+                            ^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_DPS48_BA_F37_transverse.py", line 30, in go
+    U=values(H,s);V=values(Q,t);J=values(Y,w)
+                                  ^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_DPS48_F37_curve_arithmetic.py", line 152, in values
+    T=[tuple(ev(a,t)/ev(b,t)for a,b in V)for Q in W for V in Q]
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-B/scout_DPS48_F37_curve_arithmetic.py", line 152, in <genexpr>
+    T=[tuple(ev(a,t)/ev(b,t)for a,b in V)for Q in W for V in Q]
+             ~~~~~~~^~~~~~~~
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/fractions.py", line 615, in forward
+    return monomorphic_operator(a, b)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/fractions.py", line 763, in _div
+    raise ZeroDivisionError('Fraction(%s, 0)' % db)
+ZeroDivisionError: Fraction(1, 0)
