@@ -6,6 +6,13 @@ Flywheel writes are needed to reproduce any of the results.
 
 ## Research index
 
+- [Product count and first-order stability](astra-research/branches/neon-continuation/FRONTIER.md).
+  For bilinear circuits with Frobenius inputs and spectral output,
+  $R D \ge N^3$. The exponent is attained for work exponents from
+  $2.391117680725$ to $3$, including Strassen's product budget.
+  This existence proof uses
+  [exact aggregation](astra-research/branches/neon-continuation/AGGREGATION.md)
+  and [uniform random orientations](astra-research/branches/neon-continuation/UNIFORM.md).
 - [Sharp stability for mixed product budgets](astra-research/branches/neon-continuation/HYBRID.md).
   In seven-product recursion with classical fallback, allowing a vanishing
   extra fraction of bilinear products lowers the optimal Frobenius-input,
