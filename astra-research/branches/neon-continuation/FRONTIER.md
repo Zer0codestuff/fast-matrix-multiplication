@@ -45,6 +45,8 @@ does not give a new bound on the matrix multiplication exponent, a
 practical implementation, or measured floating-point accuracy. This is
 a research proof with finite replay checks and no priority claim.
 
+At the Strassen budget and for rational work exponents from 2.74 to
+three, [a uniform deterministic version](DYADIC.md) is available.
 The [finite-roundoff extension](ROUNDING.md) also controls the higher
 orders and gives a regime where the spectral exponent stays sharp for
 actual perturbations.
@@ -183,5 +185,5 @@ proofs, not outcomes of numerical tests.
 establish polynomial stability at the optimal arithmetic exponent.
 Here the question is the smallest possible power in a specified
 first-order error norm at a given work exponent. The result leaves
-open the full frontier below $\tau_0$, the cost of efficient deterministic
+open the full frontier below $\tau_0$, practical deterministic
 selection, and sharp behavior in other perturbation models.

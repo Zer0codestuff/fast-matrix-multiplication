@@ -13,6 +13,11 @@ Flywheel writes are needed to reproduce any of the results.
   This existence proof uses
   [exact aggregation](astra-research/branches/neon-continuation/AGGREGATION.md)
   and [uniform random orientations](astra-research/branches/neon-continuation/UNIFORM.md).
+- [Uniform deterministic selection](astra-research/branches/neon-continuation/DYADIC.md).
+  At Strassen's budget the optimal Frobenius-input, spectral-output
+  exponent can also be attained with dyadic coefficients and deterministic
+  selection in polynomial time in the bit length of the matrix size.
+  This is asymptotic and the finite searches can be enormous.
 - [Sharp tradeoffs for a range of norms](astra-research/branches/neon-continuation/TRADEOFF.md).
   The unrestricted result covers bilinear work exponents from $2.74$ to
   $3$ on a range of Schatten balls. With each product's three operator
