@@ -1,0 +1,21 @@
+# Exact support-only tensor-power trimming
+
+Fix one verified split bilinear formula of a rectangular ordinary product and index its nonzero terms by a common finite alphabet L. For each label q and tensor mode h there is a support bipartite graph S_h(q) on its two adjacent physical vertex alphabets. Take the k-fold tensor power and keep only physical words with one prescribed rational type π_i on each vertex alphabet. These are independent physical restrictions, so the result is still an exact ordinary product with the three type-class cardinalities as sizes, over the native ring of the original formula.
+
+## Entropy is exact for raw surviving label words
+
+A k-letter product label word survives in mode h if and only if a rational contingency table, with all entries multiples of 1/k, assigns its label occurrences to edges in S_h(q), with the prescribed endpoint vertex types in that mode. Such assignments are independent across the three modes: each of the three tensor factors must survive separately; no common witness of an edge across modes is needed. Permuting occurrences of a label does not affect the test. The complete type of the label word can thus be coupled to the two endpoint marginals of each of the three support graphs separately. Call the resulting common label distribution ν.
+
+The exponential growth rate of the raw surviving label count is exactly the maximum Shannon entropy H(ν) over this rational polytope. The upper bound sums over polynomially many label types and uses the multinomial bound. For the lower bound approximate a maximizing feasible table by rational feasible tables, multiply through common denominators and use multinomial lower estimates. To obtain the limit over all multiples of the denominator of the prescribed π rather than a special subsequence, append a bounded number of copies of a surviving base-length word; the ordinary product on these nonempty type classes is nonzero and the exact projected formula always has at least one surviving term. This is the exponent of the raw native list, not the rank of the restriction: cancellation and rank-one recombination can lower its actual length.
+
+Take the tensor product of the cut and each cyclic rotation to get a square of side equal to the product of its three type-class cardinalities. The corresponding limiting square rate is at most `3 max H(ν)/sum_i H(π_i)`, if the denominator is positive.
+
+## Rigorously checkable upper potentials
+
+Assign positive weights to every physical vertex half-edge in each mode (thus two lists per mode). For each source label q multiply the three maximum edge weight products over its respective supports. Their sum N is the weighted total of all label letters. For each physical axis i write v_i(s) for the product of its two half-edge weights. A surviving label word at endpoint types π gives a maximum-edge-weight product at least `exp(k∑_i E_π log v_i)`. The unweighted raw count is therefore at most `N^k exp(−k∑_i E_π log v_i)`. At a target exponent e put t=e/3 and choose the Gibbs distributions `π_i(s) ∝ v_i(s)^(1/t)`. The target spare margin in the exponent is precisely negative if
+
+    N < ∏_i (∑_s v_i(s)^(1/t))^t .
+
+Thus any strictly successful margin has a rational-type approximation and proves a uniform exact square compilation below e after choosing a sufficiently large fixed power. The heuristic C++ search only proposes weights; Python checks integral powers of a rational base and rational t with outward intervals. No claim follows from a positive margin or local optimization failure.
+
+The certified inequalities below the *untrimmed native iteration rates* at 9 and 10 concentrate essentially on the 3×3×2 and 2×2×2 subcrops. They do not improve the serious known finite or recursive bounds. Searches at the challenging target 2.7549 on the pinned integral 32/15113 and 34/16967 sources did not find a certificate. Raw finite bitset tests gave 6/182 from Strassen^4, 7/264 from Strassen^5 after exact recombination (296 raw) and 6/161 from the pinned 3/23 square. The same independent verifier checked every Brent equation in all exported files. The distinct large literal supports 34→32 (16505), 34→33 (16793), 44→42 (35644) were only checked as exact projected raw counts, without exporting a full witness or claiming global crop optimality.

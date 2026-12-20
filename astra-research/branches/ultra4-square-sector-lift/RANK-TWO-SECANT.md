@@ -1,0 +1,9 @@
+# A genuinely coupled rational cross pair outside the individual dyad locus
+
+The signed-half first chart has a new exact rank-two cross dyad in the visible 321-gate cross span. Its middle support is the plane of the native visible middle rays of slots 75 and 267. This is a useful candidate ingredient for restoring the missing row, not a rank-335 circuit.
+
+The intersection of the retained cross span with this plane times the visible outer space is exactly three-dimensional. The literal same-plane dyads span only two dimensions. The stored new vector has matrix rank two, and every rank-one vector in this three-dimensional intersection lies in the original two-dimensional span. Indeed, the exact linearized 2×2 minors force the square of the third coefficient to vanish. Hence the new vector cannot be made from two rank-one vectors that individually belong to the retained cross span: any two-factor matrix decomposition of a rank-two vector has its middle factors in that vector's middle plane. It does admit a rational pair of rank-one factors outside the span and hence supplies a proper **dependent** repair group with one shared appended row form.
+
+Reconstruction is explicit in `certified-secant-1-0-75-267.json`: use the corresponding two `middle_planes` rows divided by `middle_denominator` and two `outer_factors` rows divided by `det`. Their sum equals the weighted sum of native retained cross dyads listed under `weights`. The checker also records the exact quadratic coefficient kernel. The primary numerical scan tried the resulting plane but did not solve the whole restored corner. Seeking a complementary opposite-arm plane is a concrete next step.
+
+Use `certify_secant.py 1 0 75 267` to reproduce this certificate in a fresh directory or remove only its generated certificate from a separate working copy. Original and other checkpoints remain untouched.

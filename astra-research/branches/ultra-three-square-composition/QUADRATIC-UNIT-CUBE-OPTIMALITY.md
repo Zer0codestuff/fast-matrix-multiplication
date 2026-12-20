@@ -1,0 +1,9 @@
+# Sharp cube removal for finite-free integral unit weights
+
+The compensating quadratic weights in QUADRATIC-UNIT-EXACT-RECURSION.md remove exactly `choose(d−2,2)` unordered edge cubes. This is optimal for every d≥9 in the following precise class: arbitrary units of a commutative finite-free nonzero Z-algebra, with each cube coefficient xy(S−x−y) and S the sum of all d weights. It is not a rank lower bound for matrix multiplication or for any different aggregation formula.
+
+Let t be the multiplicity of the self-complementary value x=S/2, or zero if it is absent. Uniqueness follows because the coefficient algebra is torsion-free additively. For any other weight value y, the only possible partner is S−y. Such value pairs are disjoint, and the total number of zero-cube pairs away from x is at most `(d−t)²/4`: if their occupied multiplicities are a_i,b_i, the count is Σa_i b_i ≤ Σ(a_i+b_i)²/4 ≤ (d−t)²/4.
+
+One cannot have t=d if d≥3, since then dx=2x and x is a unit. One cannot have t=d−1 if d≥5, since its remaining weight would be (3−d)x; multiplying a unit by an integer of absolute value≥2 cannot give a unit in a nonzero finite-free Z-algebra (its multiplication operator has determinant divisible by that integer). If t=d−2 the other two weights cannot pair with one another, because their sum would have to be S and then (d−2)x=0. Thus the number is exactly `choose(d−2,2)` in this case.
+
+For 0≤t≤d−3, the upper bound is the convex quadratic `t(t−1)/2+(d−t)²/4`. Its maximum on this interval is at one of the endpoints, d²/4 or `choose(d−3,2)+9/4`. Both are strictly below `choose(d−2,2)` for d≥9. The quadratic-order construction attains the upper bound with d−2 weights equal to 1. This argument also applies if the coefficient ring has zero divisors: xy is a unit and hence cannot annihilate a nonzero cube weight.

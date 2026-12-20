@@ -1,0 +1,32 @@
+{
+  "costs": {
+    "false_leaf_scans": "3745429/1250000",
+    "input_tables": "257/125",
+    "pivot_recovery": "59/20",
+    "prime_selection_packed": "1864/625",
+    "thin_preprocessing_and_false_queries": "3745429/1250000",
+    "true_queries_and_true_scans": "1389/500"
+  },
+  "packed": {
+    "nonzero_wrapped_digits": 2164,
+    "target_checks": 4797
+  },
+  "signed": {
+    "capped": 161,
+    "dense_cancellations": 45,
+    "false_blocks": 2296,
+    "multiple_true_blocks_at_one_level": 191,
+    "nonzero_potentials": 156,
+    "partial_lists": 149,
+    "pivots": 3,
+    "prime_scores": 156,
+    "runs": 289,
+    "short": 128
+  },
+  "traversal": {
+    "false_blocks": 441939,
+    "multiple_true_blocks_at_one_level": 49497,
+    "partial_lists": 14442,
+    "runs": 187500
+  }
+}

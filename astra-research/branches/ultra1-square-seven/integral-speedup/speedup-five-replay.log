@@ -1,0 +1,14 @@
+source 5 dimensions [25, 25, 25] slots 90
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra1-square-seven/integral-speedup/speedup.py", line 178, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra1-square-seven/integral-speedup/speedup.py", line 177, in main
+    if D[order[0]]<=D[order[1]]:complete_equal(D,W,T,order,label)
+                                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra1-square-seven/integral-speedup/speedup.py", line 145, in complete_equal
+    I,V,det=inverse_basis(A);assert mul(V,[[row[i]for i in I]for row in A])==eye(a)
+            ~~~~~~~~~~~~~^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/ultra1-square-seven/integral-speedup/speedup.py", line 105, in inverse_basis
+    raise RuntimeError(f'no unit determinant in {len(seen)} selected bases')
+RuntimeError: no unit determinant in 28 selected bases

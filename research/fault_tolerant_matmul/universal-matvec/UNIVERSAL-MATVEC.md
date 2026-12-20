@@ -1,0 +1,77 @@
+# Universal fixed fault correction at the matrix-vector dimension bound
+
+Fix the number of rows m and the number of faults f. Ordinary m×n times n×1 multiplication has a fixed bilinear-query scheme using
+
+    (m+1)n + O_{m,f}(n/sqrt(log n))
+
+queries, on one set of integer formulas that works over every associative ring. An adversary can replace any f product answers, including the products used for redundancy. Linear arithmetic and equality are reliable. The decoder uses only additions and negations. The same result applies to vector-matrix multiplication by reversing the factor order in the transposed construction.
+
+A general lower bound is (m+1)n+2f−1 in the unrestricted bilinear linear-extension model, so the leading constant is optimal. Protecting the row dots separately using the preceding universal construction costs about 2mn and does not give this answer. At fixed m the new leading constant is m+1, not 2m. The additive lower and upper orders need not match.
+
+The result counts multiplications, not wall-clock time, additions, or bit complexity. The certificate search for the integer encoders below terminates but no bound on its running time or the encoder coefficients is claimed. The result is not a reduction in ordinary fault-free rank.
+
+## 1. Integer simultaneous compression
+
+Let U and V be integer matrices with N columns, of row ranks a,b over every field. For each of their column matroids assume some group acts transitively on the N measurement positions, over every field. The actions need not be the same. If a>mb, there exist m integer decoder masks λ₁,…,λₘ on the positions such that the mb×a matrix
+
+    D(λ) = vertical stack of V diag(λ_j) U^T for j=1,…,m
+
+has an integer right inverse. Here masks are arbitrary integer linear weights, not necessarily zero or one.
+
+For a transitive column matroid with rank a, every subset S of columns has rank at least a|S|/N. Choose a basis and average its intersections with S over its permuted copies. Each individual intersection is independent, and its average cardinality is a|S|/N. The same reasoning applies to V.
+
+Work first over an algebraically closed field F, and let z be a nonzero vector in the kernel of D(λ)^T, written in m blocks z_j of size b. Let S be the union of the supports of the m evaluation vectors V^T z_j. This set is nonempty. The space of possible z supported there before rescaling has dimension
+
+    q(S) = m(b-rank V_{[N] minus S}) <= mb|S|/N.
+
+For a given z with support union S, the equation D(λ)^T z=0 imposes rank U_S independent linear conditions on λ. In fact each g in S has some evaluation (V^T z_j)_g nonzero, and varying that parameter λ_{j,g} gives a nonzero multiple of column U_g. Now
+
+    rank U_S - q(S) >= (a-mb)|S|/N > 0.
+
+The left side is integral and hence at least one. After normalizing one nonzero entry of z, z contributes at most q(S)−1 free parameters, and λ contributes at most mN−rank U_S. Therefore the locus of λ with deficient rank is contained in a proper algebraic set of codimension at least two. To see the parameter argument directly, split into the finitely many choices of S, a projective chart for z, and a nonzero evaluation coefficient at each g in S. Solve for parameters attached to a column basis of U_S. This gives rational parameterizations by at most mN−2 variables; a collection of more rational functions than free variables is algebraically dependent. This reasoning is valid in every characteristic.
+
+In particular some maximal minor is a nonzero polynomial over each prime field. Each maximal minor is affine in any one parameter λ_{j,g} with the others held fixed: its coefficient matrix for that parameter has rank one, so two uses of the same parameter in a determinant vanish. A nonzero multiaffine polynomial has a nonzero value somewhere on the binary cube {0,1}^{mN} over any field, by induction on the free variables. Thus there are valid binary masks over every prime field, including F₂.
+
+### Passing from fieldwise masks to one integer family
+
+Find integer masks λ⁰ with a nonzero maximal minor Δ₀. For each prime dividing Δ₀ choose a locally valid mask. Choose λ¹ to match these masks by the Chinese remainder theorem. There is a choice within that congruence class such that the line from λ⁰ to λ¹ misses the rank-deficient locus over the algebraic closure of Q. In the parameter argument above, a line meeting the locus at u≠0 adds only one free scalar u: solve for the bad λ¹ from λ=λ⁰+u(λ¹−λ⁰). The bad endpoints are contained in a proper algebraic set because there were at least two missing parameters. An integer congruence grid is Zariski dense, as follows by induction from the finite root count of a nonzero univariate polynomial. Also u=0 is already good. One can enumerate prospective endpoints and test the line by a univariate polynomial gcd.
+
+Along such a line the maximal minors in Q[u] have gcd one. Clearing denominators from their Bezout identity gives a nonzero integer Δ in the ideal generated by the minor polynomials in Z[u]. For primes dividing Δ, choose u≡0 if λ⁰ is good at that prime; otherwise choose u≡1, where λ¹ was chosen to be good. Apply the Chinese remainder theorem once more. At primes not dividing Δ the Bezout identity already guarantees full rank. The maximal minors of the resulting integer D therefore have gcd one. Expressing one as their integer linear combination and using the adjugate of each corresponding submatrix gives the promised integer right inverse.
+
+This step is what makes the same matrices work over arbitrary associative rings. Existence of separate encoders over all fields alone would not have done so.
+
+## 2. Cube codes and matrix-vector multiplication
+
+Take t=floor(log₂(2f)) and a Boolean cube of dimension h. Use reduced squarefree monomial evaluation on that cube. Let B(h,d)=Σ_{j≤d} binomial(h,j). Choose d with
+
+    b=B(h,d),     a=2^h−B(h,d+t),     a>mb.
+
+Let the rows of V be evaluations of all monomials of degree at most d, and those of U all monomials of degree at most h−d−t−1. Their evaluation submatrices on the matching low-weight points are integer unit triangular, so their ranks are a,b in every field. The coordinate flips permute cube points transitively and substitute x_i or 1−x_i in each coordinate, preserving each degree-bounded space in every field. Thus the integer compression theorem applies.
+
+Given matrix A, let p be the polynomial in the U encoder whose a coefficients are R vec(A), where R is an integer right inverse to D. Given vector B, let q have its b entries as coefficients in the V basis. Query p(g)q(g) on the cube. For each physical output row j, the weighted sum with λ_j equals the ordinary row dot product:
+
+    Σ_g λ_{j,g} p(g)q(g) = Σ_{k=1}^b A_{j,k} B_k.
+
+The equality follows from D R=I, with the left factors before the right ones. It remains valid for matrix-algebra and other noncommutative inputs.
+
+Every correct response vector has zero signed moments of degree at most t, with weights (-1)^|g| ∏_{i∈Q} g_i for |Q|≤t. Indeed total Boolean degree is at most h−1, and each squarefree monomial misses a coordinate whose two signs cancel. A nonzero error with all these moments zero has at least 2^(t+1) nonzero entries even over an arbitrary additive abelian group. Split on a coordinate where the support lies on both sides; the localized degree-(t−1) moments vanish on both and induction doubles the support bound. Singleton support is excluded by the constant moment. Thus any f faulty products can be corrected; up to 2^(t+1)−2f−1 predetermined products may be omitted as known erasures. The integer moment decoder in the preceding universal packet recovers the whole response list before the λ_j sums are taken.
+
+## 3. Asymptotic count and comparison
+
+For each h choose the largest d with a>mb. At d+1 the strict inequality fails, so
+
+    0 < 2^h−(m+1)b
+      ≤ m(B(h,d+1)−B(h,d)) + B(h,d+t+1)−B(h,d)
+      ≤ (m+t+1) max_j binomial(h,j).
+
+The last maximum is O(2^h/sqrt(h)). For fixed m,f, choose h near (log₂ n)/2. A full inner block has b=Theta(sqrt(n)); handle all full blocks with the cube scheme, and repeat products on the fewer than b leftover positions 2f+1 times. This gives the stated bound. The same argument gives relative excess O((m+t+1)/sqrt(log n)) plus O(f sqrt(n)) absolute leftover when m+t+1=o(sqrt(log n)). The theorem is uniform in the ring at every size.
+
+For the lower bound on fixed lists, erase any 2f−1 positions first. The remaining list must still represent every output after any one other erasure. Discard inactive positions. Every active measurement occurs with nonzero coefficient in some dependency, since a representation using it can be compared with one omitting it. After extending the field, there is one dependency nonzero at all active positions. The left and right measurement matrices then have orthogonal row spaces after an invertible diagonal rescaling. Their ranks are at least mn and n because the matrix-vector tensor uses both full input spaces. Consequently the remaining list has at least (m+1)n positions. This lower bound applies even when no original multiplication formula is retained.
+
+## 4. Exact two-row witness
+
+For m=2, h=7, d=2 and f=1, b=29 and a=64>58. The provided fixed circuit protects an ordinary 2×29 by 29×1 product with 127 queries, one known erasure, and any one corrupted answer. The certificate includes a 64×58 integer right inverse and a pair of coprime maximal minors. The online encoder requires no division.
+
+For this same block, a simple universal per-inner-position binary scheme uses 5·29=145 products: two copies of each of the two products and one sum check. The new witness is a strict improvement over that comparison, not a proof of the 127 optimum. The numerical size bound and the asymptotic theorem are distinct claims.
+
+To reproduce the exact witness, run `python3 -B make_certificate.py`. Then run `python3 -B verify.py`. The latter recomputes the signed moments and output coefficients without importing the generator, checks the integer right inverse directly, and injects faults at every live position over three matrix rings.

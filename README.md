@@ -6,6 +6,47 @@ Flywheel writes are needed to reproduce any of the results.
 
 ## Research index
 
+- [Low-precision prefix invariance, erasure and program routing](research/low_precision_causality_and_routing/CAUSAL.md).
+  Sharp precision laws for output prefix invariance in ternary and rank-seven
+  recursive formulas ($p_{\max}=7+L$, mean $7+5L/7+o(1)$), finite BF16/FP16
+  whole-row erasure and append-only repair bounds on the 248-term 7 by 7
+  scheme ([ERASURE.md](research/low_precision_causality_and_routing/ERASURE.md)),
+  and product-versus-selection-bit tradeoffs
+  ([ROUTING.md](research/low_precision_causality_and_routing/ROUTING.md),
+  [TRADEOFF.md](research/low_precision_causality_and_routing/TRADEOFF.md),
+  [PREFIX-ROUTING.md](research/low_precision_causality_and_routing/PREFIX-ROUTING.md)).
+- [Independent mathematical reviews](research/independent_reviews/astra-five.md).
+  Independent verification and prior-art check for the seven-format tensor
+  catalyst theorem ([astra-five-literature.md](research/independent_reviews/astra-five-literature.md))
+  and scope assessment for deterministic componentwise subcubic multiplication
+  ([astra-four-assessment.md](research/independent_reviews/astra-four-assessment.md)).
+- [Universal matrix-vector fault protection](research/fault_tolerant_matmul/universal-matvec/UNIVERSAL-MATVEC.md).
+  All-ring signed-cube protection at the $(m+1)n + o(n)$ leading bound, plus
+  the [Lane 1 checkpoint](astra-research/branches/ultra1-fault-correction/RESUME.md).
+- [Integral one-slice speedups and sharp Strassen paid width](astra-research/branches/ultra1-square-seven/integral-speedup/CHECKPOINT.md).
+  Integer Laurent degeneration over $\mathbb{Z}((t))$, Strassen spectral
+  duality over the integers, and exact paid-width boundaries for Strassen
+  and small CW dyads.
+- [Quadratic-unit division-free recursion and coefficient-lattice descent](astra-research/branches/ultra-three-square-composition/QUADRATIC-UNIT-EXACT-RECURSION.md).
+  Two-unit compensation over $\mathbb{Z}[u]/(u^2-(4-d)u+1)$ with optimality
+  ([QUADRATIC-UNIT-CUBE-OPTIMALITY.md](astra-research/branches/ultra-three-square-composition/QUADRATIC-UNIT-CUBE-OPTIMALITY.md)),
+  primitive affine unit specialization
+  ([UNIT-DENOMINATOR-SPECIALIZATION.md](astra-research/branches/ultra-three-square-composition/UNIT-DENOMINATOR-SPECIALIZATION.md)),
+  and local-global descent
+  ([coefficient-lattice/CHECKPOINT.md](astra-research/branches/ultra-three-square-composition/coefficient-lattice/CHECKPOINT.md)).
+- [Exact exterior compiler capacity and semisimple companion banks](astra-research/branches/ultra-six-exterior-compiler/THEOREM.md).
+  Sharp triangle-free filler capacity theorem
+  ([CHECKPOINT.md](astra-research/branches/ultra-six-exterior-compiler/CHECKPOINT.md))
+  and the degree-2 vs degree-3 P/NP-completeness dichotomy for semisimple
+  companion banks
+  ([SEMISIMPLE-BANKS.md](astra-research/branches/ultra-six-semisimple-banks/SEMISIMPLE-BANKS.md)).
+- [P4 correlated cross-layer routing](astra-research/branches/ultra-five-square-lifting/integral-lita/p4-directional-cross/CHECKPOINT-INDEX.md)
+  and updated local obstructions for 6 by 6
+  ([SIX-THREEBANK-GEOMETRY.md](astra-research/branches/ultra-two-square/SIX-THREEBANK-GEOMETRY.md),
+  [SIX-RANK154-TRACE-ESCAPE.md](astra-research/branches/ultra-two-square/SIX-RANK154-TRACE-ESCAPE.md))
+  and 8 by 8
+  ([ultra4-square-circuit-eight](astra-research/branches/ultra4-square-circuit-eight/README.md),
+  [ultra4-square-sector-lift](astra-research/branches/ultra4-square-sector-lift/README.md)).
 - [Astra A through F, 20 December 2026](astra-research/2026-12-20.md).
   Matched masked products, a sharp 2-adic obstruction in a five-parameter
   family, rational lower-bound arguments and the scope of the replays.
