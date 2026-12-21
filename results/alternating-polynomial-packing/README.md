@@ -4,6 +4,8 @@ The equal-length reset in Pass's constructive matrix multiplication proof is not
 
 **Correction.** The first version of this note incorrectly dropped the coefficient-length startup cost in its self-improving boundary argument. We withdraw the claimed logarithmic-overhead power `(sqrt(10)−1)/3` and its corresponding seed-size bound. The optimal schedule, the finite-c slack estimate, and the standalone bound (4) below are unchanged. See [the startup erratum](STARTUP-ERRATUM.md).
 
+**Quantitative comparison (December 21, 2026).** Przemysław Uznański’s [December 16 preprint](https://github.com/izulin/thinmatmul/blob/e922bf6c181bb0025560e58036aafc817cf1a327/main.tex#L167-L171) gives the stronger exact square work bound `N^(9/4) exp(O((log N)^(3/5) (log log N)^(2/5)))`. It applies in the same ordered ring model by its [universal-circuit theorem and proof](https://github.com/izulin/thinmatmul/blob/e922bf6c181bb0025560e58036aafc817cf1a327/main.tex#L2696-L2704). Thus the standalone 3/4 bound proved here is valid but not the strongest known bound; the 0.720759 claim is withdrawn for the separate reason in the erratum. The result retained here is the constructive alternating-schedule analysis.
+
 ## 1. A quadratic form controls every orientation schedule
 
 Write b=1/c, a=1+2/c, for an integer c>=2. Ignore ceilings for the moment. Updating the second or first length applies respectively

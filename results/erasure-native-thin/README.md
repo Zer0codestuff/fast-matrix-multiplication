@@ -10,6 +10,8 @@ All three coefficient banks are ternary, and the ordered identity holds over eve
 
 The leading coefficient is one, not merely a width-dependent constant. The full output flattening gives the matching leading lower bound over each field and Z. This statement counts products, not additions or wall time, and is not an improvement to the unrestricted square exponent.
 
+**Prior-art clarification (December 21, 2026).** In [*Thin Matrix Multiplication in O(N²) Time*](https://github.com/izulin/thinmatmul/blob/e922bf6c181bb0025560e58036aafc817cf1a327/main.tex#L133-L139), dated December 16, 2026, Przemysław Uznański gives exact leading-one scalar-product counts through every fixed width exponent below 1/2 and O(N²) total work. [The universal-circuit theorem](https://github.com/izulin/thinmatmul/blob/e922bf6c181bb0025560e58036aafc817cf1a327/main.tex#L587-L608) gives the ordered integral result even for arbitrary biadditive pairings. Its width and work guarantees are stronger than the ones proved here. The contributed material here is the explicit ternary tape and the actual-erasure matching construction, including its separately stated bipartite two-cover. We claim no leading-one width, count, or runtime priority, and no optimality or priority for the coefficient alphabet or graph covering.
+
 ## 1. A different dense induced-matching partition
 
 Put `M=2^D`. Use the binary words of length D as row and column labels. Let C be a binary linear subspace of dimension h. A pair (x,y) is a good cell exactly when its set E of agreement coordinates does not contain the support of any nonzero codeword of C. Thus missing cells depend on support containment, not just on the size of E.

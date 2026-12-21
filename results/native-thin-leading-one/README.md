@@ -8,6 +8,8 @@ products. The same tape works over every associative unital ring, with ordered l
 
 This is a scalar-product count. We do not assert a leading coefficient for additions, a small square record, or an improved square exponent. Constructing the integer tape takes polynomial time in N. The proof combines the signed incidence construction from our subset-coded thin product, an affine-label scheme for general k, and the Hamming-distance induced matchings of Alon, Moitra and Sudakov.
 
+**Prior-art clarification (December 21, 2026).** In [*Thin Matrix Multiplication in O(N²) Time*](https://github.com/izulin/thinmatmul/blob/e922bf6c181bb0025560e58036aafc817cf1a327/main.tex#L133-L139), dated December 16, 2026, Przemysław Uznański gives exact leading-one scalar-product counts through every fixed width exponent below 1/2 and O(N²) total work. [The universal-circuit theorem](https://github.com/izulin/thinmatmul/blob/e922bf6c181bb0025560e58036aafc817cf1a327/main.tex#L587-L608) gives the ordered integral result even for arbitrary biadditive pairings. Its width and work guarantees are stronger than the ones proved here. The contributed material here is the explicit ternary induced-matching compiler. We claim no leading-one width, count, or runtime priority, and no optimality or priority for the coefficient alphabet or graph covering.
+
 ## 1. Compiling any dense induced-matching partition
 
 Let the row indices and column indices be the two banks of an N by N bipartite graph G. Let S be the number of missing cells. Partition its edges into J induced matchings. Induced means that the off-diagonal cells of the rectangle spanned by one matching are missing from the entire graph, not merely absent from that matching.
