@@ -1,0 +1,79 @@
+{
+  "book_census": [
+    {
+      "N": 1,
+      "edge_counts": 1,
+      "graphs": 1,
+      "max_book_histogram": {
+        "1": 1
+      }
+    },
+    {
+      "N": 2,
+      "edge_counts": 3,
+      "graphs": 64,
+      "max_book_histogram": {
+        "1": 8,
+        "2": 56
+      }
+    },
+    {
+      "N": 3,
+      "edge_counts": 6,
+      "graphs": 592704,
+      "max_book_histogram": {
+        "1": 252,
+        "2": 189720,
+        "3": 402732
+      }
+    }
+  ],
+  "exact_upper_fixtures": {
+    "all_ordered_Brent_by_support": 1069773130653,
+    "emitted_trace_terms": 6053,
+    "instances": 19
+  },
+  "same_type_fixture": {
+    "monomials": 2520,
+    "same_type_maps": 18
+  },
+  "shape_checks": 201,
+  "template": {
+    "counts": [
+      8,
+      6,
+      6
+    ],
+    "forbidden_pair_common_groups": {
+      "XY0": [
+        "Z1"
+      ],
+      "XZ0": [
+        "Y1"
+      ],
+      "Y1Z1": [
+        "X"
+      ]
+    },
+    "gaps": [
+      [
+        2,
+        -3
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ]
+    ]
+  },
+  "two_by_two_by_two_cores": {
+    "all_pair_matchings": 4,
+    "strict_order_tests": 32,
+    "triangle_free": 1699,
+    "with_empty_neighbor_group": 1695
+  }
+}
