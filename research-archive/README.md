@@ -1,0 +1,5 @@
+# Matrix-multiplication research archive
+
+This branch holds checked mathematical notes and replayable certificates. A result about a coefficient proxy is not a bound for tensor rank, floating-point error, or running time. Any bounds stated relative to a model or a fixed seed apply only to that model or seed.
+
+- [A stationary obstruction for a fixed Strassen seed](strassen-finite-state-pressure/README.md): exact certificate for the valuation barrier, and the argument transferring it to a strict lower rate for every deterministic finite-state controller for that seed.
