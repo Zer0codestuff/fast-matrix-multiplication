@@ -2,6 +2,8 @@
 
 The equal-length reset in Pass's constructive matrix multiplication proof is not needed. Keeping the two lengths separate gives an exact optimal scheduling rate for these length updates and cancels the first-order finite-parameter error in the rank exponent. It also yields one uniform, division-free algorithm over any associative unital ring, with an explicit bound on the cost above n^(9/4). This is a quantitative improvement inside the construction. It does not change the matrix multiplication exponent or certify a small square-rank record.
 
+**Correction.** The first version of this note incorrectly dropped the coefficient-length startup cost in its self-improving boundary argument. We withdraw the claimed logarithmic-overhead power `(sqrt(10)−1)/3` and its corresponding seed-size bound. The optimal schedule, the finite-c slack estimate, and the standalone bound (4) below are unchanged. See [the startup erratum](STARTUP-ERRATUM.md).
+
 ## 1. A quadratic form controls every orientation schedule
 
 Write b=1/c, a=1+2/c, for an integer c>=2. Ignore ceilings for the moment. Updating the second or first length applies respectively
@@ -71,31 +73,13 @@ Padding costs at most a further log v in log n. Equations (2)-(3) give a uniform
 
 The base tape itself is computed in n^o(1) time; it is not held as unbounded advice. Equivalently, for tolerance eta one can obtain an exact integral base of side exp(O(eta^-4 log^3(1/eta))) below exponent 9/4+eta. This follows by choosing c=Theta(eta^-1/2) with a sufficiently large constant and h=O(c^3 log c) with enough constant slack to absorb coefficient extraction. The statement does not bound the smallest possible base of arbitrary algorithms.
 
-### Self-improving boundary ranks
-
-There is a second reduction. Suppose an already proved uniform integral split bound is
-
-    R_Z(m) <= m^(9/4) exp(O((log(m+2))^theta)),
-
-with polynomial-time generation of its coefficient tape and polynomial bound on the coefficient bit sizes, for a fixed theta in (1/2,1). Take B=ceil(W^(4/3)) as an outer exact scheme, and run the k-round approximation on its child squares of side v0=W^2 R^k. The target side is now v=B v0. The outer tape gives r_B independent child calls. Pad the list to at least W^3 and to batches of W^3. Their count is at most twice max(r_B,W^3); since B^(9/4)>=W^3, its logarithm is at most (9/4)log B+O((d log c)^theta). Run the central pack on every batch. At the very bottom use the known exact integral tape at W^2, not elementary products, together with the polynomial effort bound for Q_(x,y). Its logarithmic charge above (9/4)log(W^2) is O((d log c)^theta). These are ordinary separable pre/post packings: each outer product sees only linear encodings of X and Y, all packed copies are independent at that level, and the outer decoders restore one matrix product. Exact integer boundary tapes do not increase the Laurent range. Their full tables, including constant bit sizes, cost exp(O(d log c)) up to factors already paid in the raw tape bound. Thus (2) sharpens to
-
-    log r <= 9/4 log v + O((d log c)^theta)
-                                  + O(k*(d/c^3+log(d+1))).    (5)
-
-This removes the original O(d log c) rank overhead, though not the generation cost. Choose d=c^3 ceil(log_2(c+1)), k=ceil(c^(3theta) ceil(log_2(c+1))^2). The assumption theta>1/2 makes log v=Theta(kd/c). Then (5) still gives log r <=(9/4+O(c^-2)) log v, while log(D+1)=O(c^(3+3theta) (log c)^4). Taking c to order X^(1/(5+3theta)) bounds the new logarithmic overhead by
-
-    O(X^((3+3theta)/(5+3theta)) * (log X)^4).
-
-For rational theta the rescheduling uses integer roots. The (3/4)-bound (4) starts the iteration with any slightly larger exponent. Every fixed number of repeats is a uniform algorithm, and the logarithms can be absorbed into an arbitrarily small increase at each repeat. The resulting family gives an overhead exp(O_epsilon((log n)^(theta_*+epsilon))) for any epsilon>0, where theta_*=(sqrt(10)-1)/3=0.720759... is the positive fixed point. The claim is for fixed epsilon, not the unqualified endpoint theta_*.
-
-The same bound gives an exact integral base of size exp(O_delta(eta^-(2+sqrt(10)/2+delta))) for every fixed delta>0 and sufficiently small eta. Choose log(size) so that the logarithmic overhead divided by log(size) is below eta. This is an explicit existence and generation bound, not the optimum seed size.
-
 ## Replay and prior scope
 
     shasum -a 256 -c SHA256SUMS
     python3 -B verify.py | cmp - verified.json
+    python3 -B verify_startup.py | cmp - startup-verified.json
 
-The replay checks the growth identity in exact polynomial arithmetic, enumerates rounded schedules, certifies rational bounds on the cubic defect, checks the bootstrapping map's fixed-point bracket, and replays the underlying unequal-length full/middle primal and dual coefficients. The large-n circuit claim uses the proof above and Pass's published pack, not a dense replay at the astronomical prescribed sizes.
+The original replay checks the growth identity in exact polynomial arithmetic, enumerates rounded schedules, certifies rational bounds on the cubic defect, and replays the underlying unequal-length full/middle primal and dual coefficients. Its separate fixed-point calculation is retained for reproducibility, but that algebraic calculation does not prove the withdrawn bootstrap. The startup replay checks the new bound independently. The large-n circuit claim uses the proof above and Pass's published pack, not a dense replay at the astronomical prescribed sizes.
 
 A direct quantitative comparator is [A singly exponential construction of matrix multiplication algorithms with exponent approaching 9/4, Theorems 5.2 and 5.8](https://github.com/SECQUOIA/finite-extraction-matrix-multiplication/blob/main/manuscript-shifted-chains/README.md). Its shifted-chain construction over Q gives a logarithmic exact seed size O(eta^(-11/2) log^3(1/eta)) and a uniform exponent slack O((log log n)^(6/11) (log n)^(-2/11)). The bounds here improve those asymptotic powers and use integral maps. This is a comparison to that particular prior construction, not a claim of best bounds across every approach. Neither estimate describes a practical crossover.
 
