@@ -1,0 +1,112 @@
+{
+  "ordinary": [
+    {
+      "brent_positions": 4096,
+      "core_marginals": [
+        6,
+        6,
+        6
+      ],
+      "correction_anchors": 109,
+      "field": 2,
+      "side": 4,
+      "strassen_terms": 49,
+      "two_leg_flatten_ranks": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "brent_positions": 4096,
+      "core_marginals": [
+        6,
+        6,
+        6
+      ],
+      "correction_anchors": 120,
+      "field": 3,
+      "side": 4,
+      "strassen_terms": 49,
+      "two_leg_flatten_ranks": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "brent_positions": 4096,
+      "core_marginals": [
+        6,
+        6,
+        6
+      ],
+      "correction_anchors": 132,
+      "field": 5,
+      "side": 4,
+      "strassen_terms": 49,
+      "two_leg_flatten_ranks": [
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "pools": [
+    {
+      "field": 2,
+      "fixed_map_obstruction": true,
+      "partial_retractions": 6,
+      "readback_counts": [
+        6,
+        6,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "field": 3,
+      "fixed_map_obstruction": true,
+      "partial_retractions": 6,
+      "readback_counts": [
+        6,
+        6,
+        6,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "field": 5,
+      "fixed_map_obstruction": true,
+      "partial_retractions": 6,
+      "readback_counts": [
+        6,
+        6,
+        6,
+        8,
+        8,
+        8
+      ]
+    }
+  ],
+  "stencils": [
+    {
+      "checked_coefficients": 27,
+      "feature_spark": 2,
+      "field": 2,
+      "grid": 128,
+      "nonzero_field_residues": 255
+    },
+    {
+      "checked_coefficients": 27,
+      "feature_spark": 3,
+      "field": 2,
+      "grid": 1024,
+      "nonzero_field_residues": 2047
+    }
+  ]
+}
