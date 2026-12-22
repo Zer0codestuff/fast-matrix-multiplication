@@ -1,0 +1,297 @@
+{
+  "coefficient_order": "ordered A*B, C output row-major",
+  "division_free_outer_sha256": "312a1df20bdeadfa028686db21a9a0b5c38dcf2af683718e983e7ce0b109f6d7",
+  "controls_scope": "frozen integral catalogue plus standard compositions, with one-stage positive coordinate partitions of parsed integral outers of max side 4 and at most 45 products; inner prices from ordinary closure",
+  "controls_coord_adaptive": [
+    {
+      "target": [
+        8,
+        16,
+        16
+      ],
+      "prior": 1254,
+      "best": 1254,
+      "recipe": null,
+      "all_outer_rows": 38314500,
+      "frontier_rows": 38314500
+    },
+    {
+      "target": [
+        12,
+        16,
+        16
+      ],
+      "prior": 1830,
+      "best": 1830,
+      "recipe": null,
+      "all_outer_rows": 120096900,
+      "frontier_rows": 120096900
+    },
+    {
+      "target": [
+        16,
+        16,
+        20
+      ],
+      "prior": 2989,
+      "best": 2989,
+      "recipe": null,
+      "all_outer_rows": 522194100,
+      "frontier_rows": 522194100
+    }
+  ],
+  "witness_and_control_replays": [
+    {
+      "source": "certificate-mm8x16x16-rank1248",
+      "shape": [
+        8,
+        16,
+        16
+      ],
+      "products": 1248,
+      "all_ordered_coefficients": 4194304,
+      "sparse_3fold_accumulations": 32341497,
+      "no_wrap_bound": 19537,
+      "errors": 0,
+      "max_error": 0,
+      "artifact": "certificate-mm8x16x16-rank1248.json.gz",
+      "sha256": "7c7d472664ce13aa0a324730071a4f18683642132d3f2896b1b8e11ec4c25a34",
+      "addition_schedule": "addition-schedule-8x16x16-rank1248.json.gz",
+      "addition_schedule_sha256": "c79a0a66357ae88699e594195f57c3df403314c077d17afa8d61c2d09ef030c2",
+      "add_sub_by_stage": [
+        2204,
+        4012,
+        3613
+      ],
+      "add_sub_total": 9829,
+      "m2z_fixtures": 6
+    },
+    {
+      "source": "control-mm8x16x16-rank1254",
+      "shape": [
+        8,
+        16,
+        16
+      ],
+      "products": 1254,
+      "all_ordered_coefficients": 4194304,
+      "sparse_3fold_accumulations": 1093064,
+      "no_wrap_bound": 1254,
+      "errors": 0,
+      "max_error": 0,
+      "artifact": "control-mm8x16x16-rank1254.json.gz",
+      "sha256": "f9a1f4d11c1f2b5914d2bc3b1f9a7e5287bb37e29da5550150caa47d5d44e479",
+      "addition_schedule": "addition-schedule-8x16x16-rank1254.json.gz",
+      "addition_schedule_sha256": "29a22d5fb66a2c7b54de9285b398090b662a30bf1611371e6a5604e11f2be3ac",
+      "add_sub_by_stage": [
+        1765,
+        2413,
+        2912
+      ],
+      "add_sub_total": 7090,
+      "m2z_fixtures": 6
+    },
+    {
+      "source": "certificate-mm12x16x16-rank1824",
+      "shape": [
+        12,
+        16,
+        16
+      ],
+      "products": 1824,
+      "all_ordered_coefficients": 9437184,
+      "sparse_3fold_accumulations": 75278088,
+      "no_wrap_bound": 22673,
+      "errors": 0,
+      "max_error": 0,
+      "artifact": "certificate-mm12x16x16-rank1824.json.gz",
+      "sha256": "b223ca2e1fb09917212a33494b746bb322df7a0de10be9f9a00f48adb7804887",
+      "addition_schedule": "addition-schedule-12x16x16-rank1824.json.gz",
+      "addition_schedule_sha256": "5b326a69fdafba62cf9d21baf7c662aab955832a9ddd3e8e1c2f2b6e3f8b0269",
+      "add_sub_by_stage": [
+        3510,
+        4588,
+        5312
+      ],
+      "add_sub_total": 13410,
+      "m2z_fixtures": 6
+    },
+    {
+      "source": "control-mm12x16x16-rank1830",
+      "shape": [
+        12,
+        16,
+        16
+      ],
+      "products": 1830,
+      "all_ordered_coefficients": 9437184,
+      "sparse_3fold_accumulations": 1483612,
+      "no_wrap_bound": 1848,
+      "errors": 0,
+      "max_error": 0,
+      "artifact": "control-mm12x16x16-rank1830.json.gz",
+      "sha256": "756ace1fc3f8959270980f8b0fadae29e31e92907ed97779a08d0d19fd153f2b",
+      "addition_schedule": "addition-schedule-12x16x16-rank1830.json.gz",
+      "addition_schedule_sha256": "7d040de05e6088fbff24fdbb3b87ff4a08763b31ecbf45f03014903f77fc2fa5",
+      "add_sub_by_stage": [
+        2622,
+        3310,
+        5047
+      ],
+      "add_sub_total": 10979,
+      "m2z_fixtures": 6
+    },
+    {
+      "source": "certificate-mm16x16x20-rank2928",
+      "shape": [
+        16,
+        16,
+        20
+      ],
+      "products": 2928,
+      "all_ordered_coefficients": 26214400,
+      "sparse_3fold_accumulations": 260222847,
+      "no_wrap_bound": 48569,
+      "errors": 0,
+      "max_error": 0,
+      "artifact": "certificate-mm16x16x20-rank2928.json.gz",
+      "sha256": "e21a2828cb051b16599f021ef5ca36baf48dc23d42532dd8de44046db7b77bbe",
+      "addition_schedule": "addition-schedule-16x16x20-rank2928.json.gz",
+      "addition_schedule_sha256": "335b9ad17a814b6f16bed85a86ce1271d72da7472f53f4260cb7cc7cd2cd4850",
+      "add_sub_by_stage": [
+        5764,
+        7079,
+        9744
+      ],
+      "add_sub_total": 22587,
+      "m2z_fixtures": 6
+    },
+    {
+      "source": "control-mm16x16x20-rank2989",
+      "shape": [
+        16,
+        16,
+        20
+      ],
+      "products": 2989,
+      "all_ordered_coefficients": 26214400,
+      "sparse_3fold_accumulations": 4979968,
+      "no_wrap_bound": 2989,
+      "errors": 0,
+      "max_error": 0,
+      "artifact": "control-mm16x16x20-rank2989.json.gz",
+      "sha256": "918e6a1e0b40ab6ee0c4602a234be33c56a164a14122cd8c0a4808310a3a5538",
+      "addition_schedule": "addition-schedule-16x16x20-rank2989.json.gz",
+      "addition_schedule_sha256": "235b34b8e600b97db1742a70645d53b1b65749d4c805faa4e1b92344356fb38d",
+      "add_sub_by_stage": [
+        3971,
+        4290,
+        6714
+      ],
+      "add_sub_total": 14975,
+      "m2z_fixtures": 6
+    }
+  ],
+  "rational_comparator_scope": [
+    {
+      "file": "8x16x16_m1230_Q.json",
+      "sha": "a7ba3fe88acd85619826b91d525c3d94cf3be636c8c48de1fd1de07197ac6c7c",
+      "terms_by_content_denominator": [
+        [
+          1,
+          78
+        ],
+        [
+          2,
+          384
+        ],
+        [
+          4,
+          576
+        ],
+        [
+          8,
+          192
+        ]
+      ],
+      "first_nonintegral": {
+        "product_index": 78,
+        "leg_contents": [
+          "1",
+          "1/4",
+          "1"
+        ],
+        "dyad_gcd_content": "1/4"
+      }
+    },
+    {
+      "file": "12x16x16_m1815_Q.json",
+      "sha": "39f74cb86686b1d89ff770ffbab095ef9da0034c61050651d713bf882e4d470b",
+      "terms_by_content_denominator": [
+        [
+          1,
+          1095
+        ],
+        [
+          2,
+          240
+        ],
+        [
+          4,
+          360
+        ],
+        [
+          8,
+          120
+        ]
+      ],
+      "first_nonintegral": {
+        "product_index": 438,
+        "leg_contents": [
+          "1",
+          "1/4",
+          "1"
+        ],
+        "dyad_gcd_content": "1/4"
+      }
+    },
+    {
+      "file": "public-16x16x20-LRP.mpl.bz2",
+      "sha": "d5da15f22112390811a1e19a7b2839fd76b2a1e83844d624fabde64b9f36d496",
+      "terms_by_content_denominator": [
+        [
+          2,
+          976
+        ],
+        [
+          4,
+          1464
+        ],
+        [
+          8,
+          488
+        ]
+      ],
+      "first_nonintegral": {
+        "product_index": 0,
+        "leg_contents": [
+          "1",
+          "1",
+          "1/4"
+        ],
+        "dyad_gcd_content": "1/4"
+      }
+    }
+  ],
+  "source_receipt_pins": {
+    "README.md": "ce31fc1ff1c0b5b2e0903855870fd4989a979fc4b907a886e5af8df34cee0409",
+    "replay-receipt.json": "303816ad4e385986d1e1238de975eba029d5e8dc6da03137f881ad6b84298327",
+    "replay-receipt-cap20.json": "a04193947288734210e44a9b91061c5879645061bbd23d0890f967f2de2157bf",
+    "adaptive-cap16.json": "5a01c14eee242e39667098126665a29b93529483279f4567c146fa6fad7d5334",
+    "adaptive-cap20.json": "276f3372d44324da3cdf265ed9e8d1fa59db18e16876ad985288caec1a2e3997",
+    "cost-control-1254.json": "0504eea60c10ac3c658c72f487a50bb4e2db2c2a90abd9d14a6e4396d38bff4a",
+    "cost-control-1830.json": "1331437278ebfd805b905af35be96fbf5dfb1631af59c876ea7683e4fa62c04e",
+    "cost-control-2989.json": "5b2eec8ab9d2a0d96ed3e47b99cdef0095b75057b51d9b5693e46c01002962b9",
+    "published-rational-scope.json": "6d6a4f55779f794f0050fc1b2eac5eb91b6e169f6ed2ada858ac333cb3485b91"
+  }
+}
