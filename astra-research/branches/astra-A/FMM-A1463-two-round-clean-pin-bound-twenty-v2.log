@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1463_two_round_clean_pin_bound_twenty.py", line 87, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1463_two_round_clean_pin_bound_twenty.py", line 85, in main
+    with Path('FMM-A1463-two-round-clean-pin-bound-twenty-result.json').open('x')as file:json.dump(Y,file,indent=2)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: 'FMM-A1463-two-round-clean-pin-bound-twenty-result.json'

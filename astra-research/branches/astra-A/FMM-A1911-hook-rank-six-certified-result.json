@@ -1,0 +1,408 @@
+[
+  {
+    "c": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "line": 1,
+    "generic": {
+      "state": "linear_separator",
+      "witness": [
+        "-t**2",
+        "1/t"
+      ],
+      "guard": [
+        "t",
+        "-t**2",
+        "1/t",
+        "1",
+        "-t**3",
+        "-1",
+        "t**3"
+      ]
+    },
+    "exceptions": [
+      {
+        "root": "0",
+        "out": {
+          "state": "open",
+          "guard": []
+        }
+      },
+      {
+        "root": "inf",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "1",
+            "1"
+          ],
+          "guard": [
+            "1",
+            "1",
+            "-1",
+            "-1",
+            "-1",
+            "-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "line": 3,
+    "generic": {
+      "state": "not-rank-six",
+      "guard": []
+    },
+    "exceptions": [
+      {
+        "root": "-1",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "1",
+            "1"
+          ],
+          "guard": [
+            "1",
+            "1",
+            "1",
+            "-1",
+            "1",
+            "-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "line": 0,
+    "generic": {
+      "state": "linear_separator",
+      "witness": [
+        "1/t",
+        "-t**2"
+      ],
+      "guard": [
+        "t",
+        "1/t",
+        "-t**2",
+        "1",
+        "t**3",
+        "-1",
+        "t**3"
+      ]
+    },
+    "exceptions": [
+      {
+        "root": "0",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "-1",
+            "1"
+          ],
+          "guard": [
+            "-1",
+            "1",
+            "1",
+            "1",
+            "-1",
+            "-1"
+          ]
+        }
+      },
+      {
+        "root": "inf",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "1",
+            "-1"
+          ],
+          "guard": [
+            "1",
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "line": 2,
+    "generic": {
+      "state": "not-rank-six",
+      "guard": []
+    },
+    "exceptions": [
+      {
+        "root": "-1",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "1",
+            "-1"
+          ],
+          "guard": [
+            "1",
+            "-1",
+            "1",
+            "-1",
+            "1",
+            "1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "line": 3,
+    "generic": {
+      "state": "not-rank-six",
+      "guard": []
+    },
+    "exceptions": [
+      {
+        "root": "-1",
+        "out": {
+          "state": "open",
+          "guard": []
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "line": 0,
+    "generic": {
+      "state": "linear_separator",
+      "witness": [
+        "-t",
+        "1/t"
+      ],
+      "guard": [
+        "t",
+        "-t",
+        "1/t",
+        "t",
+        "1/t",
+        "-t",
+        "-1/t"
+      ]
+    },
+    "exceptions": [
+      {
+        "root": "0",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "-1",
+            "1"
+          ],
+          "guard": [
+            "-1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "-1"
+          ]
+        }
+      },
+      {
+        "root": "inf",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "-1",
+            "-1"
+          ],
+          "guard": [
+            "-1",
+            "-1",
+            "1",
+            "1",
+            "-1",
+            "-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "line": 2,
+    "generic": {
+      "state": "not-rank-six",
+      "guard": []
+    },
+    "exceptions": [
+      {
+        "root": "0",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "-1",
+            "-1"
+          ],
+          "guard": [
+            "-1",
+            "-1",
+            "1",
+            "1",
+            "-1",
+            "-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "line": 3,
+    "generic": {
+      "state": "not-rank-six",
+      "guard": []
+    },
+    "exceptions": [
+      {
+        "root": "0",
+        "out": {
+          "state": "open",
+          "guard": []
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "line": 1,
+    "generic": {
+      "state": "linear_separator",
+      "witness": [
+        "-1",
+        "-t"
+      ],
+      "guard": [
+        "t",
+        "-1",
+        "-t",
+        "t",
+        "-1/t",
+        "t",
+        "1/t"
+      ]
+    },
+    "exceptions": [
+      {
+        "root": "0",
+        "out": {
+          "state": "open",
+          "guard": []
+        }
+      },
+      {
+        "root": "inf",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "-1",
+            "-1"
+          ],
+          "guard": [
+            "-1",
+            "-1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "c": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "line": 2,
+    "generic": {
+      "state": "not-rank-six",
+      "guard": []
+    },
+    "exceptions": [
+      {
+        "root": "inf",
+        "out": {
+          "state": "linear_separator",
+          "witness": [
+            "-1",
+            "-1"
+          ],
+          "guard": [
+            "-1",
+            "-1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      }
+    ]
+  }
+]

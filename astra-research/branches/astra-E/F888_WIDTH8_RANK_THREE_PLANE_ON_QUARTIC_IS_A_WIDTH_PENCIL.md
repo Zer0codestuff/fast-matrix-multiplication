@@ -1,0 +1,37 @@
+# F888. On the residue quartic, the rank-three width plane is constant or traces one fixed pencil
+
+Private geometric continuation of F885. In its uniform width-eight \(P=2m\) scope and for either orientation, the saturated rank-three plane \(P_c\) in the width space along the distinguished smooth rational quartic \(C\subset D\) is either constant, or there exist fixed width spaces \(H\subset T\subset k^8\), \(\dim H=2,\dim T=4\), with
+\[
+  H\subset P_c\subset T \quad(c\in C).
+\]
+Its map \(\theta:C\to P(T/H)=P^1\) has degree one or three, and in the degree-three case is the degree-three ruling projection of C up to a projectivity. In particular Plücker degree two is impossible. No assertion that this width pencil already excludes an actual degeneration.
+
+## 1. The determinant zero scheme is in one ruling fiber
+
+Use a generic projection \(\pi_3:k^8\to k^3\) as in F885, with kernel \(K\in G=\operatorname{Gr}(5,8)\). Its finite quotient \(O_D^3/\pi_3(S)\) has a coordinate filtration with JUST ONE nonzero associated graded slot, of length four. Consequently the **actual quotient itself**, before applying the torus, is isomorphic as an \(O_D\)-module to that one slot: all filtration levels before it are zero and all levels after it are the whole module. By F885 this module is \(O_Z\), with \(Z\) contained scheme-theoretically in a ruling.
+
+The generic determinant of \(\pi_3|P_C\) avoids the finite unsafe points on C, and at its zero points rank drops by only one. For the latter, rank ≤1 on a fixed three-plane imposes codimension four on \(G\); incidence over the one-dimensional C cannot dominate. Thus its zero scheme equals the cyclic cokernel support on C at each zero (preserving lengths). It is therefore scheme-theoretically contained in \(Z\cap C\), and hence in one ruling fiber on C. Let e be its degree, independent of the generic projection; by F885 \(0\le e\le3\). If e=0 the Plücker map is constant: its line is degree zero and all its sections on \(P^1\) are constants. If e≥2 a ruling of intersection degree one cannot contain the divisor, so the unique possible ruling projection has degree three. Denote that projection by \(f:C\to P^1\), including if it is inseparable.
+
+## 2. A scheme-valued incidence argument, including inseparable parameters
+
+Assume \(e\ge2\). Consider the incidence
+\[
+ I=\{(c,K): K\cap P_c\ne0\}\subset C\times G.
+\]
+It is the determinant zero scheme of the tautological projection. Its fiber over c is an irreducible Schubert divisor (in particular reduced at the open rank-two projection), and the family is locally a product in the c-direction after changing basis to identify the plane subbundle. So I is irreducible and generically reduced (indeed integral). Let \(G^\circ\) be where this determinant is not identically zero on C. Over it the incidence is a finite flat relative Cartier divisor of degree e: locally on \(P^1\) this is the usual relative degree-e polynomial divisor, with no fiber equal to the whole curve.
+
+For generic \(K\), the map \(f|_{I_K}\) is constant **scheme-theoretically**, by §1. To justify descent without a separability assumption, over the algebraic closure of \(k(G)\) its value as an element of the finite algebra of the generic divisor is one scalar, not merely a constant on the reduced points. A \(k(G)\)-basis including 1 shows (after faithfully flat extension) that the other coordinates are zero, so that scalar belongs to \(k(G)\). Equivalently the two pullbacks of f on \(I|_{G^\circ}\times_{G^\circ} I|_{G^\circ}\) agree generically. They agree everywhere: the product is finite flat over the reduced integral open \(G^\circ\), and the equality equations for a separated target vanish generically and hence vanish by torsion-freeness over the base. By faithfully flat descent, \(f|_{I|_{G^\circ}}\) factors through \(G^\circ\). It follows that if \(f(x)\ne f(y)\), **any K meeting both \(P_x\) and \(P_y\) necessarily lies outside \(G^\circ\)**; such a K meets \(P_z\) for every \(z\in C\). This allows using specially chosen projections, not just generic separable zeros.
+
+## 3. Linear classifications of pairs of width planes
+
+Fix a generic point z with \(P_z\) different from a general \(P_x\) (the Plücker map is nonconstant when e>0). Choose general x,y with \(f(x)\ne f(y)\). If the images of some \(l_x\in P_x\), \(l_y\in P_y\) modulo \(P_z\) were linearly independent, then \(\langle l_x,l_y\rangle\) would be a two-plane disjoint from \(P_z\). There exists a five-plane K containing this two-plane but disjoint from \(P_z\) (in the six-dimensional quotient choose a complementary three-space to the image of \(P_z\)). This contradicts §2. Hence for general x,y all images of \(P_x,P_y\) modulo \(P_z\) are dependent, and each image is nonzero. They must be the same one-dimensional subspace for general x. Thus all \(P_x\) lie in one constant four-space \(T\supset P_z\), extending from a dense set by closedness.
+
+Also if a line \(l\subset P_x\cap P_y\) were not in some \(P_z\), a five-plane K containing \(l\) but disjoint from \(P_z\) would exist (quotient by l: choose a four-space avoiding the three-space in dimension seven). The same contradiction says every such common line lies in every \(P_z\). For general x,y with different f and distinct width planes in the common four-space, their intersection is two-dimensional. It is the common two-space H, contained in the entire list.
+
+Thus the only variation is the line of \(P_c/H\) in \(T/H\). For generic K, \(K\cap T\) is a line not in H. The determinant zero divisor on C is the scheme fiber over its image in \(P(T/H)\) of the map \(\theta\): the defining determinant is a general linear functional in the linear Plücker coordinates of this pencil. Its degree is e. The generic scheme fiber is contained in an f-fiber by §1; applying the same scalar descent to the field extension \(k(C)/k(\theta)\) gives \(f\in k(\theta)\). Hence e divides \(\deg f=3\), also for inseparable maps. If e≥2, we obtain e=3 and \(f\) equals \(\theta\) up to projectivity.
+
+If e=1, the Plücker map has image a line. Two distinct decomposable Plücker endpoints of a line all of whose points are decomposable correspond to two three-planes meeting in dimension two. One direct proof: set their intersection to dimension s with \(s<2\), divide out the s common factors, and in a basis for their disjoint remaining \(3-s\) directions, the sum of the two top wedges has contraction maps whose occupied vector spans include BOTH subspaces and hence twice \(3-s\), whereas a decomposable wedge has occupied span exactly \(3-s\). (Contract by duals entirely from each remaining block; \(3-s\ge2\) kills the other term.) Contradiction. Thus the endpoints share H of dimension two, span T of dimension four, and the projective line is exactly the pencil of three-planes between them. The parameter degree is one.
+
+## Scope
+
+This proof needed the finite projection quotient itself to be ruling-supported, not only its cycle. The single nonzero filtration slot is what permits that inference; in general a limiting ruling annihilator need not annihilate the original quotient. The scheme-fiber argument is why a purely inseparable ruling projection does not leave an extra degree-two branch. Everything still pertains to the uniform-head threshold geometry and its one exact simple vertical component. No implication yet for coalesced heads or larger poles.

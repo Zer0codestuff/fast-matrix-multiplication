@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "pinned_Git_blob_object_hashes": {
+    "L": [
+      "87e1f9b73b78f25b79c1866895a13dc4d952b069",
+      "2d2e8761b768d06c7c8e6784f2b05b970ad7a7fa"
+    ],
+    "R": [
+      "ed8f4a1785713a2180d632d0717b435c8fffb249",
+      "9f000c1c2aad07494fb48ed66499de4dfb415f5d"
+    ],
+    "P": [
+      "5e66ababef1c123ad5bcf59a343286a26205c6df",
+      "4eda43ad3a0452ceaed5675d7489a587b03e9ab9"
+    ]
+  },
+  "path_maps": [
+    {
+      "tag": "L",
+      "shape": [
+        16,
+        48
+      ],
+      "ops": {
+        "add": 80,
+        "scale": 4
+      },
+      "depth": 6,
+      "strict_envelope_entries": 167
+    },
+    {
+      "tag": "R",
+      "shape": [
+        16,
+        48
+      ],
+      "ops": {
+        "add": 68,
+        "scale": 8
+      },
+      "depth": 7,
+      "strict_envelope_entries": 128
+    },
+    {
+      "tag": "P",
+      "shape": [
+        48,
+        16
+      ],
+      "ops": {
+        "add": 108,
+        "scale": 16
+      },
+      "depth": 8,
+      "strict_envelope_entries": 0
+    }
+  ],
+  "coefficient_entries": 2304,
+  "signed_Brent": 4096,
+  "D820_independent_envelope_recurrence": [
+    {
+      "u": "1/1024",
+      "Frobenius_finite_cap": 60.73082322285899,
+      "max_finite_cap": 59.03706739539794,
+      "difference_between_two_h_choices": 0.0
+    },
+    {
+      "u": "1/256",
+      "Frobenius_finite_cap": 64.2778839322145,
+      "max_finite_cap": 62.20138828629483,
+      "difference_between_two_h_choices": 0.0
+    }
+  ]
+}

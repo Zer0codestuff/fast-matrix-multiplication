@@ -1,0 +1,70 @@
+[
+  {
+    "file": "winograd-q8g8-0-m9136.json.gz",
+    "sha": "3f2e33e4beb4c1a13caacdbac7fdce4e44e671809f1472402397cf30d491dd4b",
+    "n": 24,
+    "rank": 9136,
+    "integer_ordered_coefficients": 191102976,
+    "nonzero_updates": 244864,
+    "no_wrap_bound": 9416,
+    "mismatches": 0,
+    "accumulator_bytes": 2654208,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 4080,
+        "corrections": 640,
+        "ordinary_boxes": 0
+      },
+      "base_parts": [
+        3904,
+        4080,
+        640,
+        0
+      ],
+      "low_core": 512,
+      "core_source": {
+        "type": "classical"
+      },
+      "q": 8,
+      "g": 8,
+      "tail_swap": true,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": false
+    }
+  },
+  {
+    "file": "winograd-q8g8-1-m8952.json.gz",
+    "sha": "f1f06bf782713762f8200956e0c4c1ce4b0bd5002001a5955e3169eacc392147",
+    "n": 24,
+    "rank": 8952,
+    "integer_ordered_coefficients": 191102976,
+    "nonzero_updates": 251248,
+    "no_wrap_bound": 9168,
+    "mismatches": 0,
+    "accumulator_bytes": 2654208,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 2552,
+        "corrections": 640,
+        "ordinary_boxes": 1344
+      },
+      "base_parts": [
+        3904,
+        2552,
+        640,
+        1344
+      ],
+      "low_core": 512,
+      "core_source": {
+        "type": "classical"
+      },
+      "q": 8,
+      "g": 8,
+      "tail_swap": true,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": true
+    }
+  }
+]

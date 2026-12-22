@@ -1,0 +1,22 @@
+record 0 eq batches 2
+record 1 eq batches 4
+record 2 eq batches 6
+record 3 eq batches 7
+record 4 eq batches 9
+record 5 eq batches 11
+record 6 eq batches 12
+record 7 eq batches 12
+record 8 eq batches 14
+record 9 eq batches 16
+record 10 eq batches 18
+record 11 eq batches 20
+record 12 eq batches 22
+record 13 eq batches 23
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1526_completion_global_cubic_torus.py", line 65, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1526_completion_global_cubic_torus.py", line 44, in main
+    assert len(W0)==1
+           ^^^^^^^^^^
+AssertionError

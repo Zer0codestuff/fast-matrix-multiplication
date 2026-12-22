@@ -1,0 +1,7 @@
+vertex 0 self traces Counter({'1/2': 8, '-1/2': 8, '1/4': 4, '-1/4': 4, '-1': 4, '1': 4})
+[('u - 2*v - 1', True), ('u - 2*v + 1', True), ('u - v + 1', False), ('u + 1', True), ('u + 2*v + 1', False), ('u', True), ('v', False)]
+vertex 1 self traces Counter({'-2': 9, '2': 7, '1': 6, '4': 5, '-4': 3, '-1': 2})
+[('u + 1', True), ('u', True)]
+vertex 2 self traces Counter({'1': 9, '-1': 7, '2': 5, '-1/2': 4, '1/2': 4, '-2': 3})
+[('u - 2*v - 1', True), ('u - 2*v + 1', True), ('u - v + 1', False), ('u + 1', True), ('u + 2*v + 1', False), ('u', True), ('v', False)]
+049a64215753e4686c686ca3daebbfe08af7b667d99f7f7fd87dd0f8fb8aa088

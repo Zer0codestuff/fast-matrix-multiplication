@@ -1,0 +1,104 @@
+[
+  {
+    "tape": "ablation-flat-720.json",
+    "sha256": "bacc379d4e3aea1ecee97f1becdf75b4fdb3717f04394c975d03cf75ae2665dd",
+    "product_count": 720,
+    "add_sub_part": [
+      3197,
+      4982,
+      5572
+    ],
+    "add_sub_total": 13751,
+    "termwise_match": 720,
+    "exact_ordered_coefficients": 1327104,
+    "nonzero_target_coefficients": 1152,
+    "errors": 0,
+    "dense_M2Z_cases": 12,
+    "mutation": "delete first factor: dense noncommutative test detects mutant"
+  },
+  {
+    "tape": "ablation-local-bases-720.json",
+    "sha256": "25464ea60dca41bca9c8b7dd62bd5704b56695460b779f2f8acd3eca7aebaa0d",
+    "product_count": 720,
+    "add_sub_part": [
+      1641,
+      2796,
+      2815
+    ],
+    "add_sub_total": 7252,
+    "termwise_match": 720,
+    "exact_ordered_coefficients": 1327104,
+    "nonzero_target_coefficients": 1152,
+    "errors": 0,
+    "dense_M2Z_cases": 12,
+    "mutation": "delete first factor: dense noncommutative test detects mutant"
+  },
+  {
+    "tape": "ablation-structural-720.json",
+    "sha256": "9ba46affc9b834e7c6caf29d43d3cdd218d4cff824f43dbbb00a8ea8f0ebf19d",
+    "product_count": 720,
+    "add_sub_part": [
+      1416,
+      2615,
+      2460
+    ],
+    "add_sub_total": 6491,
+    "termwise_match": 720,
+    "exact_ordered_coefficients": 1327104,
+    "nonzero_target_coefficients": 1152,
+    "errors": 0,
+    "dense_M2Z_cases": 12,
+    "mutation": "delete first factor: dense noncommutative test detects mutant"
+  },
+  {
+    "tape": "ablation-laurent-720.json",
+    "sha256": "c9c986c0fc8f7317e11c9f2c0aba82843bff8347e5f098981287237b7c4f3d19",
+    "product_count": 720,
+    "add_sub_part": [
+      1416,
+      2615,
+      2262
+    ],
+    "add_sub_total": 6293,
+    "termwise_match": 720,
+    "exact_ordered_coefficients": 1327104,
+    "nonzero_target_coefficients": 1152,
+    "errors": 0,
+    "dense_M2Z_cases": 12,
+    "mutation": "delete first factor: dense noncommutative test detects mutant"
+  },
+  {
+    "tape": "ablation-physical-720.json",
+    "sha256": "5249248722690d5423134a1a700da722071f4d282c996530effe3c2e38d904e4",
+    "product_count": 720,
+    "add_sub_part": [
+      1416,
+      2615,
+      2262
+    ],
+    "add_sub_total": 6293,
+    "termwise_match": 720,
+    "exact_ordered_coefficients": 1327104,
+    "nonzero_target_coefficients": 1152,
+    "errors": 0,
+    "dense_M2Z_cases": 12,
+    "mutation": "delete first factor: dense noncommutative test detects mutant"
+  },
+  {
+    "tape": "ablation-two-parent-720.json",
+    "sha256": "b1041032816a6d36e9a033d0635b93610372864986d3cba8467700ec02264c5c",
+    "product_count": 720,
+    "add_sub_part": [
+      1362,
+      2514,
+      2262
+    ],
+    "add_sub_total": 6138,
+    "termwise_match": 720,
+    "exact_ordered_coefficients": 1327104,
+    "nonzero_target_coefficients": 1152,
+    "errors": 0,
+    "dense_M2Z_cases": 12,
+    "mutation": "delete first factor: dense noncommutative test detects mutant"
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "bridge_lemmas": {
+    "single_or_no_defect": 1163,
+    "tree_fixtures": 1200
+  },
+  "fixed_grid_exact_laws": [
+    {
+      "D": 4,
+      "denominator_bits": 113,
+      "mean_input": "1/32",
+      "pairwise_mean": 5.4603420846505735e-05,
+      "second_moment": 5.477390014407472e-05,
+      "width": 16
+    },
+    {
+      "D": 8,
+      "denominator_bits": 257,
+      "mean_input": "1/32",
+      "pairwise_mean": 6.737799922240184e-05,
+      "second_moment": 6.760295951107092e-05,
+      "width": 32
+    },
+    {
+      "D": 16,
+      "denominator_bits": 577,
+      "mean_input": "1/32",
+      "pairwise_mean": 7.41479735707737e-05,
+      "second_moment": 7.44034675522812e-05,
+      "width": 64
+    },
+    {
+      "D": 32,
+      "denominator_bits": 1281,
+      "mean_input": "1/32",
+      "pairwise_mean": 7.762707982536807e-05,
+      "second_moment": 7.789869110264598e-05,
+      "width": 128
+    },
+    {
+      "D": 64,
+      "denominator_bits": 2817,
+      "mean_input": "1/32",
+      "pairwise_mean": 7.938997103326819e-05,
+      "second_moment": 7.966985692452673e-05,
+      "width": 256
+    },
+    {
+      "D": 128,
+      "denominator_bits": 6145,
+      "mean_input": "1/32",
+      "pairwise_mean": 8.02772273407882e-05,
+      "second_moment": 8.056130494756198e-05,
+      "width": 512
+    }
+  ],
+  "large_scale_exact_constants": [
+    {
+      "j": 1,
+      "log2_B": 500,
+      "log2_D": 512,
+      "log2_w": 514,
+      "mean_lower": "1/64",
+      "precision_min": 515
+    },
+    {
+      "j": 2,
+      "log2_B": 64000,
+      "log2_D": 65536,
+      "log2_w": 65538,
+      "mean_lower": "1/32",
+      "precision_min": 65539
+    },
+    {
+      "j": 3,
+      "log2_B": 8192000,
+      "log2_D": 8388608,
+      "log2_w": 8388610,
+      "mean_lower": "3/64",
+      "precision_min": 8388611
+    },
+    {
+      "j": 4,
+      "log2_B": 1048576000,
+      "log2_D": 1073741824,
+      "log2_w": 1073741826,
+      "mean_lower": "1/16",
+      "precision_min": 1073741827
+    },
+    {
+      "j": 5,
+      "log2_B": 134217728000,
+      "log2_D": 137438953472,
+      "log2_w": 137438953474,
+      "mean_lower": "5/64",
+      "precision_min": 137438953475
+    },
+    {
+      "j": 6,
+      "log2_B": 17179869184000,
+      "log2_D": 17592186044416,
+      "log2_w": 17592186044418,
+      "mean_lower": "3/32",
+      "precision_min": 17592186044419
+    },
+    {
+      "j": 7,
+      "log2_B": 2199023255552000,
+      "log2_D": 2251799813685248,
+      "log2_w": 2251799813685250,
+      "mean_lower": "7/64",
+      "precision_min": 2251799813685251
+    }
+  ],
+  "literal_checks": {
+    "isolated_halve": 4095,
+    "traffic": 65536
+  }
+}

@@ -1,0 +1,37 @@
+# C1200 — the 4×5×6 rank-two long-input mask of width-three MM has geometric border rank 9
+
+**Candidate theorem, complete characteristic-zero computer-aided proof below.** Multiply `X` of size 2×2 by `Y` of size 2×3, with input restriction `Y_11+Y_22=0`. The resulting tensor of shape 4×5×6 has geometric border rank exactly **9** over C. Same bounds for real Euclidean and rational formal border rank (the upper is an integral Laurent tape). More generally any one-sided long-input hyperplane whose normal has matrix rank two is equivalent under physical GL changes to this cut. This is not the ordinary exact-rank claim, not the rank-one corner (known border 8), and not the full (2,2,3) tensor (known border 10). Positive characteristic not claimed in this pin.
+
+## Independent upper 9
+
+Start with the integral full-width-three 10-product BCLR construction as two complementary five-product leaves; [Landsberg–Ryder, arXiv:1509.08323, Eq. (2)](https://arxiv.org/abs/1509.08323) is the antecedent. In their equivalent orientation `(3×2)(2×2)`, one coefficient of the first long leg is literally `−A_21−A_12` (the fifth product in the first leaf, and no parameter-dependent additional entry there). Project to `A_21=−A_12`, deleting this product. Since its head matrix rank is two, transposing the multiplication and applying a physical invertible change sends this cut to `Y_11+Y_22=0`. All other terms are integral Laurent. The exact ordered expansion checks all 12 target coefficients and no nonzero negative Laurent coefficients. `scout_C1185_rank_two_mask_width3_laurent_flip.py` (`mk`, `exact_brent`) and compact integer tape `C-FMM-1185-WIDTH3-RANKTWO-MASK-UPPER9.json` (SHA 5d67fa58…) are the local replay; its extra negative bounded flip search is not used.
+
+## Necessary projective incidence for border eight
+
+Use factor spaces A,B,C of dimensions 4,5,6. If T had geometric border rank ≤8, there would exist 8-dimensional pair subspaces `L_AB,L_AC,L_BC` containing the pair images of T and such that
+
+```
+  dim ((L_AB⊗C) ∩ (L_AC⊗B) ∩ (L_BC⊗A)) ≥ 8.            (*).
+```
+
+Indeed, for a generic sum of eight rank-one tensors, the simple pairs in each mode-pair and the full simple tensors are independent. This is a nonempty open condition on the decomposition parameter space (use 2×4 position pairs in the first two modes and their mod-4 row-shifted cyclic assignment in the third). The closures of these tuples lie in a product of proper Grassmannians; containment of native pair image and (*) are closed rank conditions. Projection of the incidence to tensor space is closed and contains the closure of generic 8-term sums. No claims about limiting reduced point schemes or independence of individual limit rays are needed. This is the degree-(1,1) and (1,1,1) part of the border-apolarity method; see [Conner–Harper–Landsberg, arXiv:1911.07981](https://arxiv.org/abs/1911.07981), especially the explanation of Borel limits and prolongation tests. The search did not identify an earlier calculation giving exact 9 for this **rank-two** cut; no exhaustive priority claim.
+
+Take U and V two-dimensional, with W consisting of a copy of V on its first two coordinates and the independent third-width line. T is invariant under GL(U), GL(V) acting also on W's copy of V, and GL(1) on the last line. The B-trace quotient remains invariant. Use the connected solvable subgroup given by upper triangular physical U,V and GL(1); ordinary Borel fixed-point on the projective incidence over fixed T allows all three L to be invariant at a single point. Monomial torus weights as `A=U*⊗V`, `B=(V*⊗W)/⟨trace⟩`, `C=U⊗W*`. The two nilpotent Lie operators are the physical upper `E_12` actions (dual negative transpose where appropriate), computed on integer bases. The standalone checker explicitly verifies these operators kill the literal T and every support coefficient has weight zero. In char0 the group invariance also follows directly by conjugation/trace; a Borel-fixed subspace must satisfy these linear raising constraints. The proof uses only necessary conditions, not sufficiency of retaining Lie stability.
+
+## Finite exact envelope certificate
+
+(1) Quotient each pair by its native flatten image (dimensions 6,5,4) and split by the diagonal torus weights. Additional weight-dimension budgets are 2,3,4. In each dimension allocation, process weights from higher to lower with respect to the sum of the two simple-root heights (each raising operator increases this height). At a weight whose allocation d is positive, take the simultaneous inverse image under the two raises of the **already enlarged** higher spaces. If it has dimension <d discard; otherwise keep the entire allowed preimage as an enlarged envelope. At d=0 keep zero. By induction every actual stable allocation is contained in the corresponding whole envelope; it is harmless when the envelope dimension exceeds the required dimension. Native slices are lifted back by the chosen exact quotient chart. Counts:
+
+| Pair | Dimension allocations | Nonempty relaxed envelopes | No enlargement |
+|---|---:|---:|---:|
+| AB | 91 | 5 | 5 |
+| AC | 498 | 20 | 14 |
+| BC | 5,886 | 100 | 59 |
+
+(2) Form the 10,000 intersections in (*) using the envelopes. All but 12 have dimension at most seven certified by rank modulo 1009 of matrices built from the **exact rational** envelope bases and constraints. Every denominator reduced in this step is a unit modulo 1009 (enforced by the inverse calls). Thus reduction only lowers matrix rank and can only increase the stated dimension upper bound; it is not treating a modular Grassmann calculation as an upper over C. Remaining exact rational ranks give 11 ambient intersections of dimension exactly 8 and one of dimension exactly 9. Caps per AB chart are 7,7,8,9,7.
+
+(3) For each of the 11 dimension-eight cases the actual torus-invariant subspace in (*) would have to be the entire enlarged intersection. Contract it by all third-side coordinates and compute, for each pair weight, its required footprint (linear span of pair vectors in that weight). One footprint exceeds `native weight dimension+allocated extra dimension` in each of the 11 cases. For the sole enlarged dimension-nine case the actual intersection either has dimension nine (contradicted by these same footprints) or is a weight-stable hyperplane. This envelope has five total weights, with dimensions 3,3,1,1,1. Any weight-stable hyperplane contains all but at most one **entire** weight block. For each of the five choices, the unaffected full weight blocks alone already exceed a pair footprint allocation. Thus all candidates are impossible; no polynomial solving of lines inside the last weight space is needed. This finishes the lower.
+
+## Reproduction
+
+Run `OPENBLAS_NUM_THREADS=1 python3 verify_C1200_trace_mask_border9_standalone.py --p 0` inside this local branch. Python exact rational arithmetic for invariance, weight quotient envelopes, and final rows; NumPy integer rank only for the safe mod-1009 rejection. The script does not use any fitting, external seed, Internet, archived candidate tuple, or assumptions about a special decomposition. `C-FMM-1200-TRACE-MASK-BORDER8-CHAR0.json` contains the exact final 12 rejections including last-hyperplane unaffected footprints. This is a small, single explicit cut computation and does not settle full width-eight or unrestricted other masked ranks. No upload or publication.

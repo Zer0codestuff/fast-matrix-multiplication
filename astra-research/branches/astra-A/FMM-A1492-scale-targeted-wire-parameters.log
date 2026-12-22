@@ -1,0 +1,12 @@
+axis 0 plus seed sides 2 2
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1492_scale_targeted_wire_parameters.py", line 99, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1492_scale_targeted_wire_parameters.py", line 57, in main
+    for u,v in it.product(plus_scales(U,V,a,b,h,T),plus_scales(X,Y,c,d,h,T)):
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1492_scale_targeted_wire_parameters.py", line 37, in plus_scales
+    for k,D0,D1 in [(g,V[g],mul(U[g],Q(-1))),(r,mul(U[r],1/a),mul(V[r],1/b))]:
+                            ^^^
+NameError: name 'mul' is not defined

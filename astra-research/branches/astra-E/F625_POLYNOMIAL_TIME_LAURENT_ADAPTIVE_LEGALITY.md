@@ -1,0 +1,22 @@
+# F625. Polynomial-time verification of finite-state Laurent recipe legality
+
+This strengthens F623's decidability and polynomial witness length to a deterministic polynomial-time algorithm for explicitly represented rational Laurent automata, with dependence on the **expanded maximum Laurent degree**, not its logarithm. It does not claim that producing a useful legal recipe, or converting all arbitrary recursions into finite state, is polynomial-time.
+
+Let d be the dimension of the difference representation δ(w)=u A_w v over Q(t), comparing a fixed finite-state adaptive Laurent recipe against its desired coefficient language. After clearing a common unit per step and units for the ends (as in F623), take D to be an upper bound on the positive Laurent degree of any input entry, and p≥0 with all valuations at least −p. The F623 theorem says legality for all words (δ(w)∈t Q[t]_(t), i.e. correct constant and no pole) is equivalent to legality for words of length at most N=2d²D+2d. The argument below tests those lengths without enumerating exponentially many words.
+
+Multiply every factor by t^p: u'=t^p u, A'_a=t^p A_a, v'=t^p v are polynomial. The original property for length m≤N is that
+
+    u' A'_w v' = 0 modulo t^[p(m+2)+1].
+
+In particular it suffices to do all arithmetic in the single finite-dimensional truncated polynomial algebra V=Q[t]/(t^L), L=p(N+2)+1. Multiplication by each A'_a on row vectors of V^d is an ordinary Q-linear map on dL coefficient coordinates. Build an exact linear span X_m incrementally:
+
+    X_0 = Q-span{u' mod t^L};
+    X_(m+1) = Q-span{ x A'_a mod t^L : x is a basis element of X_m and a a letter }.
+
+Then X_m is precisely the Q-span of the coefficient vectors for all length-m words. For each basis vector x, apply the linear output functional x↦x v' modulo t^[p(m+2)+1]. It must vanish. If all basis images vanish all words at level m pass; if not, retain bases consisting of genuine word vectors and return the associated word as an exact witness. No product of independent numerical evaluations or per-level interpolation is assumed. The finite cutoff then yields a full all-depth yes/no answer.
+
+A direct implementation uses at most N+1 levels, at most dL stored vectors at each, and a polynomial number of rational arithmetic operations in N,d,L and explicit alphabet size. Bit complexity is also polynomial in the explicitly represented rational coefficient input and expanded degree bounds: first globally clear integer coefficient denominators by one rational scalar per array (this does not affect a zero check or t-valuation). With integer inputs, a genuine word vector of length m≤N has coefficient bit lengths O(m(B+log d+log(D+p+1))) with B a bound on the input integer coefficient sizes after clearing. Keep original word vectors as basis representatives and use exact rational Gaussian elimination (or fraction-free elimination) solely for the independence tests on polynomial-sized integer arrays. This avoids growth from repeatedly feeding normalized eigenvectors back into products. Coefficient degree zero, logarithmic-sparsity-encoding and finite-field interpolation are distinct regimes; the polynomiality statement does not silently assume degrees given in binary are small.
+
+The F623 DVR stabilizer will usually be much smaller in practice; this finite-horizon implementation is a second, theoretically bounded verifier and a way to make bit complexity transparent. A legal recipe's fixed-degree interpolation as in F623 then yields a correct exact sparse bilinear algorithm with polynomial-in-depth overhead, not merely a formal borderline expansion. The new conclusion concerns verification of global cancellation under state-dependent recursion, not a prior-art claim about ordinary weighted-automaton equivalence over fields.
+
+**Priority qualification.** This is a practical formal-uniformizer specialization/application, not a priority claim on efficient Fatou descaling. [Buna-Marginean et al., POPL 2024](https://doi.org/10.1145/3632876) Prop.3.3 and Cor.5.3 bound PID module growth by determinantal size, and their §4 already gives polynomial-time integral-valuedness testing over rational coefficient representations; [Aristote et al., LICS 2025](https://arxiv.org/abs/2504.16596) Algorithm 3 formulates general residual-lattice reduction and explicit nonintegrality counterexamples. These are precisely relevant prior methods. The truncated-space checker is an alternate exact replay for the adaptive FMM application.

@@ -1,0 +1,11 @@
+0 0 row ranks [2, 2, 1, 1] compatible False obstruction [[4, 0, '-1/28'], [4, 2, '3/392'], [4, 3, '-3/896']]
+0 1 row ranks [2, 2, 1, 1] compatible False obstruction [[4, 0, '-1/168'], [4, 1, '1/24'], [4, 2, '25/392'], [4, 3, '-1/1792']]
+0 2 row ranks [2, 2, 1, 1] compatible True obstruction []
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1328_width10_extension_lift.py", line 79, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1328_width10_extension_lift.py", line 38, in main
+    r,rows=rr(F);assert r<=6
+                        ^^^^
+AssertionError

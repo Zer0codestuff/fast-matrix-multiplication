@@ -1,0 +1,29 @@
+vertex 0 rank 25 width 25 den x^5 - 4*x^4*y + 3*x^4 - 12*x^3*y + 2*x^3 + 16*x^2*y^3 + 8*x^2*y^2 - 12*x^2*y - 2*x^2 - 16*x*y^4 + 16*x*y^3 + 16*x*y^2 - 4*x*y - 3*x - 16*y^4 + 8*y^2 - 1
+vertex 1 rank 25 width 25 den x^5 - 4*x^4*y + 3*x^4 - 12*x^3*y + 2*x^3 + 16*x^2*y^3 + 8*x^2*y^2 - 12*x^2*y - 2*x^2 - 16*x*y^4 + 16*x*y^3 + 16*x*y^2 - 4*x*y - 3*x - 16*y^4 + 8*y^2 - 1
+vertex 2 rank 25 width 25 den x^5 - 4*x^4*y + 3*x^4 - 12*x^3*y + 2*x^3 + 16*x^2*y^3 + 8*x^2*y^2 - 12*x^2*y - 2*x^2 - 16*x*y^4 + 16*x*y^3 + 16*x*y^2 - 4*x*y - 3*x - 16*y^4 + 8*y^2 - 1
+support (0, 0, 0, 0, 0, 0) 0 block commutant 1
+support (0, 0, 0, 0, 0, 0) 1 block commutant 1
+support (0, 0, 0, 0, 0, 0) 2 block commutant 1
+simultaneous slice COMMUTANT (0, 0, 0, 0, 0, 0) 0 1 [((1, [(x + 1008, 8)]), 8)]
+tensor slice (0, 0, 0, 0, 0, 0) 0 directional ranks [8] dim commutators 21 max comm rank 8
+simultaneous slice COMMUTANT (0, 0, 0, 0, 0, 0) 1 1 [((1, [(x + 1008, 8)]), 8)]
+tensor slice (0, 0, 0, 0, 0, 0) 1 directional ranks [8] dim commutators 21 max comm rank 8
+simultaneous slice COMMUTANT (0, 0, 0, 0, 0, 0) 2 1 [((1, [(x + 1008, 8)]), 8)]
+tensor slice (0, 0, 0, 0, 0, 0) 2 directional ranks [8] dim commutators 21 max comm rank 8
+support (1, 2, -2, 3, 5, -4) 0 block commutant 1
+support (1, 2, -2, 3, 5, -4) 1 block commutant 1
+support (1, 2, -2, 3, 5, -4) 2 block commutant 1
+simultaneous slice COMMUTANT (1, 2, -2, 3, 5, -4) 0 1 [((1, [(x + 1008, 8)]), 8)]
+tensor slice (1, 2, -2, 3, 5, -4) 0 directional ranks [8] dim commutators 21 max comm rank 8
+simultaneous slice COMMUTANT (1, 2, -2, 3, 5, -4) 1 1 [((1, [(x + 1008, 8)]), 8)]
+tensor slice (1, 2, -2, 3, 5, -4) 1 directional ranks [8] dim commutators 21 max comm rank 8
+simultaneous slice COMMUTANT (1, 2, -2, 3, 5, -4) 2 1 [((1, [(x + 1008, 8)]), 8)]
+tensor slice (1, 2, -2, 3, 5, -4) 2 directional ranks [8] dim commutators 21 max comm rank 8
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/scout_D942_DPS48_core_companion.py", line 48, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/scout_D942_DPS48_core_companion.py", line 23, in main
+    L,r=nm(T.T.copy(),P0).rref();assert r==8
+                                        ^^^^
+AssertionError

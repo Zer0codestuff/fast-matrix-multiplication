@@ -1,0 +1,18 @@
+augmented 7 normalized rank 351 of 352 free count 1 [(351, (15, 2, 7), '-15')]
+normalized projectors cleared
+concise lift mode 0
+moving pair frame 0
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/verify_F511_fully_moved_native_rational48.py", line 16, in <module>
+    Z=globals().copy();Z['__file__']=str(P);exec(compile(P.read_text().split('Z=[]\nfor a,i')[0],str(P),'exec'),Z)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/verify_F507_checkerboard_full_six.py", line 124, in <module>
+    X=arr([F(q)for q in FL],8);C=inv([X[i]for i in G['axes'][a]])
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/verify_F507_checkerboard_full_six.py", line 44, in inv
+    W,J=grref([r[:]+[F(int(i==j))for j in range(n)]for i,r in enumerate(A)],n)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/verify_F507_checkerboard_full_six.py", line 31, in grref
+    assert all(not w for row in W[len(J):]for w in row)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

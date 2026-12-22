@@ -1,0 +1,96 @@
+{
+  "input_sha": "658de66471f71b6b447a1388f005c9c3d684a8103679e9d7eb2b533843f7a1a3",
+  "all_exact": [
+    {
+      "first": [
+        32,
+        32,
+        37
+      ],
+      "second": [
+        37,
+        37,
+        32
+      ],
+      "numerator": "1/4*x**2 - x*y + 1/2*x + y**2 - y + 1/4",
+      "denominator": "x + 1",
+      "local_monomial_and_rank": [
+        [
+          247,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          221,
+          1
+        ]
+      ],
+      "checks": 3,
+      "absolute_bound": 3067084800
+    },
+    {
+      "first": [
+        32,
+        32,
+        41
+      ],
+      "second": [
+        41,
+        41,
+        32
+      ],
+      "numerator": "1/4*x**2 + 1/2*x - y**2 + 1/4",
+      "denominator": "x + 1",
+      "local_monomial_and_rank": [
+        [
+          247,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          221,
+          1
+        ]
+      ],
+      "checks": 3,
+      "absolute_bound": 2249195520
+    },
+    {
+      "first": [
+        42,
+        32,
+        32
+      ],
+      "second": [
+        32,
+        42,
+        42
+      ],
+      "numerator": "x**2 - 4*x*y + 4*y**2",
+      "denominator": "1/4*x**2 - x*y + y**2 - 1/4",
+      "local_monomial_and_rank": [
+        [
+          221,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          221,
+          1
+        ]
+      ],
+      "checks": 3,
+      "absolute_bound": 9814671360
+    }
+  ],
+  "obstruction": "If all 48 summand tensors are integral over Z_2, the first two polynomials' sum a is Z_2; the third then has v2 < 0 since a(a-1) is even and (2a-1)^2 odd."
+}

@@ -1,0 +1,161 @@
+[
+  {
+    "c": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "line": 0,
+    "out": {
+      "state": "triple_conditions",
+      "freedom_rank": 6,
+      "rank_Pdir": 3,
+      "equations": [
+        "t*z0",
+        "t*z1",
+        "t*z2",
+        "t*z0",
+        "t*z2",
+        "(a + b*z1 - t)/t",
+        "-b*(z0 - z2)/t",
+        "-z0",
+        "(a + b*z1 - t)/t",
+        "-(b*z0 - b*z2 + t*z2)/t",
+        "-(b*z0 + t)/t",
+        "-(b*z0 - t*z1 + t)/t"
+      ],
+      "p0": [
+        "1",
+        "0"
+      ],
+      "p_dir": [
+        "b",
+        "1"
+      ]
+    }
+  },
+  {
+    "c": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "line": 2,
+    "out": {
+      "state": "triple_conditions",
+      "freedom_rank": 6,
+      "rank_Pdir": 3,
+      "equations": [
+        "z0",
+        "z1",
+        "z2",
+        "z0",
+        "z2",
+        "-a - b*z0 + 1",
+        "-a - b*z2 + 1",
+        "b*z1 + 1"
+      ],
+      "p0": [
+        "0",
+        "1"
+      ],
+      "p_dir": [
+        "1",
+        "b"
+      ]
+    }
+  },
+  {
+    "c": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "line": 1,
+    "out": {
+      "state": "p0-zero"
+    }
+  },
+  {
+    "c": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "line": 1,
+    "out": {
+      "state": "p0-zero"
+    }
+  },
+  {
+    "c": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "line": 0,
+    "out": {
+      "state": "triple_conditions",
+      "freedom_rank": 6,
+      "rank_Pdir": 3,
+      "equations": [
+        "z0",
+        "z2",
+        "a*t + b*z1 - t",
+        "b*z0 + t - z0",
+        "a*t + b*z1 - t",
+        "b*z2 - z1 - z2",
+        "-z1",
+        "t*z1",
+        "-t*z0",
+        "-t*z2"
+      ],
+      "p0": [
+        "0",
+        "-1"
+      ],
+      "p_dir": [
+        "1",
+        "-b"
+      ]
+    }
+  },
+  {
+    "c": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "line": 3,
+    "out": {
+      "state": "triple_conditions",
+      "freedom_rank": 6,
+      "rank_Pdir": 3,
+      "equations": [
+        "-a - b*z0 - 1",
+        "-b*z2",
+        "a + b*z0 + 1",
+        "b*z1 + b*z2 - 1",
+        "b*z1 - 1",
+        "-z1",
+        "-z0",
+        "-z1",
+        "-z2"
+      ],
+      "p0": [
+        "-1",
+        "0"
+      ],
+      "p_dir": [
+        "-b",
+        "1"
+      ]
+    }
+  }
+]

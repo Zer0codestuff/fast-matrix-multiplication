@@ -1,0 +1,26 @@
+# F253 — Independent focused audit of B RR vector-intercept powers and the ordered tape
+
+**Verdict:** checked positive. With S=H and (mu_j=e_j), the operator's *coefficient tensor*, not only its edge count, is exactly the H-th ordinary tensor power of the named scalar affine-incidence masked multiplication tensor. The signed private tape and global literal bank implement this fused data layout also over any associative unital ring, without ordering changes. I did not redo the Riemann–Roch estimates, code enumerator expectations, asymptotic constants, or prior-art priority.
+
+Source: `../astra-B/sparse-cycle-amplification/RR-VECTOR-INTERCEPT-GLOBAL-CODE-POWER.md`, especially §3 (power identification) and §2 (bank identity); independent expansion of the C892 private tape is also recorded in F210.
+
+## 1. Literal multilinear coefficient identification
+
+A scalar seed term has ordered addresses
+    ((a,b,ell)_A, (x,b+a x,ell)_B, (a,b,x)_O),
+with (a,b,x∈K, ell∈[w_0]). A term in the H-fold Kronecker expansion is the ordered H-tuple of arbitrary seed terms. Regroup the factors into A, B and O (each is a fixed permutation of vector-space basis indices), then regroup the A address into the whole slope a-vector, whole intercept b-vector, and one lane tuple ((ell_1,…,ell_H)); do identically on B with the **same ordering** of lane digits. Its output address is the full tuple of the a,b,x coordinates. The B intercept vector is exactly (y=b+sum_j e_j a_j x_j). Conversely each formal term of the vector-intercept formula uniquely specifies those H seed terms. Thus there are exactly (Q^{3H}w_0^H) basis coefficients, each 1, and all other coefficients are zero on either description. No reweighting, output projection, identification of different outputs, or multiplication of data entries from separate copies was made. In particular a fused A lane is one input variable with a tuple address, not a product of the H independent seed inputs. This is the ordinary tensor power identification over fields; the ordered monomial identity then makes sense over rings.
+
+A fixed single lane gives one distinct coefficient for every output slice in the fused tensor, hence the output flattening lower (Q^{3H}) holds in every data characteristic (and geometric border rank by flattening semi-continuity). The stronger Koszul statement for the single-copy strictness, if invoked, is separate from the equality calculation. The audited identification yields the claimed asymptotic squeeze conditional on the separate upper-bound margin.
+
+## 2. Ordered expansion and true bank reuse
+
+In a matching, denote all neighbors agreeing with output i on axis l by (J_l) (sets are pairwise disjoint) and their A and B sums in that lane by (X_l,Y_l). The shared products minus the private product expand to desired i-diagonal plus the following signed errors in exact left→right order:
+
+    Σ_l(A_i,l Y_l + X_l B_i,l)
+      − A_i,w·Σ_lY_l + (Σ_lX_l)·B_i,w − Σ_(l≠j) X_l Y_j.
+
+All are cross edges: either one endpoint is the desired position, or endpoints come from distinct disjoint J sets. Different terms in an output have different physical A/B address pairs; cancellation of same-neighbor-lane products occurred before the formula above. The raw correction bank key is (full physical row, full physical column, full row lane tuple, full column lane tuple). Neither a row's position in a matching nor its RS word nor the relative label λ participates in the key. Therefore two matches can evaluate the identical product once, even if they independently relabel their lanes to axes, provided both address components retain the true tuples. No swapping of factors is permitted or used. If a correction pair happens to be on the physical mask, it is still the same raw A→B key; it does not mean an extra output contribution. A unique matching serves each desired output and every correction there has coefficient 0,1 or −1. Using (w²) raw keys per physical pair is a safe upper even though the tape never needs a shared (w,w) cross key. The only required ring identities are addition, distributivity in the stated factor order, and subtraction, not commutation or scalar inverses.
+
+## 3. Independent replay and controls
+
+`f253-rr-vector-audit/replay_power_fold_and_literal_bank.py` enumerates Kronecker and vector-incidence coefficients from independent loops on (p,H,w0)=(2,2,2),(2,3,2),(3,2,2), total 7,268 coefficients; reversing only B's lane-digit order fails in all three (total 3,634 wrong monomials). Then a full F3-label H=2 exact-power fixture has 81 physical matchings with 729 outputs and 6,561 checked offsets. I independently shuffle the RS assignment **and** the actual lane ordering in every matching; 34,992 correction uses reduce to 21,629 literal bank keys, 10,219 keys repeated. All 729 M2(Z) outputs match ordinary ordered targets. Reversing the bank products, or omitting only mixed-lane corrections, separately fails in all 729 outputs. No on-mask crossing appears in this chosen small nondegenerate-offset fixture; its general safety is by the key argument in §2, not by claiming this sample has any. This finite replay does not test the RR/code asymptotic sparsification. Nothing published.

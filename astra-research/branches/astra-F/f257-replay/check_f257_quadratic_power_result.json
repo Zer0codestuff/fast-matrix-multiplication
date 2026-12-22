@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "seed_probe_coefficients": 8,
+  "fixtures": [
+    {
+      "power": 1,
+      "modulus": 2,
+      "dimension": 2,
+      "exact_crt_basis_multiplications": 4,
+      "expected_products_over_local": 3
+    },
+    {
+      "power": 1,
+      "modulus": 4,
+      "dimension": 2,
+      "exact_crt_basis_multiplications": 4,
+      "expected_products_over_local": 3
+    },
+    {
+      "power": 1,
+      "modulus": 128,
+      "dimension": 2,
+      "exact_crt_basis_multiplications": 4,
+      "expected_products_over_local": 3
+    },
+    {
+      "power": 2,
+      "modulus": 2,
+      "dimension": 4,
+      "exact_crt_basis_multiplications": 16,
+      "expected_products_over_local": 6
+    },
+    {
+      "power": 2,
+      "modulus": 4,
+      "dimension": 4,
+      "exact_crt_basis_multiplications": 16,
+      "expected_products_over_local": 6
+    },
+    {
+      "power": 2,
+      "modulus": 128,
+      "dimension": 4,
+      "exact_crt_basis_multiplications": 16,
+      "expected_products_over_local": 6
+    },
+    {
+      "power": 3,
+      "modulus": 2,
+      "dimension": 8,
+      "exact_crt_basis_multiplications": 64,
+      "expected_products_over_local": 12
+    },
+    {
+      "power": 3,
+      "modulus": 4,
+      "dimension": 8,
+      "exact_crt_basis_multiplications": 64,
+      "expected_products_over_local": 12
+    },
+    {
+      "power": 3,
+      "modulus": 128,
+      "dimension": 8,
+      "exact_crt_basis_multiplications": 64,
+      "expected_products_over_local": 12
+    },
+    {
+      "power": 4,
+      "modulus": 2,
+      "dimension": 16,
+      "exact_crt_basis_multiplications": 256,
+      "expected_products_over_local": 24
+    },
+    {
+      "power": 4,
+      "modulus": 4,
+      "dimension": 16,
+      "exact_crt_basis_multiplications": 256,
+      "expected_products_over_local": 24
+    },
+    {
+      "power": 4,
+      "modulus": 128,
+      "dimension": 16,
+      "exact_crt_basis_multiplications": 256,
+      "expected_products_over_local": 24
+    }
+  ]
+}

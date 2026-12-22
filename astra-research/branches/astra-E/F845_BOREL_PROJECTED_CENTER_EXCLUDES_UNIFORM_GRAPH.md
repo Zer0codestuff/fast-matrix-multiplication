@@ -1,0 +1,28 @@
+# F845. A projected center Hilbert limit excludes the uniform width-eight graph
+
+Private candidate, not an unrestricted border lower. In the actual pure curvilinear width-eight chart of F801, add the Hilbert scheme of the **projected** 24 term centers to the existing F752 compactification. One can choose a feasible limiting point at which the projected center ideal in x,y is monomial. For any genuine dense-open DVR lift to such a point the uniform coefficient of F802 is impossible. This excludes the uniform graph companion after appropriate proper fixation but does not show that the nonuniform graph is impossible. C1021's final nonuniform model fits this distinction.
+
+## 1. Fix projection independently, after fixing the full center datum
+
+Let X=P³ and p₀ the unique Borel-fixed rank-one center in F752. In its affine coordinate patch take physical entries 1,x,y,w of the short matrix, with z=w−xy the normal equation of D. The projection to (x,y) extends near p₀ and is equivariant for the two independent physical diagonal torus weights on x and y. No equivariance for the full Borel is needed. Complete the target to P¹×P¹ with this torus action.
+
+Use the dense open of genuine rank-24 decomposition parameters with 24 distinct centers, all in this projection patch and with pairwise DISTINCT projections. These are nonempty open conditions on the independent short heads in the original parameterization; the generic projected wedge saturation locus is also open and nonempty under the hypothesis. Take the closure of this data in the proper product of the paired Quots and both length-24 Hilbert schemes (centers on P³ and their projections). Its projection forgetting the new Hilbert factor is the full old closure: the image is closed by properness and contains the corresponding dense-open set. First choose the old Borel-fixed point as in F752 (or pass to any such candidate for the pure-curvilinear chart). The fiber over that point in the new proper closure is nonempty and stable under the physical two-torus, since the original point is Borel fixed and the projection datum is torus equivariant. A complete torus-stable fiber has a fixed point. Take a genuine DVR lift to that fixed point from the dense-open data. In particular we are not claiming equivariance of the resulting arc or of the projection for a unipotent Borel.
+
+The projected center special scheme is supported at (0,0): every full center approaches p₀, and the projection is regular there. For example after splitting the center labels over a finite extension, all projected branches then have that specialization; the special Hilbert zero-cycle agrees by Hilbert-Chow. Its local completed ideal is monomial, since it is invariant under the independent diagonal torus and has finite colength (reduce modulo a sufficiently high monomial maximal-ideal power; all weight spaces are one-dimensional). Its length is 24 by flatness of the PROJECTED Hilbert family, not inferred from the length of the image of the special full center scheme.
+
+## 2. A generic annihilator survives in the projected center ideal
+
+Use the F802 uniform graph notation with projected coefficient ring S=k[[x,y,ε]], f_0=g=x⁴y⁴, D00 mod g equal to a series ℓ coprime to g. At ε≠0 the horizontal Ext module for the local original sheaf is the S-relative dual of the finite torsion T in B²/im D, B=S/f (F802 §2). By that computation, T is the kernel of the row (-D10,D00). It is annihilated by D00, not just set-theoretically supported in its zero locus: for a representative u=(u1,u2) in the kernel,
+
+    D00 u2 = D10 u1 in B,
+    D00 u = u1 (D00,D10) in im D.
+
+Also f annihilates T and its local dual. Under the identified relative finite module the action of S is unchanged. For a genuine arc the generic Ext module has one copy of the residue field at each of the 24 short centers (the exact one-term resolution, with distinct centers); the finite relative comparison forgets z but preserves x,y. Our chosen generic centers also have distinct x,y projections, so f,D00 vanish on the entire projected generic length-24 subscheme. Since x and y specialize to nilpotents in the finite flat center algebra, substituting their elements into S is legitimate by completion. The algebra is ε-torsion-free, hence f,D00 vanish over the whole family. Therefore g,ℓ belong to its SPECIAL projected center ideal (reduce D00 modulo ε and then subtract a multiple of g if necessary).
+
+This argument cannot be made by claiming z kills the special FULL Hilbert scheme. The fact that the monic z-action is divisible by ε on a finite Ext lattice need not give the same divisibility inside the flat center algebra, and z-thickenings would invalidate the length comparison. The separately compactified projected scheme is what supplies length 24 in only the two coordinates.
+
+## 3. Uniform graph gives a monomial colength at most 16
+
+Let a=ord_x ℓ(x,0), b=ord_y ℓ(0,y). Both finite by coprimality; if either is zero, ℓ is a unit and no nonempty special center subscheme can contain it. Otherwise a,b>0. F802 gives μ=length k[[x,y]]/(g,ℓ)=32, and on g=x⁴y⁴ this is 4(a+b). Thus a+b=8. Since the projected ideal is monomial and contains ℓ, it contains the pure monomials x^a and y^b separately. Therefore its colength is at most ab≤16, strictly below 24. Contradiction.
+
+This is characteristic free and also applies when the curvilinear axes on the two sides differ. A nonuniform leading ℓ sharing an axis with g does not meet the length identity; e.g. C1021's local nonuniform model specializes projected ideal (y,x²⁴) and survives this very test. Thus the remaining target is genuinely the nonuniform locus, not an inferred global lower.

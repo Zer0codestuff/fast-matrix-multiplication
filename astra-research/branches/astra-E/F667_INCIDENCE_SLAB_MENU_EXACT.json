@@ -1,0 +1,54 @@
+{
+  "gamma_exponent": "628823/1000000",
+  "per_bit_factor": "3587/1000",
+  "nodes": 69,
+  "max_depth": 6,
+  "accepting_actions": {
+    "Slab5,0": 1,
+    "Slab8,1Mirror": 2,
+    "Slab8,1": 2,
+    "P0": 13,
+    "P1": 13,
+    "Slab6,1": 10,
+    "Slab11,2": 1,
+    "Slab6,1Mirror": 9,
+    "Slab11,2Mirror": 1
+  },
+  "exact_box_replays": [
+    [
+      3,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      1
+    ]
+  ],
+  "width_formula_checked": [
+    [
+      3,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      11,
+      2
+    ]
+  ],
+  "method": "Convexity at each triangle; integer intervals at vertices via scaled alternating Taylor and elementary atanh enclosures for log."
+}

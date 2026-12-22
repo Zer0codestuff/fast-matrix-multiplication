@@ -1,0 +1,22 @@
+# A1658 — A rank-10 third quotient ray must lie in both character hyperplanes
+
+Scope: the fixed 9×8×8 double-L quotients of A1635's six-square core. Strengthens the exact union-of-two-hyperplanes gate A1647 to their **intersection**, in all six further quotient orientations. Still only a necessary condition, not a rank-152 result.
+
+## Exclude the complement of the shared character hyperplane without a polynomial search
+
+In A1646/A1647 there are two left and two right eigen-directions, with exactly one nonzero entry in their mutual pairing. Its left eigen-covector ℓ and right eigen-ray e have the same eigen-character (by the nonzero pairing). Thus the normalized slice algebra splits in the decomposition span(e)⊕ker(ℓ), with no cross block on any slice. Return to the physical coordinates; the double quotient is the sum of an isolated scalar rank-one block and a complementary tensor T′. Its exact rank12 implies R(T′)≥11, by adding back the one atom. If the physical ray r is outside the shared-character hyperplane, the quotient along r is injective on the complementary block; project the other paired mode along the isolated scalar direction to recover T′. Therefore this quotient alone has rank≥11. The six character identities and coordinate maps are independently recovered in A1658.
+
+## On the shared hyperplane, exclude every ray off the other hyperplane
+
+Let f0 be the shared-character functional in physical coordinates in the *newly quotiented* mode, and φ the other form in A1647. Both contractions are exact rank-one slices (as checked by A1655/A1658). Suppose r is in ker(f0) but φ(r)≠0; scale to φ(r)=1. This is a whole affine 6-space. If the third quotient had rank≤10, reserve the surviving rank-one f0 slice as one dyad, using the elementary packet replacement identity of A1643. Quotient either paired mode along its known rank-one factor; after this operation the remaining rank is ≤9. The operation is on fixed physical coordinates, so the subsequent r quotient and matrix slice selector can be taken simultaneously.
+
+Select square order-7 slices in either of those two legitimate projected shapes. In a reference chart with an invertible raw seven-square matrix, write the normalized raw slices as (I,A,B), and let H be the normalized matrix for φ, of rank ≤1. For a held functional x, the correction (x−x(r)φ) annihilates r and realizes the actual quotient slice. Put F=f(r), X=u(r), Y=v(r), h=tr(H), s=1−hF, using f,u,v for the raw reference and two other functionals. With (A'=(A−XH)(I−FH)^{-1}), (B'=(B−YH)(I−FH)^{-1}), the exact identity is
+```
+s[A',B'](I−FH)
+= s[A,B] + F(AHB−BHA) − X(HB−BH) − Y(AH−HA).
+```
+It follows directly from (H²=hH). The right-hand correction to s[A,B] has rank at most two: if H=c dᵀ, its column/row generators are (c,Ac,Bc) and (dᵀ,dᵀA,dᵀB), paired by a 3×3 skew-symmetric matrix with parameters F,X,Y. Thus every 5-minor is divisible by (s³) (at most two update columns contribute). Divide by only (s²), obtaining a cubic polynomial in the six affine coordinates. If s≠0, the matrix rank would be ≤4 by Strassen's bound for order7 and rank≤9; if s=0 the retained factor s makes the cubic zero automatically. No determinant-chart exception, reduced-scheme issue, or limiting complementarity claim is hidden here.
+
+For each of the six shared-hyperplane patches, A1657 combines both legitimate reservations and selects 84 cubic constraints. Their coefficient span is all (\binom{6+3}{3}=84) dimensions. A1658 independently reconstructs literal corrected order-seven matrices, evaluates the cubics as the 5-minors of the normalized commutator expression divided by s², and obtains an exact-evaluation matrix of rank84 at 84 rational grid assignments (reduced modulo the independent prime 1013; all evaluated denominators verified nonzero). A nonzero rational evaluation determinant is certified by its nonzero reduction, so the cubics span the full characteristic-zero space and include the constant 1. This excludes the entire affine patch. No null or upper-rank conclusion is inferred from modular arithmetic. Data indices 0,2,5,7,9,11; audit SHA 04c2541a59079358922af3b9bfcee071302b51f64b1e2635a2d579a1f11fc3cd.
+
+Therefore **both** physical forms in the table of A1647 must vanish for a rank≤10 further quotient. The native d ray in A1648 satisfies both and really does yield width≤10, so no unconditional blanket exclusion is possible. The new quads/cubics do not yet classify the five-dimensional projective intersection. A1660–A1661 prepare exact further rank-one reservations inside it.

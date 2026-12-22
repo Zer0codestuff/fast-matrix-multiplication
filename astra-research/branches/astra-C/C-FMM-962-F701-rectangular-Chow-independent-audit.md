@@ -1,0 +1,33 @@
+# C962 — Independent audit of F701 rectangular Chow divisibility
+
+**PASS §§1–3**, with requested focus on §2, source F701_RECTANGULAR_CHOW_DIVISIBILITY_BORDER_BOUND.md SHA f391914b3db236b069ceb9998df0bcf73c461ef03082093a9403b41ab4be9b0a. Over any algebraically closed field, the projected Koszul determinant is the reduced Segre Chow form at t=1, and its t-th power for the long-index replication. The resulting exact divisibility obstruction to geometric border rank equal to (a+b−1)t is sound. This is a geometric border-rank bound, not an optimal-rank or priority assertion.
+
+## 1. Universal square flattening and determinant twist
+
+Write q=a+b−1, p=a−1, δ=binom(q−1,p). The source dimension is $bt\binom{q}{p}=qt\delta$, and target dimension $at\binom{q}{p+1}=qt\delta$. Source and target determinant exponents are $bt\binom{q-1}{p-1}=pt\delta$ and $at\binom{q-1}{p}=at\delta$, because q−p=b and p+1=a. Thus the determinant is a section of $\mathcal O_G(t\delta)$. The long index is carried along unchanged, giving a literal direct sum of t copies of the t=1 map; there is no tensor direct-sum rank assumption here.
+
+## 2. Characteristic-free nonvanishing and reduced Chow divisor
+
+At t=1 take the literal convolution projection $e_{ij}\mapsto z_{i+j}$ (indices starting at zero). It is surjective, and the q bilinear sections are the coefficients of the product of two nonzero polynomials; they have no common zero on the Segre over any field, since the base polynomial ring is a domain. Hence their Koszul complex is exact as a complex of sheaves (one section is a unit in some trivialization at every point). Twist by $\mathcal O_X(b,-1)$. The j-th term has line twist $(b-j,-1-j)$. For j≤b−2 the second factor has line exponent strictly between −b and 0, and for j≥b+1 through q the first exponent is strictly between −a and 0. Both intervals are acyclic. The only surviving cohomology is:
+- j=b: $H^0(\mathcal O(0))\otimes H^{b-1}(\mathcal O(-b-1))$, dimension b;
+- j=b−1: $H^0(\mathcal O(1))\otimes H^{b-1}(\mathcal O(-b))$, dimension a.
+
+Their sole first-page differential must be an isomorphism by exact hypercohomology. It is the claimed projected exterior map: multiplication by $y_j$ on the two top cohomology spaces is dual to sending 1 to $y_j$, multiplication by $x_i$ inserts $x_i$ in degree 1, and interior contraction by the projected vector on $\Lambda^j Q^*$ becomes exterior multiplication under $\Lambda^j Q^*=\Lambda^{q-j}Q\otimes\det Q^*$, up to an overall sign. Here q−b=p. These line bundle cohomology and duality statements do not require characteristic zero. In fact convolution gives an integral matrix with determinant ±1: the identical integral matrix is invertible modulo every prime by the analytic proof, so its determinant has no prime divisor.
+
+If a rank-one vector is killed, use row/column coordinates where it is $e_{11}$. Then select the relevant input column of B and a p-fold wedge whose p-plane contains the other at most p projected vectors in that column. Its image is zero. This proves determinant vanishing on the incidence divisor.
+
+For an independent check of the reduced divisor and degree without relying on informal pencil intersection multiplicities, use the incidence on $X\times G$. Put $k=ab-q$, the vector kernel dimension. For a fixed Segre point the condition has codimension q in G, hence incidence (a Grassmann bundle over X) has dimension dim G−1. For k≥2 the locus of two distinct rank-one points in one kernel has incidence dimension at most dim G−2; for k=1 it is absent. The locus of a tangent direction at one such point persisting in the kernel has dimension at most dim G−3 by choosing a point (dimension q−1), a projective tangent direction (q−2), then containing the associated two-plane (codimension 2q). Thus the incidence has generic degree one onto its divisor and is generically separate/unramified, also in positive characteristic. Its class is the top Chern class of $Q\otimes\mathcal O_X(1,1)$ (the universal quotient of the tautological rank-one vector vanishes, and the zero locus is the smooth expected-codimension Grassmannian bundle). Pushforward picks $c_1(Q)\int_X(H_x+H_y)^{q-1}=\delta c_1(Q)$. This agrees with the classical degree-of-Chow statement, e.g. [Sturmfels, Chow forms, Theorem 1.1](https://math.berkeley.edu/~bernd/chowforms.pdf). Since the determinant is nonzero and vanishes on the reduced divisor with this exact class, multiplicity one and no further effective components follow from Pic(G)=Z[O(1)] and projectivity.
+
+## 3. Factored sections and border closure
+
+On the open where each projected first factor u_i is nonzero, the rank-saturated factoring bundle is the direct sum of $\Lambda^p(Q/\mathcal O u_i)$, one summand per qt terms. The wedge's kernel is exactly the quotient kernel by $\mathcal O u_i$, for any nonzero vector and any field. The inserted trivial line has an actual nowhere-zero section u_i on this open. The first determinant degree is
+\[
+  qt\binom{q-2}{p-1}-pt\delta=t\delta\frac{p}{q-1},
+\]
+and the second degree is the complementary $t\delta(q-1-p)/(q-1)$. Killing any fixed nonzero first factor is codimension q in G, so sections extend across the complement by normality (no extension of the factoring bundle itself required). If terms vanish, determinant zero is harmless. Multiplying two nonzero sections on integral G never gives zero; their projective product image is closed by properness, hence its affine cone including 0 is closed. T → determinant section is polynomial, so the factorization constraint passes to **geometric border rank** with no interpolation or degeneration regularity premise.
+
+For the matrix-multiplication tensor the determinant divisor is t times the reduced irreducible Chow divisor. Each factor must therefore have an integer multiple of that divisor as its zero cycle. Comparing degrees yields $(q-1)\mid tp$. Examples a=3,b=4 force divisibility by 5; a=4,b=5 by 7; a=3,b=5 by 3. Swapping a and b reverses the fractions but gives exactly the same divisibility condition.
+
+## 4. Independent integral replay
+
+fmm_C962_rectangular_chow_koszul_replay.py constructs the projected matrices independently from the wedge signs, not from F701's output. Bareiss determinants for ten shapes (nine rectangular or transposed-rectangular entries as listed in the log, plus 2×2) are all +1 up to the 280×280 matrices for 4×5 and 5×4. The integral loop separately checks both determinant degrees and the divisibility predicate at t=1,2,3,4,5,7,9,12. Script SHA 2440998f…, log d19188fe…. This is a cross-check of one projection and the degree ledger, not the proof of border closure. No publication.

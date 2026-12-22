@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1717_independent_matrix_buffer_quotient_audit.py", line 54, in <module>
+    U=test_tensor();V=tests();print(U,dict(V),flush=True)
+                      ^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1717_independent_matrix_buffer_quotient_audit.py", line 42, in tests
+    U,J=S.rref();C=M([[S[i,j]for j in J]for i in range(n)])
+                                      ^
+TypeError: 'int' object is not iterable

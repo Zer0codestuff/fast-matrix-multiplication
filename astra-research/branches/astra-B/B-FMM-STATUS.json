@@ -758,12 +758,12 @@
     "uniform_full_composites": {
       "proof": "B-E35-ONE-DEFECT-UNIFORM-OUTER-COMPOSITES.md",
       "Winograd": {
-        "shape": "(4d\u22125,4d+1,4d+1), d\u226513",
-        "rank_bound": "(56d^3+300d^2\u221241d\u2212180)/3",
+        "shape": "(4d−5,4d+1,4d+1), d≥13",
+        "rank_bound": "(56d^3+300d^2−41d−180)/3",
         "saving_vs_same_wrapper": "6d"
       },
       "Strassen": {
-        "shape": "(10h+2,12h+5,12h+3), h\u22655",
+        "shape": "(10h+2,12h+5,12h+3), h≥5",
         "rank_bound": "408h^3+1456h^2+1309h+193",
         "saving_vs_same_wrapper": "6h^2+17h+5"
       }
@@ -1881,5 +1881,142 @@
       ]
     },
     "unweighted_l5_open_projection": "B-E35-CROWN5-Q7-DELETION-RESEARCH.md"
+  },
+  "affine_incidence_mask_exact_amplification": {
+    "pinned_comparator_commit": "458fcf82dcc4d3cf482bd939202715054240e3f7",
+    "operator": "exact q^3 selected outputs y=a*x+b from q^2 x 2 by 2 x q^2; label field F_q independent of the arbitrary associative data ring",
+    "square_order_exact": {
+      "bound": "(3q^3+q^2)/2+2q(q-1)(sqrt(q)-1)",
+      "leading_constant": "3/2 vs matched pinned 11/6; relative saving tends to 2/11 along 3^(2m)",
+      "fixtures": [
+        {
+          "q": 81,
+          "products": 893754,
+          "matched_control": 975402,
+          "all_physical_outputs_verified": 531441,
+          "block_ring": "M2(Z)"
+        },
+        {
+          "q": 729,
+          "products": 607850406,
+          "matched_control": 710359470,
+          "all_quotient_positions_verified": 531441
+        }
+      ],
+      "note": "sparse-cycle-amplification/HERMITIAN-DUAL-BANKS-THEOREM.md",
+      "manifest": "sparse-cycle-amplification/HERMITIAN-DUAL-BANKS-MANIFEST.sha256"
+    },
+    "characteristic_3_reciprocal_exact_fallback": "sparse-cycle-amplification/RECIPROCAL-ORBIT-EXACT-THEOREM.md",
+    "all_h_fixed_prime_exact": "sparse-cycle-amplification/REVERSAL-NORM-DUAL-BANKS-THEOREM.md",
+    "separate_border": "sparse-cycle-amplification/ALL-FIELDS-BORDER-DUAL-BANKS.md",
+    "additive_image_equality_and_residual_rigidity": [
+      "sparse-cycle-amplification/ADDITIVE-DUAL-BANKS-SHARP-IMAGE-BARRIER.md",
+      "sparse-cycle-amplification/DUAL-BANKS-FIXED-PRIVATE-RIGIDITY.md"
+    ],
+    "scope": "same masked exact product count; no dense rank, world record, exponent, latency, or unrestricted lower bound claim",
+    "multi_diagonal_square_label_exact": {
+      "theorem": "q^3+O(q^3 loglog(q)/log(q)), q=3^(2m)",
+      "field_lower": "q^3 by output flattening",
+      "replay": "sparse-cycle-amplification/MULTI-DIAGONAL-MANIFEST.sha256",
+      "full_output_checks_at_q81": 531441,
+      "note": "sparse-cycle-amplification/MULTI-DIAGONAL-INCIDENCE-THEOREM.md",
+      "note_finite_q81": "local complete and mask exact, costs more than earlier Hermitian finite control; asymptotic via uniform analytic construction"
+    },
+    "multi_diagonal_general_label_exact": {
+      "note": "sparse-cycle-amplification/MULTI-DIAGONAL-ALL-DEGREES-RECIPROCAL-FIBER.md",
+      "theorem": "q^3+O_p(q^3(log h)^2/h), q=p^h for any fixed p",
+      "general_label_lift_replay": "sparse-cycle-amplification/MULTI-DIAGONAL-ALL-LABEL-DEGREES-EXACT-REPLAY.json"
+    }
+  },
+  "dense_thin_exact_constructive": {
+    "width_two_all_n": "n^2+O(n^2 loglog(n)/log(n)) explicit baseline-grid, stronger deterministic low-rank difference-bank excess 2^{-(sqrt(2)-o(1)) sqrt(log_2 n)} relative",
+    "rings": "associative unital, ordered signed ternary, no data division; distinguish Brockett-Dobkin older characteristic not 2",
+    "note": "sparse-cycle-amplification/MULTI-DIAGONAL-DENSE-COROLLARY.md",
+    "fixtures": [
+      {
+        "n": 64,
+        "rank_upper": 6016,
+        "HK_formula": 6176,
+        "integrated_noncomm_M2Z_outputs": 4096
+      },
+      {
+        "n": 512,
+        "rank_upper": 378880,
+        "HK_formula": 393472,
+        "integrated_noncomm_M2Z_outputs": 262144
+      },
+      {
+        "n": 729,
+        "rank_upper": 785862,
+        "HK_formula": 797526,
+        "integrated_noncomm_M2Z_outputs": 531441
+      }
+    ],
+    "locality_lower": "sparse-cycle-amplification/POINT-LOCAL-EXACT-RANK-LOWER.md",
+    "C892_C893_geometry_audit": "sparse-cycle-amplification/AUDIT-C892-C893-GEOMETRY-AND-PARAMETERS.md",
+    "C893_architecture_ceiling": "sparse-cycle-amplification/DIFFERENCE-BANK-ARCHITECTURAL-CEILING.md",
+    "comparison_scope": "HK formula comparison only at finite sizes; no universal current record assertion"
+  },
+  "fixed_binary_trace_lane_leading_one": {
+    "scope": "ordinary exact dense N×w×N, all N large, w≤N^alpha, alpha<0.2075187496; data characteristic 2; product count only",
+    "bound": "N^2+O_alpha(N^(2−eta)) with eta>0",
+    "theorem": "sparse-cycle-amplification/TRACE-LANE-FIXED-BINARY-LEADING-ONE.md",
+    "replay": "sparse-cycle-amplification/TRACE-LANE-FIXED-BINARY-LEADING-ONE-REPLAY.json",
+    "independent_check": "../astra-C/C-AUDIT-B-trace-lane-prime-field.md",
+    "partial_linear": "sparse-cycle-amplification/TRACE-LANE-FAST-PRIVATE-LINEAR-STAGES.md",
+    "prior_art": "alternative exact dense method, not dominant: Uznański 2026-12-16 below width exponent 1/2, all rings, O(N²) total"
+  },
+  "fixed_positive_characteristic_ternary_active_leading_one": {
+    "scope": "ordinary exact dense N×w×N, all N large, w≤N^alpha, alpha<0.17330891569264; fixed positive data characteristic M incl prime-powers and composites by CRT; product count only",
+    "bound": "N^2+O_(alpha,M)(N^(2−eta)) with eta>0",
+    "theorem": "sparse-cycle-amplification/ODD-PRIME-TERNARY-ACTIVE-SYSTEMATIC-BANK.md",
+    "replay": "sparse-cycle-amplification/ODD-PRIME-TERNARY-ACTIVE-SYSTEMATIC-BANK-REPLAY.json",
+    "predecessor": "sparse-cycle-amplification/ODD-PRIME-RELATIVE-LABEL-BANK.md",
+    "setup": "deterministic masks and linear labels by conditional expectation; Galois-ring and trace coefficient setup independent of input data",
+    "comparator": "alternative exact dense method, not dominant: Uznański 2026-12-16 below width exponent 1/2, all rings, O(N²) total"
+  },
+  "affine_incidence_polynomial_width": {
+    "operator": "physical affine incidence y=ax+b, Q² rows and Q² cols, Q³ specified outputs, independent contracted width w; exact signed ordered products",
+    "dossier": "sparse-cycle-amplification/MASKED-AFFINE-DOSSIER.md",
+    "baseline_all_fixed_label_primes": "../astra-C/C-FMM-910-all-label-degrees-inverse-graph-affine-mask.md",
+    "ordinary_and_geometric_border_rank_lower": "Q^3+Q^2(w−1), unrestricted, separate Koszul projection proof",
+    "koszul_proof": "sparse-cycle-amplification/MASKED-MULTIPLICATION-GLOBAL-KOSZUL-LOWER.md",
+    "data_positive_only": "sparse-cycle-amplification/RR-COUPLED-BANK-POSITIVE-DATA-TRACE.md",
+    "older_binary_ternary_audited_signed": "sparse-cycle-amplification/RR-COUPLED-BANK-AND-BINARY-POLAR-INTERCEPT.md",
+    "older_binary_ternary_audited_widths": {
+      "p2": "Q^(1/550)",
+      "p3": "Q^(1/1500)"
+    },
+    "odd_degree_two_independently_audited": "sparse-cycle-amplification/RR-ODD-DEGREE-TWO-COUPLED-BANK.md",
+    "product_palette_packed_roles": {
+      "theorem": "sparse-cycle-amplification/RR-PRODUCT-PALETTE-AND-PACKED-ROLES.md",
+      "audit": "../astra-C/C-AUDIT-B-product-palette-packed-roles.md",
+      "replay": "sparse-cycle-amplification/RR-PRODUCT-PALETTE-AND-PACKED-ROLES-REPLAY.json",
+      "scope": "older signed widths 1/340 binary and 1/510 ternary; all data rings, all large degrees"
+    },
+    "ordinary_divisor_overshoot_audited_signed": {
+      "theorem": "sparse-cycle-amplification/RR-ORDINARY-DIVISORS-AND-GENUS-OVERSHOOT.md",
+      "audit": "../astra-C/C-AUDIT-B-ordinary-divisor-overshoot.md",
+      "widths": {
+        "p2": "Q^(1/150)",
+        "p3": "Q^(1/166)"
+      },
+      "scope": "ordered multiplicative products Q^3+O(Q^(3−eta)), all large label degrees, arbitrary data ring"
+    },
+    "positive_data_and_bounded_CRT_candidate": {
+      "theorem": "sparse-cycle-amplification/RR-ORDINARY-DIVISORS-POSITIVE-DATA-AND-MODULAR.md",
+      "widths": {
+        "p2": "Q^(1/82)",
+        "p3": "Q^(1/90)"
+      },
+      "scope": "fixed positive data characteristic, or exact bounded integer recovery counted in modular word-products, not char 0 tensor rank or total arithmetic"
+    },
+    "partial_linear_bounded_CRT": "sparse-cycle-amplification/RR-MASKED-FAST-PRIVATE-LINEAR-STAGES.md",
+    "intrinsic_ceiling": "C921 dense cloning forces polynomial loss above width exponent 2/3 (fields, ordinary or border rank); C918 gives stronger pointwise higher-width powers in some range.",
+    "ordinary_general_odd_audited": {
+      "theorem_section": "sparse-cycle-amplification/RR-ORDINARY-DIVISORS-AND-GENUS-OVERSHOOT.md §3",
+      "width": "Q^(1/(55p)) for every fixed p>=5",
+      "independent_check": "C sanity PASS on exact §3 coefficient and tower delta"
+    }
   }
 }

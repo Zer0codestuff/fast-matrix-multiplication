@@ -1,0 +1,169 @@
+{
+  "base_mode_dimensions": [
+    28,
+    28,
+    28
+  ],
+  "base_pair_dimensions": [
+    10,
+    10,
+    10
+  ],
+  "base_triple": 7,
+  "base_single_only": [
+    15,
+    15,
+    15
+  ],
+  "base_outside": 3,
+  "base_J_rank": 61,
+  "integral_Smith": {
+    "one0": {
+      "unit_diagonal": 28,
+      "zero_diagonal": 0
+    },
+    "one1": {
+      "unit_diagonal": 28,
+      "zero_diagonal": 0
+    },
+    "one2": {
+      "unit_diagonal": 28,
+      "zero_diagonal": 0
+    },
+    "pair0": {
+      "unit_diagonal": 46,
+      "zero_diagonal": 10
+    },
+    "pair1": {
+      "unit_diagonal": 46,
+      "zero_diagonal": 10
+    },
+    "pair2": {
+      "unit_diagonal": 46,
+      "zero_diagonal": 10
+    },
+    "all": {
+      "unit_diagonal": 61,
+      "zero_diagonal": 3
+    },
+    "triple_overlap_system": {
+      "unit_diagonal": 77,
+      "zero_diagonal": 7
+    },
+    "native_atoms": {
+      "unit_diagonal": 7,
+      "zero_diagonal": 0
+    }
+  },
+  "rank49_whole_J_mod2_rank": 2101,
+  "rank49_J_exact_from_formula": 2101,
+  "rank49_tangent_raw": 251,
+  "rank49_tangent_normalized": 153,
+  "rank49_pure_gauge_tangent": 45,
+  "rank49_additional_normalized_directions": 108,
+  "base_Phi_pullback_dual": [
+    "136/9",
+    "-220/27",
+    "220/27",
+    "-236/27",
+    "-220/27",
+    "220/27",
+    "-172/27",
+    "68/9",
+    "220/27",
+    "-16/9",
+    "220/27",
+    "-68/9",
+    "-236/27",
+    "68/9",
+    "-68/9",
+    "172/27",
+    "-220/27",
+    "220/27",
+    "-16/9",
+    "68/9",
+    "220/27",
+    "0",
+    "68/9",
+    "-188/27",
+    "-172/27",
+    "68/9",
+    "-68/9",
+    "40/3",
+    "68/9",
+    "-188/27",
+    "236/27",
+    "-188/27",
+    "220/27",
+    "-172/27",
+    "220/27",
+    "-68/9",
+    "-16/9",
+    "68/9",
+    "-68/9",
+    "236/27",
+    "220/27",
+    "-68/9",
+    "0",
+    "-188/27",
+    "-68/9",
+    "40/3",
+    "-188/27",
+    "188/27",
+    "-236/27",
+    "68/9",
+    "-68/9",
+    "172/27",
+    "68/9",
+    "-188/27",
+    "40/3",
+    "-188/27",
+    "-68/9",
+    "236/27",
+    "-188/27",
+    "188/27",
+    "172/27",
+    "-188/27",
+    "188/27",
+    "0"
+  ],
+  "rank49_tensorized_dual_checks": 2352,
+  "powers": [
+    {
+      "L": 1,
+      "rank": 61,
+      "normal_kernel": 9,
+      "beyond_physical": 0
+    },
+    {
+      "L": 2,
+      "rank": 2101,
+      "normal_kernel": 153,
+      "beyond_physical": 108
+    },
+    {
+      "L": 3,
+      "rank": 63199,
+      "normal_kernel": 1971,
+      "beyond_physical": 1782
+    },
+    {
+      "L": 4,
+      "rank": 1816369,
+      "normal_kernel": 22797,
+      "beyond_physical": 22032
+    },
+    {
+      "L": 5,
+      "rank": 51347911,
+      "normal_kernel": 249579,
+      "beyond_physical": 246510
+    },
+    {
+      "L": 6,
+      "rank": 1442788561,
+      "normal_kernel": 2647053,
+      "beyond_physical": 2634768
+    }
+  ]
+}

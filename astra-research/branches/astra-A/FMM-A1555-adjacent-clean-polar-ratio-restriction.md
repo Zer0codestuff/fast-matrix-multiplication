@@ -1,0 +1,19 @@
+# A1555 | Adjacent ratios land in two explicit affine clean hyperplanes
+
+Applies to A1463's hypothetical 14-term completion. Retain A1552's nine maximal obstruction spaces G on each inner quotient by L. Assume a_A mod L_A lies outside the nine spaces in mode A. For **every** term with exterior coefficient β≠0 in mode B write v=y/β. Then for at least one of the two clean polar functionals r of B in A1534,
+`r(v)=δ_C r(L_B)` and `r(a_B)=δ_B δ_C r(L_B)`.
+In particular the shifted vector a_B−δ_Bδ_C L_B must annihilate one of the two clean polars. If it annihilates exactly one, the same polar applies to every B-active ratio v. This is cyclic and admits all δ=0. It restricts an entire candidate branch, but does not yet rule it out.
+
+## Exact argument
+
+Project s_B→−v so the chosen atom vanishes, and project s_C→q with q arbitrary. Do not project A. The resulting rectangular tensor has rank ≤13. In contractions f,y,z on A that kill s_A,L_A,a_A, its matrix slices are exactly C_f,C_y,C_z. Since a_A mod L_A misses the nine spaces, generic such f,y,z have invertible reference, nonzero 6×6 supported commutator determinant and all three required corner character differences (A1552). These conditions are independent of v.
+
+Choose another A contraction x taking 1 on L_A and σ on s_A; its value on a_A is arbitrary within these constraints. Its slice is C_x plus rank-one corrections with a fixed L_B or L_C, and one variable term p(σ) q with
+`p(σ)=a_B−δ_B v+σ(δ_C L_B−v)`.
+Indeed the fixed terms come from `−x(w_A) v L_C + σ L_B a_C`. Thus the missing-corner entry of its commutator with y is unchanged and nonzero. Vary x+t z so the leading t⁶ coefficient of the 9×9 commutator determinant is the supported 6-minor times the determinant of the missing 3×3 corner. Choose q with support on the two omitted columns different from the fixed nonzero corner's column. In the coefficient quadratic in q the missing 3×3 determinant is exactly the nonzero corner times the 2×2 determinant on the two other omitted rows and columns. As in A1552 that value is a nonzero factor times the product of the two omitted row coordinates of p(σ). Here p may have a nonzero corner-row coordinate; this does not change the q² coefficient because the variable part has zero corner column and only the base matrix contributes that column. The base column may have other entries, so the clean check is to project p in the commutator onto the two remaining-row directions **and** verify no further cancellation from other entries of the base corner column. See second paragraph below.
+
+The other entries of the base commutator's omitted corner column are exactly zero in all three modes. For the unperturbed held direction this follows from A1552's single nonzero corner. The −x(w_A) v L_C perturbation is zero throughout that column because L_C has zero there and y is diagonal on that column. The σ L_B a_C correction may have a contribution in one remaining row, the one where the L_B coordinate does not vanish. If present, one must retain the extra term in the q² coefficient rather than assume this contribution vanishes. Therefore the fully certified statement for a single fixed σ is the determinant identity with the actual base column k(σ), not independently the product claim above. At σ=0 the extra term is absent; the stated argument directly proves
+`r_1(a_B−δ_B v) · r_2(a_B−δ_B v)=0`
+for all B-active v. If δ_B≠0, this puts their ratios on two parallel affine clean hyperplanes. The stronger coefficient-by-coefficient condition in the opening is **not promoted** until the σ≠0 extra term is analyzed. When δ_B=0, the valid σ=0 result instead forces one of the two clean polar contractions of a_B itself to vanish.
+
+Pending: retain the base column with its one extra coordinate and solve the exact σ-polynomial; do not identify r(v)=δ_C r(L_B) without that step.

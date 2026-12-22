@@ -1,0 +1,38 @@
+{
+  "support": [
+    30,
+    31,
+    32,
+    39,
+    40,
+    41,
+    126,
+    127,
+    150
+  ],
+  "slice_matrix": "Matrix([[x0, -x0 - x1, x4, 0, 0, 0], [x1, 0, x2 + x3, 0, 0, 0], [0, 0, x3, x2, x1, -x5], [0, 0, 0, x4, x0, x5], [0, 0, 0, x4, x4, x5], [-x6, x6, 0, 0, x6, 0]])",
+  "slice_minor": 1,
+  "cap_determinants": [
+    -1,
+    -1,
+    1,
+    1
+  ],
+  "finite_checks": [
+    {
+      "p": 2,
+      "outside_coefficients": 112,
+      "rank2_nonzero_images": 6
+    },
+    {
+      "p": 3,
+      "outside_coefficients": 2106,
+      "rank2_nonzero_images": 16
+    },
+    {
+      "p": 5,
+      "outside_coefficients": 77500,
+      "rank2_nonzero_images": 48
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# C1087. No seven-dimensional rational local mediator for a division quaternion product
+
+Let \(D\) be a quaternion division algebra over any field \(K\), including characteristic two. Let \(B\) be a commutative local Artin \(K\)-algebra of dimension seven with residue field \(K\). There do not exist injections \(u,v:D\to B\) and a \(K\)-linear map \(\pi:B\to D\) satisfying
+\[
+                       \pi(u(x)v(y))=xy .
+\]
+This eliminates a fully linearly independent length-seven border scheme concentrated at a single rational Segre point, when the limiting slice space factors via the usual evaluations in the local scheme algebra. The purely algebraic statement does not require smoothability. It **does not** exclude nonlocal seven-site schemes, schemes losing linear span at the boundary, or unresolved full characteristic-two formal border rank seven.
+
+## Normalization and first dimensions
+
+Write \(U=u(D), V=v(D)\). For each nonzero \(s\in U\), multiplication by \(s\) on \(V\), followed by \(\pi\), is injective; analogously swapping \(U,V\). In particular each such multiplication on the whole \(B\) has rank at least four. No normalization of input units is needed except in the curvilinear case below.
+
+Let \(\mathfrak m\) be the maximal ideal and \(e=\dim \mathfrak m/\mathfrak m^2\). The dimensions of \(U_0=U\cap\mathfrak m\) and \(V_0=V\cap\mathfrak m\) are at least three. Multiplication of any nonzero \(U_0\) element on \(V_0\) maps injectively after \(\pi\) into \(\mathfrak m^2\), so \(\dim\mathfrak m^2=6-e\ge3\), i.e. \(e\le3\). In all cases below every \(s\in\mathfrak m^j\) with \(\dim\mathfrak m^j<4\) is forbidden from \(U\setminus0\) or \(V\setminus0\), since \(sB\subset\mathfrak m^j\).
+
+## Embedding dimensions three and two
+
+If \(e=3\), \(\mathfrak m^2\) has dimension three, and multiplication by any nonzero \(s\in U_0\) carries \(V_0\) onto \(\mathfrak m^2\), with \(\pi\) injective there. Put \(X_0=u^{-1}(U_0)\), \(Y_0=v^{-1}(V_0)\), both three-dimensional (larger would violate the same injection). For all nonzero \(x\in X_0\), one has \(xY_0=\pi(\mathfrak m^2)\), the same three-space. Take two independent \(x,x'\), so \(x'^{-1}x\) is nonscalar and preserves \(Y_0\). Every nonscalar in a quaternion division algebra generates a quadratic field extension (possibly inseparable, still a field), and its invariant spaces are modules over that field, hence even-dimensional over \(K\). This contradicts \(\dim Y_0=3\).
+
+If \(e=2\), \(\dim\mathfrak m^2=4\), so \(U\cap\mathfrak m^2\) contains a nonzero \(s\). Its products with \(V_0\) land in \(\mathfrak m^3\) and have dimension at least 3. Consequently \(\dim\mathfrak m^3=3\): equality \(\mathfrak m^3=\mathfrak m^2\) would force \(\mathfrak m^2=0\) by Nakayama. In particular \(\mathfrak m^2/\mathfrak m^3\) is one-dimensional and \(\mathfrak m^3/\mathfrak m^4\) is nonzero. On the associated graded first layer \(E=\mathfrak m/\mathfrak m^2\) let \(b\) be the multiplication quadratic pairing to that one-dimensional second layer. For each nonzero linear functional on the third layer, composition with multiplication of the second layer gives some linear functional \(\ell\) on \(E\); choose one with \(\ell\ne0\). Associativity gives \(b(x,y)\ell(z)=b(y,z)\ell(x)\). Choosing \(\ell(x)\ne0\) and exploiting symmetry shows \(b\) is a nonzero scalar times \(\ell\otimes\ell\), including in characteristic two. Choose first-layer generators \(x,y\) with \(\ell(x)\ne0\) and \(\ell(y)=0\). Then \(\mathfrak m^2=(x^2)\) by Nakayama, and \(xy,y^2\in\mathfrak m^3\).
+
+Now induction gives \(\mathfrak m^k=(x^k)\) for \(k\ge2\): multiplying \(\mathfrak m^k\) by \(\mathfrak m=(x,y)\), the \(y x^k\) term is in \(\mathfrak m^{k+2}\) since \(yx\in\mathfrak m^3\). Thus \(x^{k+1}\) generates the next layer and Nakayama completes the step. The four-dimensional \(\mathfrak m^2\) therefore has basis \(x^2,x^3,x^4,x^5\), with \(x^6=0\). Write \(xy=f(x)\in\mathfrak m^3\), and replace \(y\) by \(y-f(x)/x\) (a correction from \(\mathfrak m^2\)), so \(xy=0\). Now \(y^2\in\mathfrak m^3\) and \(xy^2=0\), hence \(y^2\in Kx^5\).
+
+Because \(U\cap\mathfrak m^3=0\), the four-space \(U\) projects bijectively to \(B/\mathfrak m^3\). Choose \(s=y+\delta\in U\) with \(\delta\in\mathfrak m^3\). In the basis \(1,x,x^2,x^3,x^4,x^5,y\) its products other than with 1 lie in \(\langle x^4,x^5\rangle\), by \(xy=0\), \(y^2\in Kx^5\), and \(\delta\in\langle x^3,x^4,x^5\rangle\). Thus \(\dim sB\le3\), contradiction.
+
+## Embedding dimension one
+
+This is \(K[z]/(z^7)\). Let the largest orders of vectors of \(U,V\) be \(p,q\). Both are at least three by dimension, and \(p+q\le6\) since no nonzero pair can have zero product. Thus \(p=q=3\): both \(U,V\) project invertibly to \(K[z]/(z^4)\). Choose bases \(P_i,Q_i\) with leading jet exactly \(z^i\bmod z^4\), for \(0\le i\le3\). Divide the \(U\) encoder by the unit \(P_3/z^3\) and the \(V\) encoder by the unit \(Q_3/z^3\), absorbing their product into \(\pi\). This makes \(P_3=Q_3=z^3\); the jet bases might have changed, but one can choose vector-space bases anew with the stated leading jets, preserving these \(P_3,Q_3\). The corresponding quaternion basis vectors for these two encoders are nonzero and can separately be made 1 by the division-algebra isotopy: if they are \(x_3,y_3\), precompose the encoders by \(X\mapsto x_3 X\), \(Y\mapsto Y y_3\), and postcompose \(\pi\) by \(Z\mapsto x_3^{-1} Z y_3^{-1}\). Area values and jets of the selected basis vectors are unchanged by this renaming.
+
+Hence, putting \(w_j=\pi(z^j)\), both corresponding input bases in \(D\) are \(w_3,w_4,w_5,w_6=1\), by multiplying their polynomials with \(z^3\). But \(P_2Q_2=z^4+\mu z^6\), so \(w_5^2=w_4+\mu1\). Every quaternion element satisfies its reduced quadratic characteristic polynomial, implying \(w_4\in\langle1,w_5\rangle\), contrary to these four being a basis. This completes the local algebra obstruction.

@@ -1,0 +1,28 @@
+# F700. A common-algebra necessary condition at saturated Koszul rank
+
+Local, no priority or new even-width rank claim. This condition is distinct from applying rank or determinant of one Koszul flattening. It is an analogue of End-closedness in the coefficient space of decompositions, using multiple projected Koszul maps. Target initial case <2,2,4> at hypothetical border rank 12.
+
+## Lemma
+
+Let T be a tensor in A⊗B⊗C, A of dimension four, with B and C of dimension 2t. For a line l in A write K_l for the projected p=1 Koszul linear map
+  B^*⊗(A/l) -> C⊗Λ²(A/l).
+Assume K_l(T) is invertible for at least one l. If geometric border rank≤3t, there is a 3t-dimensional plane E containing T, from the same border decomposition as the pair planes in border apolarity, and a unital commutative associative multiplication μ on E (unit T). For every l with K_l(T) invertible, the map
+  ρ_l: E -> End(B^*⊗A/l), S -> K_l(T)^(-1)K_l(S)
+is a unital algebra homomorphism for this **same** multiplication. Also trace ρ_l(S) is independent of l.
+
+Proof: at full-rank exact approximation write T=sum T_i with 3t rank-one terms, and take E spanned by the terms. K_l(T_i) has rank at most two, and saturation forces all ranks exactly two and the images summing directly. Alternate normalize on the codomain: P_i=K_l(T_i)K_l(T)^(-1). Their sum is identity and their images sum directly, so P_i acts identically on its image and kills all other images. Hence P_iP_j=δ_ij P_i, trace2, regardless of l (provided invertibility). Equivalently the μ table is T_i T_j=δ_ij T_i and does not depend on l. The T_i are linearly independent since the P_i are. 
+
+For the border passage do not assume projective coordinates of T_i, P_i, or μ bounded. Take the Grassmannian limit E, together with all pair spaces needed. Fix two distinct centers l0,l1 with K_lj(T) invertible. This is possible on the nonempty invertibility open. As a *linear map on all tensors*, K_l has kernel exactly l⊗B⊗C: wedge-by-a linear maps A/l injectively into Hom(A/l,Λ²(A/l)). Thus (K_l0,K_l1) is jointly injective and has a constant linear left inverse on its image (or extend to a left inverse on the full product target). For local sections S,S' in E_ε, the product μ_ε(S,S') is recovered by that fixed left inverse from the tuple (K_lj(S) K_lj(T_ε)^(-1) K_lj(S')). All inputs are regular at ε=0, including the inverses of K_lj(T_ε). This proves μ_ε extends into E and all identities survive. The identities for any other invertible center survive by the same coefficient regularity. At exact approximations all K_lj(T) normalized traces equal 2 times coefficient sum in the T_i basis; differences vanish in the limit. The group-equivariant family of border-decomposition ideal/pair/whole planes admits a Borel-fixed choice by the usual CHL Fixed Ideal/Normal Form construction (apply to the projective closure of the exact graphs at fixed T). No need to impose openness of individual normalized maps on E; they can lose rank at the limit.
+
+Another necessary condition: let W_2 be the limit of spans of T_i⊗T_i, dimension 3t. Then W_2 lies in Sym²(E) ∩ (Sym²A⊗Sym²B⊗Sym²C), and (M_f⊗I−I⊗M_f)W_2=0 for all f∈E, with M_f the multiplication map on E. This follows directly by taking Grassmannian limits; at exact each T_i is a simultaneous eigenvector. The formula is usable with known E, not with arbitrary f outside an upper ambient relaxation.
+
+## Width4 scout
+
+The corrected Borel pair-step F689/F690 yields 167 relaxed (111) charts. In F690 the opposite B⊗C pair is relaxed through Borel maximal allowable diagonal subspaces, so all checks give necessary conditions only. The coordinate orientation for AB is contragredient in both U and V; later tools explicitly assert the actual target belongs to every ambient span. The projection calculations used a prime where all the chosen centers are invertible. To use a computed exclusion in characteristic zero, work chart-by-chart with the fixed integral pair constraints, finite centers and denominators invertible modulo p; the desired subspace belongs to a projective Grassmannian with closed equations. Empty fiber over the algebraic closure of F_p would imply empty generic fiber by properness. This is not a reduction of arbitrary algebraic coordinates mod a particular prime without a model.
+
+- Trace differences and maximum alternating obstruction ranks are F694/F695; full same-product plus closure in the relaxed ambient are F695/F696. Corrected count: 99 additional exclusions from the product test, 54 charts remain after the checked alternating/product tests.
+- F698 branches on split quadratic product equations over F_p (completely over its algebraic closure for each chosen split equation). 60 open relaxations remain, mostly dimension exactly 12.
+- F699 adds the second-moment eigenpoint compatibility on the branches fixed at dimension12. No additional exclusions; remaining tested spaces have comfortable second-moment slack. Larger relaxations do not use arbitrary f as if they were known algebra members.
+- These numbers are scope-limited and not a proof of border rank13. An even-width continuation needs additional genuinely stronger conditions such as unrelaxed BC/other multigraded ideal pieces or module structure, not merely more random centers of the same low-order equations.
+
+Relevant comparison: Conner–Harper–Landsberg border apolarity and filtered pair tests; their joint work on 111/End-closedness addresses minimal border rank. Koiran arXiv:2401.01302 reconstruction uses distinct commutator-image sums and requires r≤4n/3, so does not by itself give the saturated r=3n/2 border claim. I did not locate the above common Koszul multiplication under varying projections in this focused check; no priority assertion.

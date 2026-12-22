@@ -1,0 +1,38 @@
+{
+  "per_stage": [
+    {
+      "stage": "L",
+      "additions": 80,
+      "support_cap": 4,
+      "max_numerator": 8,
+      "bit_length": 4,
+      "some_tight_gate": 79,
+      "its_denominator": 1
+    },
+    {
+      "stage": "R",
+      "additions": 68,
+      "support_cap": 2,
+      "max_numerator": 6,
+      "bit_length": 3,
+      "some_tight_gate": 67,
+      "its_denominator": 4
+    }
+  ],
+  "top_scaled_factor_patterns": [
+    [
+      4,
+      8,
+      4
+    ],
+    [
+      8,
+      4,
+      4
+    ]
+  ],
+  "leaf_magnitude_ratio_per_level": 8,
+  "precision_extra_bits_sufficient": 4,
+  "top_mass": "1/3456",
+  "fixed_entry_eighth_moment_exponential_base": "32/27"
+}

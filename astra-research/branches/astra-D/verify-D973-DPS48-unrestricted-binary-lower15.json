@@ -1,0 +1,42 @@
+{
+  "source_pins": [
+    [
+      "verify-D961-DPS48-universal-binary-residual.json",
+      "4d31b2a0f0684b9073c9e9cf9a3cfe0b9e5f4fc3808ef7c49669637f755e399d"
+    ],
+    [
+      "scout-D964-DPS48-binary-orbit-search-input.json",
+      "14778eb5a15ec74aa7c8e48eb5df4e4184cbd0830faf7d2c78a00c74db0421e3"
+    ],
+    [
+      "verify-D971-DPS48-unrestricted-tight-saturated-palette.json",
+      "0c898cecc8d97cab804ebb56df2154dfd9a36c7c4e4f06f8496e33d78788967f"
+    ]
+  ],
+  "unrestricted_nonzero_vectors": 255,
+  "all_exact_symmetry_rechecks": 1152,
+  "total_required_capacity": 56,
+  "capacity_per_factor": 4,
+  "compatible_factor_counts": [
+    89,
+    89,
+    89
+  ],
+  "tight_invertible_slices_per_mode": [
+    52,
+    52,
+    52
+  ],
+  "dictionary_count": 32,
+  "compatible_edges": 64,
+  "max_compatible_degree": 4,
+  "vertex_degrees": [
+    [
+      4,
+      32
+    ]
+  ],
+  "max_possible_clique_from_degree": 5,
+  "clique_size_required": 14,
+  "ordinary_binary_rank_lower_bound": 15
+}

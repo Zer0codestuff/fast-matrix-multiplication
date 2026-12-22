@@ -1,0 +1,537 @@
+[
+  {
+    "n": 19,
+    "rank": 4045,
+    "file": "control-unpaired-19-m4045.json.gz",
+    "sha256": "51ffbf41971423fa2d888ba5198be129966a69a3c4efee8514b379b2eb42522f",
+    "exact": {
+      "n": 19,
+      "rank": 4045,
+      "integer_ordered_coefficients": 47045881,
+      "nonzero_updates": 5588995,
+      "no_wrap_bound": 4045,
+      "mismatches": 0,
+      "accumulator_bytes": 1042568
+    },
+    "control": {
+      "type": "unpaired integral rectangular clipping",
+      "recipe": {
+        "outer_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+        "outer_shape": [
+          2,
+          2,
+          2
+        ],
+        "widths": [
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "child_widths": [
+          [
+            9,
+            9,
+            10
+          ],
+          [
+            9,
+            10,
+            9
+          ],
+          [
+            10,
+            9,
+            10
+          ],
+          [
+            10,
+            10,
+            10
+          ],
+          [
+            9,
+            10,
+            9
+          ],
+          [
+            10,
+            10,
+            10
+          ],
+          [
+            10,
+            9,
+            9
+          ]
+        ]
+      },
+      "children": [
+        {
+          "shape": [
+            9,
+            9,
+            10
+          ],
+          "products": 537,
+          "source": {
+            "file": "ZT/9x9x10_m537_ZT.json",
+            "sha256": "8d0b187cf948dfc5755c38d05708fa531ddde3cc748c027ef03bc0f0e123ed4e"
+          }
+        },
+        {
+          "shape": [
+            9,
+            10,
+            9
+          ],
+          "products": 537,
+          "source": {
+            "file": "ZT/9x9x10_m537_ZT.json",
+            "sha256": "8d0b187cf948dfc5755c38d05708fa531ddde3cc748c027ef03bc0f0e123ed4e"
+          }
+        },
+        {
+          "shape": [
+            10,
+            9,
+            10
+          ],
+          "products": 597,
+          "source": {
+            "file": "ZT/9x10x10_m597_ZT.json",
+            "sha256": "e37ffd8a25679843bf3a78eeff70ea317637b26e694f478b85de91ba7622a64b"
+          }
+        },
+        {
+          "shape": [
+            10,
+            10,
+            10
+          ],
+          "products": 651,
+          "source": {
+            "a": {
+              "catalogue_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+              "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+            },
+            "b": {
+              "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+              "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+            },
+            "kind": "integer Kronecker"
+          }
+        },
+        {
+          "shape": [
+            9,
+            10,
+            9
+          ],
+          "products": 537,
+          "source": {
+            "file": "ZT/9x9x10_m537_ZT.json",
+            "sha256": "8d0b187cf948dfc5755c38d05708fa531ddde3cc748c027ef03bc0f0e123ed4e"
+          }
+        },
+        {
+          "shape": [
+            10,
+            10,
+            10
+          ],
+          "products": 651,
+          "source": {
+            "a": {
+              "catalogue_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+              "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+            },
+            "b": {
+              "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+              "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+            },
+            "kind": "integer Kronecker"
+          }
+        },
+        {
+          "shape": [
+            10,
+            9,
+            9
+          ],
+          "products": 537,
+          "source": {
+            "file": "ZT/9x9x10_m537_ZT.json",
+            "sha256": "8d0b187cf948dfc5755c38d05708fa531ddde3cc748c027ef03bc0f0e123ed4e"
+          }
+        }
+      ],
+      "before_merge": 4047
+    }
+  },
+  {
+    "n": 21,
+    "rank": 5376,
+    "file": "control-unpaired-21-m5376.json.gz",
+    "sha256": "3f103930df909f41362aeb4a452a8add7adadef45164721d9b76888c33b8a89d",
+    "exact": {
+      "n": 21,
+      "rank": 5376,
+      "integer_ordered_coefficients": 85766121,
+      "nonzero_updates": 12028021,
+      "no_wrap_bound": 5376,
+      "mismatches": 0,
+      "accumulator_bytes": 1555848
+    },
+    "control": {
+      "type": "unpaired integral rectangular clipping",
+      "recipe": {
+        "outer_file": "derived/section2/2x2x2-r7-derived-e90d233.json",
+        "outer_shape": [
+          2,
+          2,
+          2
+        ],
+        "widths": [
+          [
+            12,
+            9
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            12,
+            9
+          ]
+        ],
+        "child_widths": [
+          [
+            9,
+            9,
+            12
+          ],
+          [
+            9,
+            12,
+            12
+          ],
+          [
+            12,
+            12,
+            12
+          ],
+          [
+            12,
+            12,
+            9
+          ],
+          [
+            12,
+            9,
+            9
+          ],
+          [
+            12,
+            9,
+            12
+          ],
+          [
+            9,
+            12,
+            9
+          ]
+        ]
+      },
+      "children": [
+        {
+          "shape": [
+            9,
+            9,
+            12
+          ],
+          "products": 626,
+          "source": {
+            "file": "ZT/9x9x12_m626_ZT.json",
+            "sha256": "c86de24f09f88a5a8dd90842025c5e2dd17cd3e53bc889a5000ad71532ed0365"
+          }
+        },
+        {
+          "shape": [
+            9,
+            12,
+            12
+          ],
+          "products": 810,
+          "source": {
+            "file": "ZT/9x12x12_m810_ZT.json",
+            "sha256": "c1f66d132d1e6d3b25d6bb769e11c65470480975d8450bc912b3cf4cd80a1548"
+          }
+        },
+        {
+          "shape": [
+            12,
+            12,
+            12
+          ],
+          "products": 1068,
+          "source": {
+            "author_file": "ZT/12x12x12_m1068_ZT.json",
+            "sha256": "fb6d39833b061a3a2f11387874ec5437524397c999d0d7b78c1d3657e90b417d"
+          }
+        },
+        {
+          "shape": [
+            12,
+            12,
+            9
+          ],
+          "products": 810,
+          "source": {
+            "file": "ZT/9x12x12_m810_ZT.json",
+            "sha256": "c1f66d132d1e6d3b25d6bb769e11c65470480975d8450bc912b3cf4cd80a1548"
+          }
+        },
+        {
+          "shape": [
+            12,
+            9,
+            9
+          ],
+          "products": 626,
+          "source": {
+            "file": "ZT/9x9x12_m626_ZT.json",
+            "sha256": "c86de24f09f88a5a8dd90842025c5e2dd17cd3e53bc889a5000ad71532ed0365"
+          }
+        },
+        {
+          "shape": [
+            12,
+            9,
+            12
+          ],
+          "products": 810,
+          "source": {
+            "file": "ZT/9x12x12_m810_ZT.json",
+            "sha256": "c1f66d132d1e6d3b25d6bb769e11c65470480975d8450bc912b3cf4cd80a1548"
+          }
+        },
+        {
+          "shape": [
+            9,
+            12,
+            9
+          ],
+          "products": 626,
+          "source": {
+            "file": "ZT/9x9x12_m626_ZT.json",
+            "sha256": "c86de24f09f88a5a8dd90842025c5e2dd17cd3e53bc889a5000ad71532ed0365"
+          }
+        }
+      ],
+      "before_merge": 5376
+    }
+  },
+  {
+    "n": 23,
+    "rank": 6840,
+    "file": "control-unpaired-23-m6840.json.gz",
+    "sha256": "da27cb8455ff0ab1aa4b49b4df528dea6babf02abedd5dbe5c12289910c484fd",
+    "exact": {
+      "n": 23,
+      "rank": 6840,
+      "integer_ordered_coefficients": 148035889,
+      "nonzero_updates": 52449663,
+      "no_wrap_bound": 8640,
+      "mismatches": 0,
+      "accumulator_bytes": 2238728
+    },
+    "control": {
+      "type": "unpaired integral rectangular clipping",
+      "recipe": {
+        "outer_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+        "outer_shape": [
+          2,
+          2,
+          2
+        ],
+        "widths": [
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            11
+          ]
+        ],
+        "child_widths": [
+          [
+            11,
+            11,
+            11
+          ],
+          [
+            11,
+            12,
+            12
+          ],
+          [
+            12,
+            11,
+            11
+          ],
+          [
+            12,
+            12,
+            11
+          ],
+          [
+            11,
+            12,
+            12
+          ],
+          [
+            12,
+            12,
+            12
+          ],
+          [
+            12,
+            11,
+            12
+          ]
+        ]
+      },
+      "children": [
+        {
+          "shape": [
+            11,
+            11,
+            11
+          ],
+          "products": 872,
+          "source": {
+            "source": "Khoruzhii public integral rank 872",
+            "SHA256": "e4aa23c325a91401db926810e077ec57edd31eac4eb3a56b8878229aab0ba1b2"
+          }
+        },
+        {
+          "shape": [
+            11,
+            12,
+            12
+          ],
+          "products": 991,
+          "source": {
+            "file": "Z/11x12x12_m991_Z.json",
+            "sha256": "6cfcafa4c5d84c5e77f52f6362807e27537e2b25d8a2bbc97be7519c6d3a71b2"
+          }
+        },
+        {
+          "shape": [
+            12,
+            11,
+            11
+          ],
+          "products": 936,
+          "source": {
+            "file": "ZT/11x11x12_m936_ZT.json",
+            "sha256": "b20c48bb65935e9e3b4a00f458fdd5c14ac5dd090c7b2ea4a52cec3a052561cd"
+          }
+        },
+        {
+          "shape": [
+            12,
+            12,
+            11
+          ],
+          "products": 991,
+          "source": {
+            "file": "Z/11x12x12_m991_Z.json",
+            "sha256": "6cfcafa4c5d84c5e77f52f6362807e27537e2b25d8a2bbc97be7519c6d3a71b2"
+          }
+        },
+        {
+          "shape": [
+            11,
+            12,
+            12
+          ],
+          "products": 991,
+          "source": {
+            "file": "Z/11x12x12_m991_Z.json",
+            "sha256": "6cfcafa4c5d84c5e77f52f6362807e27537e2b25d8a2bbc97be7519c6d3a71b2"
+          }
+        },
+        {
+          "shape": [
+            12,
+            12,
+            12
+          ],
+          "products": 1068,
+          "source": {
+            "author_file": "ZT/12x12x12_m1068_ZT.json",
+            "sha256": "fb6d39833b061a3a2f11387874ec5437524397c999d0d7b78c1d3657e90b417d"
+          }
+        },
+        {
+          "shape": [
+            12,
+            11,
+            12
+          ],
+          "products": 991,
+          "source": {
+            "file": "Z/11x12x12_m991_Z.json",
+            "sha256": "6cfcafa4c5d84c5e77f52f6362807e27537e2b25d8a2bbc97be7519c6d3a71b2"
+          }
+        }
+      ],
+      "before_merge": 6840
+    }
+  },
+  {
+    "n": 25,
+    "rank": 8649,
+    "file": "control-unpaired-25-m8649.json.gz",
+    "sha256": "212cf799e9d3ce580a8da38e1d7827183b45ef19a817ae5d673ba19abaa53b0d",
+    "exact": {
+      "n": 25,
+      "rank": 8649,
+      "integer_ordered_coefficients": 244140625,
+      "nonzero_updates": 10764961,
+      "no_wrap_bound": 8649,
+      "mismatches": 0,
+      "accumulator_bytes": 3125000
+    },
+    "control": {
+      "type": "integer tensor product",
+      "sources": [
+        {
+          "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+          "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+        },
+        {
+          "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+          "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+        }
+      ],
+      "before_merge": 8649
+    }
+  }
+]

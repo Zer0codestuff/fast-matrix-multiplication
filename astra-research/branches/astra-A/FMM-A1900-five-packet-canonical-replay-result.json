@@ -1,0 +1,88 @@
+{
+  "isotopies": [
+    {
+      "block": 0,
+      "B0": [
+        1,
+        1,
+        1
+      ],
+      "C": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "block": 1,
+      "B0": [
+        1,
+        -1,
+        1
+      ],
+      "C": [
+        1,
+        1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "block": 2,
+      "B0": [
+        1,
+        1,
+        1
+      ],
+      "C": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    }
+  ],
+  "canonical_cases": [
+    {
+      "primary": 0,
+      "C": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "quotient_template": "Matrix([[0, -y + z, 0, -x], [-x - y, -y, -x - y + z, y]])"
+    },
+    {
+      "primary": 0,
+      "C": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "quotient_template": "Matrix([[-z, y, -z, -x], [-x - z, 0, -x + y - z, 0]])"
+    },
+    {
+      "primary": 1,
+      "C": [
+        "1",
+        "0",
+        "-1",
+        "0"
+      ],
+      "quotient_template": "Matrix([[x - z, 0, -z, 0], [-x - y + z, -x - y, z, x + y - z]])"
+    },
+    {
+      "primary": 1,
+      "C": [
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      "quotient_template": "Matrix([[-x + y, -x, y, x - y], [0, -x + z, 0, x - y]])"
+    }
+  ]
+}

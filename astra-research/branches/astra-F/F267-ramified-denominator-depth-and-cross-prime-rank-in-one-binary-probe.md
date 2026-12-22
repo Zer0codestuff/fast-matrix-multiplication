@@ -1,0 +1,39 @@
+# F267 — One 0/1 probe seed: cross-prime rank and exact CRT-separated denominator depth
+
+Let T be the d=3 folded endpoint-loop probe tensor of F254. It consists of the three 0/1 matrices P_0(L_3),P_1(L_3),P_2(L_3) applied as probes of the ordinary 3×1 by 1×3 product. Put N=3^h and s=3^(h−1). Then:
+
+* R_R(T^⊗h)=N; R_Q(T^⊗h)=R_Qp(T^⊗h)=5s for p=2,3,7.
+* R_Fp(T^⊗h)=R_Zp(T^⊗h)=6s for p=2,3, including every finite modulus p^j. In contrast R_F7(T^⊗h)≥(3−o(1))N and already R_F7(T^⊗3)≥57>54. Consequently an integer tape for the same tensor powers needs at least (3−o(1))N terms, almost 9/5 times the rational rank lower price.
+* Precisely for **CRT-separated** rational tapes (each product term is supported in one simple component in all three modes), the minimum possible worst coefficient denominator depth at 7 is
+      ceil[2(h−1)/3].
+  This is both a lower bound for *every* separated tape regardless of length and attained at the optimal rational length 5s. It concerns gauge-invariant denominator depth of each constituent rank-one tensor, not a removable denominator on one factor. No lower on this exact depth for arbitrary nonseparated optimal tapes is asserted. The corresponding optimal worst denominator depth at 2 or 3 is exactly 1 over **all** rational optimal-length tapes, independently of h.
+
+## Integral identification and local ranks
+
+The path's monic cubic is f(u)=u³−u²−2u+1, with discriminant 49. The loop-free endpoint is a unit-triangular cyclic vector, so its regular action identifies the algebra A=Z[u]/f with the probe basis even integrally. For completeness, the top coefficient functional on A has a perfect pairing mapping the left probe input to an element of A: in the monomial basis its pairing has zeros below the first anti-diagonal in ascending degree, ones on that anti-diagonal, and integer entries everywhere. Thus duality and the P_j basis are unimodular, including at the ramified prime where the trace pairing alone would not be. Their tensor powers remain unimodular.
+
+At both p=2 and p=3, f modulo p is irreducible of degree three (no root); its lift yields the unramified cubic order O_p. At p=7, after u=5+w,
+    f(5+w)=w³+14w²+63w+91,
+which is Eisenstein at 7 and gives the entire totally ramified cubic order O_7. All three are cyclic cubic field extensions because the irreducible cubic discriminant is a nonzero square (same over Q). Over fraction fields the tensor algebra power is the product of s copies of that field. Interpolation via 5 distinct points yields a 5-product tape per cubic field and the 2d−1 extraction of F262 gives the matching lower (iterate). The real path diagonalizes, identity slice certifies N.
+
+Over each of Z₂,Z₃ and finite quotient the algebra power splits into s unramified cubic components by integral étale CRT (the reduced roots are distinct in O_p/p and their pairwise differences units). In characteristic 2 apply F262 for degree three. The same 6-slot extraction extends to the ternary cubic: in the matroid-union step with a=max(dim X,dim Y), a=1 needs ≥3 slots, a=2 needs ≥4 by averaging on the four lines of a ternary plane, and a=3 would give a ternary linear [5,3,3] code if ≤5 slots remained (pad with zeros if needed). A parity check of that code is 2×5 with no zero or proportional columns, impossible since the ternary projective line has only four points. Thus |V|≥2a in all cases. Per component the standard 3 diagonal +3 cross Karatsuba products over a monic cubic work over Z_p. These give exact 6s in the two characteristics and the indicated rings. A general rational length-5s tape must have at least one summand nonintegral at each of 2 and 3, since otherwise reducing all summands would contradict the residue rank. Below we construct one with depth at most one at those primes.
+
+Over F₇, f=(u−5)^3, hence the power algebra is F₇[w_1,…,w_h]/(w_i³). Let a_j be the coefficient of z^j in (1+z+z²)^h. The algebra radical power J^m is spanned by monomials of total degree ≥m. Bläser's [radical bound](https://doi.org/10.1016/j.tcs.2004.09.029), explicitly stated for every field in [Pospelov, ECCC TR10-049, Theorem 5](https://eccc.weizmann.ac.il/report/2010/049/revision/1/download/#page=8), gives
+    R_F7(T^⊗h) ≥ 3N−2Σ_{j<m}a_j−Σ_{j≥2m−1}a_j.
+At h=3, m=3 yields 57. At m=ceil(2h/3) both displayed tails are o(N), by concentration of the sum of h independent uniform variables on {0,1,2}; e.g. the law of large numbers gives S/h→1 and both thresholds are bounded away from 1. This is an application of an established nilpotent-algebra lower bound, not a new general theorem on radical powers.
+
+## Exact depth over the CRT architecture
+
+Work first over Q₇ with O=Z₇[u], E=Q₇[u]. Normalize v_E(7)=3. The CRT sends u in each of the last h−1 factors to a choice of one of three Galois conjugates u_a. The order lattice L=O^⊗h, viewed over O via the first factor, is O[t_2,…,t_h]/(f(t_j)), with monomial degree in each t_j at most 2. A vector supported on a single CRT factor a=(a_2,…,a_h) with value c ∈ E is uniquely represented by
+    c · ∏_{j=2}^h [ ∏_{b≠a_j}(t_j−u_b) / f′(u_{a_j}) ].
+Each numerator is integral and monic, and v_E(f′(u_a))=2: in the Eisenstein shifted equation its three derivative terms have valuations 2,4,3. Therefore
+    that single-factor vector belongs to L iff v_E(c)≥2(h−1).
+Necessity uses the coefficient of ∏_j t_j², and sufficiency uses integrality of all other numerator coefficients. Component projection L→O is onto (use the first-factor embedding of O). Its dual consequently preserves the minimum valuation of a component-supported form on input vectors in L and O.
+
+For rank-one terms ℓ⊗m⊗v, intrinsic term valuation is the sum of the three minimum coefficient valuations in the dual input and output lattices (each an integer v₇); this also equals the minimum coefficient valuation of the rank-one tensor. Let all three factors be supported on one CRT component with scalar output c, and evaluate the list of that component's terms at its two units. They sum to unit 1, so at least one term has v_E(c ℓ(1)m(1))≤0. Since the valuations of ℓ(1),m(1) bound their minimum form valuations from above, that term's lattice tensor valuation is at most floor(−2(h−1)/3). This proves the claimed depth lower for separated tapes, not merely for a chosen interpolation formula.
+
+For the matching upper, compute each component independently by cubic Toom interpolation at 0,1,−1,2,∞ on input polynomial degree ≤2. The ∞ call takes the coefficient of degree four; after it is subtracted at the other nodes, use degree-three Lagrange interpolation on the four finite nodes. The only possible denominators in the interpolation filters divide 6, so there is no 7 cost before reinserting the component, and pole depth at most one at 2 and 3. CRT embedding has exactly the indicated 7 depth and no 2 or 3 depth, as f′(u_a) is a unit there. This is a rational tape and simultaneously attains those three depth bounds in the stated scopes. Bshouty's [strong direct-sum classifications](https://doi.org/10.1006/jcom.1997.0466) suggest a route to remove the separation qualifier at minimal rational rank, but their detailed hypotheses and what must be localized term-by-term have not been independently checked here; do not make that inference from mere rank additivity.
+
+## Replay
+
+Run python3 f267-replay/check_cubic_order.py. The replay works in the Eisenstein polynomial basis with exact rational arithmetic, verifies conjugate roots/Lagrange projections, then checks 121 separate CRT component lattices for h≤5. It also recomputes the radical counts and checks that ≥57 for h=3 and strictly above 2·3^h for h=3…99. For h≥100, take m=ceil(2h/3); Hoeffding gives the two tails normalized by N each ≤exp(−h/72), hence 3−3exp(−h/72)>2. No external publication, no claim of a full MM rank result.

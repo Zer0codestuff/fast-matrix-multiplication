@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "fixtures": [
+    {
+      "p": 5,
+      "n": 3,
+      "s": 1,
+      "m": 4,
+      "seed": 309,
+      "construction_trials": 14,
+      "exact_extension_coefficients": 64,
+      "exact_commutator_coefficients": 96,
+      "max_coefficient_bits": 7,
+      "fails_at_bit": 84,
+      "negative": {
+        "coordinate": [
+          0,
+          0
+        ],
+        "minor_rows": [
+          0,
+          1,
+          2
+        ],
+        "minor_cols": [
+          0,
+          1,
+          2
+        ],
+        "leading_digit": 4
+      }
+    },
+    {
+      "p": 7,
+      "n": 6,
+      "s": 2,
+      "m": 5,
+      "seed": 372,
+      "construction_trials": 8,
+      "exact_extension_coefficients": 320,
+      "exact_commutator_coefficients": 640,
+      "max_coefficient_bits": 45,
+      "fails_at_bit": 84,
+      "negative": {
+        "coordinate": [
+          0,
+          0
+        ],
+        "minor_rows": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "minor_cols": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "leading_digit": 1
+      }
+    }
+  ]
+}

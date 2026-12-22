@@ -1,0 +1,74 @@
+[
+  {
+    "file": "rerouted-q12-0-m9768.json.gz",
+    "sha": "35357f88b33c47b10fabd4b2de38156ff113ea7a771ad9de658d384b75ff847c",
+    "n": 26,
+    "rank": 9768,
+    "integer_ordered_coefficients": 308915776,
+    "nonzero_updates": 4264176,
+    "no_wrap_bound": 10288,
+    "mismatches": 0,
+    "accumulator_bytes": 3655808,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 2740,
+        "corrections": 580,
+        "ordinary_boxes": 0
+      },
+      "base_parts": [
+        5380,
+        2740,
+        580,
+        0
+      ],
+      "low_core": 1068,
+      "core_source": {
+        "author_file": "ZT/12x12x12_m1068_ZT.json",
+        "sha256": "fb6d39833b061a3a2f11387874ec5437524397c999d0d7b78c1d3657e90b417d"
+      },
+      "q": 12,
+      "g": 2,
+      "tail_swap": true,
+      "removed_mask_zero_count": 0,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": false
+    }
+  },
+  {
+    "file": "rerouted-q12-1-m9755.json.gz",
+    "sha": "8176737443b61bc3cf935eed119fc82263279584d9cf3f9917ebfccd5a566de4",
+    "n": 26,
+    "rank": 9755,
+    "integer_ordered_coefficients": 308915776,
+    "nonzero_updates": 4265128,
+    "no_wrap_bound": 10229,
+    "mismatches": 0,
+    "accumulator_bytes": 3655808,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 2636,
+        "corrections": 580,
+        "ordinary_boxes": 91
+      },
+      "base_parts": [
+        5380,
+        2636,
+        580,
+        91
+      ],
+      "low_core": 1068,
+      "core_source": {
+        "author_file": "ZT/12x12x12_m1068_ZT.json",
+        "sha256": "fb6d39833b061a3a2f11387874ec5437524397c999d0d7b78c1d3657e90b417d"
+      },
+      "q": 12,
+      "g": 2,
+      "tail_swap": true,
+      "removed_mask_zero_count": 0,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": true
+    }
+  }
+]

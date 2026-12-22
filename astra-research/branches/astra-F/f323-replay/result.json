@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "base": [
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "R": 7,
+      "D": 8,
+      "checks": 64,
+      "trace": "8",
+      "best_leaf_squared": "8"
+    },
+    {
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "R": 48,
+      "D": 64,
+      "checks": 4096,
+      "trace": "64",
+      "best_leaf_squared": "16"
+    },
+    {
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "R": 24,
+      "D": 24,
+      "checks": 576,
+      "trace": "24",
+      "best_leaf_squared": "1"
+    },
+    {
+      "shape": [
+        1,
+        5,
+        3
+      ],
+      "R": 15,
+      "D": 15,
+      "checks": 225,
+      "trace": "15",
+      "best_leaf_squared": "1"
+    }
+  ],
+  "matched_projector_entries": 64
+}

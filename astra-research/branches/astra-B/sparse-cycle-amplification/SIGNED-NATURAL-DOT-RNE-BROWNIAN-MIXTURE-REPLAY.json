@@ -1,0 +1,68 @@
+{
+  "diagnostics": [
+    {
+      "Brownian_reference_mean_bracket": 0.02344605439279849,
+      "Brownian_reference_mixture_kurtosis": 7.342460127743347,
+      "fused": {
+        "kurtosis": 5.857935384143376,
+        "mean": 0.0049219203282639835,
+        "second": 0.022821290659848725
+      },
+      "mean_exact_path_predicted_bracket": 0.02225805182048939,
+      "observed_fma_bin_changes": 54973,
+      "p": 13,
+      "separate": {
+        "kurtosis": 5.6903247015572225,
+        "mean": 0.002542424293018722,
+        "second": 0.022600216133716572
+      },
+      "steps": 131072,
+      "trials": 1024,
+      "width": 128
+    },
+    {
+      "Brownian_reference_mean_bracket": 0.02326847339944948,
+      "Brownian_reference_mixture_kurtosis": 6.4608150972562015,
+      "fused": {
+        "kurtosis": 6.174981070749773,
+        "mean": 0.004610440582706491,
+        "second": 0.020907990575419446
+      },
+      "mean_exact_path_predicted_bracket": 0.021938014633981054,
+      "observed_fma_bin_changes": 146774,
+      "p": 15,
+      "separate": {
+        "kurtosis": 6.583153550487512,
+        "mean": 0.0033914820267106414,
+        "second": 0.02274660279414407
+      },
+      "steps": 524288,
+      "trials": 1024,
+      "width": 512
+    },
+    {
+      "Brownian_reference_mean_bracket": 0.02305081216998817,
+      "Brownian_reference_mixture_kurtosis": 7.379872197510285,
+      "fused": {
+        "kurtosis": 6.095776414535449,
+        "mean": -0.0043897269503532605,
+        "second": 0.022194209707752564
+      },
+      "mean_exact_path_predicted_bracket": 0.022053374438071743,
+      "observed_fma_bin_changes": 366877,
+      "p": 17,
+      "separate": {
+        "kurtosis": 6.045472890093034,
+        "mean": -0.004486530100505058,
+        "second": 0.02188957822021614
+      },
+      "steps": 2097152,
+      "trials": 1024,
+      "width": 2048
+    }
+  ],
+  "reflection": {
+    "exact_good_reflection_pairs": 209664,
+    "nonzero_conditional_crossing_means": 8
+  }
+}

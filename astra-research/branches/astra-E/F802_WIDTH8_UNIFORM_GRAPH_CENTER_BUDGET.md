@@ -1,0 +1,27 @@
+# F802. Center-count identity in the uniform residual graph chart
+
+Private scoped calculation, not a width-eight closure. Start after F801/F760/C1020, so the two coefficient-ring modules M,N have p=p'=2 and separated reductions (g)⊕J_L, (g)⊕J_R, with g=x⁴y⁴ and both punctual length4 curvilinear. Let K,J denote their injective projections onto their active two coordinates over S=k[[x,y,ε]], let f generate the determinant of K (f0=g up to unit), and write the rational graph as
+\[
+  \operatorname{graph}(\epsilon^k D/f),\quad D\in\operatorname{Mat}_2(S),
+\]
+with k≥1 and the matrix mod f not entirely ε-divisible. This form is obtained by clearing denominators with the determinant bound of F801, then stripping maximal common ε. Impose the **extra** uniform hypothesis \(D_0\equiv\operatorname{diag}(\ell,0)\pmod g\) with ℓ coprime to g. The shape follows from the separated ideal reductions if the uniform leading coefficient is nonzero on every branch: each high column/row modulo g is killed by a finite-colength ideal, hence vanishes in the pure one-dimensional ring A/g. Coprimality with g is not proved in a genuine degeneration; C1021 exhibits local models with nonuniform branch behavior.
+
+## 1. Denominators and horizontal point defects
+
+At each height-one prime dividing f, the graph lattice K has index exponent equal to the sum of the negative elementary-divisor pole exponents of the graph matrix (use independent invertible Smith matrices). Thus the determinant of graph matrix has pole exponent at most the valuation of f. Since ε is coprime to f and S is factorial, this gives f|det D. In particular vectors (-D01,D00) and their transposed analogues have images divisible by f, belong to the projected graph lattices, and specialize to ℓ e_high. Therefore ℓ∈J_L∩J_R.
+
+Put B=S/f. The entry D00 is a nonzerodivisor on B because its reduction ℓ shares no component with g, and ε is regular on B. In particular f,D00,ε form a system of parameters (in any order) in S. Let I=(D00,D01)⊂B and I'=(D00,D10)⊂B. First-coordinate projection identifies im D with I and im D^T with I': by det D=0 on B, the kernel of first-coordinate projection on im D is killed by D00, hence zero. The cokernels S²/K and S²/J are precisely these images. Their special reductions have finite torsion of length four, from the high ideals, and curve quotient A/g.
+
+In 0→I→B→B/I→0 specialize ε. The image of I_0 in B_0=A/g is precisely (ℓ), so the kernel (B/I)[ε] is exactly the finite torsion of I_0: (ℓ) is a submodule of the pure curve ring A/g. Therefore (B/I)[ε] has length four; its special quotient (B/I)/ε has length μ=length A/(g,ℓ). Likewise for I'. The ε-torsion-free quotients of B/I and B/I' are finite free DVR modules of rank μ−4 (finite by their zero-dimensional special fibers and completed Nakayama); after inverting ε, each module hence has length μ−4 over k((ε)). B/D00B has total horizontal length μ.
+
+## 2. Center budget
+
+For P=S⁴/M, projection along the rational graph gives \(fP\simeq fS²+\epsilon^k D S²\subset S²\). After inverting ε this is fS²+D S², with cokernel \(C=B²/\operatorname{im}D\). Work over the ε-inverted ring in this paragraph; all finite lengths are over the fraction field of ε. There is a short exact \(0\to B\to C\to B/I\to0\) because projection of im D onto I is injective. The row \((-D10,D00)\) maps C onto I' with finite kernel T (isomorphism at generic points of B). On the embedded B it is multiplication by D00, so the finite length satisfies
+\[
+  \operatorname{len}T=\operatorname{len}(B/I)+\operatorname{len}(B/I')-\operatorname{len}(B/D00B)=\mu-8.
+\]
+The two horizontal finite modules I, I' in this calculation refer to their **quotients**; the ideals themselves need not be finite. Since I' is torsion-free over the Cohen–Macaulay curve B, T is the entire zero-dimensional submodule of C. On the regular two-dimensional ε-inverted S, Ext¹(P,S)≅Ext²(C,S) from the graph exact sequence; its total length is len T by local duality at the finite support points.
+
+C1020 writes the original local H as a preimage in R^4 of M, with cokernel P and z acting by the integral B-matrix (here call that matrix \(\mathcal B\) to avoid the ring letter B above). The relative monic sequence with differential \(z-\mathcal B\) gives \(\operatorname{Ext}^{i+1}_R(P,R)\simeq\operatorname{Ext}^i_S(P,S)\). One justification: take a finite free resolution of P over S, lift the commuting z action to a chain map, extend scalars to S[[z]], and take the cone of \(z-\mathcal B\); its generic-module and dual computations identify the cokernel with the corresponding S-module and shift one degree. Equivalently use finite duality for a module supported on the characteristic monic polynomial. Thus from 0→H_eff→R^4→P→0, Ext¹_R(H_eff,R)≅Ext¹_S(P,S); splitting free summands did not change it. In a genuine 24-term arc with all simple term centers having special limit p0, the ε-inverted Ext¹ of H has total length 24 (one point per native Q/Oa_i term, with length one). Therefore **μ=32** in this uniform graph chart.
+
+If J_L,J_R are the opposite curvilinear ideals, ℓ∈their intersection means its restrictions to the two axes have orders at least four. Since μ=4·ord_x ℓ(x,0)+4·ord_y ℓ(0,y), both must be exactly four. This is a restriction, not a contradiction. For same orientations the respective lower orders can differ and still sum eight. C1021 builds both a uniform local center-compatible example and a nonuniform Borel-center-compatible example; no inference of global tensor existence comes from either.

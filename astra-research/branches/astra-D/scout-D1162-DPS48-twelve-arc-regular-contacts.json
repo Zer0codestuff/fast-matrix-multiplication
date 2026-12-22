@@ -1,0 +1,436 @@
+[
+  {
+    "role": 0,
+    "src": 33,
+    "arc_peer": 37,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "arc_peer": 38,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "arc_peer": 39,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "arc_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "arc_peer": 46,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "arc_peer": 47,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 37,
+    "arc_peer": 43,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 37,
+    "arc_peer": 46,
+    "all": "y**2 + y*CRootOf(z**2 - z + 1, 1) - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 38,
+    "arc_peer": 43,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 38,
+    "arc_peer": 47,
+    "all": "y**2 + y*CRootOf(z**2 - z + 1, 1) - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 39,
+    "arc_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 39,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 40,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 43,
+    "arc_peer": 46,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 43,
+    "arc_peer": 47,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "native_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "native_peer": 46,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 33,
+    "native_peer": 47,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 37,
+    "native_peer": 46,
+    "all": "y**2 + y*CRootOf(z**2 - z + 1, 1) - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 38,
+    "native_peer": 47,
+    "all": "y**2 + y*CRootOf(z**2 - z + 1, 1) - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 39,
+    "native_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 0,
+    "src": 40,
+    "native_peer": 39,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 0,
+    "src": 43,
+    "native_peer": 33,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 0,
+    "src": 43,
+    "native_peer": 46,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 0,
+    "src": 43,
+    "native_peer": 47,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "arc_peer": 37,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "arc_peer": 38,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "arc_peer": 39,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "arc_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "arc_peer": 46,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "arc_peer": 47,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 37,
+    "arc_peer": 43,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 37,
+    "arc_peer": 46,
+    "all": "y**2 + y*CRootOf(z**2 - z + 1, 1) - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 38,
+    "arc_peer": 43,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 38,
+    "arc_peer": 47,
+    "all": "y**2 + y*CRootOf(z**2 - z + 1, 1) - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 39,
+    "arc_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 39,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 40,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 43,
+    "arc_peer": 46,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 43,
+    "arc_peer": 47,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "native_peer": 37,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "native_peer": 38,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 33,
+    "native_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 1,
+    "src": 39,
+    "native_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 1,
+    "src": 40,
+    "native_peer": 39,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 1,
+    "src": 43,
+    "native_peer": 33,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 1,
+    "src": 43,
+    "native_peer": 37,
+    "all": "y - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 43,
+    "native_peer": 38,
+    "all": "y + 1",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 46,
+    "native_peer": 37,
+    "all": "y**2 + y*CRootOf(z**2 - z + 1, 1) - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 1,
+    "src": 47,
+    "native_peer": 38,
+    "all": "y**2 + y*CRootOf(z**2 - z + 1, 1) - 1 + CRootOf(z**2 - z + 1, 1)",
+    "regular": "1"
+  },
+  {
+    "role": 2,
+    "src": 33,
+    "arc_peer": 39,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 2,
+    "src": 33,
+    "arc_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 2,
+    "src": 33,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 2,
+    "src": 39,
+    "arc_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 2,
+    "src": 39,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 2,
+    "src": 40,
+    "arc_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)/2",
+    "regular": "1"
+  },
+  {
+    "role": 2,
+    "src": 33,
+    "native_peer": 43,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 2,
+    "src": 39,
+    "native_peer": 40,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 2,
+    "src": 40,
+    "native_peer": 39,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  },
+  {
+    "role": 2,
+    "src": 43,
+    "native_peer": 33,
+    "all": "y + CRootOf(z**2 - z + 1, 1)",
+    "regular": "y + CRootOf(z**2 - z + 1, 1)"
+  }
+]

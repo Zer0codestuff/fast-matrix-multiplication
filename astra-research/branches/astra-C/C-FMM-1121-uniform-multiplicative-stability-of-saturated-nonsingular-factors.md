@@ -1,0 +1,27 @@
+# C1121. Quantitative stability: saturated nonsingular formulas lie within bounded logarithmic distance of a single tree model
+
+An archimedean/local-field variant of C1111 that does not require Laurent arcs, regular parametrization, or extraction of a one-scale limit. Fix dimension \(d\ge3\), \(N=2d-1\). Over \(\mathbb R\) (Euclidean norm) or a nonarchimedean local field (coordinate supremum norm), let a tensor have a length-\(N\) formula with all coefficient vectors unit and all three correlation directions uniformly nonsingular: contractions by a unit vector have all singular scales in \([m,M]\). Equivalently one can require a bilinear product bound \(m\le\|T(x,y)\|\le M\) on unit variables in the cyclic charts, or just in the two original input charts, because the third is a dual pairing of the same invertible maps. For local fields, bounds on one chart can be transferred with a \(d\)-dependent constant in the induced operator norms. Let \(B=1+|\log m|+|\log M|\).
+
+There exists a single exact tropical rank-two line table \(p_{ij}\in\mathbb R\) such that, in all three modes,
+\[
+ \left|-\log\|A_I^{\wedge(d-1)}\|-\sum_{i<j\in I}p_{ij}\right|
+ +\left|-\log|\det A_J|-\sum_{i<j\in J}p_{ij}\right|\le C_d B,\qquad
+ \left|-\log|w_i|+\sum_{j\ne i}p_{ij}\right|\le C_d B.
+\]
+Use either one \(I,J\) per assertion or the sup norm on the whole finite tables. The same \(C_d\) works independently of formula coefficient imbalance. For a sequence approaching any fixed nonsingular tensor, choose common \(m,M\) by compactness of the unit spheres and continuity, so the approximation is **bounded across the full sequence**, even at multiple divergent rates. This controls determinant and weight magnitudes, not phases, roundoff, numerical stability of the computation, or ordinary rank.
+
+## 1. Auditable robust cut equations
+
+An annihilator of \(d-1\) columns can be normalized to an actual unit vector, and the magnitude of an evaluation on one further column is exactly its determinant magnitude divided by the wedge magnitude (orthogonal cofactors in Euclidean norm; primitive cofactor maximum in a local field). Every \(d\)-column determinant and \(d-1\)-wedge is nonzero by the exact saturation argument. For two disjoint cuts, the one surviving scalar term has magnitude between \(m\) and \(M\), since its output coefficient vector is unit. Thus the log analogue of (1) in C1111 has residual at most \(B\). For a single cut the \(d\)-matrix factorization is exact; its contraction determinant magnitude is between \(m^d,M^d\), hence the corresponding logarithmic equation has residual at most \(dB\). The Euclidean statement uses standard singular values; in the nonarchimedean case the inverse norm bound from nonsingularity gives a bound for the determinant of the inverse via the Leibniz formula, with no factorial loss for the ultrametric norm.
+
+Treat the unknown logarithmic \(K_a,D_a,v\) tables as a vector in a fixed finite-dimensional real space, and the exact homogeneous cut equations as one fixed linear matrix \(L_d\). The above estimates say \(\|L_d(K,D,v)\|_\infty\le C'_d B\). Orthogonal projection to \(\ker L_d\), or any fixed right inverse on the image, moves these tables by at most \(C''_dB\) (use the least nonzero singular value of the fixed matrix and finite-dimensional norm equivalence). C1111 identifies the exact kernel as the common pair-additive tables and incident-pole formula; its proof used only these displayed cut equations. Obtain a shared provisional pair table \(q_{ij}\) with the asserted log errors.
+
+## 2. Snap the pair table to an exact four-point tree
+
+For any 4 distinct indices choose a common auxiliary \((d-2)\)-set disjoint from them. In the actual Plücker relation the three determinant products sum to zero (with signs appropriate to the field). The two smallest negative logarithms differ by at most \(\log 2\) by the triangle inequality, and are equal in the nonarchimedean case. Subtract the common pair contributions of the auxiliary set. Replacing the D-table by pair sums of \(q\) changes each term by at most \(O_d(B)\); the provisional four-point relations therefore hold up to an additive slack \(\Lambda=O_d(B)\) between the two smallest sums.
+
+Fix label 0 and put \(t_{ij}=q_{ij}-q_{0i}-q_{0j}\) for the other labels. The approximate 0-containing four-points imply
+\(t_{ij}\ge\min(t_{ih},t_{hj})-\Lambda\).
+Define the exact ultrametric similarity \(t'_{ij}\) as the maximum, over simple paths from i to j, of their minimum edge similarity. The direct path gives \(t'\ge t\); by iterating the preceding bound along a path with at most \(N-2\) edges, \(t'\le t+(N-3)\Lambda\). The max-min definition ensures \(t'_{ij}\ge\min(t'_{ih},t'_{hj})\) (concatenate maximizing paths and erase loops). Set \(p_{0i}=q_{0i}\) and \(p_{ij}=t'_{ij}+q_{0i}+q_{0j}\). This is an exact four-point table: construct its nested threshold clusters from \(t'\) as in C1110, or use the elementary equivalence between a rooted ultrametric similarity and four-point tree vector. It changes each entry O_d(B), and consequently changes the finite edge sums and pole estimates by at most O_d(B). This works with arbitrary real log values (no rationality requirement).
+
+The conclusion is a multiplicative rigidity, uniform over possibly highly ill-conditioned formulas, once the *tensor* stays in a nonsingular compact range. The use of known tropical line/Veronese maps remains the same as C1111; the quantitative step is stable application of the nonsingular cut equations and explicit max-min correction.

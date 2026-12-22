@@ -1,0 +1,10 @@
+0 0 0 no reference
+0 0 1 equations 1 basis [p0**2 - p0*p1 - p0*p2 + p0*p3] delta -3*p0*p3/805 + 104*p0/805 + 3*p1*p2/805 - 3*p1/35 - p2/23 + 1
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1488_variable_reference_protected_commutator_ideals.py", line 62, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1488_variable_reference_protected_commutator_ideals.py", line 58, in main
+    Z.append(dict(side=i,axis=h,col=col,basis=list(map(str,g.exprs)),minors=cert,reference=list(map(str,co0)),complement=list(map(str,u)),delta=str(delta)))
+    ^^^^^^^^
+AttributeError: 'MutableDenseMatrix' object has no attribute 'append'

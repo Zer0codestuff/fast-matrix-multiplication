@@ -1,0 +1,208 @@
+{
+  "finite_cdfs": [
+    {
+      "above_half": 0.3214569091796875,
+      "at_least_three_halves": 0.0042266845703125,
+      "below_half": 0.3670806884765625,
+      "r": 4
+    },
+    {
+      "above_half": 0.36981382477097213,
+      "at_least_three_halves": 3.810715861618519e-05,
+      "below_half": 0.4049871100578457,
+      "r": 8
+    },
+    {
+      "above_half": 0.4064883484973305,
+      "at_least_three_halves": 4.1787478939907426e-09,
+      "below_half": 0.4324708422575335,
+      "r": 16
+    },
+    {
+      "above_half": 0.433352111022461,
+      "at_least_three_halves": 6.926638486443676e-17,
+      "below_half": 0.4521310644042249,
+      "r": 32
+    },
+    {
+      "above_half": 0.4526854444021635,
+      "at_least_three_halves": 2.655481224624473e-32,
+      "below_half": 0.4661102121389204,
+      "r": 64
+    },
+    {
+      "above_half": 0.46647701802049163,
+      "at_least_three_halves": 5.48137768759362e-63,
+      "below_half": 0.47602179096593805,
+      "r": 128
+    },
+    {
+      "above_half": 0.4762720970231288,
+      "at_least_three_halves": 3.291309194888687e-124,
+      "below_half": 0.48303973421987656,
+      "r": 256
+    }
+  ],
+  "initial_exact_envelopes": [
+    {
+      "denominator_bits": 27214,
+      "moment_display": 5.6989868405544624e-05,
+      "numerator_bits": 27200
+    },
+    {
+      "denominator_bits": 27214,
+      "moment_display": 1.4023525552553344e-27,
+      "numerator_bits": 27125
+    }
+  ],
+  "scale": [
+    {
+      "j": 1,
+      "log2_r": 0,
+      "log2_w": 273,
+      "mu_lower": "1/128",
+      "p": 544
+    },
+    {
+      "j": 2,
+      "log2_r": 0,
+      "log2_w": 534,
+      "mu_lower": "1/64",
+      "p": 1066
+    },
+    {
+      "j": 20,
+      "log2_r": 0,
+      "log2_w": 5232,
+      "mu_lower": "5/32",
+      "p": 10462
+    },
+    {
+      "j": 200,
+      "log2_r": 0,
+      "log2_w": 52212,
+      "mu_lower": "25/16",
+      "p": 104422
+    },
+    {
+      "j": 1,
+      "log2_r": 1,
+      "log2_w": 274,
+      "mu_lower": "1/128",
+      "p": 546
+    },
+    {
+      "j": 2,
+      "log2_r": 1,
+      "log2_w": 535,
+      "mu_lower": "1/64",
+      "p": 1068
+    },
+    {
+      "j": 20,
+      "log2_r": 1,
+      "log2_w": 5233,
+      "mu_lower": "5/32",
+      "p": 10464
+    },
+    {
+      "j": 200,
+      "log2_r": 1,
+      "log2_w": 52213,
+      "mu_lower": "25/16",
+      "p": 104424
+    },
+    {
+      "j": 1,
+      "log2_r": 6,
+      "log2_w": 279,
+      "mu_lower": "1/128",
+      "p": 556
+    },
+    {
+      "j": 2,
+      "log2_r": 6,
+      "log2_w": 540,
+      "mu_lower": "1/64",
+      "p": 1078
+    },
+    {
+      "j": 20,
+      "log2_r": 6,
+      "log2_w": 5238,
+      "mu_lower": "5/32",
+      "p": 10474
+    },
+    {
+      "j": 200,
+      "log2_r": 6,
+      "log2_w": 52218,
+      "mu_lower": "25/16",
+      "p": 104434
+    },
+    {
+      "j": 1,
+      "log2_r": 23,
+      "log2_w": 296,
+      "mu_lower": "1/128",
+      "p": 590
+    },
+    {
+      "j": 2,
+      "log2_r": 23,
+      "log2_w": 557,
+      "mu_lower": "1/64",
+      "p": 1112
+    },
+    {
+      "j": 20,
+      "log2_r": 23,
+      "log2_w": 5255,
+      "mu_lower": "5/32",
+      "p": 10508
+    },
+    {
+      "j": 200,
+      "log2_r": 23,
+      "log2_w": 52235,
+      "mu_lower": "25/16",
+      "p": 104468
+    },
+    {
+      "j": 1,
+      "log2_r": 100,
+      "log2_w": 373,
+      "mu_lower": "1/128",
+      "p": 744
+    },
+    {
+      "j": 2,
+      "log2_r": 100,
+      "log2_w": 634,
+      "mu_lower": "1/64",
+      "p": 1266
+    },
+    {
+      "j": 20,
+      "log2_r": 100,
+      "log2_w": 5332,
+      "mu_lower": "5/32",
+      "p": 10662
+    },
+    {
+      "j": 200,
+      "log2_r": 100,
+      "log2_w": 52312,
+      "mu_lower": "25/16",
+      "p": 104622
+    }
+  ],
+  "single_factor_flag_literal": {
+    "16:fused=False": 512,
+    "1:fused=False": 512,
+    "2:fused=False": 512,
+    "2:fused=True": 512,
+    "4:fused=False": 512,
+    "8:fused=False": 512
+  }
+}

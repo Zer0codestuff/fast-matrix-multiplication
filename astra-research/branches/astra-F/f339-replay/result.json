@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "schur": [
+    {
+      "host": 1,
+      "guests": [
+        3,
+        4
+      ],
+      "checks": 539,
+      "detects_false_scalar": 0,
+      "correction_rank": 1
+    },
+    {
+      "host": 2,
+      "guests": [
+        3,
+        4,
+        5
+      ],
+      "checks": 1584,
+      "detects_false_scalar": 10,
+      "correction_rank": 2
+    },
+    {
+      "host": 4,
+      "guests": [
+        2,
+        3,
+        4
+      ],
+      "checks": 891,
+      "detects_false_scalar": 10,
+      "correction_rank": 4
+    }
+  ],
+  "dimension": [
+    {
+      "a": 2,
+      "b": 2,
+      "p": 4,
+      "checked": 66,
+      "min_span_by_codim": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "subspaces_by_codim": [
+        1,
+        15,
+        35,
+        15
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "p": 6,
+      "checked": 373,
+      "min_span_by_codim": [
+        7,
+        5,
+        3,
+        1,
+        1
+      ],
+      "subspaces_by_codim": [
+        1,
+        31,
+        155,
+        155,
+        31
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "p": 9,
+      "checked": 2824,
+      "min_span_by_codim": [
+        10,
+        7,
+        4,
+        1,
+        1,
+        1
+      ],
+      "subspaces_by_codim": [
+        1,
+        63,
+        651,
+        1395,
+        651,
+        63
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "p": 6,
+      "checked": 2824,
+      "min_span_by_codim": [
+        7,
+        4,
+        2,
+        1,
+        1,
+        1
+      ],
+      "subspaces_by_codim": [
+        1,
+        63,
+        651,
+        1395,
+        651,
+        63
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "p": 3,
+      "checked": 373,
+      "min_span_by_codim": [
+        4,
+        2,
+        1,
+        1,
+        1
+      ],
+      "subspaces_by_codim": [
+        1,
+        31,
+        155,
+        155,
+        31
+      ]
+    }
+  ],
+  "exact_schur_entries": 3014,
+  "binary_subspaces": 6460
+}

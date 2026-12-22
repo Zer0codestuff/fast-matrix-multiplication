@@ -1,0 +1,33 @@
+{
+  "dyadic_product_flattening_rank": 7,
+  "exact_Brent": 64,
+  "physical_replays": {
+    "8": {
+      "complete": 228,
+      "chart_boundary_or_zero_gate_skips": 156,
+      "nonzero_errors_at_nominal_zero_decoder_nodes": 152,
+      "changed_pregate_wires": 830
+    },
+    "12": {
+      "complete": 371,
+      "chart_boundary_or_zero_gate_skips": 13,
+      "nonzero_errors_at_nominal_zero_decoder_nodes": 278,
+      "changed_pregate_wires": 1502
+    },
+    "16": {
+      "complete": 384,
+      "chart_boundary_or_zero_gate_skips": 0,
+      "nonzero_errors_at_nominal_zero_decoder_nodes": 296,
+      "changed_pregate_wires": 1515
+    },
+    "24": {
+      "complete": 384,
+      "chart_boundary_or_zero_gate_skips": 0,
+      "nonzero_errors_at_nominal_zero_decoder_nodes": 330,
+      "changed_pregate_wires": 1592
+    }
+  },
+  "wrapped_uniform_cell_checks": 28,
+  "unwrapped_endpoint_mutants": 3,
+  "RNE_odd_tie_translation_mutants": 3
+}

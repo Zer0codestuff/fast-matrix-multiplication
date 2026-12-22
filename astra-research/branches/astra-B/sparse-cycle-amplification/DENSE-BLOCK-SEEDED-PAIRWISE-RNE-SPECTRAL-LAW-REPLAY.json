@@ -1,0 +1,122 @@
+{
+  "exact_maximum_recursion": [
+    {
+      "depth": 1,
+      "log2_reciprocal_max_mass_per_leaf": 1.084962500721156,
+      "max_error": "1/2"
+    },
+    {
+      "depth": 2,
+      "log2_reciprocal_max_mass_per_leaf": 1.0044804769993156,
+      "max_error": "3/4"
+    },
+    {
+      "depth": 3,
+      "log2_reciprocal_max_mass_per_leaf": 1.1697214888602359,
+      "max_error": "9/8"
+    },
+    {
+      "depth": 4,
+      "log2_reciprocal_max_mass_per_leaf": 1.1496009829297757,
+      "max_error": "23/16"
+    },
+    {
+      "depth": 5,
+      "log2_reciprocal_max_mass_per_leaf": 1.1909112358950056,
+      "max_error": "57/32"
+    },
+    {
+      "depth": 6,
+      "log2_reciprocal_max_mass_per_leaf": 1.1858811094123907,
+      "max_error": "135/64"
+    },
+    {
+      "depth": 7,
+      "log2_reciprocal_max_mass_per_leaf": 1.1962086726536982,
+      "max_error": "313/128"
+    },
+    {
+      "depth": 8,
+      "log2_reciprocal_max_mass_per_leaf": 1.1949511410330445,
+      "max_error": "711/256"
+    },
+    {
+      "depth": 9,
+      "log2_reciprocal_max_mass_per_leaf": 1.1975330318433712,
+      "max_error": "1593/512"
+    },
+    {
+      "depth": 10,
+      "log2_reciprocal_max_mass_per_leaf": 1.197218648938208,
+      "max_error": "3527/1024"
+    },
+    {
+      "depth": 11,
+      "log2_reciprocal_max_mass_per_leaf": 1.1978641216407895,
+      "max_error": "7737/2048"
+    },
+    {
+      "depth": 12,
+      "log2_reciprocal_max_mass_per_leaf": 1.1977855259144987,
+      "max_error": "16839/4096"
+    },
+    {
+      "depth": 13,
+      "log2_reciprocal_max_mass_per_leaf": 1.197946894090144,
+      "max_error": "36409/8192"
+    }
+  ],
+  "finite_spectra": [
+    {
+      "L": 5,
+      "anomalies": 0,
+      "b": 128,
+      "entries": 3456,
+      "mean_terminal_top": 0.5303327081113193,
+      "mean_tree_top": 0.8453795169202363,
+      "n": 24,
+      "normalized_singular_squared_moments": [
+        1.0048535867634876,
+        2.034493266700508,
+        5.1783438149724255
+      ],
+      "p": 16,
+      "products": 14155776,
+      "w": 4096
+    },
+    {
+      "L": 6,
+      "anomalies": 0,
+      "b": 128,
+      "entries": 11520,
+      "mean_terminal_top": 0.5610585551397071,
+      "mean_tree_top": 0.8795525755936506,
+      "n": 48,
+      "normalized_singular_squared_moments": [
+        0.9837887892129504,
+        1.9337590743246924,
+        4.758090722496997
+      ],
+      "p": 17,
+      "products": 94371840,
+      "w": 8192
+    },
+    {
+      "L": 6,
+      "anomalies": 0,
+      "b": 128,
+      "entries": 16384,
+      "mean_terminal_top": 0.5466725596558717,
+      "mean_tree_top": 0.8950992723675879,
+      "n": 64,
+      "normalized_singular_squared_moments": [
+        0.9848806977430453,
+        1.9534252172248803,
+        4.8697208906014
+      ],
+      "p": 17,
+      "products": 134217728,
+      "w": 8192
+    }
+  ]
+}

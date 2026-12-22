@@ -1,0 +1,512 @@
+[
+  {
+    "core": 0,
+    "sector": 0,
+    "component": 0,
+    "eq": "a*d - b*c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-3",
+      "d": "-3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-1, 0, 0], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, -5/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 0,
+    "component": 1,
+    "eq": "a",
+    "param": {
+      "b": "-3",
+      "c": "-3",
+      "d": "-3",
+      "a": "0"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-2/3, 0, 1], [0, 0, 0]])",
+      "Matrix([[-5/3, 1, 0], [-1/3, 1, 0]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 0,
+    "component": 2,
+    "eq": "b + 1",
+    "param": {
+      "a": "-3",
+      "c": "-3",
+      "d": "-3",
+      "b": "-1"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[0, 0, 1], [0, 0, 0]])",
+      "Matrix([[3/2, 1, 0], [-11/6, 1, 0]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 0,
+    "component": 3,
+    "eq": "b + d",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-3",
+      "d": "3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-1, 0, 3], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, 1/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 0,
+    "component": 4,
+    "eq": "a + c + 1",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "d": "-3",
+      "c": "2"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[2/3, 0, -5/2], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, -5/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 1,
+    "component": 0,
+    "eq": "a*d - b*c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-3",
+      "d": "-3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-13/6, 4/3, -1/3], [1, 1, 0]])",
+      "Matrix([[-7/6, 7/3, -4/3], [0, 0, 1]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 1,
+    "component": 1,
+    "eq": "b",
+    "param": {
+      "a": "-3",
+      "c": "-3",
+      "d": "-3",
+      "b": "0"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[1/2, -1, 1], [0, 0, 0]])",
+      "Matrix([[15/2, -3, 0], [-4, -4, 1]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 1,
+    "component": 2,
+    "eq": "a + 1",
+    "param": {
+      "b": "-3",
+      "c": "-3",
+      "d": "-3",
+      "a": "-1"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[1, 0, 0], [0, 0, 0]])",
+      "Matrix([[0, 21/13, -15/13], [-7/13, -7/13, 1]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 1,
+    "component": 3,
+    "eq": "a + c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "d": "-3",
+      "c": "3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[5/6, 4/3, -1/3], [1, 1, 0]])",
+      "Matrix([[-7/6, 7/3, -4/3], [0, 0, 1]])"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 1,
+    "component": 4,
+    "eq": "b + d - 1",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-3",
+      "d": "4"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-13/6, 4/3, -1/3], [1, 1, 0]])",
+      "Matrix([[0, 0, 1], [0, 0, 1]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 0,
+    "component": 0,
+    "eq": "a*d - b*c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-3",
+      "d": "-3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-1, 0, 0], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, -5/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 0,
+    "component": 1,
+    "eq": "a",
+    "param": {
+      "b": "-3",
+      "c": "-3",
+      "d": "-3",
+      "a": "0"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-2/3, 0, 1], [0, 0, 0]])",
+      "Matrix([[-5/3, 1, 0], [-1/3, 1, 0]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 0,
+    "component": 2,
+    "eq": "b + 1",
+    "param": {
+      "a": "-3",
+      "c": "-3",
+      "d": "-3",
+      "b": "-1"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[0, 0, 1], [0, 0, 0]])",
+      "Matrix([[3/2, 1, 0], [-11/6, 1, 0]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 0,
+    "component": 3,
+    "eq": "b + d",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-3",
+      "d": "3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-1, 0, 3], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, 1/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 0,
+    "component": 4,
+    "eq": "a + c + 1",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "d": "-3",
+      "c": "2"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[2/3, 0, -5/2], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, -5/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 1,
+    "component": 0,
+    "eq": "a*d - b*c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-1",
+      "d": "-1"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[1/6, -2/3, 1/3], [-1, 1, 0]])",
+      "Matrix([[1/6, 1/3, -2/3], [0, 0, 1]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 1,
+    "component": 1,
+    "eq": "b",
+    "param": {
+      "a": "-3",
+      "c": "-2",
+      "d": "-3",
+      "b": "0"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[1/2, 1, 1], [0, 0, 0]])",
+      "Matrix([[5/2, -3, 0], [-4, 4, 1]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 1,
+    "component": 2,
+    "eq": "a + 1",
+    "param": {
+      "b": "-3",
+      "c": "-3",
+      "d": "-3",
+      "a": "-1"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[1, 0, 0], [0, 0, 0]])",
+      "Matrix([[0, -3/7, -9/7], [-1/7, 1/7, 1]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 1,
+    "component": 3,
+    "eq": "-a + c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "d": "-1",
+      "c": "-3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[7/6, -2/3, 1/3], [-1, 1, 0]])",
+      "Matrix([[1/6, 1/3, -2/3], [0, 0, 1]])"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 1,
+    "component": 4,
+    "eq": "-b + d - 1",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-1",
+      "d": "-2"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[1/6, -2/3, 1/3], [-1, 1, 0]])",
+      "Matrix([[0, 0, -1], [0, 0, 1]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 0,
+    "component": 0,
+    "eq": "a*d - b*c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-3",
+      "d": "-3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-1, 0, 0], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, -5/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 0,
+    "component": 1,
+    "eq": "a",
+    "param": {
+      "b": "-3",
+      "c": "-3",
+      "d": "-3",
+      "a": "0"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-2/3, 0, 1], [0, 0, 0]])",
+      "Matrix([[-5/3, 1, 0], [-1/3, 1, 0]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 0,
+    "component": 2,
+    "eq": "b + 1",
+    "param": {
+      "a": "-3",
+      "c": "-3",
+      "d": "-3",
+      "b": "-1"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[0, 0, 1], [0, 0, 0]])",
+      "Matrix([[3/2, 1, 0], [-11/6, 1, 0]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 0,
+    "component": 3,
+    "eq": "b + d",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-3",
+      "d": "3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-1, 0, 3], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, 1/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 0,
+    "component": 4,
+    "eq": "a + c + 1",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "d": "-3",
+      "c": "2"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[2/3, 0, -5/2], [1, 0, 0]])",
+      "Matrix([[-1/3, 1, -5/2], [0, 1, 0]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 1,
+    "component": 0,
+    "eq": "a*d - b*c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-2",
+      "d": "-2"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-1/3, -4/3, 1/3], [1, 1, 0]])",
+      "Matrix([[1/3, -2/3, -1/3], [0, 0, 1]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 1,
+    "component": 1,
+    "eq": "b",
+    "param": {
+      "a": "-3",
+      "c": "-2",
+      "d": "-3",
+      "b": "0"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[1/2, -1, 1], [0, 0, 0]])",
+      "Matrix([[-1/2, -3, 0], [2, 2, 1]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 1,
+    "component": 2,
+    "eq": "a + 1",
+    "param": {
+      "b": "-3",
+      "c": "-3",
+      "d": "-3",
+      "a": "-1"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[1, 0, 0], [0, 0, 0]])",
+      "Matrix([[0, -3/5, -3/5], [1/5, 1/5, 1]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 1,
+    "component": 3,
+    "eq": "-a + c",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "d": "-2",
+      "c": "-3"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-5/6, -4/3, 1/3], [1, 1, 0]])",
+      "Matrix([[1/3, -2/3, -1/3], [0, 0, 1]])"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 1,
+    "component": 4,
+    "eq": "-b + d + 1",
+    "param": {
+      "a": "-3",
+      "b": "-3",
+      "c": "-2",
+      "d": "-4"
+    },
+    "kernel_support": 3,
+    "centers": [
+      "Matrix([[-1/3, -4/3, 1/3], [1, 1, 0]])",
+      "Matrix([[0, 0, -1], [0, 0, 1]])"
+    ]
+  }
+]

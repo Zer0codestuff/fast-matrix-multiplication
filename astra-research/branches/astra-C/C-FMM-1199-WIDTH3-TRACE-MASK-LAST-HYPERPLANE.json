@@ -1,0 +1,272 @@
+{
+  "case": {
+    "i": 3,
+    "j": 12,
+    "k": 21,
+    "dim": 9,
+    "exact": [
+      true,
+      false,
+      false
+    ]
+  },
+  "weights": [
+    {
+      "removed_weight": [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "weight_dim": 3,
+      "annihilator_rank": 3,
+      "unaffected_violations": [
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "weight": [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "full": 2,
+          "out": 2,
+          "allowed": 1
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "weight": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "full": 3,
+          "out": 3,
+          "allowed": 2
+        }
+      ]
+    },
+    {
+      "removed_weight": [
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "weight_dim": 3,
+      "annihilator_rank": 2,
+      "unaffected_violations": [
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "weight": [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "full": 2,
+          "out": 2,
+          "allowed": 1
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "weight": [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          "full": 3,
+          "out": 3,
+          "allowed": 2
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "weight": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "full": 3,
+          "out": 3,
+          "allowed": 2
+        }
+      ]
+    },
+    {
+      "removed_weight": [
+        1,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "weight_dim": 1,
+      "annihilator_rank": 0,
+      "unaffected_violations": [
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "weight": [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "full": 2,
+          "out": 2,
+          "allowed": 1
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "weight": [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          "full": 3,
+          "out": 3,
+          "allowed": 2
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "weight": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "full": 3,
+          "out": 3,
+          "allowed": 2
+        }
+      ]
+    },
+    {
+      "removed_weight": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight_dim": 1,
+      "annihilator_rank": 1,
+      "unaffected_violations": [
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "weight": [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "full": 2,
+          "out": 2,
+          "allowed": 1
+        }
+      ]
+    },
+    {
+      "removed_weight": [
+        1,
+        -1,
+        2,
+        -2,
+        0
+      ],
+      "weight_dim": 1,
+      "annihilator_rank": 1,
+      "unaffected_violations": [
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "weight": [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "full": 2,
+          "out": 2,
+          "allowed": 1
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "weight": [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          "full": 3,
+          "out": 3,
+          "allowed": 2
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "weight": [
+            1,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "full": 3,
+          "out": 3,
+          "allowed": 2
+        }
+      ]
+    }
+  ]
+}

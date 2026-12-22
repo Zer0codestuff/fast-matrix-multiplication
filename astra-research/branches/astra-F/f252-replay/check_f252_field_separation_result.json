@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "ternary_fixture": {
+    "poly": [
+      -1,
+      -2,
+      1,
+      1
+    ],
+    "krylov_det": -1,
+    "pairing_det": -1,
+    "T": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "S": [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ]
+    ]
+  },
+  "uniform_fixtures": [
+    {
+      "d": 3,
+      "irreducible_mod2_bitword": 11,
+      "root_intervals": 3,
+      "linear_rank_ratio_numerator": 21,
+      "linear_rank_ratio_denominator": 11
+    },
+    {
+      "d": 4,
+      "irreducible_mod2_bitword": 19,
+      "root_intervals": 4,
+      "linear_rank_ratio_numerator": 45,
+      "linear_rank_ratio_denominator": 23
+    },
+    {
+      "d": 5,
+      "irreducible_mod2_bitword": 37,
+      "root_intervals": 5,
+      "linear_rank_ratio_numerator": 93,
+      "linear_rank_ratio_denominator": 47
+    },
+    {
+      "d": 6,
+      "irreducible_mod2_bitword": 67,
+      "root_intervals": 6,
+      "linear_rank_ratio_numerator": 189,
+      "linear_rank_ratio_denominator": 95
+    },
+    {
+      "d": 7,
+      "irreducible_mod2_bitword": 131,
+      "root_intervals": 7,
+      "linear_rank_ratio_numerator": 381,
+      "linear_rank_ratio_denominator": 191
+    },
+    {
+      "d": 8,
+      "irreducible_mod2_bitword": 283,
+      "root_intervals": 8,
+      "linear_rank_ratio_numerator": 765,
+      "linear_rank_ratio_denominator": 383
+    },
+    {
+      "d": 9,
+      "irreducible_mod2_bitword": 515,
+      "root_intervals": 9,
+      "linear_rank_ratio_numerator": 1533,
+      "linear_rank_ratio_denominator": 767
+    }
+  ]
+}

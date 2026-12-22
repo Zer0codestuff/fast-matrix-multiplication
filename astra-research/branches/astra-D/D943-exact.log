@@ -1,0 +1,10 @@
+inverse denominator 6144 width 21
+vertex 0 rank 25 width 25 den x^5 - 4*x^4*y + 3*x^4 - 12*x^3*y + 2*x^3 + 16*x^2*y^3 + 8*x^2*y^2 - 12*x^2*y - 2*x^2 - 16*x*y^4 + 16*x*y^3 + 16*x*y^2 - 4*x*y - 3*x - 16*y^4 + 8*y^2 - 1
+vertex 1 rank 25 width 25 den x^5 - 4*x^4*y + 3*x^4 - 12*x^3*y + 2*x^3 + 16*x^2*y^3 + 8*x^2*y^2 - 12*x^2*y - 2*x^2 - 16*x*y^4 + 16*x*y^3 + 16*x*y^2 - 4*x*y - 3*x - 16*y^4 + 8*y^2 - 1
+vertex 2 rank 25 width 25 den x^5 - 4*x^4*y + 3*x^4 - 12*x^3*y + 2*x^3 + 16*x^2*y^3 + 8*x^2*y^2 - 12*x^2*y - 2*x^2 - 16*x*y^4 + 16*x*y^3 + 16*x*y^2 - 4*x*y - 3*x - 16*y^4 + 8*y^2 - 1
+target vertex clearers [2, 2, 2]
+{'order': 1, 'monomials': 7, 'max_denominator_bit_length': 6} 34048
+{'order': 2, 'monomials': 28, 'max_denominator_bit_length': 10} 170240
+{'order': 3, 'monomials': 84, 'max_denominator_bit_length': 15} 578816
+{'order': 4, 'monomials': 210, 'max_denominator_bit_length': 20} 1600256
+verify-D943-DPS48-all-seven-profile-jets-order4.json ea3d5275459355a896d82c74f8b5cfd14d6706a7bdd32900c706f4becc96f0fc 1600256

@@ -1,0 +1,35 @@
+{
+  "block_maps_sha": "9f52332ecaa9114fb47715a919a692bc76e61bbb79be3660c53851f6ecf02351",
+  "all_262144_coefficients_exact": true,
+  "independent_leaf_expansion": "classical eight 2x2 monomials, not Strassen",
+  "universal_integer_linear_maps": 48,
+  "leaf_base_format": [
+    2,
+    2,
+    2
+  ],
+  "same_indices_pole_repairs": true,
+  "rectangular_relation": "R(8a,8b,8c)<=48 R(2a,2b,2c), all a,b,c positive and any unital ring",
+  "sample_square_recursive_upper_bounds": [
+    {
+      "n": 2,
+      "exact_upper_bound": 7
+    },
+    {
+      "n": 8,
+      "exact_upper_bound": 336
+    },
+    {
+      "n": 32,
+      "exact_upper_bound": 16128
+    },
+    {
+      "n": 128,
+      "exact_upper_bound": 774144
+    },
+    {
+      "n": 512,
+      "exact_upper_bound": 37158912
+    }
+  ]
+}

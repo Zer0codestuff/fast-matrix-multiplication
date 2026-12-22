@@ -1,0 +1,86 @@
+[
+  {
+    "file": "winograd-q10g4-0-m8159.json.gz",
+    "sha": "a03072f5630736b88827a95f5726a144daa5df0746de1ab805c9ab8a5de096b2",
+    "n": 24,
+    "rank": 8159,
+    "integer_ordered_coefficients": 191102976,
+    "nonzero_updates": 1036700,
+    "no_wrap_bound": 8559,
+    "mismatches": 0,
+    "accumulator_bytes": 2654208,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 2736,
+        "corrections": 556,
+        "ordinary_boxes": 0
+      },
+      "base_parts": [
+        4216,
+        2736,
+        556,
+        0
+      ],
+      "low_core": 651,
+      "core_source": {
+        "a": {
+          "catalogue_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+          "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+        },
+        "b": {
+          "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+          "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+        },
+        "kind": "integer Kronecker"
+      },
+      "q": 10,
+      "g": 4,
+      "tail_swap": true,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": false
+    }
+  },
+  {
+    "file": "winograd-q10g4-1-m8115.json.gz",
+    "sha": "4c047ea16edf607cb17331421f85a2846030054d5c2b02fbeff342901073b8ab",
+    "n": 24,
+    "rank": 8115,
+    "integer_ordered_coefficients": 191102976,
+    "nonzero_updates": 1038044,
+    "no_wrap_bound": 8451,
+    "mismatches": 0,
+    "accumulator_bytes": 2654208,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 2356,
+        "corrections": 556,
+        "ordinary_boxes": 336
+      },
+      "base_parts": [
+        4216,
+        2356,
+        556,
+        336
+      ],
+      "low_core": 651,
+      "core_source": {
+        "a": {
+          "catalogue_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+          "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+        },
+        "b": {
+          "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+          "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+        },
+        "kind": "integer Kronecker"
+      },
+      "q": 10,
+      "g": 4,
+      "tail_swap": true,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": true
+    }
+  }
+]

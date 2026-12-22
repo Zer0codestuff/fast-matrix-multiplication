@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1509_w_quotient_mixed_commutator_rank9.py", line 79, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1509_w_quotient_mixed_commutator_rank9.py", line 75, in main
+    A=[F for j in I for F in M[j]];R,g,U,L0=run(A,L[i])
+                                            ^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1509_w_quotient_mixed_commutator_rank9.py", line 25, in run
+    rr=random.Random(1494+h);V=[sp.eye(N0)[:,i]for i in range(N0)]+[sp.Matrix([rr.randint(-3,3)for i in range(N0)])for k in range(N0)]
+                                                              ^^
+NameError: name 'N0' is not defined. Did you mean: 'D0'?

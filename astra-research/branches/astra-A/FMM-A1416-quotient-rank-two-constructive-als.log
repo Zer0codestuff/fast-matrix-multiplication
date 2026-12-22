@@ -1,0 +1,20 @@
+3 0 best 2.0
+2 0 best 1.164977577019156
+2 1 best 1.1649775770191557
+1 0 best 1.4142135623730951
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1416_quotient_rank_two_constructive_als.py", line 79, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1416_quotient_rank_two_constructive_als.py", line 69, in main
+    X,r=als(A0,W,T,160 if n<=5 else 240)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1416_quotient_rank_two_constructive_als.py", line 39, in als
+    A[h]=np.linalg.lstsq(M,T,rcond=1e-12)[0].reshape(A[h].shape)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 2556, in lstsq
+    x, resids, rank, s = _umath_linalg.lstsq(a, b, rcond,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/.local/env/lib/python3.12/site-packages/numpy/linalg/_linalg.py", line 156, in _raise_linalgerror_lstsq
+    raise LinAlgError("SVD did not converge in Linear Least Squares")
+numpy.linalg.LinAlgError: SVD did not converge in Linear Least Squares

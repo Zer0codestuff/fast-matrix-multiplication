@@ -1,0 +1,118 @@
+{
+  "actual": {
+    "b_actual_rounding": 128,
+    "diagnostics": [
+      {
+        "mean": -0.0018783962841553148,
+        "r": 2,
+        "variance": 0.2118274256746105
+      },
+      {
+        "mean": 0.006910666215844685,
+        "r": 4,
+        "variance": 0.12025011165754479
+      },
+      {
+        "mean": 0.0010512912158446852,
+        "r": 8,
+        "variance": 0.09536391525489735
+      },
+      {
+        "mean": 0.008863791215844685,
+        "r": 64,
+        "variance": 0.0851337213629833
+      }
+    ],
+    "fallback_outputs": 1,
+    "p": 18,
+    "spot_planner_gates": 11008,
+    "stored_products": 8388608,
+    "trials": 1024,
+    "w": 8192
+  },
+  "steering": {
+    "all_even_mutant_failures": 768,
+    "exact_ties": 88422,
+    "examples": [
+      [
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        0,
+        1
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          5
+        ],
+        1,
+        2
+      ],
+      [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        0,
+        1
+      ],
+      [
+        [
+          0,
+          1,
+          1,
+          4
+        ],
+        1,
+        2
+      ]
+    ],
+    "nearest_gates": 170424,
+    "plans": 14088
+  },
+  "tables": [
+    {
+      "parity_bias_abs": 0.41421356237309515,
+      "r": 2,
+      "root_variance": 0.20710678118654757,
+      "variance_even": "0",
+      "variance_odd": "1/4"
+    },
+    {
+      "parity_bias_abs": 0.25099215749049086,
+      "r": 4,
+      "root_variance": 0.1251653595817485,
+      "variance_even": "1/8",
+      "variance_odd": "1/16"
+    },
+    {
+      "parity_bias_abs": 0.12500000745058415,
+      "r": 8,
+      "root_variance": 0.0982142862464703,
+      "variance_even": "3/32",
+      "variance_odd": "5/64"
+    },
+    {
+      "parity_bias_abs": 0.0625,
+      "r": 16,
+      "root_variance": 0.08958333333333333,
+      "variance_even": "11/128",
+      "variance_odd": "21/256"
+    },
+    {
+      "parity_bias_abs": 0.015625,
+      "r": 64,
+      "root_variance": 0.08469742063492064,
+      "variance_even": "171/2048",
+      "variance_odd": "341/4096"
+    }
+  ]
+}

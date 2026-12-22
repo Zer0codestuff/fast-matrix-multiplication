@@ -1,0 +1,57 @@
+branch 0 2*u0 + 1
+branch 1 u2
+branch 2 u5
+leaf [['u0', '-1/2'], ['u2', '0'], ['u5', '0']] need 4 pivots 4 eq 0
+201 verified True nodes [4]
+branch 0 2*u0 - u2 + u5 + 1
+branch 1 2*u0 - u2
+branch 2 2*u0 + 1
+branch 3 2*u4 + 1
+leaf [['u5', '-2*u0 + u2 - 1'], ['u2', '2*u0'], ['u0', '-1/2'], ['u4', '-1/2']] need 7 pivots 7 eq 0
+branch 2 u0
+branch 3 u4
+leaf [['u5', '-2*u0 + u2 - 1'], ['u2', '2*u0'], ['u0', '0'], ['u4', '0']] need 7 pivots 7 eq 0
+branch 3 u4 + 1
+leaf [['u5', '-2*u0 + u2 - 1'], ['u2', '2*u0'], ['u0', '0'], ['u4', '-1']] need 7 pivots 7 eq 0
+branch 1 2*u0 + 1
+branch 2 u2 + 2*u4 + 2
+leaf [['u5', '-2*u0 + u2 - 1'], ['u0', '-1/2'], ['u4', '-u2/2 - 1']] need 7 pivots 7 eq 0
+branch 2 u2
+leaf [['u5', '-2*u0 + u2 - 1'], ['u0', '-1/2'], ['u2', '0']] need 7 pivots 2 eq 0
+branch 1 2*u0 - u2 + 1
+branch 2 u4
+leaf [['u5', '-2*u0 + u2 - 1'], ['u2', '2*u0 + 1'], ['u4', '0']] need 7 pivots 2 eq 0
+branch 2 u0 + u4 + 1
+leaf [['u5', '-2*u0 + u2 - 1'], ['u2', '2*u0 + 1'], ['u4', '-u0 - 1']] need 7 pivots 5 eq 0
+branch 2 2*u0 + 2*u4 + 1
+leaf [['u5', '-2*u0 + u2 - 1'], ['u2', '2*u0 + 1'], ['u4', '-u0 - 1/2']] need 7 pivots 2 eq 0
+branch 2 2*u0 + 1
+leaf [['u5', '-2*u0 + u2 - 1'], ['u2', '2*u0 + 1'], ['u0', '-1/2']] need 7 pivots 2 eq 0
+branch 0 2*u0 + 1
+branch 1 u4
+branch 2 u2
+leaf [['u0', '-1/2'], ['u4', '0'], ['u2', '0']] need 7 pivots 2 eq 0
+branch 2 u2 - u5
+branch 3 u2 + 2
+leaf [['u0', '-1/2'], ['u4', '0'], ['u5', 'u2'], ['u2', '-2']] need 7 pivots 7 eq 0
+branch 3 u2
+leaf [['u0', '-1/2'], ['u4', '0'], ['u5', 'u2'], ['u2', '0']] need 7 pivots 2 eq 0
+branch 2 u2 + 1
+branch 3 u5 + 1
+branch 3 u5
+leaf [['u0', '-1/2'], ['u4', '0'], ['u2', '-1'], ['u5', '0']] need 7 pivots 7 eq 0
+branch 1 2*u4 + 1
+branch 2 u2
+branch 3 u5
+leaf [['u0', '-1/2'], ['u4', '-1/2'], ['u2', '0'], ['u5', '0']] need 7 pivots 7 eq 0
+branch 2 u2 - u5
+branch 3 u2 + 1
+leaf [['u0', '-1/2'], ['u4', '-1/2'], ['u5', 'u2'], ['u2', '-1']] need 7 pivots 7 eq 0
+branch 3 u2
+leaf [['u0', '-1/2'], ['u4', '-1/2'], ['u5', 'u2'], ['u2', '0']] need 7 pivots 7 eq 0
+branch 1 u2 - u5
+branch 2 u2 + 2*u4 + 2
+leaf [['u0', '-1/2'], ['u5', 'u2'], ['u4', '-u2/2 - 1']] need 7 pivots 7 eq 0
+branch 2 u2
+leaf [['u0', '-1/2'], ['u5', 'u2'], ['u2', '0']] need 7 pivots 2 eq 0
+200 verified False nodes [34]

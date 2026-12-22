@@ -1,0 +1,215 @@
+[
+  {
+    "size": 12,
+    "products": 1104,
+    "coefficients": 2985984,
+    "nonzero_updates": 47960676,
+    "proved_abs_bound": 22871,
+    "mismatches": 0,
+    "checker_largest_accumulator_bytes": 165888,
+    "artifact": "d1069-12-rank1104.json.gz",
+    "sha256": "6a00e35225031047dcb7d14dafdbc6a0db96dc8945c91ef577ca5ed9450d649b",
+    "literal_addition_reference": {
+      "binary_add_sub_by_leg": [
+        28728,
+        57507,
+        72720
+      ],
+      "binary_add_sub_total": 158955
+    },
+    "details": {
+      "outer_sha256": "312a1df20bdeadfa028686db21a9a0b5c38dcf2af683718e983e7ce0b109f6d7",
+      "inner": {
+        "catalogue_file": "known/section3/3x3x3-r23-laderman_1976-b173cf2.json",
+        "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+      }
+    }
+  },
+  {
+    "size": 12,
+    "products": 1068,
+    "coefficients": 2985984,
+    "nonzero_updates": 960336,
+    "proved_abs_bound": 1068,
+    "mismatches": 0,
+    "checker_largest_accumulator_bytes": 165888,
+    "artifact": "control-12-rank1068.json.gz",
+    "sha256": "12b0d3bca6f3fbf9293b22ba0ab2ffe24f019a87ceb8cc01605915495ba02680",
+    "literal_addition_reference": {
+      "binary_add_sub_by_leg": [
+        11496,
+        9988,
+        8096
+      ],
+      "binary_add_sub_total": 29580
+    },
+    "details": {
+      "author_file": "ZT/12x12x12_m1068_ZT.json",
+      "sha256": "fb6d39833b061a3a2f11387874ec5437524397c999d0d7b78c1d3657e90b417d"
+    }
+  },
+  {
+    "size": 16,
+    "products": 2352,
+    "coefficients": 16777216,
+    "nonzero_updates": 195982248,
+    "proved_abs_bound": 45731,
+    "mismatches": 0,
+    "checker_largest_accumulator_bytes": 524288,
+    "artifact": "d1069-16-rank2352.json.gz",
+    "sha256": "935f315e69eb231dbad81077fa63c946496b3c03ebcff491069cf65d6b81f746",
+    "literal_addition_reference": {
+      "binary_add_sub_by_leg": [
+        83328,
+        212338,
+        157048
+      ],
+      "binary_add_sub_total": 452714
+    },
+    "details": {
+      "outer_sha256": "312a1df20bdeadfa028686db21a9a0b5c38dcf2af683718e983e7ce0b109f6d7",
+      "inner": {
+        "catalogue_file": "known/section4/4x4x4-r49-perminov_cr159_fv100_cn474_ZT_reduced-2c050f4.json",
+        "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+      }
+    }
+  },
+  {
+    "size": 16,
+    "products": 2401,
+    "coefficients": 16777216,
+    "nonzero_updates": 1048576,
+    "proved_abs_bound": 2401,
+    "mismatches": 0,
+    "checker_largest_accumulator_bytes": 524288,
+    "artifact": "control-16-rank2401.json.gz",
+    "sha256": "156109e214ee9ebfe6941a29721dbae7206dcd7ea080e1c1d530f28d1a388fb3",
+    "literal_addition_reference": {
+      "binary_add_sub_by_leg": [
+        18635,
+        18335,
+        20480
+      ],
+      "binary_add_sub_total": 57450
+    },
+    "details": {
+      "author_file": "ZT/16x16x16_m2401_ZT.json",
+      "sha256": "e7dd67b2fb2d9c522dda8f9b37a5f7643c74e947905a8181e6c139fcc9b980c7"
+    }
+  },
+  {
+    "size": 20,
+    "products": 4464,
+    "coefficients": 64000000,
+    "nonzero_updates": 692378274,
+    "proved_abs_bound": 70117,
+    "mismatches": 0,
+    "checker_largest_accumulator_bytes": 1280000,
+    "artifact": "d1069-20-rank4464.json.gz",
+    "sha256": "f3de6458fe4cbb8a5bdb269b55e4449407d850b8e677f66b2ee9818e2d8915aa",
+    "literal_addition_reference": {
+      "binary_add_sub_by_leg": [
+        184371,
+        369831,
+        409937
+      ],
+      "binary_add_sub_total": 964139
+    },
+    "details": {
+      "outer_sha256": "312a1df20bdeadfa028686db21a9a0b5c38dcf2af683718e983e7ce0b109f6d7",
+      "inner": {
+        "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+        "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+      }
+    }
+  },
+  {
+    "size": 20,
+    "products": 4551,
+    "coefficients": 64000000,
+    "nonzero_updates": 1073944,
+    "proved_abs_bound": 5121,
+    "mismatches": 0,
+    "checker_largest_accumulator_bytes": 1280000,
+    "artifact": "control-20-rank4551.json.gz",
+    "sha256": "bd7728a2106f01fde469418b3cb7a3d164b14f233d90715368a149adc719d9c7",
+    "literal_addition_reference": {
+      "binary_add_sub_by_leg": [
+        36105,
+        27677,
+        31374
+      ],
+      "binary_add_sub_total": 95156
+    },
+    "details": {
+      "outer": {
+        "catalogue_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+        "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+      },
+      "leaf": {
+        "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+        "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+      },
+      "remaining": "7\u00d793 = 651",
+      "paired": "3\u00d71300",
+      "pair_code_reference": "https://github.com/solven-eu/matmulcatalog/blob/653761667cd7ff33c6e525b500c00ef89f4f2e1a/src/main/java/eu/solven/matmul/papers/pan1978/PanPairProduct.java",
+      "pair_code_sha256": "1bedd365deea47eeff22d4881848caebe13b7ce5b1711bc542c8c4245dd88800"
+    }
+  },
+  {
+    "size": 24,
+    "products": 7344,
+    "coefficients": 191102976,
+    "nonzero_updates": 1222750385,
+    "proved_abs_bound": 198721,
+    "mismatches": 0,
+    "checker_largest_accumulator_bytes": 2654208,
+    "artifact": "d1069-24-rank7344.json.gz",
+    "sha256": "b97e50750624b697fc978cb5a528fd899bae6e87bc9de38e78af3be11cfcc7d5",
+    "literal_addition_reference": {
+      "binary_add_sub_by_leg": [
+        363816,
+        678374,
+        660819
+      ],
+      "binary_add_sub_total": 1703009
+    },
+    "details": {
+      "outer_sha256": "312a1df20bdeadfa028686db21a9a0b5c38dcf2af683718e983e7ce0b109f6d7",
+      "inner": {
+        "author_file": "naive_addition_reduced_ZT/6x6x6_m153_c2171_ZT.json",
+        "sha256": "36f774d035fec5f4ea827ff71a5c1ec9c82224d4279f31bd25d5d3f883fbf685"
+      }
+    }
+  },
+  {
+    "size": 24,
+    "products": 7476,
+    "coefficients": 191102976,
+    "nonzero_updates": 53778816,
+    "proved_abs_bound": 7476,
+    "mismatches": 0,
+    "checker_largest_accumulator_bytes": 2654208,
+    "artifact": "control-24-rank7476.json.gz",
+    "sha256": "eea17e526f95ca1835f2261eaf81374e42e9a99b4236e577e55bfd32f45c8a8e",
+    "literal_addition_reference": {
+      "binary_add_sub_by_leg": [
+        168420,
+        146076,
+        114784
+      ],
+      "binary_add_sub_total": 429280
+    },
+    "details": {
+      "outer": {
+        "catalogue_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+        "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+      },
+      "inner": {
+        "author_file": "ZT/12x12x12_m1068_ZT.json",
+        "sha256": "fb6d39833b061a3a2f11387874ec5437524397c999d0d7b78c1d3657e90b417d"
+      },
+      "recipe": "integer Kronecker"
+    }
+  }
+]

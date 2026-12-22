@@ -1,0 +1,178 @@
+[
+  {
+    "target": [
+      109,
+      143,
+      144
+    ],
+    "core": 2,
+    "stiff_rank1_B_eval_line": [
+      "1",
+      "0",
+      "0"
+    ],
+    "stiff_rank1_B_eval_ideal": [
+      "p*q",
+      "p*r",
+      "q**2",
+      "q*r",
+      "r**2"
+    ],
+    "stiff_native_C": [
+      {
+        "c": [
+          "0",
+          "1",
+          "0"
+        ],
+        "Bspan": 2
+      },
+      {
+        "c": [
+          "1",
+          "0",
+          "0"
+        ],
+        "Bspan": 1
+      }
+    ],
+    "soft_native_B_widths": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "target": [
+      110,
+      139,
+      140
+    ],
+    "core": 0,
+    "stiff_rank1_B_eval_line": [
+      "1",
+      "0",
+      "0"
+    ],
+    "stiff_rank1_B_eval_ideal": [
+      "p*q",
+      "p*r",
+      "q**2",
+      "q*r",
+      "r**2"
+    ],
+    "stiff_native_C": [
+      {
+        "c": [
+          "0",
+          "1",
+          "0"
+        ],
+        "Bspan": 2
+      },
+      {
+        "c": [
+          "1",
+          "0",
+          "0"
+        ],
+        "Bspan": 1
+      }
+    ],
+    "soft_native_B_widths": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "target": [
+      112,
+      139,
+      140
+    ],
+    "core": 2,
+    "stiff_rank1_B_eval_line": [
+      "1",
+      "-1",
+      "0"
+    ],
+    "stiff_rank1_B_eval_ideal": [
+      "p**2 - q**2",
+      "p*q + q**2",
+      "p*r",
+      "q*r",
+      "r**2"
+    ],
+    "stiff_native_C": [
+      {
+        "c": [
+          "0",
+          "1",
+          "0"
+        ],
+        "Bspan": 1
+      },
+      {
+        "c": [
+          "1",
+          "0",
+          "-1"
+        ],
+        "Bspan": 2
+      }
+    ],
+    "soft_native_B_widths": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "target": [
+      113,
+      143,
+      144
+    ],
+    "core": 0,
+    "stiff_rank1_B_eval_line": [
+      "1",
+      "-1",
+      "0"
+    ],
+    "stiff_rank1_B_eval_ideal": [
+      "p**2 - q**2",
+      "p*q + q**2",
+      "p*r",
+      "q*r",
+      "r**2"
+    ],
+    "stiff_native_C": [
+      {
+        "c": [
+          "0",
+          "1",
+          "0"
+        ],
+        "Bspan": 1
+      },
+      {
+        "c": [
+          "1",
+          "0",
+          "1"
+        ],
+        "Bspan": 2
+      }
+    ],
+    "soft_native_B_widths": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+]

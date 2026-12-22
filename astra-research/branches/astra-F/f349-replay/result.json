@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "evaluations": [
+    {
+      "q": 2,
+      "d": 1,
+      "count": 3,
+      "scale": "1/8",
+      "coefficients": 27,
+      "amplitude2_scale": 2.015625
+    },
+    {
+      "q": 2,
+      "d": 1,
+      "count": 3,
+      "scale": "1/64",
+      "coefficients": 27,
+      "amplitude2_scale": 2.000244140625
+    },
+    {
+      "q": 2,
+      "d": 2,
+      "count": 6,
+      "scale": "1/8",
+      "coefficients": 108,
+      "amplitude2_scale": 2.0791053771972656
+    },
+    {
+      "q": 2,
+      "d": 2,
+      "count": 6,
+      "scale": "1/64",
+      "coefficients": 108,
+      "amplitude2_scale": 2.001220941558131
+    },
+    {
+      "q": 2,
+      "d": 4,
+      "count": 15,
+      "scale": "1/8",
+      "coefficients": 675,
+      "amplitude2_scale": 1.6290937084704638
+    },
+    {
+      "q": 2,
+      "d": 4,
+      "count": 15,
+      "scale": "1/64",
+      "coefficients": 675,
+      "amplitude2_scale": 1.5019541087240533
+    },
+    {
+      "q": 2,
+      "d": 6,
+      "count": 28,
+      "scale": "1/8",
+      "coefficients": 2352,
+      "amplitude2_scale": 0.16869909137426475
+    },
+    {
+      "q": 2,
+      "d": 6,
+      "count": 28,
+      "scale": "1/64",
+      "coefficients": 2352,
+      "amplitude2_scale": 0.1393200526778902
+    },
+    {
+      "q": 3,
+      "d": 2,
+      "count": 10,
+      "scale": "1/8",
+      "coefficients": 400,
+      "amplitude2_scale": 3.797119140625
+    },
+    {
+      "q": 3,
+      "d": 2,
+      "count": 10,
+      "scale": "1/64",
+      "coefficients": 400,
+      "amplitude2_scale": 3.7507324814796448
+    },
+    {
+      "q": 3,
+      "d": 4,
+      "count": 35,
+      "scale": "1/8",
+      "coefficients": 4900,
+      "amplitude2_scale": 4.039103211835027
+    },
+    {
+      "q": 3,
+      "d": 4,
+      "count": 35,
+      "scale": "1/64",
+      "coefficients": 4900,
+      "amplitude2_scale": 3.7543964240831365
+    }
+  ],
+  "syzygy_fixtures": [
+    {
+      "q": 2,
+      "d": 1,
+      "nodes": 3,
+      "syzygies": 4,
+      "gradient_rows": 6,
+      "linear_syzygy_differentials": 24
+    },
+    {
+      "q": 2,
+      "d": 2,
+      "nodes": 6,
+      "syzygies": 6,
+      "gradient_rows": 12,
+      "linear_syzygy_differentials": 72
+    },
+    {
+      "q": 2,
+      "d": 4,
+      "nodes": 15,
+      "syzygies": 10,
+      "gradient_rows": 30,
+      "linear_syzygy_differentials": 300
+    },
+    {
+      "q": 2,
+      "d": 6,
+      "nodes": 28,
+      "syzygies": 14,
+      "gradient_rows": 56,
+      "linear_syzygy_differentials": 784
+    },
+    {
+      "q": 3,
+      "d": 2,
+      "nodes": 10,
+      "syzygies": 36,
+      "gradient_rows": 30,
+      "linear_syzygy_differentials": 1080
+    },
+    {
+      "q": 3,
+      "d": 4,
+      "nodes": 35,
+      "syzygies": 90,
+      "gradient_rows": 105,
+      "linear_syzygy_differentials": 9450
+    }
+  ],
+  "singular_gap_rank_fixtures": 1247,
+  "exact_tensor_entries": 16924,
+  "exact_syzygy_differentials": 11710
+}

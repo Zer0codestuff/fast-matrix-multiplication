@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1559_shifted_polar_branch_commutator_tests.py", line 32, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1559_shifted_polar_branch_commutator_tests.py", line 28, in main
+    d,c=one(V,48219+j,16);K.append(dict(w=W,rank=d,example=c))
+        ^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1522_completion_commutator_pilot.py", line 17, in one
+    w=[rr.randrange(-2,3)for _ in range(d)];U=mat_inv(yy(w))
+                                              ^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1240_pole_packet_ranks.py", line 31, in mat_inv
+    if k!=i and (v:=r[i]):S[k]=[(x-v*y)%P for x,y in zip(r,S[i])]
+                                ~~~~~~~^~
+KeyboardInterrupt

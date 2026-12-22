@@ -1,0 +1,213 @@
+{
+  "active_slots": [
+    2,
+    5,
+    6,
+    9,
+    23,
+    25,
+    30,
+    31,
+    33,
+    54,
+    57,
+    66,
+    93,
+    94,
+    104,
+    107,
+    127,
+    128,
+    130,
+    145,
+    148
+  ],
+  "peels": 5,
+  "exact_residual_rank": 16,
+  "exact_active_rank": 21,
+  "projection": [
+    "x1 + x7",
+    "x10 - x4"
+  ],
+  "degree2": [
+    {
+      "polynomial": "(x1 + x7)**2",
+      "minors": [
+        {
+          "rows": [
+            2,
+            3
+          ],
+          "cols": [
+            0,
+            2
+          ],
+          "coefficient": "1"
+        },
+        {
+          "rows": [
+            2,
+            3
+          ],
+          "cols": [
+            0,
+            4
+          ],
+          "coefficient": "-1"
+        },
+        {
+          "rows": [
+            2,
+            4
+          ],
+          "cols": [
+            0,
+            4
+          ],
+          "coefficient": "-1"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "polynomial": "(x10 - x4)**2",
+      "minors": [
+        {
+          "rows": [
+            2,
+            3
+          ],
+          "cols": [
+            0,
+            6
+          ],
+          "coefficient": "1"
+        },
+        {
+          "rows": [
+            2,
+            3
+          ],
+          "cols": [
+            1,
+            4
+          ],
+          "coefficient": "1"
+        },
+        {
+          "rows": [
+            3,
+            4
+          ],
+          "cols": [
+            4,
+            6
+          ],
+          "coefficient": "-1"
+        },
+        {
+          "rows": [
+            3,
+            7
+          ],
+          "cols": [
+            1,
+            2
+          ],
+          "coefficient": "1"
+        },
+        {
+          "rows": [
+            3,
+            7
+          ],
+          "cols": [
+            1,
+            6
+          ],
+          "coefficient": "-1"
+        }
+      ],
+      "order": 2
+    }
+  ],
+  "degree3": [
+    {
+      "polynomial": "x1**2*x10 - x1**2*x4 + 2*x1*x10*x7 - 2*x1*x4*x7 + x10*x7**2 - x4*x7**2",
+      "minors": [
+        {
+          "rows": [
+            2,
+            3,
+            7
+          ],
+          "cols": [
+            0,
+            1,
+            4
+          ],
+          "coefficient": "1"
+        },
+        {
+          "rows": [
+            2,
+            3,
+            7
+          ],
+          "cols": [
+            0,
+            1,
+            2
+          ],
+          "coefficient": "-1"
+        },
+        {
+          "rows": [
+            2,
+            4,
+            7
+          ],
+          "cols": [
+            0,
+            1,
+            4
+          ],
+          "coefficient": "1"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "polynomial": "x1*x10**2 - 2*x1*x10*x4 + x1*x4**2 + x10**2*x7 - 2*x10*x4*x7 + x4**2*x7",
+      "minors": [
+        {
+          "rows": [
+            2,
+            3,
+            7
+          ],
+          "cols": [
+            0,
+            1,
+            4
+          ],
+          "coefficient": "1"
+        },
+        {
+          "rows": [
+            2,
+            3,
+            7
+          ],
+          "cols": [
+            0,
+            1,
+            6
+          ],
+          "coefficient": "-1"
+        }
+      ],
+      "order": 3
+    }
+  ]
+}

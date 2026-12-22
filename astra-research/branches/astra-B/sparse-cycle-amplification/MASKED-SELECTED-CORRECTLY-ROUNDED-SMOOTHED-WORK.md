@@ -1,0 +1,19 @@
+# Certified selected rounding under bounded-variation input smoothing
+
+Local constructive corollary to the correctly-rounded ordinary-floating main circuit b3ff46b7… and its sharper stored anti-midpoint estimate ab25e24e…. It does not change the target to a rounded model of unperturbed data: round the exact selected operator of the **stored smoothed inputs**. Correctness of certification/fallback remains deterministic for every bounded stored input; only its work analysis uses smoothing.
+
+Assume all scalar coordinates are independent with densities supported in [−1,1] and their supremum and total variation (zero extended outside the support) are bounded by B_Q≤Q^b for a fixed b. The laws need not be identical or centered. In particular allow worst-case deterministic entry centers, then individual independent additive uniform perturbations of width at least Q^(−b), placed or clipped at the endpoints by choosing an interval entirely in the box (no atoms). Use ordinary p-bit RNE storage. For p≥C_b log₂ Q, the same near-2E ordinary-float main pass and exact fallback returns correctly rounded selected outputs always, with O(E) expected work and 2E+o(E) expected paid products over that smoothing. The already verified interval result is unchanged.
+
+## Weighted geometric and Fejér proof delta
+
+Condition all but a selected pair X_1,Y_1 of a target dot. Product binade clipping still leaves at most two contiguous X_1 index intervals for each fixed Y_1, exactly as in the uniform proof. In a retained signed input binade the p-grid has spacing d_x=h_x/M. Away from the exceptional binade endpoints, storage mass at x_n is
+```
+  w_n = ∫_{x_n−d_x/2}^{x_n+d_x/2} f_X(z) dz .
+```
+Sup w_n≤d_x B_Q. Adjacent variation satisfies ∑|w_(n+1)−w_n|≤d_x TV(f_X), by integrating |f_X(z+d_x)−f_X(z)| over disjoint bins, then using the standard translation bound for BV (or integrate the variation measure between z and z+d_x). Thus on any contiguous index segment Abel summation bounds the weighted geometric magnitude by O(d_x B_Q) times min(M,||α||^−1), regardless of the interval endpoints chosen by the other variables. On the y lattice each atom has weight ≤B_Q h_y/M. Use the same exact dyadic progression count in α=t_freq h_x h_y m/(s M), delivering the same binade estimates multiplied by O(B_Q²). Exceptional binade endpoints and discarded |X_1| or |Y_1|<u are charged once, at O(B_Q poly(p)u).
+
+For an analog dot y_*, conditioning on Y_1 gives P(|y_*−a|≤t | Y_1,others)≤min(1,2 B_Q t/|Y_1|). Integrating the Y_1 density bounded by B_Q gives O(B_Q² t(1+log(1/t))) for 0<t<1 (replace the expression by 1 when trivial). This is uniform in centers and other coordinates. RNE storage changes the dot by ≤2wu and so gives the same binade boundary/low-dot bounds at expanded t. Target histogram weights in the Fejér zeroth modes use the same small-bin upper bound, not a uniform or Gaussian approximation. Everything else in ab25e24e… is unchanged: scaled positive kernel coefficients O(1/T), valuation sum Σ2^v₂(m)≤T(1+log₂T), no independence across outputs. Per-output ambiguity probability is thus at most Q^O_b(1) poly(p)√u, including actual midpoint ties.
+
+## Fallback moments under smoothing
+
+The largest magnitude negative stored exponent D satisfies P(D>d)≤O(N B_Q 2^−d) (except zero, safely omitted) by the density bound and independent p rounding cell geometry; independence is not even needed for this union. Therefore fixed moments are O((1+log N+log B_Q)^j). Apply the same Cauchy bound to schoolbook exact dyadic fallback cost, with p≥C_b log Q large enough to beat B_Q factors and all polynomial overhead. Coverage includes adversarial centers in [-1,1] with independent bounded perturbing intervals staying in the box, but not discrete mass at endpoints, arbitrary correlated inputs, or certifying the original unsmoothed target.

@@ -1,0 +1,9 @@
+local m=2, w=2, 4 outputs: exact diagonal and 16 unit cross coefficients; 6 private/shared
+local m=2, w=3, 4 outputs: exact diagonal and 40 unit cross coefficients; 8 private/shared
+local m=4, w=4, 16 outputs: exact diagonal and 1440 unit cross coefficients; 28 private/shared
+local m=4, w=5, 16 outputs: exact diagonal and 2496 unit cross coefficients; 32 private/shared
+local m=8, w=8, 64 outputs: exact diagonal and 144256 unit cross coefficients; 120 private/shared
+local m=8, w=9, 64 outputs: exact diagonal and 189952 unit cross coefficients; 128 private/shared
+full grid n=64, w=3: 4096 physical outputs exact in all signed ring coefficients; used banks 4480 / 5760; groups 1024
+zero-block pool L=3, D=2, dmin=2: 64 target differences certified, k=4, S=10; bound R=13952
+zero-block pool L=4, D=3, dmin=2: 4096 target differences certified, k=4, S=323; bound R=45461504

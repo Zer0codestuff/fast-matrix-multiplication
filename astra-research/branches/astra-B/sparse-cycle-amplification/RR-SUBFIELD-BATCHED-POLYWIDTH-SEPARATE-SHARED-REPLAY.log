@@ -1,0 +1,17 @@
+{
+  "label_large": "GF(16)",
+  "label_small": "GF(4)",
+  "data": "M2(F7)",
+  "lanes": 3,
+  "tiles": 64,
+  "physical_endpoint_copies_per_side_lane": 4,
+  "local_template": {
+    "input_coords": 48,
+    "outputs": 64,
+    "private": 64,
+    "shared": 64,
+    "literal_bank": 512
+  },
+  "shared_independent_batch_columns": 1024,
+  "verified_ordered_outputs": 4096
+}

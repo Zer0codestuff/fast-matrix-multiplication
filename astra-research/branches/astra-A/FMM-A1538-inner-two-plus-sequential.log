@@ -1,0 +1,15 @@
+{'width': 16, 'coverage': 10, 'first': {'sources': (7, 10), 'target': 1, 'axis': 1, 'perm': 1, 'coef': ['-1', '-1', '1', '1', '1'], 'path': [[0, [1, 2, 7, 10], [(21, '1'), (20, '1')]], [2, [1, 2, 6, 7, 10], [(20, '1'), (14, '-1')]], [0, [0, 1, 2, 6, 7, 10], [(15, '1'), (21, '-1')]], [2, [1, 2, 7, 8, 10], [(14, '1'), (15, '1')]]], 'packets': [0, 1, 2, 6, 7, 8, 10]}, 'step': [1, 14, 12, 1, '1', '1'], 'trace': [[2, [0, 1, 2, 3, 4, 6, 7, 8, 9, 10], [(7, '1')]]]}
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1538_inner14_sequential_two_plus_escape.py", line 67, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1538_inner14_sequential_two_plus_escape.py", line 37, in main
+    a=coordinate_target([X,Y],V[h])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1278_fixed_bank_krylov_six_square.py", line 85, in coordinate_target
+    R=dependencies(C+[f])[1]
+      ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1238_portal_parallel_exact_rebase.py", line 16, in dependencies
+    R={k:c for k,v in d.items()if (c:=conv(v,p))}; z={j:1}
+                      ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'

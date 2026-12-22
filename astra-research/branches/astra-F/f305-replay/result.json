@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "macro_Brent": 4096,
+  "macro_xor5": true,
+  "odd_certificates": [
+    {
+      "tag": [
+        1,
+        0,
+        1
+      ],
+      "partition": 2,
+      "positive_pivots": 8,
+      "operator_bound": 10
+    },
+    {
+      "tag": [
+        1,
+        1,
+        0
+      ],
+      "partition": 1,
+      "positive_pivots": 8,
+      "operator_bound": 10
+    },
+    {
+      "tag": [
+        0,
+        1,
+        1
+      ],
+      "partition": 2,
+      "positive_pivots": 8,
+      "operator_bound": 10
+    }
+  ],
+  "reduced_dimensions": [
+    8,
+    8,
+    8
+  ],
+  "signed_rectangles": 784,
+  "negative_entries": 658,
+  "exact_PD_pivots": 64,
+  "lower_rank_one_witness": [
+    [
+      545361329,
+      388017430,
+      195418965,
+      65260848,
+      73656329,
+      218620697,
+      545983369,
+      397816343
+    ],
+    [
+      547108765,
+      415715036,
+      121157987,
+      143844994,
+      129590435,
+      142104368,
+      535941889,
+      410196693
+    ],
+    [
+      481642288,
+      463356181,
+      131427842,
+      132218170,
+      67124405,
+      199827381,
+      623645468,
+      291884390
+    ]
+  ],
+  "macro_per_level_beta_lower": "1223580187/250000000",
+  "macro_per_level_beta_upper": "19577283/4000000"
+}

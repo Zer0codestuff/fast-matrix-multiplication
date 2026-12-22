@@ -1,0 +1,34 @@
+# F667. Global full-box frontier, controlled width menu, and a certified 1.843 upper
+
+Read F665 first. Attribution: Alman–Li [arXiv:2509.14489](https://arxiv.org/html/2509.14489), Theorem 4.1 and Appendix B.2/B.3 already give finite-palette rebalancing duality for two-mode linear-circuit size and integer SUM partitions. Sergeev [arXiv:2212.01776](https://arxiv.org/html/2212.01776), sec. 3, studies size-layer splitting of the 2-mode Sierpiński matrix. Our statements transfer the prior rebalancing principle to three-dimensional full input/output matrices with the dense-MM rectangular exponent as the leaf objective, then prove a strict 1→2 bit separation for this mask even with an optimal rectangular oracle. No novelty claim on rebalancing itself or on the depth-2 2D results.
+
+## Variable block size and removal of the finite menu restriction
+
+Use unnormalized moment C_a(u)=sum_B prod_j |B_j|^(1-u_j) for an action on d_a bits; normalize by 4^d_a. Finite menu (including a 1-bit fallback) has exact optimal exponent base
+  R = max_{u∈Q} min_a C_a(u)^(1/d_a).
+For the lower bound fix u and do induction on remaining physical bits, weighting each child by its exponential moment: every admissible action's local sum ≥ R_u^(d_a) where R_u=min_a C_a(u)^(1/d_a). For upper use the same softmax V as F665 §3 and choose action minimizing rooted C_a at the current mean direction. For a finite menu the relative one-step slack 1+O(1/p) is uniformly valid, thus after normalizing by 4^d_a the V inequality is ≤[(R/4)(1+O(1/p))]^d_a. Within d_max of the terminal use fallback, affecting only O(1) overall factor. Equivalently replace each action by repeats to common block length lcm(d_a), preserving its rooted moment exactly, then apply fixed length F665. This suffices even for existence without optimizing a data-dependent real oracle.
+
+Let W_d(u) be the minimum moment C over ALL exact disjoint full physical box partitions on d bits. Then the optimal asymptotic full-box price base over all partitions and the actual dense-MM oracle, even without any stage-size cap, is
+  max_{u∈Q} lim_d W_d(u)^(1/d) = max_{u∈Q} inf_d W_d(u)^(1/d).
+For each u, W_d is submultiplicative under partition product. Any d partition dense cost ≥ W_d(u), so the asymptotic lower follows for every u. For upper, at each u choose a finite exact partition of some d whose rooted moment is within ε of the RHS, with strict slack; continuity gives a neighborhood. Compactness supplies a finite subcover of actions, so the variable-block minimax proves the assertion. This directly permits all higher-dimensional legal partitions, not just degree or width-limited menus. It does NOT give the exact numeric optimum without computing the family W_d, and does not apply to non-box bilinear algorithms or cross-box sharing.
+
+## Rank slab full partitions and explicit conservative square-price result
+
+Fix d,t. For each |i|≤t and each j⊇i put box {i}×[i,j]×{j}. These cover all chains whose bottom label has weight at most t. For every k with |k|>t put
+  {i⊆k : |i|>t} × {k} × {j:k⊆j}.
+These cover the disjoint complement, uniquely. Thus the width-size formula is:
+- multiplicity binom(d,s)binom(d-s,v), shape (1,2^v,1), for s≤t and v=0..d-s;
+- multiplicity binom(d,k), shape (sum_{s=t+1}^k binom(k,s),1,2^(d-k)), for k=t+1..d.
+Mirror by complement and exchange first/last positions.
+
+On the fixed square blocking price use Q=(3−ω0)·simplex, ω0=2371177/1000000, a valid upper input by the explicit preprint https://arxiv.org/abs/2608.16884. F667 exact rational interval replay covers all parameter directions of this price using slabs (5,0),(6,1),(8,1),(11,2) and mirrors plus P0/P1 (slab (3,0) and seven-box ran as additional controls but certify no cell here). Per-bit base ≤ 3.587, exponent log₂ 3.587 < 1.843, on side N. As usual the complexity is O(N^{log₂ 3.587+ε}) for arbitrary positive ε; can choose ε small enough to get O(N^1.843). Under identical prices the exact one-bit optimum is ~3.60836 (exponent ~1.85134) and F666's 1/2-bit small menu is between square roots of 12.955 and 12.956 (exponent <1.848). None of these are comparisons to all possible larger block partitions or different dense pricing. Reference computational certificate: F667_certify_incidence_slab_menu.py uses directed fixed-point enclosures for powers; 69 subdivision nodes, exact positivity tests, SHA of JSON 815290712391788473922a3ab6c61eacbd26eb75f225f6569dc4c891040232a8.
+
+Asymptotic slab control analytic check: write a=1+2y, p=1−u_I, with x=2^−u_I etc. For t=floor(θd), first star bound has dth-root ≤ q^−θ(a+q) for q∈(0,1] and second ≤ s^−(pθ)(2z+(1+s)^p) for s≥1 (ordinary binomial tilt). At one-bit tie x+z=1+y with 0<u_I<1 choose θ in (x/(2(1+y)), 1/(2(1+y))). The derivatives at q=s=1 then show both bases strictly below 2(1+y). The finite d proof above gives better measured price than this limit-only estimate.
+
+## Universal full-box lower bound and physical one-axis reduction
+
+u=(1/2,1/2,0) lies in every true Q, since it is the average of e_I and e_K. At this direction the price of any box is sqrt(|I||K|)|J|, so split J into singleton columns without changing the price. For a fixed column j with |j|=s, the relation between i and k becomes the d=s-bit disjointness matrix D_s after replacing k by j\k. Thus W_d(u) is EXACTLY sum_s binom(d,s) h_s, where h_s is the minimum sum of sqrt(rectangle area) over disjoint all-one rectangle partitions of D_s. Opposite inequality follows by combining independent optimal column partitions. In particular, h_s≥ nuclear norm(D_s)=(sqrt 5)^s by the usual real nuclear norm triangle inequality; each all-one rectangle has sqrt(area) nuclear norm, and D_1=[[1,1],[1,0]] has eigenvalues (1±sqrt5)/2. This lower uses the real INDICATOR geometry only, irrespective of the multiplication field. Therefore every full-box algorithm with separately paid dense leaves has ≥(1+sqrt5)^d rank-price (exponent ~1.69424) even with optimal unknown dense MM. This is stronger than the output size 3^d, but not a lower bound for arbitrary bilinear algorithms.
+
+More generally for fixed u∈[0,1]^3 any w=(w_0,w_1,w_2,w_3)≥0 with each w_l≤1 and
+  ||(w0,w1)||_{1/u_J}≤1, ||(w1,w2)||_{1/u_K}≤1, ||(w2,w3)||_{1/u_I}≤1
+(where 1/0=∞) gives W_d(u)≥(Σw_l)^d. Proof: in any full box at most one axis varies per physical bit, and allowed varying pair is one of the displayed pairs. All other coordinates contribute factor≤1. For each axis's variable slots, the tensor-product chain weights have ℓ^{1/u_a} norm≤1; Hölder against the axis's selected input label indicators yields |B_a|^{1-u_a}. Summing the resulting per-box domination over a disjoint partition proves the lower. At u=(v,v,0), optimize w0=1,w1=w3, w2, obtaining 1+(2^{1/(1-v)}+1)^{1-v}; v=1/2 recovers 1+sqrt5. For the square-only comparison v=0.3144115 its base is about 3.475, lower than the current 3.587 upper but independent of any finite action cap.

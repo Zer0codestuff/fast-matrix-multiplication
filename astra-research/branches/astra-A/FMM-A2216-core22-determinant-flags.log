@@ -1,0 +1,71 @@
+0 [(0, 'p0')]
+1 [(0, 'p1'), (2, 'p1 - p15 - p4'), (3, '-p15'), (4, '-p15'), (5, 'p15'), (6, '-p1 + p15 + p4'), (7, '-p1 + p15 + p4'), (8, 'p15'), (14, '-p11 + p12 + p13 + p3 + p6 - p7')]
+2 [(1, 'p2'), (2, 'p1 - p15 - p4'), (3, '-p15'), (4, '-p15'), (5, 'p15'), (6, '-p1 + p15 + p4'), (7, '-p1 + p15 + p4'), (8, 'p15'), (14, '-p11 + p12 + p13 + p3 + p6 - p7')]
+3 [(2, '-p1 + p15 + p2 + p4'), (3, 'p15'), (4, 'p15'), (5, '-p15'), (6, 'p1 - p15 - p4'), (7, 'p1 - p15 - p4'), (8, '-p15'), (14, 'p11 - p12 - p13 - p3 - p6 + p7')]
+4 [(3, 'p3'), (14, '-p11 + p12 + p13 + p3 + p6 - p7')]
+5 [(4, 'p4'), (5, 'p5')]
+6 [(6, 'p6'), (7, 'p7')]
+7 [(8, 'p8')]
+8 [(9, 'p9')]
+9 [(9, '-p10'), (10, '-p0 - p10 + p3 - p8 + p9')]
+10 [(11, 'p11'), (12, 'p12')]
+11 [(12, 'p13')]
+12 [(13, 'p14')]
+13 [(2, '-p15'), (3, '-p15'), (4, '-p15'), (5, 'p15'), (6, 'p15'), (7, 'p15'), (8, 'p15'), (13, '-p1 - p14 + p4 + p7'), (14, '-p11 + p12 + p13 + p3 + p6 - p7')]
+14 [(3, 'p15'), (8, '-p15'), (14, 'p11 - p12 - p13 - p3 - p6 + p7')]
+factored (1, [(p1 - p4, 1), (-p11 + p12 + p13 + p3 + p6 - p7, 1), (p15 + p3, 1), (p4 + p5, 1), (p6 - p7, 1), (p0, 1), (p11, 1), (p13, 1), (p14, 1), (p15, 1), (p8, 1), (p9, 1), (p2, 2), (p0 + p10 - p3 + p8 - p9, 1)])
+linear p1 - p4 1 pay 1 0
+linear p1 - p4 1 pay 2 0
+linear -p11 + p12 + p13 + p3 + p6 - p7 1 pay 1 0
+linear -p11 + p12 + p13 + p3 + p6 - p7 1 pay 2 1
+linear p15 + p3 1 pay 1 0
+linear p15 + p3 1 pay 2 0
+linear p4 + p5 1 pay 1 0
+linear p4 + p5 1 pay 2 1
+linear p6 - p7 1 pay 1 0
+linear p6 - p7 1 pay 2 1
+linear p0 1 pay 1 1
+linear p0 1 pay 2 0
+linear p11 1 pay 1 0
+linear p11 1 pay 2 1
+linear p13 1 pay 1 1
+linear p13 1 pay 2 0
+linear p14 1 pay 1 1
+linear p14 1 pay 2 0
+linear p15 1 pay 1 0
+linear p15 1 pay 2 0
+linear p8 1 pay 1 1
+linear p8 1 pay 2 0
+linear p9 1 pay 1 1
+linear p9 1 pay 2 0
+linear p2 2 pay 1 1
+linear p2 2 pay 2 1
+linear p0 + p10 - p3 + p8 - p9 1 pay 1 0
+linear p0 + p10 - p3 + p8 - p9 1 pay 2 1
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a2216_core22_determinant_flags.py", line 35, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a2216_core22_determinant_flags.py", line 34, in main
+    Path('FMM-A2216-core22-determinant-flags-result.json').write_text(json.dumps(O,indent=2)+'\n')
+                                                                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Integer is not JSON serializable

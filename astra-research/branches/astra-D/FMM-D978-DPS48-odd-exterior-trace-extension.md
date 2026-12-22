@@ -1,0 +1,5 @@
+# The D969 obstruction does not require the 32 exterior traces to equal 1
+
+Assume the same labeled exterior rank-one incidence graphs as in D948, but allow each exterior complete atom to have any Q₂ trace λ_i in Z₂×. For an integral complete atom, dividing it by its unit λ_i is still integral, and this normalized atom has trace one. Its rank-one factors therefore regroup exactly as the tensor product of its three local trace-one projectors. D955 trace words and the normalizer argument in D961 apply to these normalized complete atoms. Their reductions are identical to the reductions of the original exterior atoms because each λ_i is 1 modulo 2. Hence the same D961 residual and the D969 no-16 certificate apply without modification. The full rank-profile obstruction thus holds with **arbitrary odd exterior self traces**, not just the specific trace-one normalization.
+
+This does not cover an exterior atom having even or zero self trace; its normalized projector tuple might then fail to be 2-integral. It also does not remove the fixed incidence graph or the core physical rank-at-most-two hypotheses.

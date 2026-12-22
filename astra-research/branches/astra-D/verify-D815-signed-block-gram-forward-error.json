@@ -1,0 +1,50 @@
+{
+  "single": {
+    "terms": 7,
+    "signed_macro_upper": "5197/1000",
+    "pair_eigenvalue_upper": "5001/1000",
+    "singleton_eigenvalue_upper": "54001/10000",
+    "eigenvalue_product_upper": "270059001/10000000",
+    "pair_LDL": 7,
+    "unpaired_LDL": 4,
+    "pair_min_approx": 0.0031917726379955885,
+    "unpaired_min_approx": 0.00019998365697978496
+  },
+  "macro": {
+    "terms": 49,
+    "signed_macro_upper": "20711601/1000000",
+    "pair_eigenvalue_upper": "11687/1000",
+    "singleton_eigenvalue_upper": "7337/200",
+    "eigenvalue_product_upper": "85747519/200000",
+    "pair_LDL": 49,
+    "unpaired_LDL": 16,
+    "pair_min_approx": 0.013937512930727668,
+    "unpaired_min_approx": 0.0009116249084399889
+  },
+  "input_and_output_paths_macro": [
+    2,
+    2,
+    6
+  ],
+  "perturbation_absolute_coefficients_macro": "31",
+  "perturbation_absolute_coefficients_base": "25/4",
+  "power_base_u_to_zero": "4551/1000",
+  "finite_u_tests": [
+    {
+      "u": "1/1024",
+      "eta": "12433943968128420921509685249/1267650600228229401496703205376",
+      "sqrt_g_plus_eta_G_upper": "917/200",
+      "prefactor": 17
+    },
+    {
+      "u": "1/256",
+      "eta": "48062474611023932099073/1208925819614629174706176",
+      "sqrt_g_plus_eta_G_upper": "2343/500",
+      "prefactor": 18
+    }
+  ],
+  "brent_counts": [
+    64,
+    4096
+  ]
+}

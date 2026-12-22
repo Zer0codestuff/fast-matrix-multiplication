@@ -1,0 +1,69 @@
+{
+  "rational_interpolation_nodes": [
+    {
+      "r": "1/5",
+      "central_Laurent_linear_coefficient": "-2496/25",
+      "central_Laurent_quadratic_coefficient": "-781249/625"
+    },
+    {
+      "r": "1/3",
+      "central_Laurent_linear_coefficient": "-320/9",
+      "central_Laurent_quadratic_coefficient": "-13121/81"
+    },
+    {
+      "r": "1/2",
+      "central_Laurent_linear_coefficient": "-15",
+      "central_Laurent_quadratic_coefficient": "-511/16"
+    },
+    {
+      "r": "2/3",
+      "central_Laurent_linear_coefficient": "-65/9",
+      "central_Laurent_quadratic_coefficient": "-6433/648"
+    },
+    {
+      "r": "1",
+      "central_Laurent_linear_coefficient": "0",
+      "central_Laurent_quadratic_coefficient": "-1"
+    },
+    {
+      "r": "3/2",
+      "central_Laurent_linear_coefficient": "65/9",
+      "central_Laurent_quadratic_coefficient": "6049/1296"
+    },
+    {
+      "r": "2",
+      "central_Laurent_linear_coefficient": "15",
+      "central_Laurent_quadratic_coefficient": "127/8"
+    },
+    {
+      "r": "3",
+      "central_Laurent_linear_coefficient": "320/9",
+      "central_Laurent_quadratic_coefficient": "6559/81"
+    },
+    {
+      "r": "5",
+      "central_Laurent_linear_coefficient": "2496/25",
+      "central_Laurent_quadratic_coefficient": "390623/625"
+    }
+  ],
+  "max_Laurent_degree": 4,
+  "rank1_graph_connectivity_uniform_tilt": [
+    {
+      "mode": 0,
+      "guaranteed_edges": 640,
+      "all_nodes_reached": 32
+    },
+    {
+      "mode": 1,
+      "guaranteed_edges": 640,
+      "all_nodes_reached": 32
+    },
+    {
+      "mode": 2,
+      "guaranteed_edges": 640,
+      "all_nodes_reached": 32
+    }
+  ],
+  "exact_balance_scope": "exterior moments scalar and middle moment along K for all Frobenius/Schatten p; every cohort separately",
+  "norm_weights": "32\u00d72sqrt(2)cosh(s) and 16\u00d72^(1/p\u22121/2)*((exp(s)+2exp(\u2212s))^(p/2)+exp(sp/2))^(2/p)"
+}

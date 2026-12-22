@@ -1,0 +1,140 @@
+[
+  {
+    "E": [
+      6,
+      35,
+      40
+    ],
+    "sectors": [
+      {
+        "a": 3,
+        "checks": [
+          {
+            "pivot": 0,
+            "cube_of_quadric_in_ideal": true
+          },
+          {
+            "pivot": 1,
+            "cube_of_quadric_in_ideal": true
+          },
+          {
+            "pivot": 2,
+            "cube_of_quadric_in_ideal": true
+          },
+          {
+            "pivot": 3,
+            "cube_of_quadric_in_ideal": true
+          }
+        ]
+      },
+      {
+        "a": 4,
+        "checks": [
+          {
+            "pivot": 0,
+            "off_quadric_implies_secant": true,
+            "loc": [
+              "r*w + 1",
+              "p + r",
+              "q - 1"
+            ]
+          },
+          {
+            "pivot": 1,
+            "off_quadric_implies_secant": true,
+            "loc": [
+              "q*w - 1",
+              "p - q",
+              "r + 1"
+            ]
+          },
+          {
+            "pivot": 2,
+            "off_quadric_implies_secant": true,
+            "loc": [
+              "r*w + 1",
+              "p - 1",
+              "q + r"
+            ]
+          },
+          {
+            "pivot": 3,
+            "off_quadric_implies_secant": true,
+            "loc": [
+              "r*w + 1",
+              "p - r",
+              "q + 1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "E": [
+      9,
+      32,
+      37
+    ],
+    "sectors": [
+      {
+        "a": 4,
+        "checks": [
+          {
+            "pivot": 0,
+            "off_quadric_implies_secant": true,
+            "loc": [
+              "p*w - 1",
+              "q",
+              "r"
+            ]
+          },
+          {
+            "pivot": 1,
+            "off_quadric_implies_secant": true,
+            "loc": [
+              "p*w - 1",
+              "q",
+              "r"
+            ]
+          },
+          {
+            "pivot": 2,
+            "off_quadric_implies_secant": true,
+            "loc": [
+              "1"
+            ]
+          },
+          {
+            "pivot": 3,
+            "off_quadric_implies_secant": true,
+            "loc": [
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "a": 3,
+        "checks": [
+          {
+            "pivot": 0,
+            "cube_of_quadric_in_ideal": true
+          },
+          {
+            "pivot": 1,
+            "cube_of_quadric_in_ideal": true
+          },
+          {
+            "pivot": 2,
+            "cube_of_quadric_in_ideal": true
+          },
+          {
+            "pivot": 3,
+            "cube_of_quadric_in_ideal": true
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+# C973 — a uniform C4-free alternating border lower and generic projection checks
+
+Local. Let \(G\) be a balanced \(D\)-regular bipartite graph with no 4-cycle, \(N\) vertices per side, \(E=ND\). Put \(k=\lfloor(D-1)/2\rfloor\) and \(\alpha=2D-k=\lceil(3D+1)/2\rceil\). For the mixed alternating graph tensor, over every coefficient field geometrically,
+\[
+                     \underline R(T_G)\ \ge\ E+\left\lceil E/(\alpha-1)\right\rceil.
+\]
+Thus for affine masks of all prime-power index sizes \(q\), the general bound adds \((2/3)q^2+O(q)\), in contrast to C970's sharper square-order coefficient 1 for prime index and C971's exact *partially symmetric* border rank. This is an unrestricted border lower, not a symmetric-gate statement.
+
+## 1. One-sided tournament projection of the first Koszul map
+
+Project first-mode coordinate vectors to \(\ell_v\in A\) of dimension \(\alpha\) over an algebraically closed coefficient field. At a vertex \(v\) with independent neighbors (an open condition), write \(W_v=\operatorname{span}\{\ell_w:w\in N(v)\}\). Every local kernel tuple has its edge vector \(u_{vw}\) in \(W_v\cap W_w\): in a complemented neighbor basis, the local relation \(\sum_w\ell_w\wedge u_{vw}=0\) detects every coefficient outside \(W_v\) independently. Moreover the matrix of the \(D\) columns \(u_{vw}\) in the \(D\) neighbor coordinates of \(W_v\) is symmetric. Both statements are literal exterior identities in all characteristics. Signs associated to orienting all edges left-to-right are uniform within a vertex.
+
+Fix \(v\) on the left. Order its \(D\) neighbors cyclically and pick \(k\) allowed row indices in each neighbor-column \(w\) by using cyclic offsets \(1,\ldots,k\) from \(w\). No diagonal is allowed and if one off-diagonal entry is allowed its transpose is not (since \(2k<D\)). Let \(U_w\subset W_v\) be the coordinate span of these allowed rows. Realize \(W_w\cap W_v=U_w\) for all these neighbors simultaneously: choose their neighbor sets' vectors to span \(U_w+C\), for one complement \(C\) to \(W_v\) of dimension \(\alpha-D=D-k\), and put \(\ell_v\) nonzero in \(C\). The sets \(N(w)\setminus\{v\}\) for \(w\in N(v)\) are pairwise disjoint (otherwise there is a 4-cycle). They also lie on the opposite side from the already chosen basis of \(W_v\), so choices do not conflict. In this explicit specialization each \(W_w\) has the prescribed dimension and the local symmetric column system is zero by the antisymmetric support pattern.
+
+The condition that this local kernel on edge-tuples at \(v\), with the opposite-neighborhood span restrictions, be zero is open: work on charts with independent neighbors and with all intersections of the minimal expected dimension \(k\), so ordinary fixed-size system minors detect the condition. The specialization above is in such a chart, so this is a nonempty open condition for each left vertex separately. The projection parameter space is an irreducible affine space; the finitely many local opens intersect without needing simultaneous literal tournament supports. Then every global kernel edge is zero by its left endpoint. The rank-one flattening bound is \(\alpha-1\), proving the claim by minors and specializing over any underlying field geometrically.
+
+## 2. Caution: a proved ceiling of this local method and two scouts
+
+At one vertex with \(\alpha<2D\), any generic opposite-neighbor intersection has dimension \(k'=2D-\alpha\). Considering only symmetric columns lying in these \(D\) subspaces places at most \(D(D-k')\) linear constraints on a space of dimension \(D(D+1)/2\). Thus a purely one-sided generic zero-kernel proof by these constraints cannot work if \(k'>(D-1)/2\). Extending C970 to all index fields needs real coupling of two sides, not a better local choice. In the first wedge at \(\alpha=D+1\) the matrix is square, but the dual always contains \(\binom{\alpha}{3}\) trivial solutions (common \(\Omega\in\Lambda^3 A^*\), evaluations \(\iota_{\ell_v}\Omega\) times the bipartition signs). If all vertex labels span \(A\), that is an injective family. At \(\alpha=D+2\), full rank is no longer blocked.
+
+Exact generic parameter scouts in characteristic 2 at GF(256), independently building the full Koszul matrix by bit planes, give the following checks, including extension **index** fields:
+* \(q=4\), \(\alpha=5,6\): nullities \(10,0\).
+* \(q=8\), \(\alpha=9,10\): nullities \(84,0\).
+* \(q=9\), \(\alpha=10,11\): nullities \(120,0\).
+
+All local neighbor bases were independent. Each \(D+1\) nullity exactly matches the trivial dual dimension, and each \(D+2\) has a literal exact witness, not a proof of uniform rank. The difference between coefficient fields F2/F8/F256 matters to generic scouting: F2 has many accidental local dependencies; a relation \(\sum_w d_w\ell_w=0\) at \(v\) already puts the one-star edge tuple \(u_{vw}=d_w\ell_v\) in the kernel. GF(8) also gave occasional nonzero nullity without local dependencies, so removing these defects alone is insufficient to certify any single sample. See fmm_C973_generic_affine_koszul_gf256.py and its log; the field uses the irreducible binary polynomial \(x^8+x^4+x^3+x+1\) for arithmetic interoperability only, not for cryptographic research. Do not infer proof for index powers from the small full-rank controls.
+
+A second barrier concerns the second wedge. For any one center star with \(D\) independent neighbors, use \(u_{vw}=\ell_v\wedge\sum_z c_{wz}\ell_z\) with \(c\) symmetric. The outer vertices see zero, and paired terms at the center cancel. For generic labels with \(\ell_v\notin W_v\), this contributes \(\binom{D+1}{2}\) independent kernel directions per left star, disjoint in edge supports. In particular at the apparently promising \(\alpha=2D+1\), dimension numerology ignoring these star syzygies would incorrectly predict an exact matching border bound \(E+N\); the root of the error is ignoring the second-wedge kernel.
+
+General Koszul flattenings and exterior rigidity are established techniques. The sharpened local tournament argument is the precise claim here; no absolute priority and no publication.

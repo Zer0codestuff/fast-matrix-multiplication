@@ -1,0 +1,141 @@
+{
+  "Brent_coefficients": 4096,
+  "full_matrix_twirl": {
+    "orientations": 6528,
+    "exact_rational_nonsymmetric_gram": "67763/12"
+  },
+  "dyad_palette": {
+    "s": 4,
+    "candidate_test_matrices": 768,
+    "squared_traces_and_traceless_sectors": [
+      "3072",
+      "1216",
+      "640"
+    ]
+  },
+  "future_digit_partial_trace": [
+    {
+      "contract_residual_digit": false,
+      "literal_contractions": 4096,
+      "raw_matrix_energy": 4183014,
+      "partial_trace_energy": 258389,
+      "marginal_norm_product": 4183014
+    },
+    {
+      "contract_residual_digit": true,
+      "literal_contractions": 256,
+      "raw_matrix_energy": 1038749,
+      "partial_trace_energy": 69388,
+      "marginal_norm_product": 4183014
+    }
+  ],
+  "exact_controls": [
+    {
+      "s": 1,
+      "pure_matrix": [
+        [
+          "17/9",
+          "4/9"
+        ],
+        [
+          "17/9",
+          "4/9"
+        ]
+      ],
+      "tested_PF_lower": "11/5",
+      "universal_Lyapunov_weight": "16/45"
+    },
+    {
+      "s": 4,
+      "pure_matrix": [
+        [
+          "269/135",
+          "16/135"
+        ],
+        [
+          "121/270",
+          "112/135"
+        ]
+      ],
+      "tested_PF_lower": "161/80",
+      "universal_Lyapunov_weight": "64/675"
+    },
+    {
+      "s": 16,
+      "pure_matrix": [
+        [
+          "4157/2079",
+          "64/2079"
+        ],
+        [
+          "67/594",
+          "232/297"
+        ]
+      ],
+      "tested_PF_lower": "2561/1280",
+      "universal_Lyapunov_weight": "256/10395"
+    },
+    {
+      "s": 64,
+      "pure_matrix": [
+        [
+          "65789/32895",
+          "256/32895"
+        ],
+        [
+          "1861/65790",
+          "24952/32895"
+        ]
+      ],
+      "tested_PF_lower": "40961/20480",
+      "universal_Lyapunov_weight": "1024/164475"
+    },
+    {
+      "s": 256,
+      "pure_matrix": [
+        [
+          "1049597/524799",
+          "1024/524799"
+        ],
+        [
+          "391/55242",
+          "20776/27621"
+        ]
+      ],
+      "tested_PF_lower": "655361/327680",
+      "universal_Lyapunov_weight": "4096/2623995"
+    },
+    {
+      "s": 1024,
+      "pure_matrix": [
+        [
+          "16781309/8390655",
+          "4096/8390655"
+        ],
+        [
+          "4243/2397330",
+          "899656/1198665"
+        ]
+      ],
+      "tested_PF_lower": "10485761/5242880",
+      "universal_Lyapunov_weight": "16384/41953275"
+    },
+    {
+      "s": 4096,
+      "pure_matrix": [
+        [
+          "268451837/134225919",
+          "16384/134225919"
+        ],
+        [
+          "118789/268451838",
+          "100687864/134225919"
+        ]
+      ],
+      "tested_PF_lower": "167772161/83886080",
+      "universal_Lyapunov_weight": "65536/671129595"
+    }
+  ],
+  "exact_linear_RMS_prefactor_cap": "261/100",
+  "mixed_precision_RMS_prefactor_cap": "301/100"
+}

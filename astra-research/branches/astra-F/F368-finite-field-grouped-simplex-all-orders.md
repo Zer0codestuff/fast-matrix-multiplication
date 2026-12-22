@@ -1,0 +1,34 @@
+# F368 — Tensor products of truncated simplices: all residue fields and all bias orders
+
+For positive degrees \(d_l\) and widths \(m_l\ge2\), let
+\[
+ A=\bigotimes_{l=1}^h K[x_{l,1},\ldots,x_{l,m_l}]/(x_{l,1},\ldots,x_{l,m_l})^{d_l+1},
+ \qquad D=\prod_l\binom{d_l+m_l}{m_l}.
+\]
+For \(K=\mathbf F_Q\), at the minimum product cap D the exact worst-atom Laurent pole at bias \(O(t^k)\) is
+\[
+ \sum_l\Bigl[d_l k+\sum_{j\ge1}\lfloor d_l/Q^j\rfloor\Bigr]\quad(k\ge1).
+\]
+For infinite fields the same formula without the floors holds. It applies to full multiplication or just the unit plus the \(\sum_l m_l\) generator slices, and allows all ranks/coefficients interactions across tensor factors in the candidate tape. The result is not a tensorization assumption: arbitrary near tapes are allowed in the lower. It extends F364 beyond leading-order bias while distinguishing this multi-generator algebra from the one-generator Jordan frontier F367.
+
+### Profile concentration in each group despite collisions of the other directions
+
+Normalize by the perturbed unit slice in a D-term tape approaching to order k. The normalized generators \(A_{l,j}\) then commute and are diagonalized over \(K((t))\), with exact complementary eigenprojectors of pole ≤b. The target unit e is cyclic in the approximation because the nearby vectors \(A^\alpha e\) on the displayed product staircase are the same basis mod \(t^k\).
+
+Fix l, treating its \(m=m_l\) generator slices as polynomial variables \(z_j\), and the \(P=D/\binom{d_l+m}{m}\) spectator monomials in other groups as free module generators. Their vectors are evaluated in the nearby matrices. The module map \(K((t))[z]^P\to K((t))^D\) is surjective, has the nearby staircase basis, and has boundary relations \(z^\alpha e_r-\) lower terms for every \(|\alpha|=d_l+1\) and module index r. All lower coefficients have val ≥k: every corresponding monomial vector vanishes in the target. These relations generate the full kernel by degree reduction. Writing their matrix as P(z) (distinguish this matrix from the integer P), the elementary degree-canceling relations \(z_j P_{\alpha,r}-z_i P_{\alpha-e_i+e_j,r}\) give a syzygy matrix
+\[
+ P(z)L(z)=0,\qquad L(z)=L_0(z)\otimes I_P+C,\quad v_t(C)\ge k,
+\]
+because the degree-\((d_l+1)\) residual is removed by a constant combination of boundary polynomials with coefficients of val ≥k, and the remaining degree-≤d_l residual is a zero vector in the nearby basis. At every nonzero direction in the residue field, the single-coordinate-group matrix \(L_0\) has left nullity 1: a nonzero coordinate \(z_i\) allows all left-null coefficients to be expressed from the pure power indexed by \((d_l+1)e_i\). The actual null row of monomial values realizes equality. This argument is purely algebraic, not based on a real singular-value estimate.
+
+At a fixed \(l\)-profile \(\nu\) where the spectator coordinates may collide, let \(s>0\) be the dimension of its simultaneous eigenspace. The projected module-generator vectors span it, so \(P(\nu)\) has rank \(P-s\): its image consists exactly of the linear relations on the projected generators, by finding a polynomial separator for this distinct profile and applying the full kernel description. Rows of \(P(\nu)\) lie in the left kernel of \(L(\nu)\); for each \(u\) in the left kernel of \(P(\nu)\), the rows \(u\partial_jP(\nu)\) do too. The m s derivative rows from a basis of u are independent modulo the first row span. Indeed, take any vector v and polynomial separator g with g(ν)=1 and value zero on all other distinct l-profiles; \((z_i-\nu_i)g(z)v=P(z)c(z)\) is a kernel relation. Evaluating and differentiating, then multiplying by u, gives \(u\partial_jP(\nu)c(\nu)=\delta_{ij}u v\). This tests each putative dependence separately. No characteristic-p cancellation from differentiating powers is assumed away: the test source is explicitly linear in \(z_i-\nu_i\). Hence left nullity is at least \(P+(m-1)s>P\). If the least valuation \(\rho\) of \(\nu_j\) were <k, reducing \(t^{-\rho}L(\nu)\) would yield the baseline with nonzero direction and nullity P, implying a nonzero minor of too high rank over the valued field. Therefore all group eigenprofiles have valuations ≥k. This is the F350 module mechanism carried out over the field of Laurent series, without excluding collisions or silently separating the product factors.
+
+### Residue-factorial lower and matching upper
+
+For each group choose one coordinate whose d_l-th power is nonzero in its local algebra. At scalar profiles \(u\in t^kK[[t]]\), the null-polynomial test from F364 with nodes \(t^k\) times evaluation of the first Q-ary digit polynomials has valuation at least \(d_l k+\sum_j\lfloor d_l/Q^j\rfloor\). Multiply these tests across groups. The limiting product of target generators to these powers is nonzero on the unit; use one projector pole cost, so b is at least the sum. Over infinite fields take the monomial test instead.
+
+For the upper, take the lower-set Newton nodes of F364 with every coordinate node scaled by \(t^k\) instead of t. The inverse-eval denominators for index \(\alpha\) are of order ≤\(\sum_i(k\alpha_i+\sum_j\lfloor\alpha_i/Q^j\rfloor)\). Each group is maximized at the pure \(d_l\)-th index by superadditivity of floors, and summing gives precisely the displayed b. Boundary Newton reduction changes products only by \(O(t^k)\), so the output factors may be cleared and truncated as in F364 to give genuine polynomial factors for the chosen bias. Infinite fields allow fixed separated coordinate constants and the floors vanish.
+
+**Mixed extension in characteristic two.** Tensor any number of the F365 big-CW algebras of widths≥3 into this construction. The concentration proof for each simplex group sees those CW monomials only as additional module generators and proves pairwise group differences of order ≥k. If a pair has any generator-coordinate difference of order <k, its smallest valuation is therefore in a CW factor. Apply the F365 rank-two difference and diagonal-square argument to that factor, with all coordinates in the product-basis monomials allowed in the remainder. It again gives \(2d\ge k+d\), contradiction. CW profiles therefore coalesce after common translation, and each binary CW factor adds \(2k+1\) to the lower, each richer char-two factor \(2k\). Tensoring the two upper constructions matches that sum entrywise at bias \(O(t^k)\). No mixed-field product is taken.
+
+Replay: python3 f368-replay/verify_grouped_simplex_finite_pole.py, exact 3,950 residue syzygy directions and 13,440 grouped denominator instances. This reuses the established F350 module argument, F364 residue-factorial result, and F365 char-two profile bound; no new novelty for the classical ingredients. No claim for stretched powered variables at higher order in arbitrary finite fields, non-simplex general staircases beyond k=1, or all univariate widths. No publication.

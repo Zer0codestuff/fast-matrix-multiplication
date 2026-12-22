@@ -1,0 +1,12 @@
+# F679. A limited noncoordinate extension of the Hölder masked-MM barrier
+
+This is a transferable restricted lower-bound model, not an unrestricted matrix multiplication lower. Works over R or C with positive semidefinite routing, using the same actual dense rectangular oracle as F678. Allow arbitrary non-coordinate subspaces and maps, but require that after regrouping six vertex indices into three matrix-endomorphism factors the exact ambient tensor is
+  Diag(1_live) = Σ_n P_n ⊗ Q_n ⊗ R_n
+with each leaf's P,Q,R positive semidefinite and dense leaf priced at dimensions at least their three ranks. For instance applying matched adjoint embeddings/scatter along each of the three multiplication axes and summing positively has this regrouped form. Exact identity is required on the full six-index ambient tensor, not just entries surviving separate pairwise input/output projections.
+
+Then the F678 rates still apply, even though no leaf need use coordinate sets or projections:
+1. Each positive tensor summand satisfies 0≤P⊗Q⊗R≤Diag(1_live)≤I. If nonzero, rescale P,Q,R individually by operator norms to contractions; their product of norms is the norm of the original summand, at most 1. Hence diagonal nonnegative vectors d(P), d(Q), d(R) have effective weighted scalar ≤1, individual entries in [0,1], and l1 sums ≤ their ranks by trace bounds.
+2. For p_i=(1-u_i)^−1, ||d(P)||_{p_i}≤rank(P)^(1/p_i), because a number in [0,1] has p-th power at most itself. Therefore apply the exact tensorized positive form norm of F678 to these three diagonal vectors instead of box indicators. Each leaf contributes target weighted diagonal mass at most L^m times its independently paid exact dense rank.
+3. Sum leaves; the full matched diagonal weight is retained, establishing the same rates. Signs of complex matrix entries do not matter as PSD diagonals are real nonnegative.
+
+Boundary: arbitrary oblique/signed/renormalized routing with cancellations can break the norm domination, and the original pairwise interval masks of the problem do not automatically ensure this PSD identity on full ambient entries. In particular a rank-one dense projection with arbitrary rescaling has all diagonal entries nonzero despite tiny dimension; its coefficient must be bounded by exact PSD domination for the argument. This is not a workaround for counting general noncoordinate layers in the user's FMM pipeline.

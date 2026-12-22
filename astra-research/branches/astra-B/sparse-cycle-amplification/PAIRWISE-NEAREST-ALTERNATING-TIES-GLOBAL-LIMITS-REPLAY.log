@@ -1,0 +1,235 @@
+{
+  "inequalities": [
+    {
+      "endpoints": 672,
+      "exact_triples": 657,
+      "n": 7,
+      "strict_one_defect": 80,
+      "target": 0,
+      "worst_contraction": "5/6"
+    },
+    {
+      "endpoints": 672,
+      "exact_triples": 438,
+      "n": 7,
+      "strict_one_defect": 52,
+      "target": 1,
+      "worst_contraction": "5/6"
+    },
+    {
+      "endpoints": 1650,
+      "exact_triples": 876,
+      "n": 9,
+      "strict_one_defect": 200,
+      "target": 0,
+      "worst_contraction": "2/3"
+    },
+    {
+      "endpoints": 1650,
+      "exact_triples": 657,
+      "n": 9,
+      "strict_one_defect": 140,
+      "target": 1,
+      "worst_contraction": "2/3"
+    },
+    {
+      "endpoints": 1650,
+      "exact_triples": 876,
+      "n": 9,
+      "strict_one_defect": 200,
+      "target": 0,
+      "worst_contraction": "2/3"
+    },
+    {
+      "endpoints": 1650,
+      "exact_triples": 657,
+      "n": 9,
+      "strict_one_defect": 140,
+      "target": 1,
+      "worst_contraction": "2/3"
+    },
+    {
+      "endpoints": 2420,
+      "exact_triples": 876,
+      "n": 10,
+      "strict_one_defect": 255,
+      "target": 0,
+      "worst_contraction": "155/158"
+    },
+    {
+      "endpoints": 2420,
+      "exact_triples": 876,
+      "n": 10,
+      "strict_one_defect": 255,
+      "target": 1,
+      "worst_contraction": "220/251"
+    }
+  ],
+  "symmetric_demos": [
+    [
+      {
+        "depth": 1,
+        "max_coefficient_bits": 6,
+        "outside": 0.6328125,
+        "tv_from_uniform_triple": 0.6328125
+      },
+      {
+        "depth": 2,
+        "max_coefficient_bits": 14,
+        "outside": 0.546051025390625,
+        "tv_from_uniform_triple": 0.546051025390625
+      },
+      {
+        "depth": 3,
+        "max_coefficient_bits": 31,
+        "outside": 0.34133298927918077,
+        "tv_from_uniform_triple": 0.34133298927918077
+      },
+      {
+        "depth": 4,
+        "max_coefficient_bits": 63,
+        "outside": 0.18170906695103714,
+        "tv_from_uniform_triple": 0.18170906695103714
+      },
+      {
+        "depth": 5,
+        "max_coefficient_bits": 127,
+        "outside": 0.061674068394314746,
+        "tv_from_uniform_triple": 0.08699185349799918
+      },
+      {
+        "depth": 6,
+        "max_coefficient_bits": 255,
+        "outside": 0.010597967110120997,
+        "tv_from_uniform_triple": 0.03159043831837151
+      },
+      {
+        "depth": 7,
+        "max_coefficient_bits": 511,
+        "outside": 0.0006004325759157401,
+        "tv_from_uniform_triple": 0.005793694575440342
+      },
+      {
+        "depth": 8,
+        "max_coefficient_bits": 1023,
+        "outside": 5.931136159416695e-06,
+        "tv_from_uniform_triple": 0.00035305796163936844
+      },
+      {
+        "depth": 9,
+        "max_coefficient_bits": 2047,
+        "outside": 3.464378811844902e-09,
+        "tv_from_uniform_triple": 3.7691747532143324e-06
+      },
+      {
+        "depth": 10,
+        "max_coefficient_bits": 4095,
+        "outside": 2.0446530589202334e-14,
+        "tv_from_uniform_triple": 2.2882889029301337e-09
+      },
+      {
+        "depth": 11,
+        "max_coefficient_bits": 8191,
+        "outside": 7.081384257115753e-23,
+        "tv_from_uniform_triple": 1.3623166040433797e-14
+      },
+      {
+        "depth": 12,
+        "max_coefficient_bits": 16383,
+        "outside": 1.4478931255792606e-36,
+        "tv_from_uniform_triple": 4.72089499947932e-23
+      },
+      {
+        "depth": 13,
+        "max_coefficient_bits": 32767,
+        "outside": 1.0253087567707994e-58,
+        "tv_from_uniform_triple": 9.652620803764795e-37
+      }
+    ],
+    [
+      {
+        "depth": 1,
+        "max_coefficient_bits": 7,
+        "outside": 0.44321329639889195,
+        "tv_from_uniform_triple": 0.44321329639889195
+      },
+      {
+        "depth": 2,
+        "max_coefficient_bits": 16,
+        "outside": 0.25843877809409077,
+        "tv_from_uniform_triple": 0.25843877809409077
+      },
+      {
+        "depth": 3,
+        "max_coefficient_bits": 33,
+        "outside": 0.1063851204625443,
+        "tv_from_uniform_triple": 0.11559399571185267
+      },
+      {
+        "depth": 4,
+        "max_coefficient_bits": 67,
+        "outside": 0.02483616063561804,
+        "tv_from_uniform_triple": 0.052839690245218014
+      },
+      {
+        "depth": 5,
+        "max_coefficient_bits": 135,
+        "outside": 0.002344506943082642,
+        "tv_from_uniform_triple": 0.01308944316154769
+      },
+      {
+        "depth": 6,
+        "max_coefficient_bits": 271,
+        "outside": 5.285642378811198e-05,
+        "tv_from_uniform_triple": 0.0013312541027078093
+      },
+      {
+        "depth": 7,
+        "max_coefficient_bits": 543,
+        "outside": 1.1838267610990481e-07,
+        "tv_from_uniform_triple": 3.264683424764854e-05
+      },
+      {
+        "depth": 8,
+        "max_coefficient_bits": 1086,
+        "outside": 6.18719858557673e-12,
+        "tv_from_uniform_triple": 7.732691119919227e-08
+      },
+      {
+        "depth": 9,
+        "max_coefficient_bits": 2174,
+        "outside": 7.31637226988305e-19,
+        "tv_from_uniform_triple": 4.115830358656416e-12
+      },
+      {
+        "depth": 10,
+        "max_coefficient_bits": 4349,
+        "outside": 4.526666522428141e-30,
+        "tv_from_uniform_triple": 4.877327412392361e-19
+      },
+      {
+        "depth": 11,
+        "max_coefficient_bits": 8699,
+        "outside": 3.3118775461550867e-48,
+        "tv_from_uniform_triple": 3.01777732479392e-30
+      },
+      {
+        "depth": 12,
+        "max_coefficient_bits": 17398,
+        "outside": 1.4991765214515313e-77,
+        "tv_from_uniform_triple": 2.2079183640897306e-48
+      },
+      {
+        "depth": 13,
+        "max_coefficient_bits": 34798,
+        "outside": 4.965089059118216e-125,
+        "tv_from_uniform_triple": 9.994510143010208e-78
+      }
+    ]
+  ],
+  "total_checks": {
+    "endpoints": 12784,
+    "exact_triples": 5913,
+    "strict_one_defect": 1322
+  }
+}

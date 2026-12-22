@@ -1,0 +1,58 @@
+augmented 7 normalized rank 351 of 352 free count 1 [(351, (15, 2, 7), '-15')]
+full coordinate sum ranks: [8, 8]
+block dims [[2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]]
+intersection dims [0, 0, 0, 0] [0, 0, 0, 0]
+known factor projections match? []
+pair joins [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+{'group': 0, 'x': '-1', 'y': '-1', 'discriminant_squarecases': [['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero']]}
+full coordinate sum ranks: [8, 8]
+block dims [[2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]]
+intersection dims [0, 0, 0, 0] [0, 0, 0, 0]
+known factor projections match? []
+pair joins [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+{'group': 0, 'x': '-1', 'y': '13', 'discriminant_squarecases': [['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero']]}
+full coordinate sum ranks: [8, 8]
+block dims [[2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]]
+intersection dims [0, 0, 0, 0] [0, 0, 0, 0]
+known factor projections match? []
+pair joins [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+{'group': 0, 'x': '13', 'y': '-1', 'discriminant_squarecases': [['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero']]}
+full coordinate sum ranks: [8, 8]
+block dims [[2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]]
+intersection dims [0, 0, 0, 0] [0, 0, 0, 0]
+known factor projections match? []
+pair joins [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+{'group': 0, 'x': '-1', 'y': '-64', 'discriminant_squarecases': [['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero']]}
+full coordinate sum ranks: [8, 8]
+block dims [[2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]]
+intersection dims [0, 0, 0, 0] [0, 0, 0, 0]
+known factor projections match? []
+pair joins [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+{'group': 0, 'x': '-1', 'y': '-15', 'discriminant_squarecases': [['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero']]}
+full coordinate sum ranks: [8, 8]
+block dims [[2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]]
+intersection dims [0, 0, 0, 0] [0, 0, 0, 0]
+known factor projections match? []
+pair joins [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+{'group': 0, 'x': '-1', 'y': '201', 'discriminant_squarecases': [['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero']]}
+full coordinate sum ranks: [8, 8]
+block dims [[2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]]
+intersection dims [0, 0, 0, 0] [0, 0, 0, 0]
+known factor projections match? []
+pair joins [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+{'group': 0, 'x': '3', 'y': '4', 'discriminant_squarecases': [['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero'], ['zero', 'zero', 'zero', 'zero']]}
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/scout_F487_double_grid_pencils.py", line 33, in <module>
+    E,X=out(t,A)
+        ^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/scout_F487_double_grid_pencils.py", line 25, in out
+    v=H['flagsrun'](t,A);R,C0,H0,K=v
+      ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/scout_F486_double_grid_recovery.py", line 43, in flagsrun
+    L,_=S['maps'](t);V=spaces(A,L)
+        ^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/scout_F474_rank16_native_ranktwo_augmented.py", line 35, in maps
+    I=Qm([[B[j,k]for k in range(8)]for j in axes[a]]).inv()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq_mat.pyx", line 287, in flint.types.fmpq_mat.fmpq_mat.inv
+ZeroDivisionError: matrix is singular

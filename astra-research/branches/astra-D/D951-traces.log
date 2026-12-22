@@ -1,0 +1,12 @@
+vertex 0 k 2 distinct 13
+vertex 0 k 3 distinct 26
+vertex 0 k 4 distinct 74
+0 [{'request': ('x', '1'), 'actual': ('x', '1'), 'labels': (2, 7)}, {'request': ('1', 'x'), 'actual': ('-1', 'x*y'), 'labels': (0, 1, 3, 23)}, {'request': ('y', '1'), 'actual': ('y', '1'), 'labels': (6, 13)}, {'request': ('1', 'y'), 'actual': ('-1', 'x*y'), 'labels': (0, 1, 3, 23)}, None, None]
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/verify_D951_DPS48_exterior_trace_coordinate_recovery.py", line 46, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/verify_D951_DPS48_exterior_trace_coordinate_recovery.py", line 42, in main
+    assert all(choices)
+           ^^^^^^^^^^^^
+AssertionError

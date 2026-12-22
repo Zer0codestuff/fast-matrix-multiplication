@@ -1,0 +1,100 @@
+{
+  "diagnostics": [
+    {
+      "K": 4,
+      "b": 16,
+      "intrinsic_norm_over_sqrt_n": 0.6602697754796396,
+      "intrinsic_signal_mse": 0.12648722843296353,
+      "n": 16,
+      "p": 14,
+      "predetermined_balanced_mse": 0.12523183895537157,
+      "products": 4194304,
+      "reps": 32,
+      "signal_mean": -0.006446478248108178,
+      "ties_even_mse": 0.2122730540242651,
+      "ties_even_norm_over_sqrt_n": 0.855069016339038,
+      "w": 512
+    },
+    {
+      "K": 6,
+      "b": 16,
+      "intrinsic_norm_over_sqrt_n": 0.6635927881997417,
+      "intrinsic_signal_mse": 0.12519840492011922,
+      "n": 32,
+      "p": 17,
+      "predetermined_balanced_mse": 0.12375163024778799,
+      "products": 16777216,
+      "reps": 8,
+      "signal_mean": -0.0038138060149321973,
+      "ties_even_mse": 0.20846026760107547,
+      "ties_even_norm_over_sqrt_n": 0.8758982809874398,
+      "w": 2048
+    }
+  ],
+  "intrinsic_flag_exact_checks": 2560,
+  "moments": [
+    {
+      "K": 1,
+      "kurtosis": 1.0,
+      "max_error": "1/4",
+      "support": 2,
+      "variance": "1/16"
+    },
+    {
+      "K": 2,
+      "kurtosis": 2.0,
+      "max_error": "1/2",
+      "support": 5,
+      "variance": "3/32"
+    },
+    {
+      "K": 3,
+      "kurtosis": 2.2551020408163267,
+      "max_error": "3/4",
+      "support": 13,
+      "variance": "7/64"
+    },
+    {
+      "K": 4,
+      "kurtosis": 2.35,
+      "max_error": "1",
+      "support": 33,
+      "variance": "15/128"
+    },
+    {
+      "K": 5,
+      "kurtosis": 2.3911290322580645,
+      "max_error": "5/4",
+      "support": 81,
+      "variance": "31/256"
+    },
+    {
+      "K": 6,
+      "kurtosis": 2.4102891156462585,
+      "max_error": "3/2",
+      "support": 193,
+      "variance": "63/512"
+    },
+    {
+      "K": 7,
+      "kurtosis": 2.4195374015748032,
+      "max_error": "7/4",
+      "support": 449,
+      "variance": "127/1024"
+    },
+    {
+      "K": 8,
+      "kurtosis": 2.4240808823529414,
+      "max_error": "2",
+      "support": 1025,
+      "variance": "255/2048"
+    },
+    {
+      "K": 9,
+      "kurtosis": 2.42633273343584,
+      "max_error": "9/4",
+      "support": 2305,
+      "variance": "511/4096"
+    }
+  ]
+}

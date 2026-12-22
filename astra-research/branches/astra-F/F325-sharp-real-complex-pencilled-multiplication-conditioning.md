@@ -1,0 +1,65 @@
+# F325 — Sharp real/complex conditioning gap for minimum-border-product matrix pencils
+
+For a fixed \(d\times d\) pencil \(T=(M_0,M_1)\) with \(M_0\) invertible, write \(K_0=M_1M_0^{-1}\). The pencil acts as \((x,y),v\mapsto (xM_0+yM_1)v\). A length-\(d\) bilinear tape represents \(d\) scalar products, and its amplitude \(B_{\mathrm{atom}}\) is the maximum product of the three Euclidean factor norms. Use any fixed Euclidean tensor norm for approximation error; equivalent norms change only constants at each fixed \(d\). Define \(B_{\mathbb K}(\varepsilon)\) to be the infimum of \(B_{\mathrm{atom}}\) over length-\(\le d\) tapes over \(\mathbb K\) representing a pencil within \(\varepsilon\) of \(T\).
+
+**Sharp theorem.** Suppose \(K_0\) has largest Jordan block size \(s\ge2\). Over \(\mathbb C\),
+\[
+ B_{\mathbb C}(\varepsilon)=\Theta_T(\varepsilon^{-(s-1)/s}).
+\]
+If \(T\) is real and \(K_0\) has entirely real spectrum, then
+\[
+ B_{\mathbb R}(\varepsilon)=\Theta_T(\varepsilon^{-(s-1)/2}).
+\]
+Both hold over dense subfields \(\mathbb Q(i)\) and \(\mathbb Q\) respectively, with no bound here on denominator heights. All statements are local \(\varepsilon\downarrow0\) for the fixed pencil; constants are not asserted uniform in \(d\). If a real \(K_0\) has even one nonreal eigenvalue, length-\(d\) real approximation is locally impossible by continuity of roots. At \(s=1\) and a split semisimple target the amplitude is bounded. Since maximum atomic amplitude and worst independently norm-bounded signed product amplification differ by at most factor \(d\), the same sharp exponents apply to that amplification. This theorem concerns rank-*d* approximants (an invertible slice already forces at least \(d\)); no claim for arbitrary positive product-count slack.
+
+**Literal matrix multiplication family.** Let \(J_d\) be the one superdiagonal nilpotent Jordan block. The map \((xI_d+yJ_d)v\) is a 0/1 coordinate-repetition/zeroing restriction of \(d\times d\) by \(d\times1\) multiplication. Over either field its exact rank is \(d+1\) and geometric/Euclidean border count is \(d\); the sharp exponents at that minimum are \((d-1)/2\) real and \((d-1)/d\) complex. The ratio of representation exponents is \(d/2\), unbounded across this literal family. One actual extra product collapses the conditioning exponent to zero. This does not claim a rank result for unrestricted matrix multiplication or a field-dependent border rank for these same pencils.
+
+## 1. Minimal tapes are spectral resolutions, including the first slice
+
+For a nearby pencil \(T'=(M'_0,M'_1)\) within \(\varepsilon\), \(M'_0\) is invertible when \(\varepsilon\) is sufficiently small. A length-\(d\) decomposition must have invertible factor matrices on both \(d\)-dimensional legs, and every first-slice coefficient nonzero: write \(M'_0=P\operatorname{diag}(a_t)Q\), \(M'_1=P\operatorname{diag}(b_t)Q\), where \(P\) has the output columns and \(Q\) the input covectors as rows. Set \(\mu_t=b_t/a_t\). Then \(K=M'_1(M'_0)^{-1}=P\operatorname{diag}(\mu_t)P^{-1}\), so it is diagonalizable with eigenvalues in the tape's field. Conversely, a diagonalization of \(K\) gives a length-\(d\) tape. Eigenvalues can repeat, and individual projective rank-one summands, not arbitrarily ordered eigenvectors, are permitted; for a target cluster one sums all corresponding rank-one idempotents. Nonzero term amplitudes are independent of rescaling any factor.
+
+Let \(E_t\) be the term's actual rank-one contribution to \(M'_0\). Then \(\|E_t\|_F\le B_{\mathrm{atom}}\); \(E_t(M'_0)^{-1}\) is its spectral rank-one projector in the tape's diagonalization. All \(\|(M'_0)^{-1}\|\) stay uniformly bounded near the target. For every integer \(j\ge0\),
+\[
+ (K-\lambda I)^j P_\mathcal{C}(K)
+  =\sum_{t\in\mathcal C}(\mu_t-\lambda)^j E_t(M'_0)^{-1},
+\]
+where \(P_\mathcal{C}\) is the full spectral projector onto the cluster of a fixed target eigenvalue \(\lambda\). This formula remains exact for arbitrary changes in left, right, and first-slice factors. It does not impose a companion iso-gauge on the lower bound.
+
+## 2. Lower via the surviving last nilpotent power
+
+Select a target eigenvalue \(\lambda\) with a block of size \(s\). The spectral projector onto its cluster is an analytic function of nearby \(K\) and Lipschitz there: integrate the resolvent around a fixed circle separating that eigenvalue from every other target eigenvalue; both inverses are uniformly bounded on the contour and their difference is \(O(\|K-K_0\|)\) by the resolvent identity. Since \(\|K-K_0\|=O(\varepsilon)\), and a cluster nilpotent part to power \(s\) vanishes exactly at the target, \(\|(K-\lambda I)^s P_\mathcal C(K)\|=O(\varepsilon)\). Thus every cluster eigenvalue displacement in the complex case is \(O(\varepsilon^{1/s})\).
+
+For entirely real eigendata and real tape, the same analytic argument gives \(\operatorname{tr}[(K-\lambda I)^2 P_\mathcal C(K)]=O(\varepsilon)\), because the square of the target cluster nilpotent has zero trace. The left side is \(\sum_{t\in\mathcal C}(\mu_t-\lambda)^2\) with **real nonnegative summands**, so every displacement is \(O(\sqrt\varepsilon)\) regardless of the size \(s\). This is the strong restriction absent over \(\mathbb C\); imposing just real *matrix entries* but allowing nonreal diagonalization would not justify it. For the nilpotent literal family no contour is needed: use \(K^s=O(\varepsilon)\) or \(\operatorname{tr}K^2=O(\varepsilon)\) for the whole matrix.
+
+In both fields, \(\|(K-\lambda I)^{s-1}P_\mathcal C(K)\|\) tends to a strictly positive value. Inserting the respective displacement bound into the rank-one identity in §1 bounds this nonzero norm by \(C_T B_{\mathrm{atom}}\varepsilon^{(s-1)/s}\) complex or \(C_T B_{\mathrm{atom}}\varepsilon^{(s-1)/2}\) real. This proves sharp-order candidate lower bounds for every rank-\(d\) approximant, including degenerations not parameterized as rational arcs and arbitrary nonnormal eigenbases.
+
+## 3. Companion deformations attain both exponents
+
+Conjugate \(K_0\) once to Jordan form over the field. For a block of size \(h\) at \(\lambda\), replace its nilpotent part by the superdiagonal companion of \(\prod_{i=1}^h(z-t\alpha_i)\), with distinct \(\alpha_i\), and add back \(\lambda I\).
+
+* **Real**: choose distinct real \(\alpha_i\) with sum zero. Only the last row of the superdiagonal block changes, and its first possibly nonzero perturbative coefficient has size \(\Theta(t^2)\), since the second symmetric elementary sum is \(-\sum\alpha_i^2/2\). Set \(t=c_T\sqrt\varepsilon\) for that block. For a singleton block no perturbation is needed.
+* **Complex**: take \(\alpha_i\) the \(h\)-th roots of unity. Only one last-row entry changes, at size \(t^h\). Set \(t=c_T\varepsilon^{1/h}\), independently per block. A repeated eigenvalue across distinct blocks does not prevent diagonalizability; a direct-sum eigenbasis still exists.
+
+For either branch each rank-one spectral projector for the block can be written as \(\prod_{j\ne i}(C_t-t\alpha_j I)/\prod_{j\ne i}(t\alpha_i-t\alpha_j)\); the numerator stays bounded, the denominator has order \(t^{h-1}\), and thus its Frobenius norm is \(O_T(t^{-(h-1)})\). Recombine under the fixed similarity and take \(M'_0=M_0,\ M'_1=K_t M_0\). The largest exponent occurs at the largest block \(s\), proving the upper bounds. Rational densification of finite factor arrays, using some error budget slack and continuity of the product norms, immediately gives the same upper for \(\mathbb Q\) or \(\mathbb Q(i)\), with no denominator claim. The lower is automatic by containment. The replay also constructs genuinely rational complex companion eigenvalues and verifies every coefficient by exact arithmetic, not merely an appeal to density.
+
+For a single nontrivial Jordan block the exact count cannot be \(d\), since that would diagonalize it by §1. Subtracting the rank-one changed last row from one fixed companion tape gives \(d+1\) exact terms. All operations here refer to the specific linear restriction \((xI+yJ_d)v\). For general pencils with many blocks no exact \(d+1\) assertion is made.
+
+## 4. Sharp attainable RNE accuracy at the minimum product count
+
+With **exact linear maps**, continuous inputs of Euclidean norms at most one, ideal exponent range, and actual correctly rounded scalar products, optimize the worst output error \(E(u)\) over all length-\(d\) tapes at each precision (real RN real products or componentwise RN of the exact complex scalar product). Then, writing \(\gamma\) for the appropriate amplitude exponent,
+\[
+                 \inf_{\text{length}\le d} E(u)=\Theta_T\!\big(u^{1/(1+\gamma)}\big).
+\]
+Thus the real exponent is \(2/(s+1)\); the complex exponent is \(s/(2s-1)\). For fixed \(\varepsilon\) the approximation can be chosen freely as a function of \(u\); this is a minimax, not merely analysis of one preselected tape.
+
+To see why the lower is robust even when the exact tape bias and its rounding error might cancel, let \(\varepsilon\) be the exact tape's operator-norm bias (equivalent to the fixed tensor norm). First note that an actual successful tape must have invertible \(M'_0\): if its output factors or the nonzero-at-\((1,0)\) output columns span a proper space, for some unit \(v\) the true invertible \(M_0v\) has a discrepancy at least \(\sigma_{\min}(M_0)\) outside that space. If instead its input covectors have a common kernel, choose a unit vector there with the same bound. These cases exhaust singular first slices for length ≤\(d\), and rounding cannot create a missing output direction or a nonzero product on a common kernel. Thus all successful tapes have \(d\) independent right factors and therefore pairwise nonproportional scalar product forms.
+
+Now F324's isolated midpoint proof gives \(E(u)\ge c\,u B_{\mathrm{atom}}\) with universal \(c>0\) and **all** precisions \(p\ge2\). The proof applies unchanged to the bias because the true output is continuous and does not jump. For complex products, prescribe a real positive midpoint for one chosen product with imaginary part zero; its imaginary rounding is continuous there. In a complex target-product chart a nonproportional competitor is a nonconstant holomorphic function; its real and imaginary parts are both nonconstant on open sets by the open mapping property (or restriction to a varying complex direction). Avoid every real/imaginary midpoint of those competitors, and cross along a real scaling. This gives the same one-component jump times the complex output vector. Inputs may also be taken from the dense dyadic points inside their unit balls, without a bound on input precision. The comparison uses the input ball over the corresponding native field, not a lower for complex tapes queried only at real points. The componentwise complex product oracle is not a claim about a standard multigate implementation of complex multiplication.
+
+Elementary relative rounding alone also gives \(\|\widehat T'-T'\|_{\mathrm{worst}}\le d\,u B_{\mathrm{atom}}\) (for componentwise RN, bound the squared sum of the two component errors). Hence \(\varepsilon\le E(u)+d\,u B_{\mathrm{atom}}\le C_d E(u)\). For small successful \(E(u)\) we may apply the amplitude lower to this exact tape, or else a fixed error lower is already stronger. Combining gives \(E(u)\ge c_Tu\varepsilon^{-\gamma}\) and \(E(u)\ge\varepsilon/C_d\), which optimize to the claimed exponent. Conversely take the companion tape of bias \(\varepsilon\asymp u^{1/(1+\gamma)}\) and use \(\varepsilon+d\,u B_{\mathrm{atom}}\). For the single Jordan block one additional exact product restores worst error \(O_T(u)\) with fixed coefficients. No claim concerns rounding of the pencil input, additions, or reconstruction: scope is exact linear maps and the isolated scalar-product oracle, not all operations at a common precision.
+
+## Literature and reproducibility
+
+Known ingredients: the tensor rank/border-rank discontinuity ([de Silva–Lim](https://arxiv.org/abs/math/0607647)), Jordan limits of diverging rank-one terms ([Stegeman](https://www.alwinstegeman.nl/docs/Stegeman%20SIMAX%20%282013%29.pdf)), and the classical complex Jordan-root perturbations (e.g. [Demmel's eigenvalue perturbation lecture](https://people.eecs.berkeley.edu/~demmel/ma221_Fall10/Lectures/Lecture_16.html)). The verified claim is not one of priority on these ingredients: it is the matching **minimum over every approximate rank-d factorization** with an unbounded real/complex amplification-exponent separation and its isolated-product accuracy frontier. Finite comparison with past papers is not proof of global novelty.
+
+Run `python3 f325-replay/check_exact_companion_conditioning.py`. It checks 32 companion tapes for \(d=2,\ldots,9\), \(t=1/8,1/64\), real rational and Gaussian rational, with 2272 exact reconstruction coefficients, dual projector identities, and provable finite scale bounds. Complex floating decimal trigonometry proposes rational nodes only; every reported tensor identity, scale-band check and product norm comparison then uses exact rational real/imaginary arithmetic. No publication.

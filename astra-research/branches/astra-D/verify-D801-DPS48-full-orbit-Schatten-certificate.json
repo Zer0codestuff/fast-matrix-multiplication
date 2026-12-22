@@ -1,0 +1,38 @@
+{
+  "Frobenius_squared_Phi_exact": "512",
+  "rank48_cohorts": {
+    "1": 32,
+    "2": 16
+  },
+  "rank2_legs_A_B_squared_singular_ratio": "3:1",
+  "rank2_C_squared_singular_ratio": "1:1",
+  "scope": "Frobenius p=2, all positive kappa, unrestricted physical real/complex gauge",
+  "full_Brent_equations": 4096,
+  "cohort_projector_both_sides": {
+    "(1, 0)": 32,
+    "(1, 1)": 32,
+    "(1, 2)": 32,
+    "(2, 0)": 16,
+    "(2, 1)": 16,
+    "(2, 2)": 16
+  },
+  "rank_one_ray_graphs": [
+    {
+      "connected": 32,
+      "span": 4,
+      "nonzero_dual_pairings": 640
+    },
+    {
+      "connected": 32,
+      "span": 4,
+      "nonzero_dual_pairings": 640
+    },
+    {
+      "connected": 32,
+      "span": 4,
+      "nonzero_dual_pairings": 640
+    }
+  ],
+  "comparison_Frobenius_W2_Strassen_square": "40000/81",
+  "conclusion": "DPS full gauge exact minimum 512 for Phi2,2; maximum atom weight 4 instead of 8 for balanced Strassen\u00b2."
+}

@@ -1,0 +1,35 @@
+# C915 · Wider affine masks in every fixed positive data characteristic
+
+**Candidate transfer, not a new dense result.** For either prime label characteristic $\ell_0=2,3$, all sufficiently large $m$, and $Q=\ell_0^m$, the masked affine-plane product at width $1\le w\le Q^{1/1400}$ has leading $Q^3$ ordered data products with a negative-power overhead over every associative unital data ring of **fixed positive characteristic**. If the data characteristic is a fixed power of the label prime (including the prime itself), the range extends to $w\le Q^{1/1200}$. These are exact prime-subring gates, not necessarily signed ternary at composite or odd characteristic, and no total arithmetic/time claim. B's independently audited $Q^{1/2500}$ result still applies to every data ring with signed ternary coefficients.
+
+Inputs: B's refined binary/ternary inverse-fibre tower (same valid genus choices and distance, change rate only where indicated), C903's prime-power trace tape, C899's literal bank mechanism and B's staged embedding into an unrelated private label field. Distinguish the label field used to choose physical incidences, the private tape's parameter field, and the ring in which data are multiplied. In mixed fixed composite characteristic the separate prime-power circuits can be combined gate by gate modulo the fixed characteristic via CRT after zero padding, preserving the worst component count.
+
+## Bank counting, no hidden use of symmetric binary offsets
+
+Keep label code dimension d, matching size $k=\ell_0^d$, and one fixed additive basis of $V$ for all matchings. The trace tape width cap can be $k^\beta$ for any fixed $\beta<1$, by taking the finite parameter R large enough in C903; the number of helpers is $O(k^{1-\delta})$ for some $\delta>0$ depending on this choice. If private and physical label prime agree, choose d in the admissible progression $d=Ra$, $p\nmid Ra$; that changes d by only $O(R)$ and never changes the limiting rates below. Assign the $k$ slots by one additive isomorphism $V\to F_k$ used for each coset as already done in C905.
+
+For fixed endpoints of a crossing pair, $c$ the difference of the two assigned private labels and $u$ the evaluation parameter shifted by the first label, the two entire gate factors depend only on $(c,u)$ and those two physical endpoints. The helper choice and the matching's coset representative do not enter these factors. With unrelated private prime $p$, first encode the digits of the fixed basis of V in $F_p$ (use binary tuples $00,01,10$ for ternary digits in F2) and then use B's constant number of globally chosen collision-removal stages. The private tape evaluation field has size $q'\asymp k^\lambda$, for $\lambda>1$ arbitrarily close to one, chosen after the helper shadow exponent so that $\lambda(1-\delta)<1$. Each stage uses its fixed labelled target subset plus its two helper sets only; across stages private size is $k+O(k^{1-\eta_0})$ by the stage count and the shadow, and the field's trace supports $w\le k^{.98}$ by choosing R large (this also works in the aligned-prime case). For a fixed physical difference vector with t nonzero digits, the number of possible private differences arising from this physical difference is at most $B_0^t$: $B_0=2$ for binary physical labels (sign of changing a bit), and $B_0=3$ for ternary physical labels (bound includes the binary-tuple encoding). The stage map is linear on the encoded vectors, so cannot increase the number.
+
+For binary physical labels B uses the nonsymmetric intercept, so physical offset is $\zeta=(v_j-v_i)v_j$. It does not in general determine the difference $v_j-v_i$. However, count **joint pairs** (offset, difference), not their Cartesian product. For each fixed $\Delta v\ne0$, the number of possible offsets is at most k, one for each $v_j$. Thus weighted count over all offsets and stage-relative labels, with constant stage factor suppressed, is at most $k(1+B_0)^d$. Include at most $q'$ shifted evaluation parameters per entry to get a bank excess no larger than
+$$
+     O\!\left(q'\,k\,3^d\,|S|/|M|\right)
+     \quad\text{for unrelated prime and binary physical labels}.
+$$
+When primes align there is just one possible private difference per physical difference and $q'=k$, giving $O(k^3 |S|/|M|)$, same as the signed RS tape's old bank estimate but at nearly double width. The estimate includes offset zero; no division by the offset and no assumption that the crossing physical pair is off-mask.
+
+For ternary physical labels B's symmetric intercept gives $\zeta=(\Delta v)^2/2$, independent of the two v individually. Hence summing over nonzero differences bounds the weighted number of (offset, relative label) by $(1+2B_0)^d\le7^d$, no extra k. The relative bank excess is at most
+$$
+    O\!\left(q'\,7^d\,|S|/|M|\right)
+    \quad\text{for unrelated prime and ternary physical labels}.
+$$
+Aligned prime has at most two physical differences per offset and at most one label per difference, giving $O(k^2|S|/|M|)$. These prices use C910 §3's $Q^3/|M|$ physical pairs per fixed projected type and offset, not the prior full-type normalization. Only used bank keys need evaluation; the estimates count even unused keys.
+
+## Constants and field scopes
+
+Let $\lambda$ be sufficiently close to 1 after choosing R and the fixed data prime power, e.g. less than 1.01 in addition to the shadow condition. The rank overhang's private and bank exponents may depend on the fixed data characteristic. Choose $d$ with the indicated rate up to $O(R)$ loss.
+
+- **Binary label, arbitrary fixed positive data characteristic:** keep $n=\lfloor.7g\rfloor$, $g>4m/315$, and distance $.3n$. Rate $d/n=.086+O(1/n)$ is below the available GV rate .1187. Type density exponent is $1.2-H_2(.3)>.3187$ up to rounding. The bank exponent $(\lambda+1+\log_2 3)d$ is at most $.310 n$ for $\lambda<1.01$. The private width's exponent is eventually greater than $.98\cdot .086\cdot .7\cdot4/315=.00074915\ldots>1/1400$, with fixed margins.
+- **Ternary label, arbitrary fixed positive data characteristic:** keep $n=2g$, $g>m/676$ and distance $n/4$, rate $d/n=.25+O(1/n)$ below the available rate .330. Type exponent $1.5-(5/4)\log_3 2>.711$; bank exponent $(\lambda+\log_3 7)d<.696n$ for $\lambda<1.01$. Private width exponent $\ge .98\cdot .25\cdot2/676-o(1)=.00072485\ldots>1/1400$.
+- **Equal label/data prime:** use B's original rates .1 binary and .3 ternary; with aligned bank factors $k^3$, $k^2$ respectively there is still strict bank slack. Binary $d/m\ge .1\cdot .7\cdot 4/315-o(1)$ and ternary $d/m\ge .6/676-o(1)$; multiplying either by .98 exceeds $1/1200$. The private label field has size exactly k rather than $q'$.
+
+Private rank is $(k+O(k^{1-\eta_0}))$ per disjoint matching of size k and the counted total bank is $O(Q^{3-\eta_1})$. Thus both errors are negative powers for each fixed field/ring family; width one may use the trivial $Q^3$ formula. Read no characteristic-zero extension into this argument: the trace coefficients and helper invertibility are over a fixed prime-power ring, not an interpolation with uniformly bounded integer coefficients.

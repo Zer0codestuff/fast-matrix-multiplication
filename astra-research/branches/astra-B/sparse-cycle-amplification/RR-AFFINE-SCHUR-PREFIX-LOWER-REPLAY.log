@@ -1,0 +1,105 @@
+{
+  "prefix_controls": [
+    {
+      "field_order": 3,
+      "pilot_family": 81,
+      "image_ranks": [
+        0,
+        8,
+        12,
+        12,
+        12
+      ],
+      "increments": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "tangent_product_memberships": 1620,
+      "skew_rank": 32,
+      "prefix_skew_lower_bounds": [
+        24,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "field_order": 4,
+      "pilot_family": 256,
+      "image_ranks": [
+        0,
+        8,
+        12,
+        12,
+        12
+      ],
+      "increments": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "tangent_product_memberships": 5120,
+      "skew_rank": 32,
+      "prefix_skew_lower_bounds": [
+        24,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "field_order": 5,
+      "pilot_family": 625,
+      "image_ranks": [
+        0,
+        8,
+        12,
+        12,
+        12
+      ],
+      "increments": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "tangent_product_memberships": 12500,
+      "skew_rank": 32,
+      "prefix_skew_lower_bounds": [
+        24,
+        32,
+        32,
+        32
+      ]
+    }
+  ],
+  "lane_controls": [
+    {
+      "field_order": 3,
+      "width": 2,
+      "general_position_solution_dim": 1,
+      "one_zero_last_coordinate_mutant_dim": 2
+    },
+    {
+      "field_order": 4,
+      "width": 3,
+      "general_position_solution_dim": 1,
+      "one_zero_last_coordinate_mutant_dim": 2
+    },
+    {
+      "field_order": 5,
+      "width": 4,
+      "general_position_solution_dim": 1,
+      "one_zero_last_coordinate_mutant_dim": 2
+    },
+    {
+      "field_order": 4,
+      "width": 5,
+      "general_position_solution_dim": 1,
+      "one_zero_last_coordinate_mutant_dim": 2
+    }
+  ]
+}

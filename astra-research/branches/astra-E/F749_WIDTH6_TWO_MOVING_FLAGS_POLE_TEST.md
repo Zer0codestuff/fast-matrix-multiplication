@@ -1,0 +1,29 @@
+# F749. Width-six paired equality rejects every first-order moving-flag saturation
+
+Private partial consequence of F747 and the width-six splitting independently obtained in C983. This is not a proof of border rank 19. It rules out a class of individual Laurent degenerations, not all secant approaches.
+
+## Set-up and split kernels
+
+Suppose a geometric 18-term degeneration of the full tensor ⟨2,2,6⟩ exists, and use the simultaneous limiting normalized quotients E_L,E_R of O_D^6 from F747, D=P¹×P¹. Their kernels K_L,K_R are locally free because both F747 inequalities are equalities: c₁(E_L)=c₁(E_R)=(3,3), c₂(K_L*)=c₂(K_R*)=0, and length(K_i**/K_i)=0. The bundles K_i* are generically generated. Thus each is O² ⊕ O(3,3). To see this, saturate a nonzero section and induct as in F747. If its line subbundle has effective determinant A and the quotient hull effective determinant B, A+B=(3,3). Equality forces A·B=0, no punctual discrepancy and quotient second Chern class zero. In the effective cone of P¹×P¹, since A+B has both degrees positive, A·B=0 implies A=0 or B=0. If B=0, a generically generated bundle of trivial determinant is trivial by taking a set of generically independent global sections (their determinant never vanishes). Induction in the other case and H¹(O(±3,±3))=H¹(O)=0 split all extensions.
+
+Write the width spaces as W,W*, with their natural pairing. The constant summands in K_L and K_R give two fixed 2-spaces U_L⊂W and U_R⊂W*. Their inclusion maps have independent constant columns, as each kernel is generically injective. The normalized codimension-one analysis of F747 §4 identifies one kernel generically with the annihilator of the other, via the actual restriction map from W* to K_L*. So U_L⊂U_R^⊥, and the moving summands lie in a central paired 2-space
+```
+Z = U_R^⊥/U_L,    Z* = U_L^⊥/U_R.
+```
+The left moving line in Z at (u,v) is given by two bihomogeneous forms of bidegree (3,3), after taking any constant splitting. Strip off their common factor: the primitive pair f(u,v),g(u,v) has some bidegree (α,β), with 0≤α,β≤3 and no common nonconstant factor. The corresponding right line in Z* is given by (−g,f) in dual coordinates, because the two are orthogonal at the generic point. If α>0 the primitive pencil varies along a generic first-factor fiber (u varies), and if β>0 it varies along a generic second-factor fiber. Otherwise the ratio would live in one function-field factor and cancellation of the common divisor would have removed the degree in the other. The excluded case (α,β)=(0,0) means both saturations are constant rank-three subspaces and their sole possibly nonzero divisorial torsion has full bidegree (3,3).
+
+## How limits of individual factors enter these lines
+
+Normalize the A,B,C factors of each individual term to be primitive over the DVR, and put the remaining exponent and scalar into the term coefficient; let a_i^0,b_i^0,c_i^0 be their nonzero limits. The special total image subsheaves contain the images of every limiting rank-one wedge (without the scalar term coefficient). Indeed each primitive rank-one image maps to zero in the relevant flat quotient over the field of fractions; its global composite is zero by flatness over the DVR, and then specializes. At a generic rank-one center p=(u,v)∈D, the left normalization of the cokernel coordinate evaluates the physical c_i^0 directly against u and leaves the W vector; the other two wedge coordinates fill a fixed 2-dimensional quotient. In particular its span is exactly the line of c_i^0(u), unless that vector is zero. For the wedge part to span it suffices a_i^0∉u⊗V: the 2-form specifying the missing output wedge on Q has kernel (u⊗V)/⟨u⊗v⟩. The latter exclusion holds for generic u for any fixed nonzero a_i^0. The dual side exchanges u,v, giving the complementary statement for b_i^0(v). Therefore
+```
+c_i^0(u) ∈ K_L(u,v),       b_i^0(v) ∈ K_R(u,v)
+```
+at generic (u,v). In particular all these coefficients lie in U_R^⊥ and U_L^⊥ respectively, so central projections agree with quotient to Z,Z*.
+
+If α,β>0, varying the other coordinate shows that the central projection of every c_i^0 and b_i^0 is zero. If α>0,β=0, then varying u shows every central b_i^0 is zero. Every central c_i^0 is a linear-vector section of Z⊗O(1) over u, lying on the primitive pair (f,g). Because f,g are coprime binary forms of degree α, it is zero when α≥2 and lies in the same fixed one-dimensional k-linear span in the full leg of dimension 4 when α=1. The proof is literal divisibility: g c_1=f c_2 forces c_1=f h and c_2=g h with h homogeneous of degree 1−α. Analogously for α=0,β>0 with the roles exchanged.
+
+## Pole exclusion and boundary
+
+Choose width splittings realizing the central paired Z,Z*. Restrict M to this width-2 factor; it remains exactly the full ⟨2,2,2⟩ tensor. If either side had the possible common one-dimensional limiting central span, quotient out that line in its leg. The resulting tensor is still nonzero (the tensor before that quotient is concise). For every normalized rank-one summand the two selected legs now both vanish mod ε. If its scalar coefficient had valuation at least −1, the term after restriction is divisible by ε and contributes zero to the tensor limit. Contradiction.
+
+Thus an 18-term width-six degeneration with every scalar pole at most one **must** have the constant pair of saturated kernels, with (3,3) full divisorial torsion; otherwise the maximum term pole is at least two in every such term normalization. In particular the torsion-free construction allowed by the single Quot classes and C983 cannot be approached by any first-order 18-term Laurent tape. This is a fixed-DVR valuation statement, not an obstruction to degree two, arbitrary poles or ramification; the constant/torsion case is not ruled out. No aspect of the width-four proof relies on this delta.

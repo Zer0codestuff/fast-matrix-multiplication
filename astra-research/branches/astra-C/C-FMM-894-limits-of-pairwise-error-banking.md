@@ -1,0 +1,38 @@
+# C894 · Three barriers of the independent matching / pair-bank architecture
+
+Derived from C892–C893 while their reports are under audit. These are restrictions on a specific architecture, **not rank lower bounds on matrix multiplication**. They identify what would have to change to pass the next structural ceiling.
+
+## 1. Affine lane assignment is essentially size-optimal under pairwise unique sharing
+
+Consider k matching positions. Each chooses \(r=w-1\) different shared gates, and each other position shares at most one gate with it. If there are \(M\) shared gates, each unordered pair of gate indices can occur in the bank set of at most one position. Therefore
+\[
+              k\binom r2\le\binom M2 .
+\]
+In particular \(M\ge\sqrt{k r(r-1)}\). C892's affine-function labeling uses \(M=r\sqrt k\) for square k and r up to \(\sqrt k\), so for growing w this is tight to leading order under the unique-sharing model. Replacing the affine code by another packing under the same overlap-at-most-one rule cannot change the necessary overhead scale \(w/\sqrt k\).
+
+## 2. A per-physical-pair replacement of the dense monomial bank cannot remove its w² order
+
+Fix any particular C892 matching, and an ordered crossing physical pair \((L_j,Q_h)\), \(j\ne h\). Among its \(r\) lane axes, there are at least \(r-1=w-2\) where the two affine words disagree. For any ordered pair of distinct such axes \(p,q\), there is a unique affine word \(i\) taking j's value at p and h's value at q (two distinct argument labels, hence unique slope and intercept). It differs from j and h because both axes are disagreement axes. That output then has \(p_i(j)=p\), \(p_i(h)=q\), and no common shared lane on this physical pair: unique intersections with j and h are at different axes. Its restriction to these two physical vertices is exactly the signed single monomial \(A_{j,p}B_{h,q}\) before correction. Different ordered pairs \(p,q\) give different target positions \(i\), since a word distinct from j,h has at most one common axis with each. Thus the **output flattening restricted to this crossing pair and these outputs** has rank at least \((w-2)(w-3)\) over any field. For a bank required to provide the corrections from this physical pair alone, its isolated rank cost is therefore \(\Omega(w^2)\), not just an artifact of using one gate per ordered monomial. If errors from multiple physical pairs are allowed to mix in new products this argument does not add their lower bounds and does not apply to that regime.
+
+## 3. Crossing pool has a universal triple-counting lower bound in the binary coset geometry
+
+Suppose \(G=\mathbb F_2^L\) of size N and a size-k affine-coset matching scheme chooses one subgroup \(H_t\) of size k for every difference t. Let \(S=\bigcup_t(t+(H_t\setminus\{0\}))\) be the actual union of cross differences (not a potentially overbilled superset). For each t, the \(k-1\) candidates \(t+h\) contain \((k-1)(k-2)/6\) unordered triples of distinct labels \(x,y,z\) with \(x+y+z=t\): choose distinct nonzero \(h_1,h_2\), and \(h_3=h_1+h_2\). The families of these unordered triples are disjoint for different t, since a triple has a unique sum. Therefore
+\[
+              \binom{|S|}{3}\ \ge\ N\,(k-1)(k-2)/6,
+       \qquad |S|/N\ \ge\ ((k-1)(k-2)/N^2)^{1/3}.
+\]
+Each realized cross difference appears at **every** row, because for fixed t and nonzero \(\delta\in H_t\), the row a and row \(a+\delta\) belong to the same coset, regardless of a. Thus every pair of difference in S is actually used. This observation excludes a simple way to evade the density lower bound by charging only realized physical coordinates.
+
+**Consequence for the restricted C892 matching tape plus isolated per-pair banking at growing w:** To achieve a total \(N^2+o(N^2)\) with separate private, shared, and correction gates, the first barrier requires \(w/\sqrt k=o(1)\), and the last two require \(w^2(k/N)^{2/3}=o(1)\). In particular \(w^2=o(k)\) and \(w^3 k=o(N)\) give \(w^5=o(N)\). So this architecture cannot attain polynomial inner exponent \(\alpha\ge1/5\) at leading 1, even with an optimally chosen binary crossing geometry. The present C893 \(\alpha<.10375\ldots\) is below that ceiling. This upper ceiling does **not** preclude improvements by cross-pair coupled corrections, a more general label group, variable lengths, unequal or overlapping matchings, non-bilinear algorithms, or any unrelated multiplication method. The additions in particular are outside this barrier.
+
+## 4. Stronger binary geometry bound by multilinear interpolation: .113546… ceiling
+
+Let \(N=2^L,k=2^d\), still with a complete punctured \(d\)-plane through every t, all noncenter points in S. Then
+\[
+                        |S|\ \ge\ \sum_{j=0}^{d-1}\binom L j.
+\]
+Indeed, view multilinear polynomials of total degree <d in L variables over F2 as functions on \(G=\mathbb F_2^L\); evaluation on all of G is injective by the ordinary Boolean monomial basis. If such a polynomial is zero on S, restrict to any chosen affine plane \(t+H_t\) by an affine isomorphism from F2^d taking the origin to t. The degree cannot increase, including upon reducing all powers \(x_i^2=x_i\). On that plane the function vanishes except possibly at the origin. A nonzero such function is \(\prod_i(1+x_i)\), whose unique multilinear representative has degree exactly d. Thus it is zero at t. This holds for every t, so evaluation on S is injective on the original degree-<d space and gives the dimension bound. This is the binary affine-subspace form of the standard Nikodym/Alon–Füredi polynomial method; see [Alon–Füredi, Covering the cube by affine hyperplanes](https://doi.org/10.1006/eujc.1993.1011) for the corresponding punctured-grid degree principle.
+
+For C892's affine-function tape, \(w\le\sqrt{k}+1\) in the first place; hence \(w=N^\alpha\) requires \(d/L\ge2\alpha-o(1)\), **even if identical shared gates are memoized globally**. Every C892 private gate is unique globally because its input factors contain the designated own-row and own-column lane \(w\) and no other lane \(w\) labels; different desired outputs have different such pairs. These N² gates cannot supply the restricted per-pair cross-bank flattening from §2: if a private gate is supported on only one physical pair, both strands use exclusively lane \(w\), whereas the flattening lower bound involves only lower lanes. Private gates supported on more than one pair are not pair-local banks by definition. Thus the architecture still pays at least the N² private gates plus \(\Omega(N |S|\,w²)\) additional pair-local products regardless of any sharing among the nonprivate gates.
+
+If \(d/L\) reaches 1/2 then the polynomial bound makes \(|S|/N\) bounded below on that subsequence (more generally the exponent is already 0 as d/L approaches 1/2). Otherwise its exponent lower at \(d/L=\gamma<1/2\) is \(2^{(H_2(\gamma)-1-o(1))L}\). Therefore \(H_2(2\alpha)+2\alpha>1\) is impossible at leading 1 with this binary architecture. The unique solution in (0,1/4) is \(\alpha_*=0.1135460976\ldots\). We do not exclude the equality exponent. C893 attains \(.10375937\ldots\) from below, leaving an exponent gap under .00979 in this **specific** model. The same geometry bound alone, including nonlinear choice of the subspace \(H_t\) at each t, is unconditional; the exponent ceiling also needs the affine-word widths and isolated physical-pair banks. It is not a barrier to globally coupled error corrections. A better erasure code could potentially narrow the gap: for C893 the density of S is exactly the maximum-likelihood decoding ambiguity probability on the binary erasure channel with erasure probability 1/2. No better code is claimed here.

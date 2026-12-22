@@ -1,0 +1,9 @@
+span 358
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1443_rank_two_projected_quadrics.py", line 76, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1443_rank_two_projected_quadrics.py", line 47, in main
+    for j in a:P1.append(save(X0[j]))
+                              ~~^^^
+TypeError: list indices must be integers or slices, not tuple

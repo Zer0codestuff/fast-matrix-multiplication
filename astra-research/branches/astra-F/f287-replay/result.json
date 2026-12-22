@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "literal_01_entries": 283583,
+  "factor_derivative_checks": 50,
+  "generator_indices": 57,
+  "exact_local_tapes": [
+    {
+      "p": 2,
+      "e": 2,
+      "raw": "0",
+      "depth": 0,
+      "selected_j": 1,
+      "zero_count": 1,
+      "large_residues": 0,
+      "checks": 4
+    },
+    {
+      "p": 2,
+      "e": 4,
+      "raw": "1",
+      "depth": 1,
+      "selected_j": 1,
+      "zero_count": 3,
+      "large_residues": 2,
+      "checks": 16
+    },
+    {
+      "p": 2,
+      "e": 8,
+      "raw": "6",
+      "depth": 6,
+      "selected_j": 3,
+      "zero_count": 7,
+      "large_residues": 2,
+      "checks": 64
+    }
+  ],
+  "d7_depth_examples": [
+    2,
+    6,
+    9,
+    13,
+    16
+  ]
+}

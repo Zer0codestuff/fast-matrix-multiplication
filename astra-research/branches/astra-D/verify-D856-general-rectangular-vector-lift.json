@@ -1,0 +1,165 @@
+{
+  "rectangular_format": [
+    2,
+    3,
+    2
+  ],
+  "term_count": 11,
+  "Brent_coefficients_per_fixture": 144,
+  "non_power_of_two_central_design": [
+    {
+      "s": 1,
+      "axis_probability": "13/40",
+      "basis_fourth_mass": "11/9",
+      "target_mass": "9/5"
+    },
+    {
+      "s": 4,
+      "axis_probability": "85/679",
+      "basis_fourth_mass": "11/9",
+      "target_mass": "18/7"
+    },
+    {
+      "s": 16,
+      "axis_probability": "373/10525",
+      "basis_fourth_mass": "11/9",
+      "target_mass": "72/25"
+    }
+  ],
+  "both_transition_signs": [
+    {
+      "fixture": "ordinary_block_split",
+      "Phi": "36",
+      "Psi": "24",
+      "coupled_inequality_fixtures": [
+        {
+          "s": 1,
+          "A": "1",
+          "B": "2/3",
+          "signed_T_to_P": "+",
+          "T_weight": "9/5",
+          "test_lower_mass": "4/5",
+          "test_upper_mass": "149/50",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 4,
+          "A": "1",
+          "B": "2/3",
+          "signed_T_to_P": "+",
+          "T_weight": "36/77",
+          "test_lower_mass": "76/77",
+          "test_upper_mass": "611/539",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 16,
+          "A": "1",
+          "B": "2/3",
+          "signed_T_to_P": "+",
+          "T_weight": "144/1175",
+          "test_lower_mass": "1174/1175",
+          "test_upper_mass": "1393297/1380625",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 64,
+          "A": "1",
+          "B": "2/3",
+          "signed_T_to_P": "+",
+          "T_weight": "576/18527",
+          "test_lower_mass": "18526/18527",
+          "test_upper_mass": "343452481/343249729",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 256,
+          "A": "1",
+          "B": "2/3",
+          "signed_T_to_P": "+",
+          "T_weight": "2304/295295",
+          "test_lower_mass": "295294/295295",
+          "test_upper_mass": "7927489187/7927194275",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 1024,
+          "A": "1",
+          "B": "2/3",
+          "signed_T_to_P": "+",
+          "T_weight": "9216/4720127",
+          "test_lower_mass": "4720126/4720127",
+          "test_upper_mass": "22279650800641/22279598896129",
+          "lower_lyapunov_valid": true
+        }
+      ]
+    },
+    {
+      "fixture": "anisotropic_central_gauge",
+      "Phi": "199683/128",
+      "Psi": "24",
+      "coupled_inequality_fixtures": [
+        {
+          "s": 1,
+          "A": "22187/512",
+          "B": "2/3",
+          "signed_T_to_P": "-",
+          "T_weight": "380934/327685",
+          "test_lower_mass": "-19883/640",
+          "test_upper_mass": "66049/1280",
+          "lower_lyapunov_valid": false
+        },
+        {
+          "s": 4,
+          "A": "22187/512",
+          "B": "2/3",
+          "signed_T_to_P": "-",
+          "T_weight": "1523736/5046349",
+          "test_lower_mass": "17268653/433664",
+          "test_upper_mass": "864781/19712",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 16,
+          "A": "22187/512",
+          "B": "2/3",
+          "signed_T_to_P": "-",
+          "T_weight": "6094944/77005975",
+          "test_lower_mass": "1219182131/28275200",
+          "test_upper_mass": "3261361/75200",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 64,
+          "A": "22187/512",
+          "B": "2/3",
+          "signed_T_to_P": "-",
+          "T_weight": "24379776/1214203999",
+          "test_lower_mass": "498952351884485227/11517725434610176",
+          "test_upper_mass": "12846241/296432",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 256,
+          "A": "22187/512",
+          "B": "2/3",
+          "signed_T_to_P": "-",
+          "T_weight": "97519104/19352748415",
+          "test_lower_mass": "9753161015160915607/225074012286323200",
+          "test_upper_mass": "51185401/1181180",
+          "lower_lyapunov_valid": true
+        },
+        {
+          "s": 1024,
+          "A": "22187/512",
+          "B": "2/3",
+          "signed_T_to_P": "-",
+          "T_weight": "390076416/309342963199",
+          "test_lower_mass": "32396043337420916609707/747590693302070411776",
+          "test_upper_mass": "204541951/4720127",
+          "lower_lyapunov_valid": true
+        }
+      ]
+    }
+  ]
+}

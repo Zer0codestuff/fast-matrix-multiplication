@@ -1,0 +1,70 @@
+[
+  {
+    "file": "hybrid-q5-0-m1237.json.gz",
+    "sha": "92ba20795ae32bf1de3d2fa2192cfaec7690f56f3c846552a8e3d649749531d8",
+    "n": 12,
+    "rank": 1237,
+    "integer_ordered_coefficients": 2985984,
+    "nonzero_updates": 37624,
+    "no_wrap_bound": 1346,
+    "mismatches": 0,
+    "accumulator_bytes": 165888,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 339,
+        "corrections": 139,
+        "ordinary_boxes": 0
+      },
+      "base_parts": [
+        634,
+        339,
+        139,
+        0
+      ],
+      "low_core": 125,
+      "core_source": {
+        "type": "classical"
+      },
+      "q": 5,
+      "g": 2,
+      "tail_swap": true,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": false
+    }
+  },
+  {
+    "file": "hybrid-q5-1-m1234.json.gz",
+    "sha": "e42685ba0005fcee5110d9e5d473bc50d70b8410ddb553a596d92e5a165d6f5d",
+    "n": 12,
+    "rank": 1234,
+    "integer_ordered_coefficients": 2985984,
+    "nonzero_updates": 37510,
+    "no_wrap_bound": 1327,
+    "mismatches": 0,
+    "accumulator_bytes": 165888,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 293,
+        "corrections": 139,
+        "ordinary_boxes": 43
+      },
+      "base_parts": [
+        634,
+        293,
+        139,
+        43
+      ],
+      "low_core": 125,
+      "core_source": {
+        "type": "classical"
+      },
+      "q": 5,
+      "g": 2,
+      "tail_swap": true,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": true
+    }
+  }
+]

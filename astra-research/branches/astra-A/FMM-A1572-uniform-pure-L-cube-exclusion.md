@@ -1,0 +1,18 @@
+# A1572 | Every pure boundary cube shift has rank at least 14; the entirely aligned completion is impossible
+
+Let C be the rank-14 inner tensor of the active 21-product core of the 6³ rank-153 formula (A1463), in its A1527 coordinates where L_A,L_B,L_C are e8. **For every t≠0 in the algebraic closure of Q, the tensor C+t L_A L_B L_C has geometric border rank ≥14.** At t=0 its exact rank is 14 from A1463; no border assertion is made for t=0. Thus the exact rank is ≥14 uniformly in t. This rules out the entire A1463 rank-14 completion chart in which all three a_h lie on their L_h lines, with arbitrary exterior parameters δ_h. This is a local chart exclusion, not a 152-term algorithm or a global lower bound.
+
+## Certificate
+
+1. Use the two explicit rational contraction quadruples in A1570. Their reference slices annihilate L_A and have determinants -4608 and 192, respectively. They stay invertible for every t, and the normalization is independent of t. For each quadruple, the ternary octic F_t(p,q,r) is the corresponding 8-minor of the linear combination of three normalized commutators. The balanced product test (A1553/A1566) says F_t must vanish or factor as a product of two quartics if the geometric border rank is at most 13, since the slice dimension is 9 and the excess is 4.
+2. In both tests F_t=t (F_0+t F_1) after uniform scaling by a nonzero rational, verified directly as a polynomial of four variables. (Here F_0,F_1 label the two nonzero coefficient levels after dividing by t.) For t≠0, the factorization condition passes to F_0+t F_1. In degree 14 its derivative Macaulay matrix must have rank at most 104: the derivative ideal lies in (G,H) and two spaces of 66 multiples overlap in at least the 28 multiples of the product. If the octic vanishes, rank is zero.
+3. For each test take the explicit 105×105 submatrix A+tB of that Macaulay matrix. Exact rational coranks of A are 2 and 2, so t² divides both determinants. The exact ranks of B are 80 and 86 (degree upper bounds). Independent polynomial replay uses rational integer-polynomial interpolation at 0..rank(B), an extra unused exact point, plus Lagrange interpolation modulo 1009 at 0..105 and three further unused modular evaluations. The characteristic-zero determinants have exact degrees 76 and 84; their actual coefficients are stored in the replay result. After division by t² their **characteristic-zero gcd is 1**. Therefore the two 105×105 minors cannot both vanish for any nonzero algebraic t, proving the assertion. This does not depend on assuming that mod-1009 absolute irreducibility transfers.
+
+## Consequence for the completion
+
+Suppose rank(U)≤14 and put a_h=τ_h L_h in the A1534 necessary rank-drop pencil. For every λ≠−δ_B the rank≤13 pencil member is precisely C+t(λ)L_A L_B L_C. The certified exact rank≥14 for every scalar t contradicts even one allowed λ. No restriction on τ or δ was needed. More particularly, two consecutive aligned a_A,a_B already contradict the same result at λ=0 when δ_B≠0; the third perturbation a_C is then arbitrary. By rotation this holds for each consecutive aligned pair with the connecting nonzero exterior parameter. The case of two aligned directions and δ_B=0 is not covered.
+
+Artifacts in this branch:
+- FMM-A1570-pure-L-cube-Macaulay-local-timezero-result.json contains the exact sample vectors, row/column selectors and modular determinant data.
+- fmm_a1572_pure_cube_absolute_replay.py reconstructs minors by a direct four-variable determinant, Macaulay rows by coefficient lookups, and does exact characteristic-zero interpolation.
+- FMM-A1572-pure-L-cube-independent-replay-result.json contains all coefficients, modular holdouts and the exact gcd.

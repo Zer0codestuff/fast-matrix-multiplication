@@ -1,0 +1,33 @@
+candidate 1248 0 2530 None cse
+candidate 1248 0 2330 None forest
+candidate 1248 0 2204 None two parents
+candidate 1248 0 2527 (1, 1, 1) cse
+candidate 1248 0 2389 (1, 1, 1) forest
+candidate 1248 0 2269 (1, 1, 1) two parents
+candidate 1248 0 2500 (1, 3, 2) cse
+candidate 1248 0 2401 (1, 3, 2) forest
+candidate 1248 0 2238 (1, 3, 2) two parents
+candidate 1248 1 5692 None cse
+candidate 1248 1 4012 None forest
+candidate 1248 1 4062 None two parents
+candidate 1248 1 5789 (1, 1, 1) cse
+candidate 1248 1 5148 (1, 1, 1) forest
+candidate 1248 1 5103 (1, 1, 1) two parents
+candidate 1248 1 5811 (1, 3, 2) cse
+candidate 1248 1 4695 (1, 3, 2) forest
+candidate 1248 1 4764 (1, 3, 2) two parents
+candidate 1248 2 4183 None cse
+candidate 1248 2 3613 None forest
+candidate 1248 2 3668 None two parents
+candidate 1248 2 4116 (1, 1, 1) cse
+candidate 1248 2 3807 (1, 1, 1) forest
+candidate 1248 2 3779 (1, 1, 1) two parents
+candidate 1248 2 4083 (1, 3, 2) cse
+candidate 1248 2 3749 (1, 3, 2) forest
+candidate 1248 2 3713 (1, 3, 2) two parents
+verified {'shape': (8, 16, 16), 'products': 1248, 'add_sub_by_stage': [2204, 4012, 3613], 'add_sub_total': 9829, 'exact_M2Z_fixtures': 6, 'termwise_match': 1248, 'extra_physical_sign_gates': 0, 'source': ['known/section4/2x4x4-r26-perminov_cr92_cn130_ZT_reduced-8dabbe0.json', '312a1df20bdeadfa028686db21a9a0b5c38dcf2af683718e983e7ce0b109f6d7', '9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9'], 'compiler_recipe': [[None, 'two parents'], [None, 'forest'], [None, 'forest']], 'artifact': 'addition-schedule-8x16x16-rank1248.json.gz', 'SHA256': 'c79a0a66357ae88699e594195f57c3df403314c077d17afa8d61c2d09ef030c2'}
+public CSE 1254 0 1765 {'transpose': True, 'mode': 1, 'weight': 2, 'normalize': 1}
+public CSE 1254 1 2413 {'transpose': True, 'mode': 1, 'weight': 2, 'normalize': 1}
+public CSE 1254 2 2912 {'transpose': False, 'mode': 1, 'weight': 2, 'normalize': 1}
+verified {'shape': [8, 16, 16], 'products': 1254, 'add_sub_by_stage': [1765, 2413, 2912], 'add_sub_total': 7090, 'exact_M2Z_fixtures': 6, 'termwise_match': 1254, 'extra_physical_sign_gates': 0, 'source': ['8x16x16_m1254_ZT.json', '0a1c0a0768e3709d34149df50cdd9874c293f7a55de6494a286612cc3a2e3a62'], 'compiler_recipe': [{'transpose': True, 'mode': 1, 'weight': 2, 'normalize': 1}, {'transpose': True, 'mode': 1, 'weight': 2, 'normalize': 1}, {'transpose': False, 'mode': 1, 'weight': 2, 'normalize': 1}], 'artifact': 'addition-schedule-8x16x16-rank1254.json.gz', 'SHA256': '29a22d5fb66a2c7b54de9285b398090b662a30bf1611371e6a5604e11f2be3ac'}
+/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-E/integral-rectangular/cost-control-1254.json 0504eea60c10ac3c658c72f487a50bb4e2db2c2a90abd9d14a6e4396d38bff4a

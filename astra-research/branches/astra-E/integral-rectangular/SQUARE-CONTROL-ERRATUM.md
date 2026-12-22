@@ -1,0 +1,1 @@
+The optional square aside in the original rectangular README named 49×93 as the source of the 4,551 public control. That product is 4,557. The actual 4,551 baseline is the integer Pan doubled construction (651+3cdot1300), independently reproduced and verified in `../integral-square/`. This affects none of the rectangular tapes, arithmetic comparisons or pins.

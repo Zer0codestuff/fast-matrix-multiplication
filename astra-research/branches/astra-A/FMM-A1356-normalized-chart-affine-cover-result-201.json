@@ -1,0 +1,86 @@
+{
+  "h": 2,
+  "ab": [
+    0,
+    1
+  ],
+  "certificate": {
+    "status": "split",
+    "trace": [],
+    "polynomial": "2*u0 + 1",
+    "children": [
+      {
+        "status": "split",
+        "trace": [
+          [
+            "u0",
+            "-1/2"
+          ]
+        ],
+        "polynomial": "u2",
+        "children": [
+          {
+            "status": "split",
+            "trace": [
+              [
+                "u0",
+                "-1/2"
+              ],
+              [
+                "u2",
+                "0"
+              ]
+            ],
+            "polynomial": "u5",
+            "children": [
+              {
+                "status": "units",
+                "trace": [
+                  [
+                    "u0",
+                    "-1/2"
+                  ],
+                  [
+                    "u2",
+                    "0"
+                  ],
+                  [
+                    "u5",
+                    "0"
+                  ]
+                ],
+                "operations": [
+                  [
+                    "pivot",
+                    6,
+                    0,
+                    "2"
+                  ],
+                  [
+                    "pivot",
+                    39,
+                    3,
+                    "2"
+                  ],
+                  [
+                    "pivot",
+                    53,
+                    10,
+                    "-2"
+                  ],
+                  [
+                    "pivot",
+                    8,
+                    8,
+                    "-1"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "closed": true
+}

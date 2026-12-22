@@ -1,0 +1,63 @@
+{
+  "fixtures": [
+    {
+      "difference": [
+        "3/8",
+        "-5/16",
+        "7/32"
+      ],
+      "actual_unit_witness_flips": 30,
+      "maximum_displayed_factor_entry": "1",
+      "minimum_products": 8,
+      "tensor_nonzeros": 12
+    },
+    {
+      "difference": [
+        "57/64",
+        "-3/4",
+        "1/8",
+        "3/2"
+      ],
+      "actual_unit_witness_flips": 38,
+      "maximum_displayed_factor_entry": "3/2",
+      "minimum_products": 10,
+      "tensor_nonzeros": 16
+    },
+    {
+      "difference": [
+        "1/1208925819614629174706176",
+        "-3/32768",
+        "7/16"
+      ],
+      "actual_unit_witness_flips": 26,
+      "maximum_displayed_factor_entry": "1",
+      "minimum_products": 8,
+      "tensor_nonzeros": 12
+    },
+    {
+      "difference": [
+        "0",
+        "3/12554203470773361527671578846415332832204710888928069025792",
+        "1/16",
+        "-1023/1024"
+      ],
+      "actual_unit_witness_flips": 54,
+      "maximum_displayed_factor_entry": "1",
+      "minimum_products": 10,
+      "tensor_nonzeros": 13
+    },
+    {
+      "difference": [
+        "0",
+        "0",
+        "0"
+      ],
+      "actual_unit_witness_flips": 2,
+      "maximum_displayed_factor_entry": "1",
+      "minimum_products": 8,
+      "tensor_nonzeros": 8
+    }
+  ],
+  "total_literal_unit_witness_flips": 150,
+  "scope": "Fixture checks only the bounded dyadic shared-side lift, not the general D765 source proof."
+}

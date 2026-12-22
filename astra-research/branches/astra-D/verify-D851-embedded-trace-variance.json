@@ -1,0 +1,112 @@
+{
+  "Brent_coefficients": 4096,
+  "Phi": "512",
+  "Psi": "192",
+  "central_quartic_designs": [
+    {
+      "d": 4,
+      "axis_probability": "1/3",
+      "quartic_parity_types": 5,
+      "traceless_dimension": 9
+    },
+    {
+      "d": 16,
+      "axis_probability": "1/9",
+      "quartic_parity_types": 5,
+      "traceless_dimension": 135
+    },
+    {
+      "d": 64,
+      "axis_probability": "1/33",
+      "quartic_parity_types": 5,
+      "traceless_dimension": 2079
+    },
+    {
+      "d": 256,
+      "axis_probability": "1/129",
+      "quartic_parity_types": 5,
+      "traceless_dimension": 32895
+    },
+    {
+      "d": 1024,
+      "axis_probability": "1/513",
+      "quartic_parity_types": 5,
+      "traceless_dimension": 524799
+    }
+  ],
+  "literal_twirl_O4": {
+    "orientations": 6528,
+    "exact_contraction": "31114/9"
+  },
+  "trace_fixture": {
+    "n": 16,
+    "s": 4,
+    "depth": 2,
+    "scalar_product_slots": 36864,
+    "genuinely_noncommuting_leaf_inputs": 2304,
+    "exact_output_coefficients": 256,
+    "common_integer_scale": 262144
+  },
+  "macro_and_leaf_caps": [
+    {
+      "s": 1,
+      "lower": "17/9",
+      "upper": "7/3",
+      "compressed_leaf_orbit": 1,
+      "normalized_flatten_leaf_variance_bounds": [
+        "1/3",
+        "1"
+      ]
+    },
+    {
+      "s": 4,
+      "lower": "269/135",
+      "upper": "19/9",
+      "compressed_leaf_orbit": 16,
+      "normalized_flatten_leaf_variance_bounds": [
+        "1/18",
+        "1/6"
+      ]
+    },
+    {
+      "s": 16,
+      "lower": "4157/2079",
+      "upper": "67/33",
+      "compressed_leaf_orbit": 256,
+      "normalized_flatten_leaf_variance_bounds": [
+        "1/258",
+        "1/86"
+      ]
+    },
+    {
+      "s": 64,
+      "lower": "65789/32895",
+      "upper": "259/129",
+      "compressed_leaf_orbit": 4096,
+      "normalized_flatten_leaf_variance_bounds": [
+        "1/4098",
+        "1/1366"
+      ]
+    },
+    {
+      "s": 256,
+      "lower": "1049597/524799",
+      "upper": "1027/513",
+      "compressed_leaf_orbit": 65536,
+      "normalized_flatten_leaf_variance_bounds": [
+        "1/65538",
+        "1/21846"
+      ]
+    },
+    {
+      "s": 1024,
+      "lower": "16781309/8390655",
+      "upper": "4099/2049",
+      "compressed_leaf_orbit": 1048576,
+      "normalized_flatten_leaf_variance_bounds": [
+        "1/1048578",
+        "1/349526"
+      ]
+    }
+  ]
+}

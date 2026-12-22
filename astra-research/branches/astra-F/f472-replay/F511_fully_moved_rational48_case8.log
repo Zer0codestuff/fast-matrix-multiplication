@@ -1,0 +1,15 @@
+augmented 7 normalized rank 351 of 352 free count 1 [(351, (15, 2, 7), '-15')]
+normalized projectors cleared
+concise lift mode 0
+moving pair frame 0
+concise lift mode 1
+moving pair frame 1
+transformed 512 polynomial entries
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/verify_F511_fully_moved_native_rational48.py", line 59, in <module>
+    lm,X=eig(M1a*M0a.inv());Y=X.inv()*M0a
+         ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-F/f472-replay/verify_F511_fully_moved_native_rational48.py", line 42, in eig
+    assert (R*M([[fq(u)],[fq(v)]])).is_zero()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'flint.types.fmpq_mat.fmpq_mat' object has no attribute 'is_zero'

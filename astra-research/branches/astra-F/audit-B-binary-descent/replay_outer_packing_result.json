@@ -1,0 +1,35 @@
+{
+  "fixtures": [
+    {
+      "n": 13,
+      "block_side": 7,
+      "b": 2,
+      "e": 4,
+      "coefficient_subfield": 16,
+      "padded_outputs": 196,
+      "ordered_swap_detected": 149,
+      "nonbinary_scalar_cancellation_tests": 147
+    },
+    {
+      "n": 22,
+      "block_side": 8,
+      "b": 3,
+      "e": 12,
+      "coefficient_subfield": 16,
+      "padded_outputs": 576,
+      "ordered_swap_detected": 421,
+      "nonbinary_scalar_cancellation_tests": 320
+    },
+    {
+      "n": 27,
+      "block_side": 9,
+      "b": 3,
+      "e": 12,
+      "coefficient_subfield": 16,
+      "padded_outputs": 729,
+      "ordered_swap_detected": 650,
+      "nonbinary_scalar_cancellation_tests": 324
+    }
+  ],
+  "short_degree_failure": true
+}

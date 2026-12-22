@@ -1,0 +1,69 @@
+# F574. General vector shape-exponent comparison for finite phased recursion
+
+**Candidate theorem with proof, still needs independent review.** Replaces F573's robust recurrence/common terminal restrictions. There is no assumption on a graph of phases: reducible policies, multiple traps, non-shared exits, and ties between phase-exponent surfaces are all allowed. The profile is generally a vector, not a phase-blind scalar. The result is in the paid-template model, not an improvement of unrestricted MM exponent.
+
+## Model and statement
+
+Take a finite collection of phases s. In each phase and at each integer shape n=(n1,n2,n3), a finite family of exact recursion actions is available once min n_i is large enough. A recursion action has a nonempty finite list of paid children of ordinary matrix multiplication, each in a fixed phase t_e, at shape `log(n_e)=log(n)-d_e+o(1)` locally uniformly away from thin faces after normalizing by L=log N. The rule comes from fixed positive ratios with bounded integer padding; sum(d_e)>=sigma>0 on every child edge. In a finite global phase graph all recursive children can be included. If desired, some actions can additionally have some independently paid outside children already known, with locally uniformly convergent normalized max-cost exponent b_a(x), continuous (or b_a=-infinity when absent). These optional child costs are *not* omitted when evaluating an action. Each phase has arbitrary extra stopping options whose minimum cost exponent, combined with the classical stop, is g_s(x), continuous and with local uniform convergence of the normalized stop cost in the positive interior. A pure exit with no phased children can be considered a stop. A phase with no recursion actions is allowed. All operations represent exact identities and no cross-branch reuse occurs. Use a fixed thin cutoff so rounding preserves strict log-volume decrease and ordinary classical cost on thin nodes. For actual MM cost the flattening lower bound f(x)=sum x_i−min x_i applies to the whole paid tree; write S=sum x_i for the classical upper bound. The proof also applies to abstract positive paid recursions with uniform bounds and common prescribed boundary values, if ensured separately.
+
+Let C_s(n) be minimal separated leaf cost (any positive paid outside summands included). Then
+```
+U_s(x) = lim_{L→∞, log n/L→x} (1/L) log C_s(n)
+```
+exists, with local uniform convergence on compact subsets of the closed orthant, and is continuous. Always f≤U_s≤g_s≤S, with each U_s=f on coordinate faces. If each fixed action's linear work is O(max face area), admitting this overhead changes the cost by only a factor O(1+log volume): at each depth, disjoint charged subtrees cover all live nodes' flattening lower bounds, and the depth is logarithmic. Each opaque stopping/external option can instead carry its own already charged price. There is no restriction on ties or state ordering. There is no assumed anisotropic stationary optimal policy.
+
+### Vector joint-test principle
+
+At an interior point x, take a nonempty subset I of phases having common value z. A **joint upper/lower test on I** is one smooth scalar function touching each component s∈I at x from above/below, respectively. Let p be its gradient. Define the following action sets for s∈I:
+```
+J+_s = {a : b_a(x)<z and all t_e outside I have U_t_e(x)<z}.
+J-_s = {a : b_a(x)≤z and all t_e outside I have U_t_e(x)≤z}.
+```
+Edges with destination in I remain. A row selected from an action a has weights sum_e exp(−p·d_e) for each destination t∈I, counting each matching child. Edges not in I are omitted only to price this finite test; their true costs remain in the model. A row can have no children in I, giving the zero row.
+
+* Upper test: every deterministic policy choosing one row from J+_s for each s∈I must have spectral radius at least 1 on I. If there is no such policy the condition is void.
+* Lower test (only if z<g_s(x) for **all** s∈I): every J-_s is nonempty, and there exist some nonempty B⊆I and a deterministic choice of one row from J-_s for each s∈B such that no selected row's I-destinations are outside B, and the resulting matrix on B has spectral radius at most 1.
+
+The unique profile is characterized by these joint-test conditions with the stated bounds and boundary. For semicontinuous comparison take the respective sub- and supersolution component values in the definition of J+ and J−. For one phase and no external floors this is the usual scalar test; robust irreducibility forces the admissible B to be I in the F573 setting. The subset is essential in general: a common corrector or a common PF eigenvalue need not exist.
+
+## 1. Pure finite lemma: strict separation vs a closed weak block
+
+For a finite set I and nonempty row palettes of nonnegative finite weights, set F(w)_s=min_a <M_{s,a},w>. The following are exclusive and exhaustive:
+1. There exists w>0 such that F(w)>w, entrywise.
+2. There is a nonempty B⊆I with one selected row for each s∈B supported entirely in B, and row matrix with rho≤1.
+
+For exclusivity, restrict w to B and use M w_B≥F(w)_B>w_B; the minimum ratio >1 forces rho>1. For exhaustiveness suppose no w as in 1. Fix delta>0 and let G=e^{-delta} F. The polyhedron P={x≥0: x_s≤1+G_s(x) for all s} is finite linear constraints (one for each row action); it contains 0. If every coordinate were unbounded, for each s some nonnegative recession vector w^(s) would have w^(s)_s>0. This uses the ordinary recession criterion for an unbounded linear-program objective. Recession vectors satisfy w≤G(w) and form a cone closed under sums (equivalently G is superadditive). Summing would give w>0 with F(w)≥e^delta w>w, a contradiction.
+
+The iteration x^0=0, x^(l+1)=1+G(x^l) increases and stays in P, because x^l≤x^(l+1) and the latter is its image. Let B be the coordinates on which the iteration has finite limit; this contains the nonempty set of bounded coordinates of P. At each s∈B, some row, selected infinitely often along l, is supported in B, since otherwise a positive coefficient on a divergent coordinate would diverge. For that row, pass to the limit: x*_s=1+G_selected(x*_B). Consequently rho(e^{-delta}M_B)<1 by the ratios (x*_s−1)/x*_s<1, with x*≥1. There are finitely many B and row policies. Along a sequence delta↓0 one fixed B and policy survives, yielding rho(M_B)≤1. This also covers zero rows.
+
+## 2. Relaxed envelopes satisfy the tests
+
+Let u, v be componentwise upper/lower relaxed envelopes of the normalized log costs, taking all integer shapes approaching x and all L→∞ (limsup for u, liminf for v). They are USC/LSC, f≤v≤u≤g; both have face values f from f≤v≤u≤S and f=S on the faces. Each test can be made strict without changing its slope; optimize the corrected test phi(x)+h_s/L across the integer shapes in a fixed small ball and across s∈I, where h∈R^I is fixed. For an upper contact take a maximizing sequence; a witnessing sequence for any s∈I gives lower bound tending to 0 for the corrected difference, and compactness plus strict touching forces the maximizing shapes to the contact point, where root costs tend to z. Minimize for lower tests for the same reason. One can optimize along a subsequence of scales carrying such a witness; all other componentwise envelope estimates hold along that subsequence. In both tests ratios for children **in** I have the corrector bounds exp(h_t−h_s−p·d_e+o(1)), with ≤ for upper and ≥ for lower. This follows by comparing the child's corrected test value to that of the root at the same scale; the child stays inside the ball for large L. The normalized costs may converge at entirely different O(1/L) rates across phases. No common estimate for those rates is used.
+
+For an upper contact suppose a selected policy on I has rho<1. Take w>0 with M w<w (e.g. w=(Id−M)^(-1)1 via its convergent power series) and h_s=log w_s. Dim-shifted children outside I and known paid downstream children cost o(root cost) by their strict upper-envelope gaps. At the selected phase the proposed action's total child/root cost ratio is bounded by (M w)_s/w_s+o(1)<1. This contradicts that C_s is at most the cost of each legal action.
+
+For a lower contact below all stops, a lower witness in each individual phase proves some J-_s action exists: along a subsequence of its optimal choices one action repeats, no stopping choice meets the price, and each true child has liminf cost exponent at least the corresponding v_t(x) or b_a(x). Thus an action using a phase above z is impossible. To prove the finite block claim, assume instead w>0 with F(w)>w for the J− row palettes on I, and minimize the corrected test with h=log w. Along a subsequence the selected optimal action is J−-admissible by the identical liminf argument. The sum of **only** its I-child ratios is ≥ a row of M applied to w divided by w_s, >1 uniformly over J−, impossible since the full nonnegative sum equals 1. The finite lemma yields the block.
+
+## 3. Comparison: turn the lower closed block into an upper contradiction
+
+Let u be any upper subsolution, v any lower supersolution. Suppose some component has positive gap. Pick R large enough for a positive-gap point in S<R, perturb every component equally by
+```
+u^eps_s(x)=u_s(x)−eps*[S(x)+1/(R−S(x))].
+```
+Take eps small enough to preserve positive gap. Maximize u^eps_s(x)−v_s(y)−||x−y||²/(2 eta) over the finite phase set and close shapes (x in S<R, y in S≤R+1). For small eta the maximizing x,y are interior, stay inside their domains and approach one another as eta↓0. Indeed blowdown keeps x away from S=R; boundedness forces x−y→0; a boundary limit would contradict the positive gap because of the common face values and semicontinuity. Obtain at maximizers unpenalized gap Δ≥some fixed positive delta. Let s0 be a maximizing phase, z=v_s0(y), z'=u_s0(x), and set
+```
+I={s : u^eps_s(x)−v_s(y)=Δ and v_s(y)=z}.
+```
+All phases in I share u_s(x)=z' as well. The same doubled smooth function, with a constant and strictification, is an upper test at x for all s∈I (and for every nonempty subset), and a lower test at y for all s∈I. The upper slope for u is p+c·1 and the lower slope for v is p, where p=(x−y)/eta and c=eps*[1+(R−S(x))^(-2)]≥eps. Since u_s(x)≤g_s(x), z≤g_s(x)−delta and hence z<g_s(y) for every s∈I at sufficiently small eta, by uniform continuity of the finitely many g_s on a compact neighborhood.
+
+Use the lower condition to obtain B⊆I and selected J− rows with rho(M_B(p))≤1, each supported in B among I phases. Consider any selected action. Among its phased children outside B, any destination t∈I would contradict closure (all edge weights strictly positive), so t∉I. J− gives v_t(y)≤z. If it is strictly below z, maximum gap across phases gives u^eps_t(x)≤v_t(y)+Δ<z+Δ. If v_t(y)=z, its gap is strictly less than Δ by t∉I, again giving u^eps_t(x)<z+Δ. Thus u_t(x)<z', a strict J+ gap. For outside paid costs b_a(y)≤z and uniform continuity plus z'−z≥delta yield b_a(x)<z'. Therefore the exact same row choices are upper J+ admissible on the subset B. The identical policy matrix at the upper test has entries at most e^{-c sigma} times those at p (termwise d_e·1≥sigma), so rho<1, contradicting the upper rule at B. No irreducible corrector is used. **The component with largest gap cannot merely be compared to itself: the closed block B isolates exactly the appropriate phases of that tie class.**
+
+This concludes comparison u≤v. Applied to the two envelopes, all components coincide, are continuous, and convergence is locally uniform by the usual contradicting compact subsequence argument. Positive homogeneity holds by changing L to lambda L in the limiting definition. In particular any proposed model with a tie between unequal limiting price regions does not require the test phase to be the state chosen by the other contact.
+
+## 4. Falsification and attribution
+
+- `F573_verify_cyclic_mixed_scc.py` already contains an exact connected-union trap example A log2(7), B 3, disproving phase-blind convergence. F574 handles it componentwise. The examples also detect fatal outgoing children and equality with a downstream floor.
+- `F574_verify_closed_block_alternative.py` exhaustively verifies the finite alternative for 2,025 small rational two-state row-menu pairs using independent scalar inequality and spectral calculations; includes a strict proper block, a critical block, no block, and zero/acyclic checks. This is a finite falsification test, not the general proof.
+- Starting point: pinned repo [458fcf82dcc4d3cf482bd939202715054240e3f7](https://github.com/Zer0codestuff/fast-matrix-multiplication/tree/458fcf82dcc4d3cf482bd939202715054240e3f7), its mixed-DAG proof explicitly assumes acyclic phase dependencies. Same shape normalization, face bounds and viscosity toolkit, not duplicate.
+- Established ingredients: [Akian–Gaubert–Hochart, Ergodicity conditions for zero-sum games](https://arxiv.org/abs/1405.4658) and [nonlinear PF via dominions](https://arxiv.org/abs/1812.09871); [Bertsekas and Yu, stochastic shortest path under weak conditions](https://web.mit.edu/dimitrib/www/SSP_Weak_Conditions.pdf); [fast switching of weakly coupled HJ](https://arxiv.org/abs/1204.2748); [Kozyakin, independent-row uncertainty](https://arxiv.org/abs/1507.00492). The proof uses standard spectral radius/subeigenvector and LP recession facts. Candidate contribution is the **joint-contact closed-block comparison** with paid branching weights and state-dependent stop/exit obstacles, including degenerately reducible policies; not any new general nonlinear Perron theorem. Still needs targeted prior-art review and independent proof audit.
+- This neither implies that a fixed finite palette reaches the globally best MM exponent, nor that cyclic templates beat a freely mixed unrestricted acyclic catalogue. No priority claim or external transmission.

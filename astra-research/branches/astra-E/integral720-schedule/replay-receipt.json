@@ -1,0 +1,65 @@
+{
+  "runs": [
+    {
+      "tape": "executable-720.json",
+      "sha256": "bbf440f955254bcb2a62be8c79dde987d5c2a5f4c2e0ea025378a12599b38bce",
+      "product_count": 720,
+      "add_sub_part": [
+        1362,
+        2514,
+        2262
+      ],
+      "add_sub_total": 6138,
+      "termwise_match": 720,
+      "exact_ordered_coefficients": 1327104,
+      "nonzero_target_coefficients": 1152,
+      "errors": 0,
+      "dense_M2Z_cases": 12,
+      "mutation": "delete first factor: dense noncommutative test detects mutant"
+    },
+    {
+      "tape": "executable-735.json",
+      "sha256": "91db4df7abedb3a2c8151731e1f3ac4f916ee620a69d8aa7caf0b3a1b4c123cd",
+      "product_count": 735,
+      "add_sub_part": [
+        875,
+        1083,
+        1526
+      ],
+      "add_sub_total": 3484,
+      "termwise_match": 735,
+      "exact_ordered_coefficients": 1327104,
+      "nonzero_target_coefficients": 1152,
+      "errors": 0,
+      "dense_M2Z_cases": 12,
+      "mutation": "delete first factor: dense noncommutative test detects mutant"
+    },
+    {
+      "tape": "executable-CH735.json",
+      "sha256": "a6f20b53469ee3935656ccadd4d85f6d1b77f1af4f0152e7c715a9372fcce3c7",
+      "product_count": 735,
+      "add_sub_part": [
+        791,
+        1113,
+        1460
+      ],
+      "add_sub_total": 3364,
+      "termwise_match": null,
+      "exact_ordered_coefficients": 1327104,
+      "nonzero_target_coefficients": 1152,
+      "errors": 0,
+      "dense_M2Z_cases": 12,
+      "mutation": null
+    }
+  ],
+  "matched_comparison": {
+    "difference_in_products": 15,
+    "difference_in_add_sub": 2774,
+    "equal_weight_total": [
+      6858,
+      4099
+    ],
+    "break_even_product_cost": "2774/15",
+    "baseline": "executable-CH735.json"
+  }
+}

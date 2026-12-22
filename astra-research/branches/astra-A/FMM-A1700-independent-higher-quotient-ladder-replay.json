@@ -1,0 +1,338 @@
+[
+  {
+    "h": 0,
+    "Wdim": 3,
+    "lower": 8,
+    "finite": 81,
+    "total": 85,
+    "checks": {
+      "flat": 79,
+      "comm": 6
+    },
+    "param": [
+      {
+        "charts": 10,
+        "gcd": [
+          "0",
+          "1",
+          "1"
+        ],
+        "infinity": true,
+        "endpoint_checks": [
+          {
+            "t": "0",
+            "flatten": [
+              8,
+              8
+            ]
+          },
+          {
+            "t": "-1",
+            "flatten": [
+              8,
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "h": 0,
+    "Wdim": 4,
+    "lower": 6,
+    "finite": 110,
+    "total": 110,
+    "checks": {
+      "flat": 109,
+      "comm": 1
+    },
+    "param": [
+      {
+        "charts": 10,
+        "gcd": [
+          "0",
+          "-1",
+          "1"
+        ],
+        "infinity": true,
+        "endpoint_checks": [
+          {
+            "t": "1",
+            "flatten": [
+              6,
+              6
+            ]
+          },
+          {
+            "t": "0",
+            "flatten": [
+              5,
+              5
+            ],
+            "hit": {
+              "f": [
+                0,
+                -2,
+                -2,
+                2
+              ],
+              "u": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "v": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "cols": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "det": "-128",
+              "rank": 2
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "h": 0,
+    "Wdim": 5,
+    "lower": 4,
+    "finite": 10,
+    "total": 10,
+    "checks": {
+      "flat": 10
+    },
+    "param": []
+  },
+  {
+    "h": 1,
+    "Wdim": 3,
+    "lower": 8,
+    "finite": 81,
+    "total": 84,
+    "checks": {
+      "comm": 6,
+      "flat": 78
+    },
+    "param": [
+      {
+        "charts": 10,
+        "gcd": [
+          "1",
+          "2",
+          "1"
+        ],
+        "infinity": true,
+        "endpoint_checks": [
+          {
+            "t": "-1",
+            "flatten": [
+              8,
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "h": 1,
+    "Wdim": 4,
+    "lower": 6,
+    "finite": 110,
+    "total": 110,
+    "checks": {
+      "flat": 109,
+      "comm": 1
+    },
+    "param": [
+      {
+        "charts": 10,
+        "gcd": [
+          "1",
+          "2",
+          "1"
+        ],
+        "infinity": true,
+        "endpoint_checks": [
+          {
+            "t": "-1",
+            "flatten": [
+              5,
+              5
+            ],
+            "hit": {
+              "f": [
+                2,
+                -2,
+                0,
+                -2
+              ],
+              "u": [
+                0,
+                1,
+                2,
+                2
+              ],
+              "v": [
+                -2,
+                2,
+                -2,
+                0
+              ],
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "cols": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "det": "-384",
+              "rank": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "h": 1,
+    "Wdim": 5,
+    "lower": 4,
+    "finite": 10,
+    "total": 10,
+    "checks": {
+      "flat": 10
+    },
+    "param": []
+  },
+  {
+    "h": 2,
+    "Wdim": 3,
+    "lower": 8,
+    "finite": 81,
+    "total": 84,
+    "checks": {
+      "flat": 78,
+      "comm": 6
+    },
+    "param": [
+      {
+        "charts": 10,
+        "gcd": [
+          "0",
+          "1"
+        ],
+        "infinity": true,
+        "endpoint_checks": [
+          {
+            "t": "0",
+            "flatten": [
+              8,
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "h": 2,
+    "Wdim": 4,
+    "lower": 6,
+    "finite": 110,
+    "total": 110,
+    "checks": {
+      "flat": 109,
+      "comm": 1
+    },
+    "param": [
+      {
+        "charts": 2,
+        "gcd": [
+          "1"
+        ],
+        "infinity": false,
+        "endpoint_checks": [
+          {
+            "t": "None",
+            "flatten": [
+              5,
+              5
+            ],
+            "hit": {
+              "f": [
+                -1,
+                -2,
+                1,
+                1
+              ],
+              "u": [
+                -1,
+                1,
+                0,
+                0
+              ],
+              "v": [
+                1,
+                -2,
+                1,
+                -2
+              ],
+              "rows": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "cols": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "det": "-1",
+              "rank": 3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "h": 2,
+    "Wdim": 5,
+    "lower": 4,
+    "finite": 10,
+    "total": 10,
+    "checks": {
+      "flat": 10
+    },
+    "param": []
+  }
+]

@@ -1,0 +1,8 @@
+# The two independent middle-palette curves in intrinsic exterior coordinates
+
+Normalize the labeled exterior palettes by D948. For both curves below the exterior vertices 0 and 2 have constant intrinsic pair (−1,−1). At vertex 1 the two curves are distinct:
+
+- The exact fixed-W curve D858 (the Li–Wang–Hu Appendix A curve under the D876 identification) has x=−(1+t), y=−1/(1+t), hence xy=1. At t=−2 it meets the exterior exceptional divisor with slope −1. At the pole t=−1 and at infinity, one of the trace coordinates or its inverse diverges; there is no finite exterior physical-gauge limit at either point.
+- The independent D922 rank-profile curve has x=y=−[(t²+2t−1)/(t²−2t−1)]². The roots of t²+2t−1 make x and y zero; the roots of t²−2t−1 make them infinite. Their exterior gauges already diverge by D955. At t=±i both coordinates tend to 1 with slope +1, so the **exterior alone** has a finite exceptional limit; D928's separate core pole obstruction is then necessary. The two middle curve tangents at the base are in opposite lines of slope −1 and +1 in these torus coordinates.
+
+These formulas use only frame-covector pairings of the rank-one exterior palette, exactly reduced as rational functions; see D989 and D1009. They give an interpretation of the pole strata, not a simultaneous rank-16 completion for arbitrary middle coordinates. In particular at regular sample points of D922, after uniquely regauging both constant exterior vertices back to the accurate base palette, the **core** rank-two planes on both sides at both of those vertices change (D1010 modular checks). The stationary exterior does not permit the elementary independent-vertex splice used for the fixed-W curve.

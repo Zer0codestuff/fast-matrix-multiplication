@@ -1,0 +1,100 @@
+{
+  "diagnostics": [
+    {
+      "n": 16,
+      "normalized_spectrum_squared_moments": [
+        0.9530921571945186,
+        1.8603710854923303,
+        4.519441506059419
+      ],
+      "normalized_spectrum_top_mean": 0.8058603459338242,
+      "p": 14,
+      "stored_products": 196608,
+      "terminal_top_mean": 0.5076867743996486,
+      "tree_error_mean": 0.01698842675735553,
+      "tree_error_mse": 0.19739184885069974,
+      "trials": 6,
+      "w": 128
+    },
+    {
+      "n": 32,
+      "normalized_spectrum_squared_moments": [
+        1.0062452519770952,
+        2.047452159378014,
+        5.22126891254378
+      ],
+      "normalized_spectrum_top_mean": 0.8724434292917239,
+      "p": 17,
+      "stored_products": 1572864,
+      "terminal_top_mean": 0.5553414651357635,
+      "tree_error_mean": -0.004243031891140466,
+      "tree_error_mse": 0.20840021522122276,
+      "trials": 6,
+      "w": 256
+    },
+    {
+      "n": 64,
+      "normalized_spectrum_squared_moments": [
+        1.0154829398232204,
+        2.0805485520709546,
+        5.347906217103843
+      ],
+      "normalized_spectrum_top_mean": 0.8965738232257134,
+      "p": 19,
+      "stored_products": 25165824,
+      "terminal_top_mean": 0.5574015128039818,
+      "tree_error_mean": -0.0010770129732312246,
+      "tree_error_mse": 0.2103134030166397,
+      "trials": 6,
+      "w": 1024
+    }
+  ],
+  "frozen": [
+    {
+      "bad_bin_choices": 38,
+      "exact_leaf_ties_preserved": 11,
+      "matched_intermediates": 2683,
+      "matched_outputs": 29,
+      "n": 7,
+      "p": 9,
+      "representations": 1568,
+      "w": 32
+    },
+    {
+      "bad_bin_choices": 7,
+      "exact_leaf_ties_preserved": 1,
+      "matched_intermediates": 3030,
+      "matched_outputs": 42,
+      "n": 7,
+      "p": 12,
+      "representations": 1568,
+      "w": 32
+    },
+    {
+      "bad_bin_choices": 59,
+      "exact_leaf_ties_preserved": 0,
+      "matched_intermediates": 2832,
+      "matched_outputs": 16,
+      "n": 7,
+      "p": 16,
+      "representations": 1568,
+      "w": 32
+    },
+    {
+      "bad_bin_choices": 26,
+      "exact_leaf_ties_preserved": 0,
+      "matched_intermediates": 2876,
+      "matched_outputs": 28,
+      "n": 7,
+      "p": 19,
+      "representations": 1568,
+      "w": 32
+    }
+  ],
+  "phase_tape": {
+    "conditional_parity_counters": 192,
+    "even_transport_checks": 6144,
+    "odd_transport_incorrect": 1792,
+    "reflection_checks": 6144
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "status": "PASS",
+  "direct_sum": [
+    {
+      "q": 2,
+      "degrees": [
+        1,
+        2
+      ],
+      "dimension": 9,
+      "maxrank": 4,
+      "lower": 14
+    },
+    {
+      "q": 2,
+      "degrees": [
+        2,
+        3,
+        4
+      ],
+      "dimension": 31,
+      "maxrank": 19,
+      "lower": 43
+    },
+    {
+      "q": 3,
+      "degrees": [
+        1,
+        2
+      ],
+      "dimension": 14,
+      "maxrank": 5,
+      "lower": 23
+    },
+    {
+      "q": 3,
+      "degrees": [
+        1,
+        3
+      ],
+      "dimension": 24,
+      "maxrank": 11,
+      "lower": 37
+    },
+    {
+      "q": 2,
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "dimension": 18,
+      "maxrank": 9,
+      "lower": 27
+    }
+  ],
+  "stretch": [
+    {
+      "L": 1,
+      "d": 3,
+      "D": 10,
+      "pencil_exact": 9,
+      "jets": [
+        {
+          "jet_order": 1,
+          "jet_matrix": 10,
+          "cokernel": 4
+        },
+        {
+          "jet_order": 2,
+          "jet_matrix": 20,
+          "cokernel": 8
+        },
+        {
+          "jet_order": 3,
+          "jet_matrix": 30,
+          "cokernel": 12
+        },
+        {
+          "jet_order": 4,
+          "jet_matrix": 40,
+          "cokernel": 16
+        },
+        {
+          "jet_order": 5,
+          "jet_matrix": 50,
+          "cokernel": 20
+        }
+      ],
+      "regular_lengths": []
+    },
+    {
+      "L": 2,
+      "d": 1,
+      "D": 6,
+      "pencil_exact": 6,
+      "jets": [
+        {
+          "jet_order": 1,
+          "jet_matrix": 6,
+          "cokernel": 4
+        },
+        {
+          "jet_order": 2,
+          "jet_matrix": 12,
+          "cokernel": 7
+        },
+        {
+          "jet_order": 3,
+          "jet_matrix": 18,
+          "cokernel": 9
+        }
+      ],
+      "regular_lengths": [
+        1,
+        2
+      ]
+    },
+    {
+      "L": 3,
+      "d": 2,
+      "D": 18,
+      "pencil_exact": 21,
+      "jets": [
+        {
+          "jet_order": 1,
+          "jet_matrix": 18,
+          "cokernel": 9
+        },
+        {
+          "jet_order": 2,
+          "jet_matrix": 36,
+          "cokernel": 16
+        },
+        {
+          "jet_order": 3,
+          "jet_matrix": 54,
+          "cokernel": 21
+        },
+        {
+          "jet_order": 4,
+          "jet_matrix": 72,
+          "cokernel": 24
+        }
+      ],
+      "regular_lengths": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "L": 4,
+      "d": 1,
+      "D": 12,
+      "pencil_exact": 14,
+      "jets": [
+        {
+          "jet_order": 1,
+          "jet_matrix": 12,
+          "cokernel": 8
+        },
+        {
+          "jet_order": 2,
+          "jet_matrix": 24,
+          "cokernel": 13
+        },
+        {
+          "jet_order": 3,
+          "jet_matrix": 36,
+          "cokernel": 15
+        }
+      ],
+      "regular_lengths": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "L": 3,
+      "d": 3,
+      "D": 30,
+      "pencil_exact": 35,
+      "jets": [
+        {
+          "jet_order": 1,
+          "jet_matrix": 30,
+          "cokernel": 12
+        },
+        {
+          "jet_order": 2,
+          "jet_matrix": 60,
+          "cokernel": 22
+        },
+        {
+          "jet_order": 3,
+          "jet_matrix": 90,
+          "cokernel": 30
+        },
+        {
+          "jet_order": 4,
+          "jet_matrix": 120,
+          "cokernel": 36
+        },
+        {
+          "jet_order": 5,
+          "jet_matrix": 150,
+          "cokernel": 40
+        }
+      ],
+      "regular_lengths": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "L": 4,
+      "d": 4,
+      "D": 60,
+      "pencil_exact": 71,
+      "jets": [
+        {
+          "jet_order": 1,
+          "jet_matrix": 60,
+          "cokernel": 20
+        },
+        {
+          "jet_order": 2,
+          "jet_matrix": 120,
+          "cokernel": 37
+        },
+        {
+          "jet_order": 3,
+          "jet_matrix": 180,
+          "cokernel": 51
+        },
+        {
+          "jet_order": 4,
+          "jet_matrix": 240,
+          "cokernel": 62
+        },
+        {
+          "jet_order": 5,
+          "jet_matrix": 300,
+          "cokernel": 70
+        },
+        {
+          "jet_order": 6,
+          "jet_matrix": 360,
+          "cokernel": 75
+        }
+      ],
+      "regular_lengths": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "jets": 26,
+  "jet_entries": 394840
+}

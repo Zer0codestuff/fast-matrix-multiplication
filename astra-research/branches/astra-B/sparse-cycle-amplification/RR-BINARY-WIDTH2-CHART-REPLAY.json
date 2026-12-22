@@ -1,0 +1,49 @@
+{
+  "label": "GF(16)",
+  "data": "M2(F5)",
+  "V": [
+    0,
+    1,
+    6,
+    7
+  ],
+  "P0": [
+    0,
+    2,
+    12,
+    14
+  ],
+  "pi_parity": 1,
+  "steer": {
+    "0": [
+      1,
+      3
+    ],
+    "1": [
+      4,
+      6
+    ]
+  },
+  "outside_P0_falsifier": [
+    1,
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "counts": {
+    "orbits_0": 10240,
+    "routes_0": 12288,
+    "convolutions_0": 4096,
+    "orbits_1": 10240,
+    "routes_1": 12288,
+    "convolutions_1": 4096,
+    "ordered_outputs": 4096
+  },
+  "matches": 1024,
+  "banks": [
+    10240,
+    10240
+  ]
+}

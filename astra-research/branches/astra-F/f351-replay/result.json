@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "fixtures": [
+    {
+      "d": 1,
+      "dimension": 24,
+      "scale": "1/8",
+      "rectangular_entries": 1152,
+      "all_real_roots": 32,
+      "weighted_bias2": 345.19043683408574
+    },
+    {
+      "d": 1,
+      "dimension": 24,
+      "scale": "1/32",
+      "rectangular_entries": 1152,
+      "all_real_roots": 32,
+      "weighted_bias2": 345.00074384935726
+    },
+    {
+      "d": 2,
+      "dimension": 48,
+      "scale": "1/8",
+      "rectangular_entries": 4608,
+      "all_real_roots": 72,
+      "weighted_bias2": 702.3808715195283
+    },
+    {
+      "d": 2,
+      "dimension": 48,
+      "scale": "1/32",
+      "rectangular_entries": 4608,
+      "all_real_roots": 72,
+      "weighted_bias2": 702.0014876903228
+    }
+  ],
+  "exact_entries": 11520,
+  "certified_real_grid_points": 208,
+  "survival_reductions": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "file": "rerouted-q5-0-m1237.json.gz",
+    "sha": "2913c589975df2e64d05be6a709ccab2a5e3dae83792e9fa6f88c12d2defd94b",
+    "n": 12,
+    "rank": 1237,
+    "integer_ordered_coefficients": 2985984,
+    "nonzero_updates": 37156,
+    "no_wrap_bound": 1344,
+    "mismatches": 0,
+    "accumulator_bytes": 165888,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 339,
+        "corrections": 139,
+        "ordinary_boxes": 0
+      },
+      "base_parts": [
+        634,
+        339,
+        139,
+        0
+      ],
+      "low_core": 125,
+      "core_source": {
+        "type": "classical"
+      },
+      "q": 5,
+      "g": 2,
+      "tail_swap": true,
+      "removed_mask_zero_count": 0,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": false
+    }
+  },
+  {
+    "file": "rerouted-q5-1-m1232.json.gz",
+    "sha": "85c9e287bb6513cefa88af9ab19ea1e013a154b9d0d44ed669b3c9cb8e5f5009",
+    "n": 12,
+    "rank": 1232,
+    "integer_ordered_coefficients": 2985984,
+    "nonzero_updates": 37426,
+    "no_wrap_bound": 1321,
+    "mismatches": 0,
+    "accumulator_bytes": 165888,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 291,
+        "corrections": 139,
+        "ordinary_boxes": 43
+      },
+      "base_parts": [
+        634,
+        291,
+        139,
+        43
+      ],
+      "low_core": 125,
+      "core_source": {
+        "type": "classical"
+      },
+      "q": 5,
+      "g": 2,
+      "tail_swap": true,
+      "removed_mask_zero_count": 0,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": true
+    }
+  }
+]

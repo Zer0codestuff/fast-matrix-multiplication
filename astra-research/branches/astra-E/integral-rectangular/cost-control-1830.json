@@ -1,0 +1,83 @@
+[
+  {
+    "shape": [
+      12,
+      16,
+      16
+    ],
+    "products": 1824,
+    "add_sub_by_stage": [
+      3510,
+      4588,
+      5312
+    ],
+    "add_sub_total": 13410,
+    "exact_M2Z_fixtures": 6,
+    "termwise_match": 1824,
+    "extra_physical_sign_gates": 0,
+    "source": [
+      "known/section4/3x4x4-r38-perminov_cr133_cn194_ZT_reduced-2fc8244.json",
+      "312a1df20bdeadfa028686db21a9a0b5c38dcf2af683718e983e7ce0b109f6d7",
+      "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+    ],
+    "compiler_recipe": [
+      [
+        null,
+        "two parents"
+      ],
+      [
+        null,
+        "forest"
+      ],
+      [
+        null,
+        "forest"
+      ]
+    ],
+    "artifact": "addition-schedule-12x16x16-rank1824.json.gz",
+    "SHA256": "5b326a69fdafba62cf9d21baf7c662aab955832a9ddd3e8e1c2f2b6e3f8b0269"
+  },
+  {
+    "shape": [
+      12,
+      16,
+      16
+    ],
+    "products": 1830,
+    "add_sub_by_stage": [
+      2622,
+      3310,
+      5047
+    ],
+    "add_sub_total": 10979,
+    "exact_M2Z_fixtures": 6,
+    "termwise_match": 1830,
+    "extra_physical_sign_gates": 0,
+    "source": [
+      "12x16x16_m1830_Z.json",
+      "d6605f2ba80bd1608941942a5be29eb28268251b17a9bfc47e405adfd55c654c"
+    ],
+    "compiler_recipe": [
+      {
+        "transpose": true,
+        "mode": 1,
+        "weight": 2,
+        "normalize": 1
+      },
+      {
+        "transpose": true,
+        "mode": 1,
+        "weight": 2,
+        "normalize": 1
+      },
+      {
+        "transpose": false,
+        "mode": 2,
+        "weight": 2,
+        "normalize": 2
+      }
+    ],
+    "artifact": "addition-schedule-12x16x16-rank1830.json.gz",
+    "SHA256": "7d040de05e6088fbff24fdbb3b87ff4a08763b31ecbf45f03014903f77fc2fa5"
+  }
+]

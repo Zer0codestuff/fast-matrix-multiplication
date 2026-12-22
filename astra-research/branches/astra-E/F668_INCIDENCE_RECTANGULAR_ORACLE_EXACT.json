@@ -1,0 +1,52 @@
+{
+  "rectangular_dual": "sum(u)+2*sqrt(prod(u))>=1",
+  "one_bit_ghost_profiles": 8,
+  "exact_best_one_bit_at_least": "3518/1000",
+  "attained_by_min_at_test_point_decimal": 3.5185963036897427,
+  "dual_test_u": [
+    "37/200",
+    "397/1000",
+    "37/200"
+  ],
+  "pure_box_one_bit_upper": {
+    "cut": "88/25",
+    "nodes": 701,
+    "max_depth": 9,
+    "accept": {
+      "P0": 271,
+      "P1": 255
+    }
+  },
+  "two_bit_upper": {
+    "cut": "3513/1000",
+    "nodes": 533,
+    "max_depth": 9,
+    "accept": {
+      "P0": 232,
+      "P1": 29,
+      "Seven": 106,
+      "SevenMirror": 33
+    }
+  },
+  "mixed_slab_upper": {
+    "cut": "701/200",
+    "nodes": 413,
+    "max_depth": 8,
+    "accept": {
+      "P0": 82,
+      "Slab5,0": 24,
+      "Slab5,0Mirror": 14,
+      "Slab8,1Mirror": 9,
+      "Slab3,0Mirror": 13,
+      "Slab8,1": 21,
+      "Slab3,0": 13,
+      "P1": 34,
+      "Seven": 18,
+      "Slab6,1": 43,
+      "Slab6,1Mirror": 26,
+      "SevenMirror": 9,
+      "Slab11,2Mirror": 2,
+      "Slab11,2": 2
+    }
+  }
+}

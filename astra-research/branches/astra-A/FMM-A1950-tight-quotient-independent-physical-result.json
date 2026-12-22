@@ -1,0 +1,414 @@
+[
+  {
+    "target": [
+      109,
+      143,
+      144
+    ],
+    "host": 2,
+    "first_cut": 1,
+    "dual": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 5,
+      "minor": "-1"
+    },
+    "B_projection": {
+      "rank": 6,
+      "minor": "-1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        1,
+        2
+      ],
+      "ratio": "1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 40,
+    "matched_drop": 3
+  },
+  {
+    "target": [
+      110,
+      139,
+      140
+    ],
+    "host": 0,
+    "first_cut": 2,
+    "dual": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 5,
+      "minor": "1"
+    },
+    "B_projection": {
+      "rank": 6,
+      "minor": "1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        1,
+        2
+      ],
+      "ratio": "-1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 40,
+    "matched_drop": 3
+  },
+  {
+    "target": [
+      112,
+      139,
+      140
+    ],
+    "host": 2,
+    "first_cut": 1,
+    "dual": [
+      [
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 5,
+      "minor": "-1"
+    },
+    "B_projection": {
+      "rank": 6,
+      "minor": "1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        1,
+        2
+      ],
+      "ratio": "1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 40,
+    "matched_drop": 3
+  },
+  {
+    "target": [
+      113,
+      143,
+      144
+    ],
+    "host": 0,
+    "first_cut": 2,
+    "dual": [
+      [
+        "1",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 5,
+      "minor": "1"
+    },
+    "B_projection": {
+      "rank": 6,
+      "minor": "1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        1,
+        2
+      ],
+      "ratio": "1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 40,
+    "matched_drop": 3
+  },
+  {
+    "target": [
+      135,
+      136,
+      138
+    ],
+    "host": 1,
+    "first_cut": 2,
+    "dual": [
+      [
+        "0",
+        "1",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 4,
+      "minor": "1"
+    },
+    "B_projection": {
+      "rank": 5,
+      "minor": "1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        0,
+        2
+      ],
+      "ratio": "-1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 28,
+    "matched_drop": 4
+  },
+  {
+    "target": [
+      135,
+      137,
+      138
+    ],
+    "host": 0,
+    "first_cut": 1,
+    "dual": [
+      [
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 4,
+      "minor": "1"
+    },
+    "B_projection": {
+      "rank": 5,
+      "minor": "1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        1,
+        2
+      ],
+      "ratio": "-1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 28,
+    "matched_drop": 4
+  },
+  {
+    "target": [
+      136,
+      137,
+      138
+    ],
+    "host": 2,
+    "first_cut": 0,
+    "dual": [
+      [
+        "0",
+        "1",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 4,
+      "minor": "-1"
+    },
+    "B_projection": {
+      "rank": 5,
+      "minor": "-1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        0,
+        2
+      ],
+      "ratio": "-1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 28,
+    "matched_drop": 4
+  },
+  {
+    "target": [
+      148,
+      149,
+      151
+    ],
+    "host": 1,
+    "first_cut": 2,
+    "dual": [
+      [
+        "0",
+        "1",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 4,
+      "minor": "1"
+    },
+    "B_projection": {
+      "rank": 5,
+      "minor": "-1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        0,
+        2
+      ],
+      "ratio": "-1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 28,
+    "matched_drop": 4
+  },
+  {
+    "target": [
+      148,
+      150,
+      151
+    ],
+    "host": 0,
+    "first_cut": 1,
+    "dual": [
+      [
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 4,
+      "minor": "1"
+    },
+    "B_projection": {
+      "rank": 5,
+      "minor": "-1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        1,
+        2
+      ],
+      "ratio": "1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 28,
+    "matched_drop": 4
+  },
+  {
+    "target": [
+      149,
+      150,
+      151
+    ],
+    "host": 2,
+    "first_cut": 0,
+    "dual": [
+      [
+        "0",
+        "1",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "true_A_before": 8,
+    "A_projection": {
+      "rank": 4,
+      "minor": "-1"
+    },
+    "B_projection": {
+      "rank": 5,
+      "minor": "1"
+    },
+    "offset_difference": {
+      "native_indices": [
+        0,
+        2
+      ],
+      "ratio": "1",
+      "strict_rank_increase": true
+    },
+    "projected_nonzeros": 28,
+    "matched_drop": 4
+  }
+]

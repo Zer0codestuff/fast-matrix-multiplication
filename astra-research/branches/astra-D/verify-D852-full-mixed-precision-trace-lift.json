@@ -1,0 +1,82 @@
+{
+  "depths": [
+    6,
+    7,
+    8
+  ],
+  "base_unweighted_pair_energy": 1056,
+  "unweighted_pair_correction_by_epsilon": [
+    7416,
+    10488
+  ],
+  "weighted_pair_correction_by_epsilon": [
+    3304,
+    4216
+  ],
+  "output_exact_and_path_gram_caps": [
+    "11/2",
+    "15"
+  ],
+  "proved_propagation_and_forcing_caps": [
+    "40207011025/2097152",
+    "118844032209/2097152"
+  ],
+  "rounded_butterfly": {
+    "pinned_input": [
+      "5/8",
+      "-1/4",
+      "1/16",
+      "13/16"
+    ],
+    "rounding_branches": 256,
+    "exact_total_variance": "73359/8388608"
+  },
+  "sufficient_mixed_precision_examples": [
+    {
+      "s": 1,
+      "linear_path_depth_guard": 10,
+      "extra_binary_significand_bits_sufficient": 11
+    },
+    {
+      "s": 4,
+      "linear_path_depth_guard": 12,
+      "extra_binary_significand_bits_sufficient": 13
+    },
+    {
+      "s": 16,
+      "linear_path_depth_guard": 14,
+      "extra_binary_significand_bits_sufficient": 15
+    },
+    {
+      "s": 64,
+      "linear_path_depth_guard": 16,
+      "extra_binary_significand_bits_sufficient": 17
+    },
+    {
+      "s": 256,
+      "linear_path_depth_guard": 18,
+      "extra_binary_significand_bits_sufficient": 19
+    },
+    {
+      "s": 1024,
+      "linear_path_depth_guard": 20,
+      "extra_binary_significand_bits_sufficient": 21
+    },
+    {
+      "s": 4096,
+      "linear_path_depth_guard": 24,
+      "extra_binary_significand_bits_sufficient": 23
+    },
+    {
+      "s": 16384,
+      "linear_path_depth_guard": 28,
+      "extra_binary_significand_bits_sufficient": 25
+    },
+    {
+      "s": 65536,
+      "linear_path_depth_guard": 32,
+      "extra_binary_significand_bits_sufficient": 27
+    }
+  ],
+  "RMS_prefactor_cap": "227/100"
+}

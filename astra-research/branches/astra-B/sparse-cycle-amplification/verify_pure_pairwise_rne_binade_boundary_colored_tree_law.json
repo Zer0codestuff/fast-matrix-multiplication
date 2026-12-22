@@ -1,0 +1,250 @@
+{
+  "actual": [
+    {
+      "mean": 0.009512233101119573,
+      "p": 769,
+      "products": 76800,
+      "proof_precision": true,
+      "root_upper": 0.034166666666666665,
+      "trials": 1200,
+      "tx": -1.8155403779794113,
+      "variance": 0.06866297188885381,
+      "w": 64
+    },
+    {
+      "mean": -0.004536625280240759,
+      "p": 769,
+      "products": 76800,
+      "proof_precision": true,
+      "root_upper": 0.49666666666666665,
+      "trials": 1200,
+      "tx": 0.0,
+      "variance": 0.1262745190740633,
+      "w": 64
+    },
+    {
+      "mean": -0.0021493451189979274,
+      "p": 769,
+      "products": 76800,
+      "proof_precision": true,
+      "root_upper": 0.9908333333333333,
+      "trials": 1200,
+      "tx": 2.1948020585501706,
+      "variance": 0.19901025501649308,
+      "w": 64
+    },
+    {
+      "mean": -0.035437046655764186,
+      "p": 19,
+      "products": 614400,
+      "proof_precision": false,
+      "root_upper": 0.02666666666666667,
+      "trials": 600,
+      "tx": -1.9526315884543528,
+      "variance": 0.06847154514115808,
+      "w": 1024
+    },
+    {
+      "mean": 0.01714415170873205,
+      "p": 19,
+      "products": 614400,
+      "proof_precision": false,
+      "root_upper": 0.5116666666666667,
+      "trials": 600,
+      "tx": -0.00022198633850236158,
+      "variance": 0.13476693647754193,
+      "w": 1024
+    },
+    {
+      "mean": -0.027285047844052314,
+      "p": 19,
+      "products": 614400,
+      "proof_precision": false,
+      "root_upper": 0.9783333333333334,
+      "trials": 600,
+      "tx": 2.047909982600891,
+      "variance": 0.17528201949422043,
+      "w": 1024
+    }
+  ],
+  "exact": {
+    "cases": 12288,
+    "per_case": [
+      [
+        "3/32",
+        "3/128",
+        "13/128",
+        "1/64"
+      ],
+      [
+        "15/128",
+        "15/512",
+        "7/64",
+        "3/128"
+      ]
+    ],
+    "rows": {
+      "mixed,L,0,0": {
+        "odd": "1/2",
+        "prob_quarter": "0",
+        "prob_tie": "0",
+        "tuple_counts": {
+          "0,0,0": 512,
+          "0,1,0": 512
+        },
+        "variance": "0"
+      },
+      "mixed,L,0,1": {
+        "odd": "1/2",
+        "prob_quarter": "0",
+        "prob_tie": "0",
+        "tuple_counts": {
+          "0,0,0": 512,
+          "0,1,0": 512
+        },
+        "variance": "0"
+      },
+      "mixed,L,1,0": {
+        "odd": "0",
+        "prob_quarter": "0",
+        "prob_tie": "1",
+        "tuple_counts": {
+          "2,0,-2": 512,
+          "2,0,2": 512
+        },
+        "variance": "1/4"
+      },
+      "mixed,L,1,1": {
+        "odd": "0",
+        "prob_quarter": "0",
+        "prob_tie": "1",
+        "tuple_counts": {
+          "2,0,-2": 512,
+          "2,0,2": 512
+        },
+        "variance": "1/4"
+      },
+      "mixed,U,0,0": {
+        "odd": "1/4",
+        "prob_quarter": "0",
+        "prob_tie": "1/2",
+        "tuple_counts": {
+          "0,0,0": 256,
+          "0,1,0": 256,
+          "2,0,-2": 256,
+          "2,0,2": 256
+        },
+        "variance": "1/8"
+      },
+      "mixed,U,0,1": {
+        "odd": "1/4",
+        "prob_quarter": "0",
+        "prob_tie": "1/2",
+        "tuple_counts": {
+          "0,0,0": 256,
+          "0,1,0": 256,
+          "2,0,-2": 256,
+          "2,0,2": 256
+        },
+        "variance": "1/8"
+      },
+      "mixed,U,1,0": {
+        "odd": "1/2",
+        "prob_quarter": "1",
+        "prob_tie": "0",
+        "tuple_counts": {
+          "1,0,-1": 256,
+          "1,1,-1": 256,
+          "3,0,1": 256,
+          "3,1,1": 256
+        },
+        "variance": "1/16"
+      },
+      "mixed,U,1,1": {
+        "odd": "1/2",
+        "prob_quarter": "1",
+        "prob_tie": "0",
+        "tuple_counts": {
+          "1,0,-1": 256,
+          "1,1,-1": 256,
+          "3,0,1": 256,
+          "3,1,1": 256
+        },
+        "variance": "1/16"
+      },
+      "same,U,0,0": {
+        "odd": "1/2",
+        "prob_quarter": "0",
+        "prob_tie": "0",
+        "tuple_counts": {
+          "0,0,0": 512,
+          "0,1,0": 512
+        },
+        "variance": "0"
+      },
+      "same,U,0,1": {
+        "odd": "0",
+        "prob_quarter": "0",
+        "prob_tie": "1",
+        "tuple_counts": {
+          "2,0,-2": 512,
+          "2,0,2": 512
+        },
+        "variance": "1/4"
+      },
+      "same,U,1,0": {
+        "odd": "0",
+        "prob_quarter": "0",
+        "prob_tie": "1",
+        "tuple_counts": {
+          "2,0,-2": 512,
+          "2,0,2": 512
+        },
+        "variance": "1/4"
+      },
+      "same,U,1,1": {
+        "odd": "1/2",
+        "prob_quarter": "0",
+        "prob_tie": "0",
+        "tuple_counts": {
+          "0,0,0": 512,
+          "0,1,0": 512
+        },
+        "variance": "0"
+      }
+    },
+    "variance_bound": [
+      "15/128",
+      "143/1024"
+    ]
+  },
+  "gaussian": [
+    {
+      "between_batch_se": 0.00036415013590077765,
+      "depth": 11,
+      "estimated_variance": 0.0639267331241586,
+      "root_direct_mean_square": 0.02715343749168248,
+      "root_upper": 0.022786458333333332,
+      "tau": -2,
+      "trials": 3072
+    },
+    {
+      "between_batch_se": 0.001383581528388934,
+      "depth": 11,
+      "estimated_variance": 0.12870176765923946,
+      "root_direct_mean_square": 0.06412270639414669,
+      "root_upper": 0.4970703125,
+      "tau": 0,
+      "trials": 3072
+    },
+    {
+      "between_batch_se": 0.00044818271672882184,
+      "depth": 11,
+      "estimated_variance": 0.1964961594310419,
+      "root_direct_mean_square": 0.10343244203523548,
+      "root_upper": 0.9830729166666666,
+      "tau": 2,
+      "trials": 3072
+    }
+  ]
+}

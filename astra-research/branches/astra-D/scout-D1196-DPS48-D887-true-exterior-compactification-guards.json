@@ -1,0 +1,228 @@
+[
+  {
+    "a": 0,
+    "guards": [
+      {
+        "pair": [
+          2,
+          7
+        ],
+        "test": "g",
+        "invariant": "(64*u - 128*v + 64)/(256*u + 512*v + 256)",
+        "restricted_numer": "128*u + 128"
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "test": "g",
+        "invariant": "(-32*u**2 + 64*u*v - 64*u + 64*v - 32)/(256*u + 512*v + 256)",
+        "restricted_numer": "-64*u**2 - 128*u - 64"
+      },
+      {
+        "pair": [
+          2,
+          30
+        ],
+        "test": "g",
+        "invariant": "(32*u**2 - 64*u*v - 64*v - 32)/(256*u + 512*v + 256)",
+        "restricted_numer": "64*u**2 + 64*u"
+      },
+      {
+        "pair": [
+          5,
+          17
+        ],
+        "test": "g",
+        "invariant": "(-32*u**2 + 64*u*v + 64*v + 32)/(256*u + 512*v + 256)",
+        "restricted_numer": "-64*u**2 - 64*u"
+      },
+      {
+        "pair": [
+          5,
+          24
+        ],
+        "test": "g",
+        "invariant": "(-64*u + 128*v - 64)/(256*u + 512*v + 256)",
+        "restricted_numer": "-128*u - 128"
+      },
+      {
+        "pair": [
+          5,
+          30
+        ],
+        "test": "g",
+        "invariant": "(32*u**2 - 64*u*v + 64*u - 64*v + 32)/(256*u + 512*v + 256)",
+        "restricted_numer": "64*u**2 + 128*u + 64"
+      },
+      {
+        "pair": [
+          7,
+          19
+        ],
+        "test": "g",
+        "invariant": "(32*u**2 - 64*u*v + 64*u - 64*v + 32)/(256*u + 512*v + 256)",
+        "restricted_numer": "64*u**2 + 128*u + 64"
+      },
+      {
+        "pair": [
+          7,
+          22
+        ],
+        "test": "g",
+        "invariant": "(32*u**2 - 64*u*v - 64*v - 32)/(256*u + 512*v + 256)",
+        "restricted_numer": "64*u**2 + 64*u"
+      },
+      {
+        "pair": [
+          17,
+          19
+        ],
+        "test": "g",
+        "invariant": "(-16*u + 32*v - 16)/(256*u + 512*v + 256)",
+        "restricted_numer": "-32*u - 32"
+      },
+      {
+        "pair": [
+          19,
+          24
+        ],
+        "test": "g",
+        "invariant": "(-32*u**2 + 64*u*v + 64*v + 32)/(256*u + 512*v + 256)",
+        "restricted_numer": "-64*u**2 - 64*u"
+      },
+      {
+        "pair": [
+          22,
+          24
+        ],
+        "test": "g",
+        "invariant": "(-32*u**2 + 64*u*v - 64*u + 64*v - 32)/(256*u + 512*v + 256)",
+        "restricted_numer": "-64*u**2 - 128*u - 64"
+      },
+      {
+        "pair": [
+          22,
+          30
+        ],
+        "test": "g",
+        "invariant": "(16*u - 32*v + 16)/(256*u + 512*v + 256)",
+        "restricted_numer": "32*u + 32"
+      }
+    ]
+  },
+  {
+    "a": 2,
+    "guards": [
+      {
+        "pair": [
+          2,
+          18
+        ],
+        "test": "g",
+        "invariant": "(-512*u**2 + 1024*u*v - 1024*u + 1024*v - 512)/(256*u + 512*v + 256)",
+        "restricted_numer": "-1024*u**2 - 2048*u - 1024"
+      },
+      {
+        "pair": [
+          2,
+          21
+        ],
+        "test": "g",
+        "invariant": "(-512*u**2 + 1024*u*v + 1024*v + 512)/(256*u + 512*v + 256)",
+        "restricted_numer": "-1024*u**2 - 1024*u"
+      },
+      {
+        "pair": [
+          2,
+          25
+        ],
+        "test": "g",
+        "invariant": "(1024*u - 2048*v + 1024)/(256*u + 512*v + 256)",
+        "restricted_numer": "2048*u + 2048"
+      },
+      {
+        "pair": [
+          9,
+          18
+        ],
+        "test": "g",
+        "invariant": "(-512*u**2 + 1024*u*v + 1024*v + 512)/(256*u + 512*v + 256)",
+        "restricted_numer": "-1024*u**2 - 1024*u"
+      },
+      {
+        "pair": [
+          9,
+          21
+        ],
+        "test": "g",
+        "invariant": "(-512*u**2 + 1024*u*v - 1024*u + 1024*v - 512)/(256*u + 512*v + 256)",
+        "restricted_numer": "-1024*u**2 - 2048*u - 1024"
+      },
+      {
+        "pair": [
+          9,
+          24
+        ],
+        "test": "g",
+        "invariant": "(1024*u - 2048*v + 1024)/(256*u + 512*v + 256)",
+        "restricted_numer": "2048*u + 2048"
+      },
+      {
+        "pair": [
+          10,
+          18
+        ],
+        "test": "g",
+        "invariant": "(-256*u + 512*v - 256)/(256*u + 512*v + 256)",
+        "restricted_numer": "-512*u - 512"
+      },
+      {
+        "pair": [
+          10,
+          24
+        ],
+        "test": "g",
+        "invariant": "(512*u**2 - 1024*u*v - 1024*v - 512)/(256*u + 512*v + 256)",
+        "restricted_numer": "1024*u**2 + 1024*u"
+      },
+      {
+        "pair": [
+          10,
+          25
+        ],
+        "test": "g",
+        "invariant": "(512*u**2 - 1024*u*v + 1024*u - 1024*v + 512)/(256*u + 512*v + 256)",
+        "restricted_numer": "1024*u**2 + 2048*u + 1024"
+      },
+      {
+        "pair": [
+          14,
+          21
+        ],
+        "test": "g",
+        "invariant": "(256*u - 512*v + 256)/(256*u + 512*v + 256)",
+        "restricted_numer": "512*u + 512"
+      },
+      {
+        "pair": [
+          14,
+          24
+        ],
+        "test": "g",
+        "invariant": "(-512*u**2 + 1024*u*v - 1024*u + 1024*v - 512)/(256*u + 512*v + 256)",
+        "restricted_numer": "-1024*u**2 - 2048*u - 1024"
+      },
+      {
+        "pair": [
+          14,
+          25
+        ],
+        "test": "g",
+        "invariant": "(-512*u**2 + 1024*u*v + 1024*v + 512)/(256*u + 512*v + 256)",
+        "restricted_numer": "-1024*u**2 - 1024*u"
+      }
+    ]
+  }
+]

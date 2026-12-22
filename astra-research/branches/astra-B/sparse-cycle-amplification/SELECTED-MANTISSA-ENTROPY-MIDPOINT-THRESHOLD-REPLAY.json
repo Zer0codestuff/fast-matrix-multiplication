@@ -1,0 +1,55 @@
+{
+  "narrow": {
+    "near_midpoints": 33344,
+    "strictly_above_their_midpoint": 32899
+  },
+  "nonuniform": {
+    "gcd_bound_controls": 114,
+    "nonuniform_scalar_cases": 8160,
+    "weighted_laws": 48
+  },
+  "sharp": [
+    {
+      "entropy_sum": 2,
+      "p": 9,
+      "ties": 4,
+      "upward_tie": 1
+    },
+    {
+      "entropy_sum": 4,
+      "p": 11,
+      "ties": 16,
+      "upward_tie": 4
+    },
+    {
+      "entropy_sum": 6,
+      "p": 13,
+      "ties": 64,
+      "upward_tie": 16
+    },
+    {
+      "entropy_sum": 8,
+      "p": 15,
+      "ties": 256,
+      "upward_tie": 64
+    },
+    {
+      "entropy_sum": 10,
+      "p": 17,
+      "ties": 1024,
+      "upward_tie": 256
+    },
+    {
+      "entropy_sum": 12,
+      "p": 19,
+      "ties": 4096,
+      "upward_tie": 1024
+    },
+    {
+      "entropy_sum": 14,
+      "p": 21,
+      "ties": 16384,
+      "upward_tie": 4096
+    }
+  ]
+}

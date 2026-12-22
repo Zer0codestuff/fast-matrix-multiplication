@@ -1,0 +1,44 @@
+0 (0,) (6, 7, 7) 9
+0 (1,) (7, 6, 7) 9
+0 (2,) (7, 7, 6) 9
+0 (0, 1) (6, 6, 7) 9
+0 (0, 2) (6, 7, 6) 9
+0 (1, 2) (7, 6, 6) 9
+0 (0, 1, 2) (6, 6, 6) 9
+spectral 0 [{'axis': 0, 'nullspace': [3, 3], 'preserved': True, 'base_det': '-341452800', 'comm4': (0, 0, 1/4, 0, 0, 0, 0), 'pins': [[[[0, '1/95'], [5, '-1/95'], [6, '-1/95']], [[1, '1']], [[4, '95'], [6, '95']]]]}, {'axis': 1, 'nullspace': [3, 3], 'preserved': True, 'base_det': '30640896', 'comm4': (0, 1/2, 0, 0, 0, 0, 0), 'pins': [[[[2, '-4'], [4, '-4']], [[2, '1/4'], [3, '1/4'], [4, '-1/4']], [[4, '1']]]]}, {'axis': 2, 'nullspace': [3, 3], 'preserved': True, 'base_det': '146227200', 'comm4': (0, 0, 0, 0, 1/16, 0, 0), 'pins': [[[[2, '1']], [[1, '-1'], [6, '-1']], [[0, '1'], [1, '1'], [2, '-1']]]]}]
+1 (0,) (6, 7, 7) 9
+1 (1,) (7, 6, 7) 9
+1 (2,) (7, 7, 6) 9
+1 (0, 1) (6, 6, 7) 9
+1 (0, 2) (6, 7, 6) 9
+1 (1, 2) (7, 6, 6) 9
+1 (0, 1, 2) (6, 6, 6) 9
+spectral 1 [{'axis': 0, 'nullspace': [3, 3], 'preserved': True, 'base_det': '-782172160', 'comm4': (0, 0, 1/4, 0, 0, 0, 0), 'pins': [[[[1, '-1/22'], [3, '1/22'], [4, '1/22']], [[4, '1']], [[4, '-22']]]]}, {'axis': 1, 'nullspace': [3, 3], 'preserved': True, 'base_det': '216336384', 'comm4': (0, 0, 0, 0, 1/16, 0, 0), 'pins': [[[[6, '88']], [[3, '-1/88'], [5, '1/88'], [6, '1/88']], [[6, '1']]]]}, {'axis': 2, 'nullspace': [3, 3], 'preserved': True, 'base_det': '-30965760', 'comm4': (-1/5, 1/5, 1/5, 0, 0, 0, 0), 'pins': [[[[2, '1']], [[1, '5']], [[0, '-1/5'], [1, '1/5'], [2, '1/5']]]]}]
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1473_two_width10_sides_relative_spectral.py", line 72, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1473_two_width10_sides_relative_spectral.py", line 71, in main
+    with Path('FMM-A1473-two-width10-sides-relative-spectral-result.json').open('x')as file:json.dump(R,file,indent=2)
+                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Zero is not JSON serializable

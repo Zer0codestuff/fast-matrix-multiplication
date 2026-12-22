@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1706_six_exceptions_projected_contact_and_walks.py", line 23, in <module>
+    B=[M([list(u)for u in X]).rref()[0][:13,:].tolist()for X in B]
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "flint/types/fmpq_mat.pyx", line 120, in flint.types.fmpq_mat.fmpq_mat.__getitem__
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'slice'

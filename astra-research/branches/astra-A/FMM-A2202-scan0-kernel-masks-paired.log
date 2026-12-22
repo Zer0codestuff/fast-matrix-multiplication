@@ -1,0 +1,18 @@
+0 {'U': [], 'W': [2, 3], 'blind': [0, 1]} states [(None, 0, ('paired', 0, 1, 5, 7507)), (256, 2, None)]
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a2202_kernel_dissection_paired_shell.py", line 149, in <module>
+    print(j,G,'states',[(x.get('tested'),x.get('n_pass'),x.get('proof'))for x in t],flush=True)
+                        ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a2202_kernel_dissection_paired_shell.py", line 140, in main
+    timeout=True;break
+   ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a2202_kernel_dissection_paired_shell.py", line 80, in obstructions
+    for h in range(3):
+        ^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a2202_kernel_dissection_paired_shell.py", line 47, in paired
+    w=sum(y<<(i*n)for i in inds(x));z=w
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a2202_kernel_dissection_paired_shell.py", line 47, in <genexpr>
+    w=sum(y<<(i*n)for i in inds(x));z=w
+
+KeyboardInterrupt

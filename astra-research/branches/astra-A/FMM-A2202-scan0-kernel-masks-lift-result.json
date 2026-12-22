@@ -1,0 +1,44 @@
+[
+  {
+    "mask": {
+      "U": [],
+      "W": [
+        2,
+        3
+      ],
+      "blind": [
+        0,
+        1
+      ]
+    },
+    "side_L": {
+      "known_dyad": true,
+      "proof": [
+        "paired",
+        0,
+        1,
+        5,
+        7507
+      ],
+      "exhaustive": true,
+      "n_pass": 0
+    },
+    "side_R": {
+      "known_dyad": false,
+      "tested": 256,
+      "ruled_out": 254,
+      "n_pass": 2,
+      "examples": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "exhaustive": true
+    }
+  }
+]

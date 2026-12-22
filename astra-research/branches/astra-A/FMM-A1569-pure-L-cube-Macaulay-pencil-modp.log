@@ -1,0 +1,9 @@
+1 1 degree 76 bound 80
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1569_cube_line_geometric_border_uniform.py", line 90, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1569_cube_line_geometric_border_uniform.py", line 85, in main
+    common=f0.monic()if common is None else common.gcd(f0).monic()
+           ^^^^^^^^
+AttributeError: 'flint.types.nmod_poly.nmod_poly' object has no attribute 'monic'

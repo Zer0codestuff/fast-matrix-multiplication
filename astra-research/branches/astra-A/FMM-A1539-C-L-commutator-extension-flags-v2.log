@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1539_commutator_extension_invariant_flags.py", line 56, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1539_commutator_extension_invariant_flags.py", line 48, in main
+    cols=sorted(c);B0=mat_inv([[K[i][j]for j in cols]for i in rows]);assert B0
+                                                                            ^^
+AssertionError

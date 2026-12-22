@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "power_identity": [
+    {
+      "p": 2,
+      "h": 2,
+      "width": 4,
+      "physical_terms": 256,
+      "wrong_lane_terms": 128
+    },
+    {
+      "p": 2,
+      "h": 3,
+      "width": 8,
+      "physical_terms": 4096,
+      "wrong_lane_terms": 2048
+    },
+    {
+      "p": 3,
+      "h": 2,
+      "width": 4,
+      "physical_terms": 2916,
+      "wrong_lane_terms": 1458
+    }
+  ],
+  "full_noncommutative": {
+    "p": 3,
+    "H": 2,
+    "w": 4,
+    "matchings": 81,
+    "checked_offsets": 6561,
+    "physical_outputs": 729,
+    "matching_gates": 1458,
+    "bank_uses": 34992,
+    "literal_bank_keys": 21629,
+    "repeated_keys": 10219,
+    "onmask_cross_bank_keys": 0,
+    "reversed_order_failures": 729,
+    "missing_mixed_failures": 729
+  }
+}

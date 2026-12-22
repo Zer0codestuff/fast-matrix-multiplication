@@ -1,0 +1,202 @@
+[
+  {
+    "E": [
+      12,
+      36,
+      83
+    ],
+    "first_pin": true,
+    "second_pin": true,
+    "third_pin": true,
+    "covered_rays": [
+      "1",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "E": [
+      13,
+      37,
+      81
+    ],
+    "first_pin": true,
+    "second_pin": true,
+    "third_pin": true,
+    "covered_rays": [
+      "1",
+      "-1",
+      "-1"
+    ]
+  },
+  {
+    "E": [
+      14,
+      38,
+      82
+    ],
+    "first_pin": true,
+    "second_pin": true,
+    "third_pin": true,
+    "covered_rays": [
+      "-1",
+      "1",
+      "-1"
+    ]
+  },
+  {
+    "E": [
+      15,
+      39,
+      80
+    ],
+    "first_pin": true,
+    "second_pin": true,
+    "third_pin": true,
+    "covered_rays": [
+      "1",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "E": [
+      16,
+      40,
+      78
+    ],
+    "first_pin": true,
+    "second_pin": true,
+    "third_pin": true,
+    "covered_rays": [
+      "1",
+      "-1",
+      "1"
+    ]
+  },
+  {
+    "E": [
+      17,
+      41,
+      79
+    ],
+    "first_pin": true,
+    "second_pin": true,
+    "third_pin": true,
+    "covered_rays": [
+      "-1",
+      "1",
+      "-1"
+    ]
+  },
+  {
+    "E": [
+      12,
+      36,
+      83
+    ],
+    "row_tests": [
+      {
+        "sector": 0,
+        "rank_one_annihilator": [
+          "1",
+          "-1",
+          "1",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "-1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "fixed_C": [
+          1,
+          -1,
+          1
+        ],
+        "injective_at_fixed_C": true
+      },
+      {
+        "sector": 1,
+        "rank_one_annihilator": [
+          "-1",
+          "1",
+          "-1",
+          "-1",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fixed_C": [
+          1,
+          -1,
+          1
+        ],
+        "injective_at_fixed_C": true
+      }
+    ]
+  },
+  {
+    "E": [
+      15,
+      39,
+      80
+    ],
+    "row_tests": [
+      {
+        "sector": 0,
+        "rank_one_annihilator": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "fixed_C": [
+          0,
+          1,
+          1
+        ],
+        "injective_at_fixed_C": true
+      },
+      {
+        "sector": 1,
+        "rank_one_annihilator": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "fixed_C": [
+          0,
+          1,
+          1
+        ],
+        "injective_at_fixed_C": true
+      }
+    ]
+  }
+]

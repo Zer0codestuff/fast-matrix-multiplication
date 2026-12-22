@@ -1,0 +1,41 @@
+{
+  "label": "GF(9)",
+  "data": "M2(F7)",
+  "steer": {
+    "0": [
+      3,
+      6
+    ],
+    "1": [
+      1,
+      4
+    ],
+    "2": [
+      5,
+      8
+    ]
+  },
+  "physical_outputs": 729,
+  "matchings": 243,
+  "lane_count": 2,
+  "cost_finite_not_asymptotic": {
+    "private": 729,
+    "shared": 243,
+    "ordered_bank": [
+      1215,
+      1215
+    ]
+  },
+  "checks": {
+    "reanchor": 6561,
+    "bank_orbit0": 1215,
+    "equivariance0": 1458,
+    "convolutions0": 729,
+    "bank_orbit1": 1215,
+    "equivariance1": 1458,
+    "convolutions1": 729,
+    "pregates0": 243,
+    "pregates1": 243,
+    "ordered_outputs": 729
+  }
+}

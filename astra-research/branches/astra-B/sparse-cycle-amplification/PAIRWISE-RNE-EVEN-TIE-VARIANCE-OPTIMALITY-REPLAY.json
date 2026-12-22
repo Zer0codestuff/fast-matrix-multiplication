@@ -1,0 +1,184 @@
+{
+  "adaptive_checks": [
+    [
+      {
+        "height": 1,
+        "distinct_states": 3
+      },
+      {
+        "height": 2,
+        "distinct_states": 12
+      },
+      {
+        "height": 3,
+        "distinct_states": 132
+      },
+      {
+        "height": 4,
+        "distinct_states": 11093
+      }
+    ],
+    [
+      {
+        "height": 1,
+        "distinct_states": 3
+      },
+      {
+        "height": 2,
+        "distinct_states": 12
+      },
+      {
+        "height": 3,
+        "distinct_states": 137
+      },
+      {
+        "height": 4,
+        "distinct_states": 15584
+      }
+    ],
+    [
+      {
+        "height": 1,
+        "distinct_states": 3
+      },
+      {
+        "height": 2,
+        "distinct_states": 12
+      },
+      {
+        "height": 3,
+        "distinct_states": 137
+      },
+      {
+        "height": 4,
+        "distinct_states": 15584
+      }
+    ]
+  ],
+  "exact_local_transitions": 2048,
+  "checks": [
+    {
+      "seed_magnitude": "0",
+      "seed_variance": "0",
+      "rows": [
+        {
+          "height": 1,
+          "distinct_states": 1,
+          "potential_checks": 4,
+          "variance_float": 0.125,
+          "variance_minimizers": 1
+        },
+        {
+          "height": 2,
+          "distinct_states": 2,
+          "potential_checks": 4,
+          "variance_float": 0.15625,
+          "variance_minimizers": 1
+        },
+        {
+          "height": 3,
+          "distinct_states": 6,
+          "potential_checks": 12,
+          "variance_float": 0.185546875,
+          "variance_minimizers": 2
+        },
+        {
+          "height": 4,
+          "distinct_states": 42,
+          "potential_checks": 84,
+          "variance_float": 0.19469451904296875,
+          "variance_minimizers": 2
+        },
+        {
+          "height": 5,
+          "distinct_states": 1806,
+          "potential_checks": 3612,
+          "variance_float": 0.2015714457957074,
+          "variance_minimizers": 2
+        }
+      ]
+    },
+    {
+      "seed_magnitude": "1/16",
+      "seed_variance": "1/12",
+      "rows": [
+        {
+          "height": 1,
+          "distinct_states": 1,
+          "potential_checks": 4,
+          "variance_float": 0.16617838541666666,
+          "variance_minimizers": 1
+        },
+        {
+          "height": 2,
+          "distinct_states": 2,
+          "potential_checks": 4,
+          "variance_float": 0.17708285649617514,
+          "variance_minimizers": 1
+        },
+        {
+          "height": 3,
+          "distinct_states": 6,
+          "potential_checks": 12,
+          "variance_float": 0.19587181058356387,
+          "variance_minimizers": 2
+        },
+        {
+          "height": 4,
+          "distinct_states": 42,
+          "potential_checks": 84,
+          "variance_float": 0.1998962833472229,
+          "variance_minimizers": 2
+        },
+        {
+          "height": 5,
+          "distinct_states": 1806,
+          "potential_checks": 3612,
+          "variance_float": 0.20415630428719456,
+          "variance_minimizers": 2
+        }
+      ]
+    },
+    {
+      "seed_magnitude": "3/5",
+      "seed_variance": "5/18",
+      "rows": [
+        {
+          "height": 1,
+          "distinct_states": 1,
+          "potential_checks": 4,
+          "variance_float": 0.21888888888888888,
+          "variance_minimizers": 1
+        },
+        {
+          "height": 2,
+          "distinct_states": 2,
+          "potential_checks": 4,
+          "variance_float": 0.22164444444444445,
+          "variance_minimizers": 1
+        },
+        {
+          "height": 3,
+          "distinct_states": 6,
+          "potential_checks": 12,
+          "variance_float": 0.21064454222222223,
+          "variance_minimizers": 2
+        },
+        {
+          "height": 4,
+          "distinct_states": 42,
+          "potential_checks": 84,
+          "variance_float": 0.2103932799707463,
+          "variance_minimizers": 2
+        },
+        {
+          "height": 5,
+          "distinct_states": 1806,
+          "potential_checks": 3612,
+          "variance_float": 0.20811680617981007,
+          "variance_minimizers": 2
+        }
+      ]
+    }
+  ]
+}

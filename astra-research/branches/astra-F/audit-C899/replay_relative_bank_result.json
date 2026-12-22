@@ -1,0 +1,78 @@
+{
+  "q16": {
+    "helpers": [
+      [
+        15,
+        11,
+        4,
+        1,
+        12,
+        10,
+        14
+      ],
+      [
+        8,
+        6,
+        3,
+        13,
+        0,
+        2,
+        5
+      ]
+    ],
+    "D": 7,
+    "private_gates": 30,
+    "dense": {
+      "outputs": 4096,
+      "bad_differences": 45,
+      "physical_keys": 61576,
+      "bank_upper": 128000,
+      "bank_uses": 132240,
+      "different_differences": 29808,
+      "different_tape_bands": 18942,
+      "conflicts_if_missing_u": 122569,
+      "conflicts_if_missing_c": 25592,
+      "noncommuting_fail_if_swapped": 1216
+    }
+  },
+  "q32": {
+    "helpers": [
+      [
+        5,
+        6,
+        2,
+        29,
+        25,
+        18,
+        21,
+        20,
+        19,
+        7,
+        27,
+        17,
+        0,
+        15,
+        13
+      ],
+      [
+        24,
+        26,
+        31,
+        11,
+        14,
+        28,
+        22,
+        10,
+        1,
+        30,
+        23,
+        3,
+        9,
+        8,
+        4
+      ]
+    ],
+    "D": 15,
+    "private_gates": 62
+  }
+}

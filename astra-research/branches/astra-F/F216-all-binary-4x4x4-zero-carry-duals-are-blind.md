@@ -1,0 +1,25 @@
+# F216 — Every binary 4×4×4 dual is blind to zero carry
+
+In any field-valued ambient coordinates over F₂, a dual with all three marginal ranks at most four cannot detect the first mod-4 carry of a collectively zero tape while annihilating the termwise product Jacobian. This goes beyond CP7: published maximal ordinary rank on 4×4×4 is 9. It is not a classification for nonzero targets. The restricted n=12 tape search may now omit 3×4×4 and 4×4×4 without relying on a global minimum packet proof at that length.
+
+## Complete minimum-slice flag cover
+
+The only remaining intrinsic shape above F201/F208/F214 is 4×4×4. A nonzero x selects one of 15 distinct nonzero 4×4 matrices (first marginal full); if all have rank four there is no stationary atom. Otherwise choose a minimum-rank slice k=1,2,3 and normalize it to A=diag(I_k,0) with invertible left/right matrices. Apply the block stabilizer from F214, whose order for k=3 is 168·1²·2⁶=10,752. The code counts and checks every member of these groups by its independent block parameters.
+
+Canonicalize B mod span(A), then C mod span(A,B), then D mod span(A,B,C), each time listing exact stabilizer elements of the previous flag/cosets and marking all images. These are representations of covered flagged charts; a tensor with several possible distinguished minimum slices or flags can appear repeatedly. The rank-k target may safely discard a prefix or completed flag if a slice of rank below k is found. On any completed chart, a stationary atom must take its last two factors in left and right kernels of its chosen slice. The upper bound Σ_x (2^{4−rank(M_x)}−1)^2 can discard a chart if it is below twelve, since fewer than 12 legal atoms cannot yield an obstructed circuit by F211. For all other charts enumerate the left/right null vectors and test all four derivative contractions in the first factor, then solve the augmented binary tensor/half-carry dependence via bitset elimination.
+
+| minimum slice rank | processed flag charts before screen | pass rank/count screen | legal atoms | actual ≥12 atoms | obstructions |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 2,665,088 | 2,665,088 | 33,914,876 | 965,001 | 0 |
+| 2 | 79,047,094 | 76,744,246 | 341,333,558 | 3,415,636 | 0 |
+| 3 | 194,547,208 | 16,490,379 | 23,016,245 | 482 | 0 |
+| total | 276,259,390 | 95,899,713 | 398,264,679 | 4,381,119 | 0 |
+
+All passes completed independently of finding any positive instance. A second run reproduces every total, and exports every rank-three flag with ≥12 atoms and spaced samples of the other branches. An independent Python checker expands each local derivative/scalar in free coordinates and tests the resulting binary columns with ascending pivot order. It reproduces all exported atom counts and the absence of an odd dependency (1,552 charts: 236 rank-one, 834 rank-two, and all 482 rank-three candidate flags). This independent replay is exhaustive for the actual rank-three candidates, not for the other two branches.
+
+Reproduce `recursive-poison/zero_packet_444_low_slice.cpp` with k=1,2,3, clang++ -O3 -std=c++20; optional argument `audit` for the frozen input to `zero_packet_444_low_slice_check.py`. Comparison source: [maximal ordinary rank in this binary shape](https://arxiv.org/abs/2609.05648); its orbit count is unflagged and not intended to match. The present certificate derives its coverage separately.
+
+## Analytic consequences (all ambient sizes)
+
+* **Codimension at most five is blind.** For any dual let K_AB be the kernel of its AB→C* map inside the first two intrinsic marginal spaces. If dim K_AB≤5, then no zero carry is detectable. Proof: project to the dual marginals, employing chosen integral lifts of basis maps and ignoring projected zero terms as in F208. Partition into binary circuits; a detecting circuit restricts the dual to its intrinsic marginals. Those A and B dimensions are each at least 3 by F201, and cannot both be 3 by F208. Therefore they sum to ≥7, and the AB pair span of a circuit has rank ≥6 by the two-factor Lovitz–Petrov splitting theorem and the unsplittability argument F209. But every stationary AB dyad is in K_AB (vary the C factor), a contradiction. This claim also applies in either other pair mode.
+* **Distinct-pair capacity bound.** In any one compact dual chart, a smallest detected packet uses each ordered factor pair (x,y) at most once. Same-pair terms can be merged by XOR of their z factors. The merged term is stationary by linearity of the other contractions; its half-scalar bit is the sum of the old bits since the integer contraction Φ(x,y,−) has even coefficients and the canonical z lift differs from the sum by multiples of two. This merge preserves both odd carry and binary sum. In a 3×4×d format, the per-x capacity of (x,y) pairs is at most 2^{4−rank M_x}−1. If all slices have rank≥2 and at most two of them have rank 2, the sum is ≤2·3+5=11, too small by F211. Hence an obstruction in 3×4×d requires a rank-one slice or at least three rank-two slices. The codimension-five result excludes d≥7, and F214 excludes d≤4, so only d=5 or 6 are open for a dual with this margin pair.

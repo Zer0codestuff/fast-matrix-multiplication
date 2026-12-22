@@ -1,0 +1,95 @@
+{
+  "uv_products_separately_constant": true,
+  "uv_coefficient_checks": 3840,
+  "slot_scalings_cancel_by_exact_multidegree": true,
+  "invariants": [
+    {
+      "zero_based_trace_triples": [
+        [
+          0,
+          12,
+          12
+        ],
+        [
+          12,
+          28,
+          0
+        ],
+        [
+          28,
+          0,
+          28
+        ]
+      ],
+      "integer_numerator_factors": [
+        [
+          32,
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          -16,
+          -8,
+          0,
+          0
+        ],
+        [
+          -16,
+          -32,
+          -16,
+          0,
+          0
+        ]
+      ],
+      "reduced_invariant": "1/(t+1)",
+      "pole": "t=-1"
+    },
+    {
+      "zero_based_trace_triples": [
+        [
+          0,
+          31,
+          12
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          31,
+          12,
+          31
+        ]
+      ],
+      "integer_numerator_factors": [
+        [
+          -32,
+          -64,
+          -32,
+          0,
+          0
+        ],
+        [
+          8,
+          24,
+          24,
+          8,
+          0
+        ],
+        [
+          -16,
+          -32,
+          -16,
+          0,
+          0
+        ]
+      ],
+      "reduced_invariant": "t+1",
+      "pole": "t=infinity"
+    }
+  ]
+}

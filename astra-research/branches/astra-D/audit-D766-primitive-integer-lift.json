@@ -1,0 +1,82 @@
+{
+  "fixtures": [
+    {
+      "difference": [
+        6,
+        12,
+        -18,
+        0
+      ],
+      "gcd": 6,
+      "minimum_products": 8,
+      "actual_unit_flips": 30,
+      "basis_operations_one_direction": 12,
+      "tensor_nonzeros": 13
+    },
+    {
+      "difference": [
+        0,
+        -25,
+        15,
+        10
+      ],
+      "gcd": 5,
+      "minimum_products": 8,
+      "actual_unit_flips": 33,
+      "basis_operations_one_direction": 12,
+      "tensor_nonzeros": 11
+    },
+    {
+      "difference": [
+        14,
+        -21,
+        35
+      ],
+      "gcd": 7,
+      "minimum_products": 6,
+      "actual_unit_flips": 47,
+      "basis_operations_one_direction": 15,
+      "tensor_nonzeros": 10
+    },
+    {
+      "difference": [
+        0,
+        -13
+      ],
+      "gcd": 13,
+      "minimum_products": 4,
+      "actual_unit_flips": 13,
+      "basis_operations_one_direction": 2,
+      "tensor_nonzeros": 5
+    },
+    {
+      "difference": [
+        57,
+        66,
+        -123,
+        15,
+        0
+      ],
+      "gcd": 3,
+      "minimum_products": 10,
+      "actual_unit_flips": 235,
+      "basis_operations_one_direction": 68,
+      "tensor_nonzeros": 17
+    },
+    {
+      "difference": [
+        -100,
+        0,
+        75,
+        -50
+      ],
+      "gcd": 25,
+      "minimum_products": 8,
+      "actual_unit_flips": 57,
+      "basis_operations_one_direction": 14,
+      "tensor_nonzeros": 13
+    }
+  ],
+  "total_literal_unit_flips": 415,
+  "scope": "Supports general primitive-direction Euclidean lift with integral factors; not a replay of the unbounded machine."
+}

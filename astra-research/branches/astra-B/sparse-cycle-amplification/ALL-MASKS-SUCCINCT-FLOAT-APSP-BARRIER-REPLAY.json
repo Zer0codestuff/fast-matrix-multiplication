@@ -1,0 +1,96 @@
+{
+  "exhaustive_moment_labelings": 1082368,
+  "integrated_apsp": {
+    "logical_output_checks": 169,
+    "mask": 41,
+    "n": 13,
+    "padded_block_calls": 144,
+    "physical_witness_reads": 2704
+  },
+  "masks": {
+    "bridge": {
+      "a": 1,
+      "b": 1200,
+      "bucket_edges": 1200,
+      "cover_colorings": 12,
+      "edges": 2100,
+      "floating_intervals": 3594,
+      "independent_virtual_alias_writes": 24,
+      "selected_edges": 1200,
+      "width": 7,
+      "zero_outputs": 2
+    },
+    "complete": {
+      "a": 29,
+      "b": 45,
+      "bucket_edges": 1305,
+      "cover_colorings": 16,
+      "edges": 1305,
+      "floating_intervals": 3642,
+      "independent_virtual_alias_writes": 32,
+      "selected_edges": 1305,
+      "width": 7,
+      "zero_outputs": 91
+    },
+    "matching": {
+      "a": 1250,
+      "b": 1,
+      "bucket_edges": 1250,
+      "cover_colorings": 10,
+      "edges": 1250,
+      "floating_intervals": 3747,
+      "independent_virtual_alias_writes": 20,
+      "selected_edges": 1250,
+      "width": 7,
+      "zero_outputs": 1
+    },
+    "mixed_degrees": {
+      "a": 43,
+      "b": 9,
+      "bucket_edges": 387,
+      "cover_colorings": 9,
+      "edges": 1555,
+      "floating_intervals": 1005,
+      "independent_virtual_alias_writes": 18,
+      "selected_edges": 387,
+      "width": 7,
+      "zero_outputs": 52
+    },
+    "pure_left_star": {
+      "a": 1,
+      "b": 1500,
+      "bucket_edges": 1500,
+      "cover_colorings": 7,
+      "edges": 1500,
+      "floating_intervals": 4494,
+      "independent_virtual_alias_writes": 7,
+      "selected_edges": 1500,
+      "width": 7,
+      "zero_outputs": 2
+    },
+    "pure_right_star": {
+      "a": 1500,
+      "b": 1,
+      "bucket_edges": 1500,
+      "cover_colorings": 7,
+      "edges": 1500,
+      "floating_intervals": 4494,
+      "independent_virtual_alias_writes": 7,
+      "selected_edges": 1500,
+      "width": 7,
+      "zero_outputs": 2
+    },
+    "separate_bicliques": {
+      "a": 72,
+      "b": 20,
+      "bucket_edges": 1440,
+      "cover_colorings": 12,
+      "edges": 1440,
+      "floating_intervals": 3936,
+      "independent_virtual_alias_writes": 24,
+      "selected_edges": 1440,
+      "width": 7,
+      "zero_outputs": 128
+    }
+  }
+}

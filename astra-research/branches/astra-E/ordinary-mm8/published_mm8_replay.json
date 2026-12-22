@@ -1,0 +1,87 @@
+{
+  "kind": "ordinary exact bilinear, no search",
+  "integer_schemes": [
+    {
+      "recursion": [
+        "classical",
+        "classical",
+        "classical"
+      ],
+      "coefficients_checked": 262144,
+      "mismatches": 0,
+      "additions_subtractions": 448,
+      "products": 512,
+      "noncommutative_M2Z_dense_fixtures": 8,
+      "detected_mutant_mismatches": 1
+    },
+    {
+      "recursion": [
+        "strassen",
+        "strassen",
+        "strassen"
+      ],
+      "coefficients_checked": 262144,
+      "mismatches": 0,
+      "additions_subtractions": 1674,
+      "products": 343,
+      "noncommutative_M2Z_dense_fixtures": 8,
+      "detected_mutant_mismatches": 64
+    },
+    {
+      "recursion": [
+        "bodrato-winograd",
+        "bodrato-winograd",
+        "bodrato-winograd"
+      ],
+      "coefficients_checked": 262144,
+      "mismatches": 0,
+      "additions_subtractions": 1395,
+      "products": 343,
+      "noncommutative_M2Z_dense_fixtures": 8,
+      "detected_mutant_mismatches": 64
+    },
+    {
+      "recursion": [
+        "bodrato-winograd",
+        "classical",
+        "classical"
+      ],
+      "coefficients_checked": 262144,
+      "mismatches": 0,
+      "additions_subtractions": 576,
+      "products": 448,
+      "noncommutative_M2Z_dense_fixtures": 8,
+      "detected_mutant_mismatches": 4
+    },
+    {
+      "recursion": [
+        "bodrato-winograd",
+        "bodrato-winograd",
+        "classical"
+      ],
+      "coefficients_checked": 262144,
+      "mismatches": 0,
+      "additions_subtractions": 856,
+      "products": 392,
+      "noncommutative_M2Z_dense_fixtures": 8,
+      "detected_mutant_mismatches": 16
+    }
+  ],
+  "published_dyadic_48_tensor_and_ordinary_composition": {
+    "source_sha256": "cdee0e01d6becca3033a62e081c3883f567d3960dd084b6f50b5223e4537046a",
+    "rank4": 48,
+    "rank8": 336,
+    "rank4_check": {
+      "minimum_common_denominator_of_the_individual_term_tensors": 8,
+      "non_integral_term_tensors": 48,
+      "scaled_equations_checked": 4096,
+      "mismatches": 0
+    },
+    "rank8_check": {
+      "minimum_common_denominator_of_the_individual_term_tensors": 8,
+      "non_integral_term_tensors": 336,
+      "scaled_equations_checked": 262144,
+      "mismatches": 0
+    }
+  }
+}

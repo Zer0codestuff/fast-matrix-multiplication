@@ -1,0 +1,52 @@
+{
+  "incidence_per_axis_for_primal_and_rotated_dual": [
+    {
+      "(0, 1)": 2,
+      "(1, 0)": 2,
+      "(1, -1)": 2
+    },
+    {
+      "(1, 0)": 2,
+      "(1, -1)": 2,
+      "(0, 1)": 2
+    },
+    {
+      "(1, -1)": 2,
+      "(0, 1)": 2,
+      "(1, 0)": 2
+    }
+  ],
+  "exact_equality_six_rank_one_atom_squared_modes": "4/3, hence each atom product norm squared 64/27",
+  "exact_strassen_six_rank_one_atom_squared_prod_norms": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "full_Brent_checks": 448,
+  "dyadic_sequence_replay": [
+    {
+      "primitive_rounding_bits": 3,
+      "largest_displayed_coefficient_denominator_power": 20,
+      "tensor_equations": 64
+    },
+    {
+      "primitive_rounding_bits": 6,
+      "largest_displayed_coefficient_denominator_power": 34,
+      "tensor_equations": 64
+    },
+    {
+      "primitive_rounding_bits": 12,
+      "largest_displayed_coefficient_denominator_power": 70,
+      "tensor_equations": 64
+    },
+    {
+      "primitive_rounding_bits": 24,
+      "largest_displayed_coefficient_denominator_power": 138,
+      "tensor_equations": 64
+    }
+  ],
+  "note": "Algebraic exact replay certifies witness and incidence; global optimality invokes de Groote and analytic geometry in note."
+}

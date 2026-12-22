@@ -1,0 +1,170 @@
+[
+  {
+    "core": 0,
+    "sector": 0,
+    "component": 0,
+    "poly": [
+      "-p*(d - 1)*(p + q)*(a*d + c)",
+      "-p*(d - 1)*(p + q)*(a*d + c)"
+    ],
+    "hook_coordinates": [
+      "p + q",
+      "-a*p",
+      "p + q",
+      "a*p - q"
+    ],
+    "ray": [
+      "-d",
+      "0",
+      "1 - d",
+      "0"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 0,
+    "component": 1,
+    "poly": [
+      "a*p*(p + q)*(a*b + a*d + b)",
+      "0"
+    ],
+    "hook_coordinates": [
+      "p*(-b - d) + q*(-b - d - 1)",
+      "p",
+      "p*(-b - d) + q*(-b - d)",
+      "-p"
+    ],
+    "ray": [
+      "0",
+      "-a",
+      "0",
+      "a + 1"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 1,
+    "component": 0,
+    "poly": [
+      "p*q*(c - 1)*(b*c + d)",
+      "0"
+    ],
+    "hook_coordinates": [
+      "-p",
+      "-p + q*(b - 1)",
+      "0",
+      "p + q"
+    ],
+    "ray": [
+      "c - 1",
+      "0",
+      "-1",
+      "0"
+    ]
+  },
+  {
+    "core": 0,
+    "sector": 1,
+    "component": 1,
+    "poly": [
+      "0",
+      "-b*p*q*(a*b - a + b*c)"
+    ],
+    "hook_coordinates": [
+      "p*(a + c)",
+      "-q",
+      "-p + q",
+      "0"
+    ],
+    "ray": [
+      "0",
+      "1 - b",
+      "0",
+      "-1"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 1,
+    "component": 0,
+    "poly": [
+      "-p*q*(c + 1)*(b*c + d)",
+      "0"
+    ],
+    "hook_coordinates": [
+      "p",
+      "p + q*(-b - 1)",
+      "0",
+      "p - q"
+    ],
+    "ray": [
+      "c + 1",
+      "0",
+      "-1",
+      "0"
+    ]
+  },
+  {
+    "core": 1,
+    "sector": 1,
+    "component": 1,
+    "poly": [
+      "0",
+      "b*p*q*(a*b + a - b*c)"
+    ],
+    "hook_coordinates": [
+      "p*(-a + c)",
+      "-q",
+      "-p - q",
+      "0"
+    ],
+    "ray": [
+      "0",
+      "-b - 1",
+      "0",
+      "-1"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 1,
+    "component": 0,
+    "poly": [
+      "-p*q*(c + 1)*(b*c + d)",
+      "0"
+    ],
+    "hook_coordinates": [
+      "-p",
+      "p + q*(1 - b)",
+      "0",
+      "p + q"
+    ],
+    "ray": [
+      "c + 1",
+      "0",
+      "-1",
+      "0"
+    ]
+  },
+  {
+    "core": 2,
+    "sector": 1,
+    "component": 1,
+    "poly": [
+      "0",
+      "-b*p*q*(a*b - a - b*c)"
+    ],
+    "hook_coordinates": [
+      "p*(-a + c)",
+      "-q",
+      "-p + q",
+      "0"
+    ],
+    "ray": [
+      "0",
+      "1 - b",
+      "0",
+      "1"
+    ]
+  }
+]

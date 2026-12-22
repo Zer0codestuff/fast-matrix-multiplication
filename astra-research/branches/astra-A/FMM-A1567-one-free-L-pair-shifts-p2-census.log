@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1567_one_free_L_pair_shift_modular_hilbert_census.py", line 79, in <module>
+    main(int(sys.argv[1]))
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1567_one_free_L_pair_shift_modular_hilbert_census.py", line 62, in main
+    rows,_=dependencies([{i:Q(v)for i,v in enumerate(col)if v}for col in zip(*Q0)],p);rows=sorted(rows)
+                            ^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.13_2/Frameworks/Python.framework/Versions/3.12/lib/python3.12/fractions.py", line 264, in __new__
+    raise TypeError("argument should be a string "
+TypeError: argument should be a string or a Rational instance

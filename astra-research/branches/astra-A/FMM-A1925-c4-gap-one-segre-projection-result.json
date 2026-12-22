@@ -1,0 +1,152 @@
+[
+  {
+    "core": 0,
+    "sector": 0,
+    "formula": [
+      "-y*(b*x + d*y)*(a*x + c*y + y)",
+      "-(x - y)*(a*x + c*y)*(b*x + d*y + x)",
+      "-y*(b*x + d*y)*(a*x + c*y + x)",
+      "(x - y)*(a*x + c*y)*(b*x + d*y + x - y)"
+    ],
+    "open_witness": {
+      "t": {
+        "a": -3,
+        "b": 1,
+        "c": 1,
+        "d": 0
+      },
+      "binary_minors": [
+        "-x*y*(-3*x + 2*y)",
+        "-2*x*(-3*x + y)*(x - y)",
+        "-x*y*(-2*x + y)",
+        "(-3*x + y)*(x - y)*(2*x - y)"
+      ],
+      "affine_gcd": "1"
+    }
+  },
+  {
+    "core": 0,
+    "sector": 1,
+    "formula": [
+      "-y*(a*x + c*y)*(b*x + d*y - x)",
+      "-(x - y)*(b*x + d*y)*(a*x + c*y + x - y)",
+      "y*(x - y)*(a*x + c*y)",
+      "-y*(x - y)*(b*x + d*y)"
+    ],
+    "open_witness": {
+      "t": {
+        "a": 3,
+        "b": -1,
+        "c": 1,
+        "d": 3
+      },
+      "binary_minors": [
+        "-y*(-2*x + 3*y)*(3*x + y)",
+        "-4*x*(-x + 3*y)*(x - y)",
+        "y*(x - y)*(3*x + y)",
+        "-y*(-x + 3*y)*(x - y)"
+      ],
+      "affine_gcd": "1"
+    }
+  },
+  {
+    "core": 1,
+    "sector": 0,
+    "formula": [
+      "-y*(b*x + d*y)*(a*x + c*y + y)",
+      "-(x - y)*(a*x + c*y)*(b*x + d*y + x)",
+      "y*(b*x + d*y)*(a*x + c*y + x)",
+      "-(x - y)*(a*x + c*y)*(b*x + d*y + x - y)"
+    ],
+    "open_witness": {
+      "t": {
+        "a": -3,
+        "b": 1,
+        "c": 1,
+        "d": 0
+      },
+      "binary_minors": [
+        "-x*y*(-3*x + 2*y)",
+        "-2*x*(-3*x + y)*(x - y)",
+        "x*y*(-2*x + y)",
+        "-(-3*x + y)*(x - y)*(2*x - y)"
+      ],
+      "affine_gcd": "1"
+    }
+  },
+  {
+    "core": 1,
+    "sector": 1,
+    "formula": [
+      "-y*(a*x + c*y)*(b*x + d*y + x)",
+      "(x + y)*(b*x + d*y)*(a*x + c*y + x + y)",
+      "y*(x + y)*(a*x + c*y)",
+      "y*(x + y)*(b*x + d*y)"
+    ],
+    "open_witness": {
+      "t": {
+        "a": 1,
+        "b": -1,
+        "c": 2,
+        "d": 2
+      },
+      "binary_minors": [
+        "-2*y**2*(x + 2*y)",
+        "(-x + 2*y)*(x + y)*(2*x + 3*y)",
+        "y*(x + y)*(x + 2*y)",
+        "y*(-x + 2*y)*(x + y)"
+      ],
+      "affine_gcd": "1"
+    }
+  },
+  {
+    "core": 2,
+    "sector": 0,
+    "formula": [
+      "y*(b*x + d*y)*(a*x + c*y + y)",
+      "-(x - y)*(a*x + c*y)*(b*x + d*y + x)",
+      "-y*(b*x + d*y)*(a*x + c*y + x)",
+      "-(x - y)*(a*x + c*y)*(b*x + d*y + x - y)"
+    ],
+    "open_witness": {
+      "t": {
+        "a": -3,
+        "b": 1,
+        "c": 1,
+        "d": 0
+      },
+      "binary_minors": [
+        "x*y*(-3*x + 2*y)",
+        "-2*x*(-3*x + y)*(x - y)",
+        "-x*y*(-2*x + y)",
+        "-(-3*x + y)*(x - y)*(2*x - y)"
+      ],
+      "affine_gcd": "1"
+    }
+  },
+  {
+    "core": 2,
+    "sector": 1,
+    "formula": [
+      "y*(a*x + c*y)*(b*x + d*y - x)",
+      "(x + y)*(b*x + d*y)*(a*x + c*y + x + y)",
+      "y*(x + y)*(a*x + c*y)",
+      "y*(x + y)*(b*x + d*y)"
+    ],
+    "open_witness": {
+      "t": {
+        "a": 1,
+        "b": -1,
+        "c": 2,
+        "d": 2
+      },
+      "binary_minors": [
+        "y*(-2*x + 2*y)*(x + 2*y)",
+        "(-x + 2*y)*(x + y)*(2*x + 3*y)",
+        "y*(x + y)*(x + 2*y)",
+        "y*(-x + 2*y)*(x + y)"
+      ],
+      "affine_gcd": "1"
+    }
+  }
+]

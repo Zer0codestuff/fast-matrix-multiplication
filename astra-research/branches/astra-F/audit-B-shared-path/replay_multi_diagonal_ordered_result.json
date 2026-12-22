@@ -1,0 +1,53 @@
+{
+  "tape": {
+    "1": 2,
+    "2": 14,
+    "3": 42,
+    "9": 882,
+    "27": 21114
+  },
+  "affine_F9": {
+    "outputs": 729,
+    "raw_coefficients": 10206,
+    "banks": 972,
+    "routings": 2916,
+    "cross_pair_also_desired_output": 0,
+    "repeated_keys": 972,
+    "max_reuse": 3,
+    "switched_multiplication_detected": 729,
+    "pool_types": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "dense_F9_all_offsets": {
+    "outputs": 6561,
+    "raw_coefficients": 91854,
+    "banks": 8748,
+    "routings": 26244,
+    "cross_pair_also_desired_output": 4374,
+    "repeated_keys": 8748,
+    "max_reuse": 3,
+    "switched_multiplication_detected": 6561,
+    "pool_types": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "explicit_dense_F27_squared": {
+    "rows": 729,
+    "dense_outputs": 531441,
+    "pool_types": 53,
+    "private_products": 708588,
+    "bank_product_upper": 77274,
+    "total_upper": 785862
+  }
+}

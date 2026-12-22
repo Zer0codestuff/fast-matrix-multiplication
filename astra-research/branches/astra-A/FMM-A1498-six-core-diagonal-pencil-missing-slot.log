@@ -1,0 +1,20 @@
+side 0 h 0 span of protected pencil B,C 5 5
+g 1 mins [{'rows': (0, 1), 'cols': (1, 2), 'poly': '-z11'}, {'rows': (0, 1), 'cols': (2, 3), 'poly': '-z11'}, {'rows': (0, 3), 'cols': (2, 4), 'poly': '-z19 - z23'}] constant uncond []
+g 2 mins [{'rows': (0, 2), 'cols': (0, 1), 'poly': '-z15*z24 + z15*z25 + z17*z24 - z17*z25'}, {'rows': (0, 2), 'cols': (0, 2), 'poly': '-z15 + z17'}, {'rows': (0, 2), 'cols': (0, 3), 'poly': 'z15 - z17'}] constant uncond []
+side 0 h 1 span of protected pencil B,C 5 5
+g 2 mins [{'rows': (0, 2), 'cols': (0, 1), 'poly': 'z17*z24'}, {'rows': (0, 2), 'cols': (0, 5), 'poly': 'z17*z22'}, {'rows': (0, 2), 'cols': (1, 4), 'poly': 'z17*z24'}] constant uncond []
+g 0 mins [{'rows': (1, 3), 'cols': (0, 2), 'poly': 'z2 - z4'}, {'rows': (1, 3), 'cols': (0, 4), 'poly': '-z2 + z4'}, {'rows': (1, 3), 'cols': (1, 2), 'poly': '-z2 + z4'}] constant uncond []
+side 0 h 2 span of protected pencil B,C 5 5
+g 0 mins [{'rows': (1, 2), 'cols': (3, 5), 'poly': 'z20 + z24'}, {'rows': (1, 3), 'cols': (2, 3), 'poly': 'z21*z4 + z25*z4'}, {'rows': (1, 3), 'cols': (2, 5), 'poly': 'z20*z4 + z24*z4'}] constant uncond []
+g 1 mins [{'rows': (1, 3), 'cols': (0, 1), 'poly': '-z11 + z7'}, {'rows': (1, 3), 'cols': (0, 3), 'poly': 'z11 - z7'}, {'rows': (1, 3), 'cols': (1, 2), 'poly': '-z11*z23 + z11*z25 + z23*z7 - z25*z7'}] constant uncond []
+exception all 6 [z1 + z3, z5 - 1, 1 - z8, -z10 - z6, z12 - 1, z14 + z16]
+side 1 h 0 span of protected pencil B,C 5 5
+g 1 mins [{'rows': (0, 1), 'cols': (0, 2), 'poly': 'z7'}, {'rows': (0, 1), 'cols': (2, 4), 'poly': 'z7'}, {'rows': (0, 3), 'cols': (2, 5), 'poly': '-z18 - z19 - z20 - z21'}] constant uncond []
+g 2 mins [{'rows': (1, 2), 'cols': (0, 1), 'poly': '-z17*z18 - z17*z20 + z17*z22 + z17*z24'}, {'rows': (1, 2), 'cols': (0, 4), 'poly': '-z17*z18 + z17*z22'}, {'rows': (1, 2), 'cols': (1, 2), 'poly': '-z17*z18 - z17*z20 + z17*z22 + z17*z24'}] constant uncond []
+side 1 h 1 span of protected pencil B,C 5 5
+g 2 mins [{'rows': (1, 2), 'cols': (0, 1), 'poly': '-z15*z18 - z15*z19 - z15*z20 - z15*z21 + z15*z22 + z15*z23 + z15*z24 + z15*z25'}, {'rows': (1, 2), 'cols': (0, 4), 'poly': '-z15*z18 - z15*z19 + z15*z22 + z15*z23'}, {'rows': (1, 2), 'cols': (1, 2), 'poly': '-z15*z18 - z15*z19 - z15*z20 - z15*z21 + z15*z22 + z15*z23 + z15*z24 + z15*z25'}] constant uncond []
+g 0 mins [{'rows': (1, 3), 'cols': (0, 2), 'poly': 'z2'}, {'rows': (1, 3), 'cols': (0, 4), 'poly': '-z2'}, {'rows': (1, 3), 'cols': (1, 2), 'poly': '-z2'}] constant uncond []
+side 1 h 2 span of protected pencil B,C 5 5
+g 0 mins [{'rows': (1, 3), 'cols': (2, 3), 'poly': 'z18*z5 + z19*z5 + z20*z5 + z21*z5'}, {'rows': (1, 3), 'cols': (2, 5), 'poly': 'z18*z5 + z20*z5'}, {'rows': (1, 3), 'cols': (3, 4), 'poly': 'z18*z5 + z19*z5 + z20*z5 + z21*z5'}] constant uncond []
+g 1 mins [{'rows': (1, 3), 'cols': (0, 1), 'poly': 'z10'}, {'rows': (1, 3), 'cols': (0, 2), 'poly': 'z10*z18 + z10*z19 - z10*z22 - z10*z23'}, {'rows': (1, 3), 'cols': (0, 3), 'poly': '-z10'}] constant uncond []
+exception all 6 [-z3, -z0 - z4, -z6 - z8, -z11, z12, z14 + z16]

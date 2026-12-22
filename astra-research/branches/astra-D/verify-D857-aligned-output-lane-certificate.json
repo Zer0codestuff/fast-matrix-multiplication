@@ -1,0 +1,34 @@
+{
+  "dps_class_moments": [
+    {
+      "out_factor_rank": 1,
+      "member_count": 32,
+      "amplitude_squared": "8",
+      "each_incoming_and_outgoing_moment_multiplier": 8
+    },
+    {
+      "out_factor_rank": 2,
+      "member_count": 16,
+      "amplitude_squared": "16",
+      "each_incoming_and_outgoing_moment_multiplier": 4
+    }
+  ],
+  "rectangular_non_global_control": {
+    "count": 11,
+    "Brent_coefficients_each": 144,
+    "original": {
+      "Phi": "36",
+      "Psi": "24"
+    },
+    "swapped_layout": {
+      "Phi": "36",
+      "Psi": "24"
+    },
+    "balanced_lanes_Phi": "35",
+    "rational_scalar_rebase": {
+      "Phi": "35",
+      "Psi": "21"
+    },
+    "strict_relative_to_two_selected_tapes_only": true
+  }
+}

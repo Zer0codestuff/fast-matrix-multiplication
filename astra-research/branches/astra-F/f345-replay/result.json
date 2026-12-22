@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "targets": [
+    {
+      "m": 27,
+      "n": 26,
+      "p": 29,
+      "normal": 24,
+      "dmin": 5,
+      "s": 0,
+      "index": 24,
+      "test_vectors": 3
+    },
+    {
+      "m": 24,
+      "n": 26,
+      "p": 27,
+      "normal": 23,
+      "dmin": 5,
+      "s": 0,
+      "index": 23,
+      "test_vectors": 4
+    },
+    {
+      "m": 27,
+      "n": 26,
+      "p": 29,
+      "normal": 24,
+      "dmin": 5,
+      "s": 0,
+      "index": 24,
+      "test_vectors": 3
+    },
+    {
+      "m": 24,
+      "n": 26,
+      "p": 27,
+      "normal": 23,
+      "dmin": 5,
+      "s": 0,
+      "index": 23,
+      "test_vectors": 4
+    },
+    {
+      "m": 27,
+      "n": 26,
+      "p": 30,
+      "normal": 24,
+      "dmin": 3,
+      "s": 1,
+      "index": 23,
+      "test_vectors": 4
+    },
+    {
+      "m": 24,
+      "n": 26,
+      "p": 28,
+      "normal": 23,
+      "dmin": 3,
+      "s": 1,
+      "index": 22,
+      "test_vectors": 5
+    },
+    {
+      "m": 27,
+      "n": 26,
+      "p": 30,
+      "normal": 24,
+      "dmin": 3,
+      "s": 1,
+      "index": 23,
+      "test_vectors": 4
+    },
+    {
+      "m": 24,
+      "n": 26,
+      "p": 28,
+      "normal": 23,
+      "dmin": 3,
+      "s": 1,
+      "index": 22,
+      "test_vectors": 5
+    },
+    {
+      "m": 27,
+      "n": 26,
+      "p": 31,
+      "normal": 24,
+      "dmin": 2,
+      "s": 2,
+      "index": 22,
+      "test_vectors": 5
+    },
+    {
+      "m": 24,
+      "n": 26,
+      "p": 29,
+      "normal": 23,
+      "dmin": 2,
+      "s": 2,
+      "index": 21,
+      "test_vectors": 6
+    },
+    {
+      "m": 27,
+      "n": 26,
+      "p": 31,
+      "normal": 24,
+      "dmin": 2,
+      "s": 2,
+      "index": 22,
+      "test_vectors": 5
+    },
+    {
+      "m": 24,
+      "n": 26,
+      "p": 29,
+      "normal": 23,
+      "dmin": 2,
+      "s": 2,
+      "index": 21,
+      "test_vectors": 6
+    }
+  ],
+  "factor_cases": [
+    {
+      "m": 3,
+      "n": 2,
+      "r": 3,
+      "lower_index": 2,
+      "good_subspace": 2,
+      "checks": 6
+    },
+    {
+      "m": 3,
+      "n": 3,
+      "r": 4,
+      "lower_index": 2,
+      "good_subspace": 2,
+      "checks": 6
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "r": 6,
+      "lower_index": 2,
+      "good_subspace": 2,
+      "checks": 6
+    },
+    {
+      "m": 6,
+      "n": 3,
+      "r": 6,
+      "lower_index": 3,
+      "good_subspace": 3,
+      "checks": 18
+    },
+    {
+      "m": 6,
+      "n": 6,
+      "r": 9,
+      "lower_index": 3,
+      "good_subspace": 3,
+      "checks": 18
+    },
+    {
+      "m": 7,
+      "n": 8,
+      "r": 11,
+      "lower_index": 4,
+      "good_subspace": 4,
+      "checks": 28
+    },
+    {
+      "m": 8,
+      "n": 7,
+      "r": 10,
+      "lower_index": 5,
+      "good_subspace": 5,
+      "checks": 40
+    }
+  ],
+  "dimension_tests": 19,
+  "kronecker_vectors": 54,
+  "factor_checks": 122
+}

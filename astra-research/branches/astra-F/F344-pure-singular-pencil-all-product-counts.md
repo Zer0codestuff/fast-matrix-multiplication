@@ -1,0 +1,46 @@
+# F344 — Sharp conditioning at every cap for all purely singular Kronecker pencils
+
+Let \(L_k(x,y)\) be the \(k\times(k+1)\) pencil with x on the diagonal and y on the superdiagonal. Let T be a direct sum of arbitrary positive-length right blocks \(L_{k_i}\) and left blocks \(L_{\ell_j}^{\top}\), of final dimensions \(M\times N\), over the native \(\mathbb R\) or \(\mathbb C\). Fixed invertible coordinate changes do not affect exponents. Write
+\[
+  B=\max(M,N),\qquad A=\sum_i(k_i+1)+\sum_j(\ell_j+1).
+\]
+Ignore any \(L_0\) zero-only input/output coordinates by restricting and later restoring them; the dimensions here do not count such unused coordinates.
+
+**Complete pure-singular frontier.** Its native Euclidean border rank is B, and its exact rank is A. With max-atom norm and tensor Frobenius bias \(\varepsilon\), the optimal amplitude is \(\Theta(\varepsilon^{-1})\) at **every** cap \(B\le r<A\), and bounded from A onward. Below B there is a positive bias floor. The interval is empty if all blocks have the same orientation. By F327, the corresponding actual isolated-product RNE minimax phases are positive floor / \(\Theta(u^{1/2})\) / \(\Theta(u)\) at those same bands. This matches both fields and permits precision-dependent tapes at fixed count. All statements are native-field with exact linear maps and ideal exponent, not fully rounded SLPs. The 0/1 canonical pencil is itself a literal restriction \((xM_0+yM_1)v\) of rectangular matrix multiplication.
+
+For a **mixed** pencil (same singular blocks plus a regular summand dimension \(D_0\)), count all active rows/columns in M,N and add \(D_0\) to A. The lower \(\Gamma=\Omega(\varepsilon^{-1})\) at every \(B\le r<A\) still holds unchanged. It is **sharp over C** for that entire band: use the all-singular minimum construction and minimum-count complex regular tape of F340 with exponent \(<1\). Over R it is sharp wherever the regular part can allocate a tape of exponent \(\le1\) at the remaining count; e.g., real-spectrum with Jordan lengths \(\le3\) at minimum, or an all-real spectrum with one spare product by F342. This does not claim that A is the exact rank of the mixed pencil or any sharp result at its later product bands.
+
+## 1. One evaluation detects missing right directions even with extra products
+
+Let \(b_R\) be the number of positive right blocks; \(A=M+b_R\), counting the regular summand in both expressions if present. Let \(Z\subset \mathbb K^2\otimes\mathbb K^N\) be the row span of the output flattening \([M_0\ M_1]\), which has rank M by conciseness (true blockwise). Targets and approximants here use physical transposes, not a conjugated bilinear product; Hermitian orthogonality is used only for the analysis of complex coefficient-vector norms.
+
+For an approximating tape of cap r normalize each nonzero atom's left factor \(\ell_i=(a_i,b_i)\) and its input covector \(v_i\) to have unit Euclidean norm, absorbing their magnitude into the output vector \(u_i\). Then \(t_i=\ell_i\otimes v_i\) has norm 1 and \(\|u_i\|\le\Gamma\). The actual output row span \(Z_\varepsilon\) is contained in the span S of these \(t_i\), and has dimension M at sufficiently small bias. The fixed full-row-rank target and bias \(O(\varepsilon)\) imply \(\|P_{Z_\varepsilon}-P_Z\|=O(\varepsilon)\), e.g. using the row-projector formula with the uniformly invertible row Gram; this has no dependency on conditioning of the tape factors. Decompose
+\[
+  t_i = z'_i+e_i,\qquad z'_i\in Z_\varepsilon,\quad e_i\in E,\qquad
+  E=S\cap Z_\varepsilon^\perp,\quad \dim E\le r-M .
+\]
+This is an orthogonal decomposition of each *unit* \(t_i\), so no uncontrolled coefficient multiplies the \(O(\varepsilon)\) subspace leakage.
+
+On each of the \(b_R\) right blocks identify its \(k+1\) input coordinates with polynomial coefficients of degrees \(0,\ldots,k\). For any real number \(\xi\), take the linear quotient evaluation
+\[
+ Q_\xi(f_0,f_1)_j=f_{1,j}(\xi)-\xi f_{0,j}(\xi)
+\]
+on those blocks, ignoring all input coordinates of left or regular blocks. This kills all Z: on the rows of \(L_k\), the y monomial is exactly z times the x monomial, and other blocks contribute zero. For a product form \(t_i\), \(Q_\xi(t_i)=(b_i-\xi a_i)\, F_\xi(v_i)\), with \(F_\xi(v_i)\) the vector of its \(b_R\) input-polynomial evaluations. Choose a fixed finite set of \(r+1\) distinct real \(\xi\)'s in a bounded interval. Some \(\xi\) simultaneously gives \(|b_i-\xi a_i|\ge c>0\) for all normalized left factors, by the two-value argument of F340 §1 (works for complex coefficients and for projective roots at infinity). As \(Q_\xi z_i'=O(\varepsilon)\) and \(Q_\xi(E)\) has dimension \(\le r-M\), every \(F_\xi(v_i)\) is a vector of this one fixed subspace plus \(O(\varepsilon)\). The finite \(\xi\) choices give uniform constants.
+
+If \(r<A\), take a unit covector \(c\) annihilating \(Q_\xi(E)\), possible because \(r-M<b_R\). Define the physical input test vector w on right block j to be \(c_j(1,\xi,\ldots,\xi^{k_j})\), zero elsewhere. Its norm is between 1 and a fixed bound; \(|v_i(w)|=|cF_\xi(v_i)|=O(\varepsilon)\) for every term. But \(\|M_0 w\|\ge1\): x-diagonal output includes the first coordinate \(c_j\) in each separate right block, with \(k_j\ge1\). The approximant's same action has norm at most \(\sum_i|a_i|\|u_i\||v_i(w)|\le C r\varepsilon\Gamma\), and the approximation changes the action by only \(O(\varepsilon)\). This proves the claimed lower uniformly for all tapes. The lower covers intermediate product caps, not just the case \(\dim E=0\), and does not assume the quotient image E is independent of \(\varepsilon\). Below B either input or output flattening gives a positive bias floor. Since any exact tape would have finite amplitude, the bound also independently proves the purely singular exact-rank lower (the same number is classical).
+
+## 2. A single rank-saving bridge for each right-left pair
+
+For a single pair \(L_k\oplus L_\ell^\top\), dimension \(n=k+\ell+1\) on each side, choose a fixed linear pencil \(C(x,y)\) of size \((\ell+1)\times(k+1)\), and consider
+\[
+   T_t=\begin{pmatrix}L_k&0\\t C& L_\ell^\top\end{pmatrix}.
+\]
+The determinant at t=1 is, up to fixed sign, \(f_\ell^\top C f_k\), where \(f_{k,j}=(-y)^{k-j}x^j\), \(0\le j\le k\), is the signed maximal-minor null vector of \(L_k\). Indeed upper k rows must use k of their k+1 columns; all columns of the lower-right group enter the lower rows, so precisely **one** crossing position is used. Laplace expansion gives the displayed expression. Products of coordinates of the two null vectors cover every monomial of degree \(k+\ell\); with the x and y coefficients of C this spans every homogeneous binary polynomial of degree n. Choose rational C so the determinant is \(\prod_{i=1}^n(x+\alpha_i y)\) for distinct rational \(\alpha_i\). Hence first slice invertible, normalized second slice has n distinct real rational eigenvalues, and \(T_1\) has an exact n-product real rational tape. This is just the elementary diagonalization of a regular pencil with simple real eigenvalues.
+
+Left-multiply \(T_1\) by \(\operatorname{diag}(I_k,tI_{\ell+1})\) and right-multiply by \(\operatorname{diag}(I_{k+1},t^{-1}I_\ell)\). The result is **exactly** \(T_t\); at \(t>0\) it keeps n products and has amplitude \(O(t^{-1})\) and bias \(O(t)\). Every unmatched singular block \(L_k\) has an exact \(k+1\) product tape over Q: transpose \(L_k^\top\) is multiplication of a polynomial of degree at most k−1 by \(x+yz\), computed by evaluation at k+1 distinct rational nodes and interpolation. Tensor leg exchange preserves the scalar product count. Pair arbitrarily as many right and left blocks as possible, keeping all other blocks exact. Each pair saves one product; the total is \(A-\min(b_R,b_L)=B\). This gives the bound already at min count, hence at all later caps up to A, and the standalone choices give exact count A. With a mixed regular part, add any valid tape for it to the paired singular tape; the thresholds stated above use only fixed direct sums.
+
+## 3. Prior art, falsification, and replay
+
+[JáJá, Optimal Evaluation of Pairs of Bilinear Forms](https://epubs.siam.org/doi/10.1137/0208037) and [Sumi–Miyazaki–Sakata, §4 and Theorem 3.8](https://arxiv.org/pdf/0808.1167) already establish the exact counts in Kronecker normal form. The novelty here is the **uniform conditioning lower all the way through every intermediate count** by one eval-nullspace and matching one-bridge approximation. Ordinary exact rank must not be presented as novel. The proof compares bias and max-atom norms, not pointwise condition numbers of an individual best low-rank tape. A quotient dimension is counted once for the output flattening \(r-M\), not independently spent at every right block. The evaluation is one \(\xi\) for the *whole tape*, chosen to avoid all products' roots, and the physical input is chosen after that; this matches worst-case accuracy. There is no need to test at the known same \(\xi\) for all approximation tapes.
+
+Run `python3 f344-replay/verify_singular_bridge_and_eval_cut.py` for exact rational rectangular/square bridge fixtures, full tensor coefficients, and exact annihilator inputs replayed at multiple product caps. No publication.

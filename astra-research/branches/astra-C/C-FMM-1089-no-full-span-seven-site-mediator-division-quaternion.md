@@ -1,0 +1,45 @@
+# C1089. No seven-dimensional rational-residue algebra can mediate a division quaternion product
+
+Let \(D\) be a quaternion division algebra over \(K\), in any characteristic. There is **no** seven-dimensional commutative Artin \(K\)-algebra \(B\) with all residue fields \(K\) and linear maps \(u,v:D\to B,\ \pi:B\to D\) satisfying \(\pi(u(x)v(y))=xy\). This finishes the abstract rational-site obstruction of C1087/C1088. Consequently any characteristic-two formal seven-product approximation of full division quaternion multiplication must have a **span-defective limiting Segre scheme in degree \((1,1)\)** (the limiting dyad span cannot equal the span of the saturated projective scheme). This does **not** preclude such span-defective arcs; formal border 7 versus 8 is still open in char2 here.
+
+Encode lines, constants and jets by pullback to \(D\) under the two injective encoders. Write \(X_{AB}\) for the left space annihilating the two constant evaluations at sites \(A,B\), and \(Y_{AB}\) for the analogous right space. Write \(X_{T,A}\), \(Y_{T,A}\) for the two linear jet cuts imposing order at least 2 in a length-three site \(A\). All such spaces have dimension at least two.
+
+## Tool: rank-at-most-three subproducts force quadratic field alignment
+
+For two subspaces \(X,Y\subset D\) of dimensions at least two, if \(XY\) has linear span dimension at most three then both are two-planes and are aligned: their right and left fields coincide. First, three independent rows in one space and two independent columns in the other would force a three-space invariant under multiplication by a nonscalar quadratic element, impossible by even \(K\)-dimension over that subfield. For two-planes choose nonzero \(x_0,y_0\); left/right division normalizes \(X,Y\) to \(F=x_0^{-1}X\), \(E=Yy_0^{-1}\), each a quadratic subfield. If they differ, \(1,a,b\) independent for nonscalars \(a\in F,b\in E\); \(ab\) cannot be in their span because \((a-\gamma)b=\alpha+\beta a\) would force \(b\in F\). Hence their product span is four unless \(F=E\). In the aligned case the right stabilizer field of \(X\) equals the left stabilizer field of \(Y\) and is independent of pivot choice. Two distinct right planes over one such field have zero intersection; likewise left planes.
+
+Use ordinary rank-at-most-three to obtain the span hypothesis when needed. Another fact is that a genuine division bilinear product restricted to two spaces of dimensions ≥2 cannot have ordinary rank ≤2: choosing nonzero \(x\) annihilating a first factor in a putative two-term formula leaves at most rank one on the second space, contradicting invertibility of multiplication by \(x\).
+
+## The remaining partitions from C1088
+
+C1088 removes all sites of length ≥4, noncurvilinear triples, and partitions with at most one nonreduced site. A curvilinear length-two site yields at most one product if one input's constant is zero, and vanishes if both are zero. A curvilinear length-three site yields at most one product if both constants are zero or if one input has order ≥2; it vanishes when the two orders add to at least 3. Other simple sites cost at most one.
+
+### \(2+2+1+1+1\)
+
+Cut one side's constant at the first double site and the other side's constant at the second. The resulting product uses at most \(1+1+3=5\) terms, contradicting the exact companion rank six for any paired hyperplane cuts of division quaternion multiplication. The two-input form of the cut is equivalent by cyclic reduced trace to the usual input/output form.
+
+### \(2+2+2+1\)
+
+Let \(A,B,C\) be the double sites. For any distinct \(i,j,k\in\{A,B,C\}\), restrict to \(X_{ik},Y_{jk}\). Site \(k\) vanishes, sites \(i,j\) cost one each, and the simple site costs one. Thus \(X_{ik}\)'s right field equals \(Y_{jk}\)'s left field. The six constraints form a connected cycle on the six planes \(X_{AB},X_{AC},X_{BC}\) and \(Y_{AB},Y_{AC},Y_{BC}\), so all those fields are one field. Any two of the left planes share the common kernel of the three left evaluations (dimension ≥1). Pairwise shared nonzero vectors force equality of their planes over the common field. Thus on a common two-dimensional left space all three double constants vanish; the same on the right. Their product now has only the one simple term, contradiction.
+
+### \(3+2+1+1\)
+
+Let \(A\) be the triple, \(B\) the double. The pairs \((X_{T,A},Y_{AB})\) and \((X_{AB},Y_{T,A})\) each cost at most three: \(A\) vanishes, \(B\) costs ≤1, and two sites are simple. Also \((X_{AB},Y_{AB})\) costs at most three: \(A\) costs ≤1, \(B\) vanishes. The three alignment relations identify all four quadratic fields. Both left planes lie in \(\ker\alpha_{A,0}\), so intersect nontrivially and coincide. Both right planes coincide similarly. The equalities allow imposing both high \(A\) cuts and both zero \(B\) constants, leaving only two simple terms, contradiction.
+
+### \(3+2+2\)
+
+Let \(A\) be the triple, \(B,C\) the doubles. Choose nonzero \(x_0,y_0\) in the two common kernels of all three constants (each dimension ≥1), and normalize both to quaternion unit 1 by the division isotopy in the statement, not by multiplying in \(B\). Their mediator product lies on the single top line of site \(A\); its image is nonzero and spans \(K1\).
+
+For \(X_{AB}\), multiplication by this fixed \(y_0\) (now 1) has mediator image supported at the top line of \(A\) and the top line of \(C\). Hence \(X_{AB}\) is contained in the span of their two images, and has dimension at least two. The same holds for \(Y_{AB}\) multiplying by \(x_0\): **\(X_{AB}=Y_{AB}\)**, and similarly \(X_{AC}=Y_{AC}\). On \((X_{AB},Y_{AC})\) all three sites cost at most one each (both constants cut at \(A\), one cut at each other site). The alignment lemma and the presence of 1 in both spaces imply \(X_{AB}=Y_{AC}\). Thus the shared plane is radical on both sides at every site and its multiplication can use only the single top line of \(A\), contradiction.
+
+### \(3+3+1\)
+
+Let \(A,B\) be the triples, \(C\) the simple. Again normalize nonzero vectors from the two common three-constant kernels to 1. The pair \((X_{AB},Y_{AB})\) costs at most three (the two top lines plus the simple site), so these two planes, both containing 1, equal a quadratic field \(F\subset D\). On that restricted product, the three output vectors \(\pi(z_A^2),\pi(z_B^2),\pi(1_C)\) **all lie in \(F\)**. In detail the three-term algorithm for the two-dimensional division field has each pair of input functionals independent: otherwise some nonzero input kills two and has multiplication rank at most one. Choose a nonzero input killing any one of the three; the surviving two products have independent opposite input factors and output image \(F\), so their two output vectors belong to \(F\). This checks all three vectors without assuming individual product outputs descend automatically.
+
+Now \((X_{T,A},Y_{T,B})\) lands entirely in the span of those same three output lines, thus in \(F\): at each triple one factor has order ≥2, while \(C\) is simple. Pick nonzero \(x\) in \(X_{T,A}\cap F\), which exists because both lie in the same three-dimensional first-constant kernel at \(A\). As \(xY_{T,B}\subset F\) and \(x^{-1}\in F\), this gives \(Y_{T,B}=F\). But the first derivative functional at \(B\) on \(F=Y_{AB}\) was one of the nonzero field input factors just shown, whereas \(Y_{T,B}\) kills that derivative. Contradiction.
+
+These cover all partitions not already excluded. The span-defective projective-limit case is the real remaining gap in turning this into a full characteristic-two rank-eight **border** theorem.
+
+## Formal specialization and field conventions
+
+The formal application concerns a \(K((t))\)-sum of seven decomposable tensors limiting to the quaternion tensor, with \(K\) preserved. A quaternion division algebra cannot occur over finite \(K\), so an affine chart in each of the two input-dual factors can be chosen over \(K\) avoiding all finitely many residual heads. If the seven generic dyads are dependent, the generic tape can be recompressed to six or fewer by Gaussian elimination; a six-product approximation is excluded by paired term cuts on two distinct terms, yielding at most four against the paired lower of five, even in characteristic two. Thus the span has generic dimension seven, and the proper Hilbert scheme produces a flat length-seven structure with rational residue sites; its special dyad evaluation scheme need not span seven. When it does, evaluation of bidegree \( (1,1) \) sections in the chosen charts is onto its seven-dimensional algebra, and dual evaluation identifies its span with the entire limiting Grassmann plane, since the incident containment persists by the flat evaluation rank. Evaluation factors as \(a(x)b(y)\) in the commutative special algebra. Each reduced quaternion output slice belongs to the limiting Grassmann plane, giving the asserted linear decoder and the contradiction. A relation in the saturated special scheme that was not a reduction of integral degree-\((1,1)\) relations breaks this argument, not the formal definition.

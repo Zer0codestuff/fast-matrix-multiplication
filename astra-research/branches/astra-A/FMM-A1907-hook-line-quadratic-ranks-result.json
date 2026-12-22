@@ -1,0 +1,571 @@
+[
+  {
+    "c": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cases": [
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1",
+            "1",
+            "0"
+          ]
+        ],
+        "generic_rank": 5,
+        "pivot_minor": "-1",
+        "exceptional": [
+          [
+            "inf",
+            5
+          ]
+        ],
+        "exceptional_factorization": []
+      },
+      {
+        "parameter": [
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1",
+            "1"
+          ]
+        ],
+        "generic_rank": 6,
+        "pivot_minor": "-1",
+        "exceptional": [
+          [
+            "0",
+            6
+          ],
+          [
+            "inf",
+            6
+          ]
+        ],
+        "exceptional_factorization": [
+          "t"
+        ]
+      },
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 5,
+        "pivot_minor": "1",
+        "exceptional": [],
+        "exceptional_factorization": []
+      },
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "0",
+            "-1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        ],
+        "generic_rank": 7,
+        "pivot_minor": "-t**4*(t + 1)",
+        "exceptional": [
+          [
+            "-1",
+            6
+          ],
+          [
+            "0",
+            5
+          ],
+          [
+            "inf",
+            7
+          ]
+        ],
+        "exceptional_factorization": [
+          "t",
+          "t + 1"
+        ]
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "cases": [
+      {
+        "parameter": [
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1",
+            "1"
+          ]
+        ],
+        "generic_rank": 6,
+        "pivot_minor": "-1",
+        "exceptional": [
+          [
+            "inf",
+            6
+          ]
+        ],
+        "exceptional_factorization": []
+      },
+      {
+        "parameter": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "generic_rank": 5,
+        "pivot_minor": "-1",
+        "exceptional": [
+          [
+            "inf",
+            5
+          ]
+        ],
+        "exceptional_factorization": []
+      },
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "generic_rank": 7,
+        "pivot_minor": "-t**3*(t + 1)",
+        "exceptional": [
+          [
+            "-1",
+            6
+          ],
+          [
+            "0",
+            7
+          ],
+          [
+            "inf",
+            5
+          ]
+        ],
+        "exceptional_factorization": [
+          "t",
+          "t + 1"
+        ]
+      },
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        ],
+        "generic_rank": 7,
+        "pivot_minor": "-t**3*(t + 1)",
+        "exceptional": [
+          [
+            "-1",
+            6
+          ],
+          [
+            "0",
+            5
+          ],
+          [
+            "inf",
+            7
+          ]
+        ],
+        "exceptional_factorization": [
+          "t",
+          "t + 1"
+        ]
+      }
+    ]
+  },
+  {
+    "c": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "cases": [
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "-1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 6,
+        "pivot_minor": "-t**6",
+        "exceptional": [
+          [
+            "0",
+            6
+          ],
+          [
+            "inf",
+            6
+          ]
+        ],
+        "exceptional_factorization": [
+          "t"
+        ]
+      },
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 5,
+        "pivot_minor": "-t**5",
+        "exceptional": [
+          [
+            "0",
+            5
+          ],
+          [
+            "inf",
+            5
+          ]
+        ],
+        "exceptional_factorization": [
+          "t"
+        ]
+      },
+      {
+        "parameter": [
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 7,
+        "pivot_minor": "-t**4",
+        "exceptional": [
+          [
+            "0",
+            6
+          ],
+          [
+            "inf",
+            5
+          ]
+        ],
+        "exceptional_factorization": [
+          "t"
+        ]
+      },
+      {
+        "parameter": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "-1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 7,
+        "pivot_minor": "-t**2*(t - 1)**5",
+        "exceptional": [
+          [
+            "0",
+            6
+          ],
+          [
+            "1",
+            5
+          ],
+          [
+            "inf",
+            7
+          ]
+        ],
+        "exceptional_factorization": [
+          "t",
+          "t - 1"
+        ]
+      }
+    ]
+  },
+  {
+    "c": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "cases": [
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 5,
+        "pivot_minor": "t**5",
+        "exceptional": [
+          [
+            "0",
+            5
+          ],
+          [
+            "inf",
+            5
+          ]
+        ],
+        "exceptional_factorization": [
+          "t"
+        ]
+      },
+      {
+        "parameter": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "-1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 6,
+        "pivot_minor": "t**6",
+        "exceptional": [
+          [
+            "0",
+            6
+          ],
+          [
+            "inf",
+            6
+          ]
+        ],
+        "exceptional_factorization": [
+          "t"
+        ]
+      },
+      {
+        "parameter": [
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 7,
+        "pivot_minor": "t**5*(t - 1)",
+        "exceptional": [
+          [
+            "0",
+            5
+          ],
+          [
+            "1",
+            7
+          ],
+          [
+            "inf",
+            6
+          ]
+        ],
+        "exceptional_factorization": [
+          "t",
+          "t - 1"
+        ]
+      },
+      {
+        "parameter": [
+          [
+            "1",
+            "1",
+            "-1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "generic_rank": 5,
+        "pivot_minor": "1",
+        "exceptional": [],
+        "exceptional_factorization": []
+      }
+    ]
+  }
+]

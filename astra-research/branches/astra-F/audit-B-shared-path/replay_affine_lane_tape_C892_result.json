@@ -1,0 +1,50 @@
+{
+  "local": {
+    "2,2": {
+      "outputs": 4,
+      "cross_terms": 16,
+      "mixed_lane_terms": 8,
+      "raw_ordered_coefficients": 32
+    },
+    "2,3": {
+      "outputs": 4,
+      "cross_terms": 40,
+      "mixed_lane_terms": 24,
+      "raw_ordered_coefficients": 68
+    },
+    "3,4": {
+      "outputs": 9,
+      "cross_terms": 432,
+      "mixed_lane_terms": 324,
+      "raw_ordered_coefficients": 684
+    },
+    "4,5": {
+      "outputs": 16,
+      "cross_terms": 2496,
+      "mixed_lane_terms": 2112,
+      "raw_ordered_coefficients": 3728
+    },
+    "5,5": {
+      "outputs": 25,
+      "cross_terms": 6400,
+      "mixed_lane_terms": 5600,
+      "raw_ordered_coefficients": 9725
+    },
+    "8,9": {
+      "outputs": 64,
+      "cross_terms": 189952,
+      "mixed_lane_terms": 182784,
+      "raw_ordered_coefficients": 240704
+    }
+  },
+  "full_physical": {
+    "side": 16,
+    "outputs": 256,
+    "bank_keys": 1400,
+    "cross_uses": 2560,
+    "repeat_keys": 756,
+    "max_reuse": 8,
+    "failure_if_swapped_banks": 256,
+    "failure_if_missing_mixed": 256
+  }
+}

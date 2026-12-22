@@ -1,0 +1,33 @@
+# C883 · Binary fixed-level connectivity hard with arity N^α for every α<2
+
+**Candidate theorem with proof, pending independent audit.** For any fixed rational \(0<\alpha<2\), deciding exact constant-count connectivity of two given ordinary N-square matrix multiplication schemes over F₂ is PSPACE-complete even when each move may arbitrarily refactor up to \(\lfloor N^\alpha\rfloor\) products. This strengthens the binary side of C882. Strict ternary integers remain covered only in the smaller exponent range C882 known here. No symmetry quotient, near-Strassen budget, or first-reduction theorem is claimed. Move budget is calibrated to the actual matrix side N, not a separately supplied promise.
+
+The literal minimal-packet separation, high-girth wires, and readback are unchanged from C881. Only the quotient-independent ballast needs replacing. Here is an exact binary stencil of dimension O(k log(Ak)) and O(k³) terms per residual coordinate anchor, where A is their number.
+
+## 1. A joint tag/node Vandermonde code
+
+Let \(h=\lceil\log_2(k+1)\rceil,\ell=3h+1,Q=2^\ell\). Use \(T=\mathbb F_Q\) embedded as a subfield of \(E=\mathbb F_{2^u}\), where u is the least multiple of ℓ with \(u\ge\ell+\lceil\log_2 A\rceil\). Assign each anchor a distinct coset g+T. For t∈T set
+\[
+        F_g(t)=(\,t,\ t(t+g),\ \ldots,\ t(t+g)^{k-1}\,)\in E^k
+\]
+and view it as a binary vector of length \(D=ku\). It vanishes at t=0. For any ≤k distinct (g,t) with t nonzero, the points t+g are distinct, and the columns F_g(t) are independent even over E by Vandermonde and nonzero column multipliers t. Hence they are independent over F₂. The joint formula avoids the tensor-product feature dimension of C882.
+
+## 2. Every original coordinate is an exact (Q−1)-term stencil
+
+Fix g. Each binary linear functional of \(F_g(t)\) is a sum of traces of polynomials in t of degree ≤k over E. Any binary linear functional on E is \(\operatorname{Tr}_{E/\mathbb F_2}(\lambda\,\cdot)\); directly expanding the trace shows that the resulting function on T is a sum of monomials with exponents \(j2^a\), \(1\le j\le k\), \(0\le a<\ell\) (use \(t^{2^\ell}=t\)). We allow a constant when adding the coordinate anchor. For any product of up to three such entries, a positive exponent contributes a sum of at most 3h powers of 2 before reduction modulo \(Q-1\), by binary expansion of the at most three values of j. That exponent **cannot** have residue zero. Proof: fold powers around ℓ positions; whenever a slot has two tokens, carry to the next slot modulo ℓ. Each carry reduces the number of tokens by one and never deletes the last token. The result is a nonempty proper subset of the ℓ slots (there were ≤3h<ℓ tokens), representing a residue strictly between zero and \(Q-1\). Hence its sum over all t∈T is zero, by the finite field multiplicative character identity for powers. The constant term sums to Q=0 as well.
+
+Therefore the sum, over all t∈T, of the product tensor of three such affine binary factors is zero **exactly over F₂**. At t=0 the factors are the original coordinate anchor. The other Q−1 nodes thus exactly sum to that anchor, without signs in characteristic two. \(Q=O(k^3)\). This logic permits an arbitrary binary linear code on the feature coordinates since each resulting entry is still a binary linear functional of F_g(t).
+
+## 3. Linear-distance encoding instead of repetition
+
+Encode the D binary coordinates by a binary linear map of Hamming distance≥k+1 and length \(D+O(k\log(D+k))\). Explicitly choose \(v=\lceil\log_2(D+k+1)\rceil\) and group bits into \(b=\lceil D/v\rceil\) coefficients in \(\mathbb F_{2^v}\) (pad the last group). Evaluate the corresponding polynomial of degree <b at b+k distinct field elements; express values as bits. A nonzero word has at least k+1 nonzero field evaluations, hence at least k+1 nonzero binary coordinates. This is simply a Reed–Solomon code expanded in binary. The number of feature coordinates is consequently \(O(k\log(Ak))\). Place them in a coordinate complement to the core. Suppressing any one entry at the physical anchor position changes that factor by at most one coordinate. A combination of ≤k atoms with nonzero coefficients has a raw nonzero feature by §1, and its encoded support has at least k+1 entries, so the ≤k offsets/suppressions cannot erase it. This proves packetwise independence modulo the core. Nonzero t yields nonzero factors after suppression.
+
+Finite fields can be constructed deterministically in polynomial time by enumerating monic irreducibles and testing; \(2^u< O(Q^2 A)\) and \(2^v=O(D+k)\) suffice. The subfield T is the kernel of \(x\mapsto x^Q-x\), a linear map on the binary vector space, and distinct coset representatives can be listed by Gaussian elimination. This is an existence proof with explicit elementary polynomial complexity for the reductions, not a reliance on heuristic field search.
+
+## 4. Correct arity calibration at α≥1 too
+
+Given source NCL input size S, choose an integer \(p>1/(2-\alpha)\) and \(N=(S+C)^p\) for suitable constant C. Set \(k=\lfloor N^\alpha\rfloor\) by integer root/power arithmetic. We do **not** invert the floor by rounding \(k^{1/\alpha}\); that naive shortcut would not control the rule when α≥1. Subdivision gives a core with coordinate dimensions O(Sk); here \(N^2/k\gg S\), so the core can be placed in arbitrary coordinate subspaces of the three N²-dimensional physical modes. A distinguished single physical row is unnecessary without the symmetry quotient. The ordinary tensor minus the core has at most N⁶ binary coordinate anchors; thus O(k log(Ak))≤O(k log N) feature slots separate in each mode in the same N² space. The new entire tape has polynomial length in S and uses exactly the targeted graph rule \(k=\lfloor N^\alpha\rfloor\). Positive moves remain two-slot lifts. Every negative path maps to legal NCL paths by C881. PSPACE membership is unchanged.
+
+## Independent finite verification and limits
+
+fmm_C883_trace_stencil_exact.py checks complete binary triple moments of the feature systems including constants in two actual subfield/coset examples, one with k=2, one with k=3; also checks distinctness and three-wise independence in the latter. It uses no numerical tests. The main exponent-digit argument covers all k; the tiny computation is a falsification check. The exact integer stencil does **not** follow from binary trace cancellation: that distinction is the reason C882 gives the separate smaller ternary exponent. At α=2 the coordinate-ledger requirement \(N^2\gg Sk\) fails; none of this is a result for arity comparable to the full input length.

@@ -1,0 +1,218 @@
+{
+  "checks": [
+    {
+      "axis": 0,
+      "kernel_source": "verify-D935-DPS48-palette-kernel-axis-0.json",
+      "sha256": "b490bc2158da2f383729b67d7a79bb61da777fcd34d935bdf065b6eaa3196198",
+      "exact_annihilation_zero": 3200,
+      "kernel_rank_at_point": [
+        77,
+        19,
+        23,
+        11
+      ],
+      "rank": 8,
+      "kernel_minor_cols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        12
+      ]
+    },
+    {
+      "axis": 1,
+      "kernel_source": "verify-D935-DPS48-palette-kernel-axis-1.json",
+      "sha256": "3bbac9c7ef9ea5d8919541bc7a2c420b882f26894c4f9c038f986078d7577fbf",
+      "exact_annihilation_zero": 3200,
+      "kernel_rank_at_point": [
+        77,
+        19,
+        23,
+        11
+      ],
+      "rank": 8,
+      "kernel_minor_cols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        11
+      ]
+    },
+    {
+      "axis": 2,
+      "kernel_source": "verify-D935-DPS48-palette-kernel-axis-2.json",
+      "sha256": "c32a24a4da9d524fd0aa4bb96056c056db8409a8256c61593a02454a56ed8c38",
+      "exact_annihilation_zero": 3200,
+      "kernel_rank_at_point": [
+        77,
+        19,
+        23,
+        11
+      ],
+      "rank": 8,
+      "kernel_minor_cols": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "basepoint_exact_residual_flattening_ranks": [
+    8,
+    8,
+    8
+  ],
+  "basepoint_minor_columns": [
+    [
+      0,
+      1,
+      2,
+      3,
+      16,
+      17,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      32,
+      33,
+      34,
+      38
+    ],
+    [
+      0,
+      2,
+      4,
+      8,
+      16,
+      18,
+      19,
+      20
+    ]
+  ],
+  "chart_sources": [
+    [
+      "verify-D881-DPS48-fixed-U-rational-surface.json",
+      "8cc4f409c1b42cab02dff4b53e194b6741b5bccf2838c71e15fe0a682150a1d4"
+    ],
+    [
+      "verify-D883-DPS48-fixed-V-explicit-rational-surface.json",
+      "929b6bb404a48b5ed74e6ef54a1fa7325bde613dc55155a3b59d9ccb8f179dfe"
+    ]
+  ],
+  "local_projector_numerator_coefficient_span_ranks": [
+    25,
+    25,
+    25
+  ],
+  "middle_palette_matching": [
+    [
+      31,
+      30,
+      26,
+      27,
+      16,
+      22,
+      27,
+      30,
+      27,
+      26,
+      26,
+      16,
+      31,
+      29,
+      26,
+      22,
+      29,
+      29,
+      14,
+      31,
+      22,
+      14,
+      16,
+      29,
+      14,
+      14,
+      31,
+      22,
+      30,
+      16,
+      27,
+      30
+    ],
+    [
+      24,
+      26,
+      31,
+      28,
+      26,
+      31,
+      21,
+      27,
+      26,
+      28,
+      30,
+      21,
+      30,
+      30,
+      26,
+      28,
+      28,
+      27,
+      25,
+      31,
+      25,
+      21,
+      31,
+      25,
+      27,
+      24,
+      25,
+      21,
+      24,
+      24,
+      27,
+      30
+    ]
+  ],
+  "middle_palette_conjugator": [
+    "0",
+    "0",
+    "2",
+    "0",
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-2"
+  ],
+  "regular": [
+    1,
+    1,
+    1
+  ]
+}

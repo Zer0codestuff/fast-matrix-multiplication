@@ -1,0 +1,14 @@
+# Non-diagonal four-parameter D948 chart with exact 2-local core rank seventeen
+
+Take the native cyclic D948 exterior tensor in the regular D956 gauge, with three independent displacement parameters and one **independent** slope:
+```
+t_a = 2 u_a,   x_a = 1+t_a,   y_a = 1+r_a t_a,
+(r_0,r_1,r_2) = (1, 1+2 v_1, 1).
+```
+For every (u0,u1,u2,v1) in Z₂^4 and its image modulo every 2^k, subtract the resulting marked 32 exterior terms from native 4-by-4 matrix multiplication. The ensuing core has **exact ordinary rank 17**. Thus this strict four-parameter chart includes non-diagonal points, with the three displacement parameters unequal and the middle vertex slope not one. It does not assert independent slopes at all three vertices.
+
+A rational 17-tape is explicit over Q(u0,u1,u2,v1), with all solved native coefficients defined on every such 2-adic parameter. Direct polynomial replay uses the pinned D948 projector numerators, the D956 regularizing matrices and the actual x_a,y_a above (x and y are separate in the parser). The common denominator has total degree 28. After clearing, all 4,096 native tensor identities are checked with exact polynomial arithmetic. The checker verifies each primitive integer denominator of the core **and** all native normalized exterior factors is odd on each of the 16 parity classes. Independently at each parity class, 4,096 literal tensor tests (65,536 in total) verify that the core reduction is exactly the F424/F428 D961 binary lower-bound target, while the core plus its regular exterior map is the binary matrix product. This supplies both the uniform upper and the lower from reduction; not a new binary or dense record.
+
+Discovery used the rational simplex at total degree 9 and modular-denominator/FLINT Newton reconstruction. The final two last-leg factors (slots 0 and 7) are recovered by solving, for each third-leg coordinate, the exact 2×2 system from the native first-two coordinate pairs (1,1) and (12,0) after subtracting the 32 direct exterior terms and 15 complete core atoms. Its determinant is 2-adically odd at all sixteen parity classes. This recovers the missing factors without treating finite samples as proof. Exact verification follows independently regardless of reconstruction quality. The existing all-ring 49 algorithms and F442's exact integer 17 at a fixed point are separate; an odd polynomial denominator at every 2-adic input is not an integer denominator unit over Z.
+
+Replay with `OPENBLAS_NUM_THREADS=1 ../../../.local/env/bin/python -B f441-replay/verify_F444_four_symbolic.py`. The output payload `f441-replay/verify_F444_four_symbolic.json` has SHA 81e74a0f820d072b1291d4839d59153fbb324840cc3ef4e6810106edd5d40b05; the script has SHA 42e91b43a26f57a504b92615782d1015cf78b80af99d1db21c183cd36339de6d. Inputs are the local D948/D956/D961 pins in that source and `reconstruct_F441_four_rational.json`. No external publication. Wider independent-slope interpolation is exploration only.

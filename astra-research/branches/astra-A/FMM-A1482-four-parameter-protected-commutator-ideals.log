@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1482_four_parameter_protected_commutator_ideals.py", line 57, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1482_four_parameter_protected_commutator_ideals.py", line 26, in main
+    N,co0=next((Z,sp.Matrix([k**j for j in range(5)]))for k in range(1,12)if (Z:=sum((k**j*A for j,A in enumerate(W0)),sp.zeros(7))).det())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

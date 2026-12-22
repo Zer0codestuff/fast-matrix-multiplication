@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "tree": [
+    {
+      "h": 1,
+      "q": 3,
+      "nodes": 2,
+      "tested_pairs": 1,
+      "tree_nodes": 3,
+      "anchors": [
+        1
+      ]
+    },
+    {
+      "h": 2,
+      "q": 4,
+      "nodes": 4,
+      "tested_pairs": 12,
+      "tree_nodes": 7,
+      "anchors": [
+        1,
+        2
+      ]
+    },
+    {
+      "h": 3,
+      "q": 6,
+      "nodes": 8,
+      "tested_pairs": 84,
+      "tree_nodes": 7,
+      "anchors": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "h": 4,
+      "q": 10,
+      "nodes": 16,
+      "tested_pairs": 480,
+      "tree_nodes": 15,
+      "anchors": [
+        1,
+        2,
+        4,
+        0
+      ]
+    },
+    {
+      "h": 5,
+      "q": 18,
+      "nodes": 32,
+      "tested_pairs": 2480,
+      "tree_nodes": 15,
+      "anchors": [
+        1,
+        2,
+        4,
+        0,
+        0
+      ]
+    }
+  ],
+  "powers": [
+    {
+      "q": 2,
+      "h": 2,
+      "count": 16,
+      "coefficients": 256,
+      "error2_scale": 375.0722888383722,
+      "amp2_scale": 59.050963460840485
+    },
+    {
+      "q": 2,
+      "h": 2,
+      "count": 16,
+      "coefficients": 256,
+      "error2_scale": 362.4462554294392,
+      "amp2_scale": 50.692255162963264
+    },
+    {
+      "q": 3,
+      "h": 2,
+      "count": 25,
+      "coefficients": 625,
+      "error2_scale": 488.3301674704982,
+      "amp2_scale": 286.85801516935646
+    },
+    {
+      "q": 3,
+      "h": 2,
+      "count": 25,
+      "coefficients": 625,
+      "error2_scale": 478.37839734324103,
+      "amp2_scale": 256.46097650296906
+    },
+    {
+      "q": 2,
+      "h": 3,
+      "count": 64,
+      "coefficients": 4096,
+      "error2_scale": 5153.988431212503,
+      "amp2_scale": 453.7749125629155
+    },
+    {
+      "q": 2,
+      "h": 3,
+      "count": 64,
+      "coefficients": 4096,
+      "error2_scale": 4894.360542244063,
+      "amp2_scale": 360.9212213827418
+    },
+    {
+      "q": 5,
+      "h": 2,
+      "count": 49,
+      "coefficients": 2401,
+      "error2_scale": 811.430859081969,
+      "amp2_scale": 2140.5632910960867
+    },
+    {
+      "q": 5,
+      "h": 2,
+      "count": 49,
+      "coefficients": 2401,
+      "error2_scale": 801.2330193585583,
+      "amp2_scale": 1977.8137046688012
+    },
+    {
+      "q": 3,
+      "h": 3,
+      "count": 125,
+      "coefficients": 15625,
+      "error2_scale": 8905.37327711199,
+      "amp2_scale": 4858.480720254709
+    },
+    {
+      "q": 3,
+      "h": 3,
+      "count": 125,
+      "coefficients": 15625,
+      "error2_scale": 8612.556871829369,
+      "amp2_scale": 4107.0684150307525
+    }
+  ],
+  "profile_pairs": 3057,
+  "exact_power_slice_entries": 46006
+}

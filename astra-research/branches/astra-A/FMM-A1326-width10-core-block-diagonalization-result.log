@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1326_width10_core_block_diagonalization.py", line 40, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-A/fmm_a1326_width10_core_block_diagonalization.py", line 23, in main
+    G=sp.Matrix.hstack(*U,*W);assert G.shape==(7,7)and G.det()
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

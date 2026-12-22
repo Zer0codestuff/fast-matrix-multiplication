@@ -1,0 +1,1187 @@
+{
+  "status": "PASS",
+  "ordinary_newton": [
+    {
+      "a": [
+        2,
+        1
+      ],
+      "d": 2,
+      "D": 12,
+      "pole": 5,
+      "scale": "1/8",
+      "coefficients": 432
+    },
+    {
+      "a": [
+        2,
+        1
+      ],
+      "d": 2,
+      "D": 12,
+      "pole": 5,
+      "scale": "1/32",
+      "coefficients": 432
+    },
+    {
+      "a": [
+        3,
+        1
+      ],
+      "d": 3,
+      "D": 30,
+      "pole": 11,
+      "scale": "1/8",
+      "coefficients": 2700
+    },
+    {
+      "a": [
+        3,
+        1
+      ],
+      "d": 3,
+      "D": 30,
+      "pole": 11,
+      "scale": "1/32",
+      "coefficients": 2700
+    },
+    {
+      "a": [
+        2,
+        3
+      ],
+      "d": 2,
+      "D": 36,
+      "pole": 9,
+      "scale": "1/8",
+      "coefficients": 3888
+    },
+    {
+      "a": [
+        2,
+        3
+      ],
+      "d": 2,
+      "D": 36,
+      "pole": 9,
+      "scale": "1/32",
+      "coefficients": 3888
+    },
+    {
+      "a": [
+        2,
+        1,
+        1
+      ],
+      "d": 2,
+      "D": 20,
+      "pole": 5,
+      "scale": "1/8",
+      "coefficients": 1600
+    },
+    {
+      "a": [
+        2,
+        1,
+        1
+      ],
+      "d": 2,
+      "D": 20,
+      "pole": 5,
+      "scale": "1/32",
+      "coefficients": 1600
+    },
+    {
+      "a": [
+        4,
+        1
+      ],
+      "d": 2,
+      "D": 24,
+      "pole": 11,
+      "scale": "1/8",
+      "coefficients": 1728
+    },
+    {
+      "a": [
+        4,
+        1
+      ],
+      "d": 2,
+      "D": 24,
+      "pole": 11,
+      "scale": "1/32",
+      "coefficients": 1728
+    }
+  ],
+  "discrete": [
+    {
+      "a": [
+        2,
+        1
+      ],
+      "d": 2,
+      "steps": [
+        {
+          "k": 1,
+          "field": "C",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 1
+        },
+        {
+          "k": 2,
+          "field": "C",
+          "scale_exps": [
+            1,
+            2
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "C",
+          "scale_exps": [
+            2,
+            3
+          ],
+          "pole": 10,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "C",
+          "scale_exps": [
+            2,
+            4
+          ],
+          "pole": 10,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "C",
+          "scale_exps": [
+            3,
+            5
+          ],
+          "pole": 15,
+          "first_nonzero_error_order": 5
+        },
+        {
+          "k": 6,
+          "field": "C",
+          "scale_exps": [
+            3,
+            6
+          ],
+          "pole": 15,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "C",
+          "scale_exps": [
+            4,
+            7
+          ],
+          "pole": 20,
+          "first_nonzero_error_order": 7
+        },
+        {
+          "k": 8,
+          "field": "C",
+          "scale_exps": [
+            4,
+            8
+          ],
+          "pole": 20,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "C",
+          "scale_exps": [
+            5,
+            9
+          ],
+          "pole": 25,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 2,
+          "field": "C",
+          "scale_exps": [
+            1,
+            2
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 1,
+          "field": "R",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 1
+        },
+        {
+          "k": 2,
+          "field": "R",
+          "scale_exps": [
+            1,
+            2
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "R",
+          "scale_exps": [
+            2,
+            3
+          ],
+          "pole": 10,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "R",
+          "scale_exps": [
+            2,
+            4
+          ],
+          "pole": 10,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "R",
+          "scale_exps": [
+            3,
+            5
+          ],
+          "pole": 15,
+          "first_nonzero_error_order": 5
+        },
+        {
+          "k": 6,
+          "field": "R",
+          "scale_exps": [
+            3,
+            6
+          ],
+          "pole": 15,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "R",
+          "scale_exps": [
+            4,
+            7
+          ],
+          "pole": 20,
+          "first_nonzero_error_order": 7
+        },
+        {
+          "k": 8,
+          "field": "R",
+          "scale_exps": [
+            4,
+            8
+          ],
+          "pole": 20,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "R",
+          "scale_exps": [
+            5,
+            9
+          ],
+          "pole": 25,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 2,
+          "field": "R",
+          "scale_exps": [
+            1,
+            2
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 2
+        }
+      ]
+    },
+    {
+      "a": [
+        3,
+        1
+      ],
+      "d": 3,
+      "steps": [
+        {
+          "k": 1,
+          "field": "C",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 1
+        },
+        {
+          "k": 2,
+          "field": "C",
+          "scale_exps": [
+            1,
+            2
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "C",
+          "scale_exps": [
+            1,
+            3
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "C",
+          "scale_exps": [
+            2,
+            4
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "C",
+          "scale_exps": [
+            2,
+            5
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 5
+        },
+        {
+          "k": 6,
+          "field": "C",
+          "scale_exps": [
+            2,
+            6
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "C",
+          "scale_exps": [
+            3,
+            7
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 7
+        },
+        {
+          "k": 8,
+          "field": "C",
+          "scale_exps": [
+            3,
+            8
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "C",
+          "scale_exps": [
+            3,
+            9
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 6,
+          "field": "C",
+          "scale_exps": [
+            2,
+            6
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 1,
+          "field": "R",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 1
+        },
+        {
+          "k": 2,
+          "field": "R",
+          "scale_exps": [
+            1,
+            2
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "R",
+          "scale_exps": [
+            2,
+            3
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "R",
+          "scale_exps": [
+            2,
+            4
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "R",
+          "scale_exps": [
+            3,
+            5
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 5
+        },
+        {
+          "k": 6,
+          "field": "R",
+          "scale_exps": [
+            3,
+            6
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "R",
+          "scale_exps": [
+            4,
+            7
+          ],
+          "pole": 44,
+          "first_nonzero_error_order": 7
+        },
+        {
+          "k": 8,
+          "field": "R",
+          "scale_exps": [
+            4,
+            8
+          ],
+          "pole": 44,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "R",
+          "scale_exps": [
+            5,
+            9
+          ],
+          "pole": 55,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 6,
+          "field": "R",
+          "scale_exps": [
+            3,
+            6
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 6
+        }
+      ]
+    },
+    {
+      "a": [
+        2,
+        3
+      ],
+      "d": 2,
+      "steps": [
+        {
+          "k": 1,
+          "field": "C",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 9,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 2,
+          "field": "C",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 9,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "C",
+          "scale_exps": [
+            2,
+            1
+          ],
+          "pole": 12,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "C",
+          "scale_exps": [
+            2,
+            2
+          ],
+          "pole": 18,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "C",
+          "scale_exps": [
+            3,
+            2
+          ],
+          "pole": 19,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 6,
+          "field": "C",
+          "scale_exps": [
+            3,
+            2
+          ],
+          "pole": 19,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "C",
+          "scale_exps": [
+            4,
+            3
+          ],
+          "pole": 28,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 8,
+          "field": "C",
+          "scale_exps": [
+            4,
+            3
+          ],
+          "pole": 28,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "C",
+          "scale_exps": [
+            5,
+            3
+          ],
+          "pole": 31,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 6,
+          "field": "C",
+          "scale_exps": [
+            3,
+            2
+          ],
+          "pole": 19,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 1,
+          "field": "R",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 9,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 2,
+          "field": "R",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 9,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "R",
+          "scale_exps": [
+            2,
+            2
+          ],
+          "pole": 18,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 4,
+          "field": "R",
+          "scale_exps": [
+            2,
+            2
+          ],
+          "pole": 18,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "R",
+          "scale_exps": [
+            3,
+            3
+          ],
+          "pole": 27,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 6,
+          "field": "R",
+          "scale_exps": [
+            3,
+            3
+          ],
+          "pole": 27,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "R",
+          "scale_exps": [
+            4,
+            4
+          ],
+          "pole": 36,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 8,
+          "field": "R",
+          "scale_exps": [
+            4,
+            4
+          ],
+          "pole": 36,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "R",
+          "scale_exps": [
+            5,
+            5
+          ],
+          "pole": 45,
+          "first_nonzero_error_order": 10
+        },
+        {
+          "k": 6,
+          "field": "R",
+          "scale_exps": [
+            3,
+            3
+          ],
+          "pole": 27,
+          "first_nonzero_error_order": 6
+        }
+      ]
+    },
+    {
+      "a": [
+        2,
+        1,
+        1
+      ],
+      "d": 2,
+      "steps": [
+        {
+          "k": 1,
+          "field": "C",
+          "scale_exps": [
+            1,
+            1,
+            1
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 1
+        },
+        {
+          "k": 2,
+          "field": "C",
+          "scale_exps": [
+            1,
+            2,
+            2
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "C",
+          "scale_exps": [
+            2,
+            3,
+            3
+          ],
+          "pole": 10,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "C",
+          "scale_exps": [
+            2,
+            4,
+            4
+          ],
+          "pole": 10,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "C",
+          "scale_exps": [
+            3,
+            5,
+            5
+          ],
+          "pole": 15,
+          "first_nonzero_error_order": 5
+        },
+        {
+          "k": 6,
+          "field": "C",
+          "scale_exps": [
+            3,
+            6,
+            6
+          ],
+          "pole": 15,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "C",
+          "scale_exps": [
+            4,
+            7,
+            7
+          ],
+          "pole": 20,
+          "first_nonzero_error_order": 7
+        },
+        {
+          "k": 8,
+          "field": "C",
+          "scale_exps": [
+            4,
+            8,
+            8
+          ],
+          "pole": 20,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "C",
+          "scale_exps": [
+            5,
+            9,
+            9
+          ],
+          "pole": 25,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 2,
+          "field": "C",
+          "scale_exps": [
+            1,
+            2,
+            2
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 1,
+          "field": "R",
+          "scale_exps": [
+            1,
+            1,
+            1
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 1
+        },
+        {
+          "k": 2,
+          "field": "R",
+          "scale_exps": [
+            1,
+            2,
+            2
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "R",
+          "scale_exps": [
+            2,
+            3,
+            3
+          ],
+          "pole": 10,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "R",
+          "scale_exps": [
+            2,
+            4,
+            4
+          ],
+          "pole": 10,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "R",
+          "scale_exps": [
+            3,
+            5,
+            5
+          ],
+          "pole": 15,
+          "first_nonzero_error_order": 5
+        },
+        {
+          "k": 6,
+          "field": "R",
+          "scale_exps": [
+            3,
+            6,
+            6
+          ],
+          "pole": 15,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "R",
+          "scale_exps": [
+            4,
+            7,
+            7
+          ],
+          "pole": 20,
+          "first_nonzero_error_order": 7
+        },
+        {
+          "k": 8,
+          "field": "R",
+          "scale_exps": [
+            4,
+            8,
+            8
+          ],
+          "pole": 20,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "R",
+          "scale_exps": [
+            5,
+            9,
+            9
+          ],
+          "pole": 25,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 2,
+          "field": "R",
+          "scale_exps": [
+            1,
+            2,
+            2
+          ],
+          "pole": 5,
+          "first_nonzero_error_order": 2
+        }
+      ]
+    },
+    {
+      "a": [
+        4,
+        1
+      ],
+      "d": 2,
+      "steps": [
+        {
+          "k": 1,
+          "field": "C",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 1
+        },
+        {
+          "k": 2,
+          "field": "C",
+          "scale_exps": [
+            1,
+            2
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "C",
+          "scale_exps": [
+            1,
+            3
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "C",
+          "scale_exps": [
+            1,
+            4
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "C",
+          "scale_exps": [
+            2,
+            5
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 5
+        },
+        {
+          "k": 6,
+          "field": "C",
+          "scale_exps": [
+            2,
+            6
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "C",
+          "scale_exps": [
+            2,
+            7
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 7
+        },
+        {
+          "k": 8,
+          "field": "C",
+          "scale_exps": [
+            2,
+            8
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "C",
+          "scale_exps": [
+            3,
+            9
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 4,
+          "field": "C",
+          "scale_exps": [
+            1,
+            4
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 1,
+          "field": "R",
+          "scale_exps": [
+            1,
+            1
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 1
+        },
+        {
+          "k": 2,
+          "field": "R",
+          "scale_exps": [
+            1,
+            2
+          ],
+          "pole": 11,
+          "first_nonzero_error_order": 2
+        },
+        {
+          "k": 3,
+          "field": "R",
+          "scale_exps": [
+            2,
+            3
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 3
+        },
+        {
+          "k": 4,
+          "field": "R",
+          "scale_exps": [
+            2,
+            4
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 4
+        },
+        {
+          "k": 5,
+          "field": "R",
+          "scale_exps": [
+            3,
+            5
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 5
+        },
+        {
+          "k": 6,
+          "field": "R",
+          "scale_exps": [
+            3,
+            6
+          ],
+          "pole": 33,
+          "first_nonzero_error_order": 6
+        },
+        {
+          "k": 7,
+          "field": "R",
+          "scale_exps": [
+            4,
+            7
+          ],
+          "pole": 44,
+          "first_nonzero_error_order": 7
+        },
+        {
+          "k": 8,
+          "field": "R",
+          "scale_exps": [
+            4,
+            8
+          ],
+          "pole": 44,
+          "first_nonzero_error_order": 8
+        },
+        {
+          "k": 9,
+          "field": "R",
+          "scale_exps": [
+            5,
+            9
+          ],
+          "pole": 55,
+          "first_nonzero_error_order": 9
+        },
+        {
+          "k": 4,
+          "field": "R",
+          "scale_exps": [
+            2,
+            4
+          ],
+          "pole": 22,
+          "first_nonzero_error_order": 4
+        }
+      ]
+    }
+  ],
+  "coefficient_identities": 20696,
+  "orders_checked": 100
+}

@@ -1,0 +1,25 @@
+r/c (1, 3) (0, 1, 2, 3, 4, 5, 6) top projective counts Counter({55: 18, 59: 2})
+{'r': (1, 3), 'c': (0, 1, 2, 3, 4, 5, 6), 'states': (1, 1, 1, 1, 4, 1, 1, 1, 1, 1, 1, 4, 1, 1), 'p': 59, 'seed': 112031, 'family_rank': 197, 'full_nullity': 197} MATCH
+{'r': (1, 3), 'c': (0, 1, 2, 3, 4, 5, 6), 'states': (1, 1, 1, 1, 1, 4, 1, 1, 1, 1, 1, 1, 4, 1), 'p': 59, 'seed': 112032, 'family_rank': 197, 'full_nullity': 197} MATCH
+{'r': (1, 3), 'c': (0, 1, 2, 3, 4, 5, 6), 'states': (4, 4, 1, 1, 1, 1, 1, 1, 4, 1, 1, 1, 1, 1), 'p': 55, 'seed': 112033, 'family_rank': 193, 'full_nullity': 197} 
+{'r': (1, 3), 'c': (0, 1, 2, 3, 4, 5, 6), 'states': (4, 1, 4, 1, 1, 1, 1, 1, 1, 4, 1, 1, 1, 1), 'p': 55, 'seed': 112034, 'family_rank': 193, 'full_nullity': 197} 
+{'r': (1, 3), 'c': (0, 1, 2, 3, 4, 5, 6), 'states': (4, 1, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 'p': 55, 'seed': 112035, 'family_rank': 193, 'full_nullity': 197} 
+{'r': (1, 3), 'c': (0, 1, 2, 3, 4, 5, 6), 'states': (4, 1, 1, 1, 1, 1, 1, 4, 3, 1, 1, 1, 1, 1), 'p': 55, 'seed': 112036, 'family_rank': 195, 'full_nullity': 197} 
+{'r': (1, 3), 'c': (0, 1, 2, 3, 4, 5, 6), 'states': (4, 1, 1, 1, 1, 1, 1, 4, 2, 1, 1, 1, 1, 1), 'p': 55, 'seed': 112037, 'family_rank': 195, 'full_nullity': 197} 
+{'r': (1, 3), 'c': (0, 1, 2, 3, 4, 5, 6), 'states': (3, 1, 4, 1, 1, 1, 1, 1, 1, 4, 1, 1, 1, 1), 'p': 55, 'seed': 112038, 'family_rank': 195, 'full_nullity': 197} 
+r/c (1, 3) (0, 1, 2, 3) top projective counts Counter({32: 20})
+{'r': (1, 3), 'c': (0, 1, 2, 3), 'states': (4, 1, 1, 1, 4, 1, 1, 1), 'p': 32, 'seed': 111866, 'family_rank': 175, 'full_nullity': 197} 
+{'r': (1, 3), 'c': (0, 1, 2, 3), 'states': (4, 1, 1, 1, 1, 1, 1, 1), 'p': 32, 'seed': 111867, 'family_rank': 175, 'full_nullity': 197} 
+{'r': (1, 3), 'c': (0, 1, 2, 3), 'states': (3, 1, 1, 1, 1, 1, 1, 1), 'p': 32, 'seed': 111868, 'family_rank': 175, 'full_nullity': 197} 
+{'r': (1, 3), 'c': (0, 1, 2, 3), 'states': (2, 1, 1, 1, 1, 1, 1, 1), 'p': 32, 'seed': 111869, 'family_rank': 175, 'full_nullity': 197} 
+Traceback (most recent call last):
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/scout_D1110_Strassen_square_overlapping_gauges.py", line 185, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/scout_D1110_Strassen_square_overlapping_gauges.py", line 180, in main
+    assert not np.any(q(L@J)),(R,C,S,seed)
+                      ^^^^^^
+  File "/Users/gabrielemonni/paradigma-open-problem/fmm/astra-research/branches/astra-D/verify_D1083_Strassen_square_marked_mixed_components.py", line 13, in <lambda>
+    q=lambda A:A%P
+    
+KeyboardInterrupt

@@ -1,0 +1,98 @@
+{
+  "block_and_survival_controls": [
+    {
+      "field_order": 11,
+      "rho": [
+        3,
+        3,
+        3
+      ],
+      "triple_intersection_dimension": 2,
+      "different_charts": 3,
+      "schur_blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "all_block_lane_test_count": 60,
+      "quotient_pivots": [
+        0,
+        2,
+        8,
+        10,
+        12,
+        14
+      ],
+      "empty_restricted_blocks_with_surviving_slots": 3
+    },
+    {
+      "field_order": 8,
+      "rho": [
+        3,
+        3,
+        3
+      ],
+      "triple_intersection_dimension": 2,
+      "different_charts": 3,
+      "schur_blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "all_block_lane_test_count": 60,
+      "quotient_pivots": [
+        0,
+        2,
+        8,
+        10,
+        12,
+        14
+      ],
+      "empty_restricted_blocks_with_surviving_slots": 3
+    }
+  ],
+  "output_loss_control": {
+    "label_order": 4,
+    "data_prime": 17,
+    "right_subspace_dimension": 14,
+    "output_loss": 5,
+    "lost_wrong_lane_directions": 1,
+    "skew_x_kernel_deficit": 3,
+    "rank_phi": 78,
+    "rank_H": 39
+  }
+}

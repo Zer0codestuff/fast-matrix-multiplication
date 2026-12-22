@@ -1,0 +1,84 @@
+{
+  "terms": 48,
+  "Brent": 4096,
+  "full_exact_matching_entries": 2304,
+  "public_commit": "8d3f4339cd01c78fb1e939777453395b7c935281",
+  "shapes_and_path_counts": [
+    {
+      "tag": "L",
+      "depth": 6,
+      "counts": {
+        "add_sub": 80,
+        "dyadic_scale": 4
+      },
+      "num_input": 16,
+      "num_output": 48,
+      "strict_path_envelopes": 167
+    },
+    {
+      "tag": "R",
+      "depth": 7,
+      "counts": {
+        "add_sub": 68,
+        "dyadic_scale": 8
+      },
+      "num_input": 16,
+      "num_output": 48,
+      "strict_path_envelopes": 128
+    },
+    {
+      "tag": "P",
+      "depth": 8,
+      "counts": {
+        "add_sub": 108,
+        "dyadic_scale": 16
+      },
+      "num_input": 48,
+      "num_output": 16,
+      "strict_path_envelopes": 0
+    }
+  ],
+  "depth_sum": 21,
+  "absolute_upper": [
+    "26099/200",
+    "20001/500"
+  ],
+  "finite_exact_certificates": [
+    {
+      "u": "1/1024",
+      "mode": "Frobenius",
+      "base": "383/100",
+      "prefactor": 254
+    },
+    {
+      "u": "1/1024",
+      "mode": "max-entry",
+      "base": "352/125",
+      "prefactor": 141
+    },
+    {
+      "u": "1/256",
+      "mode": "Frobenius",
+      "base": "4807/1000",
+      "prefactor": 262
+    },
+    {
+      "u": "1/256",
+      "mode": "max-entry",
+      "base": "3243/1000",
+      "prefactor": 145
+    },
+    {
+      "u": "1/16",
+      "mode": "Frobenius",
+      "base": "3729/200",
+      "prefactor": 492
+    },
+    {
+      "u": "1/16",
+      "mode": "max-entry",
+      "base": "1311/125",
+      "prefactor": 272
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "full_tape_fixtures": [
+    {
+      "p": 2,
+      "n": 8,
+      "rank": 11,
+      "doubled_tags": 2,
+      "remainder_nonzero": true,
+      "zero_tag_weights": 0,
+      "large_coefficient_bits": 2
+    },
+    {
+      "p": 2,
+      "n": 8,
+      "rank": 11,
+      "doubled_tags": 2,
+      "remainder_nonzero": false,
+      "zero_tag_weights": 2,
+      "large_coefficient_bits": 0
+    },
+    {
+      "p": 3,
+      "n": 11,
+      "rank": 14,
+      "doubled_tags": 2,
+      "remainder_nonzero": true,
+      "zero_tag_weights": 0,
+      "large_coefficient_bits": 2
+    },
+    {
+      "p": 5,
+      "n": 8,
+      "rank": 9,
+      "doubled_tags": 3,
+      "remainder_nonzero": true,
+      "zero_tag_weights": 0,
+      "large_coefficient_bits": 3
+    },
+    {
+      "p": 2,
+      "n": 8,
+      "rank": 11,
+      "doubled_tags": 2,
+      "remainder_nonzero": true,
+      "zero_tag_weights": 0,
+      "large_coefficient_bits": 1025
+    }
+  ],
+  "exhaustive_monic_residue_polynomial_families": [
+    {
+      "p": 2,
+      "top_degree": 8,
+      "polynomials": 510,
+      "rational_tapes": 507,
+      "double_projective_cases": 210,
+      "nonzero_remainders": 184,
+      "zero_tag_weight_count": 46,
+      "max_excess": 4
+    },
+    {
+      "p": 3,
+      "top_degree": 6,
+      "polynomials": 1092,
+      "rational_tapes": 1085,
+      "double_projective_cases": 147,
+      "nonzero_remainders": 137,
+      "zero_tag_weight_count": 30,
+      "max_excess": 2
+    },
+    {
+      "p": 5,
+      "top_degree": 4,
+      "polynomials": 780,
+      "rational_tapes": 750,
+      "double_projective_cases": 0,
+      "nonzero_remainders": 0,
+      "zero_tag_weight_count": 0,
+      "max_excess": 1
+    }
+  ]
+}

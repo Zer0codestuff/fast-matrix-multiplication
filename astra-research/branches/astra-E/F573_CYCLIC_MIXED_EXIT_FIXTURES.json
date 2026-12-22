@@ -1,0 +1,32 @@
+{
+  "Brent_coefficients_checked_with_repeated_label_checks": 448,
+  "depth_checked_exact_integer": 24,
+  "A_B_and_downstream_costs_at_last_depth": {
+    "fatal": [
+      986690312732527235092,
+      1915038409258646275591,
+      4722366482869645213696
+    ],
+    "tie": [
+      472125792777589654573,
+      567886606145485166461,
+      191581231380566414401
+    ],
+    "trap": [
+      191581231380566414401,
+      1669922710754294176870,
+      4722366482869645213696
+    ],
+    "closed": [
+      1056262891575656819809,
+      1708853686221697333345,
+      4722366482869645213696
+    ]
+  },
+  "analytic_results": {
+    "fatal_exit": "both 3; dropping exit would give log2((11+sqrt(5))/2)",
+    "tie": "both log2(7); positive paid outgoing floor ties",
+    "phase_trap": "A log2(7), B 3; union SCC is not enough",
+    "closed": "both log2((13+sqrt(5))/2); every one-phase fixed-depth pure-return macro is cubic"
+  }
+}

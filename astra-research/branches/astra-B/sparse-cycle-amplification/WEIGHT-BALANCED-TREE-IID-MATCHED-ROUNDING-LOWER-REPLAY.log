@@ -1,0 +1,38 @@
+{
+  "constants": [
+    {
+      "D_ratio_log2_upper": 217,
+      "M": "1/12230590464",
+      "balance": "1/2"
+    },
+    {
+      "D_ratio_log2_upper": 321,
+      "M": "1/3131031158784",
+      "balance": "1/4"
+    },
+    {
+      "D_ratio_log2_upper": 445,
+      "M": "1/801543976648704",
+      "balance": "1/8"
+    },
+    {
+      "D_ratio_log2_upper": 589,
+      "M": "1/205195258022068224",
+      "balance": "1/16"
+    }
+  ],
+  "small_exact_laws": {
+    "mean_second_moment": 2.4609031121795274e-10,
+    "range_second_moment": [
+      5.5114263978665536e-11,
+      5.402131881332521e-10
+    ],
+    "toy_shapes": 20
+  },
+  "varying_paths": {
+    "cut_path_ledger": 512,
+    "exact_erasure": 1319,
+    "physical_integer_gates": 69822,
+    "single_defect": 6144
+  }
+}

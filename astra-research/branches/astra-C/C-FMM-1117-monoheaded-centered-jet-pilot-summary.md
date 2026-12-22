@@ -1,0 +1,11 @@
+# C1117. Bounded exact weighted-jet scout in a centered all-monoheaded chart
+
+This is bounded reconnaissance, **not a proof of absence** and **not a nonsplit-field claim**. The test coefficient field is the perfect finite field F16 (so its quaternion algebras split). Use the actual trace tensor in the physical variable basis \((J,u^{-1}J,u,1)\), with \(u^2=a,J^2+J=b,Ju=uJ+u\), testing \(a=2,b=3\) in the standard primitive field basis. Scale weights by \((0,d,r+d,r+2d)\) and tensor scale \(P=2r+4d\). At each coefficient of index-weight sum \(s\le P\), impose every power through \(P-s\), with the target trace exactly at that last power; coefficients with \(s>P\) are permitted only when the target is zero. This encodes a centered weighted arc, and does not cover pre-centring shifts of physical coordinates.
+
+Use Lagrange weights on seven distinct levels for the initial cubic tape and solve each subsequent jet by exact F16 row reduction against the corresponding subset of the fixed Jacobian (linear at each particular step). Sample independent free variables at each level, with optional first jet constrained to zero. Reject a branch immediately if any exact row equation fails. Every completed candidate would be Brent-replayed independently by the final coefficient convolution (none occurred).
+
+- \(r=2,d=1\): 1,000 trials with first jet zero and 10,000 with first free all fail at order four. At that order there are 20 active equations, Jacobian rank 19.
+- \((r,d)=(3,1),(3,2),(4,2),(5,3)\): 1,000 trials each, first jet free, all fail at order \(r+2d\). At that order the active count is 20 and Jacobian rank 19 in all four cases.
+- If \(r\le d\), the chosen leading cubic code itself is inconsistent with the pure triple block: the degree-six monomial in three quadratic directions would be nonzero at the leading order where the centered pure trace vanishes. This is a direct condition of this scout's chart, not of arbitrary arcs.
+
+Reproduce with fmm_C1117_quaternion_monoheaded_weighted_jet_scout.py and the logs C-FMM-1117-R2-EXACT-SCOUT[ -NONZERO1].txt / C-FMM-1117-FOUR-MORE-EXACT-SCOUTS.txt. The actual relevant interpretation is the first noncommutative two-low/one-high coefficient, not saturation of search. The separate analytic C1118 explains these particular failures for the centered chart in their regime; it does not rely on the scout.

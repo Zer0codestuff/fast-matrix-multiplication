@@ -4,6 +4,19 @@ This directory contains explicit rational bilinear algorithms, an exact
 verifier, and a separate theorem about lifting binary algorithms. No
 Flywheel writes are needed to reproduce any of the results.
 
+## Integer matrix multiplication
+
+The [research archive](research-archive/README.md) includes the 48-call
+block construction, explicit integral algorithms with 336 products for
+8 × 8 × 8 and 720 for 8 × 12 × 12, and signed ternary variants.
+The [audit and replay instructions](research-archive/integral-audit/README.md)
+explain the coefficient checks, earlier rational constructions and limits
+of the comparison. Priority and optimality remain open.
+
+The working directories under `astra-research/branches` include exploratory
+and incomplete experiments. [LARGE-FILES.sha256](LARGE-FILES.sha256)
+records local artifacts above the repository's 5 MB file limit.
+
 ## Research index
 
 - [Flip-graph PSPACE-completeness, exponential diameter, and near-Strassen hardness](results/flip-graph-connectivity/README.md).

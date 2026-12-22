@@ -1,0 +1,88 @@
+[
+  {
+    "file": "rerouted-q10g4-0-m8159.json.gz",
+    "sha": "8e0e6995eb657863936a8516f5e9f2a61818723574a043f76a185e378276b357",
+    "n": 24,
+    "rank": 8159,
+    "integer_ordered_coefficients": 191102976,
+    "nonzero_updates": 1032868,
+    "no_wrap_bound": 8555,
+    "mismatches": 0,
+    "accumulator_bytes": 2654208,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 2736,
+        "corrections": 556,
+        "ordinary_boxes": 0
+      },
+      "base_parts": [
+        4216,
+        2736,
+        556,
+        0
+      ],
+      "low_core": 651,
+      "core_source": {
+        "a": {
+          "catalogue_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+          "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+        },
+        "b": {
+          "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+          "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+        },
+        "kind": "integer Kronecker"
+      },
+      "q": 10,
+      "g": 4,
+      "tail_swap": true,
+      "removed_mask_zero_count": 0,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": false
+    }
+  },
+  {
+    "file": "rerouted-q10g4-1-m8111.json.gz",
+    "sha": "ac6e298f44b5e93146801bb96b4797de949ee6123a54fcba982c284a0201c3a2",
+    "n": 24,
+    "rank": 8111,
+    "integer_ordered_coefficients": 191102976,
+    "nonzero_updates": 1036364,
+    "no_wrap_bound": 8439,
+    "mismatches": 0,
+    "accumulator_bytes": 2654208,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 2352,
+        "corrections": 556,
+        "ordinary_boxes": 336
+      },
+      "base_parts": [
+        4216,
+        2352,
+        556,
+        336
+      ],
+      "low_core": 651,
+      "core_source": {
+        "a": {
+          "catalogue_file": "known/section2/2x2x2-r7-perminov_cr15_cn24_ZT_reduced-e498eb7.json",
+          "catalogue_sha256": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9"
+        },
+        "b": {
+          "author_file": "naive_addition_reduced_ZT/5x5x5_m93_c843_ZT.json",
+          "sha256": "0e478a4f0ceb99998e0e7b7c48e37932d868b3dcac958993c9de79a4bafbb915"
+        },
+        "kind": "integer Kronecker"
+      },
+      "q": 10,
+      "g": 4,
+      "tail_swap": true,
+      "removed_mask_zero_count": 0,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": true
+    }
+  }
+]

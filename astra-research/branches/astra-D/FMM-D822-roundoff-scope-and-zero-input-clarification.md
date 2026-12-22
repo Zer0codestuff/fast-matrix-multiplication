@@ -1,0 +1,3 @@
+# D822 — Small scope clarification for D815/D817 and DPS48 derivatives
+
+All displayed forward-error inequalities can be written with ≤; the strict versions in the D815/D817 headings assume nonzero product of input norms. If either input is the zero matrix, every scalar leaf product is exactly zero in the stipulated model (no exceptional values), so the output is exactly zero. The proof bounds positive normalized errors when the normalization is defined. This clarification does not change any constants, arithmetic model, proof structure, or audited script. For the DPS48 efficient path theorem, 284 local linear operations include the 28 exact dyadic scalings in the published operation-count convention.

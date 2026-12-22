@@ -1,0 +1,70 @@
+[
+  {
+    "file": "winograd-q4g4-0-m1320.json.gz",
+    "sha": "638c3cbddc81ee790fc5b0abaf819923172b93935cf3bc29d6c8c598e012af21",
+    "n": 12,
+    "rank": 1320,
+    "integer_ordered_coefficients": 2985984,
+    "nonzero_updates": 30176,
+    "no_wrap_bound": 1396,
+    "mismatches": 0,
+    "accumulator_bytes": 165888,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 504,
+        "corrections": 160,
+        "ordinary_boxes": 0
+      },
+      "base_parts": [
+        592,
+        504,
+        160,
+        0
+      ],
+      "low_core": 64,
+      "core_source": {
+        "type": "classical"
+      },
+      "q": 4,
+      "g": 4,
+      "tail_swap": true,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": false
+    }
+  },
+  {
+    "file": "winograd-q4g4-1-m1300.json.gz",
+    "sha": "b75d9f693f8c24a4e6a4798031f0449097726a6296fa0025407d01ebb787520c",
+    "n": 12,
+    "rank": 1300,
+    "integer_ordered_coefficients": 2985984,
+    "nonzero_updates": 31016,
+    "no_wrap_bound": 1360,
+    "mismatches": 0,
+    "accumulator_bytes": 165888,
+    "detail": {
+      "parts": {
+        "remaining_aggregate": 316,
+        "corrections": 160,
+        "ordinary_boxes": 168
+      },
+      "base_parts": [
+        592,
+        316,
+        160,
+        168
+      ],
+      "low_core": 64,
+      "core_source": {
+        "type": "classical"
+      },
+      "q": 4,
+      "g": 4,
+      "tail_swap": true,
+      "source": "derived/section2/2x2x2-r7-derived-e90d233.json",
+      "source_snapshot": "9799fc59935631c9b3b3cc5225985f86aa94cc11b84f769e1a3b1561b154e9b9",
+      "hybrid": true
+    }
+  }
+]

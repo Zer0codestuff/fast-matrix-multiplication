@@ -1,0 +1,366 @@
+{
+  "fixtures": [
+    {
+      "H": 32,
+      "period": 128,
+      "q": 2,
+      "r": "-191/256",
+      "rows": [
+        {
+          "adds": 1048575,
+          "correct": "-1",
+          "depth_bound": 21,
+          "exact_count": -0.7500451654195786,
+          "exact_final": true,
+          "main": [
+            "-2",
+            "0"
+          ],
+          "plain": "0",
+          "result": "-1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 1048575,
+          "correct": "-1",
+          "depth_bound": 21,
+          "exact_count": -0.755068451166153,
+          "exact_final": true,
+          "main": [
+            "-2",
+            "0"
+          ],
+          "plain": "0",
+          "result": "-1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 1048575,
+          "correct": "-1",
+          "depth_bound": 21,
+          "exact_count": -0.7568644285202026,
+          "exact_final": true,
+          "main": [
+            "-2",
+            "0"
+          ],
+          "plain": "0",
+          "result": "-1",
+          "transferred_lanes": 8192
+        }
+      ],
+      "width": 1048576
+    },
+    {
+      "H": 32,
+      "period": 128,
+      "q": 2,
+      "r": "5/4",
+      "rows": [
+        {
+          "adds": 1048575,
+          "correct": "1",
+          "depth_bound": 21,
+          "exact_count": 1.2496086955070496,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "2",
+          "result": "1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 1048575,
+          "correct": "1",
+          "depth_bound": 21,
+          "exact_count": 1.2601792961359024,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "2",
+          "result": "1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 1048575,
+          "correct": "1",
+          "depth_bound": 21,
+          "exact_count": 1.2320477962493896,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "2",
+          "result": "1",
+          "transferred_lanes": 8192
+        }
+      ],
+      "width": 1048576
+    },
+    {
+      "H": 64,
+      "period": 512,
+      "q": 4,
+      "r": "1",
+      "rows": [
+        {
+          "adds": 2097151,
+          "correct": "1",
+          "depth_bound": 22,
+          "exact_count": 1.026350174099207,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "1",
+          "result": "1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 2097151,
+          "correct": "1",
+          "depth_bound": 22,
+          "exact_count": 0.9996014945209026,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "0",
+          "result": "1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 2097151,
+          "correct": "1",
+          "depth_bound": 22,
+          "exact_count": 0.9859857819974422,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "0",
+          "result": "1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 2097151,
+          "correct": "1",
+          "depth_bound": 22,
+          "exact_count": 1.0379498489201069,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "1",
+          "result": "1",
+          "transferred_lanes": 8192
+        }
+      ],
+      "width": 2097152
+    },
+    {
+      "H": 32,
+      "period": 128,
+      "q": 2,
+      "r": "0",
+      "rows": [
+        {
+          "adds": 1048575,
+          "correct": "0",
+          "depth_bound": 21,
+          "exact_count": 0.011426597833633423,
+          "exact_final": true,
+          "main": [
+            "0",
+            "0"
+          ],
+          "plain": "0",
+          "result": "0",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 1048575,
+          "correct": "0",
+          "depth_bound": 21,
+          "exact_count": -0.01877528429031372,
+          "exact_final": true,
+          "main": [
+            "0",
+            "0"
+          ],
+          "plain": "0",
+          "result": "0",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 1048575,
+          "correct": "0",
+          "depth_bound": 21,
+          "exact_count": -0.007416039705276489,
+          "exact_final": true,
+          "main": [
+            "0",
+            "0"
+          ],
+          "plain": "0",
+          "result": "0",
+          "transferred_lanes": 8192
+        }
+      ],
+      "width": 1048576
+    },
+    {
+      "H": 64,
+      "period": 512,
+      "q": 4,
+      "r": "-5/4",
+      "rows": [
+        {
+          "adds": 2097151,
+          "correct": "-1",
+          "depth_bound": 22,
+          "exact_count": -1.2444897145032883,
+          "exact_final": true,
+          "main": [
+            "-2",
+            "0"
+          ],
+          "plain": "-2",
+          "result": "-1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 2097151,
+          "correct": "-1",
+          "depth_bound": 22,
+          "exact_count": -1.2339177951216698,
+          "exact_final": true,
+          "main": [
+            "-2",
+            "0"
+          ],
+          "plain": "-2",
+          "result": "-1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 2097151,
+          "correct": "-1",
+          "depth_bound": 22,
+          "exact_count": -1.2759298868477345,
+          "exact_final": true,
+          "main": [
+            "-2",
+            "0"
+          ],
+          "plain": "-2",
+          "result": "-1",
+          "transferred_lanes": 8192
+        }
+      ],
+      "width": 2097152
+    },
+    {
+      "H": 64,
+      "period": 512,
+      "q": 4,
+      "r": "3/5",
+      "rows": [
+        {
+          "adds": 2097151,
+          "correct": "1",
+          "depth_bound": 22,
+          "exact_count": 0.6054954379796982,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "0",
+          "result": "1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 2097151,
+          "correct": "1",
+          "depth_bound": 22,
+          "exact_count": 0.6062393561005592,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "0",
+          "result": "1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 2097151,
+          "correct": "1",
+          "depth_bound": 22,
+          "exact_count": 0.6054941676557064,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "0",
+          "result": "1",
+          "transferred_lanes": 8192
+        }
+      ],
+      "width": 2097152
+    },
+    {
+      "H": 32,
+      "period": 128,
+      "q": 2,
+      "r": "151/100",
+      "rows": [
+        {
+          "adds": 1048575,
+          "correct": "2",
+          "depth_bound": 21,
+          "exact_count": 1.5216941386461258,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "2",
+          "result": "1",
+          "transferred_lanes": 8192
+        },
+        {
+          "adds": 1048575,
+          "correct": "2",
+          "depth_bound": 21,
+          "exact_count": 1.5097622275352478,
+          "exact_final": true,
+          "main": [
+            "0",
+            "2"
+          ],
+          "plain": "2",
+          "result": "1",
+          "transferred_lanes": 8192
+        }
+      ],
+      "width": 1048576
+    }
+  ],
+  "matches": 19,
+  "products": 32505856,
+  "quantizer_exact_count": 230010,
+  "rows": 21,
+  "scope": "physical finite replay, each raw product used once, true one-depth tree, no uniformity at phase edges"
+}
