@@ -1,0 +1,70 @@
+{
+  "smirnov": {
+    "source_doi": "10.4213/spm47",
+    "products": 13,
+    "ordered_coefficient_checks": 256,
+    "all_negative_cancel": true,
+    "distinct_primitive_heads": 13,
+    "smith_primitive": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "smith_appended_target": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "hopcroft_kerr": [
+    {
+      "source": "https://fmm.univ-lille.fr/2x3x3_tensor.mpl.bz2",
+      "source_sha256": "1fbe8a519dc73e6a7b8861caac79f19c8ddfc766c39b8ba3357760e9e385b395",
+      "products": 15,
+      "ordered_coefficient_checks": 324,
+      "strict_ternary": true,
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "desired_shape_by_transpose": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "source": "https://fmm.univ-lille.fr/2x3x4_tensor.mpl.bz2",
+      "source_sha256": "25c4a1839168862799d4c7db8a25ab4896a475bd0e21e04f497599f256c53d06",
+      "products": 20,
+      "ordered_coefficient_checks": 576,
+      "strict_ternary": true,
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "desired_shape_by_transpose": [
+        3,
+        2,
+        4
+      ]
+    }
+  ]
+}
