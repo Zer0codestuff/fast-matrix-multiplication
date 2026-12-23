@@ -1,0 +1,38 @@
+{
+  "binary_square_free_order": {
+    "graphs_checked_by_exact_subset_order_dp": 10,
+    "max_square_matrix_size_in_dp": 14
+  },
+  "dependent_measurement_tape": {
+    "dependent_read_tapes": 11186,
+    "feasible": 3480,
+    "finite_fields": [
+      2,
+      3
+    ],
+    "infeasible": 8460,
+    "suffix_cuts_compared": 74139
+  },
+  "expiry_profile_dp": {
+    "feasible_tapes": 4532,
+    "independent_exhaustive_dp_cut_counts": 43665,
+    "infeasible_tapes": 1348,
+    "latest_policy_strictly_worse": 460,
+    "max_latest_workspace_gap": 2,
+    "max_parameter_dimension_on_one_tape": 10
+  },
+  "standard_native_base": {
+    "base_multiplication_coefficients": 64,
+    "paired_minor_determinant": 1,
+    "paired_minor_rows_zero_based": [
+      0,
+      8,
+      3,
+      12,
+      7,
+      9,
+      6
+    ],
+    "third_factor_order": "row-major transposed physical output"
+  }
+}
