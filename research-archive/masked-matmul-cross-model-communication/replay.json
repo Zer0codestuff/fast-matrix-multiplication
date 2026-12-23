@@ -1,0 +1,59 @@
+{
+  "entropy": {
+    "low_list": {
+      "affine_lists": 54108,
+      "column_sets": 980,
+      "constructed_nontrivial_example": true,
+      "good_sets": 271,
+      "nonzero_low_good_sets": 23,
+      "rank_deficient_good_sets": 9
+    },
+    "mask_entropy": {
+      "col_incidence": 6991,
+      "exact_entropy_comparisons": 5980,
+      "groups": 4300,
+      "mask_families": 12,
+      "row_incidence": 7162,
+      "tensor_partition_tests": 12,
+      "type_cases": 1196,
+      "types": 1196
+    }
+  },
+  "query": {
+    "entropy": {
+      "affine_cosets": 120,
+      "nontrivial_row_bound": 43,
+      "row_marginals": 11680
+    },
+    "formal": {
+      "epochs": 4987,
+      "large_epoch_rectangles": 34,
+      "ranked_derivative_crops": 35626
+    },
+    "fourier": {
+      "projector_coefficients": 135650,
+      "rank_one_blocks": 479
+    },
+    "upper": {
+      "exact_native_scalar_products": 57750,
+      "query_events": 64125,
+      "tile_schedules": 1500
+    }
+  },
+  "routing": {
+    "assigned_columns": 2122,
+    "epoch_matrices": 1614,
+    "exhaustive_determinant_terms": 4545,
+    "fields": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "graph_fixtures": 216,
+    "independent_epoch_checks": 1614,
+    "lanes": 425,
+    "multi_epoch_routings": 329,
+    "occurrence_contributions": 10565
+  }
+}
