@@ -1,0 +1,176 @@
+{
+  "balls": 9304,
+  "boxes": {
+    "axis_incidence": 528,
+    "boxes": 44,
+    "edges": 172,
+    "vertices": 92
+  },
+  "complete_boxes": {
+    "axis_controls": 1815,
+    "blocks": 328,
+    "edges": 579
+  },
+  "full": {
+    "full_edges": 8729,
+    "grids": 11,
+    "recurrences": 135,
+    "two_cut_sign_counts": [
+      2,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "geometry": 5680,
+  "literal": [
+    {
+      "assignments": 256,
+      "axes": [
+        0,
+        1
+      ],
+      "boxes": 2,
+      "coefficient_checks": 2304,
+      "dimension": 2,
+      "exhaustive": true,
+      "forced_branch_choices": 0,
+      "histories": 9,
+      "offsupport_terms": 0,
+      "used": {
+        "0": 5,
+        "1": 4
+      }
+    },
+    {
+      "assignments": 4096,
+      "axes": [
+        1
+      ],
+      "boxes": 3,
+      "coefficient_checks": 110592,
+      "dimension": 2,
+      "exhaustive": true,
+      "forced_branch_choices": 27,
+      "histories": 27,
+      "offsupport_terms": 0,
+      "used": {
+        "1": 27
+      }
+    },
+    {
+      "assignments": 256,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "boxes": 1,
+      "coefficient_checks": 4352,
+      "dimension": 3,
+      "exhaustive": true,
+      "forced_branch_choices": 13,
+      "histories": 17,
+      "offsupport_terms": 105,
+      "used": {
+        "0": 4,
+        "1": 13,
+        "2": 0
+      }
+    },
+    {
+      "assignments": 108,
+      "axes": [
+        1,
+        2
+      ],
+      "boxes": 2,
+      "coefficient_checks": 31212,
+      "dimension": 3,
+      "exhaustive": false,
+      "forced_branch_choices": 289,
+      "histories": 289,
+      "offsupport_terms": 0,
+      "used": {
+        "1": 185,
+        "2": 104
+      }
+    }
+  ],
+  "minkowski": 12544,
+  "nonlaminar": [
+    {
+      "affine_splits": 6,
+      "allowed": [
+        0,
+        1,
+        2
+      ],
+      "assignments": 4096,
+      "axes": 3,
+      "blocks": 3,
+      "coefficient_checks": 69632,
+      "distinct_pair_dirs": 3,
+      "exhaustive": true,
+      "histories": 17,
+      "hub_checks": 224,
+      "inactive_local_blocks": 17,
+      "merges": 30,
+      "offsupport_terms": 0,
+      "terminal_axes": {
+        "0": 5,
+        "1": 8,
+        "2": 4
+      }
+    },
+    {
+      "affine_splits": 85,
+      "allowed": [
+        0,
+        1,
+        2
+      ],
+      "assignments": 368,
+      "axes": 3,
+      "blocks": 5,
+      "coefficient_checks": 104144,
+      "distinct_pair_dirs": 5,
+      "exhaustive": false,
+      "histories": 283,
+      "hub_checks": 6174,
+      "inactive_local_blocks": 465,
+      "merges": 810,
+      "offsupport_terms": 105,
+      "terminal_axes": {
+        "0": 40,
+        "1": 142,
+        "2": 101
+      }
+    },
+    {
+      "affine_splits": 16,
+      "allowed": [
+        0,
+        2,
+        3
+      ],
+      "assignments": 603,
+      "axes": 4,
+      "blocks": 5,
+      "coefficient_checks": 83817,
+      "distinct_pair_dirs": 3,
+      "exhaustive": false,
+      "histories": 139,
+      "hub_checks": 2494,
+      "inactive_local_blocks": 348,
+      "merges": 333,
+      "offsupport_terms": 0,
+      "terminal_axes": {
+        "0": 13,
+        "2": 70,
+        "3": 56
+      }
+    }
+  ]
+}
