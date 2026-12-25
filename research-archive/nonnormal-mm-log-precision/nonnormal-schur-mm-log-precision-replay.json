@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "certificates": 3,
+    "geometric_exact": 36,
+    "inverse_calls": 583,
+    "inverse_cases": 18,
+    "mm_calls": 37432,
+    "polar_cases": 10,
+    "projectors": 10,
+    "psd_minors": 186,
+    "reset_identities": 94,
+    "schur_cases": 3,
+    "schur_splits": 6,
+    "sign_calls": 38,
+    "triangular_cases": 24
+  },
+  "max_squared_residual_strict_upper": {
+    "eig": "2^-124",
+    "inv": "2^-107",
+    "orth": "2^-120",
+    "polar": "2^-121",
+    "schur": "2^-122",
+    "sign": "2^-118",
+    "tri": "2^-72"
+  },
+  "scope": "exact Fraction complex grid kernel and reference/control identities; no stochastic theorem, no timing, no general spectral conditioning certified by fixtures",
+  "status": "PASS"
+}

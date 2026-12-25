@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "accepted_certificates": 3,
+    "adaptive_levels": 6,
+    "adaptive_splits": 6,
+    "defective_inputs": 3,
+    "empty_side_cuts": 1,
+    "nontriangular_regularized": 3,
+    "nonzero_similarity_errors": 12,
+    "qr_cases": 4,
+    "qr_splits": 10,
+    "robust_mm_cases": 12,
+    "robust_mm_cells": 306
+  },
+  "kernel_counts": {
+    "certificates": 0,
+    "geometric_exact": 0,
+    "inverse_calls": 900,
+    "inverse_cases": 0,
+    "mm_calls": 117662,
+    "polar_cases": 0,
+    "projectors": 0,
+    "psd_minors": 0,
+    "reset_identities": 6,
+    "schur_cases": 0,
+    "schur_splits": 0,
+    "sign_calls": 39,
+    "triangular_cases": 0
+  },
+  "max_squared_residual_strict_upper": {
+    "mm_integer": "2^-65",
+    "qr": "2^-138",
+    "qrorth": "2^-138",
+    "raw_eig": "2^-13",
+    "raw_schur": "2^-14",
+    "regularization": "2^-14"
+  },
+  "scope": "exact rational grid finite fixtures with defective raw inputs, no spectral oracle for cuts; discrete fixture perturbations and sketches, not probability or runtime evidence",
+  "status": "PASS"
+}
