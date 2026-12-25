@@ -1,0 +1,206 @@
+{
+  "arithmetic_policy": "exact_Q_and_Zt_zero_floats",
+  "suite_1_invariants": {
+    "all_passed": true,
+    "discrete_pairs": 256,
+    "poset_edges": 126
+  },
+  "suite_2_2x2_grids": {
+    "all_passed": true,
+    "discrete_2x2_grids": 3850,
+    "four_gen_3_4_cell_grids": 827,
+    "max_excess": 0
+  },
+  "suite_3_continuous_4gen": {
+    "all_passed": true,
+    "allowed_bad_factors": [
+      "t - 1",
+      "2t + 1"
+    ],
+    "matches_t_infinity": true,
+    "pair_k12_k21": 26,
+    "pair_k201_k102": 26,
+    "pair_k22": 24,
+    "single_cell_matrices": [
+      "D201",
+      "D102",
+      "K11",
+      "L"
+    ]
+  },
+  "suite_4_theorem1_bernstein": {
+    "all_passed": true,
+    "alpha_max": "63/50",
+    "bernstein_2d_certificates": 124,
+    "c_star_bracket": [
+      "465529979/200000000",
+      "290956237/125000000"
+    ],
+    "closed_form_crossover_n": 65,
+    "direct_crossover_n": 59,
+    "direct_n59_bound": 3601,
+    "domain_v_min": 57,
+    "hook_witness": {
+      "a": 181,
+      "b": 111,
+      "codim_202": 6017553900,
+      "d": 2328,
+      "n": 1000
+    },
+    "lo_overlap_v_max": 58
+  },
+  "suite_5_small_formats": {
+    "all_passed": true,
+    "small_formats": [
+      {
+        "format": [
+          3,
+          3,
+          3
+        ],
+        "grids": 158,
+        "max_codim_202": 267,
+        "pass_201_102": 8,
+        "pass_202": 0,
+        "proved_lower_bound": 17,
+        "target_202": 272,
+        "tested_r": 16
+      },
+      {
+        "format": [
+          3,
+          4,
+          4
+        ],
+        "grids": 732,
+        "max_codim_202": 560,
+        "pass_201_102": 10,
+        "pass_202": 0,
+        "proved_lower_bound": 26,
+        "target_202": 575,
+        "tested_r": 25
+      },
+      {
+        "format": [
+          3,
+          4,
+          5
+        ],
+        "grids": 1461,
+        "max_codim_202": 755,
+        "pass_201_102": 15,
+        "pass_202": 0,
+        "proved_lower_bound": 31,
+        "target_202": 780,
+        "tested_r": 30
+      },
+      {
+        "format": [
+          3,
+          5,
+          5
+        ],
+        "grids": 2907,
+        "max_codim_202": 1010,
+        "pass_201_102": 12,
+        "pass_202": 0,
+        "proved_lower_bound": 37,
+        "target_202": 1044,
+        "tested_r": 36
+      },
+      {
+        "format": [
+          3,
+          5,
+          6
+        ],
+        "grids": 5524,
+        "max_codim_202": 1297,
+        "pass_201_102": 17,
+        "pass_202": 0,
+        "proved_lower_bound": 43,
+        "target_202": 1344,
+        "tested_r": 42
+      },
+      {
+        "format": [
+          3,
+          6,
+          6
+        ],
+        "grids": 10423,
+        "max_codim_202": 1530,
+        "pass_201_102": 9,
+        "pass_202": 0,
+        "proved_lower_bound": 50,
+        "target_202": 1715,
+        "tested_r": 49
+      },
+      {
+        "format": [
+          3,
+          6,
+          7
+        ],
+        "grids": 19070,
+        "max_codim_202": 2076,
+        "pass_201_102": 16,
+        "pass_202": 0,
+        "proved_lower_bound": 57,
+        "target_202": 2128,
+        "tested_r": 56
+      },
+      {
+        "format": [
+          3,
+          7,
+          7
+        ],
+        "grids": 34679,
+        "max_codim_202": 2394,
+        "pass_201_102": 7,
+        "pass_202": 0,
+        "proved_lower_bound": 65,
+        "target_202": 2624,
+        "tested_r": 64
+      },
+      {
+        "format": [
+          3,
+          8,
+          8
+        ],
+        "grids": 186352,
+        "max_codim_202": 3775,
+        "pass_201_102": 111,
+        "pass_202": 0,
+        "proved_lower_bound": 83,
+        "target_202": 3854,
+        "tested_r": 82
+      }
+    ]
+  },
+  "suite_6_barriers": {
+    "all_passed": true,
+    "m3_r17_witness_codim_202": [
+      296,
+      296,
+      304,
+      320
+    ],
+    "m4_hook_k22": {
+      "0000": 2,
+      "1000": 48,
+      "1100": 288,
+      "1110": 528,
+      "1111": 768
+    },
+    "tangency_m2_p1_rank": 64,
+    "tangency_m3_ranks": {
+      "1": 729,
+      "2": 2916,
+      "3": 5994,
+      "4": 5994
+    }
+  }
+}
