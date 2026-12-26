@@ -19,6 +19,27 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Short epochs for deterministic integer Smith form, determinant and Hermite form](results/deterministic-integer-smith-short-epochs/README.md).
+  Deterministic $\widetilde O(n^{2.832} h)$ bit operations for signed integer
+  determinant (including singular inputs), nonsingular integer Smith invariant
+  factors, reduced massagers, compact quotient maps, and (via Labahn and
+  Storjohann 2026) square Hermite normal form, improving the base
+  $\widetilde O(n^{\tau + 1/2} h)$ bound via online interval-tree balancing,
+  dual-row batch certification and rectangular matrix multiplication.
+- [Deterministic Schur and QZ at the multiplication rate under pseudospectral confinement](results/deterministic-confined-nonnormal-schur-and-qz/README.md).
+  Deterministic $\widetilde O(n^a)$ bit work at $O(b)$ precision for nonnormal
+  Schur and QZ (including pencils with both coefficients singular) under
+  pseudospectral confinement, with certified fallback to the unconditional
+  $\widetilde O(n^{a+1})$ solver and a linear continuous-menu and low-rank
+  confinement obstruction.
+- [Deterministic subcubic integer Smith form, determinant and Hermite form](results/deterministic-subcubic-integer-smith-and-hermite/README.md).
+  Deterministic $\widetilde O(n^{\tau + 1/2} h)$ bit operations for nonsingular
+  integer Smith factors, signed determinant, reduced massagers, two-way
+  quotient maps and square Hermite form.
+- [Deterministic logarithmic-precision Schur and QZ by reversing implicit squaring](results/deterministic-logarithmic-precision-nonnormal-schur-and-qz/README.md).
+  Unconditional deterministic $O(\log(n/\epsilon))$-bit algorithms for arbitrary
+  complex contractions and pencils: one approximate eigenpair or pencil witness
+  in $\widetilde O(n^a)$ bit work, and full Schur and QZ in $\widetilde O(n^{a+1})$.
 - [Actual cactus rank of rectangular and square matrix products](results/actual-cactus-matrix-products/README.md).
   The full $\langle 2,2,t\rangle$ tensor has actual cactus and smoothable
   rank $\lceil 7t/2\rceil$ in all characteristics. A one-point scheme for
