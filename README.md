@@ -19,6 +19,10 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [A 42-cube border certificate for the skew CW4 square](results/skew-cw4-square/README.md).
+  A finite-field Jacobian of full row rank proves the bound for all
+  symmetric tensors on the same 24 support orbits in characteristic
+  zero and two. The verifier also lifts the signed equations modulo 16.
 - [Exact border ranks of twisted Coppersmith-Winograd tensors](results/twisted-coppersmith-winograd/README.md).
   The two formulas cover arbitrary matrix twists over algebraically
   closed fields in every characteristic. They include all permutation
