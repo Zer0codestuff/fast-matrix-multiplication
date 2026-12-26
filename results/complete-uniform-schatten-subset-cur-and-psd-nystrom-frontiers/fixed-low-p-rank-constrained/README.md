@@ -1,0 +1,52 @@
+# Rank-constrained original-column Schatten approximation: the sharp separation from unrestricted projection
+
+December 26, 2026. A companion to the [original-column projection theorem](../../fractional-schatten-column-and-inverse-selection-frontiers/column-projection/README.md). Let A have n columns, target rank r<=n, and select m actual columns. Here the output MUST be a matrix X of rank at most r with column space contained in the selected span. For every fixed 0<p<=2 and 0<=epsilon<=1/4 the minimum universal number of columns guaranteeing
+
+    ||A-X||_(S_p) <= (1+epsilon)||A-A_r||_(S_p)
+
+is
+
+    Theta_p(min(n,r/epsilon)),                                 (T)
+
+with epsilon=0 interpreted as n. This differs fundamentally from the unrestricted rank-m projection frontier Theta_p(min(r epsilon^(-p/2), r^(2/(p+2)) n^(p/(p+2))). In particular the nuclear r/sqrt(epsilon) projection gain cannot carry over to a rank-r reconstruction; the sharp nuclear count is r/epsilon in the wide regime. Even at epsilon=0, any rank-r exact-optimal original-column reconstruction may need order n columns, whereas the sharp nuclear *projection* count is sublinear. For fixed rational p and ordinary rational input at epsilon>0 the upper admits an actual polynomial-bit algorithm returning a rank-r-or-less rational matrix within the selected column span. Exact-real existence for epsilon=0 (rational exact output not asserted when an optimal eigenspace is irrational). No runtime improvement, arbitrary optimal-subset approximation, or p>2 claim.
+
+## 1. Upper: restrict the expected matrix to the leading subspace
+
+Let z=p/2, K=A*A as in the [main column-projection proof](../../fractional-schatten-column-and-inverse-selection-frontiers/column-projection/README.md), leading right singular basis V_r. Write A_r=A V_r V_r*, A_tail=A-A_r. For a selected-column orthogonal projector P, use X=P A_r, actual rank<=r, column range in selected span. Error decomposes as A_tail+(I-P)A_r, whose two summands have orthogonal right singular row spaces. Their product in the left covariance vanishes, hence
+
+    (A-X)(A-X)* = A_tail A_tail* + B,
+    B=(I-P)A_r A_r*(I-P).
+
+For PSD matrices, classical Rotfel'd trace subadditivity at 0<z<=1 yields tr(C+B)^z <= tr C^z+tr B^z. Nonzero eigenvalues of B are the eigenvalues of V_r* R_I V_r where R_I=A*(I-P)A is the actual residual Gram. Choose the m-column volume law (rank<=m case trivial by a full rank basis). The exact expected residual identity from the main theorem gives
+
+    E tr B^z <= tr(V_r*(E R_I)V_r)^z
+              = sum_(i<=r) b_i^z <= r R^z,
+
+because increasing leading lambda_i to infinity increases each b_i, yielding R=e_(ell+1)(tail)/e_ell(tail), ell=m-r>=1. The main Holder bound gives R^z <= S L^(1-z)/ell <= S/ell for S=sum_tail lambda^z. Therefore E ||A-P A_r||_(S_p)^p <= (1+r/ell)S. This suffices for (1+epsilon) relative norm with m=r+O_p(r/epsilon). If this exceeds n select all columns and compute A_r. At zero error choose all columns.
+
+There is also a deterministic selection rule: conditional expected residual E R_leaf given a fixed ordered volume prefix S is an exactly computable rational PSD matrix by the Newton transform of its residual Schur kernel. The conditional potential tr(V_r*(E R_leaf)V_r)^z is concave in the conditional expectation, so some positive-probability child has no larger value. Choose it (or an adequately approximate minimizer). At the leaf bound tr B^z; thus the rule produces a single rank-r-constrained output, not merely an expected bound. This is the same conditional-potential principle as the projection proof, but with compressed expected covariance and WITHOUT credit for discarding any tail power.
+
+For ordinary rational A and fixed rational p, approximate a top-r right singular orthonormal bank V_r in ordinary polynomial bits, even at tied singulars. One approach is exact rational characteristic-polynomial root isolation for A*A, then solve the eigenvector equations over the algebraic extension of each distinct isolated eigenvalue (degree <=n), using exact rank decisions and Gaussian elimination in that field. Coefficients and root separations have polynomial bit height by determinant bounds and standard algebraic root separation. One obtains each eigenspace independently as a full-rank algebraic basis, with polynomial-bit nonzero minors and norm/inverse singular guards by the same separation bound. Approximate these basis vectors and orthonormalize with sufficient polynomial guard bits; orthogonal eigenspaces and arbitrary fixed subbasis at the truncation tie suffice. No gap-independent logarithmic-bit claim. Let W be the resulting rational approximate bank, use tr(W*(E R_leaf)W)^z instead and return X=P A W W*. Finite rational Schur/expected matrices are computed from the original kernel as in the main proof. Because R_leaf and every conditional expectation have norm <=||A||², the error in compressing by W instead of V_r is uniformly <=C||A||²||W-V_r||. The eigenvalue Weyl bound and scalar power continuity (Hölder exponent z below one) give uniformly polynomial guard bits for every potential comparison. Similarly P A W W* differs in norm from P A_r by at most C||A||||W-V_r||, uniformly over subsets. Weyl singular-value bound and continuity of sigma^p imply additive error <=eta times a known positive rational lower bound on S whenever rank A>r. Choose m with sufficient constant slack, eta=O_p(epsilon), and reserve additive tolerance across the <=n greedy steps. Rank A<=r is exact by rational basis extraction. All rational arithmetic is polynomial bit height; fixed rational p powers can be evaluated by the same square-free root interval method. If all columns selected, simply use the rational rank-r approximation A W W*. Thus actual output rank<=r and exact membership in sampled span are preserved.
+
+## 2. Lower: every rank-r subspace in the sampled span pays the unavoidable angle
+
+Use r independent N-column square blocks A_N=ww^T+tau(I-ww^T), w=ones/sqrt N, positive rational tau->0, and pad zeros if rN<=n. On active dimension rN the left covariance is tau² I +(1-tau²)P_top, where P_top projects onto r block constants. Best rank-r power tail = r(N-1)tau^p. In a selected m-set write q_j active counts in each block. If some q_j=0, the associated unit leading energy is inaccessible; any rank-r approximation incurs error >=1, so ratio diverges. Otherwise selected active columns independent, selected span C has dimension sum q_j>=r, and all approximant column ranges W of dimension <=r are contained in it. Extend W to dimension r inside C if necessary; orthogonal projection onto W is optimal within this span for every unitarily invariant residual norm (orthogonal left decomposition). Hence it suffices to bound the rank-r projector P_W.
+
+On the top subspace, P_W <= P_C in PSD order. The actual squared cosines to C are diagonal across blocks, with
+
+    w_j*P_C w_j = q_j/[q_j+tau²(N-q_j)].
+
+This follows directly by inverting the q_j principal block column Gram, or computing the projection onto q_j columns tau e_i+(1-tau)w/sqrt N. Therefore the ascending squared cosines of W to top are no larger than the corresponding q_j expression; equivalently the ordered squared sines are at least the ordered values tau²(N-q_j)/(q_j+tau²(N-q_j)). The nonzero part of the residual left covariance P_Wperp K_left P_Wperp has r exceptional eigenvalues tau²+(1-tau²) sin²(theta_j), plus r(N-2) baseline tau² labels (including unit-baseline exceptional labels if sin=0; N>=2). This follows from the singular spectrum of P_Wperp restricted to top. Consequently the limit inferior of its power ratio as tau->0 is at least
+
+    1 + [sum_j ((N/q_j)^z-1)]/[r(N-1)]
+      >= 1 + [(N/q)^z-1]/(N-1),                             (1)
+
+q=m/r, by convex decrease of q^-z and sum q_j<=m. This bound holds uniformly for all choices of W in the chosen C, even tau-dependent. In fact equality in this comparison for a fixed subset is achieved by W=span(P_C w_j), one independent normalized direction per hit block: then P_W w_j=P_C w_j. Unlike unrestricted projection, the baseline is r(N-2) regardless of m, so the negative term -q from the earlier projection theorem disappears.
+
+For q>=1 choose N=ceil(2q) (at least two), fitting n if m<=c n for a sufficiently small absolute c. Then increment in (1) is >=c_p/q. If m<c_p' min(n,r/epsilon), choose constants so this strictly exceeds (1+epsilon)^p-1 for epsilon<=1/4. The number of chosen I is finite and the exact inequalities on cosines give simultaneous quantitative convergence as tau->0, so one sufficiently small positive rational tau gives the actual strict lower. When m<r the zero-tail rank-r example already fails, and when n is comparable to r this trivial bound suffices. At epsilon=0 the same family has strict positive excess for q in the ambient range, proving the order-n lower. Thus (T) holds. The argument rules out every rank-r reconstruction in the sampled span, including non-projector matrices and mixing among blocks.
+
+## 3. Prior and exact scope
+
+The same rank-constrained Frobenius column target O(r/epsilon) with matching lower is classical: [Boutsidis–Drineas–Magdon-Ismail, Near-Optimal Column-Based Matrix Reconstruction, FOCS 2011](https://ieee-focs.org/FOCS-2011-Papers/Near%20optimal%20Column-based%20Matrix%20Reconstruction.pdf), and [Guruswami–Sinop 1104.1732v4](https://arxiv.org/abs/1104.1732v4) in the projection version. Standard volume sampling and conditional expectations, rank-one lower blocks and principal angles are credited. Recent freely chosen rank-r Schatten algorithms (Li–Woodruff ICML2020, 2609.35840 matvec) do not require selected original columns. Direct fresh arXiv/GitHub/2025–26 searches found no equal-scope rank-constrained nuclear/fractional sample law. This companion's significance is the sharp architectural separation from the smaller unrestricted fractional projection budget, not a new Frobenius result, faster numerical runtime, or an arbitrary rank-r approximation bound from rank-m projection.
+
+The [uniform small-p rank-constrained extension](../uniform-low-p-rank-constrained/README.md) gives absolute constants as p tends to zero. Exact fixture checks literal selected Gram and top projection, rank-r aligned projected block spaces and actual residual spectrum finite tau, rational conditional compressed expected matrix and subadditivity control. No analytic trace inequality or general bit complexity claim inferred from the finite fixtures.
