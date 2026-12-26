@@ -1,0 +1,14 @@
+# Short epochs for deterministic integer Smith form, determinant and Hermite form
+
+26 December 2026. For an integer matrix $A \in \mathbb{Z}^{n \times n}$ with $H = \max(1, \max_{i,j}|A_{ij}|)$ and $h = \lceil \log_2(2 n H) \rceil$, we give a deterministic algorithm using $\widetilde O(n^{2.832} h)$ bit operations that computes:
+
+- the signed determinant of $A$, including zero on singular inputs;
+- for nonsingular inputs, a good odd prime avoiding $\det A$, the complete integer Smith invariant factors $1 \le s_1 \mid \dots \mid s_n$ (including the largest factor), a reduced Smith massager, and the two mutually inverse quotient maps between $\mathbb{Z}^n / S\mathbb{Z}^n$ and $\mathbb{Z}^n / A\mathbb{Z}^n$;
+- as a corollary under the same external deterministic Hermite reduction as the base paper ([Labahn and Storjohann, arXiv:2605.07784v1, May 2026](https://arxiv.org/html/2605.07784v1#S8)), the nonsingular row and column Hermite normal forms in $\widetilde O(n^{2.832} h)$ bit operations.
+
+This improves the repository's deterministic subcubic bound of $\widetilde O(n^{\tau + 1/2} h)$ ($\widetilde O(n^{2.872} h)$ at $\tau = 2.372$) from [deterministic-subcubic-integer-smith-and-hermite](../deterministic-subcubic-integer-smith-and-hermite/README.md) by combining four ingredients: online dyadic interval-tree balancing for permanent presentations (bounding $R, R^{-1}$ by $2^{O(\log^2(2n))}$ across $r \le n^{0.54}$ removals), short adaptive epochs of up to $l = \lceil n^{0.08} \rceil$ ordinary removals reusing one bounded lift, whole dual-row certification with exact integer batch corrections and a large-removal fallback, and rectangular matrix multiplication via [Vassilevska Williams, Xu, Xu and Zhou, arXiv:2307.07970v2, Table 1](https://arxiv.org/pdf/2307.07970v2#page=3) ($\omega(1, 1.5, 1) < 2.795$, $\omega(1, 2, 1) < 3.251$, interpolated to $2.83148$ at width $n^{1.54}$).
+
+- [Main proof, bit-complexity accounting and Hermite corollary](PROOF.md)
+- Exact checks: run `bash replay.sh` to verify `SHA256SUMS` and compare `python3 -IB verify.py` byte-for-byte against `verified.txt` (`528` Smith recoveries, `625` complementary-minor checks including `129` singular inputs, `2,261` low-precision decisions, `974` bounded column/row tests, `410` updates including `82` chained updates, `32` dual-row fallbacks, `90` old-column rejections, `4` bottom-row rejection checks and a 96-bit non-dyadic balancing stress test).
+
+Scope and limits: the exponent $2.832$ uses specific available rational rectangular schemes rather than giving a uniform saving for arbitrary $\omega$, and the deterministic matrix-multiplication target $\widetilde O(n^\omega h)$ remains open. Full unimodular multipliers and singular normal forms are not claimed. The verifier checks finite algebraic identities and decisions using elementary rational arithmetic rather than benchmarking fast primitives.
