@@ -19,6 +19,10 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [A slope obstruction for rectangular border rank](results/rectangular-slope-obstruction/README.md).
+  The lower bound $3t+1$ holds through width 15 outside characteristic
+  three and through width 11 in characteristic three. The method uses
+  elementary modifications and an obstruction on the double quadric.
 - [Width-eight matrix multiplication has border rank at least 25](results/rectangular-width-eight-lower/README.md).
   A failed quotient lift produces a new family with the same generic
   fiber. For the last possible four-point defect, its special fiber is
