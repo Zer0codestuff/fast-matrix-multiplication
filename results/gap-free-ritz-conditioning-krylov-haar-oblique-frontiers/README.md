@@ -1,0 +1,28 @@
+# Gap-free conditioning of Ritz compressions and paired Krylov subspaces
+
+December 26, 2026.
+
+The question of polynomial eigenbasis conditioning for random-start Krylov Ritz compressions is explicit in [Linear Systems and Eigenvalue Problems: Open Questions from a Simons Workshop, arXiv:2602.05394v3, Problem 3.5](https://arxiv.org/pdf/2602.05394v3). In particular, the canonical cyclic shift is discussed there. The results below give a positive answer on the entire complex unitary class, not merely the canonical example, and extend gap-free conditioning to several other actual projection distributions. The strongest two-sided theorem requires only two independent Gaussian starting vectors, not a fresh Gaussian matrix of left tests at every dimension.
+
+Throughout, $K$ is the Euclidean condition number of an input eigenbasis, $n$ the ambient dimension, and $0<\delta<1$. Bounds have absolute constants. All eigenbasis conditions concern normalized columns in Euclidean orthonormal coordinates.
+
+| Actual projection model | Input | Simultaneous eigenbasis bound |
+|---|---|---|
+| [One-start orthogonal Krylov](unitary-krylov/README.md) | Complex unitary; also circular/collinear normal spectrum | $C n^5/\delta$ |
+| [Final nontrivial one-start Krylov / Haar hyperplane](normal-final-and-hyperplane/README.md) | Arbitrary complex normal geometry | $C n^4/\delta$ (each stated distribution) |
+| [Complex Haar flag](complex-haar-flag/README.md) / [real Haar flag](real-haar-flag/README.md) | Any diagonalizable complex or real input, respectively | $C K n^5(\sqrt n+\sqrt{\log(4/\delta)})/\delta$ |
+| [Finite-grid orthogonal smoothed flag](finite-grid-orthogonal/README.md) | Any diagonalizable input and well-conditioned prescribed trial bank | $C K n^6/(\eta\delta)$ after a subspace perturbation of size $O(\eta)$ |
+| [Fixed-right oblique extraction](fixed-right-oblique/README.md) | Any diagonalizable input and arbitrary fixed orthonormal right flag | $C K n^6/(\eta\delta)$, with only a size-$\eta$ left test perturbation; the right space is exactly unchanged |
+| [Two-start biorthogonal Krylov](two-start-biorthogonal/README.md) | Any real or complex diagonalizable input, including arbitrary off-circle spectra | $C K^3 n^5(n+\log(16/\delta))/\delta^2$; the normalized cross-pairing inverse obeys the same bound |
+
+The two-start proof also covers predetermined full-spark matched rational/function evaluation banks. Orthogonal finite-grid smoothing uses $O(nm\log(n/\delta))$ unbiased random bits for a bank with $m$ columns, and the same bit count holds for the left-only oblique perturbation. These are perturbation-generation and represented-pencil results, not gap-independent output EVD runtimes.
+
+The geometric mechanism is an exact eigenprojector/derivative identity: the distance to the nearest input label cancels against an omitted-value derivative bound on a one-weight rational inverse (Koebe) or finite-valence analytic root branch. In the two-sided process, the same polynomial evaluations govern both primal and dual weights; a rank-two determinant-coefficient argument additionally rules out an almost-singular cross-pairing even if diagonal inverse sensitivities vanish. Complex and real inputs require separate derivative arguments; the finite-grid conclusions explicitly account for identically-zero conditional fibers.
+
+**Prior and scope.** The workshop's August 2026 [two-step obstruction](https://yangpliu.github.io/repo/two-step-ritz-obstruction/paper.pdf), attributed there to Richard Peng, rules out the unrestricted nonnormal statement without a polynomial input-eigenbasis condition. [Shah (2501.01418v1)](https://arxiv.org/pdf/2501.01418v1) studies expected area of Haar compressions under input-dependent geometric assumptions. [Shao (2604.01037v4)](https://arxiv.org/pdf/2604.01037v4) already uses randomized left tests for simple-target Rayleigh–Ritz extraction, credited here as prior method. [Zhou–Tisseur (2612.15589v1)](https://arxiv.org/abs/2612.15589v1) analyzes sketched perturbations of ordinary Ritz values and residuals. [Grigori–Kressner–Shao–Simunec (SISC 2026)](https://epubs.siam.org/doi/10.1137/26M1841641) restores similarity to the standard Arnoldi process in a randomized recurrence, a different guarantee; [stabilized sketched recurrences (NLA 2025)](https://onlinelibrary.wiley.com/doi/10.1002/nla.70022) are also distinct. Classical moment matrices, OPUC/CD identities, inverse-branch continuation, Gaussian QR, and complex-analysis tools are credited within the proofs. Targeted current literature and software searches found no equal-scope theorem of simultaneous gap-free polynomial eigenbasis conditioning in these stated models.
+
+No claim is made for **intermediate ordinary one-sided orthogonal Krylov Ritz compressions of arbitrary off-circle normal or general diagonalizable input**. The two-start oblique alternative does not establish that statement. No unconditional quadratic expected pseudospectral-area exponent, stability of an unmodified finite-precision recurrence, fast numerical eigensolver complexity, new dense matrix-multiplication exponent, or hardware benchmark is asserted.
+
+## Reproduction
+
+Each linked directory contains the English analytic proof, standalone Python exact-arithmetic verifier, its recorded JSON output, and a replay script. Run `bash replay_all.sh` (Python 3), which checks the SHA-256 manifest and replays all seven streams byte-for-byte. The finite rational/complex rational controls test literal matrix identities, polynomial derivatives, determinant coefficients, pairing transfer, root conditions, and finite-grid bookkeeping. The analytic probability bounds are proved in the notes, not inferred from these finite controls.
