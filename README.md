@@ -19,6 +19,10 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Width-eight matrix multiplication has border rank at least 25](results/rectangular-width-eight-lower/README.md).
+  A failed quotient lift produces a new family with the same generic
+  fiber. For the last possible four-point defect, its special fiber is
+  explicit and gives a contradiction over every field.
 - [Exact border ranks through rectangular width seven](results/short-rectangular-all-fields/README.md).
   The full two-by-width by width-by-two tensor has geometric and
   Laurent border rank $3t+1$ for every field and $1\le t\le 7$.
