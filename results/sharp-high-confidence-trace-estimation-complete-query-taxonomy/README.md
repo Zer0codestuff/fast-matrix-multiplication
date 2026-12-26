@@ -1,0 +1,19 @@
+# Complete sharp high-confidence trace-estimation query taxonomy
+
+26 December 2026. **Exact-real randomized capped-query complexity**, failure probability η≤1/10, L=log(1/η), relative accuracy 0<ε<1/2, matrix order n. The query vector may be real and scalar processing is unrestricted. A query returns Av, or Aᵀv when the transpose is admitted. Every guarantee is on every fixed input. All expressions below are capped by n (coordinate reconstruction).
+
+| Input and error | Access | Optimal query count, up to constants |
+| --- | --- | --- |
+| PSD A, error ε tr(A) | nonadaptive forward-only; lower even adaptive | min(n, √L/ε + L/log(2+εL)) |
+| Arbitrary real A, additive error ε‖A‖_{S_p}, 1≤p≤2 | adaptive forward-only or nonadaptive two-sided (symmetric inputs need only forward) | min(n, (√L/ε)^p + L/log(2+εL^{1/p})) |
+| Arbitrary real A, same additive error | genuinely nonadaptive forward-only | min(n, L/ε²) |
+
+The first two results remove the additive L term of the best older high-confidence upper bounds and close their real-query gaps, with a matching adaptive lower bound and exact dimension saturation. At fixed accuracy, sufficiently large L, the PSD and nuclear-additive complexity is L/log L rather than L. At the other end, the accuracy-dependent variance cost is kept without an extra confidence logarithm. The third result establishes the exact access separation even on rank-one nonsymmetric matrices of both trace signs: two adaptive forward or two pre-issued independent bilateral queries recover rank-one trace exactly almost surely, while pre-issued forward-only queries can require order min(n,L/ε²).
+
+- [PSD relative theorem and joint rare-event residual bounds](psd/README.md)
+- [General Schatten-additive theorem and bilateral/adaptive-forward regression](general/README.md)
+- [Sharp nonadaptive forward-only lower and rank-one separation](forward-only/README.md)
+
+**Prior and distinction.** [Jiang–Pham–Woodruff–Zhang (2021), Theorems 4.1–4.3](https://arxiv.org/abs/2111.00664) give O(√L/ε+L) PSD upper and the older nonadaptive logarithmically separated lower. [Woodruff–Zhang–Zhang (2022), Question 1, Theorem 4.2 and Appendix B.1](https://arxiv.org/abs/2209.15219) give O((√L/ε)^p+L) upper and the real-RAM lower in the accuracy-dependent regime, leaving the additive high-confidence gap. Their finite-bit model is separate. The PSD estimator itself is [Nyström++ (Persson–Cortinovis–Kressner), Algorithm 5](https://arxiv.org/abs/2109.10659); the bilateral range regression is the classical one-pass [Tropp–Yurtsever–Udell–Cevher, Algorithm 3](https://arxiv.org/abs/1609.00048). [XTrace/XNysTrace](https://arxiv.org/abs/2301.07825) establishes related exchangeable variance and implementation results. The new technical upper is a joint rare-event spectral/Frobenius guard via ordered Wishart small-singular-value integration and genuinely bad inverse directions, retaining the precision-sensitive exponent. The matching adaptive lower uses actual conditional Gaussian innovations and hidden-block likelihood coupling rather than granting advance transpose access. The nonadaptive-forward restriction uses an explicit rank-one Gaussian posterior. These are new analysis and sharp query laws of classical sketch constructions, not claims to invent those estimators.
+
+**Reproduction.** `bash replay_all.sh` checks the top manifest and runs the three independent standard-library rational/integer checker streams. They test literal algebraic/regression identities, Gaussian moment and scalar-exponent ledgers, determinant normalization factors and trace-gap/covariance identities. They are finite exact controls, not probability simulations, asymptotic benchmarks, nor finite-word implementations. All proof scopes and cold outputs independently audited. No ordinary matrix-multiplication exponent, hardware performance, general dynamic trace/conditioned computation, or finite-word claim.
