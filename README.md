@@ -19,6 +19,11 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Exact border ranks of twisted Coppersmith-Winograd tensors](results/twisted-coppersmith-winograd/README.md).
+  The two formulas cover arbitrary matrix twists over algebraically
+  closed fields in every characteristic. They include all permutation
+  twists and the skew little tensor at every even width. A simultaneous
+  commutator argument distinguishes two possible little ranks.
 - [Ordinary tensor rank of the four Severi cubics](results/severi-cubic-tensor-rank/README.md).
   The unrestricted complex ranks of the symmetric and generic cubic
   determinants are 11 and 18. The same argument gives lower bounds of
