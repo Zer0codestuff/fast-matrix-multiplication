@@ -230,8 +230,8 @@ with noncommuting 2 by 2 integer blocks. Selected examples follow.
 | 25 × 30 × 30 | 11,271 | 11,580 | 11,393 | 122 |
 | 27 × 32 × 32 | 13,538 | 13,878 | 13,657 | 119 |
 
-A format \(m\times n\times p\) multiplies an \(m\times n\) matrix by an
-\(n\times p\) matrix. A product counts one multiplication between a linear
+A format $m\times n\times p$ multiplies an $m\times n$ matrix by an
+$n\times p$ matrix. A product counts one multiplication between a linear
 form of the first input and one of the second, in that order. The counts
 exclude additions and multiplication by constants. The coefficients are
 rational, sometimes with large denominators. These are explicit upper
@@ -289,10 +289,10 @@ The gzip files in [schemes](schemes) use ASCII. The header is
 `FMMQ1 m n p rank`. Each subsequent line is a numerator and a positive
 denominator followed by three sparse vectors. Each vector starts with its
 nonzero count, then pairs of zero-based index and signed integer value in
-increasing index order. The three vector shapes are \((m,n),(n,p),(p,m)\)
-in row-major order. The final index for an output entry \((i,k)\) is
-\(km+i\). Thus a record contributes its weight times the tensor product of
-the three vectors to the trace form \(\operatorname{tr}(ABC)\).
+increasing index order. The three vector shapes are $(m,n),(n,p),(p,m)$
+in row-major order. The final index for an output entry $(i,k)$ is
+$km+i$. Thus a record contributes its weight times the tensor product of
+the three vectors to the trace form $\operatorname{tr}(ABC)$.
 The CSV hashes cover the uncompressed bytes.
 
 ## Regenerate from the square formulas
@@ -319,13 +319,13 @@ For one cut, suppress a column on one side of a shared index. The adjacent
 input row is now free. If the pivot forms on that input have coefficient
 matrix M on the free row, solve for that row to make all pivot forms zero.
 For an arbitrary form with discarded row b this subtracts
-\(b M^{-1}\) times the pivot forms, followed by deletion of the free row.
+$b M^{-1}$ times the pivot forms, followed by deletion of the free row.
 A rectangular pivot matrix uses a nonsingular column minor with other
 free entries set to zero. The opposite orientation works by transposition.
 
-In a dependency step let \(\sum_i d_i x_i\otimes y_i=0\) with
-\(d_p\ne0\). Replace every weighted third factor \(w_i z_i\) by
-\(w_i z_i-(d_i/d_p)w_p z_p\). This preserves the tensor and deletes
+In a dependency step let $\sum_i d_i x_i\otimes y_i=0$ with
+$d_p\ne0$. Replace every weighted third factor $w_i z_i$ by
+$w_i z_i-(d_i/d_p)w_p z_p$. This preserves the tensor and deletes
 product p. The three roles rotate. Every such relation is checked exactly
 at its point of use, including relations created by an earlier reduction.
 Indices inside one reduction batch stay fixed until the batch ends.

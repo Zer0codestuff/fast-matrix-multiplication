@@ -2,9 +2,9 @@
 
 24 December 2026. **Conditional on the named recent primary preprints, the
 exact and border circuit exponent of the ordered noncommutative crossing**
-\(\sum_{i,j}a_i b_j c_i d_j\) with alphabet sizes
-\(\lceil N^a\rceil,\lceil N^b\rceil\) **is exactly
-\(\sqrt{a^2+b^2}\) over every fixed field.** In particular the worst
+$\sum_{i,j}a_i b_j c_i d_j$ with alphabet sizes
+$\lceil N^a\rceil,\lceil N^b\rceil$ **is exactly
+$\sqrt{a^2+b^2}$ over every fixed field.** In particular the worst
 symmetric noncommutative polynomial of degree at most four, or at most five,
 has exponent exactly sqrt(2), closing the gap to the Nov27 kernel-checked
 5/3 upper. The same holds for the row-ordered 4- and 5-row permanent.

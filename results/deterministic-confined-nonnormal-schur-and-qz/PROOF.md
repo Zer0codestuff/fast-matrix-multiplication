@@ -23,7 +23,7 @@ $H^{-40}$, $zI-A$ is invertible with inverse norm at most $K$.
 None of the disks, roots, multiplicities or subspaces is supplied.
 
 **Theorem.** Deterministically compute dyadic $Q,T$ with $T$ literally upper
-triangular and $\|Q^*Q-I\|,\|A-QTQ^*\|\le e$ in
+triangular and $\Vert Q^*Q-I\Vert,\Vert A-QTQ^*\Vert\le e$ in
 $\widetilde O(n^a)$ bit work and $O(b)$ bits per real component under this promise.
 There is an analogous QZ result in Section 7. A checked fast attempt with fallback
 retains the unconditional $\widetilde O(n^{a+1})$ bound of the supplied result.
@@ -135,7 +135,7 @@ $F(z)=I-zX$. We need the following means over $z^M=1$.
 
 1. With $t=K^{-4}$, compute the mean of
    $\frac12\log\det(F^*F+t^2I)$.
-2. With $t=0$ and $\|F(z)^{-1}\|\le K^3$ on the grid, compute the means
+2. With $t=0$ and $\Vert F(z)^{-1}\Vert\le K^3$ on the grid, compute the means
    of $F^{-1}$ and $F^{-1}F^{-*}$, where $F^{-*}=(F^{-1})^*$.
 
 Each is computable to error $K^{-100}$ with $\widetilde O(k^a)$ bit work
@@ -150,9 +150,9 @@ $(L^*L)^{-1}L^*=L^{-1}$. No Fourier matrix is computed.
 Eliminate odd sites at once. For cycle length at least four the diagonal
 block is a common $J$ and the forward and backward blocks are $C,C^*$.
 The new diagonal and forward blocks are
-\[
+```math
  J-CJ^{-1}C^*-C^*J^{-1}C,\qquad -CJ^{-1}C .
-\]
+```
 When two neighbors coincide, **add** the two directed couplings. Reduce the
 right hand side at even site $i$ by subtracting
 $CJ^{-1}Y_{i+1}+C^*J^{-1}Y_{i-1}$ with $Y$ here denoting the old right
@@ -189,13 +189,13 @@ fits the same ledger.
 ## 4. Finding a cut without a separation oracle
 
 Suppose a stored diagonal block $B$ of norm below two has
-$\|(wI-B)^{-1}\|\le 2K$ outside the original exceptional disks.
+$\Vert(wI-B)^{-1}\Vert\le 2K$ outside the original exceptional disks.
 This will be maintained globally. Choose center $c=-4$ or $-4i$.
 For $2\le r\le6$ let $X=(B-cI)/r$ and let $\lambda_j$ be the eigenvalues
 of $B$ with algebraic multiplicity. Estimate
-\[
+```math
  U(r)=\sum_j\log\max(r,|\lambda_j-c|)
-\]
+```
 by $k\log r$ plus the regularized mean of Section 3. The absolute error
 is below $H^{-25}$, including on an eigenvalue. Here are details.
 
@@ -214,17 +214,17 @@ covers a zero at the removed node.
 Mark all removed nodes and all nodes where $c+r/z$ is in an exceptional
 disk. Their fraction is at most $n(4H^{-40}+4/M)$ by chord length
 (two points in one disk have chord at most $2H^{-40}$, and $r\ge2$).
-At every unmarked node, $\|F^{-1}\|\le12K$ and regularization changes
+At every unmarked node, $\Vert F^{-1}\Vert\le12K$ and regularization changes
 the log modulus by at most $72 k K^{-6}$ from $\log(1+x)\le x$.
 At marked nodes every regularized log singular value lies between
 $-4\log K$ and $\log 5$. Every nonremoved scalar factor has modulus
 between $1/(3M)$ and 4 by angular spacing and the chord identity
 $|1-\rho e^{i\theta}|^2=(1-\rho)^2+4\rho\sin^2(\theta/2)$.
 Consequently the error is bounded by
-\[
+```math
  72 k K^{-6}+2k\log(4M)/M+
  20kn(4H^{-40}+4/M)\log(4M)+2K^{-99}< H^{-25}.
-\]
+```
 Here $b\le H$. This argument uses no conditioning of individual roots.
 
 For $g=H^{-12}$ take the secant between $r-g$ and $r+g$, dividing by
@@ -266,7 +266,7 @@ even if it passes through an exceptional disk of a different block.
 
 Apply Section 3, case 2 to $X=(B-cI)/r$ at the chosen cut. Throughout
 $1-g/4\le |z|\le 1+g/4$, $c+r/z$ is within $3g$ radially of the cut
-and $\|F(z)^{-1}\|\le 24K$. For the Laurent series of this inverse the
+and $\Vert F(z)^{-1}\Vert\le 24K$. For the Laurent series of this inverse the
 coefficient of index $j$ has norm at most $24K\exp(-g|j|/8)$ by taking
 Fourier means on the outer circle for $j\ge0$ and the inner for $j<0$.
 This elementary use of Laurent expansions follows by partial fractions
@@ -281,7 +281,7 @@ Cayley-Hamilton (the latter follows by comparing coefficients of the
 adjugate identity). On the inside part $(I-zX)^{-1}$ has only nonnegative
 powers with constant identity, and on the outside part it is regular at
 infinity with value zero. No Jordan basis bound is used. Thus the mean gives
-$P$ within $2K^{-100}$ and $\|P\|\le24K$. All nonzero singular values
+$P$ within $2K^{-100}$ and $\Vert P\Vert\le24K$. All nonzero singular values
 of $P$ are at least one, since it is identity on its range. Diagonalize
 the computed product approximating $PP^*$ by Section 2 to error $K^{-95}$
 and order eigenvalues above $1/2$ first. The exact comparison unitary $W$
@@ -294,7 +294,7 @@ apply the same argument to the true positive eigenspace against the small
 computed eigenspace, using the computed small norm at most $K^{-93}$.
 This bounds the difference by $5K^{-93}$. The rank-zero and full cases
 can use the identity. Invariance now gives
-$\|\operatorname{bottomleft}(W^* B W)\|<4K^{-90}$ by inserting the true
+$\Vert\operatorname{bottomleft}(W^* B W)\Vert<4K^{-90}$ by inserting the true
 range projector on both sides. Compute both diagonal children and the
 upper cross block by rounded conjugation, masking the lower cross block.
 The whole update is within $K^{-80}$ of $W^* B W$.
@@ -344,17 +344,17 @@ Take $d$ equal to the block trace divided by its order to within $h$.
 Then every eigenvalue is within $20h$ of $d$. Put $s=H^{-2}$ and
 $X=(B-dI)/s$. For $|z|\le2$, $I-zX$ is invertible. On $|z|=1,2$ its
 inverse has norm at most $2K$ by Section 4 at $d+s/z$. Its power series
-has coefficients $X^j$ with $\|X^j\|\le2K\,2^{-j}$ by the same coefficient
+has coefficients $X^j$ with $\Vert X^j\Vert\le2K\,2^{-j}$ by the same coefficient
 argument on radius two. In particular
-\[
+```math
  G=\sum_{j\ge0}X^j(X^*)^j,\quad I\preceq G\preceq 6K^2 I,\qquad
  XGX^*=G-I .
-\]
+```
 This is the continuous circle mean of $F^{-1}F^{-*}$. The grid mean
 differs by less than $32K^2 2^{-M}$ by summing pairs of indices differing
 by a nonzero multiple of $M$. Section 3 and Hermitian diagonalization give
 an exact comparison unitary $W$ and **decreasing** positive diagonal $D$
-with $\|WDW^*-G\|\le K^{-90}$ and stored basis within $K^{-90}$ of $W$.
+with $\Vert WDW^*-G\Vert\le K^{-90}$ and stored basis within $K^{-90}$ of $W$.
 Thus $\frac12G\preceq WDW^*\preceq2G$. For $Y=W^*XW$ we have
 $YDY^*\preceq4D$. Its $i$-th diagonal implies $|Y_{ij}|\le2$ for
 $j\le i$, regardless of ties. The strictly lower part of $W^*BW$ therefore
@@ -412,12 +412,12 @@ half-size calls at every node preserve the order of work.
 
 Return bases $U,V$ and upper factors $(2/\alpha)RT,R$, rounding the
 first product to norm error $H^{-12}$ and enforcing zeros. Indeed
-$\|T\|\le2$, $\|B'\|\le2$, and the residuals are bounded by
-\[
+$\Vert T\Vert\le2$, $\Vert B'\Vert\le2$, and the residuals are bounded by
+```math
  (2/\alpha)(2K^{-100}+2e'+4H^{-15})+H^{-12},
  \qquad 4\alpha+2e'+2H^{-15}
-\]
-respectively. This includes the $\|VV^*-I\|$ error in the second product.
+```
+respectively. This includes the $\Vert VV^*-I\Vert$ error in the second product.
 Both are below $e/(10n)$. A zero pencil is included since $C$ can be
 taken zero. A singular pencil needs no special canonical-form convention.
 
@@ -433,7 +433,7 @@ unconditional correctness without assuming a cheap promise tester.
 ### 7.1. Intrinsic sufficient condition, including infinite eigenvalues
 
 A stronger version avoids assuming a known well-conditioned chart. For
-$|z|\le H^{1500}$ suppose $\|(A-zB)^{-1}\|\le K$ except in at most $n$
+$|z|\le H^{1500}$ suppose $\Vert(A-zB)^{-1}\Vert\le K$ except in at most $n$
 open disks of radius $H^{-2000}$. Take $b$ as above. This implies regularity
 but allows either or both coefficient matrices to be singular. There is
 a deterministic QZ algorithm with the same fast cost and $O(b)$ bits.
@@ -444,10 +444,10 @@ $50g$, with the Section 4 search. Here use
 $F(z)=A-rzB$ in the regularized determinant at $1\le r\le2$. Section 3
 is unchanged with diagonal $A^*A+r^2 B^*B+t^2I$ and coupling $-rA^*B$.
 For detail, factor
-\[
+```math
  \det(A-wB)=a_0\prod_{j=1}^d
  \frac{w-\lambda_j}{\max(1,|\lambda_j|)} .
-\]
+```
 The mean approximates $\log|a_0|+\sum_j \log(\max(r,|\lambda_j|)/
 \max(1,|\lambda_j|))$ to $H^{-25}$. To check the only new issue,
 $|a_0|\ge (3K)^{-n}$ by a good point on the unit circle. A point on
@@ -461,14 +461,14 @@ remaining modulus below by $1/2$, otherwise use the same angular estimate.
 A zero root gives a constant modulus on the circle. The previous error
 estimate, even doubled, is below $H^{-25}$. The secant cancels the
 unknown constant. If $d=0$ every secant count is zero. At the selected
-radius the disk component argument gives $\|(A-cB)^{-1}\|\le K$.
+radius the disk component argument gives $\Vert(A-cB)^{-1}\Vert\le K$.
 
 Set $R=A-cB$, $\delta=H^{-16}$ and $X=\delta R^{-1}B$. Its norm is at
 most $K$, and every eigenvalue has modulus at most $H^{-4}$ by the
 determinant identity below or is zero. For $w\ne0$,
-\[
+```math
  (wI-X)^{-1}=w^{-1}(A-(c+\delta/w)B)^{-1}R .
-\]
+```
 For $|w|\ge H^{-1200}$ the argument on the right has modulus below
 $H^{1500}$, and the bound there gives at most $3H^{1200}K$.
 We may discard any original exceptional component without a pole in the
@@ -502,14 +502,14 @@ In particular $4K(K')^{-90}<(K')^{-89}$, so all $-80$ and $-79$
 thresholds still hold with base $K'$. In the final assembly allow
 $100(D_0+1)^2\sqrt n (K')^{-77}$ for roundoff, which absorbs the extra
 factor. The terminal lower-triangle estimate is unchanged since it follows
-from the Gramian. Section 3 still has $\|X_{\rm local}\|\le(K')^2$.
+from the Gramian. Section 3 still has $\Vert X_{\rm local}\Vert\le(K')^2$.
 All input and inverse errors can be reduced to the stated fixed powers by
 Section 2. This proves the claimed extension.
 
 Given $X\approx VTV^*$ form $RV\approx UJ$ by full QR as above to
 Gram and product errors $(K')^{-10}$, scaling $R$ by a constant if needed.
 Return upper factors $J+c\delta^{-1}JT,\delta^{-1}JT$ for $A,B$.
-Indeed $B=\delta^{-1}RX$ and $A=R+cB$. Since $\|T\|\le 3K$,
+Indeed $B=\delta^{-1}RX$ and $A=R+cB$. Since $\Vert T\Vert\le 3K$,
 the $B$ error is at most $\delta^{-1}(3e'+6K(K')^{-10})$ before
 rounding, and the $A$ error is at most twice this plus $3e'+2(K')^{-10}$.
 Round both products to $(K')^{-10}$. These leave the required margins.
@@ -526,29 +526,29 @@ even after examining their exact spectra. Put $B_0=I/2$. For one common
 input $A$ of norm at most $1/2$, every candidate pencil
 $(A+E_i,B_0+D_i)$ has, on its own $L$-dimensional coordinate space,
 exactly the chain
-\[
+```math
  (A+E_i)x=(B_0+D_i)Jx,\qquad J=\tfrac12 J_L(0)
-\]
+```
 where the nilpotent shift has superdiagonal ones before scaling.
 For ordinary matrices use $B_0=I,D_i=0$, with input norm at most $3/4$.
 Consequently throughout $|z|\le1/4$,
-\[
+```math
  \sigma_{\min}(A+E_i-z(B_0+D_i))\le 2^{L-1}|z|^L .
-\]
+```
 Indeed use the normalized vector proportional to
 $(1,2z,\ldots,(2z)^{L-1})$. The same bound holds with an added operator
 error $v$ if the evaluated pencil there has extra error at most $v$.
 
 To prove simultaneous planting take disjoint coordinate spaces with
 projections $P_i$. Define a continuous self-map
-\[
+```math
  \Phi(A)=\sum_i ((B_0+D_i(A))J_i-E_i(A)P_i)
-\]
+```
 where $J_i$ acts only on its own space. The unperturbed part has norm
-$\|B_0\|/2$, and the remainder is at most $(3/2)\rho\sqrt m$ by Cauchy-Schwarz.
+$\Vert B_0\Vert/2$, and the remainder is at most $(3/2)\rho\sqrt m$ by Cauchy-Schwarz.
 A fixed point is the desired matrix. For completeness enclose the real
 coordinate ball in a simplex and precompose $\Phi$ with radial clipping
-$Y/\max(1,\|Y\|)$. In each iterated barycentric subdivision label a
+$Y/\max(1,\Vert Y\Vert)$. In each iterated barycentric subdivision label a
 nonfixed vertex by an index where its barycentric coordinate strictly
 exceeds the image coordinate. This label is on its face. A fully labeled
 small simplex exists by parity: count incidences with facets using all

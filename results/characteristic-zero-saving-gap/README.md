@@ -1,8 +1,8 @@
 # Quadratic saving hardness over Q and Z
 
-On explicit, correct ordinary square multiplication tapes, it is PSPACE-hard to distinguish a local saving of at least \(cn^2\) products from no local saving, for some constant \(c>0\). The tapes may be supplied over either the rationals or the integers and have the optimal exponent \(n^{9/4+o(1)}\). The positive path uses only nonincreasing two-product shears and merges **over the supplied domain**. In the negative case there are no shortcuts even if intermediate coefficients may lie in a characteristic-zero field extension.
+On explicit, correct ordinary square multiplication tapes, it is PSPACE-hard to distinguish a local saving of at least $cn^2$ products from no local saving, for some constant $c>0$. The tapes may be supplied over either the rationals or the integers and have the optimal exponent $n^{9/4+o(1)}$. The positive path uses only nonincreasing two-product shears and merges **over the supplied domain**. In the negative case there are no shortcuts even if intermediate coefficients may lie in a characteristic-zero field extension.
 
-With near-optimal tapes, the allowed peak increase and the number of slots touched in an exact move may both reach \(\lfloor n^{1/4}\rfloor\). With polynomial-size tapes, each may be a sufficiently small fixed multiple of \(n^2\). The integer construction is division-free and uses a single observer per constraint edge. Its batched compensation removes a factor of the packet dimension from the leading cost.
+With near-optimal tapes, the allowed peak increase and the number of slots touched in an exact move may both reach $\lfloor n^{1/4}\rfloor$. With polynomial-size tapes, each may be a sufficiently small fixed multiple of $n^2$. The integer construction is division-free and uses a single observer per constraint edge. Its batched compensation removes a factor of the packet dimension from the leading cost.
 
 - [Gap proof and division-free observer moves](PROOF.md)
 - [Batched exact compensation and peak range](BATCHED-STENCIL.md)

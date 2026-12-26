@@ -4,7 +4,7 @@ Research note, 26 December 2026
 
 ## 1. Results and scope
 
-Write $\|\cdot\|$ for the Euclidean operator norm. Let $0<\epsilon<1/2$,
+Write $\Vert\cdot\Vert$ for the Euclidean operator norm. Let $0<\epsilon<1/2$,
 $n\ge1$, and take complex $n$ by $n$ inputs of norm at most one.
 Use an absolute dyadic grid. All working real components, including
 accumulators in ordinary dot products, need only $O(\log(n/\epsilon))$
@@ -17,15 +17,15 @@ One may replace the tolerance by a dyadic rounded down within a factor two.
 1. For one matrix $A$, find an approximate eigenpair with unit-vector
    residual at most $\epsilon$ in $\widetilde O(n^a)$ bit work.
    For an arbitrary pair $A,B$, find the analogous witness
-   $\|(A-\lambda B)x\|\le\epsilon$ or $\|(B-\lambda A)x\|\le\epsilon$,
+   $\Vert(A-\lambda B)x\Vert\le\epsilon$ or $\Vert(B-\lambda A)x\Vert\le\epsilon$,
    $|\lambda|\le 6$. Here and below a unit vector can be given by a
    dyadic vector within $\epsilon$ of unit length, interpreted by normalization.
 2. In $\widetilde O(n^{a+1})$ bit work compute dyadic $Q,T$ with $T$
    literally upper triangular and
-   $\|Q^*Q-I\|,\ \|A-QTQ^*\|\le\epsilon$.
+   $\Vert Q^*Q-I\Vert,\ \Vert A-QTQ^*\Vert\le\epsilon$.
 3. With the same cost for a pair, compute dyadic $U,V,S,T$ with both
    $S,T$ literally upper triangular and
-   $\|U^*U-I\|,\ \|V^*V-I\|,\ \|A-USV^*\|,\ \|B-UTV^*\|\le\epsilon$.
+   $\Vert U^*U-I\Vert,\ \Vert V^*V-I\Vert,\ \Vert A-USV^*\Vert,\ \Vert B-UTV^*\Vert\le\epsilon$.
    Even a pencil with identically zero determinant is allowed.
 
 Here $a>2$ is any fixed available exponent for short exact integer matrix
@@ -93,9 +93,9 @@ exponent. The argument below uses only the stated short-product bound.
 
 ### 2.1. Full orthogonal elimination without pivot or rank assumptions
 
-For a stored $m$ by $k$ matrix $F$, $k\le m\le 2k$, $\|F\|\le 128$,
+For a stored $m$ by $k$ matrix $F$, $k\le m\le 2k$, $\Vert F\Vert\le 128$,
 obtain a stored square $W$ within $\eta$ of a unitary $W_0$ with
-$\|\operatorname{bottom}_{m-k}(W_0^* F)\|\le\eta$, at
+$\Vert\operatorname{bottom}_{m-k}(W_0^* F)\Vert\le\eta$, at
 $\widetilde O(k^a)$ cost. We detail a recursive implementation to avoid
 an uncharged stable QR hypothesis.
 
@@ -153,10 +153,10 @@ and rank losses need no continuity.
 Use this routine on $[R,-L]^*$ to take the last $k$ columns
 $\binom{P}{Q}$ of the change, for square blocks of order $k$.
 By requesting a constant factor smaller errors it gives
-\[
+```math
  \left\|P^*P+Q^*Q-I\right\|\le\eta,\qquad
  \|RP-LQ\|\le\eta.                                                \tag{1}
-\]
+```
 A single normalized vector can also be completed to a full unitary
 within $\eta$ by $k-1$ two-row rotations of its first coordinate
 with each other coordinate, updating just two rows of the accumulator
@@ -175,18 +175,18 @@ If its computed Frobenius norm is at least $1/2$, choose the longest
 column and normalize. The corresponding exact column has norm at least
 $1/(3\sqrt n)$. The singular value decomposition and
 $\max_{0\le t\le1}t(1-t^2)^N\le1/\sqrt N$ imply
-$\|D E^N\|\le128/\sqrt N$. Thus the normalized computed column has
+$\Vert D E^N\Vert\le128/\sqrt N$. Thus the normalized computed column has
 residual at most $2\sqrt n(128/H^4+64\eta)$ before normalization
 roundoff, using its computed length of at least $1/(2\sqrt n)$.
 This leaves the residual below $H^{-2}/2$ even after rounding its
 normalization to $\eta$ and interpreting the result at unit length.
 
-Otherwise $\|E^N\|<2/3$, whence $\sigma_{\min}(D)>H^{-4}$
+Otherwise $\Vert E^N\Vert<2/3$, whence $\sigma_{\min}(D)>H^{-4}$
 by $(1-t)^N\ge1-Nt$. Compute an approximate inverse with operator
 error $\eta$ using
-\[
+```math
   (I+E)(I+E^2)\cdots(I+E^{K/2})D^*/128^2,\qquad K=H^{12}.
-\]
+```
 It equals $(I-E^K)D^{-1}$ in exact arithmetic, with truncation error
 at most $H^4(2/3)^{H^4}<\eta/2$. In rounded squaring the errors
 satisfy $e_{j+1}\le3e_j+4nu$ while $e_j\le1$. Exact partial products
@@ -204,30 +204,30 @@ For square $A,B$ of norms at most two, $|c|\le4$, $0<r\le2$, take
 $L_0=A-cB$, $R_0=rB$, kept exactly on a grid of step $u^2$
 for these two inputs. The centers and radii used below
 are short dyadics. For
-\[
+```math
  d=12\log_2 H,\quad M=2^d=H^{12},
-\]
+```
 repeat for $j=0,\ldots,d-1$. Obtain $P_j,Q_j$ from (1) with
 $L=L_j,R=R_j$ and set $L_{j+1},R_{j+1}$ to rounded $L_jP_j,R_jQ_j$
 with norm errors at most $\eta$. All $L_j,R_j$ have norms at most
 16 by (1) and the scalar recurrence $s_{j+1}\le(1+\eta)s_j+\eta$.
 For any $|z|=1$ write $F_j(z)=L_j-zR_j$ and $Z_j(z)=P_j+zQ_j$.
 Expansion gives
-\[
+```math
  \|F_j(z)Z_j(z)-F_{j+1}(z^2)\|\le3\eta,\qquad
  \|Z_j(z)\|\le\sqrt{2(1+\eta)}.                                   \tag{2}
-\]
+```
 Moreover for every unit vector $v$,
-\[
+```math
  \tfrac12(\|Z_j(z)v\|^2+\|Z_j(-z)v\|^2)
  =\|P_jv\|^2+\|Q_jv\|^2\ge1-\eta.                                 \tag{3}
-\]
+```
 Apply Section 2.2 to $D=F_d(1)$.
 
 ### 3.1. Reverse the squarings on a witness
 
 Start with $w=1$ and the witness $v$ for $D$. At decreasing $j$,
-choose the square root $z$ of $w$ maximizing $\|Z_j(z)v\|$ among
+choose the square root $z$ of $w$ maximizing $\Vert Z_j(z)v\Vert$ among
 the two choices. Replace $v$ by the normalized image and $w$ by $z$.
 In exact vector arithmetic the new residual is bounded by the previous
 residual plus $3\eta$, all divided by $\sqrt{1-\eta}$.
@@ -258,9 +258,9 @@ to error $\eta$. By (3) the selected exact image has norm at least
 $1-30\eta$ and the new interpreted vector differs from its normalized
 exact image by at most $60\eta$ (normalizing inputs of norm above
 $1/2$ costs at most four times their distance). The residual obeys
-\[
+```math
  e_{\rm new}\le (e_{\rm old}+3\eta)/(1-30\eta)+2000\eta .
-\]
+```
 Starting below $H^{-2}/2$, this yields residual less than $H^{-2}$
 after $d$ steps, including rounding $\lambda=c+rw$ to $10\eta$.
 Thus we have a normalized right witness for $A-\lambda B$ with
@@ -269,37 +269,37 @@ less than $\sqrt{10}<4$). No test involves the exact condition of a previous ste
 
 ### 3.2. A successful solve proves its own count
 
-Suppose $\|D^{-1}\|\le H^4$ and the algorithm has the approximate
+Suppose $\Vert D^{-1}\Vert\le H^4$ and the algorithm has the approximate
 inverse. For each $M$-th root of unity $z$ define the **analysis-only**
 polynomial
-\[
+```math
  W(z)=Z_0(z)Z_1(z^2)\cdots Z_{d-1}(z^{2^{d-1}}).
-\]
+```
 Its degree is at most $M-1$. Every consecutive subproduct has norm
 at most $2\sqrt M$. Telescoping (2) gives
-\[
+```math
  \|F_0(z)W(z)-D\|\le6d\eta\sqrt M=:\rho .
-\]
+```
 In particular $\rho H^4<1/2$. The square product is invertible
 by the geometric inverse series. Hence for **every** grid point
-\[
+```math
  \|F_0(z)^{-1}\|\le4H^{10},\qquad
  \|F_0(z)^{-1}-W(z)D^{-1}\|\le4H^{10}\rho H^4.                   \tag{4}
-\]
+```
 Averaging over the grid annihilates every nonconstant monomial of
-$W$. Also $\|L_d-L_0W(0)\|\le 2d\eta$ by the update errors and (1).
+$W$. Also $\Vert L_d-L_0W(0)\Vert\le 2d\eta$ by the update errors and (1).
 Consequently the computed real part of
 $\operatorname{tr}(L_d\widehat{D^{-1}})$ differs from the real part of
-\[
+```math
  \frac1M\sum_{z^M=1}\operatorname{tr}(L_0 F_0(z)^{-1})           \tag{5}
-\]
+```
 by at most $n(16\cdot4H^{14}\rho+2d\eta H^4+17\eta)<1/16$,
 including product rounding. In particular no $M$-point loop is needed.
 
 Let $p(t)=\det(L_0-tR_0)$. It is nonzero as a polynomial by (4),
 even when $B$ is singular. Every root $\xi$ has distance at least
 $1/(16H^{10})$ from every grid point, by applying (4) to a unit
-null vector at $\xi$ and using $\|R_0\|\le4$. The closest grid point
+null vector at $\xi$ and using $\Vert R_0\Vert\le4$. The closest grid point
 to its radial projection is within $\pi/M$ of that projection, so
 $\big||\xi|-1\big|\ge\gamma=1/(32H^{10})$ (also true for $\xi=0$).
 By differentiating the determinant column by column,
@@ -310,19 +310,19 @@ finite geometric series. This differs from the indicator of
 $|\xi|<1$ by at most $2\exp(-M\gamma/2)$, from
 $1-\gamma\le e^{-\gamma}$ and $1+\gamma\ge e^{\gamma/2}$.
 The total error is less than $1/16$. Thus
-\[
+```math
  \operatorname{round}\big(k-\Re\operatorname{tr}(L_d\widehat{D^{-1}})\big)
-\]
+```
 counts exactly the finite eigenvalues in $|\lambda-c|<r$, with
 algebraic multiplicity, for the current stored pencil. The determinant
 and roots were never computed. At $r\le H^{-12}$ this branch must
 count zero. Indeed any root of modulus below one would imply
-$\sigma_{\min}(F_0(1))\le2\|R_0\|\le4H^{-12}$, contradicting (4).
+$\sigma_{\min}(F_0(1))\le2\Vert R_0\Vert\le4H^{-12}$, contradicting (4).
 
 ## 4. Finding a witness and assembling the factors
 
 For an ordinary block $A$ use $B=I$, initially with the open disk of
-center zero and radius two. In the applications below $\|A\|<2$,
+center zero and radius two. In the applications below $\Vert A\Vert<2$,
 so there is a root inside.
 
 For a pair, test both $(A,B)$ and $(B,A)$ on the radius-two disk
@@ -371,12 +371,12 @@ block of order $k>1$ do the following.
   $V_0$ up to the error of Section 2.1. Use that same change on both
   sides. The bottom $k-1$ entries of the new first column in the
   exact comparison have norm at most $H^{-2}+10\eta$, by projecting
-  away the first column and using $\|A\|<2$.
+  away the first column and using $\Vert A\Vert<2$.
 * In the pair case let $C,D$ denote the selected order of the two
-  current blocks, so $\|Cx-\lambda Dx\|<H^{-2}$ for the normalized
+  current blocks, so $\Vert Cx-\lambda Dx\Vert<H^{-2}$ for the normalized
   witness. Use a right completion as before. Compute $y=Dx$ to
-  norm error $\eta$. If $\|y\|\le H^{-2}$ take the left change to be
-  identity. Otherwise complete $y/\|y\|$ on the left. In either
+  norm error $\eta$. If $\Vert y\Vert\le H^{-2}$ take the left change to be
+  identity. Otherwise complete $y/\Vert y\Vert$ on the left. In either
   case the left projection away from its first column leaves at most
   $H^{-2}+5\eta$ of $Dx$, hence at most
   $H^{-2}+6(H^{-2}+5\eta)$ of $Cx$. The right completion error adds
@@ -392,7 +392,7 @@ structure. Finish at $k=1$.
 
 Here is the error ledger. For either full current matrix $S$, the
 unmasked computed transform differs from $U_0^* S V_0$ by at most
-$10\eta$ for $\|S\|\le2$, by expanding the two products and using the
+$10\eta$ for $\Vert S\Vert\le2$, by expanding the two products and using the
 unitary comparison distances. Zeroing the column therefore gives a
 one-step difference at most $10H^{-2}$, by the column bounds. Products
 of comparison unitaries are exactly unitary, so after $j$ steps the

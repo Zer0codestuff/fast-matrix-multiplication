@@ -1,15 +1,15 @@
 # Border rank of alternating matrix–vector multiplication over every field
 
-For \(n\ge2\), let \(T_n\) be the exterior product \(V\times V\to\bigwedge^2V\) on an \(n\)-dimensional space. Equivalently, permuting the tensor's modes gives alternating matrix–vector multiplication with one coefficient per off-diagonal pair. Write \(e=\binom n2\).
+For $n\ge2$, let $T_n$ be the exterior product $V\times V\to\bigwedge^2V$ on an $n$-dimensional space. Equivalently, permuting the tensor's modes gives alternating matrix–vector multiplication with one coefficient per off-diagonal pair. Write $e=\binom n2$.
 
 | Field | Native Laurent border rank | Geometric border rank |
 | :--- | ---: | ---: |
-| Characteristic different from two | \(\lceil n^2/2\rceil\) | \(\lceil n^2/2\rceil\) |
-| Characteristic two | \(e+1\) | \(e+1\) |
+| Characteristic different from two | $\lceil n^2/2\rceil$ | $\lceil n^2/2\rceil$ |
+| Characteristic two | $e+1$ | $e+1$ |
 
-The real Euclidean border rank is also \(\lceil n^2/2\rceil\). The odd-characteristic upper bound uses a single explicit integer polynomial tape at first coefficient order three. The characteristic-two upper bound uses order two, which is minimal at width \(e+1\) for \(n\ge3\), even over an algebraic closure.
+The real Euclidean border rank is also $\lceil n^2/2\rceil$. The odd-characteristic upper bound uses a single explicit integer polynomial tape at first coefficient order three. The characteristic-two upper bound uses order two, which is minimal at width $e+1$ for $n\ge3$, even over an algebraic closure.
 
-Approximation order here means the first nonzero \(t\)-coefficient of the sum of products with regular factors, not the degree of the normalized error. These are border-rank statements for a structured bilinear problem. The [exact rank \(e+n-1\)](https://hexagonmath.org/pdf/2611.01113v1) is prior work and is unchanged. No unrestricted square multiplication rank, exponent, or arithmetic runtime improvement is claimed.
+Approximation order here means the first nonzero $t$-coefficient of the sum of products with regular factors, not the degree of the normalized error. These are border-rank statements for a structured bilinear problem. The [exact rank $e+n-1$](https://hexagonmath.org/pdf/2611.01113v1) is prior work and is unchanged. No unrestricted square multiplication rank, exponent, or arithmetic runtime improvement is claimed.
 
 ## 1. Integer degeneration in even size
 
