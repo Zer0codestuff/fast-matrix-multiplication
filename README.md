@@ -19,6 +19,11 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Exact border ranks through rectangular width seven](results/short-rectangular-all-fields/README.md).
+  The full two-by-width by width-by-two tensor has geometric and
+  Laurent border rank $3t+1$ for every field and $1\le t\le 7$.
+  Paired quotient limits exclude saturation at widths four and six.
+  An integral eleven-product corner formula covers the small characteristics.
 - [A 42-cube border certificate for the skew CW4 square](results/skew-cw4-square/README.md).
   A finite-field Jacobian of full row rank proves the bound for all
   symmetric tensors on the same 24 support orbits in characteristic
