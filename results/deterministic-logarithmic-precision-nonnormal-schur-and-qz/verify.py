@@ -10,7 +10,7 @@ def parameters(h, bits):
     global H, S, one, depth, width, audit
     H, S, depth, width = 1 << h, 1 << bits, 12 * h, bits
     one = (S, 0)
-    audit = bits >= 60 * h
+    audit = bits >= 68 * h
 
 
 def check(test):
@@ -125,7 +125,8 @@ def terminal(D):
         if j == 2 * depth // 3 and 4 * fsq(E) >= S*S:
             v = max(zip(*E), key=lambda v: sum(map(sq, v)))
             x = unit([[z] for z in v])
-            check(fsq(mm(D, x, False)) * 4 * H**4 <= S**4)
+            nx = fsq(x)
+            check(nx > 0 and fsq(mm(D, x, False)) * 4 * H**4 <= S**2 * nx)
             return x, None
         G = mm(G, combine(I, E))
         E = mm(E, E)

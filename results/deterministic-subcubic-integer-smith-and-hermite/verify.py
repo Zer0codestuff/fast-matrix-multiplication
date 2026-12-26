@@ -4,7 +4,8 @@ from fractions import Fraction as Q
 from itertools import combinations, product
 from math import gcd, lcm
 
-assert __debug__
+if not __debug__:
+    raise SystemExit("Assertions must be enabled (do not pass -O or -OO).")
 counts = Counter()
 
 

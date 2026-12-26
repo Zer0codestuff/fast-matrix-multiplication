@@ -40,13 +40,15 @@ give randomized near-multiplication-time backward diagonalization at
 $O(\log^4(n/\epsilon)\log n)$ precision.
 [Simons workshop, Problems 3.1 and 3.3](https://arxiv.org/html/2602.05394v3)
 separate deterministic shattering from randomized logarithmic-precision
-Schur or diagonalization. [Colbrook, Theorem 1](https://arxiv.org/abs/2611.29923)
+Schur or diagonalization. [Colbrook, Theorem 1.1](https://arxiv.org/abs/2611.29923)
 gives randomized cubic times logs Schur with logarithmic precision.
 [Colbrook, Theorem 1.1 and computational model](https://arxiv.org/pdf/2611.28614v2)
 give deterministic cubic times logs regularization in exact real-field
 arithmetic, including unit cost on arbitrarily long integers.
-The two supplied local notes give deterministic Hermitian algorithms
-and randomized general algorithms at the short-word multiplication rate.
+Two sibling results in this repository give
+[deterministic logarithmic-precision Hermitian algorithms](../deterministic-logarithmic-precision-hermitian-eigendecomposition/PROOF.md)
+and [randomized general complex algorithms](../general-complex-and-definite-pencil-diagonalization/README.md)
+at the short-word multiplication rate.
 The present full algorithm pays an extra dimension factor. It does
 not solve the cubic finite-precision version of Problem 3.1 or produce a
 conditioned eigenbasis. I found no matching deterministic short-word
@@ -344,8 +346,12 @@ most $1/8$ to $(1/4,1/4)$. If $x>1/2$ and $y\le1/2$, the same bound
 holds to $(3/4,1/4)$. If $1/2<y\le x\le1/\sqrt2$, then
 $(x-3/4)^2+(y-1/4)^2\le(x-3/4)^2+(x-1/4)^2=2(x-1/2)^2+1/8\le2(1/\sqrt2-1/2)^2+1/8<0.22$.
 Finally, if $x>1/\sqrt2$ and $y>1/2$, then $x\le\sqrt{1-y^2}<\sqrt3/2$
-so $|x-3/4|<\sqrt3/2-3/4<0.12$, while $0<y-1/4<\sqrt{1-x^2}-1/4<1/\sqrt2-1/4<0.46$,
+so $|x-3/4|<\sqrt3/2-3/4<0.12$, while $0<y-1/4\le\sqrt{1-x^2}-1/4<1/\sqrt2-1/4<0.46$,
 giving distance squared below $0.12^2+0.46^2=0.226<1/4$.
+(Maximizing for fixed $x$ at $y=\sqrt{1-x^2}$ gives squared distance
+$13/8-(3x+\sqrt{1-x^2})/2$; the parenthesized concave expression on
+$[1/\sqrt2,\sqrt3/2]$ achieves its minimum $2\sqrt2$ at $x=1/\sqrt2$,
+yielding the sharper maximum $13/8-\sqrt2<0.211<1/4$.)
 Return any witness immediately. Otherwise descend into the first
 positive count. Containment of the child in its parent is unnecessary.
 Each step shifts the center by at most $\frac{\sqrt{10}}{4}r_{\mathrm{p}}$,
@@ -423,7 +429,7 @@ factor $n$ from sequential deflation remains open in this argument.
 
 ## 6. Reproduction and verification scope
 
-Run `python3 verify.py` in this directory. The script uses Python
+Run `python3 -IB verify.py` in this directory. The script uses Python
 integers for complex fixed-point arithmetic and only uses a floating
 logarithm for human-readable output. It evaluates exact squared
 Frobenius errors from unrounded numerator products on the stored
