@@ -19,6 +19,11 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Ordinary tensor rank of the four Severi cubics](results/severi-cubic-tensor-rank/README.md).
+  The unrestricted complex ranks of the symmetric and generic cubic
+  determinants are 11 and 18. The same argument gives lower bounds of
+  32 for the cubic Pfaffian and 60 for the Cartan cubic. The manuscript
+  specifies the field hypotheses and includes exact coefficient checks.
 - [Flip-graph PSPACE-completeness, exponential diameter, and near-Strassen hardness](results/flip-graph-connectivity/README.md).
   Fixed-level two-product flip connectivity and reachable reduction are
   PSPACE-complete over every finite field and strict ternary integers,
