@@ -19,6 +19,10 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Actual cactus rank of rectangular and square matrix products](results/actual-cactus-matrix-products/README.md).
+  The full $\langle 2,2,t\rangle$ tensor has actual cactus and smoothable
+  rank $\lceil 7t/2\rceil$ in all characteristics. A one-point scheme for
+  square multiplication has length at most $7n^2/2+O(n)$.
 - [A slope obstruction for rectangular border rank](results/rectangular-slope-obstruction/README.md).
   The lower bound $3t+1$ holds through width 15 outside characteristic
   three and through width 11 in characteristic three. The method uses
