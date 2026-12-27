@@ -19,6 +19,20 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Two-stage projection bound for critical real phase retrieval (FR-04)](results/real-phase-retrieval-two-stage-projection-bound/README.md).
+  Proves an unconditional universal polynomial deterioration bound
+  $\omega(A) \le C L(A) n^{-2 - 1/1000}$ (and adjacent maximal-minor ratio at
+  least $c n^{1 + 1/1000}$) for every real $(2n-1) \times n$ matrix
+  (OpenProblemsInNLA FR-04 / Balan-Wang Conjecture 5.1), improving the exponent
+  gain by a factor of 32 over the December 2026 baseline via a two-stage
+  projection architecture that generates the rare paired slab event in
+  dimension 3 (paying only $P_3 \lesssim K^2$), tests it in dimension 25 with a
+  Lipschitz hinge mark and shell average at the critical moment $q = h - 1 = 24$,
+  strengthens the dual-array singular-value tail to $K^2 a^{1/5}$, and
+  compresses back to the original row norm via a logarithmic-derivative barrier;
+  includes exact $\mathbb{Q}(\sqrt{p})$ certification of Paley conference orbits
+  and 4,174,175 three-term Plücker identities at $n = 3, 7, 9$, singular
+  null-vector proofs at $n = 5, 13$, and witness checks at $n = 15, 19$.
 - [Tight forward-only matvec query complexity for the largest eigenvalue of nonnormal matrices (Simons Problem 3.9)](results/simons-39-nonnormal-largest-eigenvalue-forward-query-complexity/README.md).
   Resolves Simons Workshop 2026 Problem 3.9 in the randomized forward-only
   query model with a supplied condition bound $K \ge \kappa_V$: proves an
