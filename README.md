@@ -19,6 +19,16 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Deterministic cubic Schur and QZ at O(log(n) log(n/e)) working precision](results/deterministic-cubic-logn-log-precision-schur-and-qz/README.md).
+  Unconditional deterministic backward Schur decomposition for all complex
+  contractions and QZ decomposition for arbitrary (including singular) complex
+  pencils in $\widetilde O(n^3)$ bit work using only $O(\log(n)\log(n/e))$
+  working bits per real component (collapsing the precision from
+  $O(\log^{24}(n/e))$ bits and making it linear in $\log(1/e)$ for fixed $n$),
+  via single-conditioning-loss tree error insertion, base-load condensation
+  with one cutoff inverse, raw dependent cores with free-endpoint control,
+  exact dyadic binomial filter weights, bottom-up two-site spectral
+  projectors, and dimension-scaled resolvent inheritance.
 - [Deterministic integer determinant, Smith form and Hermite form in soft-O(n^2.589 h)](results/deterministic-integer-smith-wide-screening/README.md).
   Deterministic signed integer determinant (including singular inputs), largest
   invariant factor, complete Smith normal form, reduced massager, mutually
