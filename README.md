@@ -19,6 +19,16 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Infinite mean condition number for tensor decomposition in perfect formats, bounded ranks, and mode-splitting regimes (TR-05)](results/tensor-mean-condition-number-perfect-and-bounded-rank/README.md).
+  Proves the Beltrán-Breiding-Vannieuwenhoven (FoCM 2023) divergence
+  conjecture $\mathbb{E}_\mu[\kappa(A)] = \infty$ without their smaller-format
+  identifiability assumption for every identifiable perfect format ($D = N$,
+  via a Galois real-structure transition proof requiring no collision rank),
+  every format with $r \le \max_j n_j$, a general mode-splitting criterion
+  reaching unbounded ranks beyond $\max_j n_j$, every admissible rank
+  $r \le 25$ (unbounded order and mode sizes, via 696 exact $\mathbb{F}_{127}$
+  minimal witnesses and monotonicity), and every ambient dimension $N \le 512$
+  (543 maximal witnesses covering 5,456 pairs above $\max_j n_j$).
 - [Strict polynomial-time improvement for tree tensor network approximation and an SSE barrier](results/tree-tensor-approximation-strict-improvement-and-sse-barrier/README.md).
   Resolves Simons Workshop 2026 Problem 6.1 on every nontrivial $m$-node tree
   tensor network (Tensor Train, Tucker, and general trees) via a deterministic
