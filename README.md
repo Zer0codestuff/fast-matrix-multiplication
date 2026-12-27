@@ -19,6 +19,24 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Symmetric square-root upper bounds, improved rank-3 lower bounds, and structural barriers for TR-03 (Simons Workshop 2026 Problem 4.7)](results/volume-sampling-worst-spectrum-symmetric-root-and-rank3-bounds/README.md).
+  Closes the strongly unbalanced upper-bound regime $n - k \ll k$ left open by
+  Holden (14 September 2026) on OpenProblemsInNLA TR-03 / Simons Problem 4.7 by
+  proving the symmetric all-spectrum bound
+  $R_{n,k} \le \min\{k + 1,\, n - k,\, 24{,}192\, e^{94}\sqrt{\min(k, n - k)}\}$
+  for every $n \ge 4$, $2 \le k \le n - 2$, and positive spectrum (cutting the
+  universal constant by $1076.8$ orders of magnitude relative to $2^{34} e^{2560}$
+  via a direct finite-spectrum Regime I proof using strengthened capped-tail
+  counting, real-DFT zero-mean precision blocks, and a non-commuting regularized
+  trace-inverse comparison); proves the 10-line rank-3 Plücker-square Johnson-graph
+  bound $\mathcal{F}(n, r) \le \frac{2}{3} r(n - r) + \frac{4}{3} r$ (strictly
+  improving Holden's $m + \frac{5}{6} k m$ for every $n \ge 5, 2 \le k \le n - 2$
+  and raising the universal asymptotic lower bound from $6/5$ to $3/2$); settles
+  the exact $m = 2$ bound $\mathcal{F}(n, 2) \le \frac{4}{3} n$ (sharp on
+  $h$-fold Mercedes-Benz frames), the sharp weighted $(m+1, m)$ Jensen bound,
+  and the exact $(4, 2)$ value $\mathcal{F}(4, 2) = 3 + \sqrt{5}$; and
+  establishes the GTZ barrier and a finite-$L$ Cauchy-interlacing rectangular
+  transfer criterion.
 - [Sharp critical exponents in every order for classes of generalized doubly nonnegative matrices (MF-15)](results/gdn-critical-exponent-unicyclic-graft-and-scalar-barrier/README.md).
   Introduces a cycle-free walk comparison lemma for the rational Stieltjes
   kernel $K_m(A) = A^{m+1}(A + sI)^{-1}$ and proves four sharp all-order
