@@ -1,0 +1,20 @@
+# Improved nonadaptive matvec query complexity for HODLR approximation via a two-sided block estimator (RE-03)
+
+27 December 2026. For $n = 2^L k$ ($k \ge 1$, $L \ge 2$) and $0 < \varepsilon < 1/2$, [OpenProblemsInNLA RE-03](https://raw.githubusercontent.com/ajt60gaibb/OpenProblemsInNLA/main/randomized-and-low-rank-approximation/RE-03/README.md) ([Chen, Duman Keles, Halikias, Musco, Musco, and Persson, SODA 2025, Problem 1.1](https://arxiv.org/pdf/2407.04686v2)) asks for the optimal randomized matvec query complexity $q_*(n, k, \varepsilon)$ to return $B \in \mathcal{H}_{n,k}$ satisfying $\|A - B\|_F \le (1 + \varepsilon)\min_{H \in \mathcal{H}_{n,k}} \|A - H\|_F$ with probability at least $0.99$. Prior bounds ([Holden, September 2026](https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/main/references/holden-re03-2026-09-13)) gave $c \min\{n, kL/\varepsilon + k/\varepsilon^2\} \le q_*(n,k,\varepsilon) \le C \min\{n, kL^2/\varepsilon + kL/\varepsilon^2\}$, leaving a factor-$L$ gap across all accuracies.
+
+This package proves a sharper nonadaptive proper-HODLR upper bound eliminating the $kL^2/\varepsilon$ term and collapsing the constant-accuracy gap from $L$ to $\log_2 L$:
+
+1. **Theorem 1 (Nonadaptive proper HODLR query upper bound):** Gives a nonadaptive randomized algorithm returning $B \in \mathcal{H}_{n,k}$ with probability at least $0.99$ in at most $Q = 2740 k(L-1) + 1.17 \times 10^{10} k(L-1)\lceil \log_2(L-1)\rceil + (4k + 1) + 4\lceil 4.575 \times 10^{11} kL/\varepsilon^2\rceil$ matvec queries, yielding
+   $$q_*(n, k, \varepsilon) \le 2 \times 10^{12} \min\{n, kL \log_2 L + kL/\varepsilon^2\}.$$
+2. **Corollary 2 and Corollary 3 (Regime comparison and concentrated tails):** Against Holden's lower bound, the upper-to-lower ratio drops from $\Theta(L)$ to $O(\min\{L, 1/\varepsilon\} + \varepsilon \log_2 L)$. At every fixed $\varepsilon$, the gap shrinks from $L$ to $\log_2 L$; for $\varepsilon \le (\log_2 L)^{-1/2}$, the bound simplifies to $O(\min\{n, kL/\varepsilon^2\})$; and when tail energy has concentration $\nu(A) = (\sum_\ell \sqrt{a_\ell})^2 / \mathrm{OPT}^2 \le \nu_0$, $O(kL \log_2 L + kL/\varepsilon + k\nu_0/\varepsilon^2)$ queries suffice.
+3. **Key technical ingredients:**
+   - **Gap-free truncation under operator-norm noise (Lemma 2.1):** $\|C - [C + E]_k\|_F^2 \le \tau_k(C)^2 + 5\sqrt{k}\,\tau_k(C)\|E\| + 7k\|E\|^2$ with no spectral gap requirement.
+   - **Log-free, dimension-free two-sided block estimator (Proposition 3.1):** Combines forward and transpose Gaussian sketches across dyadically nested orthogonal projector increments using $4N$ shared queries so every subblock $R[I, J]$ simultaneously satisfies $\mathbb{E}\|X_b - R[I, J]\|^2 \le 183000(\|R[I, :]\|_F^2 + \|R[:, J]\|_F^2)/N$, with zero logarithmic factor and zero block-size dependence.
+   - **Non-HODLR dyadic-masked multiscale pilot (Sections 4-6):** Decouples pilot subtraction from the rank-$k$ HODLR output constraint and refines dyadic windows of levels using random level-$t$ masks that hide arbitrarily large unknown finer diagonal blocks, preventing coarse-level contamination without $O(L)$ hashing buckets.
+
+## Reproduction
+
+- [Complete proof of Theorem 1, Corollaries 2-3, Proposition 3.1, and Lemmas 2.1-5.1](PROOF.md)
+- Exact checks: run `bash replay.sh` to verify `SHA256SUMS` and compare `python3 -IB verify.py` byte-for-byte against `verified.txt` (exact rational constant bookkeeping across Sections 3-7, recursion and Corollary 2 ratio checks, dyadic projector-coverage and mask-probability checks, `2,500` Lemma 2.1 truncation stress tests, two-sided vs one-sided estimator controls, masked-query diagonal invariance against $10^6$ blocks, and complete counting-oracle runs on imbalanced multi-level inputs; refuses `-O` and `-OO`).
+
+Scope and limits: this is a partial resolution of RE-03. The $\log_2 L$ factor at constant accuracy and the remaining $\min\{L, 1/\varepsilon\}$ gap in the $1/\varepsilon^2$ term when tail energy spreads uniformly across all $L$ levels remain open; no new lower bound is proved.

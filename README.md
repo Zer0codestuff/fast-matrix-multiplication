@@ -19,6 +19,16 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Improved nonadaptive matvec query complexity for HODLR approximation via a two-sided block estimator (RE-03)](results/hodlr-matvec-query-two-sided-estimator/README.md).
+  Proves a nonadaptive proper-HODLR upper bound $q_*(n, k, \varepsilon) \le 2 \times 10^{12} \min\{n, kL \log_2 L + kL/\varepsilon^2\}$
+  for OpenProblemsInNLA RE-03 (Chen et al., SODA 2025, Problem 1.1), eliminating
+  the $kL^2/\varepsilon$ term of Holden (September 2026) and collapsing the
+  constant-accuracy gap from $L$ to $\log_2 L$ (with concentrated-tail bound
+  $O(kL \log_2 L + kL/\varepsilon + k\nu_0/\varepsilon^2)$), via a gap-free
+  rank-truncation lemma under operator-norm noise, a log-free and
+  dimension-free two-sided block estimator combining forward and transpose
+  Gaussian sketches across dyadic orthogonal increments, and a non-HODLR
+  dyadic-masked multiscale pilot.
 - [Trace-norm endpoint, all-width diagonal convexity, and two-operator extension for Audenaert's two-row Schatten compression conjecture (MI-01)](results/audenaert-schatten-compression-trace-norm-and-diagonal-convexity/README.md).
   Settles three major components of Audenaert's 2007 two-row Schatten
   norm-compression conjecture (OpenProblemsInNLA MI-01): (1) proves the full

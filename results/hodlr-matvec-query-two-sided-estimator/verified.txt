@@ -1,0 +1,19 @@
+constants: PASS (C2=183000, K=457500000000)
+cost recursion and Corollary 2 ratio: PASS
+coverage, dyadic sums, mask probability, block partition: PASS
+truncation lemma: PASS (2500 instances, worst ratio 0.197)
+  flat    mean op error^2 / S: two-sided 1.72, forward 2.87, backward 2.80
+  rank-1  mean op error^2 / S: two-sided 1.50, forward 12.04, backward 11.95
+  rank-4  mean op error^2 / S: two-sided 0.98, forward 7.03, backward 4.97
+two-sided estimator: PASS
+masked queries ignore unknown diagonal blocks: PASS
+  balanced tails                         pilot/OPT^2 0.830   output/OPT^2 1.0242
+  large upper tail, tiny lower signal    pilot/OPT^2 0.940   output/OPT^2 1.0327
+  large upper tail, exact lower levels   pilot/OPT^2 0.894   output/OPT^2 1.0288
+  huge finer signal, small coarse tail   pilot/OPT^2 0.868   output/OPT^2 1.0143
+  huge coarse signal, small fine tail    pilot/OPT^2 0.882   output/OPT^2 1.0101
+  weak signals at the noise scale        pilot/OPT^2 1.014   output/OPT^2 1.0326
+  exact HODLR input: recovered, relative error^2 3.2e-32
+algorithm through a counting oracle (experimental widths): PASS
+no em dashes: PASS
+ALL CHECKS PASSED (partial result: RE-03 remains open)
