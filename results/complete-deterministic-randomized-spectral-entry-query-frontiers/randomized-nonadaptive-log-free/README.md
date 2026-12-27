@@ -1,0 +1,35 @@
+# Log-free randomized nonadaptive bounded-matrix spectral entry approximation
+
+For every m≤n, every real or complex m-by-n A with |A_ij|≤1, and ε∈(0,1/8], a random mask S, sampled and regularized COMPLETELY BEFORE reading any entry of A, has at most O(min(mn,n/ε²)) actual query positions on any tape, and for each fixed A with probability≥.99,
+    ||A−S∘A||₂≤ε√(mn).
+The expectation of the regularized output need not equal A. The mask is nonnegative, with all retained positions given the same positive weight. No dense completion or input-dependent processing is needed. Together with the hidden-support rank-one lower of the [randomized all-Schatten theorem](../randomized-adaptive/README.md), this gives Θ(min(mn,n/ε²)) for arbitrary-output nonadaptive randomized Schatten-p normalized spectral approximation for every p≥1, and also the exact randomized adaptive rate for p≥2. It also removes ambient logarithms from the stronger unnormalized additive ε√(mn) upper, without claiming matching scalar estimation lower bounds.
+
+The entire concentration input is explicitly credited to Le–Levina–Vershynin, [Concentration and Regularization of Random Graphs, arXiv:1506.00669](https://arxiv.org/pdf/1506.00669), Theorem 2.1 and Remark 2.2 (published Random Structures & Algorithms 2017). Their inhomogeneous graph adjacency concentration after removing high-degree incident edges is known, not reproved. We use it via a shared mask and a deterministic layer-cake decomposition of arbitrary bounded complex matrix entries. The ITCS 2024 Bhattacharjee et al. [arXiv:2305.05826](https://arxiv.org/abs/2305.05826) randomized upper explicitly uses O(n log n/ε²) independent entry sampling and their lower is Ω(n/ε²) for general εn approximation. Fresh prior search on LLV regularization, deterministic/randomized entry sparsification and 2025–26 work (including [2609.26615](https://arxiv.org/html/2609.26615v1), more refined variance/cutoff-dependent regularized spectral edge bounds) found no same explicit uniform-preissued-mask general weighted rectangular theorem. This is a direct consequence of classical LLV and layer-cake; no novelty priority for LLV or first use of trimming is claimed. No log-free adaptive p<2 claim.
+
+## 1. One input-independent mask
+
+Let N=m+n and π=min(1,C0/(m ε²)), with an absolute constant C0 sufficiently large. If π=1 query all entries and return A. Otherwise draw independent Bernoulli(π) entries Ω for the m-by-n rectangle. Equivalently form the simple bipartite undirected graph on N vertices with these edges, no other edges. Put d=Nπ. All expected vertex degrees are ≤d, and d≥C0/ε² since N≥m. Compute the set T of vertices of this BASE mask with actual degree>2d. Delete every edge incident to T, obtaining Ω'. All surviving graph degrees are ≤2d. The operation depends only on the random sampling tape, never on entries of A.
+
+In the nontrivial branch with π<1, d≥a sufficiently large absolute constant. Scalar Chernoff gives Pr{degree>2d}≤exp(−c d) for every vertex, so E|T|≤N exp(−c d). Thus Pr{|T|>10N/d}≤(d/10)exp(−c d)≤.001 by increasing C0. There are also at most O(π mn) sampled positions with probability≥.999: E|Ω|=π mn and Markov at 1000 times the mean suffices. If the base number of edges exceeds that bound, output failure without issuing any entry query. In other cases issue the surviving edges Ω' and set S=Ω'/π. This nonadaptive worst-case query budget is O(min(mn,n/ε²)) since no more than mn distinct entries could be queried. The base graph may be sampled even without materializing the full rectangle by ordinary Bernoulli skipping; no preprocessing runtime claim is needed.
+
+## 2. Simultaneous threshold comparison for each fixed arbitrary input
+
+Fix a particular A, independent of the sampled mask. For any deterministic binary m-by-n matrix H, consider the bipartite graph consisting of edges Ω∘H. It is an inhomogeneous independent-edge graph: each edge probability is either π or zero. If H≠0, its parameter max N p_ij equals d. If H=0 the result below is exact and trivial.
+
+Theorem 2.1 of LLV states that with probability at least 1−N^{−r}, for ANY subset of at most 10N/d vertices, reducing weights incident to them in any way to a graph of max degree d' gives operator error at most C r^{3/2}(√d+√{d'}) relative to the ORIGINAL mean adjacency. This event is valid for data-dependent subsets, so on the base event |T|≤10N/d it applies to the actual same T, even though T was constructed from Ω rather than solely the threshold graph. The resulting graph Ω'∘H has max degree ≤2d, since it is a subgraph of Ω'. The mean original off-diagonal block is πH. Symmetric bipartite dilation has operator norm exactly the norm of the off-diagonal block, so
+    ||Ω'∘H−πH||₂ ≤ C_r √d                                      (1)
+on the LLV event. This uses exactly the vertex-subset premise of the theorem, not an assertion that arbitrary random dependent degree-pruning on all vertices has concentration.
+
+For real A, its positive and negative parts have layer-cake representations
+    A = ∫_0^1 (1_{A_ij≥s} − 1_{A_ij≤−s})_{ij} ds .
+Only a finite collection of at most 2mn+2 distinct nonzero threshold masks appears (endpoint changes of measure zero may be ignored). For complex A, use real and imaginary parts separately, so at most 4mn+4 nonzero threshold comparisons suffice. They are all deterministic before random sampling. Apply (1) with r=12 to each, union bound: failure ≤(4mn+4)N^{-12}<.001 for N≥3 (and N≤2 always uses exact dense path). All comparisons share the same Ω' (NO assumption of independent threshold events). On the simultaneous event integrate inequalities and use triangle inequality, obtaining
+    ||Ω'∘A−π A||₂ ≤4 C_r √d.
+Divide by π and use N≤2n:
+    ||S∘A−A||₂ ≤4 C_r √(N/π) ≤4 C_r √(2mn ε²/C0) ≤ ε √(mn)
+for sufficiently large C0. Total failure probability from the base vertex cap, query cap and threshold events is less than .01. No threshold construction or integral is needed by the actual query algorithm; all of it is analysis of a fixed input. The mask is independent of every A. The guarantee is for each fixed A separately with high probability, not simultaneously for all A.
+
+For the special real symmetric/Hermitian square class a symmetrized output (S∘A+(S∘A)^*)/2 preserves Hermitian structure with no additional queries after recovering both sampled values or using their known conjugates. The spectral error cannot increase. This does not claim optimal nonadaptive complexity for the PSD subclass, handled separately by the deterministic/PSD theorem.
+
+## 3. Exact controls
+
+The verifier checks literal shared-mask degree pruning on physical rectangular Bernoulli fixtures, actual threshold masks and signed/complex rational telescoping for every entry, support/degree/count ledgers and exact bipartite dilation Gram-square identities. It tests the finite layer-cake decomposition, not the LLV concentration theorem empirically. The analytical concentration argument is above. No finite-hardware speed claim.
