@@ -19,6 +19,20 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [HODLR matvec query complexity: universal nonlocal split and fourth-moment peeling (RE-03)](results/hodlr-matvec-query-universal-split-and-peeling/README.md).
+  Proves a nonadaptive proper-HODLR upper bound
+  $q_*(n, k, \varepsilon) \le 10^{16}\min\{n, k L \log_2 L + k L / \varepsilon + k / \varepsilon^2\}$
+  for OpenProblemsInNLA RE-03 (SODA 2025 Problem 1.1), completely eliminating
+  the $k L / \varepsilon^2$ term with no $\log(1/\varepsilon)$ loss via a
+  residual-independent nonlocal Sion minimax split (using a capped tree
+  potential $\phi_d$ and spectral layer-cake integration) and doubly-exponential
+  fourth-moment peeling in the Ky Fan $(k, 2)$ norm; combined with Holden's
+  lower bound, closes RE-03 up to universal constants for every
+  $\varepsilon \le 1/\log_2 L$ ($q_* = \Theta(\min\{n, k L/\varepsilon + k/\varepsilon^2\})$),
+  collapses the all-$\varepsilon$ ratio to $C(1 + \varepsilon \log_2 L)$, and
+  proves the constant-accuracy reduction
+  $q_*(n, k, \varepsilon) \le 3 q_*(n, k, 1/4) + C(k L/\varepsilon + k/\varepsilon^2)$
+  for all $\varepsilon \le 1/4$ (43,864 stdlib assertions).
 - [Two-stage projection bound for critical real phase retrieval (FR-04)](results/real-phase-retrieval-two-stage-projection-bound/README.md).
   Proves an unconditional universal polynomial deterioration bound
   $\omega(A) \le C L(A) n^{-2 - 1/1000}$ (and adjacent maximal-minor ratio at
