@@ -19,6 +19,12 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Finite two-line transfer, a 1.89 universal upper bound, and a planar speed barrier for SP-07](results/normal-spectral-matching-two-line-and-barrier/README.md).
+  Proves $1.0373054176426 < C_{\rm normal} \le C_w \le 1.89$ and $C_w \ge \sqrt{2}$
+  for complex normal spectral matching across all finite dimensions, transferring
+  Holden's stationary phase model to an explicit finite algebraic pair, improving
+  the universal upper bound from $200/103$ via a 12-term signed radial test, and
+  certifying a planar speed relaxation barrier at $100/61 > \pi/2$.
 - [Short epochs for deterministic integer Smith form, determinant and Hermite form](results/deterministic-integer-smith-short-epochs/README.md).
   Deterministic $\widetilde O(n^{2.832} h)$ bit operations for signed integer
   determinant (including singular inputs), nonsingular integer Smith invariant
