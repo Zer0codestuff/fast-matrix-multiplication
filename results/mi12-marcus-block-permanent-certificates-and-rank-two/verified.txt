@@ -1,0 +1,10 @@
+[PASS] expansion per(A)-per(G) = sum_M w(M) T_M checked exactly on random Gaussian-integer data, m = 2..5
+[PASS] gluing rule <h1 S, h2 S> = T_M(h1,h2) (and its capped version) checked by explicit tensor contraction
+[PASS] end-to-end test for m = 3: explicit squares in dimension 3 add up to the gap, each block >= 0
+[PASS] rank-two scalar inequalities checked
+[PASS] orthogonal case (Hadamard product) and doubling inequality checked on examples
+[PASS] m = 3: per(A)-per(G) = averaged sum of squares, EXACT (21 tables, 8 classes, 4 blocks, total dimension 7)
+[PASS] m = 4: per(A)-per(G) = averaged sum of squares, EXACT (282 tables, 25 classes, 11 blocks, total dimension 27)
+[PASS] m = 5: per(A)-per(G) = averaged sum of squares, EXACT (6210 tables, 82 classes, 28 blocks, total dimension 83)
+[PASS] m = 6: per(A)-per(G) = averaged sum of squares, EXACT (202410 tables, 341 classes, 131 blocks, total dimension 683)
+ALL CHECKS PASSED: per(A) >= per(G) certified for k = 2 and m in [3, 4, 5, 6]
