@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "actual_adjacent_swaps": 27538,
+    "actual_permutation_hops": 36178,
+    "actual_permutation_packets": 1937,
+    "balanced_shape_comparisons": 22764,
+    "integer_stationary_support_guards": 12029,
+    "literal_forward_bank_values": 42266,
+    "literal_local_multiplications": 4758,
+    "literal_product_cases": 44,
+    "literal_product_entries": 790,
+    "literal_reverse_bank_values": 4990,
+    "literal_shifted_edge_checks": 15600,
+    "local_rank_guard_cells": 1596,
+    "macro_schedules": 248,
+    "macro_tree_edges": 13292,
+    "mixed_guard": 44,
+    "monotone_f_cells": 2604,
+    "physical_micro_ticks": 2264,
+    "physical_scalar_hops": 17316,
+    "shift_residue_controls": 10,
+    "strict_recursion_guards": 6
+  },
+  "conditional_example": {
+    "energy_for_optimal_work": "11/3",
+    "energy_min": "10/3",
+    "work_at_min": "25/8"
+  },
+  "cut_residue_histograms": {
+    "2": [
+      8304,
+      9012
+    ],
+    "3": [
+      4474,
+      6050,
+      6792
+    ],
+    "5": [
+      1704,
+      4960,
+      5598,
+      3148,
+      1906
+    ]
+  },
+  "strassen_power_guard": {
+    "power": 6,
+    "rank": "117649",
+    "slots": "4096",
+    "waves": "58"
+  }
+}
