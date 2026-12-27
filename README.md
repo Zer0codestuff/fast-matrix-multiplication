@@ -19,6 +19,18 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Tight forward-only matvec query complexity for the largest eigenvalue of nonnormal matrices (Simons Problem 3.9)](results/simons-39-nonnormal-largest-eigenvalue-forward-query-complexity/README.md).
+  Resolves Simons Workshop 2026 Problem 3.9 in the randomized forward-only
+  query model with a supplied condition bound $K \ge \kappa_V$: proves an
+  $O(\varepsilon^{-1}\log(n K / \delta))$ forward-only algorithm using a single
+  random start, one power sequence, and a rotated geometric-average power filter
+  (with finite-bit randomness, peripheral cover, and $O(\log(n K / (\delta\varepsilon)))$-bit
+  precision and Arnoldi budgets); proves a matching $\Omega(\varepsilon^{-1}\log(n K))$
+  lower bound for arbitrary adaptive randomized forward queries in an explicit
+  large-dimension regime via Haar-unitary Krylov Gram reduction, a complex-Wishart
+  translation TV bound, and a weighted-cycle Gram right inverse; and proves an
+  $\Omega(n^{1/5})$ expected-query obstruction to universally correct adaptive
+  stopping without a supplied condition bound even on inputs with $\kappa_V \le 2$.
 - [Real GTZ conjecture: fourth-moment improvement, bounded-gadget real scalar lift obstruction, and weighted closure (RA-18)](results/real-gtz-fourth-moment-and-scalar-lift-obstruction/README.md).
   Proves the first general all-$(r, n)$ real improvement strictly below the
   classical 1997 Goreinov-Tyrtyshnikov-Zamarashkin bound $\sqrt{p m + 1}$

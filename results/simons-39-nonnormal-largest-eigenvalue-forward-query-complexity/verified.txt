@@ -1,0 +1,15 @@
+Exact disk and coefficient checks: 7925
+Arnoldi exact, degree cutoff and numerical equivalence: OK
+Gram right inverse, broken seam and score constants: OK
+zero                  n=  6 K=        1 T=   1 M=   0 max error/rho=0 eps=0.25
+scalar                n=  1 K=        1 T= 441 M=4096 max error/rho=0.00683373 eps=0.125
+circulant             n= 12 K=        1 T= 567 M=4096 max error/rho=0.00752029 eps=0.125
+Jordan+wrap           n= 12 K=  1.8e+13 T=3339 M=4096 max error/rho=0.00376151 eps=0.125
+tied scaled           n=  8 K=        1 T= 248 M=2048 max error/rho=0.0163957 eps=0.25
+tied scaled           n=  8 K=        1 T= 248 M=2048 max error/rho=0.0163957 eps=0.25
+sheared tie           n=  4 K=  1.2e+18 T=4284 M=4096 max error/rho=0.000848126 eps=0.125
+Wilkinson companion   n=  7 K=  3.7e+08 T=2331 M=4096 max error/rho=0.00470526 eps=0.125
+Grcar                 n=  9 K=  1.9e+17 T=4158 M=4096 max error/rho=0.00119102 eps=0.125
+large nonnormal       n=256 K=       18 T= 225 M=1024 max error/rho=0.0160372 eps=0.5
+large diagonal        n=512 K=        1 T= 165 M=1024 max error/rho=0.021876 eps=0.5
+PASS: 33 deterministic forward-only trials
