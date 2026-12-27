@@ -5,7 +5,7 @@ namespace Kreiss
 open Real
 namespace Block
 
-theorem residual (n : ℕ) (L : Threshold) (y : Block n L) {z : ℂ} (hz : 1 < ‖z‖) :
+theorem residual (n : ℕ) (L : Threshold n) (y : Block n L) {z : ℂ} (hz : 1 < ‖z‖) :
     (‖z‖-1)*‖y‖ ≤ L.val * ‖(algebraMap ℂ (Block n L →L[ℂ] Block n L) z - J n L) y‖ := by
   have hp := zero_lt_one.trans hz
   have hz0 := norm_pos_iff.mp hp
@@ -19,12 +19,12 @@ theorem residual (n : ℕ) (L : Threshold) (y : Block n L) {z : ℂ} (hz : 1 < �
     div_le_iff₀ hp] at hh
   linarith
 
-theorem upper (n : ℕ) (L : Threshold) : K (J n L) ≤ L.val := by
+theorem upper (n : ℕ) (L : Threshold n) : K (J n L) ≤ L.val := by
   apply ciSup_le
   intro z
   have hz := sub_pos.mpr z.property
   have hu := (nilpotent_bound (nil n L)).1.regular z
-  have hL := zero_lt_one.trans_le (threshold_one.trans L.property)
+  have hL := zero_lt_one.trans_le ((one_le_crit n).trans L.property)
   rw [weighted,← le_div_iff₀' hz]
   apply ContinuousLinearMap.opNorm_le_bound (resolvent (J n L) z.val) (div_nonneg hL.le hz.le)
   intro x
@@ -40,11 +40,11 @@ theorem upper (n : ℕ) (L : Threshold) : K (J n L) ≤ L.val := by
 end Block
 
 /-- The witness is the explicit coordinate norm on Block with the backward Jordan shift. -/
-theorem theorem_1c {n : ℕ} (hn : 2 ≤ n) {L : ℝ} (hL : 4/exp 1 ≤ L) :
+theorem theorem_1c_sharp {n : ℕ} (hn : 2 ≤ n) {L : ℝ} (hL : crit (n-1) ≤ L) :
     let E := Block (n-1) ⟨L,hL⟩
     let A := Block.J (n-1) ⟨L,hL⟩
     Module.finrank ℂ E = n ∧ A^n = 0 ∧ FiniteK A ∧ K A = L ∧ ‖A^(n-1)‖ = Cstar n * L := by
-  let l : Threshold := ⟨L,hL⟩
+  let l : Threshold (n-1) := ⟨L,hL⟩
   let A := Block.J (n-1) l
   have hd : Module.finrank ℂ (Block (n-1) l) = n := (Block.dim _ _).trans (by omega)
   have he : A^n = 0 := by
@@ -61,4 +61,11 @@ theorem theorem_1c {n : ℕ} (hn : 2 ≤ n) {L : ℝ} (hL : 4/exp 1 ≤ L) :
   have hk : K A = L := le_antisymm (Block.upper _ _)
     (le_of_mul_le_mul_left (hl.trans hu) (Cstar_pos n))
   exact ⟨hd,he,hf,hk,le_antisymm (by rwa [hk] at hu) hl⟩
+
+/-- The original statement, now a corollary because `crit (n-1) < 4/e`. -/
+theorem theorem_1c {n : ℕ} (hn : 2 ≤ n) {L : ℝ} (hL : 4/exp 1 ≤ L) :
+    let E := Block (n-1) ⟨L,(crit_lt _).le.trans hL⟩
+    let A := Block.J (n-1) ⟨L,(crit_lt _).le.trans hL⟩
+    Module.finrank ℂ E = n ∧ A^n = 0 ∧ FiniteK A ∧ K A = L ∧ ‖A^(n-1)‖ = Cstar n * L :=
+  theorem_1c_sharp hn ((crit_lt _).le.trans hL)
 end Kreiss

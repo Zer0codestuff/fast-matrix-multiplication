@@ -35,9 +35,11 @@ theorem gen_bound {A : B} {R : ℝ} (hr : 0 < R) (hs : spectralRadius ℂ A < EN
   rw [gen, smul_smul, inverse_eq A hw0, norm_smul,hz]
   exact mul_le_mul_of_nonneg_left (circleMax_bound hs hz) hr.le
 
-theorem long_circle {A : B} {n k : ℕ} (h : Annihilated A n) (hn : 2 ≤ n) (hk : n ≤ k)
-    (hs : spectralRadius ℂ A < ENNReal.ofReal (outerRadius k)) :
-    ‖A^k‖ ≤ (Cstar n - delta n) * kappa A k := by
+/-- Any scalar consequence `D` of the uniform gap transfers to the operator. -/
+theorem long_circle_of {A : B} {n k : ℕ} (h : Annihilated A n) (hn : 2 ≤ n) (hk : n ≤ k)
+    (hs : spectralRadius ℂ A < ENNReal.ofReal (outerRadius k)) {D : ℝ}
+    (hD : ∀ c : ℝ, 1/(16*(n:ℝ)) ≤ n - 1/2 - (k+1/2:ℝ)*c → c ≤ D / Cstar (k+1)) :
+    ‖A^k‖ ≤ D * kappa A k := by
   rcases subsingleton_or_nontrivial B with hB|hB
   · have hh : circleMax A (outerRadius k) = 0 := by
       have hR := outerRadius_gt (by omega : 0 < k)
@@ -66,7 +68,7 @@ theorem long_circle {A : B} {n k : ℕ} (h : Annihilated A n) (hn : 2 ≤ n) (hk
     rw [he _ hw.le,show ∀ x, ψ x = (M:ℂ)⁻¹ • φ x from fun x => rfl,
       norm_smul,norm_inv,Complex.norm_of_nonneg hM.le,inv_mul_le_iff₀ hM,mul_one]
     exact (φ.le_opNorm _).trans ((mul_le_of_le_one_left (norm_nonneg _) hφ).trans (gen_bound hr hs hw))
-  have hh := scalar_arithmetic hn hk (scalar_gap hn hk hp hd hq hg)
+  have hh := hD _ (scalar_gap hn hk hp hd hq hg)
   rw [coeff_gen hq _ ψ he,show ∀ x, ψ x = (M:ℂ)⁻¹ • φ x from fun x => rfl,
     smul_pow,map_smul,hφ',norm_smul,norm_smul,norm_pow,norm_inv,norm_inv,
     Complex.norm_of_nonneg hM.le,Complex.norm_of_nonneg hr.le,
@@ -81,6 +83,11 @@ theorem long_circle {A : B} {n k : ℕ} (h : Annihilated A n) (hn : 2 ≤ n) (hk
   rw [pow_succ]
   field_simp
   exact mul_comm _ _
+
+theorem long_circle {A : B} {n k : ℕ} (h : Annihilated A n) (hn : 2 ≤ n) (hk : n ≤ k)
+    (hs : spectralRadius ℂ A < ENNReal.ofReal (outerRadius k)) :
+    ‖A^k‖ ≤ (Cstar n - delta n) * kappa A k :=
+  long_circle_of h hn hk hs fun _ hc => scalar_arithmetic hn hk hc
 
 theorem theorem_2_algebra {n : ℕ} (hn : 2 ≤ n) :
     ∃ δ : ℝ, 0 < δ ∧ ∀ (A : B), Annihilated A n → ∀ k : ℕ, 1 ≤ k →

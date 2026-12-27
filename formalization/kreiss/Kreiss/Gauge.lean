@@ -1,4 +1,5 @@
 import Kreiss.Homogeneous
+import Kreiss.Critical
 
 noncomputable section
 namespace Kreiss
@@ -17,24 +18,25 @@ def gauge (L : ℝ) (v : Vec n) := ⨆ t : Test, score L v t
 theorem profile_nn (v : Vec n) (i : ℕ) : 0 ≤ profile v i := by
   unfold profile; split <;> positivity
 
-theorem score_bdd {L : ℝ} (hL : 4/exp 1 ≤ L) (v : Vec n) :
+theorem score_bdd {L : ℝ} (hL : crit n ≤ L) (v : Vec n) :
     BddAbove (Set.range (score L v)) := by
-  have hl := zero_lt_one.trans_le (threshold_one.trans hL)
+  have hl := zero_lt_one.trans_le ((one_le_crit n).trans hL)
   refine ⟨∑ i ∈ range (n+1),profile v i,Set.forall_mem_range.mpr ?_⟩
   rintro ⟨m,r,hr⟩
   change moment (n+1) m (profile v) r / L^m ≤ _
   rw [div_le_iff₀ (by positivity),moment,sum_mul]
   apply sum_le_sum
-  intro i _
+  intro i hi
   rw [mul_comm (profile v i)]
-  exact mul_le_mul_of_nonneg_right (weight_le hL hr.1 hr.2) (profile_nn v i)
+  exact mul_le_mul_of_nonneg_right
+    (weight_crit (Nat.lt_succ_iff.mp (mem_range.mp hi)) hL hr.1 hr.2) (profile_nn v i)
 
-theorem moment_le_gauge {L : ℝ} (hL : 4/exp 1 ≤ L) (v : Vec n) (m : ℕ)
+theorem moment_le_gauge {L : ℝ} (hL : crit n ≤ L) (v : Vec n) (m : ℕ)
     {r : ℝ} (hr : r ∈ Set.Ico (0:ℝ) 1) : moment (n+1) m (profile v) r ≤ gauge L v * L^m := by
-  have hl := zero_lt_one.trans_le (threshold_one.trans hL)
+  have hl := zero_lt_one.trans_le ((one_le_crit n).trans hL)
   exact (div_le_iff₀ (by positivity : 0 < L^m)).mp (le_ciSup (score_bdd hL v) (m,⟨r,hr⟩))
 
-theorem gauge_first {L : ℝ} (hL : 4/exp 1 ≤ L) (v : Vec n) : ‖v 0‖ ≤ gauge L v := by
+theorem gauge_first {L : ℝ} (hL : crit n ≤ L) (v : Vec n) : ‖v 0‖ ≤ gauge L v := by
   have hh := moment_le_gauge hL v 0 (r := 0) ⟨le_rfl,zero_lt_one⟩
   simpa [moment_zero,profile] using hh
 
@@ -48,9 +50,9 @@ theorem gauge_smul (L : ℝ) (v : Vec n) (c : ℂ) : gauge L (c • v) = ‖c‖
   funext t
   rw [score,score,he,moment_smul,mul_div_assoc]
 
-theorem gauge_add {L : ℝ} (hL : 4/exp 1 ≤ L) (x y : Vec n) :
+theorem gauge_add {L : ℝ} (hL : crit n ≤ L) (x y : Vec n) :
     gauge L (x+y) ≤ gauge L x + gauge L y := by
-  have hl := zero_lt_one.trans_le (threshold_one.trans hL)
+  have hl := zero_lt_one.trans_le ((one_le_crit n).trans hL)
   apply ciSup_le
   rintro ⟨m,r,hr⟩
   change moment (n+1) m (profile (x+y)) r / L^m ≤ _
@@ -66,7 +68,7 @@ theorem gauge_add {L : ℝ} (hL : 4/exp 1 ≤ L) (x y : Vec n) :
   · exact norm_add_le _ _
   · simp
 
-theorem gauge_zero_iff {L : ℝ} (hL : 4/exp 1 ≤ L) (v : Vec n) : gauge L v = 0 ↔ v = 0 := by
+theorem gauge_zero_iff {L : ℝ} (hL : crit n ≤ L) (v : Vec n) : gauge L v = 0 ↔ v = 0 := by
   constructor
   · intro he
     funext i
@@ -95,9 +97,9 @@ theorem spike_moment (n m : ℕ) (r : ℝ) :
     · simp [profile,h,show i ≠ n by omega]
   simp [moment,he]
 
-theorem gauge_spike {L : ℝ} (hL : 4/exp 1 ≤ L) (hn : 1 ≤ n) :
+theorem gauge_spike {L : ℝ} (hL : crit n ≤ L) (hn : 1 ≤ n) :
     gauge L (spike n) ≤ 1 / (Cstar (n+1)*L) := by
-  have hl := zero_lt_one.trans_le (threshold_one.trans hL)
+  have hl := zero_lt_one.trans_le ((one_le_crit n).trans hL)
   have hc := Cstar_pos (n+1)
   apply ciSup_le
   rintro ⟨m,r,hr⟩
@@ -105,8 +107,8 @@ theorem gauge_spike {L : ℝ} (hL : 4/exp 1 ≤ L) (hn : 1 ≤ n) :
   rw [spike_moment, div_le_div_iff₀ (by positivity) (by positivity)]
   by_cases hm : m = 0
   · simp [hm,weight_zero,show n ≠ 0 by omega]
-  have hh := (diagonal_bound (show 1 ≤ m by omega) hn hr.1 hr.2).trans
-    (pow_le_pow_left₀ (by positivity) hL _)
+  have hh := (diagonal_crit (show 1 ≤ m by omega) hn hr.1 hr.2).trans
+    (pow_le_pow_left₀ (zero_le_one.trans (one_le_crit n)) hL _)
   have he := mul_le_mul_of_nonneg_right hh hl.le
   rw [← pow_succ,Nat.sub_add_cancel (by omega)] at he
   linarith

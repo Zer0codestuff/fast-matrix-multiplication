@@ -23,14 +23,18 @@ records local artifacts above the repository's 5 MB file limit.
   Proves the exact universal arbitrary-norm Kreiss matrix constant
   $C(n) = n^n/(n-1)^{n-1}$ ($4, 27/4, 256/27, \dots$) for every dimension
   $n \ge 2$ and every norm on $\mathbb{C}^n$ (strictly improving Spijker's
-  1991 $en$ bound in every dimension and matching Nikolski's 2013 lower bound)
-  via a direct, computer-free proof combining a sharper half-shifted Spijker
-  arc-length inequality ($\pi(n+m)\max|g|$ for $\deg P \le m \le n$) with a
-  zero-weighted Poisson loss inequality; isolates $k = n-1$ as the only power
-  approaching the bound, constructs explicit norms achieving equality for every
-  $K \ge 4/e$, proves strict inequality for all differentiable norms including
-  the Euclidean operator norm, and ships a 10-section exact rational verifier
-  (full Lean 4 + Mathlib formalization in [formalization/kreiss](formalization/kreiss/README.md): all 12 exported theorems, 0 `sorry`, standard axioms only).
+  1991 / van Dorsselaer-Kraaijevanger-Spijker's 1993 $en$ bound in every
+  dimension and matching the van Dorsselaer-Kraaijevanger-Spijker /
+  Kraaijevanger / Nikolski lower bound) via a direct, computer-free proof
+  combining a sharper half-shifted Spijker arc-length inequality
+  ($\pi(n+m)\max|g|$ for $\deg P \le m \le n$) with a zero-weighted Poisson
+  loss inequality; isolates $k = n-1$ with explicit uniform gap
+  $\delta_n = (6n-11)/(66n(2n-1))$, determines the exact attainment threshold
+  $K \ge K_0(n) = 4(n/(n+1))^{n+1}$ (if and only if), proves strict inequality
+  for all differentiable norms including the Euclidean operator norm, and
+  proves the continuous-time bound
+  $\sup_{t \ge 0} \Vert e^{tA}\Vert \le e(n - 1/2 - 1/(16n)) K_+(A) < C^*(n) K_+(A)$
+  (full Lean 4 + Mathlib formalization in [formalization/kreiss](formalization/kreiss/README.md): 38 modules, 23 exported theorems, 0 `sorry`, standard axioms only).
 - [Radau IIA spectral disk through stage 300 and all-stage factor structure (IE-27)](results/radau-iia-spectral-disk-and-factor-structure/README.md).
   Certifies OpenProblemsInNLA IE-27 (Axelsson-Dravins-Neytcheva Conjecture 1:
   $\rho((I + \mu L_q^{-1})^{-1}(U_q - I)) \le \|U_q - I\|_2 < 1$ for every real

@@ -2,7 +2,7 @@
 
 ## 0. Result and status
 
-Let $A$ be a complex $n\times n$ matrix, fix a norm on $\mathbb C^n$ and use its operator norm. Put
+Let $A$ be a complex $n\times n$ matrix, fix a norm on $\mathbb C^n$ and use its operator norm (taking $K(A)=\infty$ if the spectrum of $A$ meets $|z|>1$). Put
 
 ```math
 K(A)=\sup_{|z|>1}(|z|-1)\,\|(z-A)^{-1}\|,\qquad C^*(n)=\frac{n^n}{(n-1)^{n-1}}\ \ (n\ge2),\qquad C^*(1)=1 .
@@ -16,19 +16,19 @@ K(A)=\sup_{|z|>1}(|z|-1)\,\|(z-A)^{-1}\|,\qquad C^*(n)=\frac{n^n}{(n-1)^{n-1}}\ 
 
 and $C^*(n)$ is the best possible constant for every $n$ and every norm. The sharp constants are $4,\ 27/4,\ 256/27,\ 3125/256,\dots$ for $n=2,3,4,5,\dots$. They all lie below Spijker's $en$. The proof below is complete and does not use a computer.
 
-**Context.** Spijker (1991) proved $C(n)\le en$ for every dimension and every norm, and Nikolski (2013) proved the matching lower bound $C(n)\ge C^*(n)$. In December 2026, [TM] settled the low-dimensional cases $C(2)=4$ and $C(3)=27/4$ (with $n=3$ relying on a large C++ interval computation) and left the upper bound for $n>3$ open. This note settles $C(n)=C^*(n)$ for all $n\ge1$ and all norms with a direct, computer-free proof.
+**Context.** Spijker (1991) proved $C(n)\le en$ for the spectral norm, and van Dorsselaer, Kraaijevanger and Spijker (1993) [DKS] extended it to arbitrary norms. The matching lower bound $C(n)\ge C^*(n)$ is due to [DKS] and Kraaijevanger (1994) [K], with the arbitrary-norm form given in Nikolski (2013) [N]. In December 2026, [TM] settled the low-dimensional cases $C(2)=4$ and $C(3)=27/4$ (with $n=3$ depending on an external C++ interval certificate) and left the upper bound for $n>3$ open. This note settles $C(n)=C^*(n)$ for all $n\ge1$ and all norms with a direct, computer-free proof. Companion results in [IMPROVEMENTS.md](IMPROVEMENTS.md) sharpen the attainment threshold of Theorem 1(c) to the exact if-and-only-if value $K_0(n)=4(n/(n+1))^{n+1}$, give the explicit uniform gap $\delta_n=(6n-11)/(66n(2n-1))$, and extend the method to the continuous-time matrix exponential $e^{tA}$.
 
 Write $C(n)$ for the best constant over all norms on $\mathbb C^n$.
 
 | Statement | Status |
 |---|---|
-| $C(n)\le en$ | Spijker 1991 |
-| $C(n)\ge C^*(n)$, for every norm | Nikolski 2013 [N, 2.10.4(4)], short proof in 9.1 |
+| $C(n)\le en$ | Spijker 1991 (spectral norm), van Dorsselaer, Kraaijevanger and Spijker 1993 [DKS] (all norms) |
+| $C(n)\ge C^*(n)$, for every norm | van Dorsselaer, Kraaijevanger and Spijker 1993 [DKS], Kraaijevanger 1994 [K], Nikolski 2013 [N, 2.10.4(4)], short proof in 9.1 |
 | $C(2)=4$ and $C(3)=27/4$ | announced in [TM], December 2026. For $n=3$: Lean, conditional on a hypothesis that is discharged by a large interval computation in C++. [TM] calls the upper bound for $n>3$ an open question |
 | $C(n)\le C^*(n)$ for all $n$ | **proved here**. I found no earlier proof for any $n\ge4$, nor a computer free one for $n=3$ |
 | Equality for suitable norms, never for smooth norms | **proved here** |
 
-**Idea.** The coefficient $\varphi(A^kx)$ is a Taylor coefficient of a rational function $g=P/Q$ with $\deg P\le n-1$, $\deg Q\le n$. Spijker's lemma bounds such a coefficient by the length of a curve. Because $\deg P<\deg Q$, the curve $e^{i\theta/2}g(e^{i\theta})$ is the right one, and its length is at most $(2n-1)\pi$ instead of $2n\pi$ (Round 1). This misses the sharp constant only by a term smaller than $1/(11(2n-1))$. Round 2 finds that much loss at the zeros of $g$. Round 3 shows that the constant is attained.
+**Idea.** The coefficient $\varphi(A^kx)$ is a Taylor coefficient of a rational function $g=P/Q$ with $\deg P\le n-1$, $\deg Q\le n$. Spijker's lemma bounds such a coefficient by the length of a curve. Because $\deg P<\deg Q$, the curve $e^{i\theta/2}g(e^{i\theta})$ is the right one, and its length is at most $(2n-1)\pi$ instead of $2n\pi$ (Round 1). This misses the sharp constant only by a term smaller than $e/(11(2n-1))$. Round 2 finds that much loss at the zeros of $g$. Round 3 shows that the constant is attained.
 
 ## 1. Statements
 
@@ -108,7 +108,7 @@ For $k\le n-1$ use $|\hat g(k)|\le1$. For $k\ge n$ use Proposition 4 with $N=k+1
 
 If $K(A)<\infty$, the spectral radius of $A$ is at most 1 and $\kappa_k(A)\le K(A)$, because $|z|-1=\frac1k$ on the circle in question. Also $K(A)\ge1$, since $(|z|-1)\Vert (z-A)^{-1}\Vert \to1$ as $|z|\to\infty$. So Theorem 2 and Lemma 5(a) give Theorem 1(a) for $n\ge2$, with $k=0$ trivial. For $n=1$, $|a|\le1$ gives $|a^k|\le1\le K(a)$. $\square$
 
-*Remark.* Only the form of $g$ was used. If a bounded operator $A$ on a complex Banach space is annihilated by a polynomial of degree $n$, let $q$ be its minimal polynomial, of degree $d\le n$, and $q(z)-q(s)=(z-s)h(z,s)$. Then $(z-A)^{-1}=h(z,A)/q(z)$ with $\deg_zh=d-1$, so $g$ has the same form. Theorems 1(a) and 2 hold for such operators.
+*Remark.* Only the form of $g$ was used. If a bounded operator $A$ on a nonzero complex Banach space is annihilated by a polynomial of degree $n$, let $q$ be its minimal polynomial, of degree $d\le n$, and $q(z)-q(s)=(z-s)h(z,s)$. Then $(z-A)^{-1}=h(z,A)/q(z)$ with $\deg_zh=d-1$, so $g$ has the same form. Theorems 1(a) and 2 hold for such operators.
 
 ## 4. Two inequalities on the circle
 
@@ -170,7 +170,7 @@ Since $|Dg|^2=d^2+2b\,\mathrm{Re}(\bar gDg)-b^2|g|^2$, this says exactly $|Dg|^2
 
 Insert $\mathrm{Re}(\bar gX)=|g|^2\,\mathrm{Re}(X/g)$ in (4.3): $\ |X|\le\frac12b+\frac12|g|^2\sum_{|p_j|<1}P_{p_j}$. Integrate and use $|g|\le1$. $\square$
 
-*Proof of Theorem 3.* Normalize $\max_{\mathbb T}|g|=1$. The curve has speed $|Dg+\frac{n-m}2g|=|X|$, so its length is $2\pi\int|X|\,dm\le\pi(n+m)$. For $g=w^m$, $Q=1$, the speed is $\frac{n+m}2$. $\square$
+*Proof of Theorem 3.* The case $g\equiv0$ is trivial; otherwise normalize $\max_{\mathbb T}|g|=1$. The curve has speed $|Dg+\frac{n-m}2g|=|X|$, so its length is $2\pi\int|X|\,dm\le\pi(n+m)$. For $g=w^m$, $Q=1$, the speed is $\frac{n+m}2$. $\square$
 
 Now let $m=n-1$, so $X=Dg+\frac12g=\sum_j(j+\frac12)\hat g(j)w^j$. Since $\int X\bar w^k\,dm=(k+\frac12)\hat g(k)$,
 
@@ -368,7 +368,7 @@ Let $s\in\mathbb C\setminus\lbrace 0\rbrace$ and $y=x+sAx$. Then $\varphi((I-wA)
 \|x+sAx\|\ge C^*(n)(1-\rho)\rho^{n-2}(\rho+|s|)=1+\tfrac n{n-1}|s| .
 ```
 
-If the norm is differentiable at $x$, the derivative in the real directions $Ax$ and $-Ax$ has opposite signs. Both would have to be at least $\frac n{n-1}$, a contradiction. $\square$
+Note that $Ax\ne0$, since $Ax=0$ gives $1\ge1+\frac n{n-1}|s|$ for $s\ne0$. If the norm is real-differentiable at $x$, the derivative in the real directions $Ax$ and $-Ax$ has opposite signs. Both would have to be at least $\frac n{n-1}$, a contradiction. $\square$
 
 ## 10. What `verify.py` checks
 
@@ -383,15 +383,19 @@ Tests on examples are evidence, not proof. The integrations, the maximum princip
 
 ## 11. Credits, novelty and limits
 
-* **Known ingredients.** The Cauchy formula approach is due to Laptev, Tadmor, LeVeque and Trefethen, and Spijker (history in [LT], [WT]). Lemma 6 is in [AZ]. The lower bound is in [N].
+* **Known ingredients.** The Cauchy formula approach is due to Laptev, Tadmor, LeVeque and Trefethen, and Spijker (history in [LT], [WT]); arbitrary-norm extensions appear in [DKS] and [BS]. Lemma 6 is in [AZ]. The lower bound $C(n)\ge C^*(n)$ is due to [DKS] and [K], with the arbitrary-norm formulation in [N]. The $k\le n-1$ half of Theorem 2 is of classical Cauchy-integral type.
 * **New, as far as I could find.** The half shift and Theorem 3, the loss inequality of Lemma 9, Proposition 4, Theorem 1(a) for $n\ge4$, a computer free proof for $n=3$, and Theorem 1(c), (d). On 27 December 2026 I searched arXiv, GitHub and the web for an all dimension result or an equivalent of Theorem 3 and found none. A search cannot exclude unpublished or differently phrased work.
 * **Not verified by me.** I did not rerun the Lean or C++ code of [TM]. I did not read Spijker's 1991 paper directly; its statement is quoted from [WT] and [CTY].
-* **Not claimed.** No peer review or formalization has taken place. The value $\delta_n$ is not optimized. Nothing is claimed about the best bound for a fixed small $K$ in the Euclidean norm (a problem of Nikolski), about $K<4/e$ in Theorem 1(c), or about the exponential version $e^{tA}$.
+* **Formalization and companion upgrades.** All main theorems of this note, together with the exact attainment threshold $K_0(n)=4(n/(n+1))^{n+1}$, the explicit uniform gap $\delta_n=(6n-11)/(66n(2n-1))$, and the continuous-time exponential bound $\sup_{t\ge0}\Vert e^{tA}\Vert\le e(n-\frac12-\frac1{16n})K_+(A)$, are machine-verified in Lean 4 + Mathlib in [formalization/kreiss](../../formalization/kreiss/README.md) (23 exported theorems, 0 `sorry`, standard axioms only); see [IMPROVEMENTS.md](IMPROVEMENTS.md) for the companion proofs.
+* **Not claimed and literature caveat.** Independent human peer review has not yet taken place. Full texts of [DKS], [K] (beyond its abstract), and the thesis/report "About stability estimates and resolvent conditions" were not accessible online during the literature audit and should be checked in a library before claiming priority on Theorem 1(c), the threshold $K_0(n)$, or the continuous-time bound. The sharp constant for $e^{tA}$ and fixed-small-$K$ Euclidean bounds remain open.
 
 ## References
 
 * [AZ] A. Aziz-Ul-Auzeem and B. A. Zarger, Some properties of rational functions with prescribed poles, Canad. Math. Bull. 42 (1999), 417-426. https://doi.org/10.4153/CMB-1999-049-0
 * [CTY] N. Chalmoukis, G. Tsikalas and D. Yakubovich, Operators with small Kreiss constants, arXiv:2512.10025.
+* [BS] N. Borovykh and M. N. Spijker, Resolving the resolvent condition in the Kreiss matrix theorem, Linear Algebra Appl. 311 (2000), 1-14.
+* [DKS] J. L. M. van Dorsselaer, J. F. B. M. Kraaijevanger and M. N. Spijker, Linear stability analysis in the numerical solution of initial value problems, Acta Numerica 2 (1993), 199-237.
+* [K] J. F. B. M. Kraaijevanger, Two counterexamples related to the Kreiss matrix theorem, BIT 34 (1994), 113-119.
 * [LT] R. J. LeVeque and L. N. Trefethen, On the resolvent condition in the Kreiss matrix theorem, BIT 24 (1984), 584-591.
 * [N] N. Nikolski, Sublinear dimension growth in the Kreiss matrix theorem, Algebra i Analiz 25:3 (2013), 3-51; St. Petersburg Math. J. 25 (2014), 361-396.
 * [S] M. N. Spijker, On a conjecture by LeVeque and Trefethen related to the Kreiss matrix theorem, BIT 31 (1991), 551-555.

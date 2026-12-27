@@ -6,6 +6,7 @@ open Polynomial Metric
 
 variable {B : Type*} [NormedRing B] [NormedAlgebra ℂ B] [CompleteSpace B]
 
+omit [CompleteSpace B] in
 theorem FiniteK.circle_bound {A : B} (h : FiniteK A) {R : ℝ} (hr : 1 < R) :
     (R-1) * circleMax A R ≤ K A := by
   rw [← le_div_iff₀' (sub_pos.mpr hr)]
@@ -29,6 +30,7 @@ theorem FiniteK.norm_one_le {A : B} (h : FiniteK A) : ‖(1:B)‖ ≤ K A := by
   linarith only [mul_le_mul_of_nonneg_left hh (sub_nonneg.mpr hr.le),
     mul_le_mul_of_nonneg_left (h.circle_bound hr) (by linarith : 0 ≤ R),hl]
 
+omit [CompleteSpace B] in
 theorem FiniteK.hs {A : B} (h : FiniteK A) {k : ℕ} (hk : 0 < k) :
     spectralRadius ℂ A < ENNReal.ofReal (outerRadius k) := by
   apply h.radius_le.trans_lt
@@ -55,6 +57,7 @@ theorem FiniteK.long {A : B} {n k : ℕ} (h : FiniteK A) (ha : Annihilated A n)
   (long_circle ha hn hk (h.hs (by omega))).trans
     (mul_le_mul_of_nonneg_left (h.kappa_le (by omega)) (sub_nonneg.mpr (delta_le hn)))
 
+omit [CompleteSpace B] in
 theorem linear_annihilator {A : B} (ha : Annihilated A 1) : ∃ c : ℂ, A = c • (1:B) := by
   rcases subsingleton_or_nontrivial B with h|h
   · exact ⟨0,Subsingleton.elim _ _⟩

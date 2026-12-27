@@ -19,12 +19,14 @@ theorem outerRadius_gt {k : ℕ} (hk : 0 < k) : 1 < outerRadius k := by
   rw [outerRadius, one_lt_div (by positivity : 0 < (k:ℝ))]
   linarith
 
+omit [CompleteSpace B] in
 theorem FiniteK.radius_le {A : B} (h : FiniteK A) : spectralRadius ℂ A ≤ 1 := by
   rw [spectralRadius_eq_of_unital]
   refine iSup₂_le fun z hz => ?_
   have hle : ‖z‖ ≤ 1 := le_of_not_gt fun hgt => spectrum.notMem_iff.mpr (h.regular ⟨z,hgt⟩) hz
   simpa using ENNReal.ofReal_le_ofReal hle
 
+omit [CompleteSpace B] in
 theorem FiniteK.kappa_le {A : B} (h : FiniteK A) {k : ℕ} (hk : 0 < k) :
     kappa A k ≤ K A := by
   have hr := outerRadius_gt hk
@@ -48,6 +50,7 @@ theorem circleMax_bound {A : B} {R : ℝ} (hs : spectralRadius ℂ A < ENNReal.o
       (spectrum.mem_resolventSet_of_spectralRadius_lt hh)).continuousAt.norm.continuousWithinAt
   exact le_csSup ((isCompact_sphere _ _).bddAbove_image hc) ⟨z, mem_sphere_zero_iff_norm.mpr hz, rfl⟩
 
+omit [CompleteSpace B] in
 theorem inverse_eq (A : B) {w : ℂ} (hw : w ≠ 0) :
     Ring.inverse (1 - w • A) = w⁻¹ • resolvent A w⁻¹ := by
   simpa [Units.smul_def, resolvent] using
