@@ -19,6 +19,23 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Sparse linear systems with spectral outliers: doubly-exponential Chebyshev and Loewner-Heinz ridge chains (KE-01 / Simons Problem 2.5)](results/ke01-sparse-outliers-chebyshev-and-lowner-heinz-chains/README.md).
+  Advances OpenProblemsInNLA KE-01 (Simons Workshop 2026 Problem 2.5) in exact
+  Real-RAM arithmetic (no square roots, transcendentals, or Gaussian samplers):
+  proves an unconditional sub-$O(N k)$ arbitrary-sparsity primal-dual solver
+  $\widetilde{O}(k^{\omega_0} + \kappa\sqrt{n}\,N^{3/4} + \kappa\sqrt{n}\,k^{3/2})$
+  with no degree or flat-tail restriction; eliminates the $n^{o(1)}$ overhead
+  and $\kappa = O(1)$ / polynomial-$\kappa_2(A)$ restrictions of
+  Liu-Nguyen-Peng-Yang (2026) via a doubly-exponential fixed-operator rational
+  Chebyshev ridge chain ($O(\log\log n)$ depth, $O(\log^4 n)$ overhead) with
+  static-index query-lazy active vectors; introduces an implicit $p$-th power
+  Loewner-Heinz ridge endpoint with exact rational Poisson-summation quadrature
+  for $x^{-1/p}$ reducing the endpoint call factor to $\kappa(n/k)^{1/(2p)}$;
+  and closes KE-01 $\widetilde{O}(k^{\omega_0} + N)$ completely for all
+  bounded-degree matrices (every $\omega_0 > 2$) and across 100% of the
+  uniform-sparsity $(d, k)$ exponent plane for every $\omega_0 \ge 2.4$ (while
+  cutting the $\omega_0 = 2.371339$ worst-case excess by $14.8\times$ to
+  $0.00897$).
 - [Bernoulli subset lift and factorization barrier for Gaussian tensor sums (TR-18)](results/tensor-type2-bernoulli-subset-lift-and-factorization-barrier/README.md).
   Halves the STOC 2025 threshold $p \ge 2r$ of OpenProblemsInNLA TR-18
   (Randomstrasse101 Conjecture 16) to $p \ge 2\lceil r/2\rceil$ for all
