@@ -1,0 +1,15 @@
+# Compulsory five-step degeneration and cohomology obstruction at rectangular width sixteen
+
+27 December 2026. Over an algebraically closed field of characteristic $0$ or $> 3$, we strengthen the repository's [four-step width-sixteen analysis](../rectangular-width-sixteen-four-step-obstruction/README.md) for the rectangular matrix-multiplication tensor $M_{16} = \langle 2, 2, 16 \rangle$ ($X = \mathbf{P}^3$, Segre quadric $i : D = \mathbf{P}^1 \times \mathbf{P}^1 \hookrightarrow X$, $L = \mathcal{O}_D(3, 0)$, $T_j = i_* L(-j, -j)$, $A = T_0$, $P = (\infty, \infty)$).
+
+**Main results (assuming $\underline{R}(M_{16}) = 48$):**
+
+1. **Square linear generic presentation and ratio-3 semistability (§1, §2a):** Proves that the generic quotient $F$ admits a square linear resolution $0 \to \mathcal{O}_X(-1)^{16} \to \mathcal{O}_X^{16} \to F \to 0$, making $F$ globally generated, acyclic at twists $-1, -2$, and pure slope-semistable of Hilbert ratio $3$, and shows attainability is closed under flat specialization via an $m$-regular Quot chart and Chevalley's theorem.
+2. **Reduction to a single defect tuple $(h, p, q, d) = (1, 1, 0, 0)$ (§§3-9):** Eliminates $(0, 1, 1, 0)$ via a $2D$ determinant obstruction (`Tor_1 = 0`) and eliminates $(0, 1, 0, 1)$ and $(0, 2, 0, 0)$ via a determinant-$6$ four-chart overlap obstruction in characteristic $0$ or $> 3$, leaving only $(h, p, q, d) = (1, 1, 0, 0)$.
+3. **Compulsory fifth extension layer and uniqueness (§§9-10):** Forces each of $A^4 \oplus I A \oplus I T_1 \oplus T_3 \oplus T_4$, $A^4 \oplus Z_4$, and $A^3 \oplus Z_5$ to occur as a flat special fiber of a sheaf with generic linear presentation, where $Z_4 = [I A, I T_1, T_3, T_4]$ and $Z_5 = [A, I A, I T_1, T_3, T_4]$ are uniquely determined $G$-equivariant cyclic chains with all consecutive normal maps nonzero.
+4. **Failure of global generation and exact cohomology obstruction (§§10-11):** Proves neither $Z_4$ nor $Z_5$ is globally generated, and proves by Cartier duality $\operatorname{Hom}_{4D}(Z_4, \mathcal{O}_{4D}(5)) \cong k^2$ that every extension $0 \to Z_4 \to E \to V \to 0$ (for any iterated extension $V$ of four copies of $A$) and every extension of three copies of $A$ by $Z_5$ has $h^1(E(-1)) = h^2(E(-1)) = 2$.
+
+- [Full proof, arbitrary-width chain criterion and chart calculations](PROOF.md)
+- Exact checks: run `bash replay.sh` to verify `SHA256SUMS` and compare `python3 -IB verify.py` byte-for-byte against `verified.txt` (exact integer/rational checks of exterior minors, Hilbert identities, all `1,406` slope lists, `17` degree lists, defect candidates, chart determinants `8` and `6`, `Z_4`/`Z_5` thresholds, and obstruction exponents; refuses `-O` and `-OO`).
+
+Scope and limits: this rules out constructing the generic linear presentation solely by extending the chain with these pieces, but does **not** preclude a more general flat smoothing removing the cohomology jump. Unconditional $\underline{R}(M_{16}) \ge 49$, all even $t$, characteristic $3$ at widths $12$ and $14$, and exact $\underline{R}(M_8) \in \{25, 26\}$ remain open.

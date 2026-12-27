@@ -19,6 +19,25 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Deterministic integer determinant, Smith form and Hermite form in soft-O(n^2.589 h)](results/deterministic-integer-smith-wide-screening/README.md).
+  Deterministic signed integer determinant (including singular inputs), largest
+  invariant factor, complete Smith normal form, reduced massager, mutually
+  inverse quotient maps, and (via Labahn and Storjohann 2026) square Hermite
+  normal form in $\widetilde O(n^{2.589} h)$ (limiting exponent
+  $(13 - \sqrt{7})/4 + \varepsilon$ using Amanov, van den Berg and Zuiddam
+  2026 / Uznański 2026 rectangular bounds) and $\widetilde O(n^{2.670} h)$
+  using only Vassilevska Williams et al. 2024 bounds, via wide base residue
+  screening with binary delivery, level-wise delayed triangular actions,
+  truncated top-$s$ joins, single-batch terminal panel, and nested-modulus
+  bucket products.
+- [Compulsory five-step degeneration and cohomology obstruction at rectangular width sixteen](results/rectangular-width-sixteen-five-step-obstruction/README.md).
+  Over an algebraically closed field of characteristic $0$ or $> 3$, reduces
+  $\underline{R}(\langle 2, 2, 16 \rangle) = 48$ to the single defect tuple
+  $(1, 1, 0, 0)$, forces a compulsory fifth extension layer $A^3 \oplus Z_5$
+  from the square linear generic presentation and ratio-$3$ semistability,
+  proves uniqueness and failure of global generation for $Z_4, Z_5$, and
+  establishes $h^1(E(-1)) = h^2(E(-1)) = 2$ for every extension with these
+  components.
 - [Deterministic cubic-time Schur and QZ at polylogarithmic precision](results/deterministic-cubic-polylog-precision-schur-and-qz/README.md).
   Unconditional deterministic backward Schur decomposition for all complex
   contractions and QZ decomposition for arbitrary (including singular) complex
