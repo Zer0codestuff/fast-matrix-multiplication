@@ -29,6 +29,8 @@ The sharp constants remain open. The lower estimate for $C_w$ is the
   through the boundary transition gives finite examples above the
   [two-line ceiling](../normal-spectral-matching-paired-tails/TRANSFER.md).
   The proof works by approximation and gives no specific small order.
+  A separate [three-channel certificate](../normal-spectral-matching-three-channel/README.md)
+  from [@legallydav1dpro](https://x.com/legallydav1dpro) gives $1.0374128$.
 * [Numerical radius](FLOW.md#4-tail-and-numerical-radius).
   [@legallydav1dpro](https://x.com/legallydav1dpro) reported the provisional
   target 1.880273. That observation prompted a finer independent replay

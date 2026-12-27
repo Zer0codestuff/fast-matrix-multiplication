@@ -27,6 +27,8 @@ For the sharper SP-07 estimates, run `bash results/normal-spectral-matching-pair
 
 For the SP-07 unitary flow and four-channel construction, run `bash results/normal-spectral-matching-unitary-flow/replay.sh` with Python 3.13 and `python-flint==0.9.0`. The 1.43 estimate uses the operator norm.
 
+For the independent SP-07 three-channel certificate, run `bash results/normal-spectral-matching-three-channel/replay.sh` with Python 3.9 or later. Keep the contributor's checker and data files unchanged. `pairs.py` is a floating-point cross-check only.
+
 LARGE-FILES.sha256 lists large local artifacts by repository-relative path. Run `shasum -a 256 -c SHA256SUMS` inside the corresponding local archive to verify its contents. An archive can include partial outputs. A checksum establishes file integrity only.
 
 ## Do not
