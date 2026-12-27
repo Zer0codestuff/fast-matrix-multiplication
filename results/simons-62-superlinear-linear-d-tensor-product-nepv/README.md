@@ -1,0 +1,23 @@
+# Globally convergent, locally superlinear, linear-in-d Riemannian Newton solver for tensor-product NEPvs (Simons Problem 6.2)
+
+27 December 2026. Resolves [Simons Workshop 2026 Problem 6.2](https://arxiv.org/abs/2602.05394v3) (Section 6.2, equations (18)-(20): devising a computationally efficient algorithm with superlinear local convergence and linear-in-$d$ complexity for the eigenvector-dependent nonlinear eigenvalue problem arising from $2$-local tensor-product Hamiltonians $H = \sum_{i=1}^d (F_i^{\langle i \rangle} + \sum_{j=1}^d G_{i,j}^{\langle i \rangle} K_{i,j}^{\langle j \rangle})$).
+
+## Main results
+
+1. **Audit of (18)-(20) and exact corrected NEPv (Lemma 1 & Theorem 1):** Proves $H$ in (18) is Hermitian iff $[G_{ii}, K_{ii}] = 0$ for all $i$, exhibits four distinct counterexamples showing equation (20) as printed is not equivalent to the Rayleigh-quotient minimization (19) (diagonal mismatch, omitted reaction terms $K_{ji} \langle G_{ji} \rangle_j$, factor-$2$ failure even under symmetrization, and single-eigenvalue infeasibility), notes that [BLV18]'s simple-eigenvalue hypothesis fails because the target eigenvalue on lifted variables is at least $d$-fold, and constructs the exact equivalent Hermitian block-diagonal NEPv
+   $$A(z) = \operatorname{diag}(A_1, \dots, A_d), \qquad A_i(z) = M_i(x) + (f(x) - \mu_i(x)) I_n,$$
+   whose nonzero-block solutions coincide identically with the critical points of (19) with common eigenvalue $f(x)$.
+2. **Dimension-free Riemannian geometry on $M = (\mathbb{CP}^{n-1})^d$ (Theorems 2-3, Lemma 2, Proposition 1):** Quotienting out the $d$ complex scaling/phase symmetries yields exact Hessian $H(x) = D + O$ with complex-linear block diagonal $D_i = 2 P_i(M_i - \mu_i I) P_i$ and real rank-$\le 2$ off-diagonal blocks $O_{ij}$ per pair, with spectral norm and covariant Lipschitz constants $L_1 = 4a + 8\Delta$ and $L = 8a + 32\Delta$ independent of $d$.
+3. **Globally convergent, locally superlinear/quadratic Newton solver with linear-in-$d$ complexity (Theorems 4-7, Corollaries 1-2):**
+   - Parameter-free acceptance test guaranteeing monotone decrease with at most $4 L_1^2 (2a + \Delta) d / (d_- \varepsilon^2)$ iterations having $\|g_k\|_2 > \varepsilon$ (and $d$-independent count for RMS per-site accuracy).
+   - Automatic transition to Q-superlinear or Q-quadratic local convergence near any nondegenerate local minimizer with explicit radius and rate (and $d$-independent site-wise basin under block diagonal dominance).
+   - Per-iteration cost $O(T n^2 + d n^3 + q_k(T n + d n^2))$ via block-diagonal-preconditioned CG (linear in $d$ whenever $T = O(d)$, with preconditioned spectrum bounded by graph chromatic number $\chi$), and $Q$-superlinear convergence even for arbitrarily slowly growing inner budgets $\omega(k) \to \infty$.
+4. **Structured exact quadratic Newton in $O(d \operatorname{poly}(n))$ per step (Theorem 9):** Exact $O(T n^2 + d(1 + w)^2 n^3)$ block-elimination solver for treewidth-$w$ interaction graphs and exact $O(d(n + R)^3 + d R n^2)$ banded running-sum solver for all-pairs coupling of rank $R$ (without requiring Woodbury diagonal invertibility), achieving Q-quadratic convergence with per-iteration cost independent of $k$ and conditioning.
+5. **Plain SCF instability and dense unstructured lower bound (Theorems 8 & 10):** Proves Jacobi SCF has local linear factor $\rho(D^{-1} O)$ and diverges even on unique nondegenerate global minimizers (e.g. frustrated Ising couplings at $|+\rangle^{\otimes d}$), and proves an $\Omega(d^2)$ query lower bound showing that $o(d^2)$ per-iteration cost with $d$-independent iteration count is impossible for arbitrary dense unstructured $d^2$-pair Hamiltonians.
+
+## Reproduction
+
+- [Complete proof of Theorems 1-10, Lemmas 1-4, Proposition 1, and Corollaries 1-2](PROOF.md)
+- Exact checks: run `bash replay.sh` to verify `SHA256SUMS` and compare `python3 -IB verify.py` byte-for-byte against `verified.txt` (`16` deterministic stdlib test suites including exact $\mathbb{Q}(i)$ jet gradient/Hessian and rank-$2$ off-diagonal identities, exact counterexamples to (20), $L_1$/$L$ covariant third-derivative checks, random cubic graphs through $d = 128$, ladders and rank-$2$ all-to-all couplings through $d = 64$, SCF divergence vs 3-step Newton-PCG, and 400-digit arbitrary-precision verification of order $2$ and order $1.5$; refuses `-O` and `-OO`).
+
+Scope and limits: Theorems assume exact arithmetic and nondegenerate local minimizers (excluding continuous-symmetry degeneracies and NP-hard global minimization). On sparse graphs of unbounded treewidth, the PCG inner count $q_k$ grows (arbitrarily slowly) with $k$ for superlinear convergence and depends on local conditioning.

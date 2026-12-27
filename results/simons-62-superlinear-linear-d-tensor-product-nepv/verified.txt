@@ -1,0 +1,46 @@
+PASS  exact gradient and Hessian identities over Q(i) 
+PASS  exact real rank of off-diagonal blocks         ranks seen [2]
+PASS  exact Rayleigh identity of the corrected NEPv  
+PASS  explicit counterexamples to (20) as printed    
+PASS  gradient/Hessian vs finite differences         err 1.1e-12 / 1.8e-08
+PASS  bounds L1 and L (covariant 3rd derivative)     max ratios 0.108 / 0.033
+PASS  explicit constants of Theorems 4 and 5         
+
+  Newton-PCG, random cubic graphs (cycle + matching), n = 3, random starts
+     d   |E|  outer  max inner   field ops/(it d)  linalg ops/(inner d)   last |grad|
+     8    12     27         14               81.0                  95.6   1.0e+00 2.7e-01 1.3e-02 5.1e-05 1.1e-09 8.0e-16
+    16    24     21         14               81.0                  96.8   9.4e-01 6.0e-01 6.2e-02 2.3e-03 1.3e-06 1.9e-12
+    32    48     19         18               81.0                  90.0   7.6e-01 3.7e-01 3.0e-02 5.1e-04 1.6e-07 1.7e-14
+    64    96     30         30               81.0                  78.1   8.6e-01 1.8e-01 6.2e-03 2.6e-05 8.2e-10 3.2e-15
+   128   192     54         20               81.0                  89.2   4.6e-01 8.7e-02 9.1e-03 3.2e-04 4.2e-07 7.2e-13
+PASS  linear-in-d cost, sparse graphs, Newton-PCG    
+
+  Exact Newton by block elimination, ladders (treewidth 2), n = 3
+     d   outer  width   linalg ops/(step d)  last |grad|
+     8     33      2               546.0   1.6e+00 1.2e+00 1.9e-01 2.8e-03 3.3e-06 6.1e-12
+    16     15      2               586.0   1.5e+00 7.7e-01 1.4e-01 3.0e-03 3.5e-06 9.0e-12
+    32     37      2               606.0   4.4e-01 9.8e-02 1.2e-03 3.8e-06 1.8e-11 1.8e-15
+    64    111      2               616.0   1.1e+00 2.8e-01 1.1e-02 3.0e-05 6.7e-11 2.5e-15
+PASS  exact Newton, bounded treewidth                
+
+  Exact Newton, ALL pairs coupled with coupling rank R = 2, n = 3
+     d   pairs  outer   total ops/(step d)  last |grad|
+     8      28     15              302.0   1.2e+00 1.3e+00 4.3e-01 2.1e-02 7.3e-06 9.2e-13
+    16     120      9              301.6   1.2e+00 7.3e-01 9.6e-02 6.1e-04 1.2e-08 7.5e-16
+    32     496     99              300.1   5.1e-01 3.7e-01 8.0e-02 5.2e-04 4.1e-09 1.3e-15
+    64    2016      8              297.9   1.2e+00 7.4e-01 1.5e-01 1.4e-03 1.7e-08 2.2e-15
+PASS  exact Newton, dense graph of bounded rank      
+
+  Frustrated example F_i = -X, J sum_{i<j} Z_i Z_j; minimizer |+>^d
+    d= 3 J=0.4  SCF factor (d-1)J=0.80: dist 2.0e-02 -> 2.4e-06 | Newton-PCG: 3 its, dist 3.5e-16
+    d= 3 J=0.6  SCF factor (d-1)J=1.20: dist 2.0e-02 -> 5.1e-01 | Newton-PCG: 3 its, dist 4.2e-16
+    d= 8 J=0.5  SCF factor (d-1)J=3.50: dist 3.1e-02 -> 1.8e+00 | Newton-PCG: 3 its, dist 6.8e-16
+    d=24 J=0.5  SCF factor (d-1)J=11.50: dist 5.3e-02 -> 3.6e+00 | Newton-PCG: 3 its, dist 9.7e-16
+PASS  SCF diverges at a strict global minimizer; Newton converges 
+PASS  Jacobi SCF is only linear                      rate 0.5600, rho(D^-1 O) = 0.5598
+PASS  site-wise basin independent of d               per-site error 0.3, iterations [4, 4, 4]
+PASS  superlinear with inner steps 2+2k              ratios 5e-01 3e-02 7e-03 1e-03
+PASS  order 2 (exact Newton), 400 digits             log10|g|: 0.0 -0.6 -2.6 -6.7 -15.1 -31.6 -64.7 -130.8 -263.0
+PASS  order 1.5 (forcing |g|^0.5/20), 400 digits     log10|g|: 0.0 -0.6 -2.0 -4.3 -7.8 -13.0 -20.8 -32.4 -49.9 -76.2 -115.6 -174.7
+
+ALL CHECKS PASSED
