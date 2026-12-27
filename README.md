@@ -19,6 +19,19 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Bernoulli subset lift and factorization barrier for Gaussian tensor sums (TR-18)](results/tensor-type2-bernoulli-subset-lift-and-factorization-barrier/README.md).
+  Halves the STOC 2025 threshold $p \ge 2r$ of OpenProblemsInNLA TR-18
+  (Randomstrasse101 Conjecture 16) to $p \ge 2\lceil r/2\rceil$ for all
+  nonnegative tensors and two-block admissible signed factorizations via a
+  truncated Bernoulli subset-transition matrix dilation with context-decomposed
+  operator norm and hypercontractive trace moments; proves the optimal target
+  exponent $d^{1/2 - 1/p}\sqrt{\log(2d)}$ for arbitrary signed real matrices
+  across all $p \ge 2$ via diagonal $\ell_{p/(p-2)}$ separation; establishes
+  exact Carathéodory polynomial compression of the summand count $N$; and proves
+  a sharp $d^{(\lceil r/2\rceil - 1)/2}$ polynomial obstruction against
+  extending two-block admissible factorizations to arbitrary signed tensors
+  alongside Fano-plane Steiner, slice, tensor-square, and interpolation checks
+  (11,320 deterministic stdlib checks across 31 categories).
 - [HODLR matvec query complexity: universal nonlocal split and fourth-moment peeling (RE-03)](results/hodlr-matvec-query-universal-split-and-peeling/README.md).
   Proves a nonadaptive proper-HODLR upper bound
   $q_*(n, k, \varepsilon) \le 10^{16}\min\{n, k L \log_2 L + k L / \varepsilon + k / \varepsilon^2\}$
