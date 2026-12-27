@@ -19,6 +19,21 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Real GTZ conjecture: fourth-moment improvement, bounded-gadget real scalar lift obstruction, and weighted closure (RA-18)](results/real-gtz-fourth-moment-and-scalar-lift-obstruction/README.md).
+  Proves the first general all-$(r, n)$ real improvement strictly below the
+  classical 1997 Goreinov-Tyrtyshnikov-Zamarashkin bound $\sqrt{p m + 1}$
+  (OpenProblemsInNLA RA-18): $t(r, n)^2 \le m + 1 + (p - 1)\sqrt{m(m+1)/2} < p m + 1$
+  for all $p = \min(r, n - r) \ge 2$, $m = n - p$, and
+  $\limsup_{p \to \infty} t(r, n)/\sqrt{p m} < 6879/10000$ uniformly over
+  $m \ge p$ via fourth-power minor sampling, the real Plücker relation, and a
+  downward spectral-compression recurrence; proves via a quantitative
+  Gram-Schmidt cone decomposition and odd-map Borsuk-Ulam argument that every
+  real scalar lift $T(U) = [U \otimes a, I_n \otimes C]$ has leading factor
+  $A \le d$, ruling out Holden-style unbounded growth for arbitrary varying
+  gadgets of bounded size $d \le D$; establishes a sharp weighted block-closure
+  theorem covering unrestricted iteration of gadgets with rank or corank at
+  most $2$; and reduces any weighted rank-three failure to six rows with
+  simultaneous positive-definite primal/dual constraints.
 - [Sharp large-p asymptotics and noncommutative lower bounds for Schatten-norm Hlawka constants (MI-25)](results/schatten-hlawka-large-p-asymptotics-and-noncommutative-separation/README.md).
   Determines the exact large-$p$ leading behavior of the dimension-independent
   Schatten-norm Hlawka constant $C_p$ for arbitrary noncommuting complex

@@ -1,0 +1,21 @@
+# Real GTZ conjecture: fourth-moment improvement, bounded-gadget real scalar lift obstruction, and weighted closure (RA-18)
+
+27 December 2026. For a real $n \times r$ matrix $U$ with orthonormal columns ($1 \le r < n$), let $b(U) = 1/\max_{|I|=r} \sigma_{\min}(U_I)^2$ and $t(r, n) = \max_U \sqrt{b(U)}$, with $p = \min(r, n - r)$ and $m = n - p$. [OpenProblemsInNLA RA-18](https://raw.githubusercontent.com/ajt60gaibb/OpenProblemsInNLA/main/randomized-and-low-rank-approximation/RA-18/README.md) asks whether the 1997 Goreinov-Tyrtyshnikov-Zamarashkin bound $t(r, n) \le \sqrt{n}$ holds for every real matrix ($n \ge 8$, $3 \le r \le n - 3$), in contrast to Holden's complex counterexample built by iterating a Kronecker scalar lift. The classical all-$(r, n)$ upper bound has stood at $t(r, n)^2 \le p m + 1$.
+
+This package proves four main results tightening the all-$(r, n)$ real upper bound, ruling out Holden-style unbounded growth for arbitrary varying-gadget real scalar lifts, establishing a sharp weighted block-composition closure theorem, and isolating minimal rank-three obstructions:
+
+1. **Sections 1-2 (First general all-$(r, n)$ improvement below $\sqrt{pm + 1}$):** Using fourth-power minor sampling $q_B^2 / Z_p$, the real Plücker relation $x + y + z = 0$, and a downward spectral-compression recurrence on $b_k = (p - k + 1) Z_{p-k+1}/(k^2 Z_{p-k})$, proves for every $p \ge 2$ and $m = n - p$:
+   $$t(r, n)^2 \le m + 1 + (p - 1)\sqrt{\frac{m(m + 1)}{2}} < p m + 1,$$
+   and via the computable recurrence (4),
+   $$\limsup_{p \to \infty} \frac{t(r, n)}{\sqrt{p m}} < \frac{6879}{10000} = 0.6879$$
+   uniformly over $m \ge p$.
+2. **Section 3 (Real scalar lift obstruction for arbitrary varying gadgets):** For every real scalar lift $T(U) = [U \otimes a,\; I_n \otimes C]$ ($[a, C]$ isometric with $d \ge 2$ rows), proves the exact threshold recurrence (5) and shows via a quantitative Gram-Schmidt cone decomposition and an odd-map Borsuk-Ulam argument on $F \oplus G$ (with a self-contained Tucker/barycentric parity proof) that the leading multiplicative factor satisfies $A = \alpha\beta \le d$. Consequently, for any fixed $D \ge 2$, iterating arbitrary real scalar lifts with $2 \le d_k \le D$ (allowing the gadget to vary at every step with no minor floor) keeps $\sup_k b(U_k)/n_k < \infty$, ruling out Holden-style unbounded growth.
+3. **Section 4 (Sharp weighted closure theorem):** Proves that the sharp weighted GTZ stability property is closed under arbitrary multi-group block compositions with stable auxiliary spaces $(a_i u + C_i y, u)$, implying the sharp GTZ bound under unrestricted iteration whenever $\min(c_i + 1, d_i - c_i) \le 2$ (including every gadget of at most four rows).
+4. **Section 5 (Minimal counterexample separation and six-row rank-three reduction):** Proves that any minimal weighted failure satisfies $\dim \pi_A V + \dim \pi_{A^c} V \ge \dim V + 2$ across every partition with parts of size at least $2$ (hence rank-three frames on a union of two planes satisfy the sharp bound), and reduces any weighted rank-three failure to six rows with simultaneous positive-definite trace-1 / trace-5 primal and dual Gram constraints (so any rank-three frame lying on a nonzero homogeneous quadric obeys the sharp weighted bound).
+
+## Reproduction
+
+- [Complete proof of Sections 1-5 and exact candidate audit](PROOF.md)
+- Exact checks: run `bash replay.sh` to verify `SHA256SUMS` and compare `python3 -IB verify.py` byte-for-byte against `verified.txt` (exact rational check of the $K = 32$ asymptotic fourth-power comparison `< 6879/10000`, algebraic Plücker and trace identities, exact rational-frame checks across all bases for $(n, p) \in \{(4, 2), (8, 3), (8, 4), (10, 4), (10, 5)\}$, exact Schur-complement lift checks across 101 rational thresholds, and exact integer Bareiss/Sylvester certification of all `2,217` subsets across the 8 saved direct-search candidates `best8_3.npy`..`best12_6.npy` parsed in pure standard-library Python; refuses `-O` and `-OO`).
+
+Scope and limits: this is a partial resolution of RA-18. The all-$(r, n)$ improvement sharpens the asymptotic leading coefficient, not the exponent; the unrestricted real conjecture $t(r, n) \le \sqrt{n}$, multi-column lifts, and the generic weighted six-row rank-three case remain open.
