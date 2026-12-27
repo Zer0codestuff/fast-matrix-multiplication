@@ -19,6 +19,16 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Exact unit Hlawka constant for noncommuting matrices in Schatten norms near p = 2 (MI-25)](results/schatten-hlawka-exact-unit-constant-interval/README.md).
+  Proves $C_p = 1$ on the explicit two-sided interval $p \in [1.98, 2.01]$ for
+  OpenProblemsInNLA MI-25 (establishing Hlawka's inequality
+  $\|X+Y\|_p + \|X+Z\|_p + \|Y+Z\|_p \le \|X\|_p + \|Y\|_p + \|Z\|_p + \|X+Y+Z\|_p$
+  for arbitrary noncommuting complex matrices of every dimension, the first
+  non-trivial exponents away from $p = 2$), via a scale-free convexity
+  reduction eliminating the smallest matrix norm, uniform convexity in
+  $\tilde{x} = \hat{x}^{[p/2]}$, and thin-strip complex interpolation between
+  $p = 2$ and $p_0 \in \{1, 4\}$ with dimension-free quadratic far-side error
+  control and outward-rounded interval certificates (4,697 stdlib checks).
 - [Sparse linear systems with spectral outliers: doubly-exponential Chebyshev and Loewner-Heinz ridge chains (KE-01 / Simons Problem 2.5)](results/ke01-sparse-outliers-chebyshev-and-lowner-heinz-chains/README.md).
   Advances OpenProblemsInNLA KE-01 (Simons Workshop 2026 Problem 2.5) in exact
   Real-RAM arithmetic (no square roots, transcendentals, or Gaussian samplers):
