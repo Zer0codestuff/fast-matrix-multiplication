@@ -19,6 +19,18 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Universal normal spectral matching below 1.49 (below pi/2) and sharp parity-lattice constants for SP-07](results/normal-spectral-matching-below-one-point-four-nine/README.md).
+  Breaks through the $373/200 = 1.865$ nonradial scalar relaxation barrier and
+  passes below $\pi/2$ to prove $d_\infty(A, B) < 1.48999\, J(A - B) \le 1.48999 \Vert A - B \Vert$
+  for all finite-dimensional complex normal matrices ($C_{\rm normal} \le 1.48999$,
+  cutting Bhatia-Davis-McIntosh 1983 by $48.7\%$), via full-unitary Schur
+  filtering ($\sigma_{\min}(M) > 10^{-5}$), joint planar derivative energy
+  $J(E)^2 = \Vert (\operatorname{Re} E)^2 + (\operatorname{Im} E)^2 \Vert$, and
+  an exact integer tridiagonal SDP certificate over $43,200$ intervals in both
+  elimination orders; also proves the sharp parity-lattice constants $\sqrt{2}$
+  for intersecting subspaces ($w, J, \Vert \cdot \Vert$) and $\pi/\sqrt{2}$ for
+  simultaneous compressed Sylvester differences even with a Hall deficit and
+  $d_\infty = 1$.
 - [Strictly subcubic deterministic backward Schur and QZ at finite precision](results/deterministic-subcubic-nonnormal-schur-and-qz/README.md).
   Unconditional deterministic backward Schur decomposition for arbitrary complex
   contractions and QZ decomposition for arbitrary (including singular or zero)
