@@ -19,6 +19,18 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Elementary half-integer upper bound, tight relaxation sandwich, and exact 2x2 realization for SP-07](results/normal-spectral-matching-tight-sandwich/README.md).
+  Improves the universal complex normal spectral matching bound to
+  $C_{\rm normal} \le C_w \le 941/500 = 1.882$ via an 11-term elementary
+  half-integer Rodrigues kernel ($(1 - |z|^2)^{3/2}$ and $(1 - |z|^2)^{5/2}$)
+  with exact collected $1/t^r$ cancellation, sharp $2/(\pi T)$ average-cosine
+  tails, spherical Sonin-Polya derivative control, and exact angle-stepped
+  midpoint quadrature; tightens the smooth planar speed relaxation barrier from
+  $100/61$ to $C_{\rm planar} \ge 7/4 = 1.75$; proves a new 1D angular-speed
+  relaxation barrier $C_{\rm angular} \ge 73/40 = 1.825$ (sandwiching the
+  entire 1D angular relaxation in $[1.825, 1.882]$) using a 4-tier Sonin-Polya
+  Lyapunov envelope; and gives an exact $2 \times 2$ normal pair attaining
+  $d_\infty(A, B) / w(A - B) = \sqrt{2}$.
 - [Deterministic cubic Schur and QZ at O(log(n) log(n/e)) working precision](results/deterministic-cubic-logn-log-precision-schur-and-qz/README.md).
   Unconditional deterministic backward Schur decomposition for all complex
   contractions and QZ decomposition for arbitrary (including singular) complex

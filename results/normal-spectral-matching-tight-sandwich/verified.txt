@@ -1,0 +1,18 @@
+SP-07 TIGHT SANDWICH AND ELEMENTARY KERNEL VERIFICATION
+pi_lo          >= 3.141592653589793238
+upper_bound     : C_normal <= C_w <= 941/500 (1.882), strict for d_inf > 0
+upper_params    : T=512, H=120, Jmax=905, terms=11 (m=3/2,5/2)
+upper_kp_l1_ub <= 18.883641101
+upper_l1_w_ub  <= 2.371426893
+upper_dp_lb    >= 0.003516595128
+upper_cell_err <= 0.000087099095
+upper_quad_err <= 0.000001207131
+upper_cos_err  <= 0.000005811899
+upper_tail_deb <= 0.002824309997
+upper_surplus  >= 0.000598167009 (10^-12 floor: 598167009/10^12)
+planar_barrier  : C_planar >= 7/4 (1.7500), D=4/7, atoms=31, c4=0.919691489
+planar_tiers   <= T1:0.999886120 T2:0.998945359 T3:0.925808930 T4_sq:0.886509312
+angular_barrier : C_angular >= 73/40 (1.8250), D=40/73, atoms=32, -f''(0)=0.279239422 < D^2=0.300243948
+angular_tiers  <= T1:0.999990372 T2:0.998109613 T3:0.971452439 T4_sq:0.945040230
+cw_2x2_exact    : A=diag(1,-1), B=[[0,i],[i,0]], (A-B)^2=0, w(A-B)=1, d_inf=sqrt(2) -> C_w >= sqrt(2)
+ALL_CHECKS_PASSED
