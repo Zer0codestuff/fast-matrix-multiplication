@@ -253,6 +253,10 @@ records local artifacts above the repository's 5 MB file limit.
   recovery theorem for a single unknown sibling level.
 - [Deterministic diagonal separation for Hermitian tridiagonal matrices via a triangular two-particle certificate](results/deterministic-tridiagonal-separation-triangular-certificate/README.md).
   For every Hermitian tridiagonal contraction $A \in \mathbb{C}^{n \times n}$ ($n \ge 2$) and $\delta > 0$, deterministically finds a real dyadic diagonal $0 \le E \le \frac{1}{2} I$ with $\operatorname{gap}(A + \delta E) > \delta / (256 n^4)$ (improving Zhu and Nie's November 2026 $\delta^2 n^{-12}$ bound to linear in $\delta$ and $n^{-4}$), in $O(n L^5)$ bounded-word operations and $O(n L^7)$ bit operations at $O(L)$ bits per scalar via a triangular two-particle restriction, trace-norm pinching, and balanced arrowhead fast Cauchy sums; also proves a one-parameter scalar random tail bound $\Pr\{\operatorname{gap}(A + tX) \le \epsilon\} \le \min(1, 8 n^4 \epsilon / \delta)$ and an exact $3 \times 3$ bandwidth-2 obstruction.
+- [SP-07 unitary flow and four-channel construction](results/normal-spectral-matching-unitary-flow/README.md).
+  Proves $1.03756<C_{\rm normal}\le 1.43$ and $C_w\le 1.88026$.
+  Includes a finite transfer argument, a rational matrix certificate,
+  and checks of the transition and Fourier tails.
 - [Universal normal spectral matching below 1.49 (below pi/2) and sharp parity-lattice constants for SP-07](results/normal-spectral-matching-below-one-point-four-nine/README.md).
   Breaks through the $373/200 = 1.865$ nonradial scalar relaxation barrier and
   passes below $\pi/2$ to prove $d_\infty(A, B) < 1.48999\, J(A - B) \le 1.48999 \Vert A - B \Vert$
