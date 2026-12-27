@@ -1,0 +1,35 @@
+# Remove ambient dimension from the dynamic PCA recourse logarithm by left smoothing
+
+Companion to the [fixed-diagonal dynamic proof](../fixed-diagonal-dynamic/README.md) (relative-gap and rank-update movement), [finite-bit turnstile proof](../finite-bit-turnstile/README.md) (finite-grid confidence), and [three-sketch memory proof](../three-sketch-memory/README.md) (three-sketch memory). Preserve all originals. For any fixed sequence of real data-factor matrices Z_t of size m-by-d, m>=k, 1<=k<d, with rank(Z_t-Z_old)<=r'_t, one fixed independent diagonal row weighting produces actual physical rank-k approximate PCA projectors with
+
+    L_Z(P_t) <= (1+tau) OPT_k(Z_t),
+    E ||P_t-P_old||_F^2 <= O(min(k,d-k,r'_t log(2m/tau))).
+
+Here 0<tau<1/8; exact-real spectral model, for every fixed sequence even with unbounded spread and signed updates. On the high-confidence finite-grid event at all T+1 prefixes, movement is O(min(k,d-k,r'_t log(2m(T+1)/(tau eta)))). The row weighting remains fixed even when rank crosses k. Unlike right weighting, no physical pullback is needed. The dimension in the logarithm is the **row count of an actual factor**, independent of ambient feature count d. For a known data row count n one may use A itself; for arbitrary fixed turnstile streams use the one-sketch or three-sketch decoder. In particular with the latter, m=O(k log((T+1)/eta)/eps^2) up to harmless constants/logs required by the PCP and sign moment construction, and r'_t<=5 rank(A_t-A_old). Its real-word memory soft-O(dk/eps + k^2/eps^5) and finite-bit soft-O(dk/eps + poly(k,1/eps)) remain valid; the per-update high-confidence logarithm has no ambient feature dimension. The expected bound on exact-real outputs is O(min(k,d-k,r_t log(2m/eps))) (m includes the chosen sketch confidence). No adaptive guarantee or new static PCA space claim. See the prior attribution in the three-sketch source, in particular BWZ16 static space. The left Gram identity and diagonal weighting themselves are standard; this is a sharper dynamic transfer of the earlier relative-gap theorem, not an independent Minami discovery. Current primary consistent-LRA/turnstile sources surveyed there remain applicable.
+
+## A. Rank-scale gap via the other Gram product
+
+Fix a positive diagonal D with independent t_i uniform in [1,1+tau], i=1,...,m. Actual physical covariance is H_t=Z_t* D Z_t (the star denotes transpose for real data). Its positive eigenvalues, with multiplicity, equal those of D^(1/2) Z_t Z_t* D^(1/2), because both are Gram products of D^(1/2) Z_t. The latter is exactly the order-m PSD matrix in the main's relative Minami proof. Thus if rank Z_t>k the relative kth gap gamma obeys Pr(gamma<=u)<=C m^2 u/tau for 0<u<=tau, and E log(2/gamma)<=O(log(2m/tau)). If rank=k positive kth/zero successor gap is one; rank<k uses the existing exact range padding. Observe that the zeros in the two Gram products may have different multiplicities, which are irrelevant when rank>=k; no zero-eigenvalue gap requirement is imposed at rank deficiency.
+
+Use a uniform lower-endpoint dyadic grid independently for the t_i, with tau dyadic rounded down within a factor two if needed. Spacing h<=tau/(C m^3) gives expectation transfer: relative spectrum order and exceptional event O(1/m) from the main. On exception use universal cap 2 min(k,d-k)<=2m (since choose m>=k), rather than 2d. The memory/grid bits per row are O(log(m/tau)). For simultaneous high-confidence gap choose g a dyadic number within factor two below c tau eta/[m^2(T+1)], spacing h<=g/64. A union bound gives gamma_grid>=g simultaneously except probability eta/4 for sufficiently small absolute c. This works directly with D rational; no square-root rounding error is required in the literal covariance H_t.
+
+For fixed D, the covariance difference is
+
+    H_new-H_old = Z_old* D (Z_new-Z_old) + (Z_new-Z_old)* D Z_new,
+
+rank<=2r'_t. Apply the main section 2 one-sided bounded spectral cross-block estimate to this actual physical H sequence, using the gap from the smaller left Gram. Rank-deficient padding works verbatim on the physical right span row(Z_t), no inverse scaling. Although the gap randomization is analyzed in m dimensions, the movement estimate is on actual d-dimensional right projectors; we never compare left projectors or confuse their ranks. This proves both movement bounds, with the cap and zero-update convention from main. The eigenvalue-gap analysis uses a fixed decoded sequence conditional on all sketch seeds other than D, irrespective of sketch success.
+
+## B. Physical quality and the three-bank finite compiler
+
+The optimal rank-k projector for H_t exactly minimizes L_(D^(1/2) Z)(P). For any physical rank-k P, because 1<=D<=1+tau,
+
+    L_Z(P) <= L_(D^(1/2) Z)(P) <= (1+tau)L_Z(P).
+
+Hence exact or (1+alpha/4)-relative optimization after weighting gives (1+alpha) relative original decoder cost for alpha=eps/256 and tau<=alpha/4. The three-sketch source section 2 quality proof therefore transfers literally: P lies in row(Z) when rank Z>=k (including the finite approximate compiler), and contains that range when rank<k. Its comparator P_*, error bound (1), positive PCP additive constant, two rank regimes and cancellation do not depend on which weighting was used. Independence conditioning is unconditional on joint success. The one-sketch PCP transfer likewise follows directly from its relative minimizer lemma. All-prefix failure probability remains <=eta with the same allocation. Both left sketches use m>=k; the stated m depends only on k,eps and confidence/horizon (dense sign family1 from CEMMP15 Lemma11 and Theorem12; seed length may depend logarithmically on ambient indices).
+
+In the finite three-sketch case simply replace the small metric construction in section 4 of its README by
+
+    W=V,  G=V V*,  H=(K L)* D (K L),
+    actual covariance = V* H V.
+
+Every quantity is rational. D has m short dyadic weights; the short row bank V from integer Y is unchanged. The projected metric pair is (G H G,G), physical orthogonal vectors V*v_i. Choose exact common integer denominator of H, etc., same Lmin positive eigenproduct, upper trace guard and rational relative solver tolerance as in that source with the new g. All rank tests, norm bounds and exact nullspace/tiny captured-loss-to-gap transfer remain identical. When h>=k, output is already the actual span V*[v_i]; when deficient use exact range and retained coordinate labels. No long high-bit factor, no rational square roots and no need to store d weights. At positive tail the relative Loewner approximation preserves range and keeps objective within factor (1+alpha/4); on good gap event squared approximate top-frame distance is negligible exactly as there. Zero input change either retain state or compare unchanged integer banks. Thus real-word and bounded-integer total working storage and finite bit-time guarantees remain as frozen, while d is removed from the gap logarithm (except through seed and generic arithmetic log heights). No separate claim about a new optimal update-time bound.

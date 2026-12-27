@@ -1,0 +1,58 @@
+# Condition-free dynamic consistent PCA through one fixed multiplicative diagonal smoothing
+
+**Theorem.** For any fixed sequence of real PSD covariances C_0,...,C_T of order d, and 1<=k<d, 0<eps<1/2, let r_t=rank(C_t-C_{t-1}). One randomized choice of d independent short-grid positive diagonal weights produces actual rank-k projectors P_t, each deterministically (1+eps)-relative for its covariance, with
+
+    E ||P_t-P_{t-1}||_F^2 <= O(min(k,d-k,r_t log(2d/eps))).
+
+Thus total expected squared recourse is O(log(2d/eps) sum_t r_t), also capped by the sum of endpoint dimension caps. No condition, gap, entry range, update sign or amplitude assumptions. This is a fixed-stream expectation, not an adaptive adversary guarantee or deterministic bound. With C_t=A_t^* A_t, rank covariance change <=2 rank(A_t-A_{t-1}); a single row insertion or deletion costs rank one. The algorithm uses exact spectral/orthogonalization primitives in the real-word model. In fixed turnstile streams of row/entry additions and deletions with polynomially describable row indices, the same method combined with the classical PCP linear sketch gives all-prefix relative quality with arbitrarily high confidence and total expected low recourse, using soft-O(dk/eps^2) real words plus sketch seed, with polylog factors in T and inverse failure. No optimal update-time, finite native eigensolver or bit-complexity claim.
+
+**Prior.** The ICLR2026 Woodruff–Zhou `2603.02148v1` Lemma 2.3 and Gemini `2602.03837` Theorem 7.33 assert exact rank-one movement <=8, which the independently audited [sharp single-transition theorem and counterexample](../sharp-single-transition/README.md) disproves; it establishes the sharp pairwise relative movement scale and the bounded-side cross estimate used below. The published insertion-only cumulative relative guarantee `74401c723d93634fbf3b6977fded8bdde2d80700` does not rely on that assertion. We credit ordinary rank-one spectral averaging/Minami interlacing methods, and Cohen–Elder–Musco–Musco–Persu STOC2015 [1410.6801](https://arxiv.org/html/1410.6801), Theorem 12 and §10.1 for the classical turnstile PCP memory bound; no new PCP theorem is claimed. Fresh 2025–26 arXiv/GitHub searches for dynamic consistent PCA, multiplicative random diagonal relative spectral gaps and signed update projector recourse found no same-scope result. Novelty is one fixed small random coordinate congruence, a uniform relative gap moment with no conditioning, and transfer through arbitrary signed rank updates to a consistent physical projector. The log d factor is not claimed optimal; the sharp pairwise lower only forces log(1/eps).
+
+## 1. Uniform relative spectral gap from independent bounded scalar weights
+
+Fix C>=0, let v_i=C^(1/2)e_i, and independently sample t_i uniformly from [1,1+tau], 0<tau<=1/8. M(t)=sum_i t_i v_i v_i^*. Its eigenvalues equal those of F C F with F=diag(sqrt(t_i)), including zeros (the two Gram products). In quadratic form C<=M<=(1+tau)C.
+
+For I=(a,b], 0<a<b, let N(t)=tr P_I(M(t)), and w_i= v_i^*P_I(M(t))v_i. Pointwise sum_i w_i = tr(C P_I) >= a N/(1+tau). For fixed other coordinates, the eigenvalues as functions of t_i are nondecreasing Lipschitz and interlace those at a smaller parameter. Set phi(x)=integral_{-infty}^x 1_I(u) du. The derivative of tr phi(M) is w_i for almost every parameter: individual simple labels have derivative v_i squared overlap; at repeated eigenvalues one may diagonalize the restricted perturbation, and eigenvalues identically at an endpoint have zero derivative almost everywhere there. Equivalently approximate the interval indicator by bounded continuous functions and use the smooth trace derivative. The rank-one interlacing gives
+
+    integral_{1}^{1+tau} w_i dt_i = tr phi(M_end)-tr phi(M_start) <= b-a.
+
+Indeed the count difference of labels above any fixed u lies in [0,1] under a positive rank-one addition, so integrate over I. Consequently E N <= d(1+tau)|I|/(a tau). For an independent replacement t_i' drawn from the same interval, write N' for N with only that coordinate replaced. Rank-one interlacing at both interval endpoints (in the same direction) yields |N-N'|<=1. Thus pointwise
+
+    N(N-1) <= ((1+tau)/a) sum_i w_i max(0,N-1)
+             <= ((1+tau)/a) sum_i w_i N'(i).
+
+Conditional on all coordinates except original t_i and including replacement, N' is fixed, so the spectral averaging above applies to w_i. Averaging the replacement then gives
+
+    E[N(N-1)] <= [d(1+tau)|I|/(a tau)]^2.
+
+This is the positive rank-one-weight Minami estimate, not a claim about entrywise additive Gaussian noise.
+
+Let c=lambda_k(C)>0. If rank C=k set relative gap gamma=1; if rank>k set gamma=(lambda_k(M)-lambda_{k+1}(M))/lambda_k(M). The kth label lies in [c,(1+tau)c]. For 0<u<=tau, gamma<=u places both adjacent labels in [(1-u)c,(1+tau)c], distance <=(1+tau)u c. Cover this fixed interval by overlapping intervals of length 4uc, stride 2uc, padded at endpoints; each start >=c/2, O(tau/u+1) intervals. At least one interval contains both labels (half-open intervals can be shifted or length/slack chosen to avoid boundary problems). Markov on N(N-1) gives
+
+    Pr(gamma<=u) <= min(1,C d^2 u/tau).
+
+No dependency on C condition or magnitude. In particular gamma>0 almost surely, and integrating the logarithm tail gives E log(2/gamma)=O(log(2d/tau)).
+
+Use a short dyadic grid instead of ideal continuous weights: round independently to a regular grid in [1,1+tau] with spacing h<=tau/(C d^3), tau chosen dyadic. A uniform continuous weight can be mapped to the lower endpoint of its equal-width cell, yielding a uniform finite power-of-two grid (last endpoint excluded). Relative matrix order (1-h)M<=M_grid<=M implies each eigenvalue multiplicatively within 1+-h. Therefore gamma_grid>=gamma/2 whenever gamma>=4h. On the exceptional event (probability <=C d^2 h/tau=O(1/d)), use the universal projector movement cap 2 min(k,d-k)<=2d. On the rest the integrated log estimate transfers. Grid bits per coordinate O(log(d/tau)); no randomness or grid size dependence on C. Squared movement guarantees are conditional on fixed C and uniform independent weights, not on data adaptively chosen using the weights.
+
+## 2. Gap-dependent exact top-subspace transition with only one bounded side
+
+For PSD B,C differing by rank r, let U be any exact old top-k projector of C. If lambda_k(B)>lambda_{k+1}(B), let W be the unique exact new top-k projector. Put x=(lambda_k(B)+lambda_{k+1}(B))/2>0, g=(lambda_k-lambda_{k+1})/(2x). In the cross block between old tail and new head, discard at most r old tail labels >x by rank-r interlacing against new kth (or count eigenvalues above x directly). The surviving old tail labels have a=x-lambda_i(C) in [0,x]; the new head labels have b=lambda_j(B)-x>=gx. The overlap block X is a contraction obeying diag(a) X+X diag(b)=E of rank <=r (actual covariance difference between the two orthonormal eigenbanks, signed appropriately). The following bound, credited to the independent sharp pairwise proof, is short:
+
+Partition bounded a into [0,gx] and dyadic bands (2^l gx,2^(l+1)gx] truncated at x. For group center s=gx/2 or 3*2^l gx/2 respectively, W_g=E_g(diag(b)+sI)^-1 has rank<=r, norm<=4/3 because W_g=X_g+(diag(a)-sI)X_g(diag(b)+sI)^-1 and the ratio is <=1/3. Geometric iteration shows ||X_g||_F<=2 sqrt(r). Hence sum squared cross norms <=O(r log(2/g)), plus discarded r. The adjoint old-head/new-tail block has bounded new tail distances b=x-lambda_j(B) in [gx,x], so dyadic band expansion on that side works even if the other side starts at zero; discard at most r old head labels <x. Both bounds also follow from either single cross block by equal ranks. Thus exact squared movement <=O(r log(2/g)), and <=2 min(k,d-k) always. Since g>=gamma/2 for gamma=(lambda_k-lambda_{k+1})/lambda_k, the expected bound takes the desired form using §1, including finite-grid ties handled by the exceptional cap.
+
+If rank B<k, take H=range projector B and extend H by any k-rank minus rank H subspace of ran U intersect ker H. Then movement^2=2 tr H(I-U)<=2 rank((I-U)B)<=4r: rank C<=rank B+r, old top projector leaves at most r rank of C, rank(B-C)<=r. For rank B=k with positive kth eigenvalue the ordinary gap applies. This history-dependent padding always yields an exact optimizer, does not repeatedly choose unrelated nullspace bases, and r=0 can retain previous output exactly (also for positive tied grid labels). No condition in the zero tail case.
+
+## 3. Fixed congruence and physical relative outputs
+
+Choose dyadic tau in [eps/32,eps/16], the same F=diag(sqrt(t_i)) once for the whole sequence. Apply §2 to exact top-k projectors U_t of B_t=F C_t F. Rank differences are preserved by invertible congruence. Return P_t=proj(F^-1 ran U_t) with actual rank k. For any data factor A with A^*A=C, the rank-k matrix A F U_t F^-1 has row range contained in F^-1 ran U_t and
+
+    ||A(I-P_t)||_F^2 <= ||A - A F U_t F^-1||_F^2
+                         <= ||F^-1||^2 OPT(A F)
+                         <= kappa(F)^2 OPT(A) <= (1+tau) OPT(A).
+
+Here the last comparison tests A's optimal rank-k truncation after multiplying by F. For any invertible T and equal-rank orthogonal projectors U,V, choose orthonormal basis X for U. The actual orthogonal frame of T ran U is T X (X^*T^*T X)^-1/2. Its residual off T ran V equals (I-P_TV)T(I-V)X times the last Gram factor, giving squared movement <=kappa(T)^2 ||U-V||_F^2. For T=F^-1 the multiplier <=1+tau. These pointwise transfers use no closeness between distinct t eigenvectors. Taking expectation and summing proves the theorem for every fixed sequence (linearity, no independence across time). Markov bounds total with constant confidence, no claim of logarithmic high-confidence recourse. Individual approximation is unconditional on draws for the full input case.
+
+## 4. Turnstile row sketch and scope
+
+For a fixed stream A_t of fixed ambient row/column dimensions (absent rows padded with zero), choose one independent standard oblivious PCP left sketch S as in Cohen et al. Theorem 12/§10.1, family 3, at accuracy eps/16 and failure eta/(T+1). Store actual S A_t under supplied additive updates; root dimensions soft-O(k/eps^2) and the standard short seed give soft-O(dk/eps^2) real words (logs in ambient sizes, T, failure). Store F weights and previous rank-k frame; small row Gram spectral operations fit the same word count by using min(d,sketch height) dimension and output frames. Do not retain the full input or past prefixes. Compute exact top of F A_t^* S^* S A_t F and use the same physical pullback. Conditioning on F, standard PCP applies to A_t F and all rank-k projectors with probability >=1-eta by union over fixed t. A rank-k optimum of S A_t F is then within (1+eps/16)/(1-eps/16) of the optimal cost for A_t F, via the projector-independent additive constant; the congruence loss <=1+tau retains (1+eps) actual relative quality. Conditioning instead on S, the sequence C'_t=A_t^* S^* S A_t is fixed independent of F. A rank-r data change E_t yields C'_t-C'_{t-1}=(S A_old)^*(S E_t)+(S E_t)^*(S A_new), rank <=2r. Row insertion/deletion rank one. Apply §§1–3 to C'_t for recourse; no false conditioning on the PCP success event. Joint quality and total recourse with probability >=1-eta-1/K by Markov at K times expected ledger. This is a one-pass dynamic recourse result with classical PCP memory, not a new space optimum or exact update-time bound. If data are fully adaptive to revealed projectors, independence fails and no guarantee is claimed; the full-input deterministic-quality statement remains literally true but the movement analysis does not extend automatically.
