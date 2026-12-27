@@ -19,6 +19,18 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Sharp Kreiss matrix theorem in every dimension](results/sharp-kreiss-matrix-theorem-all-dimensions/README.md).
+  Proves the exact universal arbitrary-norm Kreiss matrix constant
+  $C(n) = n^n/(n-1)^{n-1}$ ($4, 27/4, 256/27, \dots$) for every dimension
+  $n \ge 2$ and every norm on $\mathbb{C}^n$ (strictly improving Spijker's
+  1991 $en$ bound in every dimension and matching Nikolski's 2013 lower bound)
+  via a direct, computer-free proof combining a sharper half-shifted Spijker
+  arc-length inequality ($\pi(n+m)\max|g|$ for $\deg P \le m \le n$) with a
+  zero-weighted Poisson loss inequality; isolates $k = n-1$ as the only power
+  approaching the bound, constructs explicit norms achieving equality for every
+  $K \ge 4/e$, proves strict inequality for all differentiable norms including
+  the Euclidean operator norm, and ships a 10-section exact rational verifier
+  (paper proof; independent review and Lean 4 formalization pending).
 - [Radau IIA spectral disk through stage 300 and all-stage factor structure (IE-27)](results/radau-iia-spectral-disk-and-factor-structure/README.md).
   Certifies OpenProblemsInNLA IE-27 (Axelsson-Dravins-Neytcheva Conjecture 1:
   $\rho((I + \mu L_q^{-1})^{-1}(U_q - I)) \le \|U_q - I\|_2 < 1$ for every real
