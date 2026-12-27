@@ -1,0 +1,22 @@
+zero         sturm_oracle  n=32 p= 68 calls= 3 gap >= 0.00024414  bound=1.16e-10
+Wilkinson initial gap <= 1.408e-21
+Wilkinson    sturm_oracle  n=27 p= 75 calls= 3 gap >= 2.2911e-05  bound=1.79e-12
+Wilkinson    arrow_oracle  n=27 p= 75 calls= 3 gap >= 2.2911e-05  bound=1.79e-12
+double well initial gap <= 4.008e-28
+double well  sturm_oracle  n=24 p= 65 calls= 3 gap >= 0.0062503  bound=1.47e-09
+Toeplitz     sturm_oracle  n=31 p= 65 calls= 3 gap >= 0.019089  bound=1.06e-09
+tiny         sturm_oracle  n=16 p= 99 calls= 3 gap >= 4.4409e-16  bound=1.69e-21
+tiny         arrow_oracle  n=16 p= 99 calls= 3 gap >= 4.4409e-16  bound=1.69e-21
+blocks       sturm_oracle  n=24 p= 72 calls= 3 gap >= 2.3437e-05  bound=1.18e-11
+blocks       arrow_oracle  n=24 p= 72 calls= 3 gap >= 2.3437e-05  bound=1.18e-11
+clusters     sturm_oracle  n=48 p= 75 calls= 3 gap >= 0.00073242  bound=4.6e-11
+crossing     sturm_oracle  n=16 p= 55 calls=10 gap >= 0.0039062  bound=2.98e-08
+crossing     arrow_oracle  n=16 p= 55 calls=10 gap >= 0.0039062  bound=2.98e-08
+complex      sturm_oracle  n=13 p= 57 calls= 3 gap >= 0.047088  bound=1.95e-08
+complex      arrow_oracle  n=13 p= 57 calls= 3 gap >= 0.047088  bound=1.95e-08
+random       sturm_oracle  n=33 p= 74 calls= 3 gap >= 0.0020947  bound=3.66e-10
+large delta  sturm_oracle  n= 5 p= 43 calls= 3 gap >= 5.531  bound=0.00111
+large delta  arrow_oracle  n= 5 p= 43 calls= 3 gap >= 5.531  bound=0.00111
+two          sturm_oracle  n= 2 p= 27 calls= 3 gap >= 0.12497  bound=0.000244
+two          arrow_oracle  n= 2 p= 27 calls= 3 gap >= 0.12497  bound=0.000244
+PASS 19 exact gap certificates and 10 kernel checks
