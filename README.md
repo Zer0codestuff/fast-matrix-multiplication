@@ -19,6 +19,21 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Matrix-multiplication-optimal polynomial approximations of the sign function (Simons Problems 6.3, 6.4, and 6.5)](results/simons-63-65-matrix-sign-polynomials/README.md).
+  Completely resolves Simons Workshop 2026 Problem 6.4 in the negative for
+  every $m \ge 1$ and $\delta \in (0, 1)$ via a universal affine Virial
+  obstruction ($e(1)^2 + e(-1)^2 < 2 E^2$ strictly), exact rational disproofs
+  for $m = 1, 2$ and all symmetric discrete $\ell^2$ grids, and non-existence
+  in unclosed $\Pi_{2^3}^*$; establishes sharp two-regime asymptotics for
+  Problem 6.3 ($\log_2(1/\delta) + \log_2\log(1/\epsilon) - O(1) \le m^*(\delta, \epsilon) \le 1.09072\log_2(1/\delta) + 1.37757\log_2\log(1/\epsilon) + O(1)$
+  via symmetry-breaking rational and Krawczyk-certified schemes reaching order
+  56 in 8 matmuls); and resolves Problem 6.5 with exact Bottcher asymptotics of
+  cubic composition, doubly-exponential separation at equal budget
+  ($\ge c(\delta)(1.36778)^T$), the unconditional universal bound
+  $T^*(m, \delta) \le m$ for every $m \ge 1$ and $\delta \in (0, 1)$, and tight
+  linear scaling $T^*/m \in [0.7259, 1]$ (high accuracy) and $[0.6656, 0.7260]$
+  (burn-in), certified in pure-stdlib exact rational and 45-digit integer
+  interval arithmetic.
 - [Exact unit Hlawka constant for noncommuting matrices in Schatten norms near p = 2 (MI-25)](results/schatten-hlawka-exact-unit-constant-interval/README.md).
   Proves $C_p = 1$ on the explicit two-sided interval $p \in [1.98, 2.01]$ for
   OpenProblemsInNLA MI-25 (establishing Hlawka's inequality
