@@ -1,0 +1,30 @@
+[PASS] A1 Cub(det^2)=0 and X d(det^2)=2 det^2 I, sizes 1..4 (general size: PROOF.md)
+[PASS] A2 trace formulas for the third derivatives of det^2, and their cancellation in Cub
+[PASS] A3 explicit weight Delta from the Wick-ordered weight
+[PASS] A4 E[X Delta D] = -E[X^4 D]/16 from integration by parts + rotation identity + Cub=0
+[PASS] B1 operator identity p = p2 + p3 + p4 + p5
+[PASS] B2 distribution identity for p(d)|det|
+[PASS] B3 Stein collection: compact formula for D(M)
+[PASS] B4 kernel coordinates and the averaged polynomial Q
+[PASS] B5 rescaled polynomials A1, B1
+[PASS] B6 Bernstein bound for |Q|/E
+[PASS] B7 elementary inequality for the prefactor ratio
+          C(2,2) = 0.134933829203 (Theorem A), 0.134933829203 (limit of the 2x2xm formula)
+          format (2,3): E[X Delta D] = -1.939769746856, -E[X^4 D]/16 = -1.939769746856 (unnormalised)
+[PASS] D  floating-point cross-checks
+          I(2) in [0.290017, 0.483948]
+          I(3) in [0.250130, 0.293097]
+          I(4) in [0.211234, 0.223790]
+          I(5) in [0.180990, 0.189783]
+          I(10) in [0.117631, 0.119629]
+          I(20) in [0.079087, 0.080262]
+          I(50) in [0.048689, 0.048995]
+          I(100) in [0.034134, 0.034221]
+[PASS] C1 D(M) > D(M+1) certified for 2 <= M < 100 (min of M*(relative margin) = 1.166)
+          tail majorants X2 = 1.701e-12, X3 = 3.164e-26
+          M >= 400: |dJ/deps| <= 39.780, J >= 0.2380, need < 190.43
+          M >= 200, M <= 400: |dJ/deps| <= 40.751, J >= 0.2865, need < 114.62
+          M >= 133, M <= 200: |dJ/deps| <= 43.105, J >= 0.2842, need < 75.59
+          M >= 100, M <= 133: |dJ/deps| <= 45.671, J >= 0.2831, need < 56.62
+[PASS] C2 D(M) > D(M+1) certified for every integer M >= 100
+[PASS] ALL CHECKS PASSED
