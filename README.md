@@ -30,7 +30,7 @@ records local artifacts above the repository's 5 MB file limit.
   approaching the bound, constructs explicit norms achieving equality for every
   $K \ge 4/e$, proves strict inequality for all differentiable norms including
   the Euclidean operator norm, and ships a 10-section exact rational verifier
-  (paper proof; independent review and Lean 4 formalization pending).
+  (full Lean 4 + Mathlib formalization in [formalization/kreiss](formalization/kreiss/README.md): all 12 exported theorems, 0 `sorry`, standard axioms only).
 - [Radau IIA spectral disk through stage 300 and all-stage factor structure (IE-27)](results/radau-iia-spectral-disk-and-factor-structure/README.md).
   Certifies OpenProblemsInNLA IE-27 (Axelsson-Dravins-Neytcheva Conjecture 1:
   $\rho((I + \mu L_q^{-1})^{-1}(U_q - I)) \le \|U_q - I\|_2 < 1$ for every real

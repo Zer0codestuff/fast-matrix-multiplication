@@ -33,6 +33,7 @@ bash replay.sh
 
 ## Status and caveats
 
-- Independent peer review and Lean 4 formalization have not yet been completed.
+- **Lean 4 formalization (complete):** [formalization/kreiss](../../formalization/kreiss/README.md) machine-verifies all main theorems (`theorem_1a`, `theorem_1a_algebra`, `theorem_1b`, `theorem_1c`, `theorem_1d`, `theorem_1d_hilbert`, `theorem_2`, `theorem_2_algebra`, `theorem_3`, `theorem_3_attained`, `proposition_4`, `lemma_11`) in Lean 4 (`v4.38.0-rc2` + Mathlib) with 0 `sorry`, 0 custom axioms, and only `[propext, Classical.choice, Quot.sound]`.
+- Independent human peer review has not yet been completed.
 - Novelty rests on literature checks of arXiv, GitHub, and the web as of 27 December 2026 (where prior exact resolutions covered $n=2$ and a C++-assisted $n=3$, leaving $n\ge4$ open).
 - Fixed-small-$K$ Euclidean bounds, $K<4/e$ attainment, and the matrix exponential $e^{tA}$ are not claimed here.
