@@ -1,0 +1,26 @@
+exact: q = 2, 3 from the definition of A_q: Cauchy form, Stieltjes row sums,
+       weights, L_qq = q^2, checkerboard signs  OK
+exact: (t f')' is proportional to f/(t-1) and f''(1) = (q^2-1) f'(1), 2 <= q <= 40  OK
+negative controls: both false inputs rejected  OK
+q =   2  r in [0.333333333, 0.333333333]  norm criterion for mu >= 2.0e-12, small-shift bound to 4.8e-01
+q =   3  r in [0.409830635, 0.409831327]  norm criterion for mu >= 6.8e-12, small-shift bound to 3.3e-01
+q =   4  r in [0.477912764, 0.477925444]  norm criterion for mu >= 4.4e-11, small-shift bound to 2.4e-01
+q =   5  r in [0.528038422, 0.528050877]  norm criterion for mu >= 1.1e-10, small-shift bound to 1.9e-01
+q =  20  r in [0.753999596, 0.754005161]  norm criterion for mu >= 1.9e-08, small-shift bound to 4.8e-02
+q =  40  r in [0.823368676, 0.823371809]  norm criterion for mu >= 2.2e-07, small-shift bound to 2.4e-02
+q =  60  r in [0.854639813, 0.854642000]  norm criterion for mu >= 1.1e-06, small-shift bound to 1.6e-02
+q =  80  r in [0.873469205, 0.873470889]  norm criterion for mu >= 3.1e-06, small-shift bound to 1.2e-02
+q = 100  r in [0.886408991, 0.886410361]  norm criterion for mu >= 7.2e-06, small-shift bound to 9.6e-03
+q = 120  r in [0.896011288, 0.896012444]  norm criterion for mu >= 1.9e-05, small-shift bound to 8.0e-03
+q = 140  r in [0.903505588, 0.903506589]  norm criterion for mu >= 3.0e-05, small-shift bound to 6.9e-03
+q = 160  r in [0.909567488, 0.909568370]  norm criterion for mu >= 5.6e-05, small-shift bound to 6.0e-03
+q = 180  r in [0.914603321, 0.914604110]  norm criterion for mu >= 7.9e-05, small-shift bound to 5.4e-03
+q = 200  r in [0.918874193, 0.918874907]  norm criterion for mu >= 1.6e-04, small-shift bound to 4.8e-03
+q = 220  r in [0.922556616, 0.922557268]  norm criterion for mu >= 1.8e-04, small-shift bound to 4.4e-03
+q = 240  r in [0.925774796, 0.925775396]  norm criterion for mu >= 2.7e-04, small-shift bound to 4.0e-03
+q = 260  r in [0.928619030, 0.928619586]  norm criterion for mu >= 4.4e-04, small-shift bound to 3.7e-03
+q = 280  r in [0.931156761, 0.931157279]  norm criterion for mu >= 6.1e-04, small-shift bound to 3.5e-03
+q = 300  r in [0.933439517, 0.933440002]  norm criterion for mu >= 7.5e-04, small-shift bound to 3.2e-03
+tightest overlap ratio: 2.561e-01
+VERIFIED: IE-27 holds for every q in 2..300 and every real mu > 0;
+          ||U_q - I||_2 < 1 at every one of these stages.

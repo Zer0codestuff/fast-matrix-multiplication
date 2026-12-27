@@ -19,6 +19,19 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Radau IIA spectral disk through stage 300 and all-stage factor structure (IE-27)](results/radau-iia-spectral-disk-and-factor-structure/README.md).
+  Certifies OpenProblemsInNLA IE-27 (Axelsson-Dravins-Neytcheva Conjecture 1:
+  $\rho((I + \mu L_q^{-1})^{-1}(U_q - I)) \le \|U_q - I\|_2 < 1$ for every real
+  $\mu > 0$) across all 299 consecutive stage numbers $2 \le q \le 300$ with no
+  gaps (extending the prior 66 stages $2..64, 80, 96, 128$) via exact integer
+  sign-change node bracketing, 288-bit fixed-point Crout LU recovery, and a
+  shift-free perturbed Loewner-order certificate (tightest overlap ratio
+  $0.2561 < 1$); and proves four all-stage ($q \ge 2$) algebraic theorems: a
+  hidden strictly upper triangular stochastic matrix $P = -V^{-1}(U_q - I)V$
+  with exact corner pivot $(L_q)_{qq} = q^2$, Hermite-polynomial factor
+  representation with exact checkerboard sign patterns, $\liminf_{q\to\infty}\|U_q - I\|_2 \ge 1$
+  via dyadic Radau weight separation, and a uniform-in-$\mu$ real-eigenvalue
+  bound using only accretivity of $A_q^{-1}$.
 - [Matrix-multiplication-optimal polynomial approximations of the sign function (Simons Problems 6.3, 6.4, and 6.5)](results/simons-63-65-matrix-sign-polynomials/README.md).
   Completely resolves Simons Workshop 2026 Problem 6.4 in the negative for
   every $m \ge 1$ and $\delta \in (0, 1)$ via a universal affine Virial
