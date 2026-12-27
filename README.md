@@ -19,6 +19,31 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Strictly subcubic deterministic backward Schur and QZ at finite precision](results/deterministic-subcubic-nonnormal-schur-and-qz/README.md).
+  Unconditional deterministic backward Schur decomposition for arbitrary complex
+  contractions and QZ decomposition for arbitrary (including singular or zero)
+  complex pencils in strictly subcubic bit work $\widetilde O(n^{2.702})$
+  using pre-2026 matrix multiplication (Alman et al. 2024) and
+  $\widetilde O(n^{73/28 + \eta})$ (e.g. $\widetilde O(n^{2.608})$) using 2026
+  tensor bounds (Amanov, van den Berg and Zuiddam 2026), at $\log^{O(1)}(n/e)$
+  working bits per scalar with no conditioning promise or randomization, via
+  compressed $k$-dimensional subtree-average search with simultaneous recovery,
+  block simultaneous transversality with decoupled martingale signs and 3-of-4
+  monotone planar-curve quadtrees over a balanced binary tree, and exponent-1
+  low-rank circle repair.
+- [Two-term 32/17 upper bound and sharp 373/200 nonradial scalar relaxation barrier for SP-07](results/normal-spectral-matching-scalar-barrier-and-two-term-bound/README.md).
+  Proves $d_\infty(A, B) < (32/17) w(A - B)$ via a two-term elementary radial
+  test and second-order coupled dynamic program ($64,000$ cells, $238$ states),
+  and proves the sharp barrier $373/200 = 1.865 \le C_{\rm sc} < 32/17$ for the
+  full nonradial planar scalar overlap relaxation even restricted to finite
+  trigonometric sums (certified via a 141-radius Bessel ODE and Sonin tail plus
+  exact duality and $\operatorname{sinc}^2$ torus periodization), narrowing the
+  combined relaxation bracket with the companion 1.882 bound to $[1.865, 1.882]$.
+- [The sharp order-three normal spectral matching constant C_3 = sqrt(28/27)](results/normal-spectral-matching-exact-order-three/README.md).
+  Resolves Tang's Question 2 by proving the exact order-three normal spectral
+  matching constant $C_3 = \sqrt{28/27}$ with complete rigidity classification
+  of all extremal pairs and extension to arbitrary-dimension two-value Hall
+  obstructions $\delta \le \sqrt{28/27} \Vert A - B \Vert$.
 - [Elementary half-integer upper bound, tight relaxation sandwich, and exact 2x2 realization for SP-07](results/normal-spectral-matching-tight-sandwich/README.md).
   Improves the universal complex normal spectral matching bound to
   $C_{\rm normal} \le C_w \le 941/500 = 1.882$ via an 11-term elementary
