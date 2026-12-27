@@ -345,6 +345,29 @@ includes a more general rectangular obstruction and checks the older
 rational width-seven tape. Its characteristic exclusions for that tape
 do not apply to the integral formula here.
 
+## Alternative integral certificates for width seven
+
+[@legallydav1dpro on X](https://x.com/legallydav1dpro) supplied two
+alternative certificates. Each uses 22 products and has maximum pole order
+four. Count one entry for each nonzero Laurent coefficient of a factor
+and one raw triple for each choice of three entries in a product before
+collection, including positive degrees.
+
+| Certificate | Entries | Raw triples | Corner products agreeing through degree zero |
+| --- | ---: | ---: | ---: |
+| [Original](corners.json) | 224 | 804 | 11 of 11 |
+| [Sparse replacement for corner 4](alternatives/sparse.json) | 168 | 292 | 0 of 11 |
+| [Termwise patch to corner 4](alternatives/termwise.json) | 224 | 732 | 11 of 11 |
+
+The sparse replacement preserves all eleven leading tensors and the sum
+through degree zero. Products 3 and 8 cancel at $s^{-3}A_{24}B_{31}C_{22}$,
+a coordinate absent from the original products. The termwise patch instead
+replaces products 1 and 5 (one-based) and preserves the specialization
+checked by `verify_family.py`. These counts measure representation size.
+The border rank is unchanged and no runtime claim follows.
+
+## Reproduction
+
 Run from this directory with assertions enabled.
 
 ```sh
@@ -357,3 +380,8 @@ python3 -B verify_family.py
 The first Python script needs only the standard library. The second
 requires SymPy. Both check upper identities. Sections 1 through 5 are a
 mathematical proof of the lower bounds, separate from the computations.
+
+Run `python3 -B verify_alternatives.py` with SymPy to check the counts,
+the individual products and all ordered joins for both alternatives.
+The script also replays the symbolic specialization for the termwise
+patch. It uses a temporary directory and leaves the original data intact.
