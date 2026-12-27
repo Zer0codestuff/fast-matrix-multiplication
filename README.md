@@ -19,6 +19,13 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Deterministic integer determinant, Smith form and Hermite form in soft-O(n^2.687 h)](results/deterministic-integer-smith-adaptive-triangular/README.md).
+  Deterministic $\widetilde O(n^\tau h)$ singularity testing and fixed-prime
+  Smith valuations, plus $\widetilde O(n^{2.687} h)$ signed determinant, full
+  integer Smith invariant factors, reduced massagers, two-way quotient maps,
+  and (via Labahn and Storjohann 2026) square Hermite normal form, eliminating
+  all full-solve banks via adaptive bounded-inverse oracles, geometric
+  promotion and a compressed triangular presentation $S = H^{-1} L$.
 - [Finite two-line transfer, a 1.89 universal upper bound, and a planar speed barrier for SP-07](results/normal-spectral-matching-two-line-and-barrier/README.md).
   Proves $1.0373054176426 < C_{\rm normal} \le C_w \le 1.89$ and $C_w \ge \sqrt{2}$
   for complex normal spectral matching across all finite dimensions, transferring
