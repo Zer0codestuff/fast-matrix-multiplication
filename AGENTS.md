@@ -21,6 +21,8 @@ For the [Schatten norm theorem](astra-research/branches/neon-continuation/SCHATT
 
 For the [bilinear product and error frontier](astra-research/branches/neon-continuation/FRONTIER.md), run `python3 -B astra-research/branches/neon-continuation/frontier.py`. This standard-library replay checks the constants and finite identities. The asymptotic construction is nonuniform.
 
+For the SP-07 upper bound, run `lake exe cache get`, `lake build` and `lake env lean Audit.lean` in `formalization/sp07/`. Run `bash results/normal-spectral-matching-below-one-point-four-nine/replay.sh` from the root for the exact Python checks. The formalization proves an upper bound only.
+
 LARGE-FILES.sha256 lists large local artifacts by repository-relative path. Run `shasum -a 256 -c SHA256SUMS` inside the corresponding local archive to verify its contents. An archive can include partial outputs. A checksum establishes file integrity only.
 
 ## Do not

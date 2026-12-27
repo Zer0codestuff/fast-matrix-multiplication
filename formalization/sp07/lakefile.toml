@@ -1,0 +1,10 @@
+name = "sp07"
+version = "0.1.0"
+defaultTargets = ["Sp07"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "Sp07"

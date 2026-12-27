@@ -1,0 +1,46 @@
+name: Lean SP-07 formalization
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "formalization/sp07/**"
+      - "results/normal-spectral-matching-below-one-point-four-nine/**"
+      - ".github/workflows/lean.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "formalization/sp07/**"
+      - "results/normal-spectral-matching-below-one-point-four-nine/**"
+      - ".github/workflows/lean.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            formalization/sp07
+            results/normal-spectral-matching-below-one-point-four-nine
+      - name: Replay the integer checks and reproduce the Lean certificate
+        run: |
+          bash results/normal-spectral-matching-below-one-point-four-nine/replay.sh
+          python3 -IB formalization/sp07/gen_cert.py
+          git diff --exit-code -- formalization/sp07/Sp07/CertChunks
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1
+        with:
+          lake-package-directory: formalization/sp07
+          use-mathlib-cache: true
+          use-github-cache: false
+          build: true
+          axiom-audit: true
+          axiom-audit-root: Sp07
+      - name: Report the axioms of the matching theorems
+        working-directory: formalization/sp07
+        run: lake env lean Audit.lean

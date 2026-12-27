@@ -27,4 +27,6 @@ More strongly, at threshold $J(E) \le 100000/148999$, the Schur-filtered change-
 - [Full proof, tridiagonal SDP certificate and parity-lattice constructions](PROOF.md)
 - Exact checks: run `bash replay.sh` to verify `SHA256SUMS` and compare `python3 -IB verify.py` byte-for-byte against `verified.txt` (100% stdlib exact integer and rational interval arithmetic certifying all $43,200$ intervals in both forward and reverse elimination with contradiction margin $> 8.99 \times 10^{-6}$, plus Machin enclosures and lattice witnesses; refuses `-O` and `-OO`).
 
-Scope and limits: this improves the operator-norm and $J(E)$ matching constants ($C_{\rm normal} \le 1.48999$), leaving the numerical-radius bound $C_w \le 1.882$ and the lower bound $C_{\rm normal} > 1.0373$ unchanged. The exact all-dimension constant $C_{\rm normal}$ remains open, and the analytic proofs have not been formalized in a proof assistant.
+The [Lean 4 proof](../../formalization/sp07/README.md) establishes the operator-norm and symmetrized-energy upper bounds in Theorem 4. Lean checks the interval certificate in the kernel.
+
+The exact all-dimension constant $C_{\rm normal}$ remains open. The lower bound $C_{\rm normal} > 1.0373$, the numerical-radius bound $C_w \le 1.882$ and the parity-lattice results are outside this formalization.
