@@ -1,0 +1,93 @@
+ok        1  0.21389 log2(19/2) + log2(21/17) < 1
+ok        1  2(1+d)d at d = 1/40
+ok       96  36 <= k <= 131: ratio 51/50
+ok        1  630 = T(35)
+ok    22501  D = r - |I cap K| = |I cap J|
+ok       63  D(K-i+j, K) = 1
+ok        5  H invertible
+ok       39  N(1,n) = 2n (sharp: 2n arcs of a circle)
+ok       39  N(2,n) dominates n ellipses
+ok       36  coefficient bound spot check
+ok    22501  column complement size
+ok     1740  d > mu equivalence
+ok    22501  exact trace product, known upper bound
+ok        1  exponent 0.21389
+ok        1  finite range reaches the tail
+ok        5  honesty: method silent for 4 <= k <= 8
+ok       27  k >= 9: n = k(k+1)/2 - 1 excluded
+ok      261  lambda positive
+ok      399  least k with floor(k^2/4) >= d is ceil(2 sqrt d)
+ok        1  linear gain
+ok        1  log2(10) < 3.322
+ok        1  log2(11/9) < 0.2896
+ok        1  log2(4901) < 12.27
+ok      281  m <= k so that the triangular gauge exists
+ok       60  m(c) <= 1 + sqrt(2c)
+ok       60  m(c) definition
+ok       58  max dim Gr(p,k) = floor(k^2/4)
+ok        5  no zero divisor used
+ok        5  rank D = n (mod p lower bound)
+ok        5  rank E = n (mod p lower bound, n columns)
+ok        1  rational rho consistent
+ok        1  sqrt(0.0408) < 0.202
+ok        1  sqrt(0.05125) < 0.22639
+ok        1  sqrt(2.04) < 1.43
+ok        1  square root loss
+ok       65  strict separation in the diagonal model
+ok        1  tail derivative
+ok        1  tail inequality at n = 4900
+ok       96  threshold arithmetic
+ok       96  threshold below triangular number - 1
+ok      261  transverse norm identity
+ok       96  two formulas for N(M,n)
+ok        1  z = 1/11 data
+ok        1  z = 2/21 data
+Exclusions obtained from Theorem A (T = k(k+1)/2):
+  k     T   every n >= this value needs size >= k+1
+  9    45      44
+ 10    55      54
+ 11    66      65
+ 12    78      77
+ 13    91      90
+ 14   105     104
+ 15   120     119
+ 16   136     135
+ 17   153     152
+ 18   171     166
+ 19   190     185
+ 20   210     205
+ 21   231     226
+ 22   253     248
+ 23   276     271
+ 24   300     295
+ 25   325     320
+ 26   351     346
+ 27   378     367
+ 28   406     395
+ 29   435     424
+ 30   465     454
+ 31   496     485
+ 32   528     517
+ 33   561     550
+ 34   595     584
+ 35   630     619
+Bounds for selected n:
+  n   T(k)>=n+1 bound   new lower   known upper
+  44          9              10            13
+  45         10              10            14
+  54         10              11            15
+  65         11              12            16
+  77         12              13            18
+  90         13              14            19
+ 104         14              15            21
+ 119         15              16            22
+ 152         17              18            25
+ 168         18              19            26
+ 189         19              20            28
+ 371         27              28            39
+ 400         28              29            40
+ 460         30              31            43
+ 500         32              32            45
+ 627         35              36            50
+TOTAL CHECKS 71319
+ALL CHECKS PASSED
