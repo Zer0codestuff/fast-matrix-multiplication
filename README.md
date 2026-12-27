@@ -19,6 +19,16 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Strict polynomial-time improvement for tree tensor network approximation and an SSE barrier](results/tree-tensor-approximation-strict-improvement-and-sse-barrier/README.md).
+  Resolves Simons Workshop 2026 Problem 6.1 on every nontrivial $m$-node tree
+  tensor network (Tensor Train, Tucker, and general trees) via a deterministic
+  polynomial-time pair-contraction algorithm achieving squared-error factor
+  $(m-1) - \lfloor (m-1)/2 \rfloor / (R+1) < m - 1$ (and polynomial-bit rational
+  Jacobi implementation keeping at least half the saving), accompanied by a
+  conditional Small Set Expansion barrier excluding rank-independent
+  improvements $p - \epsilon$ (for indexed stars at all $p \ge 2$ and ordinary
+  unindexed-core Tucker at $p \ge 5$) and a $421 k$-matvec companion HSS
+  recovery theorem for a single unknown sibling level.
 - [Deterministic diagonal separation for Hermitian tridiagonal matrices via a triangular two-particle certificate](results/deterministic-tridiagonal-separation-triangular-certificate/README.md).
   For every Hermitian tridiagonal contraction $A \in \mathbb{C}^{n \times n}$ ($n \ge 2$) and $\delta > 0$, deterministically finds a real dyadic diagonal $0 \le E \le \frac{1}{2} I$ with $\operatorname{gap}(A + \delta E) > \delta / (256 n^4)$ (improving Zhu and Nie's November 2026 $\delta^2 n^{-12}$ bound to linear in $\delta$ and $n^{-4}$), in $O(n L^5)$ bounded-word operations and $O(n L^7)$ bit operations at $O(L)$ bits per scalar via a triangular two-particle restriction, trace-norm pinching, and balanced arrowhead fast Cauchy sums; also proves a one-parameter scalar random tail bound $\Pr\{\operatorname{gap}(A + tX) \le \epsilon\} \le \min(1, 8 n^4 \epsilon / \delta)$ and an exact $3 \times 3$ bandwidth-2 obstruction.
 - [Universal normal spectral matching below 1.49 (below pi/2) and sharp parity-lattice constants for SP-07](results/normal-spectral-matching-below-one-point-four-nine/README.md).
