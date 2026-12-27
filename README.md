@@ -19,6 +19,20 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Sharp critical exponents in every order for classes of generalized doubly nonnegative matrices (MF-15)](results/gdn-critical-exponent-unicyclic-graft-and-scalar-barrier/README.md).
+  Introduces a cycle-free walk comparison lemma for the rational Stieltjes
+  kernel $K_m(A) = A^{m+1}(A + sI)^{-1}$ and proves four sharp all-order
+  results on OpenProblemsInNLA MF-15 (Han-Johnson-Paparella 2017, Question 4.7):
+  (1) exact all-order critical exponent $2n - 4$ (and $2n - 5$ on reducible
+  members) for every $n \ge 3$ on the class of GDN matrices whose irreducible
+  blocks have order $\le 4$, are diagonally symmetrizable, or are unicyclic;
+  (2) all-order reducible-to-irreducible reduction for the rational level form,
+  yielding exact reducible $7 \times 7$ critical exponent $9$ when combined
+  with Ye's order-5 and Lu's Lean-verified order-6 level theorems; (3) exact
+  all-order optimality $T \le 2n - 4$ (sharp at $g = 3$) of Barritz's
+  path-plus-cycle graft construction on its own support; and (4) an all-order
+  counterexample already at $n = 4$ showing that scalar diagonal first-return
+  positivity alone yields no finite critical exponent threshold.
 - [Improved nonadaptive matvec query complexity for HODLR approximation via a two-sided block estimator (RE-03)](results/hodlr-matvec-query-two-sided-estimator/README.md).
   Proves a nonadaptive proper-HODLR upper bound $q_*(n, k, \varepsilon) \le 2 \times 10^{12} \min\{n, kL \log_2 L + kL/\varepsilon^2\}$
   for OpenProblemsInNLA RE-03 (Chen et al., SODA 2025, Problem 1.1), eliminating
