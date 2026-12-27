@@ -19,6 +19,26 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Trace-norm endpoint, all-width diagonal convexity, and two-operator extension for Audenaert's two-row Schatten compression conjecture (MI-01)](results/audenaert-schatten-compression-trace-norm-and-diagonal-convexity/README.md).
+  Settles three major components of Audenaert's 2007 two-row Schatten
+  norm-compression conjecture (OpenProblemsInNLA MI-01): (1) proves the full
+  noncommutative trace-norm endpoint $p = 1$, $\|T\|_1 \ge \|C_1(T)\|_1$, for
+  arbitrary complex $2 \times N$ block matrices and all $N \ge 1$ via a closed-form
+  polar-cancellation dual contraction (upgrading Zhang 2026 Theorem 6.4's
+  weaker $\|C_1(T)\|_2 \le \|T\|_1$ bound and overcoming Audenaert 2008 §2.2's
+  negative-entry obstruction); (2) proves Audenaert 2008 §5's convexity/concavity
+  conjecture for $g_p(B) = \|B^{\circ 1/p}\|_p^p$ on $M_{2, N}(\mathbb{R}_{\ge 0})$
+  for every $N \ge 1$ ($1 \le p \le 2$ convex, $2 \le p < \infty$ concave) via an
+  exact rank-$1$ Daleckii-Krein Hessian reduction, matrix Cauchy-Schwarz,
+  eigenbasis-angle cancellation, and hyperbolic positivity, establishing MI-01
+  for all $1 \le p < \infty$ and all $N \ge 1$ on all unitarily simultaneously
+  diagonalizable $2 \times N$ blocks; (3) combines Theorem 2 with Heinävaara's
+  tracial joint spectral measure theorem (arXiv:2310.03227v1, Theorem 1.4) to
+  prove MI-01 for all $1 \le p < \infty$ on noncommuting two-operator $2 \times N$
+  families $M_1 \otimes X + M_2 \otimes Y$ (generalizing matrix Hanner to all
+  $N$); and (4) establishes a Sion minimax signed dual-lifting equivalence for
+  $1 \le p \le 2$ together with concrete counterexamples ruling out four
+  intermediate proof routes.
 - [Infinite mean condition number for tensor decomposition in perfect formats, bounded ranks, and mode-splitting regimes (TR-05)](results/tensor-mean-condition-number-perfect-and-bounded-rank/README.md).
   Proves the Beltrán-Breiding-Vannieuwenhoven (FoCM 2023) divergence
   conjecture $\mathbb{E}_\mu[\kappa(A)] = \infty$ without their smaller-format
