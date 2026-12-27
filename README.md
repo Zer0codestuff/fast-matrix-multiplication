@@ -19,6 +19,21 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Sharp large-p asymptotics and noncommutative lower bounds for Schatten-norm Hlawka constants (MI-25)](results/schatten-hlawka-large-p-asymptotics-and-noncommutative-separation/README.md).
+  Determines the exact large-$p$ leading behavior of the dimension-independent
+  Schatten-norm Hlawka constant $C_p$ for arbitrary noncommuting complex
+  matrices (OpenProblemsInNLA MI-25; Audenaert and Kittaneh 2012, §8.2,
+  Problem 7): proves $C_p \le p/(3\ln 2) + 34\sqrt{p}$ for all $p \ge 2$ and
+  $C_p \ge K_p \ge p/(3\ln 2) - (\ln p)/4 - 1$ for all $p \ge 8$, establishing
+  $\lim_{p\to\infty} C_p / p = 1/(3\ln 2)$ and $\lim_{p\to\infty} C_p / K_p = 1$
+  via Hermitian doubling, Audenaert's trace inequality, a smooth spectral-cutoff
+  opposite-sign bound, operator convexity of $u^q$, and a three-vertex harmonic
+  balance; narrows the $p \to 1^+$ blow-up to
+  $\frac{2}{3 s(\ln(1/s) + 2)} \le C_p \le \frac{2p}{p-1}$ ($s = p - 1 \in (0, 2/3]$);
+  and proves strict noncommutative separation
+  $C_p \ge \frac{2}{6 - \sqrt{6}\,2^{1/p}} > 1 = K_p$ for all
+  $1 < p < \frac{2\ln 2}{\ln(8/3)} \approx 1.4134$ via a threefold-symmetric
+  rank-one complex $2 \times 2$ triple.
 - [Symmetric square-root upper bounds, improved rank-3 lower bounds, and structural barriers for TR-03 (Simons Workshop 2026 Problem 4.7)](results/volume-sampling-worst-spectrum-symmetric-root-and-rank3-bounds/README.md).
   Closes the strongly unbalanced upper-bound regime $n - k \ll k$ left open by
   Holden (14 September 2026) on OpenProblemsInNLA TR-03 / Simons Problem 4.7 by
