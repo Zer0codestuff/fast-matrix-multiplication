@@ -57,7 +57,7 @@ $$
 $$
 is the mean of $(F(z)^*F(z)+q_i I)^{-1}$ over $z^d=\zeta$, $F(z)=Y-rzI$. Indeed the twisted shift has orthonormal columns of modes $(1,z,\ldots,z^{d-1})/\sqrt d$ by the geometric series, and block zero of the inverse is the inverse Schur complement. This includes $d=1,2$.
 
-**Choice of radius.** Fix a power of two $m\ge 2$ and an interval $[63s/4,65s/4]$ with $H^{-4}\le s\le2$. At the cost of polylogarithmically many order-$N$ operations one can choose a dyadic $r$ in this interval such that simultaneously for all $i$ the entire block $C_m$ is within $W^{-2}$ of rank
+**Choice of radius.** Fix a power of two $2\le m\le\max(2,N)$ and an interval $[63s/4,65s/4]$ where $s$ is a dyadic rational of $O(L)$ bits with $H^{-4}\le s\le2$. At the cost of polylogarithmically many order-$N$ operations one can choose a dyadic $r$ in this interval such that simultaneously for all $i$ the entire block $C_m$ is within $W^{-2}$ of rank
 $$
  b=\min\{N,\lceil 10^6(p+1)^6 N/m\rceil\}.
 $$
