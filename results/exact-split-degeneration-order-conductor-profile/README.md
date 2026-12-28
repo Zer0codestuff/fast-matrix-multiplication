@@ -1,0 +1,12 @@
+# Exact split degeneration order, conductor profiles and the finite-field frontier
+
+28 December 2026. **Unified theorem.** For a finite commutative unital algebra admitting a split minimal-border-rank degeneration, the exact optimal degeneration order is the smallest conductor exponent of a split DVR order smoothing its algebra. It is independent of the number of multiplication inputs. The conductor characterization also holds for sharp equal-action tensors without an invertible slice. Every smoothing's complete Smith valuation profile is bounded below by the intrinsic weighted radical-power filtration.
+
+For every finite monomial quotient with downset Δ in every characteristic, define w_F(d)=d over infinite fields and w_F(d)=Σ_{j≥0} floor(d/Q^j) over the finite field F of size Q. The optimal sorted profile is exactly the list Σ_i w_F(α_i), α in Δ, and the optimal degeneration order of every iterated multiplication tensor is its maximum. In particular a split cyclic truncation over F_Q of length n has order Σ_j floor((n−1)/Q^j), rather than n−1. For polynomial-in-one-matrix normalized slices the split rank-n degeneration exists precisely when the generating matrix splits over F, and the exact order is w_F(maximal Jordan size−1). In characteristic zero the cyclic class has strict error degree at most one, so error degree and order separate by an unbounded factor.
+
+The finite-field theorem is about polynomial summands over the original field, not geometric border rank after base extension or a pointwise finite-field limit. The universal profile inequality and conductor equivalence do not assert that every smoothable algebra attains its lower profile or a polynomial upper bound in all tensor formats. The known qualitative smoothability/propagation theory, Newton distraction and p-orderings are credited; no new ordinary MM exponent or hardware claim.
+
+* [Characteristic-zero nilpotent-order lower and exact monomial/Jordan cases](characteristic-zero-order/README.md).
+* [General conductor equivalence, all-arity theorem, exact finite-field weighted profile](conductor-and-finite-fields/README.md).
+
+Both proofs passed independent hostile review and exact reproduction. The two checkers verify 29,600 and 184,200 declared exact controls respectively, including actual polynomial term coefficients, complete valuation divisibility, Newton matrices, adjugates and higher-arity tensor identities. Run `bash replay_all.sh` to reproduce both.
