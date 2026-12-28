@@ -1,0 +1,10 @@
+name = "binary_matroid"
+version = "0.1.0"
+defaultTargets = ["BinaryMatroid"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "BinaryMatroid"
