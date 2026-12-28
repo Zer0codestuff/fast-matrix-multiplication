@@ -1,0 +1,106 @@
+# Near-matrix-multiplication generic tensor decomposition beyond the three-halves barrier
+
+**Theorem (28 December 2026).** Over characteristic zero (stated for complex tensors), let p>=q>=5 with q odd, and let T have format p x n x n and generic rank r. There is a deterministic algorithm, using only linear algebra and one simple-spectrum eigenproblem of order r, that exactly recovers the unique generic CP decomposition when
+
+    r <= R_q(n) := R0 floor(n/N0) + (n mod N0),
+
+where (q,N0,R0)=(5,10,16) or (7,10,17), and for every odd q=2h+1>=9,
+
+    N0=h(h+1)+1,   R0=(2h+1)h.
+
+The five- and seven-slice asymptotic thresholds are respectively 8n/5-O(1) and 17n/10-O(1); for all higher odd q the leading threshold is (2h+1)h/[h(h+1)+1], only O(1/q²) below the capacity (2h+1)/(h+1) of the standard middle Koszul flattening. For each fixed q the pre-eigenproblem field work is O_q(p n^gamma) for any admitted MM exponent gamma (in fact O_q(n^gamma) for the first q slices). Alternatively a compact root-indexed exact output, with roots counted separately, takes O_q~(p n^gamma) expected field work using only a standard Las Vegas cyclic vector. Dependence on q is at most 2^{O(q)} in the pre-root bound. The proof uses a new inverse-wedge prolongation followed by a symmetric one-step prolongation, not the existing Kothari–Moitra–Wein coordinate-section and degree-two rank-one extraction. The full rank certificates and generic uniqueness hold against arbitrary competing minimum decompositions. No ordinary MM exponent, numerical stability, finite-word, or worst-case tensor-decomposition claim.
+
+The theorem concerns a promised *generic* rank; input r may be learned on the range by dividing the Koszul rank by its one-term rank. The [strict](../strict-four-slices/README.md) and [saturated](../saturated-four-slices/README.md) four-slice results cover smaller ranks, but are not used in this proof. Generic algebraic rank and border rank coincide on this chart by the same flattening certificate.
+
+## 1. Recover the whole first-and-second latent span, not a coordinate section
+
+Write T=Σ_{l=1}^r a_l⊗b_l⊗c_l with a_l in A=C^q and b_l,c_l in B,C=C^n. Initially restrict to the first q slices when p>q. Let h=(q−1)/2, D=binom(q,h)=binom(q,h+1), d=binom(q−1,h). Use the classical middle Koszul flattening
+
+    M_T : Λ^h A⊗C* -> Λ^{h+1} A⊗B,
+    M_T=Σ (w -> a_l wedge w) ⊗ (b_l c_l^T).
+
+For nonzero a, a wedge Λ^h A is a d-dimensional subspace, and the row space of the wedge operator is isomorphic under perfect exterior pairing to that same subspace (the pairing Λ^h A × Λ^{h+1} A -> Λ^q A). Thus if on BOTH physical sides the r subspaces
+
+    (a_l wedge Λ^h A)⊗b_l,   (a_l wedge Λ^h A)⊗c_l
+
+are in direct sum, M_T has rank rd and its column space U is exactly their first direct sum. This follows by factoring each rank-d operator through its independent column/row basis and observing the common block diagonal d×d factors invertible. This rank certifies r even for border rank, since each rank-one summand contributes rank at most d and the rank≤(r−1)d determinantal condition is closed.
+
+For an arbitrary z in A⊗B, define its wedge with w in Λ^h A by linear extension in the first factor. Compute the inverse-wedge space
+
+    L := { z in A⊗B : z wedge w is in U for all w in Λ^h A }.
+
+This is a linear system: take a basis of U's annihilator, pair it with the wedge of z by each coordinate exterior basis vector. It contains every a_l⊗b_l. The direct-sum property of the wedge images implies those r vectors are independent: any linear relation would give a relation in the direct sum for each w, and each summand is nonzero for some w. We establish generic equality
+
+    L = span{a_l⊗b_l : l=1,...,r}                         (1)
+
+on R_q(n). This differs fundamentally from the KMW method: no intersection with a single sparse coordinate section, no truncation of the a_l vectors, and no separate left/right component matching. The generic conditions are ordinary rank conditions on rational local charts for the annihilator of U; a single exact witness with rank rd and dim L=r proves genericity. The lower bound dim L>=r holds everywhere on the direct-sum chart, so the minimal-nullity property is open.
+
+## 2. Analytic all-size witness near full middle-flattening capacity
+
+For q=2h+1, take t=h (more generally 1<=t<=h), N0=(h+1)t+1 and R0=q t. Identify B* with univariate polynomials of degree at most N0−1, and fix q distinct rational numbers α_i. Let V_i⊂B be spanned by evaluation of derivatives of orders 0,...,t−1 at α_i. Its annihilator is exactly the polynomials divisible by (x−α_i)^t (ordinary derivative evaluation, characteristic zero). Each V_i has dimension t. Choose the t planted terms with label i to have a=e_i and b a basis of V_i.
+
+For each exterior coordinate T⊂[q], |T|=h+1, the subspace U in that coordinate is precisely Σ_{i∈T} V_i. The sum is direct: its annihilator is precisely the one-dimensional space generated by
+
+    F_T(x)=Π_{i∈T}(x−α_i)^t,
+
+by divisibility and total degree (h+1)t=N0−1. Therefore all individual wedge images are in direct sum; equivalently each label i contributes d exterior coordinates. For z=Σ e_i⊗z_i, its exterior test by e_S has in exterior coordinate T=S∪{i} only the unique coefficient ±z_i; hence the entire set of tests says exactly
+
+    z_i ∈ intersection_{T contains i, |T|=h+1} Σ_{j∈T} V_j.
+
+We show this intersection is V_i. Its annihilator is the span of the F_T containing i. Factor out (x−α_i)^t. The remaining polynomials are products of h distinct t-th powers, chosen from the 2h nodes other than i. Their span is ALL polynomials of degree<=ht. To prove this, fix h nodes J among those 2h. For each j∈J keep J\{j} and vary the replacement over j and the h outside nodes. The resulting h+1 distinct t-th powers of linear polynomials span all polynomials of degree<=t: their coefficient matrices are scaled Vandermonde matrices (the binomial coefficients are all nonzero), and t<=h. Consequently the span in question contains
+
+    [Π_{u∈J\{j}}(x−α_u)^t] · C[x]_{<=t}
+
+for each j∈J. Modulo F_J, the images of these spaces independently cover the t-dimensional residue space at each node of J: the prefactor is invertible modulo (x−α_j)^t and vanishes modulo every other factor. By polynomial CRT their sum covers all residues modulo F_J, and they also contain F_J itself. This proves full span and hence the intersection claim. Thus (1) holds with dimension R0. This witness has no random or finite-size extrapolation.
+
+For q=5 and q=7, the better fixed bases (N0,R0)=(10,16),(10,17) are verified exactly over F_10007 by the attached literal fixture. It checks full direct-sum rank of these wedge images (equivalently W columns generated by all exterior tests), and the actual inverse-wedge system has nullity R0. These nonzero rank minors lift to the identical rational input; direct-sum rank cannot exceed R0 d, and dim L≥R0 over Q on that rank chart. Modular independence and maximal rank of the constraint system thus yield (1) over Q. A distinct compatible choice of c factors yields the full M_T rank in Section 1. The proof needs the two finite bases only for these fixed q, not an extrapolation in q.
+
+For arbitrary n tile disjoint physical-coordinate copies of the given base N0 and fill the remaining coordinates with singleton bases having one term. On a singleton with a≠0 the wedge span condition (1) holds: for v independent of a choose h wedge directions avoiding the plane span(a,v); its wedge is not divisible by a. All U spaces and all inverse-wedge conditions split across these physical coordinate blocks, so direct sum preserves both properties. The resulting R_q(n) terms form a witness at that rank. For smaller r delete terms: direct-sum rank persists; its inverse-wedge space is contained in the original L. Writing z in the original independent basis a_l⊗b_l, any deleted term must have zero coefficient because the exterior tests are in the remaining direct sum and the deleted wedge image is nonzero for some test. This proves (1) for every smaller rank. The same witness with c in lieu of b gives the row-side condition. Since the property depends polynomially (or rationally on nonzero-minor charts) on the component data, the nonempty opens for the two sides and later generic conditions intersect in the irreducible parameter space. It is not necessary to use the same special witness for all conditions.
+
+## 3. Symmetric prolongation converts L into an ordinary eigenproblem
+
+For q>=4 and n>=2, the following separate all-size generic rank property holds for r<=2n:
+
+    the subspaces (a_l wedge A)⊗b_l in Λ² A⊗B are in direct sum. (2)
+
+Here is a witness for r=2n, whose subsets suffice. Decompose A=A1⊕A2⊕Arest with A1,A2 two-dimensional. In group 1 use a_i=(1,x_i) in A1, with distinct x_i, and b_i=e_i. In group 2 use a'_j=(1,y_j) in A2, with y_j the distinct eigenvalues of the n-cycle permutation L0 on B, and b'_j an eigenbasis of L0 so L0 b'_j=y_j b'_j. On Λ² A1 and Λ² A2 the indicated group contributions are independent because each physical b group is a basis. For every extra Arest coordinate, A1∧Arest and A2∧Arest sectors are distinct and each same-group sum is direct. In the only shared sector A1∧A2⊗B represent a group-1 contribution as a 2×2 array of B-vectors
+
+    [ ξ      ζ
+      Xξ     Xζ ],
+
+where X=diag(x_i). The group-2 subspace (up to irrelevant sign) consists exactly of arrays whose second column equals L0 applied entrywise to the first, since b'_j is an eigenbasis. Therefore their intersection requires ζ=L0ξ and Xζ=L0 Xξ, i.e. (XL0−L0X)ξ=0. This commutator is an invertible weighted cycle, since each adjacent difference of distinct x_i is nonzero (n>=2). Hence the intersection is zero. Within each group the individual physical basis already gives directness, proving (2). This witness may use algebraic entries; nonzero minors imply a characteristic-zero generic open, including rational data. The argument can extend to more disjoint 2D A summands, but only two are needed here. Our tensor decomposition ranks satisfy r<=2n. For n=1 the promised rank<=1 is trivial.
+
+Given L from (1), compute the symmetric prolongation
+
+    S = (A⊗L) ∩ (Sym² A⊗B) ⊂ A⊗A⊗B.
+
+An element of A⊗L is uniquely Σ_l v_l⊗a_l⊗b_l. It is symmetric in its two A slots iff Σ_l(v_l∧a_l)⊗b_l=0. By (2) this holds exactly when every v_l is proportional to a_l. Therefore
+
+    S = span{a_l⊗a_l⊗b_l}, dim S=r.                     (3)
+
+Let π_i:S→L be contraction of the first A slot with coordinate i. Generically all a_{l,1} nonzero and the ratios λ_l=a_{l,2}/a_{l,1} distinct. Then π_1 is an isomorphism by (3), and E=π_2 π_1^{-1} is an endomorphism of L with simple spectrum and eigenlines exactly a_l⊗b_l. All preceding operations are ordinary *linear* systems; the final eigenproblem is one r×r matrix. No JLV quadratic-sized rank-one span eigensolver or wedge-pair matrix is needed. The eigenlines give the rank-one matrices a_l⊗b_l; expand the original flattening A⊗B versus C in this independent basis to solve the c_l. Rank-one splitting of each a_l⊗b_l is elementary and arbitrary scaling is absorbed into c_l.
+
+This establishes **uniqueness against every competitor**, not just generic alternative factors: any decomposition into r terms must have each Koszul contribution maximally ranked and the two families of images direct, else rank(M_T)<rd. Every competitor's a'⊗b' must belong to L by the inverse-wedge condition. Its nonzero square lift a'⊗a'⊗b' is in S, so a'_1 cannot be zero since π_1 is injective. The image of this lift by π_1 is an eigenvector of E of eigenvalue a'_2/a'_1. By simple spectrum every competing rank-one line is one of the true lines, and the competitor must use each line once by rank additivity. The coefficients in C then coincide by independence. Genericity of all chart conditions follows from irreducibility as in Section 2; no generic-identifiability theorem is being assumed to extract the terms.
+
+## 4. Arithmetic and extra slices
+
+Take any admitted exact MM exponent gamma>2 (or use the usual infimum convention with an arbitrarily small exponent slack). For fixed q, M_T has dimension Dn, its rank and annihilator computed by exact fast elimination. The inverse-wedge constraints have at most D²n rows and qn columns, and the symmetry system at most binom(q,2)n rows and qr columns. Solve for L and S and form E: all cost O_q(n^gamma) field operations via rectangular padding/elimination; dependence on q is bounded by 2^{O(q)} including straightforward assembly, since D<=2^q. The input may be rectangular in the two large modes too, but we claim only the equal n case.
+
+For p>q, extra tensor slices each belong to the rank-one span of the recovered b_l c_l^T. Their scalar coefficients can be found from only the first two b coordinates times all c coordinates. The 2n×r matrix of columns (b_{l,1},b_{l,2})⊗c_l is generically independent since r<=2n: an explicit witness chooses distinct standard coordinate pairs in C²×C^n. On the true generic chart, solving each extra coefficient in this chart costs O(n^gamma) using the known eigenvectors. For uniqueness any competing decomposition of the full tensor restricts to a minimum decomposition of the first q slices (none can vanish), which fixes those rank-one physical lines by Section 3; extra coefficients are uniquely determined in the same full column rank chart.
+
+For a compact exact output without expanding any roots, choose a cyclic vector v of E (simple spectrum) and build its Krylov basis K=[v,Ev,...,E^{r−1}v] in O~(n^gamma) operations by doubling, checking invertibility. A Las Vegas finite-grid choice succeeds with constant probability: determinant is product of the r independent linear spectral coordinates times nonzero constant, so a grid of size≥2r suffices. Compute f monic characteristic polynomial from K^{-1}E^r v. Let Lmat be the qn×r physical basis of L and R the r×n input coefficient matrix in this basis (T flattened as Lmat R). For a root λ of f, the summand (viewed as an (A⊗B)-by-C matrix) is
+
+    Lmat K c(λ) ℓ(λ) K^{-1} R / f'(λ),
+
+where c(λ) is the degree<r coefficient vector of f(x)/(x−λ), and ℓ(λ)=(1,λ,...,λ^{r−1}). This is the ordinary companion spectral projector, of rank one by the simple spectrum; its first factor reshapes to rank one in A×B. It is one compact root-indexed family of CP summands.
+
+For the additional slices, write P1 for the n×r map that contracts Lmat on A coordinate 1. For a polynomial g_s of degree<r the extra physical slice is P1 g_s(E) R, where g_s(λ_l) is its a coefficient relative to the first a coordinate. This follows from the spectral projector formula and the unique interpolation on r distinct eigenvalues. Compute the unknown polynomial coefficients without accessing roots: for physical rows 1 and 2, build the r×r Krylov row stacks [u;u E;...;u E^{r−1}], u the row of P1 (again doubling), then multiply each by R. Stacking the two transposes gives a 2n×r linear coefficient matrix for g. It has full column rank because after the invertible spectral Vandermonde change of variables it is precisely the independent 2n×r chart above, with nonzero scaling from a_{l,1}. A single factorization of this matrix allows each additional slice to determine g_s from its first two rows. All work O~(p n^gamma). Exact compact output evaluates g_s at λ for the extra coefficients multiplying the first A coordinate of the root-indexed rank-one factor; explicit univariate roots are counted separately. The deterministic bound without this optional compact format is pre-eigenproblem plus ordinary linear algebra given one simple eigenbasis. No asymptotic bit cost for algebraic-number root extraction is asserted.
+
+## 5. Strongest equal-scope comparator and exact checks
+
+Koiran SODA 2025/arXiv:2404.07801v2 gives generic algorithmic decomposition through 4n/3 for p>=4. Kothari–Moitra–Wein arXiv:2411.14344v2 Theorems 2.7–2.8 gives the generic range r <= (2−8/q)n−q³/4 at balanced dimensions and odd q sufficiently large (q>=18 in its stated theorem), and O(n)-rank for all constant-degree rank-additive flattening methods. Their actual check N in Definition 2.6 for q=5,h=2 has 7n rows and 5r columns, hence cannot have full-column-rank for r>7n/5; for q=7,h=3 it has (35−4)n rows and (20−1)r columns, hence cannot have full-column-rank for r>31n/19<1.7n. They use a single coordinate-section extraction followed by JLV rank-one span recovery. Our whole-span inverse-wedge and one-step symmetric prolongation are different and avoid both limitations. We credit their Koszul flattening rank-additivity framework, not the new extraction. Domanov–De Lathauwer algebraic CP methods arXiv:1312.2848 and 1501.07251 use higher compound matrices or full-column-factor assumptions and give no same fixed-q generic linear-overcomplete near-MM guarantee; classical Kruskal bounded by n+(q−2)/2. Classical geometric identifiability results, including Chiantini–Ottaviani–Vannieuwenhoven arXiv:1403.4157 for bounded ambient sizes, may already establish uniqueness in much larger ranges; our novelty is the algebraic recovery and work bound, not bare geometric identifiability.
+
+Direct 2025–26 arXiv and GitHub searches for generic overcomplete reconstruction, fixed small mode, Koszul prolongation, and recovering rank-one subspaces identified no equal-scope pre-root near-MM algorithm. Recent December 2026 Tensor Decomposition Beyond the Spectral Threshold (arXiv:2612.07768) concerns random symmetric components and a different model. This is a bounded novelty search, not an absolute priority statement. The algorithm asymptotically reaches closer to capacity for fixed higher q than the stated KMW generic guarantee; it does not exceed their asymptotic 2n large-q limit and makes no claim beyond 2n. For q growing, the exponential q factor is explicit. No hardware claim.
+
+Exact fixture checks both fixed q=5,7 base witnesses via the literal Koszul map and direct-sum ranks, actual inverse-wedge linear systems, symmetric prolongation, actual eigenline/coefficient recovery and every reconstructed tensor entry; also verifies the elementary polynomial CRT witnesses across multiple h and exact cycle-commutator full-rank controls. These finite checks support exact rank certificates; the all-size proofs are the analytic derivations above.
+
