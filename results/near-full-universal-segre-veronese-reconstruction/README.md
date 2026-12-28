@@ -1,0 +1,14 @@
+# Near-full generic planted subspace recovery for every fixed nontrivial Segre–Veronese format
+
+28 December 2026. **Unified theorem.** Over C, fix a finite degree vector h=(h_1,...,h_k), all h_j>=1, excluding the single degree-one embedding of an entire vector space. In V=⊗_j Sym^{h_j}(C^{N_j}), let M=dim V. For every fixed ε>0 and sufficiently large factor dimensions, every 0<=s<=R<=(1−ε)M, a generic R-plane spanned by s pure power-tuples and R−s independent unconstrained vectors contains exactly the s planted projective points. A deterministic exact field-arithmetic algorithm recovers all points, including unknown s and s=0, in polynomial work for fixed format degrees and slack, with one simple-spectrum eigenproblem or a compact root-indexed exact output. The certificate uses degree bounds independent of the growing dimensions.
+
+The symmetric and partially symmetric even-order tensor decomposition consequences reach every fixed fraction below the entire middle catalecticant dimension, with uniqueness even among ordinary minimum-length CP competitors. For symmetric quartics this reaches every leading rank coefficient below .5 N², rather than the smaller conjectural coefficient for the specific Shi–Lindberg–Kileel moment-extension method; no claim to solve that specific conjecture. For nonsymmetric grouped tensors the independent opposite bank must have sufficient dimension. The general recovery proof uses actual multigraded Macaulay quotients, not a practical near-MM or numerical robustness claim. Prior JLV, DWW, GKT, SLK, LMR and the public Segre matrix proof are credited in the components. No new ordinary MM exponent, generic rank beyond full flattenings, or worst-case arbitrary input guarantee.
+
+## Proofs and exact fixtures
+
+1. [Even symmetric catalecticant reconstruction](even-symmetric/README.md): explicit constant saturation gap, deterministic root-indexed weights, ordinary CP uniqueness.
+2. [Symmetric all-planted-count nuisance recovery](symmetric-nuisance/README.md): exact weighted edge witness and support elimination.
+3. [Higher multidegree Segre–Veronese reconstruction](higher-multidegree/README.md): all h_j>=2, mixed true nuisance, corrected multigraded pivot relations and uniform quotients.
+4. [Universal mixed-degree recovery](all-mixed-degrees/README.md): coordinate-slice reduction for every remaining degree-one part, with the independently established Segre matrix anchor. This is the broadest theorem.
+
+Every source proof was independently hostile-reviewed and exact fixtures reproduced; the finite controls test the actual ideal pairings, quotient dimensions, physical multiplication maps, recovered lines, and complete moment identities, not substitute for the symbolic proofs. From this directory use `bash replay_all.sh` to replay the four independent verifiers.
