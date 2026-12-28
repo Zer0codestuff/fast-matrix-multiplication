@@ -1,0 +1,126 @@
+{
+  "block": [
+    {
+      "all_other_factors_psd": true,
+      "ambient": 40,
+      "exact_same_gram": true,
+      "labels": [
+        2
+      ],
+      "non_psd_guards": 1,
+      "perfect_square_control": false
+    },
+    {
+      "all_other_factors_psd": true,
+      "ambient": 76,
+      "exact_same_gram": true,
+      "labels": [
+        2,
+        5
+      ],
+      "non_psd_guards": 2,
+      "perfect_square_control": false
+    },
+    {
+      "all_other_factors_psd": true,
+      "ambient": 112,
+      "exact_same_gram": true,
+      "labels": [
+        2,
+        5,
+        13
+      ],
+      "non_psd_guards": 3,
+      "perfect_square_control": false
+    },
+    {
+      "all_other_factors_psd": true,
+      "ambient": 40,
+      "exact_same_gram": true,
+      "labels": [
+        4
+      ],
+      "non_psd_guards": 0,
+      "perfect_square_control": true
+    }
+  ],
+  "checks": {
+    "actual_base_root_holonomy": 7,
+    "actual_base_square_holonomy": 7,
+    "actual_block_full_same_gram": 544164,
+    "actual_block_orthogonal_products": 567,
+    "actual_doubled_walk": 17,
+    "actual_edge_operator_identities": 189,
+    "actual_edge_orthogonality": 810,
+    "actual_full_integer_gram": 1086804,
+    "actual_guard_positive_or_negative": 7,
+    "actual_non_diagonal_face_transport": 126,
+    "actual_rational_pre_guard_psd": 1327,
+    "actual_rational_root_operator": 7,
+    "cap_closure": 17,
+    "exact_factor_count": 4,
+    "exact_graph_counts": 8,
+    "guard_exact_uniform_sign": 10,
+    "guard_exact_weight_interval": 10,
+    "literal_face_squareclass": 306,
+    "physical_rank_one": 1894,
+    "triangle_rational_coefficient": 306
+  },
+  "scalar": [
+    {
+      "edges": 27,
+      "faces": 18,
+      "gram_nonzeros": 13251,
+      "integer_gram_sha256": "9c1d52be47000184b083ba36b0c519525c6d30c66750305b82e54d4d76888452",
+      "order": 191,
+      "primes": [
+        2
+      ],
+      "scale": 16,
+      "vertices": 10
+    },
+    {
+      "edges": 54,
+      "faces": 36,
+      "gram_nonzeros": 30199,
+      "integer_gram_sha256": "0043e0c27e788749d7ab1269a691b55322e61f5be73af50a89a069859e868ddf",
+      "order": 381,
+      "primes": [
+        2,
+        3
+      ],
+      "scale": 96,
+      "vertices": 19
+    },
+    {
+      "edges": 81,
+      "faces": 54,
+      "gram_nonzeros": 50845,
+      "integer_gram_sha256": "c6b12f3fb8d96fd36ed15602c3df0a1ef637156b66babb36e3429f2fd88e451e",
+      "order": 571,
+      "primes": [
+        2,
+        3,
+        5
+      ],
+      "scale": 1440,
+      "vertices": 28
+    },
+    {
+      "edges": 108,
+      "faces": 72,
+      "gram_nonzeros": 75189,
+      "integer_gram_sha256": "dad24356198c56e6927a17fb6f2d22d174822df48399ca1edfd94f445ff24345",
+      "order": 761,
+      "primes": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "scale": 30240,
+      "vertices": 37
+    }
+  ],
+  "total_checks": 1636587
+}
