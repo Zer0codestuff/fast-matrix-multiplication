@@ -114,3 +114,44 @@ run_cmd
 #print axioms SecantDegree.fmt222_no_eq_2_2
 #print axioms SecantDegree.minor222_ne_zero
 #print axioms SecantDegree.minor222_equation
+
+-- TwoBank
+#print axioms SecantDegree.omit_bank
+#print axioms SecantDegree.project_two_bank
+#print axioms SecantDegree.two_bank_tail_average
+#print axioms SecantDegree.two_bank_grow
+#print axioms SecantDegree.two_bank_cluster
+#print axioms SecantDegree.two_bank_heights
+#print axioms SecantDegree.two_bank_bounded
+#print axioms SecantDegree.two_bank_cover
+#print axioms SecantDegree.three_tensor_sixteen
+
+-- Width
+#print axioms SecantDegree.swap_mem_cells
+#print axioms SecantDegree.parity_mul
+#print axioms SecantDegree.parity_swap
+#print axioms SecantDegree.alternating_test
+#print axioms SecantDegree.bank_mul
+#print axioms SecantDegree.three_width
+
+-- ShortBank
+#print axioms SecantDegree.short_bank_dichotomy
+#print axioms SecantDegree.short_bank_bound
+
+-- SubDense
+#print axioms SecantDegree.short_height_bounds
+#print axioms SecantDegree.three_width_arithmetic
+#print axioms SecantDegree.subdense_height_bound
+#print axioms SecantDegree.subdense_block_bound
+#print axioms SecantDegree.subdense_project_zero
+#print axioms SecantDegree.subdense_artinian
+#print axioms SecantDegree.block_charge
+#print axioms SecantDegree.harmonic_sum_bound
+#print axioms SecantDegree.sixth_sum_bound
+#print axioms SecantDegree.label_budget_bound
+#print axioms SecantDegree.subdense_cover
+#print axioms SecantDegree.subdense_witness_sum
+#print axioms SecantDegree.subdense_witness
+#print axioms SecantDegree.subdense_no_equation_sum
+#print axioms SecantDegree.subdense_no_equation
+#print axioms SecantDegree.subdense_six_fifths
