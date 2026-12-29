@@ -1,7 +1,43 @@
 # Degree barriers for secant varieties of tensors
 
-This Lean 4 project proves the [universal barrier at fa7992888](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/fa7992888f3463095e5e03c3f8ccc93264b90a57/results/universal-secant-equation-degree-barrier/README.md) and the bounds in Sections 1 to 3 of the [sub-dense result at 09fd672ae](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/09fd672ae/results/subdense-secant-equation-degree-and-linear-rank-barrier/README.md).
-All results are unconditional over the complex numbers. In particular, Section 3 has **no external branching hypothesis**. The project re-exports the theorems from [`SecantDegree.lean`](SecantDegree.lean).
+This Lean 4 project contains two libraries sharing one Mathlib build:
+
+1. [`SecantDegree.lean`](SecantDegree.lean) (98 audited theorems, 100% unconditional): proves the [universal barrier at fa7992888](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/fa7992888f3463095e5e03c3f8ccc93264b90a57/results/universal-secant-equation-degree-barrier/README.md) and the bounds in Sections 1 to 3 of the [sub-dense result at 09fd672ae](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/09fd672ae/results/subdense-secant-equation-degree-and-linear-rank-barrier/README.md).
+2. [`SecantThreshold.lean`](SecantThreshold.lean) (20 modules, 102 audited theorems): formalizes the [exact fixed linear rank threshold at 94b5b798f](https://github.com/Zer0codestuff/fast-matrix-multiplication/tree/94b5b798f/results/fixed-linear-rank-secant-equation-threshold). All finitary, algebraic, analytic, and combinatorial cores (Sections 1, 5, 6, 8, and the algebraic identities of Sections 2 and 4) are proved unconditionally; the full phase transition (`fixed_linear_rank_threshold`) and exact dimension-3 characterization (`dim_three_exact`) take explicit narrow Lean hypotheses (`SpectralDeFinettiLimit` and `StrassenDivisibility`) with zero `sorry` and zero custom axioms.
+
+## Exact 2d fixed linear rank threshold (`SecantThreshold`)
+
+All names below live in namespace `SecantThreshold`.
+
+* **Section 5 skew-matrix rank inequality (unconditional):** `generic_pencil`, `maximal_compression`, `prefix_bound` (Eq. 12), `greedy_rows`, `principal_invertible`, `weighted_skew_rank` (Eq. 13), `extended_cap` (Eq. 11), `remove_aux`, and `Realization.truncation_witness` prove that any pointwise realization of Eq. (9) yields a finite exterior witness of odd weight strictly above `1 / (2 + eta)`.
+* **Section 1 potential reduction and gradient estimate (unconditional):** `potential_cap`, `uniform_tail`, `State.telescope`, `State.zero_profile_step`, `W_no_equation`, `double_limit`, `above_two`, `pure_budget`, `pure_power_limsup`, and `gradient_estimate` (Eq. 3).
+* **Sections 2 and 4 algebraic cores (unconditional):** `star_square` (Eq. 7 in any ring), `sector_unique`, `whole_pair_count`, and `split_conjugation` (exact two-stage split-pair conjugation identity).
+* **Section 6 Koszul CAR construction (unconditional):** `Koszul.car`, `Koszul.commutator`, `Koszul.square_full`, `Koszul.Packing.equation`, and `below_two` construct explicit nonzero `MvPolynomial` equations of degree `O_c(d)` vanishing on `sigma_{floor(c*d)}` for every `0 < c < 2`.
+* **Section 8 pure-power results:** `cubic_obstruction` proves unconditionally that nonzero `Killed b` annihilators exist at cubic degree `b^3 / 256` for every `b >= 16`. `G_homogeneous`, `G_budget`, `strassen_invertible`, `G_ne_zero`, `Q4_budget`, `dim_three_lower`, `vanish_order_sigma4`, and `dim_three_upper_of_div` are proved unconditionally; `dim_three_exact` gives exact `P_a(3) = floor(9*a/2)` conditional on `StrassenDivisibility`.
+* **Main phase-transition assembly (`fixed_linear_rank_threshold`):** combines the unconditional Section 1, 5, and 6 theorems with the single explicit limit interface `SpectralDeFinettiLimit` to prove `LinearThreshold` (Eq. 1), `Superlinear` (`alpha_{floor(c*d)}/d -> infty` for every `c > 2`), and `LinearDegrees c` (for every `0 < c < 2`).
+
+| Module | Key declarations |
+| --- | --- |
+| [Residual](SecantThreshold/Residual.lean) | `star_square`, `sector_unique`, `whole_pair_count`, `split_conjugation` |
+| [Generic](SecantThreshold/Generic.lean) | `rank_minor`, `generic_pencil`, `maximal_compression` |
+| [Compression](SecantThreshold/Compression.lean) | `range_projection`, `compression_trace`, `skew_dual_cap`, `prefix_bound` |
+| [SkewRank](SecantThreshold/SkewRank.lean) | `row_rank`, `greedy_rows`, `principal_invertible`, `weighted_skew_rank` |
+| [Auxiliary](SecantThreshold/Auxiliary.lean) | `extended_skew`, `extended_density`, `extended_cap`, `remove_aux` |
+| [Truncation](SecantThreshold/Truncation.lean) | `Realization.corner_cap`, `Realization.weighted_limit`, `Realization.truncation_witness` |
+| [Potential](SecantThreshold/Potential.lean) | `potential_cap`, `uniform_tail`, `State.telescope`, `State.zero_profile_step` |
+| [Bounds](SecantThreshold/Bounds.lean) | `W_no_equation`, `double_limit`, `above_two`, `pure_budget`, `pure_power_limsup` |
+| [Limit](SecantThreshold/Limit.lean) | `weighted_profile`, `limit_radius`, `SpectralDeFinettiLimit.flat_profiles`, `SpectralDeFinettiLimit.extraction`, `SpectralDeFinettiLimit.potential` |
+| [Gradient](SecantThreshold/Gradient.lean) | `norm_support`, `Profile.radius`, `Profile.gradient`, `gradient_estimate` |
+| [Exterior](SecantThreshold/Exterior.lean) | `Koszul.blade_card`, `Koszul.car`, `Koszul.anti_create`, `Koszul.degree_sum` |
+| [Koszul](SecantThreshold/Koszul.lean) | `Koszul.commutator`, `Koszul.transfer_full`, `Koszul.square_full`, `Koszul.wedge_rank` |
+| [Flattening](SecantThreshold/Flattening.lean) | `Koszul.Packing.pure_rank`, `Koszul.Packing.secant_rank`, `Koszul.Packing.specialized`, `Koszul.Packing.equation` |
+| [Phase](SecantThreshold/Phase.lean) | `choose_ratio`, `packed_rank_gap`, `below_two` |
+| [Annihilator](SecantThreshold/Annihilator.lean) | `annihilator_of_dimension_gap` |
+| [PurePower](SecantThreshold/PurePower.lean) | `cubic_gap`, `exponential_ratio`, `cubic_obstruction` |
+| [Direction](SecantThreshold/Direction.lean) | `Budget.mul`, `Budget.pow`, `det_line`, `mixedRows_zero`, `det_budget` |
+| [Strassen](SecantThreshold/Strassen.lean) | `G_homogeneous`, `G_budget`, `strassen_invertible`, `G_ne_zero` |
+| [DimThree](SecantThreshold/DimThree.lean) | `Q4_homogeneous`, `Q4_eval_witness`, `Q4_ne_zero`, `Q4_budget`, `dim_three_lower`, `vanish_order_sigma4`, `dim_three_upper_of_div`, `dim_three_exact` |
+| [Main](SecantThreshold/Main.lean) | `fixed_linear_rank_threshold` |
 
 ## Three-bank results
 
@@ -70,6 +106,7 @@ Run from this directory with the Mathlib cache in place. A fresh checkout can po
 export PATH="$HOME/.elan/bin:$PATH"
 lake build
 lake env lean Audit.lean
+lake env lean AuditThreshold.lean
 ```
 
-[`Audit.lean`](Audit.lean) traverses all transitive dependencies of every declaration in the `SecantDegree` namespace, rejects any axiom outside `propext`, `Classical.choice`, and `Quot.sound`, and prints axiom reports for 98 named theorems, including the original 65. The dependency check also covers private and generated declarations.
+[`Audit.lean`](Audit.lean) traverses all transitive dependencies of every declaration in the `SecantDegree` namespace, rejects any axiom outside `propext`, `Classical.choice`, and `Quot.sound`, and prints axiom reports for 98 named theorems, including the original 65. [`AuditThreshold.lean`](AuditThreshold.lean) runs the same exhaustive dependency audit across the entire `SecantThreshold` namespace and prints axiom reports for all 102 named theorems. Both dependency checks cover private and generated declarations.

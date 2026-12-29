@@ -1,6 +1,6 @@
 name = "secant_degree"
 version = "0.1.0"
-defaultTargets = ["SecantDegree"]
+defaultTargets = ["SecantDegree", "SecantThreshold"]
 
 [[require]]
 name = "mathlib"
@@ -8,3 +8,6 @@ scope = "leanprover-community"
 
 [[lean_lib]]
 name = "SecantDegree"
+
+[[lean_lib]]
+name = "SecantThreshold"
