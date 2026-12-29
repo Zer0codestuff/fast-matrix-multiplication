@@ -1,0 +1,297 @@
+{
+  "arithmetic": "stdlib Fraction; physical conditional kernels and piecewise ticket integrals",
+  "binary_barrier_cases": [
+    {
+      "K": 2,
+      "L": 3,
+      "d": 1,
+      "epsilon": "1/13",
+      "leaf_slates": 64,
+      "physical_ticket_slates": true,
+      "union": "3/4"
+    },
+    {
+      "K": 3,
+      "L": 3,
+      "d": 1,
+      "epsilon": "1/17",
+      "leaf_slates": 512,
+      "physical_ticket_slates": false,
+      "union": "19/27"
+    },
+    {
+      "K": 2,
+      "L": 4,
+      "d": 2,
+      "epsilon": "1/19",
+      "leaf_slates": 256,
+      "physical_ticket_slates": false,
+      "union": "3/4"
+    },
+    {
+      "K": 3,
+      "L": 4,
+      "d": 2,
+      "epsilon": "1/23",
+      "leaf_slates": 4096,
+      "physical_ticket_slates": false,
+      "union": "19/27"
+    },
+    {
+      "K": 2,
+      "L": 5,
+      "d": 3,
+      "epsilon": "1/29",
+      "leaf_slates": 1024,
+      "physical_ticket_slates": false,
+      "union": "3/4"
+    }
+  ],
+  "counts": {
+    "actual_adversarial_acceptance_upper": 1,
+    "actual_aggregate_stop": 2392,
+    "actual_aggregate_total": 63,
+    "actual_binary_coverage": 20,
+    "actual_binary_tape_indistinguishability": 26752,
+    "actual_binary_union": 5,
+    "actual_child_budget": 5854,
+    "actual_completed_root_same_unseen": 72,
+    "actual_conditional_stop_total": 952,
+    "actual_coverage_guard": 1295,
+    "actual_joint_ticket_density": 2729,
+    "actual_omniscient_feasible_lower": 20,
+    "actual_omniscient_prefix_lower": 60,
+    "actual_reference_prefix": 120,
+    "actual_selected_completion": 2927,
+    "actual_selected_prefix_mass": 1295,
+    "actual_selected_single_budget": 792,
+    "actual_selected_total": 220,
+    "actual_selector_law": 20,
+    "actual_selector_long_ancestors": 40,
+    "actual_selector_short_ancestors": 64,
+    "actual_ticket_partition": 1219,
+    "actual_universal_baseline_quotas": 1,
+    "actual_universal_hidden_row_invariance": 2,
+    "backward_trial_range": 2859,
+    "exact_asymptotic_gap_guard": 114,
+    "exact_conditional_race": 614,
+    "identical_models_full_acceptance": 25,
+    "literal_multi_ticket_integration": 22,
+    "local_stop_interval": 5854,
+    "physical_path_state": 2859,
+    "pointwise_competitive_ratio": 1295,
+    "positive_ticket_interval": 2679,
+    "race_actual_one_step": 260,
+    "race_actual_reach": 260,
+    "race_amortized_attempts": 243,
+    "race_conditional_equivalence": 555,
+    "race_exact_cap_tail": 1040,
+    "race_stop_outcome": 594,
+    "strictly_positive_binary_rows": 5,
+    "unreachable_zero_trial": 559
+  },
+  "single_and_ticket_cases": [
+    [
+      2,
+      1,
+      4
+    ],
+    [
+      2,
+      1,
+      5
+    ],
+    [
+      2,
+      1,
+      4
+    ],
+    [
+      2,
+      1,
+      5
+    ],
+    [
+      2,
+      1,
+      4
+    ],
+    [
+      2,
+      1,
+      5
+    ],
+    [
+      2,
+      1,
+      5
+    ],
+    [
+      2,
+      1,
+      4
+    ],
+    [
+      2,
+      1,
+      5
+    ],
+    [
+      2,
+      1,
+      5
+    ],
+    [
+      2,
+      2,
+      8
+    ],
+    [
+      2,
+      2,
+      9
+    ],
+    [
+      2,
+      2,
+      9
+    ],
+    [
+      2,
+      2,
+      5
+    ],
+    [
+      2,
+      2,
+      10
+    ],
+    [
+      2,
+      2,
+      4
+    ],
+    [
+      2,
+      2,
+      8
+    ],
+    [
+      2,
+      2,
+      9
+    ],
+    [
+      2,
+      2,
+      4
+    ],
+    [
+      2,
+      2,
+      5
+    ],
+    [
+      2,
+      2,
+      4
+    ],
+    [
+      2,
+      2,
+      9
+    ],
+    [
+      2,
+      3,
+      16
+    ],
+    [
+      2,
+      3,
+      13
+    ],
+    [
+      2,
+      3,
+      6
+    ],
+    [
+      2,
+      3,
+      17
+    ],
+    [
+      2,
+      3,
+      10
+    ],
+    [
+      2,
+      3,
+      8
+    ],
+    [
+      2,
+      3,
+      17
+    ],
+    [
+      3,
+      1,
+      9
+    ],
+    [
+      3,
+      1,
+      5
+    ],
+    [
+      3,
+      1,
+      6
+    ],
+    [
+      3,
+      1,
+      10
+    ],
+    [
+      3,
+      1,
+      7
+    ],
+    [
+      3,
+      1,
+      7
+    ],
+    [
+      3,
+      1,
+      11
+    ],
+    [
+      3,
+      2,
+      27
+    ],
+    [
+      3,
+      2,
+      29
+    ],
+    [
+      3,
+      2,
+      14
+    ],
+    [
+      3,
+      2,
+      31
+    ]
+  ],
+  "status": "PASS",
+  "total": 66752
+}

@@ -1,0 +1,123 @@
+{
+  "checks": {
+    "actual_fast_coded_bursts": 7627,
+    "exact_fixed_lag_token_reads": 600755,
+    "exact_gap_recurrence_checks": 2279,
+    "exact_pop_symbol": 3480,
+    "exact_stack_state": 12511,
+    "legal_operations": 8812,
+    "literal_delay_swap_cells": 25293,
+    "literal_flush_cells": 3081,
+    "literal_preload_cells": 5677,
+    "literal_refill_cells": 2089,
+    "physical_start_alignment": 851,
+    "prepared_exact_bank": 3,
+    "prepared_exact_pops": 108,
+    "prepared_exact_states": 162,
+    "raw_snapshot_invariants": 67029,
+    "same_record_output_comparisons": 5292,
+    "unique_actual_pop": 3835
+  },
+  "coded_burst_summary": {
+    "cases": 80,
+    "correct_fast": 71,
+    "fast": 7627
+  },
+  "literal_ring_schedules": [
+    {
+      "K": 1,
+      "R": 4,
+      "flushes": 0,
+      "levels": [
+        410
+      ],
+      "operations": 410,
+      "ticks": 3922,
+      "tracks": 1,
+      "wrapped_flushes": 0
+    },
+    {
+      "K": 2,
+      "R": 4,
+      "flushes": 10,
+      "levels": [
+        446,
+        20
+      ],
+      "operations": 446,
+      "ticks": 5054,
+      "tracks": 2,
+      "wrapped_flushes": 5
+    },
+    {
+      "K": 3,
+      "R": 4,
+      "flushes": 44,
+      "levels": [
+        540,
+        76,
+        12
+      ],
+      "operations": 540,
+      "ticks": 10007,
+      "tracks": 3,
+      "wrapped_flushes": 24
+    },
+    {
+      "K": 4,
+      "R": 4,
+      "flushes": 85,
+      "levels": [
+        590,
+        122,
+        40,
+        8
+      ],
+      "operations": 590,
+      "ticks": 21941,
+      "tracks": 2,
+      "wrapped_flushes": 44
+    },
+    {
+      "K": 2,
+      "R": 5,
+      "flushes": 10,
+      "levels": [
+        458,
+        20
+      ],
+      "operations": 458,
+      "ticks": 6549,
+      "tracks": 2,
+      "wrapped_flushes": 5
+    },
+    {
+      "K": 3,
+      "R": 5,
+      "flushes": 15,
+      "levels": [
+        456,
+        26,
+        4
+      ],
+      "operations": 456,
+      "ticks": 8272,
+      "tracks": 1,
+      "wrapped_flushes": 8
+    },
+    {
+      "K": 2,
+      "R": 6,
+      "flushes": 24,
+      "levels": [
+        560,
+        48
+      ],
+      "operations": 560,
+      "ticks": 12151,
+      "tracks": 3,
+      "wrapped_flushes": 12
+    }
+  ],
+  "total_checks": 748884
+}
