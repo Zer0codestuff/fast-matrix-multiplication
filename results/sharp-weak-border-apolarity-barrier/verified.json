@@ -1,0 +1,170 @@
+{
+  "cap_transfers": {
+    "gaps": 189944,
+    "high_degree_moves": 598086,
+    "last_degree_moves": 5148
+  },
+  "finite_witness": {
+    "d": 19,
+    "graded_spaces_checked": 80,
+    "mixed_before_padding": {
+      "(0, 1, 1)": 35,
+      "(1, 0, 1)": 35,
+      "(1, 1, 0)": 35
+    },
+    "nonzero_contractions_checked": 13930,
+    "nonzeros": 6688,
+    "r": 35,
+    "square_monomial_lower_bound_and_fat_point_target": {
+      "(0, 0, 4)": [
+        1218,
+        665
+      ],
+      "(0, 1, 3)": [
+        2076,
+        1295
+      ],
+      "(0, 2, 2)": [
+        1300,
+        1295
+      ],
+      "(0, 3, 1)": [
+        2076,
+        1295
+      ],
+      "(0, 4, 0)": [
+        1218,
+        665
+      ],
+      "(1, 0, 3)": [
+        2076,
+        1295
+      ],
+      "(1, 1, 2)": [
+        2320,
+        1925
+      ],
+      "(1, 2, 1)": [
+        2320,
+        1925
+      ],
+      "(1, 3, 0)": [
+        2076,
+        1295
+      ],
+      "(2, 0, 2)": [
+        1300,
+        1295
+      ],
+      "(2, 1, 1)": [
+        2320,
+        1925
+      ],
+      "(2, 2, 0)": [
+        1300,
+        1295
+      ],
+      "(3, 0, 1)": [
+        2076,
+        1295
+      ],
+      "(3, 1, 0)": [
+        2076,
+        1295
+      ],
+      "(4, 0, 0)": [
+        1218,
+        665
+      ]
+    }
+  },
+  "graphs": {
+    "all_2x2x2_graphs": 4096,
+    "directed_shadow_counts": 24576,
+    "vertex_defects": 510384
+  },
+  "independent_rank_certificate": {
+    "Koszul_rank_by_certificate": 1755182,
+    "Vandermonde_moments": 923780,
+    "border_rank_lower_bound": 37,
+    "direct_integer_Koszul_ranks": {
+      "3": 9,
+      "5": 50,
+      "7": 245
+    },
+    "pure_cost": 48620,
+    "subsets": 92378
+  },
+  "lattice_fibres": [
+    [
+      2,
+      12,
+      6
+    ],
+    [
+      3,
+      35,
+      21
+    ],
+    [
+      4,
+      53,
+      56
+    ],
+    [
+      5,
+      110,
+      126
+    ]
+  ],
+  "maximal_rank_kernel": {
+    "moving_image": 192,
+    "singular_pencils": 480
+  },
+  "ordinary_power_quotient_dimensions": {
+    "(2, 1, 1)": [
+      5,
+      50
+    ],
+    "(2, 2, 0)": [
+      5,
+      35
+    ],
+    "(3, 1, 0)": [
+      5,
+      35
+    ],
+    "(3, 2, 0)": [
+      5,
+      35
+    ],
+    "(3, 3, 0)": [
+      5,
+      35,
+      140
+    ],
+    "(4, 0, 0)": [
+      5,
+      20
+    ],
+    "(4, 2, 0)": [
+      5,
+      35,
+      140
+    ],
+    "(6, 0, 0)": [
+      5,
+      20,
+      50
+    ]
+  },
+  "parameter_instances": 28,
+  "rectangular": {
+    "parameters": 33,
+    "tangent_block_ranks": [
+      12,
+      12
+    ]
+  },
+  "scope": "Exact finite controls only. The asymptotic results require the proof."
+}
