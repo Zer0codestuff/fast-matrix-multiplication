@@ -1,0 +1,269 @@
+{
+  "budgets": {
+    "size_samples": 1563,
+    "strict_growth_inequalities": 7077
+  },
+  "coloring_controls": 556,
+  "diagrams": {
+    "column_extractions": 914,
+    "column_splits": 940,
+    "kronecker_triples": 21328,
+    "positive_triples": 11595
+  },
+  "frobenius": {
+    "frobenius_products": 4098,
+    "homogeneous_costs": 380,
+    "power_recurrences": 7500
+  },
+  "minor_span": {
+    "minimum_labels": 3,
+    "monomials": 324,
+    "stages": {
+      "(2, 2, 2)": {
+        "cumulative_rank": 174,
+        "tested": 126
+      },
+      "(3, 2, 1)": {
+        "cumulative_rank": 96,
+        "tested": 135
+      },
+      "(3, 3)": {
+        "cumulative_rank": 4,
+        "tested": 4
+      }
+    },
+    "value_at_skew_slices": -1
+  },
+  "permutation_actions": {
+    "anchor_averages": 675,
+    "coset_growth": 32,
+    "nonzero_anchor_averages": 145,
+    "nonzero_images": 62,
+    "two_bank_equalities": 62
+  },
+  "scope": "finite regression checks only",
+  "skew_valuation_cases": 343,
+  "small_formats": {
+    "3": {
+      "J2": {
+        "content_zero_candidates": 4,
+        "last_degree_checked": 7,
+        "top_degree": 4,
+        "types_at_top_up_to_permutation": [
+          [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            1
+          ]
+        ]
+      },
+      "invariant_count": [
+        {
+          "comparison_degree": 80,
+          "first_deficit_in_range": null,
+          "r": 3,
+          "source": 3971405009551035376185894,
+          "target": 17133745759199226561875589,
+          "tested_through": 80
+        },
+        {
+          "comparison_degree": 80,
+          "first_deficit_in_range": null,
+          "r": 6,
+          "source": 3971405009551035376185894,
+          "target": 1799692599207516493453135750905313751946,
+          "tested_through": 80
+        }
+      ],
+      "linear_rank": {
+        "ambient": 27,
+        "jacobian_rank_mod_1009": 27,
+        "r": 6
+      }
+    },
+    "4": {
+      "J2": {
+        "content_zero_candidates": 9,
+        "last_degree_checked": 10,
+        "top_degree": 5,
+        "types_at_top_up_to_permutation": [
+          [
+            [
+              3,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1,
+              1
+            ],
+            1
+          ]
+        ]
+      },
+      "invariant_count": [
+        {
+          "comparison_degree": 74,
+          "first_deficit_in_range": 74,
+          "r": 4,
+          "source": 7643648058341312982778038935547026904000,
+          "target": 6826645869629638178903197217828059018960,
+          "tested_through": 80
+        },
+        {
+          "comparison_degree": 80,
+          "first_deficit_in_range": null,
+          "r": 8,
+          "source": 271636944921651637811547035381617624268280,
+          "target": 5592308685180799639853453435173863290353550397658365123526999,
+          "tested_through": 80
+        }
+      ],
+      "linear_rank": {
+        "ambient": 64,
+        "jacobian_rank_mod_1009": 64,
+        "r": 8
+      }
+    },
+    "5": {
+      "J2": {
+        "content_zero_candidates": 24,
+        "last_degree_checked": 13,
+        "top_degree": 7,
+        "types_at_top_up_to_permutation": [
+          [
+            [
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              1,
+              1,
+              1,
+              1
+            ],
+            1
+          ]
+        ]
+      },
+      "invariant_count": [
+        {
+          "comparison_degree": 73,
+          "first_deficit_in_range": 73,
+          "r": 5,
+          "source": 14864687789841629092589159385798138380934364423145094000,
+          "target": 12400324559140099755654586417930824768450578064534193375,
+          "tested_through": 80
+        },
+        {
+          "comparison_degree": 80,
+          "first_deficit_in_range": null,
+          "r": 10,
+          "source": 12301801213903516815007987705993054303106393566060114445400,
+          "target": 3165703468908171948652680753349843260508609255476895592807221884687494237940790512,
+          "tested_through": 80
+        }
+      ],
+      "linear_rank": {
+        "ambient": 125,
+        "jacobian_rank_mod_1009": 125,
+        "r": 10
+      }
+    },
+    "6": {
+      "J2": {
+        "content_zero_candidates": 55,
+        "last_degree_checked": 16,
+        "top_degree": 8,
+        "types_at_top_up_to_permutation": [
+          [
+            [
+              4,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            1
+          ]
+        ]
+      },
+      "invariant_count": [
+        {
+          "comparison_degree": 79,
+          "first_deficit_in_range": 79,
+          "r": 6,
+          "source": 10637844971450874532563543992227263498389874703289422333895172314005088640,
+          "target": 9282928402300170807090649825866580083003621531251505670581387062878874040,
+          "tested_through": 80
+        },
+        {
+          "comparison_degree": 80,
+          "first_deficit_in_range": null,
+          "r": 12,
+          "source": 39227053332225099838828068471338034150312662968379744856238447907893764360,
+          "target": 77054395888064325242076470617062747839965908253282601007493513116804457369161226376571866435290315122,
+          "tested_through": 80
+        }
+      ],
+      "linear_rank": {
+        "ambient": 216,
+        "jacobian_rank_mod_1009": 192,
+        "r": 12
+      }
+    }
+  },
+  "strips": {
+    "horizontal_strips": 16430,
+    "no_height_drop": 36236,
+    "pieri_traces": 1772
+  }
+}
