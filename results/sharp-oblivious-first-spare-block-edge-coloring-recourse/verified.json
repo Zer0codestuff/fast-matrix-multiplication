@@ -1,0 +1,129 @@
+{
+  "controls": {
+    "actual_completed_probe_clique": 10,
+    "actual_core_degree_bound": 10,
+    "actual_epoch_restores_base_graph": 10,
+    "actual_equal_color_probe_roots": 10,
+    "actual_forbidden_probe_branches": 5,
+    "actual_giant_cost": 5,
+    "actual_p_palette": 7034,
+    "actual_physical_large_equality_component": 48,
+    "actual_physical_proper_edges": 11795852,
+    "actual_rectangle_cases": 94764,
+    "actual_robust_component_cases": 2296,
+    "actual_surviving_support_giant": 812,
+    "deleted_support_only_removes_equalities": 2304,
+    "exact_bad_epoch_charge_rearrangement": 18912,
+    "exact_bank_pigeonhole": 4,
+    "exact_component_partition_size_guard": 384,
+    "exact_depletion_guards": 384,
+    "exact_exposure_probability_constant": 4,
+    "exact_local_gadget_equalities": 872,
+    "exact_private_bundle_color_counts": 160001,
+    "exact_remaining_support_bounds": 384,
+    "extra_spare_countermodels": 5,
+    "literal_allowable_colorings": 296674,
+    "literal_complete_equality_giant_flips": 9,
+    "literal_crossing_gadget_replay": 94748,
+    "literal_edge_update_precondition": 7024,
+    "literal_pairings": 4560,
+    "literal_physical_updates": 7024,
+    "literal_private_witness_probe_cost": 5,
+    "literal_support_certificates": 89108,
+    "literal_support_injections": 9952,
+    "nonvacuity": 1
+  },
+  "physical_tapes": [
+    {
+      "core_edges": 141,
+      "k": 2,
+      "m": 6,
+      "mode": "flip",
+      "recourse": 12,
+      "updates": 284,
+      "vertices": 336
+    },
+    {
+      "core_edges": 141,
+      "k": 2,
+      "m": 6,
+      "mode": "forbidden",
+      "recourse": 7,
+      "updates": 284,
+      "vertices": 336
+    },
+    {
+      "core_edges": 247,
+      "k": 2,
+      "m": 8,
+      "mode": "flip",
+      "recourse": 16,
+      "updates": 496,
+      "vertices": 576
+    },
+    {
+      "core_edges": 247,
+      "k": 2,
+      "m": 8,
+      "mode": "forbidden",
+      "recourse": 9,
+      "updates": 496,
+      "vertices": 576
+    },
+    {
+      "core_edges": 240,
+      "k": 3,
+      "m": 4,
+      "mode": "flip",
+      "recourse": 16,
+      "updates": 486,
+      "vertices": 540
+    },
+    {
+      "core_edges": 240,
+      "k": 3,
+      "m": 4,
+      "mode": "forbidden",
+      "recourse": 13,
+      "updates": 486,
+      "vertices": 540
+    },
+    {
+      "core_edges": 538,
+      "k": 3,
+      "m": 6,
+      "mode": "flip",
+      "recourse": 24,
+      "updates": 1082,
+      "vertices": 1170
+    },
+    {
+      "core_edges": 538,
+      "k": 3,
+      "m": 6,
+      "mode": "forbidden",
+      "recourse": 19,
+      "updates": 1082,
+      "vertices": 1170
+    },
+    {
+      "core_edges": 576,
+      "k": 4,
+      "m": 4,
+      "mode": "flip",
+      "recourse": 24,
+      "updates": 1164,
+      "vertices": 1248
+    },
+    {
+      "core_edges": 576,
+      "k": 4,
+      "m": 4,
+      "mode": "forbidden",
+      "recourse": 21,
+      "updates": 1164,
+      "vertices": 1248
+    }
+  ],
+  "total_controls_and_counters": 12593215
+}
