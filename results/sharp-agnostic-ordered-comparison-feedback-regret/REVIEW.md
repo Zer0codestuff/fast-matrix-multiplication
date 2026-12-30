@@ -1,0 +1,7 @@
+# Release scope and exact replay
+
+Conservative significance: **8.5/10**.
+
+Sharp up-to-logarithms finite-alphabet worst-class additive regret min(T,K^(1/4)√(dT),d^(1/3)T^(2/3)) for abstract ordered single-label ternary sign feedback and oblivious input, plus d log K realizable lower. Distinct from ordinary correctness-only feedback and earlier realizable total-mistake classification. New CDF spread information and localized mass redistribution in lower rank-one stars, with independent causal comparator code for arbitrary class. Direct Filmus et al NeurIPS24 arXiv:2402.07453v1 §9.2 proposed model, Erez et al COLT24 arXiv:2405.10027v1 §4/App B ordinary star credited, current full-information and sample-statistic comparisons explicitly distinct; current targeted post searches no equal. Independently screened the CDF overshoot and entropy conditions, low/high surplus information inequalities, finite-support game and compactness argument, reverse KL and transition thresholds, product lower. All source SHA and independent default Python cmp BYTE_IDENTICAL; 967,181 exact controls. Not actual preference, model optimization, adaptive regret, arbitrary infinite label alphabet or hardware claim.
+
+Original source manifest SHA-256: b3d72b3328235d3d689b511554e6b5dd05045cc693aa982a95f2a07800dc7351. All five original source files are byte-preserved. Run bash replay.sh. RELEASE-SHA256SUMS additionally records this review and the original source manifest.
