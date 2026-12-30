@@ -1,0 +1,101 @@
+{
+  "checks": {
+    "actual_UCB_upper_confidence_direction": 23614,
+    "actual_conditional_unseen_coordinate_max_half": 1592,
+    "actual_empirical_Bernstein_second_moment_transfer": 25256,
+    "actual_finite_candidate_dev_event": 1185,
+    "actual_first_near_emp_figure_is_true_Bayes": 1185,
+    "actual_fixed_law_testing_probability_lower": 6,
+    "actual_fixed_pseudocube_target_extraction": 3,
+    "actual_good_hybrid_excess_bound": 6176,
+    "actual_good_low_region_label_fraction": 347,
+    "actual_low_region_good_accuracy": 347,
+    "actual_low_region_validation_second_moment": 6548,
+    "actual_misspec_candidate_beats_in_class": 1194,
+    "actual_multinomial_prefix_domination": 3088,
+    "actual_nonbinary_pseudocube_one_coordinate_neighbor": 1092,
+    "actual_plurality_vote_floor": 1185,
+    "actual_pointwise_high_region_regret": 838,
+    "actual_pseudocube_mean_error": 3,
+    "actual_pseudocube_probability_not_expected_only": 3,
+    "actual_pseudocube_training_tapes": 7956,
+    "actual_relative_UCB_no_worse_than_reference": 1418,
+    "actual_relative_loss_difference": 6548,
+    "actual_stage_nonBayes_gap": 6,
+    "actual_testing_exceeds_BH_floor": 6,
+    "actual_testing_sum_exceeds_overlap": 6,
+    "all_candidates_Bernstein_event_score_tables": 1418,
+    "d_sparse_sampling_guard": 3,
+    "exact_KL_bound_in_confidence_units": 6,
+    "exact_actual_UCB_oracle_only_radius": 23614,
+    "exact_independent_bad_fraction_binomial_tail": 16,
+    "exact_low_region_Bayes_mass_bound": 401,
+    "exact_pseudocube_experiment_mass": 3,
+    "exact_radical_comparator_on_rational_roots": 80,
+    "exact_radical_empirical_radius_controls_mean": 25256,
+    "exact_radical_oracle_radius_from_true_second_moment": 25256,
+    "exact_stage_likelihood_count_cells": 3088,
+    "exact_summable_level_weights": 8,
+    "exact_two_law_mass": 6,
+    "future_mass_and_atom_dominance_guard": 24,
+    "geometric_probability_tail_guard": 24,
+    "grid_omitted_scale_means_empty_low_region": 40,
+    "incompatible_open_positive_cylinders": 9258,
+    "literal_actual_total_extension": 65,
+    "literal_conditional_distribution_normalizes": 401,
+    "literal_finite_path_extensions": 35860,
+    "literal_low_vote_hybrid_recovers_Bayes": 1,
+    "literal_selected_branch_testing_floor": 6,
+    "only_one_entire_correct_continuation": 5020,
+    "pairwise_partial_compatibility_joint_total": 500,
+    "physical_good_voter_count": 401,
+    "physical_high_vote_good_count": 838,
+    "plurality_can_fail_even_Bayes_exact_good_voters": 1,
+    "radical_comparator_antisymmetry": 1280
+  },
+  "records": {
+    "Bayes_tie_plurality_counterexample": {
+      "B": 64,
+      "good": 60,
+      "good_hybrid_variance": "1/120",
+      "ref_excess": "1/120"
+    },
+    "cube_d2": {
+      "mean": "871/1536",
+      "trigger": "225/256"
+    },
+    "cube_d3": {
+      "mean": "6067/10368",
+      "trigger": "39473/41472"
+    },
+    "cube_d4": {
+      "mean": "59579/98304",
+      "trigger": "217883/221184"
+    },
+    "testing_n12": {
+      "final_floor": "45389392022538412388579161664287297/84210187829486307670101181021028352",
+      "overlap": "134260185744188543469227/151115727451828646838272"
+    },
+    "testing_n20": {
+      "final_floor": "83246853137998998437845371743518362869035623106875325316621401/167255588988979673561517887044862711294853120000000000000000000",
+      "overlap": "9260289461073465414394482020124182070911/10889035741470030830827987437816582766592"
+    },
+    "testing_n32": {
+      "final_floor": "27062335416837796528819786565495664869554543294898678319651719059677174161651739406432427493614142457807363/55043966783761716278659701487250086579117559740038746969702132145286149026123635393680445274643016477310976",
+      "overlap": "42533044932728578858963395043212911445222390423940174043099451293/52656145834278593348959013841835216159447547700274555627155488768"
+    },
+    "testing_n4": {
+      "final_floor": "15400516925/25769803776",
+      "overlap": "3975517/4194304"
+    },
+    "testing_n64": {
+      "final_floor": "4585385758657125970286323361850871018069946122883799290521075943161051895282369511320847199441369927263633612725339990863590166025158176778459075685559444432591780153421017544009074352390385968754714022756341123022139072418212890625/9315108553804253610893876930775015331541316102700179666834312228156305716118261317985270452971878867702926384182786439237029480264688886348665723650247086835226729856125099433301591713789590668951577995162298812505357081122896347136",
+      "overlap": "515901092419356501888485282456544345223419523355749276159014200846627709105098583295231568413247542786367996789683964079557808556189/709803441694928604052074031140629428079727891296209043243642772637343054798240159498233447962659731992932150006119314388217384402944"
+    },
+    "testing_n8": {
+      "final_floor": "2396121385455019314987/4722366482869645213696",
+      "overlap": "1905415935805/2199023255552"
+    }
+  },
+  "total_exact_checks": 222476
+}
