@@ -1,0 +1,486 @@
+{
+  "alternating": [
+    {
+      "actual_triple_checks": 2276,
+      "attempted_vectors": 938,
+      "start": 0,
+      "valid_prefixes": [
+        0,
+        2,
+        4,
+        8,
+        8,
+        8,
+        0
+      ]
+    },
+    {
+      "actual_triple_checks": 4000,
+      "attempted_vectors": 1210,
+      "start": 1,
+      "valid_prefixes": [
+        0,
+        2,
+        6,
+        12,
+        14,
+        8,
+        0
+      ]
+    }
+  ],
+  "balanced_support": {
+    "logical_mixed_table_cases": 9728,
+    "partial_matchings": 6,
+    "physical_two_three_cases": 512,
+    "physical_two_three_quartets": 2560
+  },
+  "distinct_required_four_masks": 494,
+  "exact_cover": {
+    "coverage_row_uses": 76,
+    "listed_maximal_rules": 28,
+    "monotone_pairs": 1089,
+    "nonempty_survivor_pairs": 9,
+    "possible_monotone_tables": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      20,
+      24,
+      28,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      66,
+      68,
+      70,
+      80,
+      84,
+      96,
+      98,
+      100,
+      102,
+      112
+    ],
+    "remaining_rules": 262
+  },
+  "fan_physical": {
+    "level_assignments": 64,
+    "physical_equal_level_quartets": 448,
+    "physical_five_leaf_cases": 1856,
+    "physical_quartets": 9280,
+    "tree_shapes": 14
+  },
+  "forbidden_cases": 512,
+  "phase_cells": 1540,
+  "physical_five_leaf_comb_quartets": 2560,
+  "physical_templates": [
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        4,
+        133,
+        106
+      ],
+      "start": 0,
+      "template": 29059
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        4,
+        137,
+        106
+      ],
+      "start": 0,
+      "template": 29059
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        4,
+        106,
+        133
+      ],
+      "start": 0,
+      "template": 16487
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        4,
+        106,
+        137
+      ],
+      "start": 0,
+      "template": 16487
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        32,
+        149,
+        82
+      ],
+      "start": 0,
+      "template": 29063
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        32,
+        149,
+        98
+      ],
+      "start": 0,
+      "template": 29063
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        32,
+        70,
+        169
+      ],
+      "start": 0,
+      "template": 16483
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        32,
+        74,
+        169
+      ],
+      "start": 0,
+      "template": 16483
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        36,
+        133,
+        102
+      ],
+      "start": 0,
+      "template": 30979
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        4,
+        36,
+        74,
+        153
+      ],
+      "start": 0,
+      "template": 18659
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        4,
+        169,
+        70
+      ],
+      "start": 0,
+      "template": 1656
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        4,
+        169,
+        74
+      ],
+      "start": 0,
+      "template": 1656
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        4,
+        82,
+        149
+      ],
+      "start": 0,
+      "template": 16280
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        4,
+        98,
+        149
+      ],
+      "start": 0,
+      "template": 16280
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        32,
+        145,
+        86
+      ],
+      "start": 0,
+      "template": 3704
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        32,
+        161,
+        86
+      ],
+      "start": 0,
+      "template": 3704
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        32,
+        86,
+        145
+      ],
+      "start": 0,
+      "template": 14232
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        32,
+        86,
+        161
+      ],
+      "start": 0,
+      "template": 14232
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        36,
+        161,
+        102
+      ],
+      "start": 0,
+      "template": 1784
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        32,
+        36,
+        82,
+        153
+      ],
+      "start": 0,
+      "template": 14104
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        36,
+        4,
+        153,
+        74
+      ],
+      "start": 0,
+      "template": 3704
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        36,
+        4,
+        102,
+        133
+      ],
+      "start": 0,
+      "template": 16280
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        36,
+        32,
+        153,
+        82
+      ],
+      "start": 0,
+      "template": 3704
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        36,
+        32,
+        102,
+        161
+      ],
+      "start": 0,
+      "template": 16280
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        36,
+        36,
+        153,
+        66
+      ],
+      "start": 0,
+      "template": 3704
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        36,
+        36,
+        129,
+        102
+      ],
+      "start": 1,
+      "template": 16280
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        36,
+        36,
+        102,
+        129
+      ],
+      "start": 0,
+      "template": 16280
+    },
+    {
+      "internal_nodes": 63,
+      "leaves": 64,
+      "physical_balanced_pairs": 1638,
+      "physical_caterpillar_triples": 687,
+      "rule": [
+        36,
+        36,
+        66,
+        153
+      ],
+      "start": 1,
+      "template": 3704
+    }
+  ]
+}
