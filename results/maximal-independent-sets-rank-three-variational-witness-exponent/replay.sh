@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+tmp=$(mktemp)
+trap 'rm -f "$tmp"' EXIT
+python3 -B exact.py > "$tmp"
+cmp "$tmp" evidence.json
+echo BYTE_IDENTICAL
