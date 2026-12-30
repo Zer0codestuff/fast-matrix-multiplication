@@ -1,0 +1,99 @@
+{
+  "checks": {
+    "actual_B_selected_winning_rank_descent": 55699,
+    "actual_cover_advancing_proposal_exists": 5391,
+    "actual_cover_captured_all_horizons": 16335,
+    "actual_cover_prefix_feasible": 11573,
+    "actual_cover_strict_rank_descent": 5391,
+    "actual_dominant_block_two_thirds": 39,
+    "actual_empty_term_lower": 20657,
+    "actual_exponential_block_fraction": 39,
+    "actual_full_tape_DP_regret": 16614,
+    "actual_legal_projected_proposal": 55699,
+    "actual_prefix_completion_against_same_comparator": 431099,
+    "actual_prefix_completion_nonnegative_suffix": 431099,
+    "actual_prefix_conservation": 66381,
+    "actual_rank_zero_expert_perfect": 1045,
+    "actual_realizable_child_positive": 21259,
+    "actual_realizable_correct_decay": 16111,
+    "actual_realizable_mistake_decay": 5148,
+    "actual_residual_all_prefix_inclusion": 41916,
+    "actual_skipped_position_witness": 35078,
+    "actual_surrogate_avoids_selected_full_cylinders": 35590,
+    "actual_surrogate_ordered_rank_cap": 28484,
+    "actual_trailing_label_witness": 34001,
+    "actual_weight_product": 20657,
+    "complete_frontier_has_terminal_branch": 1151,
+    "complete_frontier_matches_attractor_rank": 1151,
+    "complete_frontier_rank_step": 1192,
+    "complete_projection_proposal_existence": 7385,
+    "exact_DP_feasible_simplex": 10469,
+    "exact_DP_primal_worst_response": 10469,
+    "exact_DP_uniform_active_dual": 10469,
+    "exact_DP_value_attained_on_actual_tape": 1151,
+    "exact_fair_sign_fourth_moment": 60,
+    "exact_fair_sign_root_advantage": 60,
+    "exact_fair_sign_second_moment": 60,
+    "exact_parent_two_child_weight_ledger": 81057,
+    "exact_weight_child_monotone": 66209,
+    "frontier_actual_A_proposal_legal": 1281,
+    "literal_header_blocks_every_two_split_embedded_tree": 84,
+    "literal_header_payload_projected_rank": 7,
+    "literal_header_still_one_embedded_split": 7,
+    "literal_local_outer_cylinder_deep_projected_tree": 109,
+    "literal_outer_ancestor_path_consistency": 6344,
+    "literal_outer_indifference_on_earlier_block": 52236,
+    "literal_outer_path_injection": 3,
+    "literal_outer_projected_full_binary_block": 89
+  },
+  "records": {
+    "exhaustive_2_2": {
+      "0": 4,
+      "1": 11
+    },
+    "exhaustive_2_3": {
+      "0": 8,
+      "1": 246,
+      "2": 1
+    },
+    "exhaustive_3_2": {
+      "0": 9,
+      "1": 502
+    },
+    "outer_depth_2": {
+      "leaves": 8,
+      "nodes": 3,
+      "positions": 5
+    },
+    "outer_depth_3": {
+      "leaves": 64,
+      "nodes": 11,
+      "positions": 29
+    },
+    "outer_depth_4": {
+      "leaves": 1024,
+      "nodes": 75,
+      "positions": 285
+    },
+    "sampled_2_4": {
+      "0": 11,
+      "1": 74,
+      "2": 65
+    },
+    "sampled_2_5": {
+      "0": 4,
+      "1": 35,
+      "2": 6
+    },
+    "sampled_3_3": {
+      "0": 11,
+      "1": 122,
+      "2": 17
+    },
+    "sampled_3_4": {
+      "0": 1,
+      "1": 24
+    }
+  },
+  "total_exact_checks": 1606348
+}
