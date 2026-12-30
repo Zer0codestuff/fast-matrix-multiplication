@@ -1,0 +1,474 @@
+{
+  "brute_numberings": 89439,
+  "checks": {
+    "RXC3_rank": 8,
+    "RXC3_regular_literal": 8,
+    "dp_actual_transitions": 147469,
+    "full_maximum_orientation_vs_numbering": 154,
+    "histogram_vs_sorted_pair_spread": 43737,
+    "literal_full_connector_sign": 256,
+    "literal_full_connector_variation": 256,
+    "literal_full_objective_variation": 256,
+    "literal_full_virtual_degree_histogram": 256,
+    "literal_full_zero_sum": 256,
+    "literal_independent_guard": 65,
+    "literal_leaf_count_cancellation": 65,
+    "literal_negative_occurrence_peak": 480,
+    "literal_pair_vs_tail": 4283,
+    "literal_positive_occurrence_peak": 480,
+    "physical_anchor_absolute_gain": 16,
+    "physical_anchor_initial_signs": 16,
+    "physical_anchor_result_signs": 16,
+    "physical_anchor_strict_gain": 16,
+    "physical_full_tree_edge_count": 1,
+    "physical_full_tree_parent_order": 1,
+    "physical_leaf_spread": 5336,
+    "physical_multiplicity_same_size": 65,
+    "physical_normalization_bank_order": 1,
+    "physical_opposite_spread": 508,
+    "physical_orientation_zero_sum": 4283,
+    "physical_radius_two_dp_vs_brute": 221,
+    "physical_radius_two_forms_zero_sum": 82025,
+    "physical_spoke_absolute_gain": 16,
+    "physical_spoke_anchor_leaf_exact_gain": 16,
+    "physical_spoke_initial_signs": 16,
+    "physical_spoke_result_signs": 16,
+    "physical_spoke_strict_gain": 16,
+    "physical_spoke_variation": 16,
+    "physical_vs_multiplicity_order": 1,
+    "production_NO_actual_upper_all_sign_counts": 14336,
+    "production_NO_virtual_gap_all_sign_counts": 14336,
+    "production_YES_actual_lower": 22,
+    "production_YES_virtual_anchor_only": 22,
+    "production_actual_YES_integer_witness": 22,
+    "production_actual_connector_spread_bound": 22,
+    "production_actual_connector_zero_sum": 22,
+    "production_exact_cover_equivalence": 8,
+    "production_gap_guards": 8,
+    "production_guard_tail": 38912,
+    "production_negative_tail": 334848,
+    "production_orientation_independent_degrees": 38912,
+    "production_positive_tail": 334848,
+    "production_size_guards": 8,
+    "production_threshold_magnitude": 8,
+    "radius_two_dp_vs_exhaustive_forms": 150,
+    "sign_equations_vs_exact_cover": 3712,
+    "sorted_linear_form": 4283,
+    "sorted_numbering_dominates_orientation": 4283,
+    "tail_squared_identity": 43737,
+    "virtual_gadget_signed_degree_sum": 65
+  },
+  "physical_full_sign_profiles": 256,
+  "production": [
+    {
+      "L": 10598916234064950,
+      "M": 5650585500,
+      "T": 337617552787131302808433779390829,
+      "actual_yes_orientation_value": 337617552787139136569274176704724,
+      "cover": [
+        0,
+        5
+      ],
+      "has_cover": true,
+      "min_virtual_D2": 14,
+      "n": 21216897543606944,
+      "r": 6,
+      "sets": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "L": 10598916234064950,
+      "M": 5650585500,
+      "T": 337617552787131302808433779390829,
+      "actual_yes_orientation_value": 337617552787139136569274176704724,
+      "cover": [
+        0,
+        5
+      ],
+      "has_cover": true,
+      "min_virtual_D2": 14,
+      "n": 21216897543606944,
+      "r": 6,
+      "sets": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "L": 10598916234064950,
+      "M": 5650585500,
+      "T": 337617552787131302808433779390829,
+      "actual_yes_orientation_value": null,
+      "cover": null,
+      "has_cover": false,
+      "min_virtual_D2": 510865863884964000014,
+      "n": 21216897543606944,
+      "r": 6,
+      "sets": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "L": 10598916234064950,
+      "M": 5650585500,
+      "T": 337617552787131302808433779390829,
+      "actual_yes_orientation_value": null,
+      "cover": null,
+      "has_cover": false,
+      "min_virtual_D2": 510865863884964000014,
+      "n": 21216897543606944,
+      "r": 6,
+      "sets": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "L": 10598916234064950,
+      "M": 5650585500,
+      "T": 337617552787131302808433779390829,
+      "actual_yes_orientation_value": null,
+      "cover": null,
+      "has_cover": false,
+      "min_virtual_D2": 510865863884964000014,
+      "n": 21216897543606944,
+      "r": 6,
+      "sets": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "L": 229298256810009450,
+      "M": 31070224500,
+      "T": 157932330828824715764290912653216926,
+      "actual_yes_orientation_value": 157932330828824952515142651629689811,
+      "cover": [
+        0,
+        1,
+        2
+      ],
+      "has_cover": true,
+      "min_virtual_D2": 20,
+      "n": 458886088112358962,
+      "r": 9,
+      "sets": [
+        [
+          1,
+          5,
+          9
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          7,
+          8
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          9
+        ],
+        [
+          5,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          9
+        ],
+        [
+          1,
+          6,
+          8
+        ],
+        [
+          2,
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "L": 229298256810009450,
+      "M": 31070224500,
+      "T": 157932330828824715764290912653216926,
+      "actual_yes_orientation_value": null,
+      "cover": null,
+      "has_cover": false,
+      "min_virtual_D2": 15445741607686404000020,
+      "n": 458886088112358962,
+      "r": 9,
+      "sets": [
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          9
+        ],
+        [
+          5,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "L": 229298256810009450,
+      "M": 31070224500,
+      "T": 157932330828824715764290912653216926,
+      "actual_yes_orientation_value": 157932330828824952515142651629689811,
+      "cover": [
+        0,
+        1,
+        5
+      ],
+      "has_cover": true,
+      "min_virtual_D2": 20,
+      "n": 458886088112358962,
+      "r": 9,
+      "sets": [
+        [
+          1,
+          7,
+          8
+        ],
+        [
+          2,
+          4,
+          9
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          7,
+          9
+        ],
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          8
+        ],
+        [
+          2,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          7
+        ]
+      ]
+    }
+  ],
+  "production_sign_count_profiles": 38912,
+  "radius_two_form_trials": 82025,
+  "radius_two_roots": 221,
+  "scope": "exact controls, not a proof by enumeration",
+  "small_orientations": 4283,
+  "small_trees": 154,
+  "total_checks": 1123195
+}

@@ -1,0 +1,7 @@
+# Release scope and exact replay
+
+Conservative significance: **9/10**.
+
+Complete polynomial frontier through diameter 2k−1 for ordinary and list homomorphism to a fixed odd cycle of length 2k+1 (k≥2), with uniform 2^{O(k)} poly(n,k) algorithm, and subexponential exact algorithms for the remaining diameters 2k and 2k+1. Together with the established ETH lower from 2k+2 this closes the subexponential threshold, not the P-versus-NP-hard status of the last two diameters. Direct primary Piecyk arXiv:2403.06694v3 Sections 1, 5, 7, 8, including explicitly open intermediate diameters and latest correction of the earlier k+3 algorithm. Current targeted arXiv/GitHub searches no equal. Independently screened the midpoint parity bound, arc consistency propagation, all-color odd closed-walk branching, unique shifted integer constraints, half-circle two-endpoint exceptions and threshold 2-SAT, exact high-degree and residual ball branching count. All source SHA and independent default Python cmp BYTE_IDENTICAL; 2,602,114 exact controls including actual full-list branches. Pure abstract decision/search graph theorem; no graph routing, GPU or hardware measurements.
+
+Original source manifest SHA-256: d77101a6c5ac4c624fa5a508bc05fda8734da4d2d1d48de1bfcae1fbf7a9d9b8. All five original source files are byte-preserved. Run bash replay.sh. RELEASE-SHA256SUMS additionally records this review and the original source manifest.
