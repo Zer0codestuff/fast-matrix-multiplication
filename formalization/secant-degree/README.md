@@ -1,9 +1,48 @@
 # Degree barriers for secant varieties of tensors
 
-This Lean 4 project contains two libraries sharing one Mathlib build:
+This Lean 4 project contains six libraries sharing one Mathlib build (`132` library modules, `799` explicitly audited theorems, zero `sorry`, zero custom axioms; every library depends only on `[propext, Classical.choice, Quot.sound]`):
 
-1. [`SecantDegree.lean`](SecantDegree.lean) (98 audited theorems, 100% unconditional): proves the [universal barrier at fa7992888](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/fa7992888f3463095e5e03c3f8ccc93264b90a57/results/universal-secant-equation-degree-barrier/README.md) and the bounds in Sections 1 to 3 of the [sub-dense result at 09fd672ae](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/09fd672ae/results/subdense-secant-equation-degree-and-linear-rank-barrier/README.md).
-2. [`SecantThreshold.lean`](SecantThreshold.lean) (20 modules, 102 audited theorems): formalizes the [exact fixed linear rank threshold at 94b5b798f](https://github.com/Zer0codestuff/fast-matrix-multiplication/tree/94b5b798f/results/fixed-linear-rank-secant-equation-threshold). All finitary, algebraic, analytic, and combinatorial cores (Sections 1, 5, 6, 8, and the algebraic identities of Sections 2 and 4) are proved unconditionally; the full phase transition (`fixed_linear_rank_threshold`) and exact dimension-3 characterization (`dim_three_exact`) take explicit narrow Lean hypotheses (`SpectralDeFinettiLimit` and `StrassenDivisibility`) with zero `sorry` and zero custom axioms.
+1. [`SecantDegree.lean`](SecantDegree.lean) (`18` modules, `98` audited theorems, 100% unconditional): proves the [universal barrier at fa7992888](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/fa7992888f3463095e5e03c3f8ccc93264b90a57/results/universal-secant-equation-degree-barrier/README.md) and the bounds in Sections 1 to 3 of the [sub-dense result at 09fd672ae](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/09fd672ae/results/subdense-secant-equation-degree-and-linear-rank-barrier/README.md).
+2. [`SecantThreshold.lean`](SecantThreshold.lean) (`20` modules, `102` audited theorems): formalizes the [exact fixed linear rank threshold at 94b5b798f](https://github.com/Zer0codestuff/fast-matrix-multiplication/tree/94b5b798f/results/fixed-linear-rank-secant-equation-threshold). All finitary, algebraic, analytic, and combinatorial cores (Sections 1, 5, 6, 8, and the algebraic identities of Sections 2 and 4) are proved unconditionally; the full phase transition (`fixed_linear_rank_threshold`) and exact dimension-3 characterization (`dim_three_exact`) take explicit narrow Lean hypotheses (`SpectralDeFinettiLimit` and `StrassenDivisibility`).
+3. [`SecantEndpoint.lean`](SecantEndpoint.lean) (`15` modules, `208` audited theorems): formalizes [three-factor secant endpoint and compression rank at 6c4bb0a15](https://github.com/Zer0codestuff/fast-matrix-multiplication/tree/6c4bb0a15/results/three-factor-secant-endpoint-and-compression-rank). All compression-rank, smoothed-potential, envelope, Konig/block-SVD congruence scaling, Derksen-Makam transfer, and border-apolarity theorems are proved unconditionally; `theorem_one`, `Pa_limsup_le`, and `theorem_two` take narrow explicit limit/realization interfaces (`BoundedBlockPrinciple` and `SchurWeylHeightRealization`).
+4. [`SecantCubic.lean`](SecantCubic.lean) (`41` modules, `132` audited theorems): formalizes [cubic secant equation threshold and directional budgets at 6c4bb0a15](https://github.com/Zer0codestuff/fast-matrix-multiplication/tree/6c4bb0a15/results/cubic-secant-equation-threshold-and-directional-budgets) across all three cubic formats `(3)`, `(2,1)`, and `(1,1,1)` and higher orders `k >= 4`. All polarization, residual, polygonal-envelope, skew compression-rank, full-substitution (`SL_h x SL_h` and cyclic division-algebra blowup), symmetric doubling, Koszul, budget-Pfaffian lower bound (`Pa_cubic_liminf_ge`, `cubic_alpha_exact_below_three_halves`), higher-order Segre/Veronese, and all-order barrier theorems are proved unconditionally; `theorem_A` and `theorem_B` take the single explicit spectral-limit interface `CubicSpectralLimit`.
+5. [`SecantQuant.lean`](SecantQuant.lean) (`27` modules, `97` audited theorems): formalizes [quantitative cubic secant endpoint at 6c4bb0a15](https://github.com/Zer0codestuff/fast-matrix-multiplication/tree/6c4bb0a15/results/quantitative-cubic-secant-endpoint) across all three cubic formats `(1,1,1)`, `(2,1)`, and `(3)`. All halving thresholds, Bargmann-Fock Gaussian and Wick fourth-moment bounds, smoothed-maximum potential and tail drop, nested scale separation and Markov concentration, Abel prefix summation and AM-GM threshold, Cauchy-Binet/Gram/Pfaffian volume bound, ordered-norm and split-pair inequalities, Section 8 exact counterexample, Duhamel/Fourier spectral transfer, parameter chain (`log_log_p0_linear`), accounting, telescoping, and cubic secant polarization are proved unconditionally; `quant_W_bound` and `quant_endpoint_rate` (Eq. 1 `d * log (log d)` rate) take the explicit finite-size local-drop interface `QuantLocalInterface`.
+6. [`SecantAboveThree.lean`](SecantAboveThree.lean) (`11` modules, `162` audited theorems): formalizes [three-factor secant degrees above three times dimension at 6c4bb0a15](https://github.com/Zer0codestuff/fast-matrix-multiplication/tree/6c4bb0a15/results/three-factor-secant-degrees-above-three-times-dimension). All Frobenius/Briancon-Skoda ideal-power, homogeneous Noether normalization, homogenization/span reduction, Pfaffian degree/compression algebra, horizontal-strip content subtraction, signed-model omitted-bank growth, one-odd charging, region support/commutation, and `10/9` parameter-budget theorems are proved unconditionally; `two_odd_pfaffian_cost_bound`, `one_odd_cost_bound`, `above_three_W_bound`, `above_three_no_equation`, and `above_three_omega_ten_ninths` take narrow explicit interfaces (`StrictFixedRatioBound`, `TwoOddSpectralBridge`, `OneOddBranching`, `AboveThreeInterface`).
+
+## Three-factor endpoint and compression rank (`SecantEndpoint`)
+
+All names below live in namespace `SecantEndpoint`.
+
+* **Section 2 compression-rank loss (`CompressionRank`):** proves unconditionally `gram_trace_le_compressionRank`, `prefix_compressionRank_le`, `compressionRank_le_two_mul_maxRank_sub_one`, `rank_two_compression_three_rowSpan`, `rank_four_compression_le_six`, `compressionRank_le_two_mul_maxRank_sub_two` (`u(L) <= 2*c(L) - 2` for `c(L) >= 3`), square/principal reduction, `three_mul_le_Na`, `Na_le_four_mul_sub_two`, and exact values `Na_one = 3`, `Na_two = 6`.
+* **Section 4 smoothed potential and envelopes (`SmoothedPotential`, `Envelopes`):** proves unconditionally `exists_unique_threshold`, `optWeight_lipschitz`, `Phi_sandwich`, `Phi_drop_lower`, `abel_prefix_ratio`, `skew_prefix_rank_ratio`, `smooth_envelope_bound`, `strong_envelope_ge_five`, `endpoint_divergence`, `strong_degree_lower_mid`, `strong_degree_lower_high`, and `theta_linear_degrees`.
+* **Section 5-6 limit assembly and converse (`LimitPrinciple`, `Converse`, `Matching`, `BlockSVD`, `ScaleBasic`, `ScaleLower`, `ScaleMinimum`, `ScaleVariation`, `SkewDouble`, `ProductVanishing`):** proves unconditionally `growth_bound_eq10`, `split_pair_averaging_bound`, `konig_matching_cover`, `exists_block_svd`, `congruence_scaling`, and `skew_pencil_pfaffian_vanish`; assembles `theorem_one` and `Pa_limsup_le` from `BoundedBlockPrinciple`, and `theorem_two` (`lim P_a(d)/d = N_a/2`) from `BoundedBlockPrinciple` and `SchurWeylHeightRealization`.
+* **Section 7-8 transfer and border apolarity (`Transfer`, `BorderApolarity`):** proves unconditionally `M_le_two_mul_sub_two`, `two_mul_M_le_Na`, `derksen_makam_exterior_lower`, `eq18_transfer_price_bound`, `eq18_endpoint_scaling`, `fillingRank_three_ge_five`, `no_linear_threshold_full_border_apolarity`, `separation_full_vs_low_degree`, and `nonsaturated_homogeneous_ideal_witness`.
+
+## Cubic threshold, directional budgets, and higher orders (`SecantCubic`)
+
+All names below live in namespace `SecantCubic`.
+
+* **Unified cubic formats, polarization, and envelopes (`Format`, `Polarization`, `CubicPure`, `CubicProjection`, `CubicCertificate`, `CubicCover`, `Residual`, `Envelope`):** proves unconditionally polarization, orbit-stabilizer partition witnesses, `W_cubic_no_equation`, `cubic_elementary`, `alphaDeg_eq_succ_iff_budget_one`, the residual star-square and split-pair conjugation identities, and the exact broken polygonal envelope `polyF`, `jensen_blockCost`, `thresholdL_lt_two`, `polygonal_to_threshold`, `inversion_eventually`, and `endpoint_eventually`.
+* **Compression rank, full substitution, and directional budget lower bounds (`PencilRank`, `ColoredPencil`, `SkewPencil`, `WeightedPrefix`, `FullSubstitution`, `DivisionAlgebra`, `DivisionElimination`, `CyclicField`, `CyclicBasis`, `CyclicProduct`, `BlowupImage`, `BlowupMatching`, `BlowupPath`, `SymmetricDoubling`, `SliceCoordinates`, `LinearMinor`, `Hodge`, `KoszulMinor`, `KoszulPacking`, `SymmetricKoszul`, `CubicKoszul`, `BudgetPfaffian`, `BudgetLower`):** proves unconditionally `compRank_le_two_mul_sub_two`, `H_ordinary_eq_Na`, `H_kappa_one = 3`, `H_kappa_two = 6`, `exists_reduced_H_kappa_maximizer`, `divisionRing_gaussian_elim`, `maxBlowupRank_dvd`, `full_substitution`, `direct_sum_skew_rank`, `cubic_below_two_construction`, `exists_budget_pfaffian_of_pencil`, `Pa_cubic_liminf_ge`, and `cubic_alpha_exact_below_three_halves`.
+* **Higher-order exact range and all-order barrier (`HigherSpaces`, `HigherSingleton`, `TupleCard`, `VeroneseChart`, `HigherSegre`, `HigherVeronese`, `HigherOrder`, `HigherOdd`, `AllOrderBarrier`):** proves unconditionally `segre_ge_four_asymptotic`, `veronese_ge_four_asymptotic`, `segre_odd_below_two`, `veronese_odd_below_two`, `allOrder_W_bound`, `allOrder_barrier_eq21`, and `allOrder_dense_annihilator`.
+* **Main cubic assembly (`CubicLimit`):** proves `cubicProject_eq_zero_of_cubicBudget`, `CubicState.telescope_polyF`, and `cubic_alpha_theta_below_two` unconditionally, and assembles `polygonalBound_of_spectralLimit`, `Pa_cubic_limsup_le`, `cubic_alpha_gt_succ_above_three_halves`, `theorem_A`, and `theorem_B` from `CubicSpectralLimit`.
+
+## Quantitative cubic endpoint rate (`SecantQuant`)
+
+All names below live in namespace `SecantQuant`.
+
+* **Section 1 thresholds and Gaussian algebra (`Thresholds`, `Gaussian`, `Main`):** proves unconditionally `delta_step_le_half`, `log_inv_delta_le`, `parseval_bound_le`, `tail_G_bound_le`, `halving_arm_step`, `halving_rank_induction`, `gaussian_product_positivity`, `gaussian_product_upper`, `gaussian_linear_bound`, `gaussian_matrix_energy_bound`, `gaussian_frobMoment_le`, `gaussNormSq_eq_polyGaussNormSq`, `wick_fourth_eq`, `wick_fourth_le`, `tail_ineq`, and `leading_singVal_sq_le`.
+* **Sections 2-3 smoothed potential and scale separation (`Potential`, `ScaleSeparation`):** proves unconditionally `existsUnique_optThreshold`, `phiObj_strong_optimality`, `Phi_sandwich`, `optWeight_support_card_le`, `optWeight_eq_zero_of_ge_L`, `optWeight_lipschitz`, `potential_tail_drop`, `mul_hScale_eq`, `T0Param_eq`, `pigeonhole_stage`, `shapeContent_remove_first_row`, `shapeContent_remove_first_col`, `slot_failure_prob_bound`, `psd_discarded_trace_le_sqrt`, `markov_concentration_event`, and `good_event_eq8`.
+* **Section 4 prefix summation and Pfaffian volume (`Prefix`, `GramBinet`, `GramLower`, `Inversions`, `TwoForm`, `ExteriorProduct`, `ExteriorPower`, `CrossBasic`, `Cross`, `CrossOne`, `PfaffianEmbedding`, `PfaffianPerm`, `PfaffianDuplicate`, `PfaffianBorder`, `PfaffianCayley`, `PfaffianSquares`, `PfaffianExp`, `Pfaffian`):** proves unconditionally `retained_rows_trace`, `prefix_summation_eq9`, `amgm_success_threshold`, `cauchy_binet_gram`, `gram_det_ge_of_orth_dist`, `bordered_det_pfaffian`, `det_eq_pfaffian_sq`, `sum_sq_pfaffian_sq_eq_det`, `sum_sq_pfaffian_le_exp`, and `pfaffian_volume_bound` (Eq. 10).
+* **Sections 5-8 ordered norm, spectral transfer, counterexample, accounting, and assembly (`OrderedNorm`, `SpectralTransfer`, `Accounting`, `CubicSecant`, `Main`):** proves unconditionally `section5_factorial_ratio_le_one`, `gaussian_le_ordered_norm`, `pair_preservation_ratio_ge`, `split_pair_bracket_bound`, `section8_false_transfer_counterexample`, `spectral_gCutoff_lipschitz`, `duhamel_unitary_bound`, `fourier_cutoff_transfer`, `correct_order_support_inference`, `log_inv_delta_Hmax_le_U`, `log_log_p0_linear`, `endpoint_accounting_ineq`, `telescope_local_drop`, `telescoped_budget_le`, `eq1_specialization`, `cubic_polarization`, `cubic_partition_witness`, and `W_cubic_no_equation`; assembles `quant_W_bound` and `quant_endpoint_rate` (Theorem 1 Eq. 1) from `QuantLocalInterface`.
+
+## Polynomial degree gap above `3d` (`SecantAboveThree`)
+
+All names below live in namespace `SecantAboveThree`.
+
+* **Section 1 Briancon-Skoda / Noether / Pfaffian reduction (`FrobeniusIdeal`, `NoetherNorm`, `Homogenize`, `Pfaffian`):** proves unconditionally `frobenius_ideal_power_charP`, `ideal_power_of_integral_rel_complex`, `homogeneous_noether_normalization`, `homogeneous_integral_relation`, `homogenize_power_integral`, `span_degree_reduction`, `pfaffian_span_cost_reduction`, `even_factor_compression`, `restricted_pfaffian_degree_le`, `restrictAllowed_pfaffianCoeff`, `restrictedPfaffianGen_finite_family`, and `exists_large_power_strict_ratio`; proves `two_odd_pfaffian_cost_bound` and `two_odd_pfaffian_span_bound` from `StrictFixedRatioBound` and `TwoOddSpectralBridge`.
+* **Section 2 signed one-odd model and charging (`HorizontalStrip`, `SignedModel`, `OneOddGrowth`, `OneOddCharging`):** proves unconditionally `content_subtraction`, `missed_tallest_column`, `one_tall_bank_step_bound`, `one_odd_omitted_bank_bound`, `one_odd_three_bank_average`, `one_species_omitted_bank_bound`, `exists_nonzero_speciesProj`, `one_odd_charging_telescope`, and `one_tall_bank_charging_telescope`.
+* **Section 3 regions, parameter budget, and main assembly (`Regions`, `Parameters`, `Main`):** proves unconditionally `region_X_exact_support`, `region_Y_exact_10`, `region_Z_zero_first`, `entirely_odd_singleton_bound`, `exists_maximal_allOdd_decomp`, `exists_region_XYZ_decomp`, `total_above_three_budget`, `excluded_degree_bound`, and `omega_ten_ninths_budget`; proves `one_odd_cost_bound` from `OneOddBranching`, and `above_three_W_bound`, `above_three_no_equation`, and `above_three_omega_ten_ninths` (`alpha_{floor(c*d)} = Omega_c(d^(10/9))` for `c > 3`) from `AboveThreeInterface`.
 
 ## Exact 2d fixed linear rank threshold (`SecantThreshold`)
 
@@ -39,43 +78,15 @@ All names below live in namespace `SecantThreshold`.
 | [DimThree](SecantThreshold/DimThree.lean) | `Q4_homogeneous`, `Q4_eval_witness`, `Q4_ne_zero`, `Q4_budget`, `dim_three_lower`, `vanish_order_sigma4`, `dim_three_upper_of_div`, `dim_three_exact` |
 | [Main](SecantThreshold/Main.lean) | `fixed_linear_rank_threshold` |
 
-## Three-bank results
+## Three-bank and earlier results (`SecantDegree`)
 
-Let `d : Fin 3 → ℕ` satisfy `d i ≤ D` for every bank. The predicate `NoEquation d r k` says that every degree-`k` homogeneous polynomial vanishing on the affine Zariski closure of sums of `r` pure tensors is zero.
+Let `d : Fin 3 -> Nat` satisfy `d i <= D` for every bank. The predicate `NoEquation d r k` says that every degree-`k` homogeneous polynomial vanishing on the affine Zariski closure of sums of `r` pure tensors is zero.
 
-* [`three_tensor_sixteen`](SecantDegree/TwoBank.lean) proves `NoEquation d r k` for `0 < D` and `16 * D * k ≤ r^2`. Both rank and degree are otherwise unrestricted.
+* [`three_tensor_sixteen`](SecantDegree/TwoBank.lean) proves `NoEquation d r k` for `0 < D` and `16 * D * k <= r^2`. Both rank and degree are otherwise unrestricted.
 * [`subdense_artinian`](SecantDegree/SubDense.lean) proves (3) in the polarized annihilator formulation. If `Diag univ f` and `Killed (a+1) f`, then `f = 0` for `p > max (48*D*a) (32^3*a^6)`. The projection version `subdense_project_zero` works on any active set of `p` slots.
 * [`subdense_witness`](SecantDegree/SubDense.lean) proves (1). Every nonzero degree-`k` homogeneous polynomial has nonzero evaluation on a weighted sum of at most `48 D (1 + log k) + 40 k^(5/6)` pure tensors. The witness includes both the weights and the factors. Degree zero admits the empty sum.
-* `subdense_no_equation` proves `NoEquation d r k` when `r` reaches that real bound. `subdense_six_fifths` gives the explicit sufficient conditions `k ≤ (r/80)^(6/5)` and `48 D (1 + log k) ≤ r/2`. These conditions use real division and real powers.
-
-### How the short-bank proof works
-
-1. [TwoBank](SecantDegree/TwoBank.lean) normalizes a triple of permutations by its omitted entry to prove (4). It applies this identity to the original invariant before absorbing the smaller projection. The existing grouped swap bound gives (5) with separate dimension bounds `H₁,H₂,H₃` and threshold `a*(1 + H₂ + H₃) + a^2*H₁`. Inactive slots may carry arbitrary data.
-2. [Width](SecantDegree/Width.lean) calls a bank narrow when all its symmetrizers on more than `w` active slots vanish. On a permutation orbit, the least permutation with nonzero coefficient cannot have a decreasing subsequence longer than `w`. Lengths of decreasing subsequences give at most `w` increasing color classes. Subtracting a signed coset supported on these classes eliminates the least coefficient while preserving every required vanishing. Finite induction gives `alternating_test`. Applying it in all three banks gives `three_width`. Two slots with the same triple of colors would reverse all three signs while leaving the diagonal invariant unchanged, so there are at most `w^3` slots.
-3. [ShortBank](SecantDegree/ShortBank.lean) takes as many disjoint symmetric rows of size greater than `w = p / (H+1)` as possible, up to `H` rows, retaining a nonzero product. If they cover at least half the current slots, summing over matchings to their row colors realizes an invariant on an alphabet of size `H`. This construction commutes with the required projections. Otherwise the remaining slots are narrow in that bank and retain all earlier width bounds. Three such remainders would contradict `8*w^3 < p`. The theorem `short_bank_dichotomy` supplies the subset with at least `p/8` slots and a nonzero `ShortModel` preserving block absence.
-4. [SubDense](SecantDegree/SubDense.lean) checks both cube inequalities for `H = floor(2 p^(2/3))`, derives (6), and proves (3) using integer arithmetic. Greedy extraction of a largest surviving block charges each slot at most `48 D / s + 6 / s^(1/6)` at residual size `s`. The sum for `s = 1,...,k` is `labelBudget D k`. Theorems `subdense_witness_sum` and `subdense_no_equation_sum` retain this finer bound. The harmonic estimate and the telescoping power estimate yield (1).
-
-This covers the stated degree bounds and the polarized formulation of (3). The separate commutative-algebra presentation of the quotient and the linear-rank results in later sections are outside this formalization.
-
-## Earlier results
-
-* **Quadratic three-tensor barrier (`SecantDegree.three_tensor`)**: for every three-tensor format `d : Fin 3 -> Nat` with `0 < D`, `forall i, d i <= D`, and every `r <= D^2`, every homogeneous polynomial of degree `k <= r^2 / (64 * D)` vanishing on the Zariski closure `secant d r` is identically zero (`NoEquation d r k`).
-* **Matching dense upper bound and tightness (`SecantDegree.dense_upper_bound`, `SecantDegree.sharp_dense_cubic`)**: for every `0 < eps < 1/3`, there exist `C > 0` and `d0` such that for all `d >= d0` and `r = floor(eps * d^2)`, no nonzero equation exists up to degree `floor(r^2 / (64 * d))`, while a nonzero defining equation does exist at degree `C * d^3`.
-* **General tensor order (`SecantDegree.general_order`)**: for every tensor order `t + 3` with nonempty-cut bound `D`, every `k <= D^(t+3)`, and every `r` satisfying `(t+2)^(t+2) * (2^(t+4) * D) * k^(t+1) <= r^(t+2)`, `NoEquation d r k` holds.
-* **Artinian directional-derivative bound (`SecantDegree.artinian`)**: any diagonally symmetric `p`-linear form annihilating all `(a+1)`-fold rank-one directional derivatives vanishes identically whenever `B d a < p`.
-* **Finite non-vacuity checks (`SecantDegree/Example.lean`)**: `fmt222_no_eq_2_2` verifies `NoEquation fmt222 2 2`, while `minor222_ne_zero` and `minor222_equation` exhibit an explicit nonzero degree-2 flattening minor vanishing on `secant fmt222 1`.
-
-### Earlier proof architecture
-
-The formalization proves every intermediate step from first principles without assuming Schur-Weyl duality, Young tableaux, or Stirling's approximation:
-
-* The grouped Jucys-Murphy lower bound (`SecantDegree.StarAction.groupedJM`) is derived directly in [`SecantDegree/Grouped.lean`](SecantDegree/Grouped.lean) via finite-dimensional Hilbert-space symmetry, stabilizer averaging, and spectral bounds for involution sums.
-* The adaptive clustering recurrence in [`SecantDegree/Adaptive.lean`](SecantDegree/Adaptive.lean) and [`SecantDegree/ThreeTensor.lean`](SecantDegree/ThreeTensor.lean) uses pure integer budget arithmetic (`a = ((t+2)*k - 1) / (r + 1)`), avoiding fractional-power rounding estimates.
-* The matching `O_eps(d^3)` upper bound in [`SecantDegree/UpperBound.lean`](SecantDegree/UpperBound.lean) uses exact stars-and-bars monomial counting, the elementary bound `m^m <= 3^m * m!`, and a linear-algebraic kernel argument on the rank-`r` parameterization map.
-
-## Declaration map
-
-All names below live in namespace `SecantDegree`.
+* `subdense_no_equation` proves `NoEquation d r k` when `r` reaches that real bound. `subdense_six_fifths` gives the explicit sufficient conditions `k <= (r/80)^(6/5)` and `48 D (1 + log k) <= r/2`.
+* **Quadratic three-tensor barrier (`SecantDegree.three_tensor`), matching dense upper bound (`SecantDegree.dense_upper_bound`, `SecantDegree.sharp_dense_cubic`), general tensor order (`SecantDegree.general_order`), Artinian directional-derivative bound (`SecantDegree.artinian`), and finite non-vacuity checks (`SecantDegree/Example.lean`)** remain unchanged and 100% unconditional.
 
 | Module | Key declarations |
 | --- | --- |
@@ -107,6 +118,20 @@ export PATH="$HOME/.elan/bin:$PATH"
 lake build
 lake env lean Audit.lean
 lake env lean AuditThreshold.lean
+lake env lean AuditEndpoint.lean
+lake env lean AuditCubic.lean
+lake env lean AuditQuant.lean
+lake env lean AuditAboveThree.lean
 ```
 
-[`Audit.lean`](Audit.lean) traverses all transitive dependencies of every declaration in the `SecantDegree` namespace, rejects any axiom outside `propext`, `Classical.choice`, and `Quot.sound`, and prints axiom reports for 98 named theorems, including the original 65. [`AuditThreshold.lean`](AuditThreshold.lean) runs the same exhaustive dependency audit across the entire `SecantThreshold` namespace and prints axiom reports for all 102 named theorems. Both dependency checks cover private and generated declarations.
+Each `Audit*.lean` script traverses all transitive dependencies of every declaration in its library namespace (including private and generated declarations), rejects any axiom outside `propext`, `Classical.choice`, and `Quot.sound`, and prints axiom reports for every named theorem:
+
+| Audit script | Library | Modules | Audited theorems |
+| --- | --- | ---: | ---: |
+| [`Audit.lean`](Audit.lean) | `SecantDegree` | 18 | 98 |
+| [`AuditThreshold.lean`](AuditThreshold.lean) | `SecantThreshold` | 20 | 102 |
+| [`AuditEndpoint.lean`](AuditEndpoint.lean) | `SecantEndpoint` | 15 | 208 |
+| [`AuditCubic.lean`](AuditCubic.lean) | `SecantCubic` | 41 | 132 |
+| [`AuditQuant.lean`](AuditQuant.lean) | `SecantQuant` | 27 | 97 |
+| [`AuditAboveThree.lean`](AuditAboveThree.lean) | `SecantAboveThree` | 11 | 162 |
+| **Total** | **6 libraries** | **132** | **799** |

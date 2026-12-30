@@ -1,0 +1,3 @@
+import SecantCubic.HigherSegre
+import SecantCubic.HigherVeronese
+import SecantCubic.CubicKoszul

@@ -1,6 +1,6 @@
 name = "secant_degree"
 version = "0.1.0"
-defaultTargets = ["SecantDegree", "SecantThreshold"]
+defaultTargets = ["SecantDegree", "SecantThreshold", "SecantEndpoint", "SecantCubic", "SecantQuant", "SecantAboveThree"]
 
 [[require]]
 name = "mathlib"
@@ -11,3 +11,15 @@ name = "SecantDegree"
 
 [[lean_lib]]
 name = "SecantThreshold"
+
+[[lean_lib]]
+name = "SecantEndpoint"
+
+[[lean_lib]]
+name = "SecantCubic"
+
+[[lean_lib]]
+name = "SecantQuant"
+
+[[lean_lib]]
+name = "SecantAboveThree"
