@@ -1,0 +1,155 @@
+{
+  "counts": {
+    "actual_ancestor_neighbor": 1938,
+    "actual_balance_geometric_block": 1,
+    "actual_boundary_invariant": 546,
+    "actual_cells": 90,
+    "actual_cycle_new_edge": 81,
+    "actual_external_matching": 5,
+    "actual_no_incomparable_fill": 1938,
+    "actual_peo_later_clique": 664,
+    "actual_rounding": 3,
+    "base_cubic": 9,
+    "base_multigraph_cut": 70,
+    "cut_formula": 90,
+    "depth_total": 48,
+    "disjoint_round_debit": 22,
+    "exact_ancestor_depth_bound": 16,
+    "exact_physical_path_characterization": 664,
+    "exact_same_group_bound": 16,
+    "exact_tail_constant_choice": 3,
+    "fiber_count": 2910,
+    "group_debit": 360,
+    "internal_gadget_cut": 2616,
+    "literal_degree2_ports": 9,
+    "literal_expansion": 360,
+    "literal_group_partition": 5,
+    "literal_subdivision_bipartite": 369,
+    "literal_subdivision_size": 9,
+    "majority_move_literal": 680,
+    "node_bound": 90,
+    "node_round_exact": 90,
+    "physical_bipartite": 996,
+    "physical_cubic": 5,
+    "physical_separator_debit": 14,
+    "physical_size_floor": 19,
+    "physical_split_edges": 14,
+    "port_rounding_ledger": 680,
+    "product_cut_exact": 2910,
+    "product_weight": 3,
+    "round_cut_exact": 2910,
+    "rounded_cut_literal": 680,
+    "subdivision_cut_base": 360,
+    "tail_degree_rounded": 112,
+    "tail_degree_weight": 112,
+    "unique_cross_ports": 84,
+    "unused_ports": 19,
+    "weighted_cut_final": 680,
+    "weighted_cut_internal": 680,
+    "weighted_move_mass": 680
+  },
+  "records": [
+    {
+      "d": 4,
+      "nu": 2,
+      "power_vertices": 16,
+      "round_error": "160/7",
+      "rounded_edges": 4704
+    },
+    {
+      "d": 2,
+      "nu": 3,
+      "power_vertices": 9,
+      "round_error": "12174/1001",
+      "rounded_edges": 822
+    },
+    {
+      "d": 2,
+      "nu": 4,
+      "power_vertices": 16,
+      "round_error": "151009216/11700675",
+      "rounded_edges": 3392
+    },
+    {
+      "actual_fill_edges": 421,
+      "completed_edges": 541,
+      "cut_samples": 128,
+      "gadget_sizes": [
+        32,
+        24,
+        24
+      ],
+      "physical_edges": 120,
+      "physical_vertices": 80
+    },
+    {
+      "actual_fill_edges": 1025,
+      "completed_edges": 1217,
+      "cut_samples": 136,
+      "gadget_sizes": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "physical_edges": 192,
+      "physical_vertices": 128
+    },
+    {
+      "actual_fill_edges": 2526,
+      "completed_edges": 2862,
+      "cut_samples": 152,
+      "gadget_sizes": [
+        32,
+        32,
+        64,
+        48,
+        48
+      ],
+      "physical_edges": 336,
+      "physical_vertices": 224
+    },
+    {
+      "actual_fill_edges": 416,
+      "completed_edges": 536,
+      "cut_samples": 128,
+      "gadget_sizes": [
+        24,
+        32,
+        24
+      ],
+      "physical_edges": 120,
+      "physical_vertices": 80
+    },
+    {
+      "actual_fill_edges": 1042,
+      "completed_edges": 1270,
+      "cut_samples": 136,
+      "gadget_sizes": [
+        32,
+        24,
+        48,
+        48
+      ],
+      "physical_edges": 228,
+      "physical_vertices": 152
+    },
+    {
+      "W": 100,
+      "d_certificate": 2560001,
+      "h": 10
+    },
+    {
+      "W": 300000,
+      "d_certificate": 5120001,
+      "h": 10000
+    },
+    {
+      "W": 1000000000000000000,
+      "d_certificate": 10240001,
+      "h": 1000000
+    }
+  ],
+  "status": "EXACT_PASS",
+  "total_checks": 24660
+}

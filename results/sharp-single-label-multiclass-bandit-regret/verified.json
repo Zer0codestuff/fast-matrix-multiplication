@@ -1,0 +1,91 @@
+{
+  "checks": {
+    "active_pair_and_color_caps": 6504,
+    "actual_selective_any_hit": 2439,
+    "actual_selective_color_hit": 2439,
+    "affine_hit_density": 99,
+    "affine_row_size": 344,
+    "base_label_simplex": 99,
+    "base_tree_probability": 3,
+    "color_overshoot_second_moment": 3,
+    "conditional_color_variance_bound": 6504,
+    "correct_kl_ratio": 5049,
+    "finite_cover_overrides": 6000,
+    "full_pair_martingale_exact": 64,
+    "likelihood_conditional_mean": 91056,
+    "literal_bandit_dim_bounds": 3,
+    "literal_chi_square": 338349,
+    "literal_color_weight_mean": 6504,
+    "literal_multiclass_dim": 3,
+    "literal_planted_regret": 3,
+    "martingale_variance_orthogonality": 8,
+    "negative_covariance_count": 2395,
+    "pair_stop_reference_maximal": 3,
+    "planted_color_change_of_measure": 3,
+    "planted_label_simplex": 5049,
+    "positive_propensity": 4200,
+    "selective_first_moment": 120,
+    "selective_second_moment": 120,
+    "soa_actual_hypothesis": 72000,
+    "soa_drop": 16695,
+    "stopped_color_martingale_exact": 8,
+    "stopped_pair_martingale_exact": 64,
+    "true_active_any_global": 3,
+    "true_active_hit_global": 3,
+    "wealth_drift_exact_interval": 4200,
+    "weighted_incidence_mean": 30,
+    "weighted_incidence_var": 30,
+    "wrong_kl_ratios": 333300
+  },
+  "records": {
+    "finite_q2_k2_dims": [
+      3,
+      4
+    ],
+    "finite_q2_k3_dims": [
+      3,
+      5
+    ],
+    "finite_q2_k4_dims": [
+      3,
+      6
+    ],
+    "stops_k2_H3/2_policy1": {
+      "actual_regret": "1/4",
+      "color_change_bound": "0",
+      "largest_stopped_color": "40/21",
+      "largest_stopped_pair": "15/7",
+      "leaves": 21952,
+      "pair_overshoots": 13946,
+      "planted_color_stop": "0",
+      "planted_pair_stop": "565021/4390400",
+      "reference_pair_stop": "1673971/21952000",
+      "variance_sum": "1830010529/20329747200"
+    },
+    "stops_k3_H3_policy2": {
+      "actual_regret": "3/4",
+      "color_change_bound": "593519/4704000",
+      "largest_stopped_color": "539/128",
+      "largest_stopped_pair": "475/64",
+      "leaves": 21952,
+      "pair_overshoots": 10976,
+      "planted_color_stop": "593519/4704000",
+      "planted_pair_stop": "751/19200",
+      "reference_pair_stop": "1/120",
+      "variance_sum": "20114001/29360128"
+    },
+    "stops_k3_H8_policy0": {
+      "actual_regret": "65482887/87808000",
+      "color_change_bound": "1028473/6585600",
+      "largest_stopped_color": "539/128",
+      "largest_stopped_pair": "125/8",
+      "leaves": 21952,
+      "pair_overshoots": 530,
+      "planted_color_stop": "1028473/6585600",
+      "planted_pair_stop": "0",
+      "reference_pair_stop": "0",
+      "variance_sum": "79273357803/115091701760"
+    }
+  },
+  "total": 903696
+}

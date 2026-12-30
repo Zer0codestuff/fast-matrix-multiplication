@@ -1,0 +1,246 @@
+{
+  "checks": {
+    "actual_full_tree_binary_square_equation": 1160,
+    "actual_full_tree_sorted_order_debit": 1160,
+    "actual_tree_size_connectivity": 5,
+    "arbitrary_assignment_bound": 120,
+    "binary_peak_guard": 531,
+    "exact_tree_permutation_vs_assignment": 225,
+    "full_tree_exact_threshold": 5,
+    "histogram_identity": 7147,
+    "literal_radius_three": 5,
+    "literal_rx3c_input": 5,
+    "literal_spoke_bank_size": 33,
+    "mirror_exact_baseline": 96,
+    "mirror_suffix_identity": 96,
+    "normalization_binary_endpoint": 792,
+    "normalization_prefix": 792,
+    "normalization_private_leaves": 120,
+    "normalization_root_connectors": 120,
+    "physical_edge_assignment": 13748213,
+    "physical_histogram_delta_all_levels": 68600,
+    "radius_two_brute_optimum": 309,
+    "radius_two_histogram_scan": 695,
+    "radius_two_literal_assign": 310,
+    "singleton": 1,
+    "small_connector_degree": 5,
+    "sorted_order_upper": 5982,
+    "toy_binary_physical_endpoint": 18222,
+    "toy_fixed_r_physical_prefix": 31910,
+    "transfer_exact": 612,
+    "transfer_sign": 1200
+  },
+  "full_instances": [
+    {
+      "edges": 445,
+      "optimum": 8955,
+      "sets": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "threshold": 8955,
+      "vertices": 446,
+      "yes": true
+    },
+    {
+      "edges": 1507,
+      "optimum": 75538,
+      "sets": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "threshold": 75538,
+      "vertices": 1508,
+      "yes": true
+    },
+    {
+      "edges": 1507,
+      "optimum": 75540,
+      "sets": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "threshold": 75538,
+      "vertices": 1508,
+      "yes": false
+    },
+    {
+      "edges": 3559,
+      "optimum": 328713,
+      "sets": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          9
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          1,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          8,
+          9
+        ],
+        [
+          4,
+          7,
+          9
+        ]
+      ],
+      "threshold": 328713,
+      "vertices": 3560,
+      "yes": true
+    },
+    {
+      "edges": 3559,
+      "optimum": 328715,
+      "sets": [
+        [
+          5,
+          6,
+          8
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          4,
+          7,
+          8
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          3,
+          9
+        ],
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "threshold": 328713,
+      "vertices": 3560,
+      "yes": false
+    }
+  ],
+  "total_exact": 13888471
+}

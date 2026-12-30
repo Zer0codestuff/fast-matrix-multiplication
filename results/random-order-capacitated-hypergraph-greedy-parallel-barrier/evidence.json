@@ -1,0 +1,455 @@
+{
+  "counts": {
+    "actual_order_cases": 139619,
+    "batch_physical_root_commits": 275976,
+    "batch_seq_edge_identity_checks": 456896,
+    "certified_priority_order_cases": 27887,
+    "chain_first_round_group_checks": 91,
+    "chain_initial_cutoff_checks": 81,
+    "chain_round_lower_checks": 10,
+    "exact_earlier_saturation_edge_checks": 456896,
+    "exact_gate_count_checks": 82982,
+    "exact_quantile_window_arithmetic_checks": 840,
+    "literal_stalled_tail_group_states": 386,
+    "physical_edges_checked": 67896,
+    "physical_pins_checked": 272120,
+    "physical_vertices_checked": 77634
+  },
+  "exhaustive": [
+    {
+      "M": 5,
+      "certified": 186,
+      "gates": [
+        [
+          "const",
+          [
+            0
+          ]
+        ],
+        [
+          "const",
+          [
+            1
+          ]
+        ]
+      ],
+      "orders": 252,
+      "q": [
+        1,
+        3
+      ]
+    },
+    {
+      "M": 5,
+      "certified": 186,
+      "gates": [
+        [
+          "const",
+          [
+            0
+          ]
+        ],
+        [
+          "not",
+          [
+            0
+          ]
+        ]
+      ],
+      "orders": 252,
+      "q": [
+        1,
+        3
+      ]
+    },
+    {
+      "M": 5,
+      "certified": 186,
+      "gates": [
+        [
+          "const",
+          [
+            1
+          ]
+        ],
+        [
+          "const",
+          [
+            0
+          ]
+        ]
+      ],
+      "orders": 252,
+      "q": [
+        1,
+        3
+      ]
+    },
+    {
+      "M": 5,
+      "certified": 186,
+      "gates": [
+        [
+          "const",
+          [
+            1
+          ]
+        ],
+        [
+          "not",
+          [
+            0
+          ]
+        ]
+      ],
+      "orders": 252,
+      "q": [
+        1,
+        3
+      ]
+    },
+    {
+      "M": 4,
+      "certified": 6783,
+      "gates": [
+        [
+          "const",
+          [
+            0
+          ]
+        ],
+        [
+          "const",
+          [
+            0
+          ]
+        ],
+        [
+          "nand",
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "orders": 34650,
+      "q": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "M": 4,
+      "certified": 6783,
+      "gates": [
+        [
+          "const",
+          [
+            0
+          ]
+        ],
+        [
+          "const",
+          [
+            1
+          ]
+        ],
+        [
+          "nand",
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "orders": 34650,
+      "q": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "M": 4,
+      "certified": 6783,
+      "gates": [
+        [
+          "const",
+          [
+            1
+          ]
+        ],
+        [
+          "const",
+          [
+            0
+          ]
+        ],
+        [
+          "nand",
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "orders": 34650,
+      "q": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "M": 4,
+      "certified": 6783,
+      "gates": [
+        [
+          "const",
+          [
+            1
+          ]
+        ],
+        [
+          "const",
+          [
+            1
+          ]
+        ],
+        [
+          "nand",
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "orders": 34650,
+      "q": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "larger": [
+    {
+      "M": 64,
+      "certified": true,
+      "chain": false,
+      "chain_cutoffs": false,
+      "h": 7,
+      "kind": "round_robin",
+      "root_sizes": [
+        179,
+        22,
+        18,
+        5,
+        4
+      ],
+      "rounds": 5
+    },
+    {
+      "M": 32,
+      "certified": true,
+      "chain": true,
+      "chain_cutoffs": true,
+      "h": 3,
+      "kind": "round_robin",
+      "root_sizes": [
+        40,
+        5,
+        4
+      ],
+      "rounds": 3
+    },
+    {
+      "M": 72,
+      "certified": true,
+      "chain": true,
+      "chain_cutoffs": true,
+      "h": 8,
+      "kind": "round_robin",
+      "root_sizes": [
+        260,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5
+      ],
+      "rounds": 8
+    },
+    {
+      "M": 136,
+      "certified": true,
+      "chain": true,
+      "chain_cutoffs": true,
+      "h": 16,
+      "kind": "round_robin",
+      "root_sizes": [
+        1028,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5
+      ],
+      "rounds": 16
+    },
+    {
+      "M": 264,
+      "certified": true,
+      "chain": true,
+      "chain_cutoffs": true,
+      "h": 32,
+      "kind": "round_robin",
+      "root_sizes": [
+        4100,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5
+      ],
+      "rounds": 32
+    },
+    {
+      "M": 1024,
+      "certified": true,
+      "chain_cutoffs": true,
+      "h": 3,
+      "kind": "seeded_permutation",
+      "root_sizes": [
+        1275,
+        147,
+        115
+      ],
+      "rounds": 3,
+      "seed": 17
+    },
+    {
+      "M": 1024,
+      "certified": true,
+      "chain_cutoffs": true,
+      "h": 3,
+      "kind": "seeded_permutation",
+      "root_sizes": [
+        1289,
+        111,
+        137
+      ],
+      "rounds": 3,
+      "seed": 983
+    },
+    {
+      "M": 2304,
+      "certified": true,
+      "chain_cutoffs": true,
+      "h": 5,
+      "kind": "seeded_permutation",
+      "root_sizes": [
+        4983,
+        183,
+        219,
+        186,
+        191
+      ],
+      "rounds": 5,
+      "seed": 17
+    },
+    {
+      "M": 2304,
+      "certified": true,
+      "chain_cutoffs": true,
+      "h": 5,
+      "kind": "seeded_permutation",
+      "root_sizes": [
+        5020,
+        187,
+        161,
+        215,
+        179
+      ],
+      "rounds": 5,
+      "seed": 983
+    },
+    {
+      "M": 5184,
+      "certified": true,
+      "chain_cutoffs": true,
+      "h": 8,
+      "kind": "seeded_permutation",
+      "root_sizes": [
+        18770,
+        273,
+        289,
+        306,
+        246,
+        304,
+        284,
+        268
+      ],
+      "rounds": 8,
+      "seed": 17
+    },
+    {
+      "M": 5184,
+      "certified": true,
+      "chain_cutoffs": true,
+      "h": 8,
+      "kind": "seeded_permutation",
+      "root_sizes": [
+        18763,
+        289,
+        255,
+        291,
+        248,
+        349,
+        266,
+        279
+      ],
+      "rounds": 8,
+      "seed": 983
+    }
+  ]
+}

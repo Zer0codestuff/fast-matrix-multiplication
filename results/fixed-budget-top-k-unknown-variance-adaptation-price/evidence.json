@@ -1,0 +1,375 @@
+{
+  "counts": {
+    "bank_KL_interval": 1175,
+    "bank_actual_crosspair_certificate": 1175,
+    "bank_adaptation_ratio_quarter": 235,
+    "bank_allocation_exact": 1175,
+    "bank_changed_answer": 1175,
+    "bank_common_affine_KL_invariance": 1175,
+    "bank_common_affine_means_variances": 1175,
+    "bank_common_affine_oracle_invariance": 1175,
+    "bank_finite_full_R_lower": 180,
+    "bank_finite_ratio_lower": 1175,
+    "bank_reflection_oracle": 550,
+    "cluster_all_crosspair_certificate": 30030,
+    "cluster_allocation_exact": 1716,
+    "cluster_each_ratio_near_one": 1716,
+    "cluster_full_n_forces": 198,
+    "cluster_full_n_near_endpoint": 66,
+    "cluster_single_change_switch": 1716,
+    "equal_count_early_bank_budget": 12162,
+    "equal_count_full_budget": 1960,
+    "free_envelope_all_spreads": 6081,
+    "free_exact_denominator_increment": 6823,
+    "free_monotonic": 6823,
+    "free_telescope_Z_positive": 109,
+    "free_telescope_Z_upper": 109,
+    "free_telescope_exact_product": 109,
+    "known_bound_finite_profile_lower": 431,
+    "known_bound_pointwise": 6081,
+    "known_bound_schedule_mass": 980,
+    "known_bound_schedule_monotonic": 980,
+    "log_telescope_summand": 4238,
+    "stream_clean_correct": 616,
+    "stream_count_monotonic": 24035,
+    "stream_first_mistake": 634,
+    "stream_literal_budget": 5570,
+    "stream_literal_prefix": 24035,
+    "stream_oracle_gap_mass": 4332,
+    "stream_spread_mass": 4332,
+    "stream_terminal_budget_and_cardinality": 1250,
+    "stream_true_class_count": 4332,
+    "two_arm_exact_translation_min": 1414,
+    "two_arm_finite_KL_remainder": 1414,
+    "two_arm_global_exact_ratio_lower": 707,
+    "two_arm_uniform_attains": 7
+  },
+  "exact_structural_controls": 165371,
+  "finite_certificates": [
+    {
+      "k": 1,
+      "n": 4,
+      "rational_certificate_milli": 367,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 1,
+      "n": 4,
+      "rational_certificate_milli": 555,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 1,
+      "n": 4,
+      "rational_certificate_milli": 795,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 1,
+      "n": 4,
+      "rational_certificate_milli": 1316,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 1,
+      "n": 4,
+      "rational_certificate_milli": 2320,
+      "variance_growth_mode": 100
+    },
+    {
+      "k": 2,
+      "n": 4,
+      "rational_certificate_milli": 269,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 2,
+      "n": 4,
+      "rational_certificate_milli": 421,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 2,
+      "n": 4,
+      "rational_certificate_milli": 593,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 2,
+      "n": 4,
+      "rational_certificate_milli": 951,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 2,
+      "n": 4,
+      "rational_certificate_milli": 1593,
+      "variance_growth_mode": 100
+    },
+    {
+      "k": 3,
+      "n": 4,
+      "rational_certificate_milli": 367,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 3,
+      "n": 4,
+      "rational_certificate_milli": 555,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 3,
+      "n": 4,
+      "rational_certificate_milli": 795,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 3,
+      "n": 4,
+      "rational_certificate_milli": 1316,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 3,
+      "n": 4,
+      "rational_certificate_milli": 2320,
+      "variance_growth_mode": 100
+    },
+    {
+      "k": 1,
+      "n": 8,
+      "rational_certificate_milli": 460,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 1,
+      "n": 8,
+      "rational_certificate_milli": 921,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 1,
+      "n": 8,
+      "rational_certificate_milli": 1372,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 1,
+      "n": 8,
+      "rational_certificate_milli": 2454,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 1,
+      "n": 8,
+      "rational_certificate_milli": 4953,
+      "variance_growth_mode": 100
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "rational_certificate_milli": 312,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "rational_certificate_milli": 666,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "rational_certificate_milli": 966,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "rational_certificate_milli": 1640,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "rational_certificate_milli": 3014,
+      "variance_growth_mode": 100
+    },
+    {
+      "k": 7,
+      "n": 8,
+      "rational_certificate_milli": 460,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 7,
+      "n": 8,
+      "rational_certificate_milli": 921,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 7,
+      "n": 8,
+      "rational_certificate_milli": 1372,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 7,
+      "n": 8,
+      "rational_certificate_milli": 2454,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 7,
+      "n": 8,
+      "rational_certificate_milli": 4953,
+      "variance_growth_mode": 100
+    },
+    {
+      "k": 1,
+      "n": 10,
+      "rational_certificate_milli": 484,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 1,
+      "n": 10,
+      "rational_certificate_milli": 1052,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 1,
+      "n": 10,
+      "rational_certificate_milli": 1585,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 1,
+      "n": 10,
+      "rational_certificate_milli": 2907,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 1,
+      "n": 10,
+      "rational_certificate_milli": 6152,
+      "variance_growth_mode": 100
+    },
+    {
+      "k": 5,
+      "n": 10,
+      "rational_certificate_milli": 326,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 5,
+      "n": 10,
+      "rational_certificate_milli": 762,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 5,
+      "n": 10,
+      "rational_certificate_milli": 1116,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 5,
+      "n": 10,
+      "rational_certificate_milli": 1934,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 5,
+      "n": 10,
+      "rational_certificate_milli": 3682,
+      "variance_growth_mode": 100
+    },
+    {
+      "k": 9,
+      "n": 10,
+      "rational_certificate_milli": 484,
+      "variance_growth_mode": "adapt"
+    },
+    {
+      "k": 9,
+      "n": 10,
+      "rational_certificate_milli": 1052,
+      "variance_growth_mode": 1
+    },
+    {
+      "k": 9,
+      "n": 10,
+      "rational_certificate_milli": 1585,
+      "variance_growth_mode": 2
+    },
+    {
+      "k": 9,
+      "n": 10,
+      "rational_certificate_milli": 2907,
+      "variance_growth_mode": 7
+    },
+    {
+      "k": 9,
+      "n": 10,
+      "rational_certificate_milli": 6152,
+      "variance_growth_mode": 100
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 1,
+      "n": 4,
+      "rational_certificate_milli": 3994
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 2,
+      "n": 4,
+      "rational_certificate_milli": 3995
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 3,
+      "n": 4,
+      "rational_certificate_milli": 3994
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 1,
+      "n": 8,
+      "rational_certificate_milli": 7987
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 4,
+      "n": 8,
+      "rational_certificate_milli": 7991
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 7,
+      "n": 8,
+      "rational_certificate_milli": 7987
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 1,
+      "n": 12,
+      "rational_certificate_milli": 11979
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 6,
+      "n": 12,
+      "rational_certificate_milli": 11987
+    },
+    {
+      "cluster_width": "1/1000",
+      "k": 11,
+      "n": 12,
+      "rational_certificate_milli": 11979
+    }
+  ],
+  "note": "Exact rational and logarithm-interval arithmetic only; no random Gaussian trials or hardware measurements."
+}

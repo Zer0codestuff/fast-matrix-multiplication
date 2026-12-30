@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+sha256sum -c SHA256SUMS
+python3 -B verify.py | cmp - evidence.json
+printf 'BYTE_IDENTICAL\n'
