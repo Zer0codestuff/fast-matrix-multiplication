@@ -1,0 +1,9 @@
+# Independent release review
+
+**Importance: 8.5/10 (theoretical).** This result establishes the complete uniform full-information binary abstention fee/horizon/Littlestone-dimension minimax frontier and a class-specific trichotomy. It does not claim an arbitrary-label or censored feedback theorem, empirical model performance, or practical hardware speedup.
+
+The original proof and exact fixture are unchanged. Independent review checked the exact maximal two-support mixability parameter, finite lazy SOA schedule and branching path ball (including zero radius), Bayes-dual disagreement drift, simultaneous fractional mass chaining and geometric offset peeling, independent stopped-slot likelihood tilt and all fee regimes. The signed-star restriction argument establishes logarithmic lower growth for every infinite finite-Littlestone binary class, with finite and infinite-dimension boundary cases.
+
+Current primary comparison: Neu and Zhivotovskiy, COLT 2020, [Theorem 9 and Corollary 13](https://proceedings.mlr.press/v125/neu20a/neu20a.pdf), treats finite-expert sharp lower for c in [1/4,1/2], and the infinite-class upper retains log(eT/d) at the critical price scale. The no-abstention endpoint and prior fractional-cover machinery are credited in the proof; [October 2026 arbitrary-label no-abstention theorem](https://arxiv.org/html/2610.32339v1) is not the fixed-fee transition. Recent injection and IID reject-option games have different protocols. Targeted current primary searches did not identify an equal-scope result. Novelty is not certified exhaustive.
+
+Independent verification: source SHA256SUMS 6b69133bbace6918a242d0685a32a87b5c8dd343b9b1d8db7eb8ca3110318a8d, every listed source digest passed; fresh default Python -B verifier produced byte-identical evidence.json with 1,981,035 finite exact controls. These are checks of literal finite proof ingredients, not empirical evidence for asymptotics. Original source was copied byte-identically.
