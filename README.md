@@ -403,6 +403,12 @@ records local artifacts above the repository's 5 MB file limit.
   Laurent border rank $3t+1$ for every field and $1\le t\le 7$.
   Paired quotient limits exclude saturation at widths four and six.
   An integral eleven-product corner formula covers the small characteristics.
+- [Five tensor constructions in Lean 4](formalization/integral-tapes/README.md).
+  Over every field, the geometric and Laurent border ranks above drop to
+  $3t-1$ for $1\le t\le 4$ when the first left entry is deleted. The proofs
+  also establish that the minimum tensor rank of an exact binary crossing
+  catalyst is four. They cover two disjoint W tensors, signed crossings
+  and a Gram scheme with 16 general products and 40 Gram products.
 - [A 42-cube border certificate for the skew CW4 square](results/skew-cw4-square/README.md).
   A finite-field Jacobian of full row rank proves the bound for all
   symmetric tensors on the same 24 support orbits in characteristic
