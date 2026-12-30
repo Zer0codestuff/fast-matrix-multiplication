@@ -1,0 +1,848 @@
+{
+  "external_imports": [
+    "CoefficientMaps",
+    "Mathlib.LinearAlgebra.Matrix.Notation",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.LinearAlgebra.Dimension.OrzechProperty",
+    "ActualAtoms",
+    "ExactPlaneEight",
+    "NativeProjectionMinimum",
+    "CapacityIntegration",
+    "FullPointFourCapacity",
+    "NativePointbankMass",
+    "NativeFourMixed",
+    "AtomReciprocity",
+    "NativePhysicalGauge",
+    "TapeOperations",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "ReleaseAtom",
+    "LiteralFiveCapacity",
+    "Mathlib.Data.Nat.Basic",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "AssignedReconstruction",
+    "SupportFamily",
+    "Profiles",
+    "PhysicalAxisFamily",
+    "AtomAxes",
+    "PhysicalBroadPartial"
+  ],
+  "packs": [
+    {
+      "imports": [
+        "CoefficientMaps",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.LinearAlgebra.Dimension.OrzechProperty"
+      ],
+      "module": "CWeighted233Proof01",
+      "sha256": "fcfbc3e5ec62a752ecd8bafef3d1283ce883663210342c963907efea7a670954",
+      "sources": [
+        "Weighted233Chart",
+        "Weighted233Projection",
+        "Weighted233Basis",
+        "Weighted233Lift",
+        "Weighted233Patterns"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof01",
+        "ActualAtoms",
+        "ExactPlaneEight",
+        "NativeProjectionMinimum",
+        "CapacityIntegration",
+        "FullPointFourCapacity",
+        "NativePointbankMass",
+        "NativeFourMixed",
+        "AtomReciprocity"
+      ],
+      "module": "CWeighted233Proof02",
+      "sha256": "a6a5696975422ab7f7dcccd5d55291bab5586a4312ef548da799d93622beac62",
+      "sources": [
+        "Weighted233RankOne",
+        "Weighted233NoNewA",
+        "Weighted233Support",
+        "Weighted233PairCapacity",
+        "Weighted233CommonPlane",
+        "Weighted233DyadLin",
+        "Weighted233MatchingUnion",
+        "Weighted233PairLine",
+        "Weighted233Incoming"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof02",
+        "NativePhysicalGauge",
+        "ActualAtoms",
+        "TapeOperations",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+      ],
+      "module": "CWeighted233Proof03",
+      "sha256": "c8de2f016990a7a52bacb8d2f901b625b89139d094c4e370b64fd9e149738c64",
+      "sources": [
+        "Weighted233OldA",
+        "Weighted233PatternsComplete",
+        "Weighted233StarCounts",
+        "Weighted233Gauge",
+        "Weighted233Frame",
+        "Weighted233GaugeSupports",
+        "Weighted233StarAxes"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof03",
+        "AtomReciprocity",
+        "NativePointbankMass",
+        "ReleaseAtom",
+        "ExactPlaneEight"
+      ],
+      "module": "CWeighted233Proof04",
+      "sha256": "3d87e6984a83b828367d9194fa03cd984f80bbe14757ff52dbe0dca06eb4d1de",
+      "sources": [
+        "Weighted233PointRowBudget",
+        "Weighted233ExteriorBudget",
+        "Weighted233ExteriorBudgetDual",
+        "Weighted233NativeBanks",
+        "Weighted233StarNative",
+        "Weighted233StarNativeDual",
+        "Weighted233SupportFivePair",
+        "Weighted233ExceptionalProjection"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof04",
+        "LiteralFiveCapacity"
+      ],
+      "module": "CWeighted233Proof05",
+      "sha256": "ebbb2a39e88f75a79498a3943093040be2a985f2449b71fbeb480d65da554761",
+      "sources": [
+        "Weighted233ExceptionalProjectionDual",
+        "Weighted233StarUniqueness",
+        "Weighted233StarUniquenessDual",
+        "Weighted233ExceptionalRows",
+        "Weighted233FiveSpan",
+        "Weighted233FiveSpanDual",
+        "Weighted233FiveCounts",
+        "Weighted233Classification"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof05",
+        "Mathlib.Data.Nat.Basic",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring"
+      ],
+      "module": "CWeighted233Proof06",
+      "sha256": "df96c3694ecf5a51f6e5453e1ad3d66d2291843ff882d39a60550f7d4db90b99",
+      "sources": [
+        "Weighted233NoDenseHelpers",
+        "Weighted233NoDense",
+        "Weighted233DenseGeometry",
+        "Weighted233Count",
+        "Weighted233DenseCounts",
+        "Weighted233OwnAlgebra",
+        "Weighted233OwnConnector"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof06",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.LinearAlgebra.Dimension.Constructions"
+      ],
+      "module": "CWeighted233Proof07",
+      "sha256": "953898348d5d5213b3c50c9f7e7a71e581da28728d0f6aeb518d4aec7f8ebe2d",
+      "sources": [
+        "Weighted233Neutral",
+        "Weighted233DenseBaseAlgebra",
+        "Weighted233DenseAlgebra",
+        "Weighted233MatchingZeroTerminal",
+        "Weighted233Curve",
+        "Weighted233NormalizedDense",
+        "Weighted233CurveAlgebra"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof07"
+      ],
+      "module": "CWeighted233Proof08",
+      "sha256": "cabdc8e00b2e7a97815d0c1ecf9451cbd6ac90c98dbbd955908dc990a03460a8",
+      "sources": [
+        "Weighted233CurveSetup",
+        "Weighted233CurveMembers",
+        "Weighted233CurveEndpoints",
+        "Weighted233CurveTerminal",
+        "Weighted233FourExceptions"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof08",
+        "AssignedReconstruction",
+        "SupportFamily",
+        "Profiles",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "TapeOperations",
+        "PhysicalAxisFamily",
+        "AtomAxes",
+        "CapacityIntegration",
+        "AtomReciprocity",
+        "ExactPlaneEight"
+      ],
+      "module": "CWeighted233Proof09",
+      "sha256": "816d757a890681842075694e1868d400240cc4c006e6c37b430ac3929e02101e",
+      "sources": [
+        "Weighted233Labels",
+        "Weighted233Reindex",
+        "Weighted233StationAxes",
+        "Weighted233NormalizeAxes",
+        "Weighted233NormalTape",
+        "Weighted233AtomProducts",
+        "Weighted233ReciprocalFacts"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof09"
+      ],
+      "module": "CWeighted233Proof10",
+      "sha256": "91e9602dc788f1324f7384a4df1acd1cbb1461af99fe031d8f22ed8afa50a789",
+      "sources": [
+        "Weighted233DyadCoefficients",
+        "Weighted233TriShape",
+        "Weighted233TriData",
+        "Weighted233CrossKernel",
+        "Weighted233SoloShape",
+        "Weighted233SoloTable",
+        "Weighted233TriScales",
+        "Weighted233SoloScales"
+      ]
+    },
+    {
+      "imports": [
+        "CWeighted233Proof10",
+        "PhysicalBroadPartial"
+      ],
+      "module": "CWeighted233Proof11",
+      "sha256": "2238bb1017a08157ead1c8f75b55d0993ac215fd3d87747b7243e65da08e4b3c",
+      "sources": [
+        "Weighted233ChartFromNormal",
+        "Weighted233PhysicalChart",
+        "Weighted233Terminal"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "body_end_line": 168,
+      "body_sha256": "31288768f18195a72b9b444643b845d3f817a9a577438ca586a0d638103ffdf0",
+      "body_start_line": 10,
+      "module": "Weighted233Chart",
+      "pack": "CWeighted233Proof01",
+      "sha256": "c5e2ff9353963144af500483ba171d8f6c257cfba03ae95e677f2dcb3641294b"
+    },
+    {
+      "body_end_line": 354,
+      "body_sha256": "b9ecf60c45669e2f2571d8789645ed63ee272a5e804c43dfd9a6fc9d71ddb7e9",
+      "body_start_line": 171,
+      "module": "Weighted233Projection",
+      "pack": "CWeighted233Proof01",
+      "sha256": "d9549b373233ed56eeb88de0e4d76a09360b62e93c00e085d77eee950c16ad6a"
+    },
+    {
+      "body_end_line": 495,
+      "body_sha256": "23d7475a46f6f88e2bb0330caf9adf1a465eadbe75dba2bfc9726abeb9c35d9f",
+      "body_start_line": 357,
+      "module": "Weighted233Basis",
+      "pack": "CWeighted233Proof01",
+      "sha256": "32141829db197de1ef16e22b9fe1ff4b839d5035bec6b437291c886906673cd7"
+    },
+    {
+      "body_end_line": 684,
+      "body_sha256": "e251a939c9f12daf7e6f01306d0b0add3febd0eafebf4fa265c2794c28cd91d2",
+      "body_start_line": 498,
+      "module": "Weighted233Lift",
+      "pack": "CWeighted233Proof01",
+      "sha256": "899139ceed5d983ced3041439dd16acbcfff3304ae6907304847ff70e5aee034"
+    },
+    {
+      "body_end_line": 841,
+      "body_sha256": "1e79b68cde3a2866eddf5bfaf8ac9eb4c2717d749fd3d6796fcdf7ad71130495",
+      "body_start_line": 687,
+      "module": "Weighted233Patterns",
+      "pack": "CWeighted233Proof01",
+      "sha256": "fb2fcd5e123cdabe912c8f6b2ff0eaeba1d61893f4caf24f3c880c53e7e2f261"
+    },
+    {
+      "body_end_line": 99,
+      "body_sha256": "41a24bcd7a82027b1893795c09e80b294b5615ec28becf98175f72cd42531368",
+      "body_start_line": 12,
+      "module": "Weighted233RankOne",
+      "pack": "CWeighted233Proof02",
+      "sha256": "b15ef3fb9ab29a35b80176bb0666f38c5517cd8b38b5b9181ff460069dc1cfaa"
+    },
+    {
+      "body_end_line": 109,
+      "body_sha256": "bef51439e9b2de5d5511b7ce04d9123636d91b2bb20b34ae0cfb7d7011350055",
+      "body_start_line": 102,
+      "module": "Weighted233NoNewA",
+      "pack": "CWeighted233Proof02",
+      "sha256": "dc771310fc556d7ab7f99c76ae2090685439426a600359d0d1300890e4cb35cf"
+    },
+    {
+      "body_end_line": 236,
+      "body_sha256": "898de3f637c66f75feea0e468209cb52f6e76c25abd8343eb80dc042b2528753",
+      "body_start_line": 112,
+      "module": "Weighted233Support",
+      "pack": "CWeighted233Proof02",
+      "sha256": "9854d98cd15e742fa7bb306b79d253190b16de32107d86e400341095e134638b"
+    },
+    {
+      "body_end_line": 370,
+      "body_sha256": "a53ca7fa11179951f2a4a9197487a10d4f9f617dbb261b28d5f24a814e7729cf",
+      "body_start_line": 239,
+      "module": "Weighted233PairCapacity",
+      "pack": "CWeighted233Proof02",
+      "sha256": "066bd12f1150c1e841e554333b59b00b592d307f9f2b34144d91327efd3ac723"
+    },
+    {
+      "body_end_line": 423,
+      "body_sha256": "d3ebfe88b342b21586b98324dbc4a4a0a57c2798c4486f215037beaeec724983",
+      "body_start_line": 373,
+      "module": "Weighted233CommonPlane",
+      "pack": "CWeighted233Proof02",
+      "sha256": "0a4c8ec0b8ab10c41b815349ffaceee15d2caeadcc8e1e582b7f9b94ecb9e676"
+    },
+    {
+      "body_end_line": 438,
+      "body_sha256": "69dcf5f703c5cb2f5fb92a5b751070e95388b56074bfa55b3d62eef82756ab15",
+      "body_start_line": 426,
+      "module": "Weighted233DyadLin",
+      "pack": "CWeighted233Proof02",
+      "sha256": "32672fae22b97fdc3e0873ca282c04aa27fab0dd1f881e825e1ebee43a115137"
+    },
+    {
+      "body_end_line": 567,
+      "body_sha256": "ad36edc85ef905b65f9e44a5b5c9f0b010ff90ff335c8c9fb3caef4633d4a230",
+      "body_start_line": 441,
+      "module": "Weighted233MatchingUnion",
+      "pack": "CWeighted233Proof02",
+      "sha256": "6814a44d29bf20de18d201d71f42f11f5cc9ae6495e979944bd416eb227ccff8"
+    },
+    {
+      "body_end_line": 663,
+      "body_sha256": "51c4988e9332f77eabeb09d1e7b5be3644934894f3fd4daf42f9cf15e7fa514e",
+      "body_start_line": 570,
+      "module": "Weighted233PairLine",
+      "pack": "CWeighted233Proof02",
+      "sha256": "ecc9c98403b0f28d1e471a7d39254d7365f1f103a272c185342b75001efc9dce"
+    },
+    {
+      "body_end_line": 811,
+      "body_sha256": "8b8e2a29f08db76c735b0d0faab60663368c4c7618525e9c16c1978bf0f57f95",
+      "body_start_line": 666,
+      "module": "Weighted233Incoming",
+      "pack": "CWeighted233Proof02",
+      "sha256": "1a366eace5a3074d0dc638951e1d0d6a0746d118d4fa17c331b2f0a4623034fe"
+    },
+    {
+      "body_end_line": 83,
+      "body_sha256": "c5da9cc983a017bd0b2c0db561cc65a6a9c2065685002be64550a0886fdb8bab",
+      "body_start_line": 9,
+      "module": "Weighted233OldA",
+      "pack": "CWeighted233Proof03",
+      "sha256": "df7266c5f7165830d48e5889060440ccb947a98458780c70517dbcf84214eb7f"
+    },
+    {
+      "body_end_line": 219,
+      "body_sha256": "e03bdf7f901f369e2640566ecb2cd7a63e1e5bdae8a540845388cefab5834312",
+      "body_start_line": 86,
+      "module": "Weighted233PatternsComplete",
+      "pack": "CWeighted233Proof03",
+      "sha256": "d0bd8d8055eefc014c7429ab28cb4d7f104cd856128ee597615cf03b2b7c9bc3"
+    },
+    {
+      "body_end_line": 403,
+      "body_sha256": "95a637ce692689e2257f71056e50c674bc3db99cffbe646b83c83d3a04a23ae8",
+      "body_start_line": 222,
+      "module": "Weighted233StarCounts",
+      "pack": "CWeighted233Proof03",
+      "sha256": "e9d33c41a2205b3c0d60bb8579c22194f8f8641c6b7673d361a7fc2c6c6bec54"
+    },
+    {
+      "body_end_line": 553,
+      "body_sha256": "01b9a04c3c4adb999ff89f72f30c0c8f7d464db19bd022cf8c6a4abc6cea714d",
+      "body_start_line": 406,
+      "module": "Weighted233Gauge",
+      "pack": "CWeighted233Proof03",
+      "sha256": "2ac004baa889b63a3c278b8f6db18d694c1f4dc2094fd19ac9cba9522e963cdf"
+    },
+    {
+      "body_end_line": 643,
+      "body_sha256": "a205be769ff8dfc1779ff573c7f8939762ffeb813dc2a4a3dd6bedf3247a53ef",
+      "body_start_line": 556,
+      "module": "Weighted233Frame",
+      "pack": "CWeighted233Proof03",
+      "sha256": "e3ae4095b028a4ec45d8a053e35ee438c53cdb4a059d8cba37692533d86d69a7"
+    },
+    {
+      "body_end_line": 771,
+      "body_sha256": "9ebeb29beb4960830248a43f84ecddc5efa127738835d7333c6e24a94f9e0a3b",
+      "body_start_line": 646,
+      "module": "Weighted233GaugeSupports",
+      "pack": "CWeighted233Proof03",
+      "sha256": "68244918063648ccaaa3c2815879bb48881725b8c512585291ce4bd854ec4805"
+    },
+    {
+      "body_end_line": 847,
+      "body_sha256": "c548cade7e823682773f5ff1ce64aebd07189818fd7f7697c7b0ae0983f7c324",
+      "body_start_line": 774,
+      "module": "Weighted233StarAxes",
+      "pack": "CWeighted233Proof03",
+      "sha256": "cf5c404f4974d9362a4c6a1a08bf53ec486d59f95743dbbe7e512d28040e9a19"
+    },
+    {
+      "body_end_line": 86,
+      "body_sha256": "e6e8544f73c6b8e296fe1b85cdd878c9876caeadc749c85f66480e62c4b58818",
+      "body_start_line": 8,
+      "module": "Weighted233PointRowBudget",
+      "pack": "CWeighted233Proof04",
+      "sha256": "bafa31eea29dfc573f2ae944f3520a446278ef9a476263ceb47719501902ae76"
+    },
+    {
+      "body_end_line": 164,
+      "body_sha256": "36e02e16b9ff9c07bd003f2fb6d0b9c2c97271ca840801345a9cf288fcbffada",
+      "body_start_line": 89,
+      "module": "Weighted233ExteriorBudget",
+      "pack": "CWeighted233Proof04",
+      "sha256": "7fa2b4ae8020d39a8682ce3581969c2c94a23ef4c3a26076c56f387ea4b21eaa"
+    },
+    {
+      "body_end_line": 231,
+      "body_sha256": "2de921392f8fec1eaec60d9c8ac25e9fd79e5fef8c1ca325b7184acaa170ed20",
+      "body_start_line": 167,
+      "module": "Weighted233ExteriorBudgetDual",
+      "pack": "CWeighted233Proof04",
+      "sha256": "bc5d21a3d76e2cc8b7b0f92d5723ec4e5f6ae802933e00cc4f5726d1d27d673c"
+    },
+    {
+      "body_end_line": 356,
+      "body_sha256": "40a130db7cf919d3a59b4e6f1a527f102261a2e4211fe963a3dde787213f95cf",
+      "body_start_line": 234,
+      "module": "Weighted233NativeBanks",
+      "pack": "CWeighted233Proof04",
+      "sha256": "f38b1952858a59b86a970c41dcc7ea8deda133f79f8880238014e7da830528a6"
+    },
+    {
+      "body_end_line": 499,
+      "body_sha256": "1648250735facd27c4f514da3e77e7c0d669836a82d188261f7d88ee98ec6c13",
+      "body_start_line": 359,
+      "module": "Weighted233StarNative",
+      "pack": "CWeighted233Proof04",
+      "sha256": "b1717c03a539c252a8c06a5e6ea40c292bedb47f6fc0c744a4273140a89d446c"
+    },
+    {
+      "body_end_line": 635,
+      "body_sha256": "0df8e185a2b9c84dd6aee688de4b1cc1f74dc45b61dabe1eb0f931da073cb8c7",
+      "body_start_line": 502,
+      "module": "Weighted233StarNativeDual",
+      "pack": "CWeighted233Proof04",
+      "sha256": "8a2083ba0a7d4c4a735124669c8565e39cea818e7871f8a19eaf4058a2418871"
+    },
+    {
+      "body_end_line": 721,
+      "body_sha256": "4753a92b1cfda07cd4bb007a5c94f5863164018407e720a2e611640c9ae9080e",
+      "body_start_line": 638,
+      "module": "Weighted233SupportFivePair",
+      "pack": "CWeighted233Proof04",
+      "sha256": "976bc2ec969a853c837660cf0e3df6e44addfd27fb7943fd90b070bdb2ca29e6"
+    },
+    {
+      "body_end_line": 826,
+      "body_sha256": "47a0c8ccdc6cf89eed2d60c4052208243fbd78794ac49f67e4f9e3c1f687ed79",
+      "body_start_line": 724,
+      "module": "Weighted233ExceptionalProjection",
+      "pack": "CWeighted233Proof04",
+      "sha256": "c14ce159eddd4b9c206366a24f0709591f38c6c28c2784166bcbe0ad917152ae"
+    },
+    {
+      "body_end_line": 89,
+      "body_sha256": "fcaf365d69761e06eef27e3a3e959437a533d531cd352d9c5cfbb244b3527405",
+      "body_start_line": 5,
+      "module": "Weighted233ExceptionalProjectionDual",
+      "pack": "CWeighted233Proof05",
+      "sha256": "952662cbb948783258db65c2946645d8d6e434d306e5e5e828ff5b09579d99e0"
+    },
+    {
+      "body_end_line": 258,
+      "body_sha256": "24d5ab799fc9dec13d5975750712522fa14ecb2f4155371375c564501b7b435c",
+      "body_start_line": 92,
+      "module": "Weighted233StarUniqueness",
+      "pack": "CWeighted233Proof05",
+      "sha256": "265ce9ce3ba5e31d6e77dd121154b3e62a139c083b30861dbaea7493f2b1fcd0"
+    },
+    {
+      "body_end_line": 370,
+      "body_sha256": "2f8584e01e3610e809d051c5f915e1904c19862d1ee9d23533521c5e19dd4af3",
+      "body_start_line": 261,
+      "module": "Weighted233StarUniquenessDual",
+      "pack": "CWeighted233Proof05",
+      "sha256": "a1266526e03973232053b45d934fc8b88c5d1738305907f11438b74838535a17"
+    },
+    {
+      "body_end_line": 481,
+      "body_sha256": "fbcf130e34e904c3e0b4304a1331c42275ce0d61613168291c7ff5a43b7f23ed",
+      "body_start_line": 373,
+      "module": "Weighted233ExceptionalRows",
+      "pack": "CWeighted233Proof05",
+      "sha256": "6ded0fadad2a4bbfd821bbd24c5efabf9768ef9a7088772c84f1eec403fbc657"
+    },
+    {
+      "body_end_line": 581,
+      "body_sha256": "42d644b626c87502f4c0dec781dc5ca19b75f1a0400524a534f0eec851bcfc7d",
+      "body_start_line": 484,
+      "module": "Weighted233FiveSpan",
+      "pack": "CWeighted233Proof05",
+      "sha256": "d4c9b781561e82fa0b55c1b935f65f0173e523677f0d6de55da018a8570ff6bc"
+    },
+    {
+      "body_end_line": 681,
+      "body_sha256": "db74aea1d16c19e9c5d7135246eafff16b86e62d016d38036591bf3ec051d1a2",
+      "body_start_line": 584,
+      "module": "Weighted233FiveSpanDual",
+      "pack": "CWeighted233Proof05",
+      "sha256": "be0fb9c264b7ed8e2ac83656f34aa41c21ebdb8d2517b52cb9cdd414a9bfb718"
+    },
+    {
+      "body_end_line": 745,
+      "body_sha256": "312a4b5bd3b1516fef440bdc2cfa277a381920b246c8145466160aa72bf6f051",
+      "body_start_line": 684,
+      "module": "Weighted233FiveCounts",
+      "pack": "CWeighted233Proof05",
+      "sha256": "8bae25c1e242384fa0b8b6027e06a3814591f0f17691449c7c403cd98bc435f2"
+    },
+    {
+      "body_end_line": 846,
+      "body_sha256": "12c37bc4236c70a7260ded3e4e3a1b0e69110db9696ac247bff86c91c2c61fe9",
+      "body_start_line": 748,
+      "module": "Weighted233Classification",
+      "pack": "CWeighted233Proof05",
+      "sha256": "656078531b3a510bd4d0ef792459417a3d44b5d41386d6ab02b8f6ea9bcd08ad"
+    },
+    {
+      "body_end_line": 107,
+      "body_sha256": "99739278605367bdf3a9852df04b22137274d43db686038b55d9a404b2ce823a",
+      "body_start_line": 8,
+      "module": "Weighted233NoDenseHelpers",
+      "pack": "CWeighted233Proof06",
+      "sha256": "c3172dde661cad5986ee704a2763b9bc35641930ccec1cfda7c2324cb35a584a"
+    },
+    {
+      "body_end_line": 263,
+      "body_sha256": "5a4d8f051887c9902a2c0affe723a746924880b207a1b91175d0e7b7dff63e62",
+      "body_start_line": 110,
+      "module": "Weighted233NoDense",
+      "pack": "CWeighted233Proof06",
+      "sha256": "1938fb04114a2f93ffa022b72b3c257539897c0c33119aa679ce910b3465a27a"
+    },
+    {
+      "body_end_line": 381,
+      "body_sha256": "75702857acbb2868ef129468a9c2bfe709cf5979c8426011b527261bd17145ef",
+      "body_start_line": 266,
+      "module": "Weighted233DenseGeometry",
+      "pack": "CWeighted233Proof06",
+      "sha256": "2eb5ef977b81e2036b56828d3b1780ab46ac487560fa5f5448538aace2a81f2a"
+    },
+    {
+      "body_end_line": 430,
+      "body_sha256": "fc8529585891861b01a314ded1c8741d117455c352ab51ac6e68d270dcebc727",
+      "body_start_line": 384,
+      "module": "Weighted233Count",
+      "pack": "CWeighted233Proof06",
+      "sha256": "055c93437a42cd8b748cbfd4f1509c5b40a7199059306e0b4c3edd7bb1eac669"
+    },
+    {
+      "body_end_line": 600,
+      "body_sha256": "6f3b0feac45f557f2e2a46c874f9383b961060d26325293fe1d43f6653d6f732",
+      "body_start_line": 433,
+      "module": "Weighted233DenseCounts",
+      "pack": "CWeighted233Proof06",
+      "sha256": "2fa31f741239ef15f1f2884a2a384803a0ccfadfca0b474aada8f3a01b10f9a7"
+    },
+    {
+      "body_end_line": 703,
+      "body_sha256": "bf5ca7f377d2484162d8eb4185b00942eb49501debb6b8886038e787f09a8243",
+      "body_start_line": 603,
+      "module": "Weighted233OwnAlgebra",
+      "pack": "CWeighted233Proof06",
+      "sha256": "6911c595bf636b3eef362eb6e995b2710ef74b6e959b6c0c2f0dd8f34b4183fc"
+    },
+    {
+      "body_end_line": 826,
+      "body_sha256": "a2246eeccda0bdc3d82083de15b479f5b85a99b32256be1910294f8f9c2c653d",
+      "body_start_line": 706,
+      "module": "Weighted233OwnConnector",
+      "pack": "CWeighted233Proof06",
+      "sha256": "dae2ba18464e10a3a07bbdeb4a32ca6e4a96beed0128f6bc7bab24a7ce199d9c"
+    },
+    {
+      "body_end_line": 90,
+      "body_sha256": "669507700cd454971be71a6fb4b2b9074291aca94be19c49f710ef84189e876d",
+      "body_start_line": 8,
+      "module": "Weighted233Neutral",
+      "pack": "CWeighted233Proof07",
+      "sha256": "286bc473577cbf0c89b39c44379952c8c1f1d3894416e23137a2601a839a539f"
+    },
+    {
+      "body_end_line": 189,
+      "body_sha256": "d313a7594ab4659fd2c16335881bf62f0a218bac9853f5addbac5a16ce964a00",
+      "body_start_line": 93,
+      "module": "Weighted233DenseBaseAlgebra",
+      "pack": "CWeighted233Proof07",
+      "sha256": "9cc60cabe9f6a46d5d022b8c5a78602bdf35b0dd409cf669099b1b98bcaff827"
+    },
+    {
+      "body_end_line": 272,
+      "body_sha256": "e80779dc0cd3f039ae0fe9bbd278c9752c493a6d96857307f22b8e33709b48ff",
+      "body_start_line": 192,
+      "module": "Weighted233DenseAlgebra",
+      "pack": "CWeighted233Proof07",
+      "sha256": "6c03775d703f4a438b91d5dc5707bfbbcbc1a651dc752281f390a7f7a4310ba9"
+    },
+    {
+      "body_end_line": 425,
+      "body_sha256": "c17c78d36628c490de36bed2a0c4c11bab692c3cdd383f3d3ebc3b50c11c9efe",
+      "body_start_line": 275,
+      "module": "Weighted233MatchingZeroTerminal",
+      "pack": "CWeighted233Proof07",
+      "sha256": "5c98b350edb3e663cbc9d3607ba9b26394f4a32ef66f045702fa174837393063"
+    },
+    {
+      "body_end_line": 556,
+      "body_sha256": "6eb18f9d47248868610f0760ed82129cad8653fc7213e341cec3f23347035864",
+      "body_start_line": 428,
+      "module": "Weighted233Curve",
+      "pack": "CWeighted233Proof07",
+      "sha256": "68edf3a889d2b58042ca8b549f0c661c1819336077409966a2a31c2952ed938f"
+    },
+    {
+      "body_end_line": 697,
+      "body_sha256": "67e3348cca7c578f1e77814ca3c29256f1a9fff07a604e034a0e0034c952ebed",
+      "body_start_line": 559,
+      "module": "Weighted233NormalizedDense",
+      "pack": "CWeighted233Proof07",
+      "sha256": "a9fa4eabe04d1f457c7aa9cb64675c5f76e1143101f388a07b866c766296a7a5"
+    },
+    {
+      "body_end_line": 805,
+      "body_sha256": "1bb119d6c7d80e46a00707ebe4b80b19660e17123b8c7caa2537fc524e6c8cc0",
+      "body_start_line": 700,
+      "module": "Weighted233CurveAlgebra",
+      "pack": "CWeighted233Proof07",
+      "sha256": "9345f03f701d84f5649af2a92ad1817f192a9a049da75c7e423fb4e0be90db7f"
+    },
+    {
+      "body_end_line": 153,
+      "body_sha256": "c0c2a1729c993b4b09575d639d4a5fd67a063cde434d0575c798e7c5ba81b115",
+      "body_start_line": 4,
+      "module": "Weighted233CurveSetup",
+      "pack": "CWeighted233Proof08",
+      "sha256": "d0f950139f77c5d900df7e9ec7cc072cfd8d19b5d98bd38a393801be05959400"
+    },
+    {
+      "body_end_line": 268,
+      "body_sha256": "d60080263d445a9c31cde487565f664f3f601d623e42b8807831d64fd532006e",
+      "body_start_line": 156,
+      "module": "Weighted233CurveMembers",
+      "pack": "CWeighted233Proof08",
+      "sha256": "b3cd212464296c8a0b9070ca87808c286512012131ac098fdcc05c936727dfc5"
+    },
+    {
+      "body_end_line": 461,
+      "body_sha256": "3dbf9f00cc1788d66b60a58ca458db3c165279040ed3c00b28473d11aeb6fd4f",
+      "body_start_line": 271,
+      "module": "Weighted233CurveEndpoints",
+      "pack": "CWeighted233Proof08",
+      "sha256": "e7c095d0f40b00fd5682a6f90298c2e77b4af9323a7de692b759e13bf43020e8"
+    },
+    {
+      "body_end_line": 536,
+      "body_sha256": "268ecc3abcfe38c9c4fb4bc7361bd9133f2aafc69590af54142887dada105b2e",
+      "body_start_line": 464,
+      "module": "Weighted233CurveTerminal",
+      "pack": "CWeighted233Proof08",
+      "sha256": "c31d554520dcf8d5d534823ba50541071e9249db5bccc45a0f092af0b1b08801"
+    },
+    {
+      "body_end_line": 762,
+      "body_sha256": "66088bf4d5eeced9cc6a3c5c21d3552ff445827749caaebf738e7b0a8eeceb47",
+      "body_start_line": 539,
+      "module": "Weighted233FourExceptions",
+      "pack": "CWeighted233Proof08",
+      "sha256": "dde23bd144ce2f238b86c458fcc4c0b33aa85158077ddd169406aa1766a2a472"
+    },
+    {
+      "body_end_line": 130,
+      "body_sha256": "26ca88b4ca8d4a0124a1d0766291a78f9889164b2c7c67aecefb7cfea5517897",
+      "body_start_line": 15,
+      "module": "Weighted233Labels",
+      "pack": "CWeighted233Proof09",
+      "sha256": "07071788ad8881318b32baa12b17cbadab2560d82c60ed5c8caf175ec144c818"
+    },
+    {
+      "body_end_line": 202,
+      "body_sha256": "c92a7c5d22972470ee7d77bc1343bbaed52534175144e0978d77ab6d87f94c26",
+      "body_start_line": 133,
+      "module": "Weighted233Reindex",
+      "pack": "CWeighted233Proof09",
+      "sha256": "cffc68c35d09c7f0d66b96de0bdf8e4699872fe4a7e803b943164b796f908e36"
+    },
+    {
+      "body_end_line": 307,
+      "body_sha256": "4e0b511b40dc4940c032a77c5f616e21c6e790de1c21738f2c60ba3cc0dfa5c0",
+      "body_start_line": 205,
+      "module": "Weighted233StationAxes",
+      "pack": "CWeighted233Proof09",
+      "sha256": "e55eac5874cc9e946b595aaf99cb0da5d26b3bf3044f3c588fc3bc8c9d60aa94"
+    },
+    {
+      "body_end_line": 431,
+      "body_sha256": "b656fbb4d429aeb305963dbe76d803115d990f6fb33e00b9d67895367e2982ac",
+      "body_start_line": 310,
+      "module": "Weighted233NormalizeAxes",
+      "pack": "CWeighted233Proof09",
+      "sha256": "b164d7d89d8552671ba57b9f5b6ed11856dd51c65a93b118ffa31559a2cf868e"
+    },
+    {
+      "body_end_line": 550,
+      "body_sha256": "9288d1d8296d13839cbe092b13f2edae777146c770822f55b6cb9e6968e210f1",
+      "body_start_line": 434,
+      "module": "Weighted233NormalTape",
+      "pack": "CWeighted233Proof09",
+      "sha256": "ee6ded097d479f8133fa19848423317abc5669599d2dfbc9700352706f814e4d"
+    },
+    {
+      "body_end_line": 678,
+      "body_sha256": "c52439f5a30fe89ebd08e1b5137c7365344eddd2fec8ca14d20afcbb10230a4c",
+      "body_start_line": 553,
+      "module": "Weighted233AtomProducts",
+      "pack": "CWeighted233Proof09",
+      "sha256": "38d0b2ccfd8168f64083a449538ffc84be402968192c62bc42200b3827e49149"
+    },
+    {
+      "body_end_line": 819,
+      "body_sha256": "1087dd7adc968d3a8761516e4cb35790f1d9b6e69a65dc046f49c72b3d7a59b2",
+      "body_start_line": 681,
+      "module": "Weighted233ReciprocalFacts",
+      "pack": "CWeighted233Proof09",
+      "sha256": "6a82ca352bf6a1fe821bad200f5807dd086977503dda4c892240642b4352445c"
+    },
+    {
+      "body_end_line": 75,
+      "body_sha256": "2511119360f9741f507ea374dbb89c4eab2b91b1f2bcf4155077d765fcc8600c",
+      "body_start_line": 4,
+      "module": "Weighted233DyadCoefficients",
+      "pack": "CWeighted233Proof10",
+      "sha256": "f0ff0c63fd13476614785d38dbed8539dc1948153216bdefefcc84226f4bfece"
+    },
+    {
+      "body_end_line": 217,
+      "body_sha256": "81aba54595e53058363407edfe1397dc7e30876275f9891ad1fabfaa44fb620f",
+      "body_start_line": 78,
+      "module": "Weighted233TriShape",
+      "pack": "CWeighted233Proof10",
+      "sha256": "54f5031abc094bba8f4688b7f6f4c6d366313045ad0e13e9dcd1c0e337273c8f"
+    },
+    {
+      "body_end_line": 270,
+      "body_sha256": "af3d72ebfc9a268d913a50ae080a7f3f9e1b0330c5fd974a9a1e75f35ede55fd",
+      "body_start_line": 220,
+      "module": "Weighted233TriData",
+      "pack": "CWeighted233Proof10",
+      "sha256": "f129c4b10d7405ede074e5dd6780b4ab3f71e24252ebb1c11e05b6b50db2e5dd"
+    },
+    {
+      "body_end_line": 347,
+      "body_sha256": "6728735ac2d6e5595bcc00d9199d52bb1e05d58718fe23b947e2d0725b5e2f62",
+      "body_start_line": 273,
+      "module": "Weighted233CrossKernel",
+      "pack": "CWeighted233Proof10",
+      "sha256": "45a5ccf6d17c015435ccf9e18567991516ddd24140428e7f938b5303de5f49bb"
+    },
+    {
+      "body_end_line": 406,
+      "body_sha256": "557ede15b669a21915297addc8f473725ff45f3d840bc14529ba5f4fc38d2ca5",
+      "body_start_line": 350,
+      "module": "Weighted233SoloShape",
+      "pack": "CWeighted233Proof10",
+      "sha256": "f6d2266373f2e882158be47df0bcc04cba56af0c20b5be668fac7c90ff85fc54"
+    },
+    {
+      "body_end_line": 572,
+      "body_sha256": "c5c543a58c288b0023bd4d17d99b14737cab576c855d4aa01d49c1a8eb3fe3fb",
+      "body_start_line": 409,
+      "module": "Weighted233SoloTable",
+      "pack": "CWeighted233Proof10",
+      "sha256": "8ba20f59133b593c14981bb7a7defed75f738429d7f02e0e2a9a92f7055fe4aa"
+    },
+    {
+      "body_end_line": 663,
+      "body_sha256": "d9f32e8838d662140c2ec9cefe0ba8687966cf063539d4ad98d35df4198d3929",
+      "body_start_line": 575,
+      "module": "Weighted233TriScales",
+      "pack": "CWeighted233Proof10",
+      "sha256": "19b9d161d82c35b43b274caf1e78a7182d104fe03179de87b8677b87b894e168"
+    },
+    {
+      "body_end_line": 740,
+      "body_sha256": "18443b664f94ea0498ebfc6eee2cdd550f64c4992b7716072c8b697f2dbb3c97",
+      "body_start_line": 666,
+      "module": "Weighted233SoloScales",
+      "pack": "CWeighted233Proof10",
+      "sha256": "277794b4e975b7a1bd913ee1e3825260e7f669d77d6ae567359fb8b2b3c93415"
+    },
+    {
+      "body_end_line": 164,
+      "body_sha256": "55146b62a2937233a4b4d038bfe8d8c4722852c24e38c91f7b59dacc808a3baf",
+      "body_start_line": 5,
+      "module": "Weighted233ChartFromNormal",
+      "pack": "CWeighted233Proof11",
+      "sha256": "b652a87304dc95bffbfa174d522aaba97bd67633ab35206b12770241b36fb695"
+    },
+    {
+      "body_end_line": 187,
+      "body_sha256": "48633331104d1c0e061da75eab4d9c15967e799a9e2e780b4ff453e61605f976",
+      "body_start_line": 167,
+      "module": "Weighted233PhysicalChart",
+      "pack": "CWeighted233Proof11",
+      "sha256": "8fddab02507cf57381a02665e0c7d9bd59178f1bdd274ce13859f080b5e75a35"
+    },
+    {
+      "body_end_line": 272,
+      "body_sha256": "6b41870a2a5a8af0d97e18c874a759d50db1c35186d1f7dfbec6f19326ae5303",
+      "body_start_line": 190,
+      "module": "Weighted233Terminal",
+      "pack": "CWeighted233Proof11",
+      "sha256": "18c9275745cdd1b675484222bbea2faf4b5c4619b40e357aaac8a1dc0d6813ba"
+    }
+  ],
+  "target": "Weighted233Terminal",
+  "terminal_pack": "CWeighted233Proof11"
+}
