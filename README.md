@@ -19,6 +19,76 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Deterministic exact integer determinant at the matrix-multiplication bit rate](results/deterministic-mm-rate-determinant/README.md).
+  Gives a deterministic $\widetilde O(n^a (B+1))$-bit algorithm for the exact
+  signed determinant of any $n \times n$ integer matrix of entry bit length $B$
+  (including singular inputs) for every bit-effective square matrix-multiplication
+  exponent $a > 2$, matching the randomized Las Vegas bit rate by combining the
+  deterministic Birmpilis-Labahn-Storjohann 2-massager, a short $\{0, 1\}$
+  unimodular PLU inverse lift, and Villard's nested projected Hankel compression
+  specialized to a literal mod-2 cyclic integer matrix with exact centered moment
+  recovery at adaptive 2-adic precision before each block halving.
+- [General complex Schur and diagonalization at matrix-multiplication work and logarithmic precision](results/nonnormal-mm-log-precision/README.md).
+  Computes both a backward-stable Schur factorization and a polynomially
+  conditioned full backward eigensystem $A \approx V D V^{-1}$ for arbitrary
+  complex contractions (including defective and highly nonnormal matrices) in
+  Las Vegas $n^{a + o(1)} \operatorname{polylog}(n/(\epsilon p))$ bit work and
+  $O(\log(n/(\epsilon p)))$ working precision bits per grid word via
+  bounded-grid inverse/sign kernels, two-complement polar range extraction, and
+  triangular recursive reference resetting with strictly additive backward error.
+- [Exact integer characteristic polynomial and Frobenius invariant factors at matrix-multiplication bit complexity](results/integer-charpoly-invariant-factors/README.md).
+  Gives a uniform bounded-error randomized $\widetilde O(n^a (B+1))$-bit
+  algorithm for the characteristic polynomial and all monic integer Frobenius
+  invariant factors of any $n \times n$ integer matrix (including noncyclic,
+  singular, and nonsemisimple inputs), combining unit-safe PM-basis nested block
+  compression at adaptive integer height with local derivative-based Schur-complement
+  Hensel lifting of discarded small invariant factors.
+- [Universal arithmetic lower bounds for secant equations](results/universal-secant-equation-arithmetic-barrier/README.md).
+  Proves degree-independent, type-separated $\Omega(r^{3/2})$ straight-line
+  rational DAG lower bounds over $\mathbb{C}$ for every nonzero polynomial
+  vanishing on rank-$r$ three-mode tensors: $h^3 < 2 q + 1$ nonscalar
+  multiplication/division gates (when $r \ge 3 h^2$, linear operations free)
+  and $h^3 < s$ binary addition/subtraction gates (when $r \ge 1 + 3 h^2$,
+  products and divisions free), via a linear rank-bounded section theorem
+  (`projection_cover`) and complex log-scaling inverse function argument
+  (standalone 100% unconditional Lean 4 + Mathlib formalization in
+  [formalization/secant-arithmetic](formalization/secant-arithmetic/README.md):
+  4 modules, 355 audited declarations, 7 exported axiom checks, 0 `sorry`,
+  zero warnings, standard axioms only).
+- [Random Krylov Ritz matrices: normal obstruction and unitary guarantee](results/krylov-ritz-normal-unitary/README.md).
+  Settles both sides of the qualitative boundary for Simons Workshop Problem 3.5:
+  constructs deterministic unit-condition complex and real dyadic normal
+  matrices whose exact Krylov Ritz compressions from ordinary i.i.d. Gaussian
+  starts have eigenbasis condition at least $\exp(\Omega(k \sqrt{\log k}))$ and
+  an $\exp(-\Theta(k \sqrt{\log k}))$-pseudospectral disk of radius $2^{-k-1}$
+  with probability $\ge 0.9$ (ruling out any $\operatorname{poly}(n)\varepsilon^\beta$
+  expected pseudospectral area bound for every $\beta > 0$), while proving a
+  simultaneous $128 n^5 / \eta^2$ eigenbasis condition guarantee for every
+  complex unitary matrix regardless of spectral clustering.
+- [Sharp slice-width boundary for ordinary tensor rank over finite fields](results/sharp-slice-rank-threshold/README.md).
+  Establishes the exact closed-form ordinary tensor rank
+  $R_K(P) = m + n - r + \max(b, \lceil D/q \rceil)$ and an
+  $\widetilde O(N^a \operatorname{polylog} q)$ algorithm for every rectangular
+  two-slice tensor over every finite field $\mathbb{F}_q$ (arbitrary regular and
+  singular Kronecker blocks), paired with NP-completeness of ordinary tensor
+  rank already at fixed width three over every fixed finite field of
+  characteristic two.
+- [Deterministic near-linear exact sparse recovery from ordinary Hall graphs](results/certified-gap-hall-recovery/README.md).
+  Constructs a uniformly explicit binary linear sketch with $\widetilde O(k)$
+  measurements, polylogarithmic column sparsity, and deterministic
+  $\widetilde O(k)$ decoding over arbitrary additive abelian groups using
+  ordinary Hall graphs and unequal local proposal/verification radii, together
+  with a product-Hall lemma yielding a single-call $\widetilde O(\sqrt{S})$
+  two-sided matrix-product sketch and removing the fixed positive-power recovery
+  slack in degree-free nested sparse matrix multiplication.
+- [Quasipolynomial geometric cycle-subrank stabilization](results/geometric-cycle-quasipolynomial-stabilization/README.md).
+  Lowers the all-field sufficient arity for geometric border-subrank
+  stabilization of width-$q$ cyclic matrix-product tensors from factorial
+  $(q+1)!$ ([unrestricted-geometric-matrix-cycle-subrank](results/unrestricted-geometric-matrix-cycle-subrank/README.md))
+  to quasipolynomial $2^{O(\log^2 q)}$ via balanced double-filtration path
+  refinement and discrete-valuation lattice gluing, and proves a
+  characteristic-zero barrier showing degree-$(q+1)$ equations cannot achieve
+  subfactorial onset.
 - [Sharp Kreiss matrix theorem in every dimension](results/sharp-kreiss-matrix-theorem-all-dimensions/README.md).
   Proves the exact universal arbitrary-norm Kreiss matrix constant
   $C(n) = n^n/(n-1)^{n-1}$ ($4, 27/4, 256/27, \dots$) for every dimension
