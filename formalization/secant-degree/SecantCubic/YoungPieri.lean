@@ -3,20 +3,15 @@ import SecantCubic.YoungIdempotents
 /-!
 # Skew Tableaux, Branching, Horizontal & Vertical Pieri Rules, and Strip Content Scalars
 
-STATUS: WORK IN PROGRESS (draft, not imported by `SecantCubic.lean`, does not yet compile cleanly,
-and excluded from `lake build` and `AuditCubic.lean`).
-
-Draft module building on `YoungIdempotents` toward:
+Branching and strip results building on `YoungIdempotents`.
 - `SkewSYT ν μ` and exact branching decomposition of `SYT μ` into `Σ ν, SYT ν × SkewSYT ν μ`
 - Commutation of `yMatN μ` restricted to `S_{N-m} × S_m` with the branching decomposition
 - Scalar action of `∑_{k ≥ N - m} g(L_k / p)` on each `(μ, ν)` block:
   literally `∑_{x ∈ μ \ ν} g(cellContent x / p)` (Section 4)
-- Horizontal Pieri rule (`horizPieri_only_if`, `unitTriv`): `V^{μ/ν}` has a nonzero
+- Horizontal Pieri rule (`horizPieri_only_if`, `skewAdjMat_vTriv`): `V^{μ/ν}` has a nonzero
   `S_m`-invariant vector iff `IsHorizStrip ν μ`
-- Vertical Pieri rule (`vertPieri_only_if`, `unitAlt`): `V^{μ/ν}` has a nonzero
+- Vertical Pieri rule (`vertPieri_only_if`, `skewAdjMat_vAlt`): `V^{μ/ν}` has a nonzero
   `S_m`-alternating vector iff `IsVertStrip ν μ`
-- Cross-transposition spectral bounds `C ≤ b • I` (vertical) and `C ≥ -b • I` (horizontal)
-  for Eq. (7) in Section 4.
 -/
 
 noncomputable section
@@ -72,7 +67,7 @@ def axialDist (S : SkewSYT ν μ) (i : ℕ) (hi : i + 1 < (μ.cells \ ν.cells).
   S.content ⟨i + 1, hi⟩ - S.content ⟨i, by omega⟩
 
 /-- Coordinatewise order respects skew tableau labels (for `ν ≤ μ`). -/
-theorem mono_of_le (hνμ : ν ≤ μ) (S : SkewSYT ν μ) {a b : Fin (μ.cells \ ν.cells).card}
+theorem mono_of_le (_hνμ : ν ≤ μ) (S : SkewSYT ν μ) {a b : Fin (μ.cells \ ν.cells).card}
     (hr : (S.pos a).1 ≤ (S.pos b).1) (hc : (S.pos a).2 ≤ (S.pos b).2) : a ≤ b := by
   rcases eq_or_lt_of_le hr with hreq | hrlt
   · rcases eq_or_lt_of_le hc with hceq | hclt
@@ -303,8 +298,10 @@ private def branchToFun {N r : ℕ} (hr : r ≤ N) (μ : YDiag N) (T : SYT μ.1)
          lt_of_lt_of_eq k.isLt ν.1.2, rfl⟩)⟩
   let hf1 : Function.Bijective f1 :=
     (Fintype.bijective_iff_injective_and_card _).mpr ⟨fun a b hab => by
-      have hval : T.pos ⟨a.val, _⟩ = T.pos ⟨b.val, _⟩ := congrArg Subtype.val hab
-      exact Fin.ext (congrArg Fin.val (T.pos_injective hval)), by simp⟩
+      have hval := congrArg Subtype.val hab
+      dsimp only [f1] at hval
+      have e := congrArg Fin.val (T.pos_injective hval)
+      exact Fin.ext e, by simp⟩
   let T₀ : SYT ν.1.1 :=
     { toEquiv := Equiv.ofBijective f1 hf1
       row_mono := fun hr' hc' => Fin.lt_def.mpr (Fin.lt_def.mp (T.pos_row_mono hr' hc'))
@@ -316,7 +313,8 @@ private def branchToFun {N r : ℕ} (hr : r ≤ N) (μ : YDiag N) (T : SYT μ.1)
         have := congrArg Fin.val (T.pos_injective hjpos); dsimp at this; omega⟩⟩
   let hf2 : Function.Bijective f2 :=
     (Fintype.bijective_iff_injective_and_card _).mpr ⟨fun a b hab => by
-      have hval : T.pos ⟨r + a.val, _⟩ = T.pos ⟨r + b.val, _⟩ := congrArg Subtype.val hab
+      have hval := congrArg Subtype.val hab
+      dsimp only [f2] at hval
       have := congrArg Fin.val (T.pos_injective hval)
       dsimp at this; exact Fin.ext (by omega), by simp⟩
   let S : SkewSYT ν.1.1 μ.1 :=
@@ -391,7 +389,7 @@ def branchEquiv {N r : ℕ} (hr : r ≤ N) (μ : YDiag N) :
     · intro k h1 h2
       rw [branchToFun_pos1 hr μ (glue ν.2 T₀ S) ⟨k, h1⟩, glue_pos_lt ν.2 T₀ S _ h2]
     · intro k h1 h2
-      rw [branchToFun_pos2 hr μ (glue ν.2 T₀ S) ⟨k, h1⟩, glue_pos_ge ν.2 T₀ S _ (by rw [ν.1.2]; omega)]
+      rw [branchToFun_pos2 hr μ (glue ν.2 T₀ S) ⟨k, h1⟩, glue_pos_ge ν.2 T₀ S _ (by rw [ν.1.2]; dsimp; omega)]
       exact congrArg S.pos (Fin.ext (by dsimp only; rw [ν.1.2]; omega))
 
 /-! ## Prefix and Suffix Permutations Under Branching -/
@@ -404,13 +402,13 @@ def embedLeft {N r : ℕ} (hr : r ≤ N) (σ : Perm (Fin r)) : Perm (Fin N) wher
     by_cases h : k.val < r
     · have h2 : (σ ⟨k.val, h⟩).val < r := (σ ⟨k.val, h⟩).isLt
       simp only [dite_eq_left h, dite_eq_left h2]
-      exact Fin.ext (by simpa using congrArg Fin.val (σ.symm_apply_apply ⟨k.val, h⟩))
+      exact Fin.ext (by simp)
     · simp [h]
   right_inv k := by
     by_cases h : k.val < r
     · have h2 : (σ⁻¹ ⟨k.val, h⟩).val < r := (σ⁻¹ ⟨k.val, h⟩).isLt
       simp only [dite_eq_left h, dite_eq_left h2]
-      exact Fin.ext (by simpa using congrArg Fin.val (σ.apply_symm_apply ⟨k.val, h⟩))
+      exact Fin.ext (by simp)
     · simp [h]
 
 /-- Embed `Perm (Fin m)` into `Perm (Fin N)` acting on `[r, r + m)` and fixing `[0, r)`. -/
@@ -424,7 +422,7 @@ def embedRight {N r m : ℕ} (hrm : r + m = N) (σ : Perm (Fin m)) : Perm (Fin N
       apply Fin.ext; dsimp only
       have hsub : (⟨r + (σ ⟨k.val - r, by omega⟩).val - r, by omega⟩ : Fin m) = σ ⟨k.val - r, by omega⟩ :=
         Fin.ext (Nat.add_sub_cancel_left _ _)
-      rw [hsub, Equiv.symm_apply_apply]; dsimp; omega
+      rw [hsub]; simp [Nat.add_sub_of_le h]
     · simp [h]
   right_inv k := by
     by_cases h : r ≤ k.val
@@ -433,7 +431,7 @@ def embedRight {N r m : ℕ} (hrm : r + m = N) (σ : Perm (Fin m)) : Perm (Fin N
       apply Fin.ext; dsimp only
       have hsub : (⟨r + (σ⁻¹ ⟨k.val - r, by omega⟩).val - r, by omega⟩ : Fin m) = σ⁻¹ ⟨k.val - r, by omega⟩ :=
         Fin.ext (Nat.add_sub_cancel_left _ _)
-      rw [hsub, Equiv.apply_symm_apply]; dsimp; omega
+      rw [hsub]; simp [Nat.add_sub_of_le h]
     · simp [h]
 
 theorem embedLeft_mul {N r : ℕ} (hr : r ≤ N) (σ τ : Perm (Fin r)) :
@@ -442,7 +440,6 @@ theorem embedLeft_mul {N r : ℕ} (hr : r ≤ N) (σ τ : Perm (Fin r)) :
   by_cases h : k.val < r
   · have h2 : (τ ⟨k.val, h⟩).val < r := (τ ⟨k.val, h⟩).isLt
     simp only [embedLeft, Equiv.coe_fn_mk, Perm.mul_apply, dite_eq_left h, dite_eq_left h2]
-    rfl
   · simp [embedLeft, h]
 
 theorem embedRight_mul {N r m : ℕ} (hrm : r + m = N) (σ τ : Perm (Fin m)) :
@@ -466,13 +463,13 @@ theorem embedLeft_adjSwap {N r : ℕ} (hr : r ≤ N) (i : ℕ) (hi : i + 1 < r) 
     · have e1 : (⟨k.val, h⟩ : Fin r) = ⟨i, by omega⟩ := Fin.ext h1
       have e2 : k = ⟨i, by omega⟩ := Fin.ext h1
       have hL : (swap (⟨i, by omega⟩ : Fin r) ⟨i + 1, hi⟩ ⟨k.val, h⟩).val = i + 1 := by rw [e1]; simp
-      have hR : (swap (⟨i, by omega⟩ : Fin N) ⟨i + 1, by omega⟩ k).val = i + 1 := by rw [e2]; simp
+      have hR : (swap (⟨i, by omega⟩ : Fin N) ⟨i + 1, by omega⟩ k).val = i + 1 := by simp [e2]
       exact hL.trans hR.symm
     · by_cases h2 : k.val = i + 1
       · have e1 : (⟨k.val, h⟩ : Fin r) = ⟨i + 1, hi⟩ := Fin.ext h2
         have e2 : k = ⟨i + 1, by omega⟩ := Fin.ext h2
         have hL : (swap (⟨i, by omega⟩ : Fin r) ⟨i + 1, hi⟩ ⟨k.val, h⟩).val = i := by rw [e1]; simp
-        have hR : (swap (⟨i, by omega⟩ : Fin N) ⟨i + 1, by omega⟩ k).val = i := by rw [e2]; simp
+        have hR : (swap (⟨i, by omega⟩ : Fin N) ⟨i + 1, by omega⟩ k).val = i := by simp [e2]
         exact hL.trans hR.symm
       · have ha1 : (⟨k.val, h⟩ : Fin r) ≠ ⟨i, by omega⟩ := fun e => h1 (by simpa using congrArg Fin.val e)
         have ha2 : (⟨k.val, h⟩ : Fin r) ≠ ⟨i + 1, hi⟩ := fun e => h2 (by simpa using congrArg Fin.val e)
@@ -496,7 +493,7 @@ theorem embedRight_adjSwap {N r m : ℕ} (hrm : r + m = N) (i : ℕ) (hi : i + 1
       have hL : r + (swap (⟨i, by omega⟩ : Fin m) ⟨i + 1, hi⟩ ⟨k.val - r, by omega⟩).val = r + i + 1 := by
         rw [e1]; simp; omega
       have hR : (swap (⟨r + i, by omega⟩ : Fin N) ⟨r + i + 1, by omega⟩ k).val = r + i + 1 := by
-        rw [e2]; simp
+        simp [e2]
       exact hL.trans hR.symm
     · by_cases h2 : k.val = r + i + 1
       · have e1 : (⟨k.val - r, by omega⟩ : Fin m) = ⟨i + 1, hi⟩ := Fin.ext (by dsimp; omega)
@@ -504,7 +501,7 @@ theorem embedRight_adjSwap {N r m : ℕ} (hrm : r + m = N) (i : ℕ) (hi : i + 1
         have hL : r + (swap (⟨i, by omega⟩ : Fin m) ⟨i + 1, hi⟩ ⟨k.val - r, by omega⟩).val = r + i := by
           rw [e1]; simp
         have hR : (swap (⟨r + i, by omega⟩ : Fin N) ⟨r + i + 1, by omega⟩ k).val = r + i := by
-          rw [e2]; simp
+          simp [e2]
         exact hL.trans hR.symm
       · have ha1 : (⟨k.val - r, by omega⟩ : Fin m) ≠ ⟨i, by omega⟩ := fun e => h1 (by have := congrArg Fin.val e; dsimp at this; omega)
         have ha2 : (⟨k.val - r, by omega⟩ : Fin m) ≠ ⟨i + 1, hi⟩ := fun e => h2 (by have := congrArg Fin.val e; dsimp at this; omega)
@@ -535,7 +532,7 @@ private theorem yMatN_embedLeft_adjSwap_glue {N r : ℕ} (hr : r ≤ N) (μ : YD
   have hdist : (glue hν₁ T₁ S₁).axialDist i hiμ = T₁.axialDist i hiν := by
     unfold SYT.axialDist SYT.content
     rw [glue_pos_lt hν₁ T₁ S₁ ⟨i + 1, hiμ⟩ hiν,
-      glue_pos_lt hν₁ T₁ S₁ ⟨i, by omega⟩ (by omega)]
+      glue_pos_lt hν₁ T₁ S₁ ⟨i, by omega⟩ (by dsimp; omega)]
   have hsw_iff : (glue hν₂ T₂ S₂).toEquiv = (adjSwap i hiμ).trans (glue hν₁ T₁ S₁).toEquiv ↔
       ∃ h : ν₁ = ν₂, S₁ = h ▸ S₂ ∧ (h ▸ T₂).toEquiv = (adjSwap i hiν).trans T₁.toEquiv := by
     constructor
@@ -581,7 +578,7 @@ private theorem yMatN_embedLeft_adjSwap_glue {N r : ℕ} (hr : r ≤ N) (μ : YD
             (by intro e; have := congrArg Fin.val e; dsimp at this; omega)
         rw [hfix, glue_pos_ge hν₁ T₂ S₂ _ hkge, glue_pos_ge hν₁ T₁ S₁ _ hkge] at h1
         have hk_eq : (⟨r + k.val - ν₁.1.cells.card, by
-          rw [Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν₁)]; omega⟩ :
+          have hcard := Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν₁); omega⟩ :
           Fin (μ.1.cells \ ν₁.1.cells).card) = k := Fin.ext (by dsimp; rw [ν₁.2]; omega)
         rw [hk_eq] at h1
         exact h1.symm
@@ -603,11 +600,11 @@ private theorem yMatN_embedLeft_adjSwap_glue {N r : ℕ} (hr : r ≤ N) (μ : YD
           by_cases hk1 : k.val = i
           · have e1 : (⟨k.val, hltμ⟩ : Fin μ.1.cells.card) = ⟨i, by omega⟩ := Fin.ext hk1
             have e2 : k = ⟨i, by omega⟩ := Fin.ext hk1
-            rw [e1, e2]; simp
+            simp only [e2, swap_apply_left]
           · by_cases hk2 : k.val = i + 1
             · have e1 : (⟨k.val, hltμ⟩ : Fin μ.1.cells.card) = ⟨i + 1, hiμ⟩ := Fin.ext hk2
               have e2 : k = ⟨i + 1, hiν⟩ := Fin.ext hk2
-              rw [e1, e2]; simp
+              simp only [e2, swap_apply_right]
             · have ha1 : (⟨k.val, hltμ⟩ : Fin μ.1.cells.card) ≠ ⟨i, by omega⟩ := fun e => hk1 (by simpa using congrArg Fin.val e)
               have ha2 : (⟨k.val, hltμ⟩ : Fin μ.1.cells.card) ≠ ⟨i + 1, hiμ⟩ := fun e => hk2 (by simpa using congrArg Fin.val e)
               have hb1 : k ≠ ⟨i, by omega⟩ := fun e => hk1 (congrArg Fin.val e)
@@ -631,11 +628,11 @@ private theorem yMatN_embedLeft_adjSwap_glue {N r : ℕ} (hr : r ≤ N) (μ : YD
           by_cases hk1 : k.val = i
           · have e1 : k = ⟨i, by omega⟩ := Fin.ext hk1
             have e2 : (⟨k.val, hk⟩ : Fin ν₁.1.cells.card) = ⟨i, by omega⟩ := Fin.ext hk1
-            rw [e1, e2]; simp
+            simp only [e1, swap_apply_left]
           · by_cases hk2 : k.val = i + 1
             · have e1 : k = ⟨i + 1, hiμ⟩ := Fin.ext hk2
               have e2 : (⟨k.val, hk⟩ : Fin ν₁.1.cells.card) = ⟨i + 1, hiν⟩ := Fin.ext hk2
-              rw [e1, e2]; simp
+              simp only [e1, swap_apply_right]
             · have ha1 : k ≠ ⟨i, by omega⟩ := fun e => hk1 (congrArg Fin.val e)
               have ha2 : k ≠ ⟨i + 1, hiμ⟩ := fun e => hk2 (congrArg Fin.val e)
               have hb1 : (⟨k.val, hk⟩ : Fin ν₁.1.cells.card) ≠ ⟨i, by omega⟩ := fun e => hk1 (by simpa using congrArg Fin.val e)
@@ -655,7 +652,7 @@ private theorem yMatN_embedLeft_adjSwap_glue {N r : ℕ} (hr : r ≤ N) (μ : YD
       have heq_iff : glue hν₁ T₂ S₁ = glue hν₁ T₁ S₁ ↔ T₂ = T₁ := by
         constructor
         · intro h
-          have hinj := (branchEquiv hr μ).symm.injective h
+          have hinj := (branchEquiv hr μ).symm.injective (a₁ := ⟨⟨ν₁,hν₁⟩,T₂,S₁⟩) (a₂ := ⟨⟨ν₁,hν₁⟩,T₁,S₁⟩) h
           exact (Prod.mk.inj (eq_of_heq (Sigma.mk.inj hinj).2)).1
         · intro h; subst h; rfl
       have hsw_iff' : (glue hν₁ T₂ S₁).toEquiv = (adjSwap i hiμ).trans (glue hν₁ T₁ S₁).toEquiv ↔
@@ -664,14 +661,14 @@ private theorem yMatN_embedLeft_adjSwap_glue {N r : ℕ} (hr : r ≤ N) (μ : YD
       simp only [heq_iff, hsw_iff']
     · rw [ite_eq_right hS]
       have hne1 : glue hν₁ T₂ S₂ ≠ glue hν₁ T₁ S₁ := fun h => by
-        have hinj := (branchEquiv hr μ).symm.injective h
-        exact hS (eq_of_heq (Prod.mk.inj (eq_of_heq (Sigma.mk.inj hinj).2)).2).symm
+        have hinj := (branchEquiv hr μ).symm.injective (a₁ := ⟨⟨ν₁,hν₁⟩,T₂,S₂⟩) (a₂ := ⟨⟨ν₁,hν₁⟩,T₁,S₁⟩) h
+        exact hS ((Prod.mk.inj (eq_of_heq (Sigma.mk.inj hinj).2)).2).symm
       have hne2 : (glue hν₁ T₂ S₂).toEquiv ≠ (adjSwap i hiμ).trans (glue hν₁ T₁ S₁).toEquiv := fun h => by
         obtain ⟨_, hS', _⟩ := hsw_iff.mp h; exact hS hS'
       rw [ite_eq_right hne1, ite_eq_right hne2]
   · rw [dite_eq_right hν]
     have hne1 : glue hν₂ T₂ S₂ ≠ glue hν₁ T₁ S₁ := fun h => by
-      have hinj := (branchEquiv hr μ).symm.injective h
+      have hinj := (branchEquiv hr μ).symm.injective (a₁ := ⟨⟨ν₂,hν₂⟩,T₂,S₂⟩) (a₂ := ⟨⟨ν₁,hν₁⟩,T₁,S₁⟩) h
       exact hν (congrArg Subtype.val (Sigma.mk.inj hinj).1).symm
     have hne2 : (glue hν₂ T₂ S₂).toEquiv ≠ (adjSwap i hiμ).trans (glue hν₁ T₁ S₁).toEquiv := fun h => by
       obtain ⟨hν', _, _⟩ := hsw_iff.mp h; exact hν hν'
@@ -693,7 +690,7 @@ theorem yMatN_embedLeft_glue {N r : ℕ} (hr : r ≤ N) (μ : YDiag N) (σ : Per
         if h : ν₁ = ν₂ then if S₁ = h ▸ S₂ then yMatN ν₁ σ T₁ (h ▸ T₂) else 0 else 0)
     ?_ ?_ σ ν₁ ν₂ hν₁ hν₂ T₁ T₂ S₁ S₂
   · intro ν₁ ν₂ hν₁ hν₂ T₁ T₂ S₁ S₂
-    have h1 : embedLeft hr (1 : Perm (Fin r)) = 1 := by ext k; by_cases h : k.val < r <;> simp [embedLeft, h]
+    have h1 : embedLeft hr (1 : Perm (Fin r)) = 1 := by ext k; simp [embedLeft]
     rw [h1, yMatN_one, yMatN_one]
     by_cases hν : ν₁ = ν₂
     · subst hν; rw [dite_eq_left rfl]
@@ -703,15 +700,15 @@ theorem yMatN_embedLeft_glue {N r : ℕ} (hr : r ≤ N) (μ : YDiag N) (σ : Per
         · subst hT; simp
         · rw [Matrix.one_apply_ne hT, Matrix.one_apply_ne]
           intro heq
-          have hinj := (branchEquiv hr μ).symm.injective heq
+          have hinj := (branchEquiv hr μ).symm.injective (a₁ := ⟨⟨ν₁,hν₁⟩,T₁,S₁⟩) (a₂ := ⟨⟨ν₁,hν₁⟩,T₂,S₁⟩) heq
           exact hT (Prod.mk.inj (eq_of_heq (Sigma.mk.inj hinj).2)).1
       · rw [ite_eq_right hS, Matrix.one_apply_ne]
         intro heq
-        have hinj := (branchEquiv hr μ).symm.injective heq
-        exact hS (eq_of_heq (Prod.mk.inj (eq_of_heq (Sigma.mk.inj hinj).2)).2)
+        have hinj := (branchEquiv hr μ).symm.injective (a₁ := ⟨⟨ν₁,hν₁⟩,T₁,S₁⟩) (a₂ := ⟨⟨ν₁,hν₁⟩,T₂,S₂⟩) heq
+        exact hS ((Prod.mk.inj (eq_of_heq (Sigma.mk.inj hinj).2)).2)
     · rw [dite_eq_right hν, Matrix.one_apply_ne]
       intro heq
-      have hinj := (branchEquiv hr μ).symm.injective heq
+      have hinj := (branchEquiv hr μ).symm.injective (a₁ := ⟨⟨ν₁,hν₁⟩,T₁,S₁⟩) (a₂ := ⟨⟨ν₂,hν₂⟩,T₂,S₂⟩) heq
       exact hν (congrArg Subtype.val (Sigma.mk.inj hinj).1)
   · intro i hi ρ ih ν₁ ν₂ hν₁ hν₂ T₁ T₂ S₁ S₂
     rw [embedLeft_mul, yMatN_mul, Matrix.mul_apply]
@@ -846,8 +843,8 @@ theorem yMatN_embedRight_adjSwap_glue {N r m : ℕ} (hrm : r + m = N) (μ : YDia
   rw [hmatμ]
   have hdist : (glue hν T₀ S₁).axialDist (r + i) hiμ = S₁.axialDist i him := by
     unfold SYT.axialDist SYT.content SkewSYT.axialDist SkewSYT.content
-    rw [glue_pos_ge hν T₀ S₁ ⟨r + i + 1, hiμ⟩ (by rw [ν.2]; omega),
-      glue_pos_ge hν T₀ S₁ ⟨r + i, by omega⟩ (by rw [ν.2]; omega)]
+    rw [glue_pos_ge hν T₀ S₁ ⟨r + i + 1, hiμ⟩ (by rw [ν.2]; dsimp; omega),
+      glue_pos_ge hν T₀ S₁ ⟨r + i, by omega⟩ (by rw [ν.2]; dsimp; omega)]
     have e1 : (⟨r + i + 1 - ν.1.cells.card, by
       rw [Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν)]; omega⟩ :
       Fin (μ.1.cells \ ν.1.cells).card) = ⟨i + 1, him⟩ := Fin.ext (by dsimp; rw [ν.2]; omega)
@@ -858,8 +855,8 @@ theorem yMatN_embedRight_adjSwap_glue {N r m : ℕ} (hrm : r + m = N) (μ : YDia
   have heq_iff : glue hν T₀ S₂ = glue hν T₀ S₁ ↔ S₂ = S₁ := by
     constructor
     · intro h
-      have hinj := (branchEquiv hr μ).symm.injective h
-      exact eq_of_heq (Prod.mk.inj (eq_of_heq (Sigma.mk.inj hinj).2)).2
+      have hinj := (branchEquiv hr μ).symm.injective (a₁ := ⟨⟨ν,hν⟩,T₀,S₂⟩) (a₂ := ⟨⟨ν,hν⟩,T₀,S₁⟩) h
+      exact (Prod.mk.inj (eq_of_heq (Sigma.mk.inj hinj).2)).2
     · rintro rfl; rfl
   have hsw_iff : (glue hν T₀ S₂).toEquiv = (adjSwap (r + i) hiμ).trans (glue hν T₀ S₁).toEquiv ↔
       S₂.toEquiv = (adjSwap i him).trans S₁.toEquiv := by
@@ -872,30 +869,30 @@ theorem yMatN_embedRight_adjSwap_glue {N r m : ℕ} (hrm : r + m = N) (μ : YDia
         rw [Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν), μ.2, ν.2]
       have hltμ : r + k.val < μ.1.cells.card := by have := lt_of_lt_of_eq k.isLt hcd; rw [μ.2]; omega
       have h1 := hpos ⟨r + k.val, hltμ⟩
-      rw [glue_pos_ge hν T₀ S₂ _ (by rw [ν.2]; omega)] at h1
+      rw [glue_pos_ge hν T₀ S₂ _ (by rw [ν.2]; dsimp; omega)] at h1
       have hsw_ge : ν.1.cells.card ≤ (adjSwap (r + i) hiμ ⟨r + k.val, hltμ⟩).val := by
         rw [ν.2]; unfold adjSwap
         by_cases hk1 : (⟨r + k.val, hltμ⟩ : Fin μ.1.cells.card) = ⟨r + i, by omega⟩
         · rw [hk1]; simp; omega
         · by_cases hk2 : (⟨r + k.val, hltμ⟩ : Fin μ.1.cells.card) = ⟨r + i + 1, hiμ⟩
-          · rw [hk2]; simp; omega
+          · rw [hk2]; simp
           · rw [swap_apply_of_ne_of_ne hk1 hk2]; dsimp; omega
       rw [glue_pos_ge hν T₀ S₁ _ hsw_ge] at h1
       have e1 : (⟨r + k.val - ν.1.cells.card, by
-        rw [Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν)]; omega⟩ :
+        have hcard := Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν); omega⟩ :
         Fin (μ.1.cells \ ν.1.cells).card) = k := Fin.ext (by dsimp; rw [ν.2]; omega)
       have e2 : (⟨(adjSwap (r + i) hiμ ⟨r + k.val, hltμ⟩).val - ν.1.cells.card, by
-        rw [Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν)]; omega⟩ :
+        have hcard := Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν); omega⟩ :
         Fin (μ.1.cells \ ν.1.cells).card) = adjSwap i him k := by
         apply Fin.ext; dsimp only; rw [ν.2]; unfold adjSwap
         by_cases hk1 : k.val = i
         · have a1 : (⟨r + k.val, hltμ⟩ : Fin μ.1.cells.card) = ⟨r + i, by omega⟩ := Fin.ext (by dsimp; omega)
           have a2 : k = ⟨i, by omega⟩ := Fin.ext hk1
-          rw [a1, a2]; simp; omega
+          simp only [a2, swap_apply_left]; omega
         · by_cases hk2 : k.val = i + 1
           · have a1 : (⟨r + k.val, hltμ⟩ : Fin μ.1.cells.card) = ⟨r + i + 1, hiμ⟩ := Fin.ext (by dsimp; omega)
             have a2 : k = ⟨i + 1, him⟩ := Fin.ext hk2
-            rw [a1, a2]; simp
+            rw [a1]; simp [a2]
           · have ha1 : (⟨r + k.val, hltμ⟩ : Fin μ.1.cells.card) ≠ ⟨r + i, by omega⟩ := fun e => hk1 (by have := congrArg Fin.val e; dsimp at this; omega)
             have ha2 : (⟨r + k.val, hltμ⟩ : Fin μ.1.cells.card) ≠ ⟨r + i + 1, hiμ⟩ := fun e => hk2 (by have := congrArg Fin.val e; dsimp at this; omega)
             have hb1 : k ≠ ⟨i, by omega⟩ := fun e => hk1 (congrArg Fin.val e)
@@ -917,7 +914,7 @@ theorem yMatN_embedRight_adjSwap_glue {N r m : ℕ} (hrm : r + m = N) (μ : YDia
           by_cases hk1 : k = ⟨r + i, by omega⟩
           · rw [hk1]; simp; omega
           · by_cases hk2 : k = ⟨r + i + 1, hiμ⟩
-            · rw [hk2]; simp; omega
+            · rw [hk2]; simp
             · rw [swap_apply_of_ne_of_ne hk1 hk2]; exact hkge
         rw [glue_pos_ge hν T₀ S₂ k hkge, glue_pos_ge hν T₀ S₁ _ hsw_ge]
         have e2 : (⟨(adjSwap (r + i) hiμ k).val - ν.1.cells.card, by
@@ -925,20 +922,20 @@ theorem yMatN_embedRight_adjSwap_glue {N r m : ℕ} (hrm : r + m = N) (μ : YDia
           Fin (μ.1.cells \ ν.1.cells).card) =
           adjSwap i him ⟨k.val - ν.1.cells.card, by
             rw [Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν)]; omega⟩ := by
-          apply Fin.ext; dsimp only; rw [ν.2] at hkge ⊢; unfold adjSwap
+          apply Fin.ext; dsimp only; rw [ν.2] at hkge; unfold adjSwap
           by_cases hk1 : k.val = r + i
           · have a1 : k = ⟨r + i, by omega⟩ := Fin.ext hk1
-            have a2 : (⟨k.val - r, by omega⟩ : Fin (μ.1.cells \ ν.1.cells).card) = ⟨i, by omega⟩ := Fin.ext (by dsimp; omega)
-            rw [a1, a2]; simp; omega
+            have a2 : (⟨k.val - ν.1.cells.card, by omega⟩ : Fin (μ.1.cells \ ν.1.cells).card) = ⟨i, by omega⟩ := Fin.ext (by dsimp; omega)
+            rw [a2]; simp [a1]; omega
           · by_cases hk2 : k.val = r + i + 1
             · have a1 : k = ⟨r + i + 1, hiμ⟩ := Fin.ext hk2
-              have a2 : (⟨k.val - r, by omega⟩ : Fin (μ.1.cells \ ν.1.cells).card) = ⟨i + 1, him⟩ := Fin.ext (by dsimp; omega)
-              rw [a1, a2]; simp
+              have a2 : (⟨k.val - ν.1.cells.card, by omega⟩ : Fin (μ.1.cells \ ν.1.cells).card) = ⟨i + 1, him⟩ := Fin.ext (by dsimp; omega)
+              rw [a2]; simp [a1]; omega
             · have ha1 : k ≠ ⟨r + i, by omega⟩ := fun e => hk1 (congrArg Fin.val e)
               have ha2 : k ≠ ⟨r + i + 1, hiμ⟩ := fun e => hk2 (congrArg Fin.val e)
-              have hb1 : (⟨k.val - r, by omega⟩ : Fin (μ.1.cells \ ν.1.cells).card) ≠ ⟨i, by omega⟩ :=
+              have hb1 : (⟨k.val - ν.1.cells.card, by have := μ.2; have := ν.2; have := Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν); omega⟩ : Fin (μ.1.cells \ ν.1.cells).card) ≠ ⟨i, by omega⟩ :=
                 fun e => hk1 (by have := congrArg Fin.val e; dsimp at this; omega)
-              have hb2 : (⟨k.val - r, by omega⟩ : Fin (μ.1.cells \ ν.1.cells).card) ≠ ⟨i + 1, him⟩ :=
+              have hb2 : (⟨k.val - ν.1.cells.card, by have := μ.2; have := ν.2; have := Finset.card_sdiff_of_subset (YoungDiagram.cells_subset_iff.mpr hν); omega⟩ : Fin (μ.1.cells \ ν.1.cells).card) ≠ ⟨i + 1, him⟩ :=
                 fun e => hk2 (by have := congrArg Fin.val e; dsimp at this; omega)
               rw [swap_apply_of_ne_of_ne ha1 ha2, swap_apply_of_ne_of_ne hb1 hb2]
         rw [e2]; unfold SkewSYT.pos; rw [hS]; rfl
@@ -951,7 +948,7 @@ def skewSwap {ν μ : YoungDiagram} (S : SkewSYT ν μ) (i : ℕ)
     (hi : i + 1 < (μ.cells \ ν.cells).card)
     (hinc : ¬ ((S.pos ⟨i, by omega⟩).1 ≤ (S.pos ⟨i + 1, hi⟩).1 ∧
                (S.pos ⟨i, by omega⟩).2 ≤ (S.pos ⟨i + 1, hi⟩).2))
-    (hinc2 : ¬ ((S.pos ⟨i + 1, hi⟩).1 ≤ (S.pos ⟨i, by omega⟩).1 ∧
+    (_hinc2 : ¬ ((S.pos ⟨i + 1, hi⟩).1 ≤ (S.pos ⟨i, by omega⟩).1 ∧
                 (S.pos ⟨i + 1, hi⟩).2 ≤ (S.pos ⟨i, by omega⟩).2)) : SkewSYT ν μ where
   toEquiv := (adjSwap i hi).trans S.toEquiv
   row_mono := by
@@ -1247,7 +1244,8 @@ theorem horizPieri_only_if {ν μ : YoungDiagram} (hνμ : ν ≤ μ)
                 have hpR' : isR S (s p1) := hpR
                 have hpL' : isL S (s p2) := hpL
                 have hne_pair : ¬ (p1 = ⟨i, by omega⟩ ∧ p2 = ⟨i + 1, hi⟩) := by
-                  rintro ⟨rfl, rfl⟩
+                  rintro ⟨eqp, _⟩
+                  rw [eqp] at hpR'
                   simp only [s, adjSwap, swap_apply_left] at hpR'
                   dsimp only [isR, isL] at hpR' hiL; omega
                 have hsp12 : s p1 < s p2 := adjSwap_lt_of_ne_pair hi hp12 hne_pair
@@ -1358,18 +1356,9 @@ theorem vertPieri_only_if {ν μ : YoungDiagram} (hνμ : ν ≤ μ)
             col_mono := fun hc hr => by
               have h1 := S.pos_row_mono (a := finCongr hcard _) (b := finCongr hcard _) hc hr
               exact Fin.lt_def.mpr (Fin.lt_def.mp h1) }
-        left_inv := fun S => by ext k; exact Subtype.ext (Prod.swap_swap _)
-        right_inv := fun S => by ext k; exact Subtype.ext (Prod.swap_swap _) }
-  -- On `v_tr S := (-1)^{inv} ?` Wait: `skewAdjMat` on `trEquiv S` has NEGATED diagonal `1/(-d) = -1/d`
-  -- and SAME off-diagonal `offAmp(-d) = offAmp(d)`!
-  -- Wait: if `v` has `skewAdjMat i *ᵥ v = -v`, then on `S` with `d_tr = -d`:
-  -- `(1/d_tr) v(tr S) + offAmp(d_tr) v(tr(swap S)) = -(1/d) v(tr S) + offAmp(d) v(tr(swap S))`,
-  -- wait, that's `- (1/d) + offAmp`, NOT `-( (1/d) + offAmp )`!
-  -- Fix by multiplying by the parity `(-1)^{lexInv}`? NO! Even simpler:
-  -- Check `skewAdjMat_tr (S₁, S₂)`: for `S₂ = S₁` it's `-skewAdjMat`, for `S₂ = swap S₁` it's `+skewAdjMat`!
-  -- Wait: for `v_tr S := parity(S.toEquiv * S₀.toEquiv⁻¹) * v (trEquiv S)`:
-  -- YES!! Multiplying `S` by `Perm.sign(S.toEquiv.trans S₀.toEquiv.symm)` FLIPS THE SIGN of every adjacent swap `S ↔ s_i S`,
-  -- so `(skewAdjMat_tr *ᵥ v_tr) S = -(skewAdjMat *ᵥ v) (trEquiv S) * sign = +v_tr S`!!
+        left_inv := fun S => by exact SkewSYT.ext (Equiv.ext fun _ => rfl)
+        right_inv := fun S => by exact SkewSYT.ext (Equiv.ext fun _ => rfl) }
+  -- Transposition negates the diagonal. The permutation sign negates the off-diagonal entries.
   let S₀ : SkewSYT ν.transpose μ.transpose := SkewSYT.rowMajor ν.transpose μ.transpose
   let sgnS (S : SkewSYT ν.transpose μ.transpose) : ℂ :=
     ((Perm.sign (S.toEquiv.trans S₀.toEquiv.symm) : ℤ) : ℂ)
@@ -1379,7 +1368,7 @@ theorem vertPieri_only_if {ν μ : YoungDiagram} (hνμ : ν ≤ μ)
     have h1 := congrFun h0 (trEquiv.symm S)
     simp only [vTr, Equiv.apply_symm_apply, Pi.zero_apply] at h1
     have hs : sgnS (trEquiv.symm S) ≠ 0 := by
-      unfold sgnS; rcases Int.units_eq_one_or (Perm.sign _) with h | h <;> simp [h]
+      unfold sgnS; rcases Int.units_eq_one_or (Perm.sign ((trEquiv.symm S).toEquiv.trans S₀.toEquiv.symm)) with h | h <;> simp [h]
     exact (mul_eq_zero.mp h1).resolve_left hs
   have hvTr_triv : ∀ (i : ℕ) (hi : i + 1 < (μ.transpose.cells \ ν.transpose.cells).card),
       skewAdjMat i hi *ᵥ vTr = vTr := by
@@ -1409,15 +1398,15 @@ theorem vertPieri_only_if {ν μ : YoungDiagram} (hνμ : ν ≤ μ)
         constructor <;> intro h
         · refine Equiv.ext fun k => Subtype.ext ?_
           rw [hpos_tr, Equiv.trans_apply, hpos_tr, h, Equiv.trans_apply]
-          congr 2; apply Fin.ext; dsimp only; unfold adjSwap
+          congr 3; apply Fin.ext; dsimp only; unfold adjSwap
           by_cases h1 : k.val = i
           · have a1 : (⟨k.val, by omega⟩ : Fin (μ.transpose.cells \ ν.transpose.cells).card) = ⟨i, by omega⟩ := Fin.ext h1
             have a2 : k = ⟨i, by omega⟩ := Fin.ext h1
-            rw [a1, a2]; simp
+            simp only [a2, swap_apply_left]
           · by_cases h2 : k.val = i + 1
             · have a1 : (⟨k.val, by omega⟩ : Fin (μ.transpose.cells \ ν.transpose.cells).card) = ⟨i + 1, hi⟩ := Fin.ext h2
               have a2 : k = ⟨i + 1, hi'⟩ := Fin.ext h2
-              rw [a1, a2]; simp
+              simp only [a2, swap_apply_right]
             · have ha1 : (⟨k.val, by omega⟩ : Fin (μ.transpose.cells \ ν.transpose.cells).card) ≠ ⟨i, by omega⟩ := fun e => h1 (by simpa using congrArg Fin.val e)
               have ha2 : (⟨k.val, by omega⟩ : Fin (μ.transpose.cells \ ν.transpose.cells).card) ≠ ⟨i + 1, hi⟩ := fun e => h2 (by simpa using congrArg Fin.val e)
               have hb1 : k ≠ ⟨i, by omega⟩ := fun e => h1 (congrArg Fin.val e)
@@ -1432,11 +1421,11 @@ theorem vertPieri_only_if {ν μ : YoungDiagram} (hνμ : ν ≤ μ)
             by_cases h1 : k.val = i
             · have a1 : (⟨k.val, by omega⟩ : Fin (μ.cells \ ν.cells).card) = ⟨i, by omega⟩ := Fin.ext h1
               have a2 : k = ⟨i, by omega⟩ := Fin.ext h1
-              rw [a1, a2]; simp
+              simp only [a2, swap_apply_left]
             · by_cases h2 : k.val = i + 1
               · have a1 : (⟨k.val, by omega⟩ : Fin (μ.cells \ ν.cells).card) = ⟨i + 1, hi'⟩ := Fin.ext h2
                 have a2 : k = ⟨i + 1, hi⟩ := Fin.ext h2
-                rw [a1, a2]; simp
+                simp only [a2, swap_apply_right]
               · have ha1 : (⟨k.val, by omega⟩ : Fin (μ.cells \ ν.cells).card) ≠ ⟨i, by omega⟩ := fun e => h1 (by simpa using congrArg Fin.val e)
                 have ha2 : (⟨k.val, by omega⟩ : Fin (μ.cells \ ν.cells).card) ≠ ⟨i + 1, hi'⟩ := fun e => h2 (by simpa using congrArg Fin.val e)
                 have hb1 : k ≠ ⟨i, by omega⟩ := fun e => h1 (congrArg Fin.val e)
@@ -1448,9 +1437,9 @@ theorem vertPieri_only_if {ν μ : YoungDiagram} (hνμ : ν ≤ μ)
       by_cases h1 : S' = S
       · subst h1; simp only [ite_true, hdist]; push_cast; ring
       · have h1' : trEquiv S' ≠ trEquiv S := fun e => h1 (trEquiv.injective e)
-        rw [if_neg h1, if_neg h1']
+        rw [ite_eq_right h1, ite_eq_right h1']
         by_cases h2 : S'.toEquiv = (adjSwap i hi).trans S.toEquiv
-        · rw [if_pos h2, if_pos (hsw_iff.mp h2), hdist, offAmp_neg]
+        · rw [ite_eq_left h2, ite_eq_left (hsw_iff.mp h2), hdist, offAmp_neg]
           have hsgn : sgnS S' = -sgnS S := by
             unfold sgnS
             have hperm : S'.toEquiv.trans S₀.toEquiv.symm = (S.toEquiv.trans S₀.toEquiv.symm) * adjSwap i hi := by
@@ -1458,7 +1447,7 @@ theorem vertPieri_only_if {ν μ : YoungDiagram} (hνμ : ν ≤ μ)
             rw [hperm, map_mul, adjSwap, Perm.sign_swap (by intro e; have := congrArg Fin.val e; dsimp at this; omega)]
             simp
           rw [hsgn]; ring
-        · rw [if_neg h2, if_neg (mt hsw_iff.mpr h2)]; simp
+        · rw [ite_eq_right h2, ite_eq_right (mt hsw_iff.mpr h2)]; simp
     rw [hsum, heig]; simp [vTr]
   exact isVertStrip_iff_transpose.mpr (horizPieri_only_if (YoungDiagram.transpose_mono hνμ) hvTr_ne hvTr_triv)
 
@@ -1502,7 +1491,6 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
     -- `c(i+1) - c(i) = -1` in a horizontal strip would force two cells in the same column!
     have h1 := S.pos_mem ⟨i, by omega⟩
     have h2 := S.pos_mem ⟨i + 1, hi⟩
-    -- Wait: check if `(r1, c1)` and `(r2, c2)` in a horizontal strip can have `c2 - r2 - (c1 - r1) = -1`!
     -- If `c1 = c2`, then `h.2` gives `pos i = pos (i+1)`, impossible!
     -- If `c1 < c2`, then `r2 = r1 + (c2 - c1) + 1 > r1 + 1`, so `pos i < pos (i+1)` in both coords,
     -- hence `(r1, c2) ∈ μ \ ν` has `c2` same as `pos (i+1)`, contradicting `IsHorizStrip` (since `r1 < r2`)!
@@ -1561,7 +1549,7 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
         have hce : (S.pos ⟨i, by omega⟩).2 + 1 = (S.pos ⟨i + 1, hi⟩).2 := by
           by_contra hne
           have hmid_μ : ((S.pos ⟨i, by omega⟩).1, (S.pos ⟨i, by omega⟩).2 + 1) ∈ μ :=
-            μ.up_left_mem (le_of_eq hreq) (by omega) ((YoungDiagram.mem_cells _).mp (Finset.mem_sdiff.mp (S.pos_mem ⟨i + 1, hi⟩)).1)
+            μ.up_left_mem (le_of_eq hreq) (Nat.succ_le_of_lt hclt) ((YoungDiagram.mem_cells _).mp (Finset.mem_sdiff.mp (S.pos_mem ⟨i + 1, hi⟩)).1)
           have hmid_notν : ((S.pos ⟨i, by omega⟩).1, (S.pos ⟨i, by omega⟩).2 + 1) ∉ ν := fun hm =>
             (Finset.mem_sdiff.mp (S.pos_mem ⟨i, by omega⟩)).2
               ((YoungDiagram.mem_cells _).mpr (ν.up_left_mem le_rfl (Nat.le_succ _) hm))
@@ -1593,7 +1581,7 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
     have hrest : ∑ U ∈ Finset.univ.erase S, skewAdjMat i hi S U * vTriv U =
         ((offAmp (S.axialDist i hi) : ℝ) : ℂ) * vTriv S' := by
       rw [Finset.sum_eq_single S']
-      · simp only [skewAdjMat, ite_eq_right hne, ite_eq_left rfl]
+      · simp only [skewAdjMat, ite_eq_right hne, ite_eq_left (show S'.toEquiv = (adjSwap i hi).trans S.toEquiv from rfl)]
       · intro U hU hUS'
         have hUS := (Finset.mem_erase.mp hU).1
         have hnot : U.toEquiv ≠ (adjSwap i hi).trans S.toEquiv := fun he => hUS' (SkewSYT.ext he)
@@ -1623,8 +1611,8 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
         have hsp_lt : s a < s b := adjSwap_lt_of_ne_pair hi hab (fun h => hne0 (Prod.ext h.1 h.2))
         have hne_img : (s a, s b) ≠ pair0 := by
           rintro heq
-          have ha1 : a = ⟨i + 1, hi⟩ := s.injective (by rw [(Prod.mk.inj heq).1]; simp [s, adjSwap, pair0])
-          have hb1 : b = ⟨i, by omega⟩ := s.injective (by rw [(Prod.mk.inj heq).2]; simp [s, adjSwap, pair0])
+          have ha1 : a = ⟨i + 1, hi⟩ := s.injective (by rw [(Prod.mk.inj heq).1]; simp [s, adjSwap])
+          have hb1 : b = ⟨i, by omega⟩ := s.injective (by rw [(Prod.mk.inj heq).2]; simp [s, adjSwap])
           have := Fin.lt_def.mp hab; rw [ha1, hb1] at this; dsimp at this; omega
         exact Finset.mem_erase.mpr ⟨hne_img, Finset.mem_filter.mpr ⟨Finset.mem_univ _, hsp_lt, hd⟩⟩
       · intro p _ q _ heq; exact Prod.ext (s.injective (Prod.mk.inj heq).1) (s.injective (Prod.mk.inj heq).2)
@@ -1636,8 +1624,8 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
         have hsp_lt : s a < s b := adjSwap_lt_of_ne_pair hi hab (fun h => hne0 (Prod.ext h.1 h.2))
         have hne_img : (s a, s b) ≠ pair0 := by
           rintro heq
-          have ha1 : a = ⟨i + 1, hi⟩ := s.injective (by rw [(Prod.mk.inj heq).1]; simp [s, adjSwap, pair0])
-          have hb1 : b = ⟨i, by omega⟩ := s.injective (by rw [(Prod.mk.inj heq).2]; simp [s, adjSwap, pair0])
+          have ha1 : a = ⟨i + 1, hi⟩ := s.injective (by rw [(Prod.mk.inj heq).1]; simp [s, adjSwap])
+          have hb1 : b = ⟨i, by omega⟩ := s.injective (by rw [(Prod.mk.inj heq).2]; simp [s, adjSwap])
           have := Fin.lt_def.mp hab; rw [ha1, hb1] at this; dsimp at this; omega
         refine ⟨(s a, s b), Finset.mem_erase.mpr ⟨hne_img, Finset.mem_filter.mpr
           ⟨Finset.mem_univ _, hsp_lt, by rw [hcB, hcB]; simp [s, adjSwap, hd]⟩⟩, by simp [s, adjSwap]⟩
@@ -1647,7 +1635,7 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
         simp [fX, hcB]
     have hrest_eq := hbij_other (A := S) (B := S') rfl
     let d := S.axialDist i hi
-    have hd_cases : 2 ≤ d ∨ d ≤ -2 := by rw [le_abs] at hge; exact hge
+    have hd_cases : 2 ≤ d ∨ d ≤ -2 := by rw [le_abs] at hge; unfold d; omega
     have hdR0 : (d : ℝ) ≠ 0 := Int.cast_ne_zero.mpr hd0
     rcases hd_cases with hdpos | hdneg
     · -- `d ≥ 2`: `pair0 ∈ Pset S` and `pair0 ∉ Pset S'`, so `vTriv S = fX S pair0 * vTriv S'`!
@@ -1664,7 +1652,7 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
         rw [← Finset.mul_prod_erase (Pset S) (fX S) hmS, ← Finset.erase_eq_of_notMem hmS', hrest_eq]
       rw [hratio]
       have hdR2 : (2 : ℝ) ≤ (d : ℝ) := by exact_mod_cast hdpos
-      have halg : (((1 : ℝ) / (d : ℝ)) : ℂ) * fX S pair0 + ((offAmp d : ℝ) : ℂ) = fX S pair0 := by
+      have halg : Complex.ofReal (1 / (d : ℝ)) * fX S pair0 + ((offAmp d : ℝ) : ℂ) = fX S pair0 := by
         dsimp only [fX, pair0]
         have heq : (S.content ⟨i + 1, hi⟩ : ℝ) - (S.content ⟨i, by omega⟩ : ℝ) = (d : ℝ) := by
           dsimp [d, SkewSYT.axialDist]; push_cast; rfl
@@ -1672,9 +1660,10 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
         unfold offAmp
         have h2 : Real.sqrt (1 - 1 / (d : ℝ) ^ 2) =
             ((d : ℝ) - 1) / (d : ℝ) * Real.sqrt (((d : ℝ) + 1) / ((d : ℝ) - 1)) := by
-          rw [← Real.sqrt_sq (show 0 ≤ ((d : ℝ) - 1) / (d : ℝ) by positivity), ← Real.sqrt_mul (by positivity)]
+          rw [← Real.sqrt_sq (show 0 ≤ ((d : ℝ) - 1) / (d : ℝ) by exact div_nonneg (by linarith) (by linarith)), ← Real.sqrt_mul (by positivity)]
           congr 1; field_simp [hdR0, show (d : ℝ) - 1 ≠ 0 by linarith]; ring
         rw [h2]; field_simp [hdR0]; ring
+      rw [Complex.ofReal_div] at halg
       linear_combination (vTriv S') * halg
     · -- `d ≤ -2`: `pair0 ∉ Pset S` and `pair0 ∈ Pset S'`, so `vTriv S' = fX S' pair0 * vTriv S`!
       have hneg : S'.content pair0.2 - S'.content pair0.1 = -d := by
@@ -1691,7 +1680,7 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
         rw [← Finset.mul_prod_erase (Pset S') (fX S') hmS', hrest_eq, Finset.erase_eq_of_notMem hmS]
       rw [hratio]
       have hdR2 : (2 : ℝ) ≤ (-(d : ℝ)) := by exact_mod_cast (show (2 : ℤ) ≤ -d by omega)
-      have halg : (((1 : ℝ) / (d : ℝ)) : ℂ) + ((offAmp d : ℝ) : ℂ) * fX S' pair0 = 1 := by
+      have halg : Complex.ofReal (1 / (d : ℝ)) + ((offAmp d : ℝ) : ℂ) * fX S' pair0 = 1 := by
         dsimp only [fX]
         have heq : (S'.content pair0.2 : ℝ) - (S'.content pair0.1 : ℝ) = -(d : ℝ) := by
           exact_mod_cast hneg
@@ -1711,6 +1700,7 @@ theorem skewAdjMat_vTriv {ν μ : YoungDiagram} (h : IsHorizStrip ν μ)
         rw [hprod]
         have hd_eq : (d : ℝ) = -t := by linarith
         rw [hd_eq]; field_simp [show t ≠ 0 by linarith]; ring
+      rw [Complex.ofReal_div] at halg
       linear_combination (vTriv S) * halg
 
 /-- For a vertical strip `IsVertStrip ν μ`, `vAlt` is an exact `-1`-eigenvector of every
@@ -1776,7 +1766,7 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
         have hre : (S.pos ⟨i, by omega⟩).1 + 1 = (S.pos ⟨i + 1, hi⟩).1 := by
           by_contra hne
           have hmid_μ : ((S.pos ⟨i, by omega⟩).1 + 1, (S.pos ⟨i, by omega⟩).2) ∈ μ :=
-            μ.up_left_mem (by omega) (le_of_eq hceq) ((YoungDiagram.mem_cells _).mp (Finset.mem_sdiff.mp (S.pos_mem ⟨i + 1, hi⟩)).1)
+            μ.up_left_mem (Nat.succ_le_of_lt hrlt) (le_of_eq hceq) ((YoungDiagram.mem_cells _).mp (Finset.mem_sdiff.mp (S.pos_mem ⟨i + 1, hi⟩)).1)
           have hmid_notν : ((S.pos ⟨i, by omega⟩).1 + 1, (S.pos ⟨i, by omega⟩).2) ∉ ν := fun hm =>
             (Finset.mem_sdiff.mp (S.pos_mem ⟨i, by omega⟩)).2
               ((YoungDiagram.mem_cells _).mpr (ν.up_left_mem (Nat.le_succ _) le_rfl hm))
@@ -1807,7 +1797,7 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
     have hrest : ∑ U ∈ Finset.univ.erase S, skewAdjMat i hi S U * vAlt U =
         ((offAmp (S.axialDist i hi) : ℝ) : ℂ) * vAlt S' := by
       rw [Finset.sum_eq_single S']
-      · simp only [skewAdjMat, ite_eq_right hne, ite_eq_left rfl]
+      · simp only [skewAdjMat, ite_eq_right hne, ite_eq_left (show S'.toEquiv = (adjSwap i hi).trans S.toEquiv from rfl)]
       · intro U hU hUS'
         have hUS := (Finset.mem_erase.mp hU).1
         have hnot : U.toEquiv ≠ (adjSwap i hi).trans S.toEquiv := fun he => hUS' (SkewSYT.ext he)
@@ -1835,8 +1825,8 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
         have hsp_lt : s a < s b := adjSwap_lt_of_ne_pair hi hab (fun h => hne0 (Prod.ext h.1 h.2))
         have hne_img : (s a, s b) ≠ pair0 := by
           rintro heq
-          have ha1 : a = ⟨i + 1, hi⟩ := s.injective (by rw [(Prod.mk.inj heq).1]; simp [s, adjSwap, pair0])
-          have hb1 : b = ⟨i, by omega⟩ := s.injective (by rw [(Prod.mk.inj heq).2]; simp [s, adjSwap, pair0])
+          have ha1 : a = ⟨i + 1, hi⟩ := s.injective (by rw [(Prod.mk.inj heq).1]; simp [s, adjSwap])
+          have hb1 : b = ⟨i, by omega⟩ := s.injective (by rw [(Prod.mk.inj heq).2]; simp [s, adjSwap])
           have := Fin.lt_def.mp hab; rw [ha1, hb1] at this; dsimp at this; omega
         exact Finset.mem_erase.mpr ⟨hne_img, Finset.mem_filter.mpr ⟨Finset.mem_univ _, hsp_lt, hd⟩⟩
       · intro p _ q _ heq; exact Prod.ext (s.injective (Prod.mk.inj heq).1) (s.injective (Prod.mk.inj heq).2)
@@ -1848,8 +1838,8 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
         have hsp_lt : s a < s b := adjSwap_lt_of_ne_pair hi hab (fun h => hne0 (Prod.ext h.1 h.2))
         have hne_img : (s a, s b) ≠ pair0 := by
           rintro heq
-          have ha1 : a = ⟨i + 1, hi⟩ := s.injective (by rw [(Prod.mk.inj heq).1]; simp [s, adjSwap, pair0])
-          have hb1 : b = ⟨i, by omega⟩ := s.injective (by rw [(Prod.mk.inj heq).2]; simp [s, adjSwap, pair0])
+          have ha1 : a = ⟨i + 1, hi⟩ := s.injective (by rw [(Prod.mk.inj heq).1]; simp [s, adjSwap])
+          have hb1 : b = ⟨i, by omega⟩ := s.injective (by rw [(Prod.mk.inj heq).2]; simp [s, adjSwap])
           have := Fin.lt_def.mp hab; rw [ha1, hb1] at this; dsimp at this; omega
         refine ⟨(s a, s b), Finset.mem_erase.mpr ⟨hne_img, Finset.mem_filter.mpr
           ⟨Finset.mem_univ _, hsp_lt, by rw [hcB, hcB]; simp [s, adjSwap, hd]⟩⟩, by simp [s, adjSwap]⟩
@@ -1859,7 +1849,7 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
         simp [fX, hcB]
     have hrest_eq := hbij_other (A := S) (B := S') rfl
     let d := S.axialDist i hi
-    have hd_cases : 2 ≤ d ∨ d ≤ -2 := by rw [le_abs] at hge; exact hge
+    have hd_cases : 2 ≤ d ∨ d ≤ -2 := by rw [le_abs] at hge; unfold d; omega
     have hdR0 : (d : ℝ) ≠ 0 := Int.cast_ne_zero.mpr hd0
     rcases hd_cases with hdpos | hdneg
     · -- `d ≥ 2`: `pair0 ∉ Pset S`, `pair0 ∈ Pset S'` with `S'.content pair0.1 - S'.content pair0.2 = d`!
@@ -1877,7 +1867,7 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
         rw [← Finset.mul_prod_erase (Pset S') (fX S') hmS', hrest_eq, Finset.erase_eq_of_notMem hmS]
       rw [hratio]
       have hdR2 : (2 : ℝ) ≤ (d : ℝ) := by exact_mod_cast hdpos
-      have halg : (((1 : ℝ) / (d : ℝ)) : ℂ) + ((offAmp d : ℝ) : ℂ) * fX S' pair0 = -1 := by
+      have halg : Complex.ofReal (1 / (d : ℝ)) + ((offAmp d : ℝ) : ℂ) * fX S' pair0 = -1 := by
         dsimp only [fX]
         have heq : (S'.content pair0.1 : ℝ) - (S'.content pair0.2 : ℝ) = (d : ℝ) := by exact_mod_cast hposS'
         rw [← Complex.ofReal_mul, ← Complex.ofReal_add, show (-1 : ℂ) = ((-1 : ℝ) : ℂ) by simp,
@@ -1892,6 +1882,7 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
             field_simp [hdR0, show (d : ℝ) - 1 ≠ 0 by linarith]; ring
           rw [hin, Real.sqrt_sq (by positivity)]
         rw [mul_neg, hprod]; field_simp [hdR0]; ring
+      rw [Complex.ofReal_div] at halg
       linear_combination (vAlt S) * halg
     · -- `d ≤ -2`: `pair0 ∈ Pset S`, `pair0 ∉ Pset S'`, `vAlt S = fX S pair0 * vAlt S'`!
       have hposS : S.content pair0.1 - S.content pair0.2 = -d := by
@@ -1908,7 +1899,7 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
         rw [← Finset.mul_prod_erase (Pset S) (fX S) hmS, ← Finset.erase_eq_of_notMem hmS', hrest_eq]
       rw [hratio]
       have hdR2 : (2 : ℝ) ≤ (-(d : ℝ)) := by exact_mod_cast (show (2 : ℤ) ≤ -d by omega)
-      have halg : (((1 : ℝ) / (d : ℝ)) : ℂ) * fX S pair0 + ((offAmp d : ℝ) : ℂ) = -fX S pair0 := by
+      have halg : Complex.ofReal (1 / (d : ℝ)) * fX S pair0 + ((offAmp d : ℝ) : ℂ) = -fX S pair0 := by
         dsimp only [fX]
         have heq : (S.content pair0.1 : ℝ) - (S.content pair0.2 : ℝ) = -(d : ℝ) := by exact_mod_cast hposS
         rw [← Complex.ofReal_mul, ← Complex.ofReal_add, ← Complex.ofReal_neg, Complex.ofReal_inj, heq]
@@ -1917,11 +1908,12 @@ theorem skewAdjMat_vAlt {ν μ : YoungDiagram} (h : IsVertStrip ν μ)
         have ht2 : 2 ≤ t := hdR2
         have h2 : Real.sqrt (1 - 1 / (d : ℝ) ^ 2) =
             (t - 1) / t * Real.sqrt ((t + 1) / (t - 1)) := by
-          rw [← Real.sqrt_sq (show 0 ≤ (t - 1) / t by positivity), ← Real.sqrt_mul (by positivity)]
+          rw [← Real.sqrt_sq (show 0 ≤ (t - 1) / t by exact div_nonneg (by linarith) (by linarith)), ← Real.sqrt_mul (by positivity)]
           congr 1; have hd_eq : (d : ℝ) = -t := by linarith
           rw [hd_eq]; field_simp [show t ≠ 0 by linarith, show t - 1 ≠ 0 by linarith]; ring
         rw [h2]; have hd_eq : (d : ℝ) = -t := by linarith
         rw [hd_eq]; field_simp [show t ≠ 0 by linarith]; ring
+      rw [Complex.ofReal_div] at halg
       linear_combination (vAlt S') * halg
 
 end PieriRules

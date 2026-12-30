@@ -5,8 +5,8 @@ import SecantCubic.Residual
 import SecantCubic.HigherOrder
 import SecantCubic.HigherOdd
 import SecantCubic.AllOrderBarrier
-import SecantCubic.YoungIdempotents
-import SecantCubic.QuantumDeFinetti
+import SecantCubic.HeadScore
+import SecantCubic.SlotOrder
 
 /-!
 # Cubic Secant Equation Threshold, Directional Budgets, and Higher-Order Barriers
@@ -15,7 +15,7 @@ Lean 4 formalization of `results/cubic-secant-equation-threshold-and-directional
 sharing the compiled Mathlib build with `SecantDegree`, `SecantThreshold`,
 `SecantEndpoint`, `SecantQuant`, and `SecantAboveThree` without modifying any prior module.
 
-All 53 modules depend only on the standard Lean axioms
+All 85 modules depend only on the standard Lean axioms
 `[propext, Classical.choice, Quot.sound]`, with zero `sorry` and zero custom axioms.
 
 ## Unconditional theorems (zero external hypotheses)
@@ -63,6 +63,22 @@ All 53 modules depend only on the standard Lean axioms
   embeddings, star-square and subset star-sum norm bounds, and finite and nested quantum
   de Finetti theorems via explicit informationally complete POVMs and Bernstein approximation.
 
+- Skew branching and both Pieri rules (`YoungPieri`), single-color isometric
+  embeddings in permutation coordinates and the exact class interaction
+  identity (7) (`SignedEmbedding`), the class energy formula and the
+  squared-norm limit (8) under position symmetry (`SignedInteractions`),
+  the residual and weighted star estimates (`ResidualEnergy`),
+  the uniform comparison of content and column costs on bounded surviving
+  strips (`SpectralTransfer`), and transfer from a fixed word to a common
+  supported tableau by the unitary Fourier transform (`JointSupport`).
+  Suffix invariance of the test vector forces the resulting strip to be
+  horizontal in one color (`SupportedStrip`). The color-to-slot change of
+  coordinates is unitary and transports the adjacent sign (`SlotOrder`).
+- The selected type (`SelectedTypes`), restriction and survival of joint prefix shapes
+  (`SelectedTail`), the joint Young transform and signed realization (`ColorTransform`,
+  `SignedProduct`, `Realization`), and transfer from projected count events to surviving
+  tails with the correct weight (`CountTransfer`).
+
 ## Conditional assembly
 
 - `SecantCubic.polygonalBound_of_spectralLimit`, `SecantCubic.Pa_cubic_limsup_le`,
@@ -72,5 +88,11 @@ All 53 modules depend only on the standard Lean axioms
   (`lim Pa_cubic kappa a d / d = H_kappa kappa a / 2` across all three cubic formats),
   conditional on the spectral-limit interface `CubicSpectralLimit`.
   `threshold_and_budgets_of_strips` specializes the reduction to an explicit selected
-  weight. Its positive-profile hypothesis `SelectedStripLimit` remains open in Lean.
+  weight. `SelectedContentLimit.strips` permits using the removed box contents instead.
+  `Cut.LocalLimit.strips` constructs the cutoff pencils and proves `SelectedStripLimit`
+  from local moments, visibility of mixed minors and unit useful mass at fixed budget.
+  `Cut.Slot.FiniteEstimates.localLimit` obtains those data from finite sources,
+  retained counts, same-color replacements, projected coefficient estimates and
+  the one-slot erasure bound.
+  Proving these estimates for the signed model remains open.
 -/

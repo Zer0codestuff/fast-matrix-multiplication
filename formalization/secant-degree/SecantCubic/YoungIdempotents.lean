@@ -853,11 +853,12 @@ theorem perm_stab_monotone_induction {N d : ℕ} {w : Fin N → Fin d} (hw : Mon
 /-- **Fact C (Reverse equivariant embedding)**:
 if `height μ.1 ≤ d`, there exists an injective `S_N`-equivariant linear map
 `embed : (SYT μ.1 → ℂ) →ₗ[ℂ] ((Fin N → Fin d) → ℂ)` intertwining `yMatN μ` and `tensorRep N d`. -/
-theorem exists_embed_of_height_le {N d : ℕ} (μ : YDiag N) (hd : height μ.1 ≤ d) :
+theorem exists_embed_on_rows {N d : ℕ} (μ : YDiag N) (hd : height μ.1 ≤ d) :
     ∃ Φ : (SYT μ.1 → ℂ) →ₗ[ℂ] ((Fin N → Fin d) → ℂ),
       Function.Injective Φ ∧
-      ∀ (σ : Perm (Fin N)) (v : SYT μ.1 → ℂ),
-        Φ (yMatN μ σ *ᵥ v) = tensorRep N d σ (Φ v) := by
+      (∀ (σ : Perm (Fin N)) (v : SYT μ.1 → ℂ),
+        Φ (yMatN μ σ *ᵥ v) = tensorRep N d σ (Φ v)) ∧
+      ∀ v w, Φ v w ≠ 0 → ∃ σ : Perm (Fin N), rowWord μ hd ∘ σ = w := by
   let T₀ : SYT μ.1 := rowMajorSYT μ.1
   let w₀ : Fin N → Fin d := rowWord μ hd
   have hT₀_stab : ∀ τ : Perm (Fin N), w₀ ∘ τ = w₀ →
@@ -1020,7 +1021,12 @@ theorem exists_embed_of_height_le {N d : ℕ} (μ : YDiag N) (hd : height μ.1 �
     have hzero := (Finset.sum_eq_zero_iff_of_nonneg fun w _ => hnn w).mp hre w₀ (Finset.mem_univ _)
     rw [mul_comm, Complex.mul_conj, Complex.ofReal_re, Complex.normSq_eq_zero] at hzero
     exact hPhi_T0 hzero
-  refine ⟨Φ, ?_, hequiv⟩
+  refine ⟨Φ, ?_, hequiv, ?_⟩
+  case refine_2 =>
+    intro v w hw
+    by_contra! h
+    apply hw
+    exact Finset.sum_eq_zero fun σ _ => ite_eq_right (h σ)
   rw [injective_iff_map_eq_zero]
   intro v hv
   have hq := hG_quad v
@@ -1045,7 +1051,30 @@ theorem exists_embed_of_height_le {N d : ℕ} (μ : YDiag N) (hd : height μ.1 �
   rw [mul_comm, Complex.mul_conj, Complex.ofReal_re, Complex.normSq_eq_zero] at hT0
   exact hT0
 
+theorem exists_embed_of_height_le {N d : ℕ} (μ : YDiag N) (hd : height μ.1 ≤ d) :
+    ∃ Φ : (SYT μ.1 → ℂ) →ₗ[ℂ] ((Fin N → Fin d) → ℂ),
+      Function.Injective Φ ∧
+      ∀ (σ : Perm (Fin N)) (v : SYT μ.1 → ℂ),
+        Φ (yMatN μ σ *ᵥ v) = tensorRep N d σ (Φ v) := by
+  obtain ⟨Φ,hΦ,he,_⟩ := exists_embed_on_rows μ hd
+  exact ⟨Φ,hΦ,he⟩
+
 /-! ## Star-Square Identity and Subset Star-Sum Operator Norm Bound -/
+
+/-- Jucys-Murphy diagonalization with positions indexed by the ambient size. -/
+theorem prefix_star_diagonal {N : ℕ} (μ : YDiag N) : ∀ k : Fin N,
+    (∑ j ∈ Finset.univ.filter (fun j : Fin N => j < k), yMatN μ (Equiv.swap j k)) =
+    Matrix.diagonal (fun T : SYT μ.1 => (T.content (finCongr μ.2.symm k) : ℂ)) := by
+  intro k
+  have heq : (∑ j ∈ Finset.univ.filter (fun j : Fin N => j < k), yMatN μ (Equiv.swap j k)) =
+      jmMat μ.1 k.val (by rw [μ.2]; exact k.isLt) := by
+    unfold jmMat yMatN
+    refine Finset.sum_bij (fun j hj => ⟨j.val, Fin.lt_def.mp (Finset.mem_filter.mp hj).2⟩) ?_ ?_ ?_ ?_
+    · intro _ _; exact Finset.mem_univ _
+    · intro a _ b _ h; exact Fin.ext (congrArg (Fin.val : Fin k.val → ℕ) h)
+    · intro j _; exact ⟨⟨j.val, by omega⟩, Finset.mem_filter.mpr ⟨Finset.mem_univ _, Fin.lt_def.mpr j.isLt⟩, rfl⟩
+    · intro j _; rw [permCongr_swap]; rfl
+  rw [heq, jmMat_eq_diagonal]; rfl
 
 /-- Exact star-square matrix identity on `V^μ`:
 `∑_t (∑_{v ≠ t} yMatN μ (swap t v))² = (3 * contentSqSum μ - N.choose 2) • 1`. -/
@@ -1057,20 +1086,7 @@ theorem sum_star_sq_eq {N : ℕ} (μ : YDiag N) :
   have hJM_sq : ∑ k : Fin N,
       (∑ j ∈ Finset.univ.filter (fun j : Fin N => j < k), yMatN μ (Equiv.swap j k)) ^ 2 =
       ((contentSqSum μ.1 : ℤ) : ℂ) • (1 : Matrix (SYT μ.1) (SYT μ.1) ℂ) := by
-    have hdiag : ∀ k : Fin N,
-        (∑ j ∈ Finset.univ.filter (fun j : Fin N => j < k), yMatN μ (Equiv.swap j k)) =
-        Matrix.diagonal (fun T : SYT μ.1 => (T.content (finCongr μ.2.symm k) : ℂ)) := by
-      intro k
-      have heq : (∑ j ∈ Finset.univ.filter (fun j : Fin N => j < k), yMatN μ (Equiv.swap j k)) =
-          jmMat μ.1 k.val (by rw [μ.2]; exact k.isLt) := by
-        unfold jmMat yMatN
-        refine Finset.sum_bij (fun j hj => ⟨j.val, Fin.lt_def.mp (Finset.mem_filter.mp hj).2⟩) ?_ ?_ ?_ ?_
-        · intro _ _; exact Finset.mem_univ _
-        · intro a _ b _ h; exact Fin.ext (congrArg (Fin.val : Fin k.val → ℕ) h)
-        · intro j _; exact ⟨⟨j.val, by omega⟩, Finset.mem_filter.mpr ⟨Finset.mem_univ _, Fin.lt_def.mpr j.isLt⟩, rfl⟩
-        · intro j _; rw [permCongr_swap]; rfl
-      rw [heq, jmMat_eq_diagonal]; rfl
-    simp_rw [hdiag, sq, Matrix.diagonal_mul_diagonal]
+    simp_rw [prefix_star_diagonal, sq, Matrix.diagonal_mul_diagonal]
     ext T U
     rw [Matrix.sum_apply, Matrix.smul_apply, smul_eq_mul]
     by_cases hTU : T = U
@@ -1304,13 +1320,12 @@ theorem sum_star_sq_eq {N : ℕ} (μ : YDiag N) :
   push_cast
   ring
 
-/-- **Subset star-sum operator norm bound on `V^μ`** (used in Section 6 split-pair bound):
-for any subset `R ⊆ Fin N` and `j ∉ R`,
-`‖(∑_{r ∈ R} yMatN μ (swap r j)) *ᵥ v‖² ≤ max(height μ, width μ)² * ‖v‖²`. -/
-theorem subset_star_norm_sq_le {N : ℕ} (μ : YDiag N) (R : Finset (Fin N)) (j : Fin N)
-    (hj : j ∉ R) (v : SYT μ.1 → ℂ) :
-    ∑ T : SYT μ.1, Complex.normSq (((∑ r ∈ R, yMatN μ (Equiv.swap r j)) *ᵥ v) T) ≤
-      (max (height μ.1 : ℝ) (width μ.1 : ℝ)) ^ 2 * ∑ T : SYT μ.1, Complex.normSq (v T) := by
+/-- The subset star is unitarily conjugate to a Jucys-Murphy element. -/
+theorem subset_star_conj {N : ℕ} (μ : YDiag N) (R : Finset (Fin N)) (j : Fin N)
+    (hj : j ∉ R) :
+    ∃ (h : R.card < N) (σ : Perm (Fin N)),
+      (yMatN μ σ)ᴴ * (∑ r ∈ R, yMatN μ (Equiv.swap r j)) * yMatN μ σ =
+        jmMat μ.1 R.card (by rw [μ.2]; exact h) := by
   -- Choose `σ ∈ Perm (Fin N)` mapping `R` to `{0, ..., R.card - 1}` and `j` to `R.card`!
   have hR_lt : R.card < N := by
     have hsub : insert j R ⊆ Finset.univ := Finset.subset_univ _
@@ -1396,6 +1411,16 @@ theorem subset_star_norm_sq_le {N : ℕ} (μ : YDiag N) (R : Finset (Fin N)) (j 
             have hx2 : x ≠ ⟨R.card, hR_lt⟩ := fun e => h2 (by rw [e, hσj])
             rw [Equiv.swap_apply_of_ne_of_ne h1 h2, Equiv.swap_apply_of_ne_of_ne hx1 hx2]
       rw [hsw, permCongr_swap]; rfl
+  exact ⟨hR_lt, σ, hconj⟩
+
+/-- **Subset star-sum operator norm bound on `V^μ`** (used in Section 6 split-pair bound):
+for any subset `R ⊆ Fin N` and `j ∉ R`,
+`‖(∑_{r ∈ R} yMatN μ (swap r j)) *ᵥ v‖² ≤ max(height μ, width μ)² * ‖v‖²`. -/
+theorem subset_star_norm_sq_le {N : ℕ} (μ : YDiag N) (R : Finset (Fin N)) (j : Fin N)
+    (hj : j ∉ R) (v : SYT μ.1 → ℂ) :
+    ∑ T : SYT μ.1, Complex.normSq (((∑ r ∈ R, yMatN μ (Equiv.swap r j)) *ᵥ v) T) ≤
+      (max (height μ.1 : ℝ) (width μ.1 : ℝ)) ^ 2 * ∑ T : SYT μ.1, Complex.normSq (v T) := by
+  obtain ⟨hR_lt, σ, hconj⟩ := subset_star_conj μ R j hj
   -- Use unitarity of `yMatN μ σ` and diagonalization `jmMat = diagonal (T.content R.card)`!
   have hunit_norm : ∀ (U : Matrix (SYT μ.1) (SYT μ.1) ℂ) (w : SYT μ.1 → ℂ),
       Uᴴ * U = 1 → ∑ T, Complex.normSq ((U *ᵥ w) T) = ∑ T, Complex.normSq (w T) := by

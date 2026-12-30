@@ -726,6 +726,34 @@ theorem cubic_smallHeight_finish {κ : CubicFormat} (u : ℕ → CubicState κ)
 def CubicState.Selected {κ : CubicFormat} (u : CubicState κ) : Prop :=
   Selection.Selected u.f u.n
 
+/-- Keep the transport visible: a later block restriction needs the same
+cover, not just the existence of a cover with a bounded length. -/
+theorem selected_transport {κ : CubicFormat} {p : ℕ} (D : κ.Color → ℕ)
+    (f : CubicForm κ D (Fin p)) (hf : CubicInv f) (hn : f ≠ 0) :
+    ∃ (n : CubicLetter κ → ℕ) (M : Selection.Transport κ p D (fun c => n (c,0))),
+      (∀ c, n (c,0) ≤ D c) ∧ Selection.Selected (M.map f) n ∧
+      (∀ c, Antitone (fun j => n (c,j))) ∧
+      (∀ c, ∑ j ∈ Finset.range (κ.mult c * p), n (c,j) = κ.mult c * p) ∧
+      (∀ c j, κ.mult c * p ≤ j → n (c,j) = 0) ∧ CubicInv (M.map f) ∧ M.map f ≠ 0 := by
+  obtain ⟨n,M,hD,hs⟩ := Selection.select f hn
+  obtain ⟨w,hw,heq,_⟩ := id hs
+  have hne : M.map f ≠ 0 := fun h => hw (congrFun h w)
+  refine ⟨n,M,hD,hs,?_,?_,?_,M.inv hf,hne⟩
+  · intro c i j hij
+    rw [heq]
+    change (univ.filter fun x => j < Selection.rows w c x).card ≤
+      (univ.filter fun x => i < Selection.rows w c x).card
+    exact card_le_card fun x hx => mem_filter.mpr
+      ⟨mem_univ _,lt_of_le_of_lt hij (mem_filter.mp hx).2⟩
+  · intro c
+    rw [heq]
+    exact Selection.heights_total w c
+  · intro c j hj
+    rw [heq]
+    change (univ.filter fun x => j < Selection.rows w c x).card = 0
+    apply card_eq_zero.mpr
+    exact filter_eq_empty_iff.mpr fun x _ => not_lt_of_ge ((Selection.rows_le w c x).trans hj)
+
 /-- Selection for any invariant input, with both survival and annihilation transfer. -/
 theorem cubic_select {κ : CubicFormat} {p : ℕ} (D : κ.Color → ℕ)
     (f : CubicForm κ D (Fin p)) (hf : CubicInv f) (hn : f ≠ 0) :
@@ -733,32 +761,8 @@ theorem cubic_select {κ : CubicFormat} {p : ℕ} (D : κ.Color → ℕ)
       (∀ r, CubicSurvives u.f r → CubicSurvives f r) ∧
       (∀ a : ℕ, (∀ S : Finset (Fin p), S.card = a + 1 → cubicProject S f = 0) →
         ∀ S : Finset (Fin u.p), S.card = a + 1 → cubicProject S u.f = 0) := by
-  obtain ⟨n,M,hD,hs⟩ := Selection.select f hn
-  obtain ⟨w,hw,heq,_⟩ := id hs
-  have hne : M.map f ≠ 0 := fun h => hw (congrFun h w)
-  let u : CubicState κ :=
-    { p := p
-      n := n
-      sorted := by
-        intro c i j hij
-        rw [heq]
-        change (univ.filter fun x => j < Selection.rows w c x).card ≤
-          (univ.filter fun x => i < Selection.rows w c x).card
-        exact card_le_card fun x hx => mem_filter.mpr
-          ⟨mem_univ _,lt_of_le_of_lt hij (mem_filter.mp hx).2⟩
-      total := by
-        intro c
-        rw [heq]
-        exact Selection.heights_total w c
-      outside := by
-        intro c j hj
-        rw [heq]
-        change (univ.filter fun x => j < Selection.rows w c x).card = 0
-        apply card_eq_zero.mpr
-        exact filter_eq_empty_iff.mpr fun x _ => not_lt_of_ge ((Selection.rows_le w c x).trans hj)
-      f := M.map f
-      inv := M.inv hf
-      ne := hne }
+  obtain ⟨n,M,hD,hs,hsort,htot,hout,hi,hne⟩ := selected_transport D f hf hn
+  let u : CubicState κ := ⟨p,n,hsort,htot,hout,M.map f,hi,hne⟩
   refine ⟨u,hs,rfl,hD,fun _ => M.survives,?_⟩
   intro a hkill S hS
   change cubicProject S (M.map f) = 0
