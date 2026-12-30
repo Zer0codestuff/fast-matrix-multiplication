@@ -1,0 +1,113 @@
+{
+  "exact_checks": {
+    "decision_branch_0": 10,
+    "decision_branch_2": 70,
+    "decision_simplex": 80,
+    "finite_DP_nonnegative": 15,
+    "finite_two_expert_exact": 5,
+    "literal_DP_probability_mass": 45,
+    "literal_adaptive_balanced_DP_value": 15,
+    "literal_algorithm_one_step_interval": 1088,
+    "literal_algorithm_prefix_regret_interval": 80,
+    "literal_algorithm_scalar_chord_interval": 4352,
+    "literal_balance_dual_value": 120,
+    "literal_balance_mass": 120,
+    "literal_balance_means": 360,
+    "literal_balance_monotone_gain": 4680,
+    "literal_balanced_vertex": 106,
+    "literal_grid_cross_second_moment": 20,
+    "literal_grid_cross_union_bounds": 20,
+    "literal_independent_cross_amplification": 60,
+    "literal_pair_cross_bounds": 395,
+    "literal_tape_interleaving": 3096,
+    "literal_tape_small_ball": 3096,
+    "minshift_bracket": 65,
+    "minshift_subgradient_interval": 5,
+    "root_bound_identity_interval": 11,
+    "root_left": 11,
+    "root_right": 11,
+    "root_width": 11,
+    "scalar_bernoulli_interval": 8928,
+    "scalar_convex_interval": 992,
+    "scalar_left_support": 868,
+    "scalar_lipschitz_interval": 992,
+    "scalar_monotone_interval": 992,
+    "scalar_right_support": 868
+  },
+  "records": {
+    "balanced_vertices_n2": 3,
+    "balanced_vertices_n3": 7,
+    "balanced_vertices_n4": 43,
+    "cross_T128_u2": "1573581212952595710587637704677459499807470659900478566284917910044005958217/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+    "cross_T128_u3": "2213129333688782301648166353100476997091890418813796821568147468353201893/452312848583266388373324160190187140051835877600158453279131187530910662656",
+    "cross_T128_u3/2": "222406613778792796544797893320990084088328534726130570469790509723549024917/1809251394333065553493296640760748560207343510400633813116524750123642650624",
+    "cross_T128_u5/2": "976141416686911393857147320073385426133051331362611676241843790918162034129/57896044618658097711785492504343953926634992332820282019728792003956564819968",
+    "d_over_two_bracket_n1024": [
+      "40606800574485809017/18446744073709551616",
+      "20303400287242904509/9223372036854775808"
+    ],
+    "d_over_two_bracket_n1048576": [
+      "54268494188731701105/18446744073709551616",
+      "27134247094365850553/9223372036854775808"
+    ],
+    "d_over_two_bracket_n16": [
+      "54710133145424247939/36893488147419103232",
+      "13677533286356061985/9223372036854775808"
+    ],
+    "d_over_two_bracket_n2": [
+      "7949144409253531137/9223372036854775808",
+      "31796577637014124549/36893488147419103232"
+    ],
+    "d_over_two_bracket_n256": [
+      "4628119799842416091/2305843009213693952",
+      "37024958398739328729/18446744073709551616"
+    ],
+    "d_over_two_bracket_n3": [
+      "36622180814710961851/36893488147419103232",
+      "9155545203677740463/9223372036854775808"
+    ],
+    "d_over_two_bracket_n32768": [
+      "24022759180975977237/9223372036854775808",
+      "48045518361951954475/18446744073709551616"
+    ],
+    "d_over_two_bracket_n4": [
+      "40050232163508946581/36893488147419103232",
+      "20025116081754473291/18446744073709551616"
+    ],
+    "d_over_two_bracket_n5": [
+      "42657557694446175297/36893488147419103232",
+      "21328778847223087649/18446744073709551616"
+    ],
+    "d_over_two_bracket_n64": [
+      "32785369568033753295/18446744073709551616",
+      "65570739136067506591/36893488147419103232"
+    ],
+    "d_over_two_bracket_n8": [
+      "748094311521145329/576460752303423488",
+      "47878035937353301057/36893488147419103232"
+    ],
+    "finite_fixed_values_n2": [
+      "1/2",
+      "1/2",
+      "3/4",
+      "3/4",
+      "15/16"
+    ],
+    "finite_fixed_values_n3": [
+      "2/3",
+      "5/6",
+      "1",
+      "9/8",
+      "5/4"
+    ],
+    "finite_fixed_values_n4": [
+      "3/4",
+      "1",
+      "23/20",
+      "4/3",
+      "29/20"
+    ]
+  },
+  "scope": "rational interval and finite combinatorial controls; analytical proof for infinite claims",
+  "total": 31587
+}
