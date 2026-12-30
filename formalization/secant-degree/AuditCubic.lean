@@ -169,3 +169,108 @@ run_cmd
 #print axioms SecantCubic.cubic_alpha_gt_succ_above_three_halves
 #print axioms SecantCubic.theorem_A
 #print axioms SecantCubic.theorem_B
+
+-- Finite selection, small-height partitions, row exchanges and strip estimates
+#print axioms SecantCubic.SmallHeight.site_card
+#print axioms SecantCubic.cubic_cluster
+#print axioms SecantCubic.cubic_packing
+#print axioms SecantCubic.Selection.Transport.inv
+#print axioms SecantCubic.Selection.Transport.project
+#print axioms SecantCubic.Selection.Transport.survives
+#print axioms SecantCubic.Selection.rows_act
+#print axioms SecantCubic.Selection.rows_total
+#print axioms SecantCubic.Selection.rows_le
+#print axioms SecantCubic.Selection.heights_total
+#print axioms SecantCubic.Selection.score_bound
+#print axioms SecantCubic.Selection.reduced_apply
+#print axioms SecantCubic.Selection.reduced_rows
+#print axioms SecantCubic.Selection.reduced_heights
+#print axioms SecantCubic.Selection.select
+#print axioms SecantCubic.Selection.Selected.row_sum_zero
+#print axioms SecantCubic.Selection.Selected.row_sum_ne
+#print axioms SecantCubic.Selection.score_eq
+#print axioms SecantCubic.Selection.setAt_move
+#print axioms SecantCubic.Selection.score_raise
+#print axioms SecantCubic.Selection.Selected.row_exchange
+#print axioms SecantCubic.Selection.Selected.row_interaction
+#print axioms SecantCubic.Strip.pad_emb
+#print axioms SecantCubic.Strip.subset
+#print axioms SecantCubic.Strip.absent
+#print axioms SecantCubic.Strip.powers
+#print axioms SecantCubic.Strip.off
+#print axioms SecantCubic.Strip.radius
+#print axioms SecantCubic.Strip.mass_bound
+#print axioms SecantCubic.Strip.drop
+#print axioms SecantCubic.Strip.changes_card
+#print axioms SecantCubic.Strip.scaled_profile
+#print axioms SecantCubic.Strip.scaled_drop
+#print axioms SecantCubic.Strip.gradient
+#print axioms SecantCubic.Strip.uniform
+#print axioms SecantCubic.SelectedStripLimit.positive
+#print axioms SecantCubic.threshold_and_budgets_of_strips
+#print axioms SecantCubic.Pa_cubic_linear
+#print axioms SecantCubic.cubic_smallHeight
+#print axioms SecantCubic.cubic_smallHeight_finish
+#print axioms SecantCubic.cubic_select
+
+-- Ordered central transposition sum on selected weights
+#print axioms SecantCubic.Selection.transpose_eq
+#print axioms SecantCubic.Selection.interaction_comm
+#print axioms SecantCubic.Selection.Selected.interaction_eq
+#print axioms SecantCubic.Selection.central_eq
+#print axioms SecantCubic.Selection.Selected.central_eigen
+#print axioms SecantCubic.Selection.content_formula
+#print axioms SecantCubic.Selection.Selected.content
+
+-- Unconditional exclusion when the ratio grows
+#print axioms SecantCubic.cubic_no_equation_packing
+#print axioms SecantCubic.cubic_alpha_gt_multiple
+#print axioms SecantCubic.cubic_alpha_superlinear
+
+-- Coxeter presentation, Young diagrams, Young's orthogonal form, Peter-Weyl idempotents
+#print axioms SecantCubic.CoxeterPerm.perm_induction_adjSwap
+#print axioms SecantCubic.CoxeterPerm.extend
+#print axioms SecantCubic.CoxeterPerm.extend_adjSwap
+#print axioms SecantCubic.CoxeterPerm.extend_unique
+#print axioms SecantCubic.YD.peelCol_contentSum
+#print axioms SecantCubic.YD.peelRow_contentSum
+#print axioms SecantCubic.YD.addable_content_inj
+#print axioms SecantCubic.YD.card_addableCorners
+#print axioms SecantCubic.YD.diamond_upper_iff_lower
+#print axioms SecantCubic.YD.vertStrip_content_le
+#print axioms SecantCubic.YD.horizStrip_content_ge
+#print axioms SecantCubic.YoungOrth.adjMat_sq
+#print axioms SecantCubic.YoungOrth.adjMat_comm
+#print axioms SecantCubic.YoungOrth.adjMat_braid
+#print axioms SecantCubic.YoungOrth.yMat_mul
+#print axioms SecantCubic.YoungOrth.yMat_adjSwap
+#print axioms SecantCubic.YoungOrth.jmMat_eq_diagonal
+#print axioms SecantCubic.YoungOrth.totalTransp_eq_contentSum
+#print axioms SecantCubic.YoungOrth.content_vector_injective
+#print axioms SecantCubic.YoungOrth.exists_swap_dec_lexInv
+#print axioms SecantCubic.YoungRep.yMatN_unitary_left
+#print axioms SecantCubic.YoungRep.intertwiner_eq_zero
+#print axioms SecantCubic.YoungRep.intertwiner_eq_smul_one
+#print axioms SecantCubic.YoungRep.yMatN_orthogonality
+#print axioms SecantCubic.YoungRep.card_SYT_branching
+#print axioms SecantCubic.YoungRep.sum_card_SYT_sq
+#print axioms SecantCubic.YoungIdem.fourierMat_mul_conjTranspose
+#print axioms SecantCubic.YoungIdem.sum_charN_eq_delta
+#print axioms SecantCubic.YoungIdem.matrixUnit_mul
+#print axioms SecantCubic.YoungIdem.centralIdem_comm
+#print axioms SecantCubic.YoungIdem.centralIdem_mul
+#print axioms SecantCubic.YoungIdem.sum_centralIdem
+#print axioms SecantCubic.YoungIdem.height_le_of_centralIdem_ne_zero
+#print axioms SecantCubic.YoungIdem.exists_embed_of_height_le
+#print axioms SecantCubic.YoungIdem.sum_star_sq_eq
+#print axioms SecantCubic.YoungIdem.subset_star_norm_sq_le
+
+-- Finite and nested quantum de Finetti
+#print axioms SecantCubic.QuantumDeFinetti.exists_weakStar_measure_limit
+#print axioms SecantCubic.QuantumDeFinetti.sum_povmE
+#print axioms SecantCubic.QuantumDeFinetti.povmE_posSemidef
+#print axioms SecantCubic.QuantumDeFinetti.multi_entry_eq_sum_trace_povmE
+#print axioms SecantCubic.QuantumDeFinetti.bernstein_tendsto_uniform
+#print axioms SecantCubic.QuantumDeFinetti.collision_bound
+#print axioms SecantCubic.QuantumDeFinetti.finite_quantum_de_finetti
+#print axioms SecantCubic.QuantumDeFinetti.nested_quantum_de_finetti

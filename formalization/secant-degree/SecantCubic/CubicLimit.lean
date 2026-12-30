@@ -1,8 +1,9 @@
+import SecantCubic.Selection
+import SecantCubic.SmallHeight
 import SecantCubic.BudgetLower
 import SecantCubic.WeightedPrefix
 import SecantCubic.CubicKoszul
 import SecantThreshold.Potential
-import Mathlib.Topology.Compactness.Compact
 
 /-!
 # Sections 3-8: Polarization Budget Killing, Cubic Potential Telescoping, and Theorems A & B
@@ -183,7 +184,7 @@ theorem cubicProject_eq_zero_of_cubicBudget {κ : CubicFormat} {D : κ.Color →
     rw [hsum]
     have hpt : ∀ t : Fin p, (Finsupp.single (φ₀ t) (1 : ℕ)) none = if t ∈ S then 1 else 0 := by
       intro t
-      by_cases h : t ∈ S <;> simp [φ₀, h, Finsupp.single_apply]
+      by_cases h : t ∈ S <;> simp [φ₀, h]
     simp_rw [hpt]
     rw [← Finset.card_filter, Finset.filter_mem_eq_inter, univ_inter, hS]
   have hQ_coeff : Q.coeff m₀ ≠ 0 := by
@@ -229,7 +230,7 @@ theorem cubicProject_eq_zero_of_cubicBudget {κ : CubicFormat} {D : κ.Color →
             | @insert x A hx ih => simp [sum_insert hx, ih]
           rw [hfs, Finset.card_filter]
           refine sum_congr rfl fun t _ => by
-            by_cases h : g t = o <;> simp [Finsupp.single_apply, h, eq_comm]
+            by_cases h : g t = o <;> simp [h]
         have ho := congrArg (fun m : Option ↥Sᶜ →₀ ℕ => m o) heq_m
         rw [hsum_apply φ, hsum_apply φ₀] at ho
         rwa [Fintype.card_subtype, Fintype.card_subtype]
@@ -444,12 +445,18 @@ theorem R_mono {S v} (h : u.Tail S v) {q : ℝ} (hq : 1 < q) : v.R q ≤ u.R q :
     Real.rpow_le_rpow (Nat.cast_nonneg _) (Nat.cast_le.mpr (h.2.2.2.1 i).1) hq0).trans
     (sum_le_sum_of_subset_of_nonneg (cubicHead_mono (by omega)) fun i _ _ => by positivity)
 
+/-- A terminal partition with small cost, requiring no further type selection. -/
+def Finish (η : ℝ) : Prop :=
+  ∃ L, CubicCover univ L ∧ cubicProjections L u.f ≠ 0 ∧
+    (∀ U ∈ L, 1 ≤ U.card) ∧ (L.map Finset.card).sum = u.p ∧
+    (L.length : ℝ) ≤ η * u.p
+
 /-- Telescoping from the local step Eq. (18) to a surviving partition satisfying Eq. (19)
 via discrete Jensen (`jensen_blockCost`). -/
 theorem telescope_polyF (valid : CubicState κ → Prop) {p₀ : ℕ} {q η : ℝ}
     (hη : 0 < η) (_hq : 1 < q)
     (pay : ∀ s : CubicState κ, valid s → p₀ ≤ s.p →
-      ∃ S v, s.Tail S v ∧ valid v ∧ blockCost S.card ≤ s.R q - v.R q + η * (S.card : ℝ))
+      s.Finish η ∨ ∃ S v, s.Tail S v ∧ valid v ∧ blockCost S.card ≤ s.R q - v.R q + η * (S.card : ℝ))
     (hu : valid u) :
     ∃ (L : List (Finset (Fin u.p))),
       CubicCover univ L ∧ cubicProjections L u.f ≠ 0 ∧ L.length ≤ u.p ∧
@@ -485,7 +492,21 @@ theorem telescope_polyF (valid : CubicState κ → Prop) {p₀ : ℕ} {q η : �
           have hsp : (s.p : ℝ) ≤ (p₀ : ℝ) := by exact_mod_cast small.le
           have hηp : 0 ≤ η * (s.p : ℝ) := by positivity
           linarith
-      · obtain ⟨S, v, ht, hv, hb⟩ := pay s hs (by omega)
+      · rcases pay s hs (by omega) with ⟨L,hL,hne,hpos,hsum,hlen⟩ | ⟨S, v, ht, hv, hb⟩
+        · refine ⟨L,L.map Finset.card,hL,hne,(List.length_map _).symm,?_,hsum,?_⟩
+          · intro b hb
+            obtain ⟨U,hU,rfl⟩ := List.mem_map.mp hb
+            exact hpos U hU
+          · have cost (l : List ℕ) : (l.map blockCost).sum ≤ (l.length : ℝ) := by
+              induction l with
+              | nil => simp
+              | cons x xs ih =>
+                simp only [List.map_cons, List.sum_cons, List.length_cons, Nat.cast_add, Nat.cast_one]
+                linarith [blockCost_le_one x]
+            have h := cost (L.map Finset.card)
+            rw [List.length_map] at h
+            have hR : 0 ≤ s.R q := by unfold R Rq; positivity
+            linarith [Nat.cast_nonneg (α := ℝ) p₀]
         obtain ⟨hSne, _, hpv, _, lift⟩ := ht
         have hScard : 1 ≤ S.card := card_pos.mpr hSne
         obtain ⟨Lv, Bv, hLv, hLv_ne, hlen_v, hBv1, hBv_sum, hBv_cost⟩ :=
@@ -629,27 +650,125 @@ theorem cubicCutoff_compRank_le_H_kappa {κ : CubicFormat} {L a : ℕ}
     exact Submodule.subset_span ⟨eE.symm e, by simp⟩
   exact hcomp_eq.trans (compRank_le_H_kappa P hP_rk)
 
-/-- Explicit representation-theoretic and quantum de Finetti interface for Sections 3-8
-in cubic format `kappa`.
-No field assumes any bound on `W_cubic`, `Pa_cubic`, `blockCost`, `polyF`, `thresholdL`,
-`H_kappa`, or secant degrees; all matrix, prefix, Jensen, threshold, and budget-rank bounds
-are proved unconditionally inside Lean. -/
-structure CubicSpectralLimit (κ : CubicFormat) where
-  valid : CubicState κ → Prop
-  select : ∀ {p : ℕ} (D : κ.Color → ℕ) (f : CubicForm κ D (Fin p)), CubicInv f → f ≠ 0 →
-    ∃ u : CubicState κ, valid u ∧ u.p = p ∧ (∀ c, u.n (c, 0) ≤ D c) ∧
+/-- Unconditional linear upper bound at every fixed directional budget. -/
+theorem Pa_cubic_linear (κ : CubicFormat) (a d : ℕ) :
+    Pa_cubic κ a d ≤ 8 * a + 8 * (8 * a + 1)^3 * (d + 1) := by
+  obtain ⟨P,hne,hhom,hbud⟩ := Pa_cubic_spec κ a d
+  obtain ⟨f,hf,he⟩ := cubic_polarization P hhom
+  have hn : f ≠ 0 := by
+    intro hz
+    exact hne (MvPolynomial.funext fun x => by rw [← he,hz]; simp [cubicDiag])
+  by_contra! h
+  obtain ⟨S,hs,hS⟩ := cubic_cluster hf hn (fun _ => le_rfl) h
+  exact hS (cubicProject_eq_zero_of_cubicBudget hhom hbud hf he S hs)
+
+private theorem negligible_remainder {κ : CubicFormat} (u : ℕ → CubicState κ)
+    (hp : Tendsto (fun j => (u j).p) atTop atTop)
+    (hh : ∀ c : κ.Color, Tendsto (fun j => (u j).profile (c, 0)) atTop (𝓝 0))
+    (a : ℕ) {ε : ℝ} (hε : 0 < ε) : ∀ᶠ j in atTop, ∃ H : ℕ, (u j).bounded H ∧
+      ((8 * a + 8 * (8 * a + 1)^3 * (H + 1) : ℕ) : ℝ) < ε * (u j).p := by
+  let A := 8 * a
+  let C := 8 * (8 * a + 1)^3
+  have ht : Tendsto (fun j => ((u j).p : ℝ)) atTop atTop :=
+    tendsto_natCast_atTop_atTop.comp hp
+  have hbound : ∀ᶠ j in atTop, ∀ c : κ.Color, ((A + C * ((u j).n (c,0) + 1) : ℕ) : ℝ) < ε * (u j).p := by
+    refine eventually_all.mpr fun c => ?_
+    have hlim : Tendsto (fun j => ((A : ℝ) + C) / (u j).p + C * (u j).profile (c,0))
+        atTop (𝓝 0) := by
+      simpa using ((tendsto_const_nhds (x := (A : ℝ) + C)).div_atTop ht).add
+        ((hh c).const_mul (C : ℝ))
+    filter_upwards [ht.eventually (eventually_gt_atTop 0),
+      hlim.eventually (gt_mem_nhds hε)] with j hj h
+    change ((A : ℝ) + C) / (u j).p + C * (↑((u j).n (c,0)) / (u j).p) < ε at h
+    rw [← mul_div_assoc, ← add_div, div_lt_iff₀ hj] at h
+    have h' : (A : ℝ) + C * (↑((u j).n (c,0)) + 1) < ε * (u j).p := by linarith
+    push_cast; exact h'
+  filter_upwards [hbound] with j hj
+  have hne : (univ : Finset κ.Color).Nonempty := by
+    cases κ <;> exact ⟨⟨0, by decide⟩, mem_univ _⟩
+  obtain ⟨c,_,hc⟩ := exists_max_image univ (fun c : κ.Color => (u j).n (c,0)) hne
+  exact ⟨_,fun i => hc i (mem_univ i),hj c⟩
+
+/-- Vanishing normalized heights force every fixed block size to survive. -/
+theorem cubic_smallHeight {κ : CubicFormat} (u : ℕ → CubicState κ)
+    (hp : Tendsto (fun j => (u j).p) atTop atTop)
+    (hh : ∀ c : κ.Color, Tendsto (fun j => (u j).profile (c, 0)) atTop (𝓝 0))
+    (b : ℕ) (hb : 1 ≤ b) : ∀ᶠ j in atTop,
+      ∃ S : Finset (Fin (u j).p), S.card = b ∧ cubicProject S (u j).f ≠ 0 := by
+  obtain ⟨a,rfl⟩ := Nat.exists_eq_succ_of_ne_zero (show b ≠ 0 by omega)
+  filter_upwards [negligible_remainder u hp hh a zero_lt_one] with j hj
+  obtain ⟨H,hH,h⟩ := hj
+  rw [one_mul] at h
+  exact cubic_cluster (u j).inv (u j).ne hH (by exact_mod_cast h)
+
+/-- Even the entire remaining cover costs sublinearly many blocks. -/
+theorem cubic_smallHeight_finish {κ : CubicFormat} (u : ℕ → CubicState κ)
+    (hp : Tendsto (fun j => (u j).p) atTop atTop)
+    (hh : ∀ c : κ.Color, Tendsto (fun j => (u j).profile (c, 0)) atTop (𝓝 0))
+    {η : ℝ} (hη : 0 < η) : ∀ᶠ j in atTop, (u j).Finish η := by
+  let a := ⌈2 / η⌉₊
+  have ha : 1 ≤ (η / 2) * ((a : ℝ) + 1) := by
+    have h := (div_le_iff₀ hη).mp (show 2 / η ≤ (a : ℝ) from Nat.le_ceil _)
+    linarith
+  filter_upwards [negligible_remainder u hp hh a (half_pos hη)] with j hj
+  obtain ⟨H,hH,h⟩ := hj
+  obtain ⟨L,hL,hne,hpos,hs,hl⟩ := cubic_packing a (u j).inv (u j).ne hH
+  refine ⟨L,hL,hne,hpos,hs,?_⟩
+  have hdiv : (((u j).p / (a + 1) : ℕ) : ℝ) * ((a : ℝ) + 1) ≤ (u j).p := by
+    exact_mod_cast Nat.div_mul_le_self (u j).p (a + 1)
+  have he := mul_le_mul_of_nonneg_left hdiv (half_pos hη).le
+  have hf := mul_le_mul_of_nonneg_left ha (Nat.cast_nonneg (α := ℝ) ((u j).p / (a+1)))
+  have ht := (Nat.cast_le (α := ℝ)).mpr hl
+  rw [Nat.cast_add] at ht
+  linarith
+
+/-- Column data from an extremal nonzero weight under position-equivariant maps. -/
+def CubicState.Selected {κ : CubicFormat} (u : CubicState κ) : Prop :=
+  Selection.Selected u.f u.n
+
+/-- Selection for any invariant input, with both survival and annihilation transfer. -/
+theorem cubic_select {κ : CubicFormat} {p : ℕ} (D : κ.Color → ℕ)
+    (f : CubicForm κ D (Fin p)) (hf : CubicInv f) (hn : f ≠ 0) :
+    ∃ u : CubicState κ, u.Selected ∧ u.p = p ∧ (∀ c, u.n (c, 0) ≤ D c) ∧
       (∀ r, CubicSurvives u.f r → CubicSurvives f r) ∧
       (∀ a : ℕ, (∀ S : Finset (Fin p), S.card = a + 1 → cubicProject S f = 0) →
-        ∀ S : Finset (Fin u.p), S.card = a + 1 → cubicProject S u.f = 0)
-  branch : ∀ u : CubicState κ, valid u →
-    ∀ S : Finset (Fin u.p), S.Nonempty → cubicProject S u.f ≠ 0 →
-    ∃ v : CubicState κ, u.Tail S v ∧ valid v
-  smallHeight : ∀ (u : ℕ → CubicState κ), (∀ j, valid (u j)) →
-    Tendsto (fun j => (u j).p) atTop atTop →
-    (∀ c : κ.Color, Tendsto (fun j => (u j).profile (c, 0)) atTop (𝓝 0)) →
-    ∀ b : ℕ, 1 ≤ b → ∀ᶠ j in atTop,
-      ∃ S : Finset (Fin (u j).p), S.card = b ∧ cubicProject S (u j).f ≠ 0
-  limit : ∀ (u : ℕ → CubicState κ), (∀ j, valid (u j)) →
+        ∀ S : Finset (Fin u.p), S.card = a + 1 → cubicProject S u.f = 0) := by
+  obtain ⟨n,M,hD,hs⟩ := Selection.select f hn
+  obtain ⟨w,hw,heq,_⟩ := id hs
+  have hne : M.map f ≠ 0 := fun h => hw (congrFun h w)
+  let u : CubicState κ :=
+    { p := p
+      n := n
+      sorted := by
+        intro c i j hij
+        rw [heq]
+        change (univ.filter fun x => j < Selection.rows w c x).card ≤
+          (univ.filter fun x => i < Selection.rows w c x).card
+        exact card_le_card fun x hx => mem_filter.mpr
+          ⟨mem_univ _,lt_of_le_of_lt hij (mem_filter.mp hx).2⟩
+      total := by
+        intro c
+        rw [heq]
+        exact Selection.heights_total w c
+      outside := by
+        intro c j hj
+        rw [heq]
+        change (univ.filter fun x => j < Selection.rows w c x).card = 0
+        apply card_eq_zero.mpr
+        exact filter_eq_empty_iff.mpr fun x _ => not_lt_of_ge ((Selection.rows_le w c x).trans hj)
+      f := M.map f
+      inv := M.inv hf
+      ne := hne }
+  refine ⟨u,hs,rfl,hD,fun _ => M.survives,?_⟩
+  intro a hkill S hS
+  change cubicProject S (M.map f) = 0
+  rw [← M.project, hkill S hS, map_zero]
+
+/-- Remaining positive-profile assertion. This includes the pencil realization and
+the transfer from its nonzero principal minors to actual surviving tails. -/
+def PencilLimit (κ : CubicFormat) (valid : CubicState κ → Prop)
+    (value : (CubicLetter κ → ℝ) → ℝ → ℝ → CubicState κ → CubicState κ → ℝ) : Prop :=
+  ∀ (u : ℕ → CubicState κ), (∀ j, valid (u j)) →
     Tendsto (fun j => (u j).p) atTop atTop →
     ∀ α : CubicLetter κ → ℝ, (∀ i, Tendsto (fun j => (u j).profile i) atTop (𝓝 (α i))) →
     (∃ i, 0 < α i) → ∀ q ρ : ℝ, 1 < q → 0 < ρ →
@@ -665,12 +784,38 @@ structure CubicSpectralLimit (κ : CubicFormat) where
         1 ≤ b → J.card = 2 * b → (principal (pencil (T L).S z) J).det ≠ 0 →
         ∀ δ : ℝ, 0 < δ → ∀ᶠ j in atTop, ∃ S v,
           (u (φ j)).Tail S v ∧ valid v ∧ S.card = b ∧
-          |(u (φ j)).R q - v.R q -
+          |value α ρ q (u (φ j)) v -
             ∑ x ∈ J, Sum.elim (fun i : cubicHeadSet κ L => cubicWeight α ρ q i.val)
               (fun _ => (0 : ℝ)) x| < δ) ∧
       ((∃ a : ℕ, 1 ≤ a ∧ ∀ j (S : Finset (Fin (u j).p)),
           S.card = a + 1 → cubicProject S (u j).f = 0) →
         Tendsto (fun L => ((density (T L).S).trace).re) atTop (𝓝 2))
+
+/-- The version expressed in terms of actual potential drops. -/
+abbrev PositiveLimit (κ : CubicFormat) (valid : CubicState κ → Prop) : Prop :=
+  PencilLimit κ valid (fun _ _ q u v => u.R q - v.R q)
+
+/-- Explicit representation-theoretic and quantum de Finetti interface for Sections 3-8
+in cubic format `kappa`.
+No field assumes any bound on `W_cubic`, `Pa_cubic`, `blockCost`, `polyF`, `thresholdL`,
+`H_kappa`, or secant degrees; all matrix, prefix, Jensen, threshold, and budget-rank bounds
+are proved unconditionally inside Lean. -/
+structure CubicSpectralLimit (κ : CubicFormat) where
+  valid : CubicState κ → Prop
+  select : ∀ {p : ℕ} (D : κ.Color → ℕ) (f : CubicForm κ D (Fin p)), CubicInv f → f ≠ 0 →
+    ∃ u : CubicState κ, valid u ∧ u.p = p ∧ (∀ c, u.n (c, 0) ≤ D c) ∧
+      (∀ r, CubicSurvives u.f r → CubicSurvives f r) ∧
+      (∀ a : ℕ, (∀ S : Finset (Fin p), S.card = a + 1 → cubicProject S f = 0) →
+        ∀ S : Finset (Fin u.p), S.card = a + 1 → cubicProject S u.f = 0)
+  limit : PositiveLimit κ valid
+
+/-- Specializing the abstract deduction to the concrete finite selection theorem
+leaves only the positive-profile assertion as an input. -/
+def CubicSpectralLimit.ofSelected {κ : CubicFormat} (h : PositiveLimit κ CubicState.Selected) :
+    CubicSpectralLimit κ where
+  valid := CubicState.Selected
+  select := cubic_select
+  limit := h
 
 end SpectralLimitInterface
 
@@ -746,7 +891,7 @@ private theorem cubic_limit_radius (u : ℕ → CubicState κ)
 unconditional `WeightedPrefix.weighted_prefix_ineq`. -/
 theorem cubic_extraction (H : CubicSpectralLimit κ) {q η : ℝ} (hq : 1 < q) (hη : 0 < η) :
     ∃ p₀ : ℕ, ∀ s : CubicState κ, H.valid s → p₀ ≤ s.p →
-      ∃ S v, s.Tail S v ∧ H.valid v ∧
+      s.Finish η ∨ ∃ S v, s.Tail S v ∧ H.valid v ∧
         blockCost S.card ≤ s.R q - v.R q + η * (S.card : ℝ) := by
   by_contra! hbad
   choose v hv hp hno using hbad
@@ -862,7 +1007,7 @@ theorem cubic_extraction (H : CubicSpectralLimit κ) {q η : ℝ} (hq : 1 < q) (
     let δ : ℝ := η / 2
     obtain ⟨j, S, y, htail, hvy, hScard, happrox⟩ :=
       (htrans_T L b z J hb_pos hJcard hdetJ δ (by positivity)).exists
-    have hlt := hno (ψ (φ j)) S y htail hvy
+    have hlt := (hno (ψ (φ j))).2 S y htail hvy
     have hdiff := (abs_lt.mp happrox).1
     have h2ε : 2 * ε₁ ≤ η / 2 := by linarith [min_le_left (η / 4) (1 / 4)]
     have hb1 : (1 : ℝ) ≤ (b : ℝ) := by exact_mod_cast hb_pos
@@ -871,27 +1016,11 @@ theorem cubic_extraction (H : CubicSpectralLimit κ) {q η : ℝ} (hq : 1 < q) (
     rw [hScard] at hlt
     dsimp only [δ] at hdiff
     linarith only [hlt, hdiff, hJ_lb, h2ε, hηb]
-  · -- Small-height case `m = 0`: apply `H.smallHeight` with `b = ⌈1 / η⌉₊ + 1`.
-    push Not at hpos
+  · push Not at hpos
     have hz : ∀ i, α i = 0 := fun i => le_antisymm (hpos i) (hnn i)
-    let b : ℕ := ⌈1 / η⌉₊ + 1
-    have hb1 : 1 ≤ b := by omega
-    have hηb : 1 ≤ η * (b : ℝ) := by
-      have hceil : 1 / η ≤ (⌈1 / η⌉₊ : ℝ) := Nat.le_ceil _
-      have h1 : 1 ≤ η * (⌈1 / η⌉₊ : ℝ) := by
-        have := (div_le_iff₀ hη).mp hceil
-        linarith
-      have hlt : (⌈1 / η⌉₊ : ℝ) ≤ (b : ℝ) := by unfold b; push_cast; linarith
-      nlinarith
-    obtain ⟨j, S, hScard, hSne⟩ :=
-      (H.smallHeight u hvalid htop (fun c => by rw [← hz (c, 0)]; exact hlim (c, 0)) b hb1).exists
-    obtain ⟨y, htail, hvy⟩ := H.branch (u j) (hvalid j) S (card_pos.mp (by omega)) hSne
-    have hmono : y.R q ≤ (u j).R q := (u j).R_mono htail hq
-    have hbc_le1 : blockCost S.card ≤ 1 := blockCost_le_one S.card
-    have hlt := hno (ψ j) S y htail hvy
-    change (u j).R q - y.R q + η * (S.card : ℝ) < blockCost S.card at hlt
-    rw [hScard] at hlt hbc_le1
-    linarith only [hlt, hmono, hbc_le1, hηb]
+    obtain ⟨j,hj⟩ := (cubic_smallHeight_finish u htop
+      (fun c => by rw [← hz (c, 0)]; exact hlim (c, 0)) hη).exists
+    exact (hno (ψ j)).1 hj
 
 /-- Polygonal potential bound Eq. (19) for `W_cubic kappa`, deduced from `CubicSpectralLimit`. -/
 theorem polygonalBound_of_spectralLimit (H : CubicSpectralLimit κ) :
@@ -978,7 +1107,7 @@ theorem Pa_cubic_limsup_le (H : CubicSpectralLimit κ) {a : ℕ} (ha : 1 ≤ a)
     by_contra! hall
     have hz : ∀ i, α i = 0 := fun i => le_antisymm (hall i) (hnn i)
     obtain ⟨k, S, hScard, hSne⟩ :=
-      (H.smallHeight u' hvalid hptop (fun c => by rw [← hz (c, 0)]; exact hlim (c, 0))
+      (cubic_smallHeight u' hptop (fun c => by rw [← hz (c, 0)]; exact hlim (c, 0))
         (a + 1) (by omega)).exists
     exact hSne (hkill_u (ψ k) S hScard)
   have hρ_pos : 0 < ρ := by obtain ⟨i, hi⟩ := hpos; exact hi.trans_le (hcap_ρ i)

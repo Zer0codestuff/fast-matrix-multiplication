@@ -1,8 +1,12 @@
-import SecantCubic.CubicLimit
+import SecantCubic.RowSpectrum
+import SecantCubic.Strip
+import SecantCubic.Superlinear
 import SecantCubic.Residual
 import SecantCubic.HigherOrder
 import SecantCubic.HigherOdd
 import SecantCubic.AllOrderBarrier
+import SecantCubic.YoungIdempotents
+import SecantCubic.QuantumDeFinetti
 
 /-!
 # Cubic Secant Equation Threshold, Directional Budgets, and Higher-Order Barriers
@@ -11,7 +15,7 @@ Lean 4 formalization of `results/cubic-secant-equation-threshold-and-directional
 sharing the compiled Mathlib build with `SecantDegree`, `SecantThreshold`,
 `SecantEndpoint`, `SecantQuant`, and `SecantAboveThree` without modifying any prior module.
 
-All 41 modules depend only on the standard Lean axioms
+All 53 modules depend only on the standard Lean axioms
 `[propext, Classical.choice, Quot.sound]`, with zero `sorry` and zero custom axioms.
 
 ## Unconditional theorems (zero external hypotheses)
@@ -39,15 +43,34 @@ All 41 modules depend only on the standard Lean axioms
 - Sections 10-11 (`HigherSpaces`, `HigherSingleton`, `TupleCard`, `VeroneseChart`, `HigherSegre`,
   `HigherVeronese`, `HigherOrder`, `HigherOdd`, `AllOrderBarrier`):
   for order `k >= 4`, `alpha_{floor(c*d)} = floor(c*d) + 1` for every fixed `c > 0`
-  (Segre, partially symmetric, and Veronese); symmetric odd-order Koszul construction up to `2 * D`;
-  and the universal all-order quantitative degree barrier and dense tightness.
+  (Segre and Veronese), and the symmetric odd-order Koszul construction up to `2 * D`.
+  The general growth recurrence in Section 11 remains an explicit premise of
+  `allOrder_W_bound` and `allOrder_barrier_eq21`.
 
-## End-to-end assembly with narrow explicit interface
+- Finite selection and small heights (`Selection`, `RowExchange`, `RowSpectrum`, `SmallHeight`, `CubicLimit`):
+  extremal weight selection, the row exchange and content identities, surviving partitions at small
+  heights and a linear degree bound for each fixed directional budget.
+- Superlinear rank (`Superlinear`): `cubic_alpha_superlinear` proves that if
+  rank divided by dimension tends to infinity, degree divided by rank does too.
+- Horizontal strips (`Strip`): uniform control of the potential drop for every
+  bounded family of surviving strips, in all three formats.
+- Symmetric-group representation theory and quantum de Finetti (`CoxeterPerm`, `YoungDiagram`,
+  `YoungOrthogonal`, `YoungRep`, `YoungIdempotents`, `QuantumDeFinetti`):
+  elementary Coxeter extension on `Perm (Fin N)`, Young's lattice and strip content bounds,
+  Young's orthogonal unitary representations with Jucys-Murphy diagonalization, Schur's lemma
+  and orthogonality of matrix coefficients, Frobenius-Young degree identity, Peter-Weyl
+  completeness and central idempotents, tensor-space height bounds and reverse isometric
+  embeddings, star-square and subset star-sum norm bounds, and finite and nested quantum
+  de Finetti theorems via explicit informationally complete POVMs and Bernstein approximation.
+
+## Conditional assembly
 
 - `SecantCubic.polygonalBound_of_spectralLimit`, `SecantCubic.Pa_cubic_limsup_le`,
   `SecantCubic.cubic_alpha_gt_succ_above_three_halves`, `SecantCubic.theorem_A`, and
   `SecantCubic.theorem_B` (`CubicLimit.lean`): assemble the full Theorem A (phase transition at
-  `c = 2`, exact range `c = 3/2`, and explicit linear `liminf` lower bounds) and Theorem B
+  `c = 2`, strict regimes either side of `c = 3/2`, and explicit linear `liminf` lower bounds) and Theorem B
   (`lim Pa_cubic kappa a d / d = H_kappa kappa a / 2` across all three cubic formats),
-  conditional on the single explicit spectral-limit interface `CubicSpectralLimit`.
+  conditional on the spectral-limit interface `CubicSpectralLimit`.
+  `threshold_and_budgets_of_strips` specializes the reduction to an explicit selected
+  weight. Its positive-profile hypothesis `SelectedStripLimit` remains open in Lean.
 -/
