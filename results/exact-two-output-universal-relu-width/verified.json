@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "annulus": 13424,
+    "antipodal_values": 1678,
+    "bundle_parity_obstruction": 127,
+    "clique_existence": 4,
+    "crossing_two_independent_derivatives": 1,
+    "distinct_pairs": 6712,
+    "exact_taylor_remainder": 13424,
+    "full_clifford_gradient_norm": 2896,
+    "gradient_formula": 50340,
+    "gradient_gap": 50340,
+    "gradient_norm_formula": 50340,
+    "joint_clifford_exact_norm": 2628,
+    "joint_clifford_literal_minus": 2628,
+    "joint_clifford_literal_plus": 2628,
+    "joint_right_inverse": 6712,
+    "joint_right_inverse_swap": 6712,
+    "literal_taylor_identity": 13424,
+    "pair_boundary_dot": 6712,
+    "pair_difference_margin": 6712,
+    "pencil_norm": 50340,
+    "pencil_square": 50340,
+    "rational_sphere": 1678,
+    "right_inverse": 13424,
+    "right_inverse_norm": 13424,
+    "right_inverse_positive": 13424,
+    "scalar_max_bound": 1,
+    "skew_clifford": 11,
+    "skew_clifford_anticommute": 24,
+    "skew_clifford_square": 11,
+    "spectral_bound": 50340,
+    "symmetric_clifford": 19,
+    "symmetric_clifford_anticommute": 50,
+    "symmetric_clifford_square": 19,
+    "uniform_error_constants": 2,
+    "w_boundary": 6712
+  },
+  "clifford_families": [
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      16,
+      9
+    ]
+  ],
+  "scope": "exact algebraic controls; the analytic/topological proof is in README.md",
+  "tested_input_dimensions": [
+    2,
+    33
+  ],
+  "total_checks": 437261,
+  "two_output_unit_directions": 30
+}
