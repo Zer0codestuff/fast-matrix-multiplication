@@ -1,0 +1,109 @@
+{
+  "controls": {
+    "actual_base_probe_charge": 3,
+    "actual_base_witness_recolors": 3,
+    "actual_crossing_support_gadget": 1328436,
+    "actual_direct_probe_charge": 3,
+    "actual_direct_witness_recolors": 3,
+    "actual_four_color_palette": 14445,
+    "actual_invalid_support_removals": 3600,
+    "actual_module_orientation_balance": 27,
+    "actual_nontrivial_giant_in_physical_core": 27,
+    "actual_outer_reset_preserves_all_stars": 9,
+    "actual_physical_proper_edges": 67545072,
+    "actual_post_refresh_representative": 72,
+    "actual_pre_refresh_representative": 72,
+    "actual_rectangle_cases": 1328436,
+    "actual_robust_giant": 3600,
+    "actual_same_color_probe": 9,
+    "exact_pair_exposure_bound": 2726,
+    "exact_robust_component_guard": 100,
+    "exact_support_depletion_bound": 100,
+    "exact_two_scale_ledger_rearrangement": 55850,
+    "exact_two_scale_threshold_guard": 100,
+    "literal_corridor_outside_union": 10404,
+    "literal_edge_update_precondition": 14436,
+    "literal_entire_equality_giant_flips": 3,
+    "literal_equality_pairings": 6960,
+    "literal_equality_support_injections": 6960,
+    "literal_giant_charge": 3,
+    "literal_physical_updates": 14436,
+    "literal_representative_extra_witness": 10404,
+    "nonvacuity": 1
+  },
+  "physical_tapes": [
+    {
+      "core_edges": 108,
+      "m": 6,
+      "mode": "flip",
+      "recourse": 462,
+      "updates": 868,
+      "vertices": 1548
+    },
+    {
+      "core_edges": 108,
+      "m": 6,
+      "mode": "direct",
+      "recourse": 457,
+      "updates": 868,
+      "vertices": 1548
+    },
+    {
+      "core_edges": 108,
+      "m": 6,
+      "mode": "base",
+      "recourse": 487,
+      "updates": 868,
+      "vertices": 1548
+    },
+    {
+      "core_edges": 192,
+      "m": 8,
+      "mode": "flip",
+      "recourse": 808,
+      "updates": 1540,
+      "vertices": 3504
+    },
+    {
+      "core_edges": 192,
+      "m": 8,
+      "mode": "direct",
+      "recourse": 801,
+      "updates": 1540,
+      "vertices": 3504
+    },
+    {
+      "core_edges": 192,
+      "m": 8,
+      "mode": "base",
+      "recourse": 857,
+      "updates": 1540,
+      "vertices": 3504
+    },
+    {
+      "core_edges": 300,
+      "m": 10,
+      "mode": "flip",
+      "recourse": 1250,
+      "updates": 2404,
+      "vertices": 6660
+    },
+    {
+      "core_edges": 300,
+      "m": 10,
+      "mode": "direct",
+      "recourse": 1241,
+      "updates": 2404,
+      "vertices": 6660
+    },
+    {
+      "core_edges": 300,
+      "m": 10,
+      "mode": "base",
+      "recourse": 1331,
+      "updates": 2404,
+      "vertices": 6660
+    }
+  ],
+  "total_controls_and_counters": 70346300
+}

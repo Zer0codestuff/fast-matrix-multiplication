@@ -1,0 +1,7 @@
+# Release scope and exact replay
+
+Conservative significance: **8/10**.
+
+Complete abstract ordered one-label comparison sign feedback (less/equal/greater) deterministic exact min(T,D) realizable, randomized oblivious constant-factor lower via causal coding including context/label leakage, corrupted r-realizable total-mistake Θ(min(T,D+r)) with a horizon- and r-free weighted rank algorithm. D ordinary binary threshold-lift Littlestone rank, finite D iff finite multiclass Littlestone and uniformly finite local label count; sharp d log K worst-case dependence. Not additive regret over comparator, label cardinal-distance loss, preference/ranking, real models or implementation. Direct Filmus–Hanneke–Mehalel–Moran arXiv:2402.07453v1 Section 9.2 explicitly defines/proposes ordered comparison feedback; current arXiv/GitHub searches no equal. Independently screened the virtual-cut adjacent descent with exact physical sign, arbitrary ordered alphabet finite local labels, deterministic threshold path lower, injective causal code and entropy bound, weighted rank loss factors, finite alphabet growth and product lower. All source SHA and independent default Python cmp BYTE_IDENTICAL; 701,404 exact controls. No hardware claim.
+
+Original source manifest SHA-256: bf4151624c4726fa6dc43e6f024dd7572442d039b62f0fed14c8b6dcd47d83aa. All five original source files are byte-preserved. Run bash replay.sh. RELEASE-SHA256SUMS additionally records this review and the original source manifest.
