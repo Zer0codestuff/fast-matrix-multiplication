@@ -65,4 +65,4 @@ shasum -a 256 -c SHA256SUMS
 
 - The proof is a research manuscript and has not yet undergone independent peer review.
 - Removing the logarithmic factor $(1 + \log N)^{3 - \beta(K)}$ remains open.
-- The earlier Lean 4 formalization in [`formalization/nikolski-kreiss/`](../../formalization/nikolski-kreiss) certifies the sublinear bound $1 - 1/(10^4 K^2)$, not this exact exponent; Lean 4 formalization of this manuscript is currently in progress.
+- **Lean 4 formalization complete:** All main theorems (Lemmas 1 and 2, Proposition 3, upper bounds in $N$, $m$, and $n+1$, explicit nilpotent lower bound, exact limits for $M_2(N, K)$ and $M_{\mathrm{pow}}(n, K)$, Corollary 4 on $K(S)$ and $q_{\mathrm{crit}}$, endpoint $K = 1$, and Section 7 asymptotics) are formalized unconditionally in [`formalization/exact-kreiss-exponent/`](../../formalization/exact-kreiss-exponent) (13 Lean files, 9,356 lines, 6,337 Lake jobs, 22 exported theorems, 0 `sorry`, standard axioms `[propext, Classical.choice, Quot.sound]` only).

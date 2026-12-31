@@ -30,8 +30,10 @@ records local artifacts above the repository's 5 MB file limit.
   out any $O(1/K)$ saving), and determines the exact Kreiss constant
   $K(S) = (2 - b)/(2\sqrt{1 - b})$ of the canonical weighted shift
   $w_j = \sqrt{1 + b/j}$ as well as the critical $\ell^q$ sampling exponent
-  $q_{\mathrm{crit}} = 2(K + \sqrt{K^2 - 1})^2$ (verified by `verify.py`;
-  Lean 4 formalization in progress).
+  $q_{\mathrm{crit}} = 2(K + \sqrt{K^2 - 1})^2$ (full Lean 4 + Mathlib formalization in
+  [formalization/exact-kreiss-exponent](formalization/exact-kreiss-exponent/README.md):
+  11 submodules, 9,356 lines, 6,337 Lake jobs, 22 exported theorems, 0 `sorry`,
+  standard axioms `[propext, Classical.choice, Quot.sound]` only; plus `verify.py`).
 - [Unconditional Lean 4 formalization of exponential LP and SDP extension complexity for binary matroids](formalization/binary-matroid/README.md).
   Discharges both external hypotheses (`GarciaStichtenoth` and
   `PelleritiPokuttaThm31`) from the earlier conditional proof of
