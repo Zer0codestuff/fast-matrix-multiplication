@@ -1,0 +1,105 @@
+/-
+Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: The Tau Ceti contributors
+-/
+module
+
+public import Mathlib.Algebra.Algebra.Basic
+public import Mathlib.Algebra.Field.Basic
+public import Mathlib.Algebra.Group.Submonoid.Membership
+import Mathlib.Algebra.GroupWithZero.Divisibility
+import TauCeti.Algebra.Group.Units.Basic
+
+/-!
+# Scalars mapping to units of an algebra
+
+Let `A` be an `R`-algebra, not necessarily commutative. The image of `R` in `A` is central, so if
+`a * b` maps to a unit of `A` then so do `a` and `b`. Hence the set of scalars mapping to units is
+closed under divisors as well as under powers. For `A = Module.End R M` these say that divisors
+and powers of a scalar acting invertibly on `M` act invertibly. For instance, the canonical map
+`M → M_c` to a localization away from `c` extends to `M_a → M_c` whenever `a ∣ c`.
+
+## Main statements
+
+* `Function.Injective.val_inv_zpow_mul_algebraMap_mem_range_iff`: if a scalar becomes a unit
+  in an algebra containing the scalar ring, dividing by a signed power of that unit stays
+  in the scalar ring exactly when the corresponding natural power divides the numerator.
+* `Function.Injective.inv_zpow_mul_algebraMap_mem_range_iff`: the division ring formulation.
+* `IsUnit.algebraMap_of_dvd`: a divisor of a scalar mapping to a unit maps to a unit.
+* `IsUnit.algebraMap_powers`: the powers of a scalar mapping to a unit map to units.
+* `IsUnit.val_unit_zpow_eq_mul_algebraMap_pow_of_le`: for a scalar `a` mapping to a unit and
+  integers `m ≤ n`, the power `a ^ n` in `A` is `a ^ m` times the image of `a ^ (n - m)`.
+* `TauCeti.dvd_algebraMap_iff_eq_zero`: over a field, a non-unit of a commutative algebra divides no
+  nonzero scalar.
+-/
+
+public section
+
+namespace TauCeti
+
+/-- A non-unit of a commutative algebra over a field divides the image of a scalar only when the
+scalar is zero. -/
+theorem dvd_algebraMap_iff_eq_zero {K A : Type*} [Semifield K] [CommSemiring A] [Algebra K A]
+    {a : A} (ha : ¬ IsUnit a) {c : K} : a ∣ algebraMap K A c ↔ c = 0 := by
+  refine ⟨fun h => ?_, fun h => by simp [h]⟩
+  by_contra hc
+  exact ha (isUnit_of_dvd_unit h ((IsUnit.mk0 c hc).map (algebraMap K A)))
+
+end TauCeti
+
+namespace IsUnit
+
+variable {R A : Type*} [CommSemiring R] [Semiring A] [Algebra R A]
+
+/-- A divisor of a scalar mapping to a unit of an `R`-algebra maps to a unit. -/
+theorem algebraMap_of_dvd {a c : R} (hc : IsUnit (algebraMap R A c)) (hac : a ∣ c) :
+    IsUnit (algebraMap R A a) := by
+  obtain ⟨b, rfl⟩ := hac
+  rw [map_mul, (Algebra.commute_algebraMap_left _ _).isUnit_mul_iff] at hc
+  exact hc.1
+
+/-- The powers of a scalar mapping to a unit of an `R`-algebra map to units. -/
+theorem algebraMap_powers {a : R} (h : IsUnit (algebraMap R A a)) (x : Submonoid.powers a) :
+    IsUnit (algebraMap R A x) := by
+  obtain ⟨_, k, rfl⟩ := x
+  simpa using h.pow k
+
+/-- For a scalar `a` mapping to a unit of an `R`-algebra and integers `m ≤ n`, the integer power
+`a ^ n` of that unit is `a ^ m` times the image of the natural power `a ^ (n - m)`. -/
+theorem val_unit_zpow_eq_mul_algebraMap_pow_of_le {a : R} (h : IsUnit (algebraMap R A a))
+    {m n : ℤ} (hmn : m ≤ n) :
+    ((h.unit ^ n : Aˣ) : A) = (h.unit ^ m : Aˣ) * algebraMap R A (a ^ (n - m).toNat) := by
+  have hn : n = m + ((n - m).toNat : ℕ) := by omega
+  conv_lhs => rw [hn, zpow_add, zpow_natCast]
+  simp
+
+end IsUnit
+
+/-- In an algebra containing the scalar ring, dividing by a signed power of a scalar
+that becomes a unit preserves integrality exactly on the corresponding principal ideal. -/
+theorem Function.Injective.val_inv_zpow_mul_algebraMap_mem_range_iff
+    {S K : Type*} [CommRing S] [Ring K]
+    [Algebra S K] (hinj : Function.Injective (algebraMap S K)) {ϖ : S} {π : Kˣ}
+    (hπ : algebraMap S K ϖ = π) (a : ℤ) (r : S) :
+    (↑((π ^ a)⁻¹) : K) * algebraMap S K r ∈ (algebraMap S K).range ↔ ϖ ^ a.toNat ∣ r := by
+  rw [RingHom.mem_range]
+  rcases le_total 0 a with ha | ha
+  · rw [dvd_def]
+    refine exists_congr fun x ↦ ?_
+    rw [eq_comm, Units.inv_mul_eq_iff_eq_mul, ← hinj.eq_iff, map_mul,
+      TauCeti.map_pow_toNat_eq_val_zpow (algebraMap S K) hπ ha]
+  · rw [Int.toNat_eq_zero.mpr ha, pow_zero]
+    refine iff_of_true ⟨ϖ ^ (-a).toNat * r, ?_⟩ (one_dvd _)
+    rw [map_mul, TauCeti.map_pow_toNat_eq_val_zpow (algebraMap S K) hπ (Int.neg_nonneg.mpr ha),
+      zpow_neg]
+
+/-- After embedding a ring in a division ring, division by a signed power of a nonzero scalar
+stays in the ring precisely when the corresponding natural power divides the numerator. -/
+theorem Function.Injective.inv_zpow_mul_algebraMap_mem_range_iff
+    {S K : Type*} [CommRing S] [DivisionRing K]
+    [Algebra S K] (hinj : Function.Injective (algebraMap S K)) {ϖ : S} {π : Kˣ}
+    (hπ : algebraMap S K ϖ = π) (a : ℤ) (r : S) :
+    ((π : K) ^ a)⁻¹ * algebraMap S K r ∈ (algebraMap S K).range ↔ ϖ ^ a.toNat ∣ r := by
+  simpa only [Units.val_inv_eq_inv_val, Units.val_zpow_eq_zpow_val] using
+    hinj.val_inv_zpow_mul_algebraMap_mem_range_iff hπ a r

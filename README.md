@@ -19,6 +19,36 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Unconditional Lean 4 formalization of exponential LP and SDP extension complexity for binary matroids](formalization/binary-matroid/README.md).
+  Discharges both external hypotheses (`GarciaStichtenoth` and
+  `PelleritiPokuttaThm31`) from the earlier conditional proof of
+  [results/binary-matroid-exponential-extension-complexity](results/binary-matroid-exponential-extension-complexity/README.md),
+  yielding the parameter-free unconditional Lean 4 theorem
+  `BinaryMatroid.binary_matroid_exact` (and full approximation version
+  `BinaryMatroid.binary_matroid_exponential`, plus a curve-free
+  `BinaryMatroid.binary_matroid_reed_solomon` bound): `20,873` Lake jobs,
+  `38,475` audited declarations, 0 `sorry`, standard axioms
+  `[propext, Classical.choice, Quot.sound]` only.
+- [Sublinear dimension growth in the Kreiss matrix theorem and sharp continuous-time leading constant](results/nikolski-sublinear-kreiss-and-continuous-constant/README.md).
+  Resolves Nikolski's (2013) sublinear dimension growth conjecture for
+  arbitrary matrices (no diagonalizability or spectral restriction) in every
+  uniformly convex and superreflexive Banach space (including Euclidean/$L^p$/
+  Schatten norms), proving $\sup_n \Vert A^n\Vert \le 142 K^2 m^{1-\sigma(K)/317}$
+  in minimal polynomial degree $m$ (with a $37\times$ sharper Hilbert exponent
+  $\eta\approx 1/(267 K^2)$ for both $T^k$ and $e^{tA}$); determines the sharp
+  continuous-time leading constant $\lim C_+(n)/n = \lim C_{+,2}(n)/n = e$
+  ($en - O(\sqrt{n\log n})$ in every norm sequence, improving the classical
+  $(2n-1)/(\pi+1)$ bound); and establishes the exact arbitrary-norm attainment
+  threshold $K = 4/e$ (paper proofs + exact stdlib verifiers; Lean 4
+  formalization in progress).
+- [Asymptotic Reed's conjecture with a log-free O(sqrt(Delta)) error in the linear clique regime](results/reed-asymptotic-log-free/README.md).
+  Proves $\chi(G) \le \lceil(D+w)/2\rceil + 21\min\lbrace D/\sqrt{w}, D^{2/3}\rbrace$
+  for every finite simple graph of maximum degree $\le D$ and clique number
+  $\le w$ (removing the logarithmic factor in the linear clique regime
+  $w \ge cD$ to give $21\sqrt{D/c}$, and $37\sqrt{g/c}$ in the gap $g$ via
+  King's theorem) through a chain-end joint clique bound and quadratic
+  recursion (paper proof + exact stdlib verifier over 756 graphs; Lean 4
+  formalization in progress).
 - [Deterministic exact integer determinant at the matrix-multiplication bit rate](results/deterministic-mm-rate-determinant/README.md).
   Gives a deterministic $\widetilde O(n^a (B+1))$-bit algorithm for the exact
   signed determinant of any $n \times n$ integer matrix of entry bit length $B$

@@ -6,9 +6,11 @@ run_cmd
   let env ← getEnv
   let mut names : Array Name := #[]
   for mod in env.header.moduleNames, data in env.header.moduleData do
-    if (`BinaryMatroid).isPrefixOf mod then
-      names := names ++ data.constNames
+    if #[`BinaryMatroid, `Lemmata.BoundedIndependence, `TauCeti, `PaperLib, `Papers].any
+        (fun root => root.isPrefixOf mod) then
+      for name in data.constNames do names := names.push name
   if names.isEmpty then throwError "No project declarations found"
+  logInfo m!"Auditing {names.size} declarations including generated declarations"
   let mut seen : NameSet := {}
   while !names.isEmpty do
     let name := names.back!
@@ -235,3 +237,64 @@ run_cmd
 #print axioms BinaryMatroid.absorb
 #print axioms BinaryMatroid.simultaneous
 #print axioms BinaryMatroid.binary_matroid_exponential
+
+-- Separate the theorem types from the kernel dependency check.
+#check BinaryMatroid.binary_matroid_exponential
+#check BinaryMatroid.binary_matroid_exponential_of_squares
+#check BinaryMatroid.binary_matroid_reed_solomon
+#print axioms Lemmata.BoundedIndependence.Method.rank_lower_bound
+
+-- Walsh
+#print axioms BinaryMatroid.Walsh.uniform
+#print axioms BinaryMatroid.Walsh.bit_moment
+#print axioms BinaryMatroid.Walsh.character
+#print axioms BinaryMatroid.Walsh.noise_eq
+
+-- Analytic
+#print axioms BinaryMatroid.Walsh.degree
+#print axioms BinaryMatroid.pelleritiPokutta
+
+-- SquareCode
+#print axioms BinaryMatroid.SquareCode.dual_surjective
+#print axioms BinaryMatroid.SquareCode.information
+#print axioms BinaryMatroid.SquareCode.shift
+#print axioms BinaryMatroid.SquareCode.compile
+
+-- ReedSolomon
+#print axioms BinaryMatroid.ReedSolomon.at_point
+#print axioms BinaryMatroid.ReedSolomon.zero
+#print axioms BinaryMatroid.ReedSolomon.dimension
+#print axioms BinaryMatroid.ReedSolomon.square_distance
+#print axioms BinaryMatroid.ReedSolomon.witness
+
+-- Growing
+#print axioms BinaryMatroid.ReedSolomon.le_size
+#print axioms BinaryMatroid.ReedSolomon.bracket
+#print axioms BinaryMatroid.ReedSolomon.levels
+
+-- Rate
+#print axioms BinaryMatroid.ReedSolomon.rate_large
+#print axioms BinaryMatroid.ReedSolomon.constant_pos
+#print axioms BinaryMatroid.ReedSolomon.compare
+
+-- Supply
+#print axioms BinaryMatroid.certificate_of_squares
+#print axioms BinaryMatroid.bundle
+#print axioms BinaryMatroid.binary_matroid_exponential_of_squares
+#print axioms BinaryMatroid.binary_matroid_reed_solomon
+
+-- Distance obstruction
+#print axioms BinaryMatroid.SquareCode.mix_dimension
+#print axioms BinaryMatroid.SquareCode.mix_far
+#print axioms BinaryMatroid.SquareCode.mix_dual_far
+#print axioms BinaryMatroid.SquareCode.mix_bad
+
+-- Curve and unconditional corollary
+#print axioms BinaryMatroid.Goppa.product
+#print axioms BinaryMatroid.Goppa.square_distance
+#print axioms BinaryMatroid.Goppa.level
+#print axioms BinaryMatroid.tower_length_eq
+#print axioms BinaryMatroid.tower_codes
+#print axioms BinaryMatroid.schur_supply
+#check BinaryMatroid.binary_matroid_exact
+#print axioms BinaryMatroid.binary_matroid_exact

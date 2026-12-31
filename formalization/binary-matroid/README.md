@@ -1,25 +1,27 @@
 # Exponential extension complexity of binary matroids
 
-Lean 4 formalization of [the proof at 786c2dea](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/786c2dead07f5beaeebc656e09d8cf184255e43f/results/binary-matroid-exponential-extension-complexity/README.md).
+Lean 4 formalization based on [the proof at 786c2dea](https://github.com/Zer0codestuff/fast-matrix-multiplication/blob/786c2dead07f5beaeebc656e09d8cf184255e43f/results/binary-matroid-exponential-extension-complexity/README.md).
 The entry point is [`BinaryMatroid.binary_matroid_exponential`](BinaryMatroid.lean).
 
 Fix `1 ≤ α₀ < 2`. One family of binary matrices has exactly `n` labelled columns at each size. For every sufficiently large `n`, both LP and real SDP lifts of the base and independence polytopes have size at least `exp (κ*n)` for a fixed positive `κ`. The bound is uniform for zero-one maximization with `1 ≤ α ≤ α₀`. For each fixed `β ≥ 1` the same family gives a positive exponent for minimum-cost bases with costs in `{0,1}` and in `{1,1+T}`, with a fixed positive integer `T`.
 
-## Proof boundary
+## Proof route
 
-The main theorem takes two propositions as arguments.
+The theorem uses the original LP and SDP formulation models. The analytic input is proved in [Analytic](BinaryMatroid/Analytic.lean) by transporting the bounded-independence theorem from Walsh coordinates. The algebraic input is proved in [Tower](BinaryMatroid/Tower.lean) via [Goppa codes](BinaryMatroid/Goppa.lean) and [the Schur square construction](BinaryMatroid/SquareCode.lean). Neither route requires an external mathematical proposition as an argument to the main theorem. See [REPORT.md](REPORT.md) for the exact statements and [SOURCES.md](SOURCES.md) for attribution and revisions.
 
-* [`GarciaStichtenoth`](BinaryMatroid/Parameters.lean) supplies a [`OnePointCurveData`](BinaryMatroid/Curve.lean) witness at each level over the square Galois field, with the specified length and genus bound. The interface includes the affine ring of functions regular away from infinity, pole orders, evaluation at the places, degree injectivity, and Riemann-Roch dimensions for the ordinary and vanishing spaces. See [Shum et al.](https://doi.org/10.1109/18.945244) and [the tower parameters in Lemma 3.3](https://arxiv.org/html/2612.17397v1#S3.SS1).
-* [`PelleritiPokuttaThm31`](BinaryMatroid/LowerBound.lean) supplies absolute positive constants in `RankEstimate`, the bounded-independence inequality of [Pelleriti and Pokutta, Theorem 3.1](https://arxiv.org/html/2612.35578v1#S3.Thmtheorem1). The cube uses zero-one bits. The degree space is the span of squarefree products of affine literals. `finite_ranks` checks that the two ranks are finite on nonnegative finite matrices.
-
-The tower construction, Riemann-Roch theorem and analytic estimate remain external. The matrix construction uses classical basis choices. The theorem proves existence and the quantitative bounds. It gives no running-time certificate or executable generator.
+The formal construction is existential and uses classical basis choices. No executable generator or running-time guarantee is claimed.
 
 ## Declaration map
 
-All names below are in `BinaryMatroid`. The mathematical steps between the two inputs and the conclusion are proved in Lean.
+All names below are in `BinaryMatroid`. The original one-point curve interface remains available for comparison. The main proof takes the Schur-square route.
 
 | Module | Key declarations |
 | --- | --- |
+| [Walsh](BinaryMatroid/Walsh.lean), [Analytic](BinaryMatroid/Analytic.lean) | `Walsh.uniform`, `Walsh.degree`, `Walsh.noise_eq`, `pelleritiPokutta` |
+| [SquareCode](BinaryMatroid/SquareCode.lean), [Supply](BinaryMatroid/Supply.lean) | `SquareCode.dual_surjective`, `SquareCode.shift`, `SquareCode.compile`, `certificate_of_squares` |
+| [Goppa](BinaryMatroid/Goppa.lean), [Tower](BinaryMatroid/Tower.lean) | `Goppa.product`, `Goppa.square_distance`, `Goppa.level`, `tower_codes`, `schur_supply` |
+| [Obstruction](BinaryMatroid/Obstruction.lean) | `SquareCode.mix_dimension`, `SquareCode.mix_far`, `SquareCode.mix_dual_far`, `SquareCode.mix_bad` |
+| [ReedSolomon](BinaryMatroid/ReedSolomon.lean), [Growing](BinaryMatroid/Growing.lean), [Rate](BinaryMatroid/Rate.lean) | Independent growing-field variant with a smaller exponent |
 | [Compiler](BinaryMatroid/Compiler.lean) | `Defect.H_kills`, `Defect.H_bijective`, `Defect.bank_independent`, `Defect.elimination`, `Defect.contracted_rank`, `Defect.center_rank`, `Defect.shift_basis` |
 | [Binary](BinaryMatroid/Binary.lean) | `group_span`, `group_rank`, `attain`, `pick_inter`, `Defect.binary_center`, `Defect.binary_basis` |
 | [Uniform](BinaryMatroid/Uniform.lean) | `Uniform.count`, `code_uniform`, `KWise.bits` |
@@ -38,13 +40,13 @@ The factorization proof includes facial reduction for SDP lifts without strict f
 
 ## Reproduce
 
-Run from this directory with elan on PATH. The toolchain is Lean `v4.38.0-rc2` and the manifest pins mathlib `bbbb05b640e11d0a3f7fbfa17418dee8d11a8e04`.
+Use the supplied manifest with Lean `v4.38.0-rc2`. Mathlib is pinned to `3b556f815b813d7d43e156c4ffc2c07abb413ce0`. From this directory run the following commands. The first cache download is unnecessary on a prepared checkout.
 
 ```sh
 export PATH="$HOME/.elan/bin:$PATH"
 lake exe cache get
-lake build
+LEAN_NUM_THREADS=5 lake build
 lake env lean Audit.lean
 ```
 
-For a smaller download, replace the cache command with `lake exe cache get $(awk '/^public import Mathlib\./ {print $3}' BinaryMatroid/*.lean | sort -u)`. The audit traverses dependencies of project declarations, rejects any axiom outside `propext`, `Classical.choice`, and `Quot.sound`, and prints individual reports for every named theorem.
+The audit traverses project declarations and their dependencies, including the vendored Lean modules. It rejects every axiom outside `propext`, `Classical.choice`, and `Quot.sound`. It also prints the types of the headline theorems so the hypotheses can be inspected separately.

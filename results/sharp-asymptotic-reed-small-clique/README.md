@@ -1,5 +1,7 @@
 # Ordinary chromatic number with sublinear clique number: a sharp asymptotic half-degree bound
 
+> **Prior-art and sequel note (31 Dec 2026):** Wu and Peng (Zenodo 25115320, 12 Dec 2026, unrefereed) also state $\chi(G)\le(1/2+o(1))\Delta$ for $\omega=o(\Delta)$ and asymptotic Reed with error $O(\sqrt\Delta\log\Delta)$. For our full general-$\omega$ proof removing the logarithm in the linear clique regime, see [results/reed-asymptotic-log-free](../reed-asymptotic-log-free/README.md).
+
 Candidate theorem, 30 December 2026. Finite, simple, undirected graphs; ordinary vertex coloring only.
 
 ## Main result

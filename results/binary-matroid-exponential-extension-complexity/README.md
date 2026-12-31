@@ -1,5 +1,7 @@
 # Explicit binary matroids of exponential linear and semidefinite extension complexity
 
+> **Unconditional Lean 4 formalization (31 Dec 2026):** [formalization/binary-matroid](../../formalization/binary-matroid/README.md) now discharges BOTH external hypotheses (`GarciaStichtenoth` and `PelleritiPokuttaThm31`) completely in Lean 4 (`BinaryMatroid.binary_matroid_exact` and `BinaryMatroid.binary_matroid_exponential`, 0 `sorry`, `[propext, Classical.choice, Quot.sound]` only; see [REPORT.md](../../formalization/binary-matroid/REPORT.md)).
+
 Theorem — 2026-12-28. The construction is an ordinary binary matrix. Its key is an algebraic-curve multiplication defect made into an exact rank defect, followed by a fixed common contraction. The field below is a tool for constructing the binary representation, not the field of the polyhedral lift (which is real). No cryptographic construction, assumption, or application is involved.
 
 ## 1. Statement and direct prior gate
