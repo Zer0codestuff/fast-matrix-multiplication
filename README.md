@@ -19,6 +19,19 @@ records local artifacts above the repository's 5 MB file limit.
 
 ## Research index
 
+- [Exact dimension exponent in the Hilbert-space Kreiss matrix theorem](results/exact-hilbert-kreiss-exponent/README.md).
+  Determines the exact fixed-$K$ growth exponent $\beta(K) = 1 - 1/(K + \sqrt{K^2 - 1})^2$
+  for every $K > 1$ in both matrix dimension $N$ and power index $n + 1$:
+  $e^{-5K}(N/4)^{\beta(K)} \le M_2(N, K) \le C_K N^{\beta(K)} (1 + \log N)^{3 - \beta(K)}$,
+  and $\Vert T^n\Vert \le C_K L^{\beta(K)} (1 + \log L)^{3 - \beta(K)}$ with
+  $L = \min(\deg m_T, n + 1)$ for every Hilbert-space operator $T$ with
+  $K(T) \le K$. Establishes the smooth square-root onset $\beta(1 + h) \sim 2\sqrt{2h}$
+  near $K = 1$, proves $1 - \beta(K) \sim 1/(4K^2)$ as $K \to \infty$ (ruling
+  out any $O(1/K)$ saving), and determines the exact Kreiss constant
+  $K(S) = (2 - b)/(2\sqrt{1 - b})$ of the canonical weighted shift
+  $w_j = \sqrt{1 + b/j}$ as well as the critical $\ell^q$ sampling exponent
+  $q_{\mathrm{crit}} = 2(K + \sqrt{K^2 - 1})^2$ (verified by `verify.py`;
+  Lean 4 formalization in progress).
 - [Unconditional Lean 4 formalization of exponential LP and SDP extension complexity for binary matroids](formalization/binary-matroid/README.md).
   Discharges both external hypotheses (`GarciaStichtenoth` and
   `PelleritiPokuttaThm31`) from the earlier conditional proof of
