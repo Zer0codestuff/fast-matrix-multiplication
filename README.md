@@ -39,16 +39,20 @@ records local artifacts above the repository's 5 MB file limit.
   continuous-time leading constant $\lim C_+(n)/n = \lim C_{+,2}(n)/n = e$
   ($en - O(\sqrt{n\log n})$ in every norm sequence, improving the classical
   $(2n-1)/(\pi+1)$ bound); and establishes the exact arbitrary-norm attainment
-  threshold $K = 4/e$ (paper proofs + exact stdlib verifiers; Lean 4
-  formalization in progress).
+  threshold $K = 4/e$ (full Lean 4 + Mathlib formalization of `NIKOLSKI.md` in
+  [formalization/nikolski-kreiss](formalization/nikolski-kreiss/README.md): 9
+  modules, 15 exported theorems, 0 `sorry`, standard axioms only;
+  `CONTINUOUS.md` verified by `verify_continuous.py`).
 - [Asymptotic Reed's conjecture with a log-free O(sqrt(Delta)) error in the linear clique regime](results/reed-asymptotic-log-free/README.md).
   Proves $\chi(G) \le \lceil(D+w)/2\rceil + 21\min\lbrace D/\sqrt{w}, D^{2/3}\rbrace$
   for every finite simple graph of maximum degree $\le D$ and clique number
   $\le w$ (removing the logarithmic factor in the linear clique regime
   $w \ge cD$ to give $21\sqrt{D/c}$, and $37\sqrt{g/c}$ in the gap $g$ via
   King's theorem) through a chain-end joint clique bound and quadratic
-  recursion (paper proof + exact stdlib verifier over 756 graphs; Lean 4
-  formalization in progress).
+  recursion (full Lean 4 + Mathlib formalization of Theorem 1, linear-clique corollary,
+  asymptotic Reed, and $C_5$ sharpness in
+  [formalization/reed-log-free](formalization/reed-log-free/README.md): 7
+  modules, 22 exported theorems, 0 `sorry`, standard axioms only).
 - [Deterministic exact integer determinant at the matrix-multiplication bit rate](results/deterministic-mm-rate-determinant/README.md).
   Gives a deterministic $\widetilde O(n^a (B+1))$-bit algorithm for the exact
   signed determinant of any $n \times n$ integer matrix of entry bit length $B$

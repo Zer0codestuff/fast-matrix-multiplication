@@ -49,5 +49,6 @@ This runs both [verify_nikolski.py](verify_nikolski.py) (exact constant/identity
 
 ## Status and caveats
 
-- Both proofs passed an internal hostile cross-track review and all exact Python checks; independent external peer review is pending, and Lean 4 formalization is in progress.
+- **Lean 4 formalization of `NIKOLSKI.md` (complete):** [formalization/nikolski-kreiss](../../formalization/nikolski-kreiss/README.md) machine-verifies all 15 exported theorems of `NIKOLSKI.md` (Theorems 1-2, Corollaries 3(a)-(c) including Hilbert, uniformly convex Banach, minimal polynomial, infinite-dimensional power bound, and continuous-time semigroups, plus `K = 1`) in Lean 4 (`v4.38.0-rc2` + Mathlib, 5,232 lines, 6,313 Lake jobs, 0 `sorry`, `[propext, Classical.choice, Quot.sound]` only).
+- The companion results in [CONTINUOUS.md](CONTINUOUS.md) (sharp leading constant $e$, $K=4/e$ threshold, and sharper Hilbert exponent) passed internal hostile review and `verify_continuous.py` and are not yet formalized in Lean 4; independent external peer review is pending.
 - Exact finite-dimensional continuous-time constants $C_+(n)$ and the sharp exponent $\theta(K)\in(0,1)$ for fixed $K>1$ remain open.

@@ -1,0 +1,10 @@
+name = "reed_logfree"
+version = "0.1.0"
+defaultTargets = ["ReedLogFree"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "ReedLogFree"

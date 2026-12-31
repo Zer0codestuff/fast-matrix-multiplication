@@ -25,4 +25,4 @@ bash replay.sh
 
 ## Status
 
-- Passed an internal hostile review and all checks in [verify.py](verify.py); independent peer review is pending and Lean 4 formalization is in progress.
+- **Lean 4 formalization (complete):** [formalization/reed-log-free](../../formalization/reed-log-free/README.md) machine-verifies Theorem 1, the log-free linear-clique bound, the uniform and general asymptotic Reed conjecture, and the $C_5$ blow-up sharpness bound (22 exported theorems, 5,075 lines, 6,773 Lake jobs, 0 `sorry`, `[propext, Classical.choice, Quot.sound]` only). Corollaries 2 and 3 (which invoke King 2011 and Reed 1998) remain text-only; independent external peer review is pending.
