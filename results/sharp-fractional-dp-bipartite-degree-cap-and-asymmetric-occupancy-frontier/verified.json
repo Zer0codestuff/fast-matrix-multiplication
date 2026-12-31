@@ -1,0 +1,192 @@
+{
+  "counts": {
+    "abstract_conflict_image_tuples": 127502,
+    "actual_permutation_cover_tuples": 58382,
+    "binomial_mass": 1900,
+    "centered_moments": 1900,
+    "conditional_cover_mass": 996,
+    "follower_exact_marginal": 1900,
+    "follower_monotonicity": 1900,
+    "follower_range": 1900,
+    "holder_moment": 1900,
+    "literal_lower_gap_constant": 372,
+    "literal_permutation_distribution": 20,
+    "literal_random_cover_mean": 56,
+    "literal_random_cover_tail": 239,
+    "literal_symmetric_right_margin": 372,
+    "literal_uniform_permutation_images": 20,
+    "pair_nonavailability_identity": 1900,
+    "physical_co_degree": 45,
+    "physical_conditional_marginal": 7944,
+    "physical_conditional_overlap_gain": 3872,
+    "physical_exact_seed_assignments": 28602,
+    "physical_harris_baseline": 6808,
+    "physical_independent_right_union": 71,
+    "physical_left_block_incidence": 45,
+    "physical_left_dependency": 45,
+    "physical_mixed_pair_incidence": 3872,
+    "physical_right_block_incidence": 45,
+    "physical_right_dependency": 52,
+    "physical_transposition_increment": 19328,
+    "physical_unconditional_marginal": 45,
+    "physical_unconditional_sharp_gain": 52,
+    "root_exact_bisection": 3100,
+    "root_initial_bracket": 31,
+    "root_local_gain_guard": 372,
+    "sign_covariance_identity": 1900,
+    "sqrt_exact_bracket": 372,
+    "strict_root_and_seed_margins": 372,
+    "unconditional_cover_mass": 8,
+    "uniform_pair_gain": 1900
+  },
+  "cover_cases": [
+    {
+      "a": 2,
+      "d": 2,
+      "left_colors": 4,
+      "m": 1,
+      "min_right": "38/81",
+      "p": "1/3",
+      "right_colors": 2
+    },
+    {
+      "a": 2,
+      "d": 2,
+      "left_colors": 4,
+      "m": 3,
+      "min_right": "1197/3125",
+      "p": "2/5",
+      "right_colors": 6
+    },
+    {
+      "a": 3,
+      "d": 2,
+      "left_colors": 6,
+      "m": 4,
+      "min_right": "673/1458",
+      "p": "1/3",
+      "right_colors": 12
+    },
+    {
+      "a": 2,
+      "d": 3,
+      "left_colors": 6,
+      "m": 3,
+      "min_right": "15231861/33554432",
+      "p": "1/4",
+      "right_colors": 6
+    },
+    {
+      "a": 3,
+      "d": 3,
+      "left_colors": 9,
+      "m": 2,
+      "min_right": "4945077/19531250",
+      "p": "2/5",
+      "right_colors": 6
+    },
+    {
+      "a": 3,
+      "d": 2,
+      "left_colors": 6,
+      "m": 2,
+      "min_right": "118/625",
+      "p": "3/5",
+      "right_colors": 6
+    },
+    {
+      "a": 2,
+      "d": 2,
+      "left_colors": 2,
+      "m": 3,
+      "min_right": "1/3",
+      "p": "2/3",
+      "right_colors": 6
+    },
+    {
+      "a": 2,
+      "d": 3,
+      "left_colors": 8,
+      "m": 3,
+      "min_right": "16249000/40353607",
+      "p": "2/7",
+      "right_colors": 8
+    }
+  ],
+  "distribution_cases": [
+    {
+      "a": 7,
+      "b": 1,
+      "d": 3,
+      "distribution": {
+        "4": 210,
+        "5": 126,
+        "6": 7
+      }
+    },
+    {
+      "a": 7,
+      "b": 3,
+      "d": 3,
+      "distribution": {
+        "0": 5670,
+        "1": 20580,
+        "2": 14490,
+        "3": 2100,
+        "4": 35
+      }
+    },
+    {
+      "a": 7,
+      "b": 5,
+      "d": 3,
+      "distribution": {
+        "0": 7770,
+        "1": 1470,
+        "2": 21
+      }
+    },
+    {
+      "a": 7,
+      "b": 7,
+      "d": 3,
+      "distribution": {
+        "0": 1
+      }
+    }
+  ],
+  "root_cases": [
+    {
+      "c": "1/24576",
+      "d": 2,
+      "root_lower": "4841994434279784198762410787781/12676506002282294014967032053760",
+      "root_upper": "1936797773711913679504964315113/5070602400912917605986812821504"
+    },
+    {
+      "c": "1/221184",
+      "d": 3,
+      "root_lower": "1208092050459693414158855866981/3802951800684688204490109616128",
+      "root_upper": "12080920504596934141588558669817/38029518006846882044901096161280"
+    },
+    {
+      "c": "1/301989888",
+      "d": 8,
+      "root_lower": "19100723965468034748467259363029/101412048018258352119736256430080",
+      "root_upper": "1193795247841752171779203710191/6338253001141147007483516026880"
+    },
+    {
+      "c": "1/1168231104512",
+      "d": 16,
+      "root_lower": "12456759333877509313196654200589/101412048018258352119736256430080",
+      "root_upper": "24913518667755018626393308401237/202824096036516704239472512860160"
+    },
+    {
+      "c": "1/1188950301625810944",
+      "d": 32,
+      "root_lower": "3904274935462424307445693663999/50706024009129176059868128215040",
+      "root_upper": "6246839896739878891913109862423/81129638414606681695789005144064"
+    }
+  ],
+  "status": "EXACT_ALL_CONTROLS_PASSED",
+  "total": 280140
+}
