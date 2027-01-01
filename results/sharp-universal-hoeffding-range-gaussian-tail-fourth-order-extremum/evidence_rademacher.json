@@ -1,0 +1,289 @@
+{
+  "biases": 1209,
+  "checks": {
+    "finite_exponential_interval_width": 11,
+    "finite_exponential_remainder_ratio": 11,
+    "finite_fourth_residual_not_grossly_wrong": 11,
+    "finite_mills_positive_bracket": 11,
+    "finite_positive_sqrt_bracket": 11,
+    "formal_series_inverse": 2,
+    "geometric_majorant_coefficients": 1,
+    "independent_binomial_count": 33,
+    "independent_binomial_full_sum": 1,
+    "large_argument_deficit": 2501,
+    "literal_binomial_count_recurrence": 109265,
+    "literal_binomial_last_cell": 11,
+    "literal_binomial_total_range": 11,
+    "logcosh_defect_coefficients": 1,
+    "machin_exact_tangent_identity": 1,
+    "machin_pi_bracket": 1,
+    "mills_coefficients": 1,
+    "phase_anchor_distance": 608,
+    "phase_existence": 608,
+    "phase_first_physical_lattice_point": 608,
+    "phase_first_strict_crossing": 608,
+    "phase_integer_lift_identity": 608,
+    "phase_length_scale": 608,
+    "phase_parity_and_bounds": 608,
+    "phase_positive_bounded_increment": 7414,
+    "phase_rationalized_surplus_bound": 608,
+    "phase_slope_distance": 608,
+    "phase_strict_surplus": 608,
+    "phase_total_increase": 608,
+    "quadratic_complete_square": 3725,
+    "ratio_interval_width": 11,
+    "sharp_fourth_order_coefficients": 1,
+    "sine_chord_algebra": 88944,
+    "square_weights": 3900,
+    "tanh_coefficients": 1,
+    "tilted_absolute_third": 6045,
+    "tilted_center": 6045,
+    "tilted_fourth": 6045,
+    "tilted_probability": 6045,
+    "tilted_signed_third": 6045,
+    "tilted_variance": 6045,
+    "weighted_cauchy": 3900,
+    "weighted_moment_deficit": 5000,
+    "weighted_positive_part_jensen": 31200
+  },
+  "finite_actual_binomial_witnesses": [
+    {
+      "first_unnormalized_strict_value": 46,
+      "n": 132,
+      "phase_residual": "1/4",
+      "plus_count": 89,
+      "tail_numerator_bits": 118,
+      "tail_numerator_sha256": "80f5ad97549fc4142b1bf77c4f98273823989d8c21494354949f6c7c1efdcba5",
+      "tail_ratio_interval": [
+        "1.214104534611",
+        "1.214747866544"
+      ],
+      "x": "4/1",
+      "x4_residual_interval": [
+        "6.810760",
+        "6.975454"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 108,
+      "n": 466,
+      "phase_residual": "14/25",
+      "plus_count": 287,
+      "tail_numerator_bits": 445,
+      "tail_numerator_sha256": "31ddad95357546f6aeb9bbe50c8684a322b2ca90b67b015baf510203874c9770",
+      "tail_ratio_interval": [
+        "1.120722931509",
+        "1.120729099346"
+      ],
+      "x": "5/1",
+      "x4_residual_interval": [
+        "0.451832",
+        "0.455688"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 226,
+      "n": 1418,
+      "phase_residual": "7/9",
+      "plus_count": 822,
+      "tail_numerator_bits": 1389,
+      "tail_numerator_sha256": "27df6644f0affa41c3b0b3cc78d9c9cccd5d7a0ffca4119d0b22b8eaf2eab692",
+      "tail_ratio_interval": [
+        "1.080690787157",
+        "1.080690811656"
+      ],
+      "x": "6/1",
+      "x4_residual_interval": [
+        "-3.424740",
+        "-3.424708"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 402,
+      "n": 3298,
+      "phase_residual": "2/49",
+      "plus_count": 1850,
+      "tail_numerator_bits": 3259,
+      "tail_numerator_sha256": "4eba02e611996598c621802462f71b4327906d73af5092f832479f8ad9bf8de0",
+      "tail_ratio_interval": [
+        "1.065531793477",
+        "1.065531793514"
+      ],
+      "x": "7/1",
+      "x4_residual_interval": [
+        "10.341836",
+        "10.341837"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 684,
+      "n": 7310,
+      "phase_residual": "1/4",
+      "plus_count": 3997,
+      "tail_numerator_bits": 7260,
+      "tail_numerator_sha256": "c01935338a01f7cf4187b5fa2474bb4344fba66faa9dcc5adc80e1c68b3904bd",
+      "tail_ratio_interval": [
+        "1.048390784985",
+        "1.048390784986"
+      ],
+      "x": "8/1",
+      "x4_residual_interval": [
+        "6.208655",
+        "6.208656"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 880,
+      "n": 10718,
+      "phase_residual": "98/289",
+      "plus_count": 5799,
+      "tail_numerator_bits": 10662,
+      "tail_numerator_sha256": "04127e661baf48cd6115836d5d94d09789b37b380507e821e35eedf6d7292df6",
+      "tail_ratio_interval": [
+        "1.042389534976",
+        "1.042389534977"
+      ],
+      "x": "17/2",
+      "x4_residual_interval": [
+        "4.526021",
+        "4.526022"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 1100,
+      "n": 14938,
+      "phase_residual": "22/81",
+      "plus_count": 8019,
+      "tail_numerator_bits": 14876,
+      "tail_numerator_sha256": "67357a315db2b54517118175cda367621241aa6c20849701de61a277c32e939b",
+      "tail_ratio_interval": [
+        "1.037915550709",
+        "1.037915550710"
+      ],
+      "x": "9/1",
+      "x4_residual_interval": [
+        "5.763928",
+        "5.763929"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 1662,
+      "n": 27622,
+      "phase_residual": "11/25",
+      "plus_count": 14642,
+      "tail_numerator_bits": 27546,
+      "tail_numerator_sha256": "e10cdc9695b3a777f927f20adca5e001788afbbeb18a410068f1eaabe994a77b",
+      "tail_ratio_interval": [
+        "1.030253557682",
+        "1.030253557683"
+      ],
+      "x": "10/1",
+      "x4_residual_interval": [
+        "2.535576",
+        "2.535577"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 1852,
+      "n": 32646,
+      "phase_residual": "538/1681",
+      "plus_count": 17249,
+      "tail_numerator_bits": 32566,
+      "tail_numerator_sha256": "2db119271f93c80959940fb3636c5c3ad6e322dd1448ee9e096b955f653b6946",
+      "tail_ratio_interval": [
+        "1.028992367656",
+        "1.028992367657"
+      ],
+      "x": "41/4",
+      "x4_residual_interval": [
+        "4.833991",
+        "4.833992"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 2436,
+      "n": 49042,
+      "phase_residual": "14/121",
+      "plus_count": 25739,
+      "tail_numerator_bits": 48950,
+      "tail_numerator_sha256": "db52c030928a9b7d23e2ee4205cbe4f9dd73db92683b65ef9bcb1b06201c1dba",
+      "tail_ratio_interval": [
+        "1.025381237465",
+        "1.025381237466"
+      ],
+      "x": "11/1",
+      "x4_residual_interval": [
+        "8.606697",
+        "8.606698"
+      ]
+    },
+    {
+      "first_unnormalized_strict_value": 3474,
+      "n": 83810,
+      "phase_residual": "1/4",
+      "plus_count": 43642,
+      "tail_numerator_bits": 83702,
+      "tail_numerator_sha256": "302bf578f2d1beb997dc354620f467eea651dfea073d78295230cd96b09231cd",
+      "tail_ratio_interval": [
+        "1.021127091692",
+        "1.021127091693"
+      ],
+      "x": "12/1",
+      "x4_residual_interval": [
+        "6.091373",
+        "6.091374"
+      ]
+    }
+  ],
+  "formal_log_fourth_coefficient": "6/1",
+  "formal_ratio_fourth_coefficient": "21/2",
+  "hinge_profiles": 3900,
+  "note": "Finite exact proof controls only; no numerical performance claim or proof by experiments.",
+  "phase_max_exact_x_times_r": "5089/850",
+  "phase_thresholds": 597,
+  "selected_phase_rows": [
+    {
+      "n": 132,
+      "r": "1/4",
+      "s": 46,
+      "x": "4/1"
+    },
+    {
+      "n": 7310,
+      "r": "1/4",
+      "s": 684,
+      "x": "8/1"
+    },
+    {
+      "n": 83810,
+      "r": "1/4",
+      "s": 3474,
+      "x": "12/1"
+    },
+    {
+      "n": 464442,
+      "r": "1/4",
+      "s": 10904,
+      "x": "16/1"
+    },
+    {
+      "n": 1772892,
+      "r": "1/4",
+      "s": 26630,
+      "x": "20/1"
+    },
+    {
+      "n": 27772695788,
+      "r": "41/2500",
+      "s": 16665142,
+      "x": "100/1"
+    },
+    {
+      "n": 27777722694249530,
+      "r": "79/15625",
+      "s": 166666501416,
+      "x": "1000/1"
+    }
+  ],
+  "total_exact_checks": 298938
+}
