@@ -1,0 +1,181 @@
+{
+  "checks": {
+    "all_avoid_present": 1470,
+    "avoid_P_type": 2520,
+    "configuration_intersection_visits": 35518,
+    "double_R_contains_S": 3780,
+    "equal_degree_exact_weights": 90,
+    "intersection_capacity_product": 1668,
+    "labeled_complete_system_count": 1,
+    "ledger_feasibility": 196830,
+    "ledger_lower": 1377810,
+    "ledger_upper": 1377810,
+    "line_point_degree": 210,
+    "line_weight_identity": 459270,
+    "literal_distinct_members": 12,
+    "literal_line_system_present": 1,
+    "literal_member_sizes": 12,
+    "literal_pair_intersection": 321048,
+    "literal_point_degree": 162,
+    "literal_total": 12,
+    "lower_binomial_factor": 834,
+    "lower_binomial_factor_bound": 834,
+    "near_threshold_actual_core_max": 8,
+    "near_threshold_actual_ratio_strict": 8,
+    "near_threshold_actual_size_strict": 8,
+    "nonline_triple_misses_line": 840,
+    "one_S_residual_degree": 7560,
+    "outside_degree_binomial_upper": 834,
+    "outside_degree_sum": 834,
+    "overlap_two_labels": 210,
+    "rational_log_bracket": 1,
+    "residual_binomial_ratio": 834,
+    "single_intersection_partial": 3216,
+    "small_trace_misses_line": 870,
+    "support_anchor_patterns": 126,
+    "support_forbidden_extra_point_bundles": 1800,
+    "three_S_no_double_R": 210,
+    "two_S_z_cross_incidence": 5040,
+    "two_S_z_type": 2520,
+    "uniform_capacity_lower": 1668,
+    "uniform_capacity_upper": 1668,
+    "unique_pair_owner": 630,
+    "weighted_degree_sum": 65610
+  },
+  "histogram": {
+    "0": 1,
+    "1": 35,
+    "2": 315,
+    "3": 945,
+    "4": 1050,
+    "5": 630,
+    "6": 210,
+    "7": 30
+  },
+  "large_strict_counterexamples": [
+    {
+      "floor_outside_to_core_times_million": 19809,
+      "floor_size_ratio_times_million": 1096689,
+      "k": 128,
+      "linear_offset": 100,
+      "n": 93485
+    },
+    {
+      "floor_outside_to_core_times_million": 9867,
+      "floor_size_ratio_times_million": 1045518,
+      "k": 256,
+      "linear_offset": 100,
+      "n": 399542
+    },
+    {
+      "floor_outside_to_core_times_million": 4925,
+      "floor_size_ratio_times_million": 1022112,
+      "k": 512,
+      "linear_offset": 100,
+      "n": 1649369
+    },
+    {
+      "floor_outside_to_core_times_million": 2519,
+      "floor_size_ratio_times_million": 1011166,
+      "k": 1000,
+      "linear_offset": 100,
+      "n": 6387159
+    },
+    {
+      "floor_outside_to_core_times_million": 2460,
+      "floor_size_ratio_times_million": 1010901,
+      "k": 1024,
+      "linear_offset": 100,
+      "n": 6699879
+    },
+    {
+      "floor_outside_to_core_times_million": 1640,
+      "floor_size_ratio_times_million": 1007233,
+      "k": 1536,
+      "linear_offset": 100,
+      "n": 15151528
+    },
+    {
+      "floor_outside_to_core_times_million": 1229,
+      "floor_size_ratio_times_million": 1005412,
+      "k": 2048,
+      "linear_offset": 100,
+      "n": 27004317
+    },
+    {
+      "floor_outside_to_core_times_million": 819,
+      "floor_size_ratio_times_million": 1003600,
+      "k": 3072,
+      "linear_offset": 100,
+      "n": 60913314
+    }
+  ],
+  "leading_constant_rational_bracket": [
+    "6487159194630882/10^15",
+    "6487159194630883/10^15"
+  ],
+  "literal_cases": [
+    [
+      4,
+      11,
+      29
+    ],
+    [
+      4,
+      12,
+      29
+    ],
+    [
+      4,
+      13,
+      29
+    ],
+    [
+      4,
+      14,
+      29
+    ],
+    [
+      5,
+      12,
+      71
+    ],
+    [
+      5,
+      13,
+      106
+    ],
+    [
+      5,
+      14,
+      141
+    ],
+    [
+      5,
+      15,
+      176
+    ],
+    [
+      6,
+      13,
+      141
+    ],
+    [
+      6,
+      14,
+      246
+    ],
+    [
+      6,
+      15,
+      393
+    ],
+    [
+      6,
+      16,
+      582
+    ]
+  ],
+  "schema": 1,
+  "total_controls": 3874387
+}
