@@ -1,0 +1,302 @@
+{
+  "checks": {
+    "bipartite_row_order_checks": 4008,
+    "facet_visits": 7826,
+    "final_edge_triangle_checks": 1568550,
+    "graph_order_trials": 50706,
+    "literal_facet_pair_checks": 3471,
+    "prism_all_subset_flag_checks": 17408,
+    "prism_literal_pair_checks": 26670,
+    "prism_ridge_incidence_visits": 1052684,
+    "six_cycle_all_orders": 43200,
+    "six_cycle_peak_orders": 5760,
+    "small_forest_all_orders": 145,
+    "small_girth_at_least_six": 3330,
+    "small_input_masks": 33866,
+    "small_literal_facet_instances": 4,
+    "subdivision_steps": 290492,
+    "support_new_aux_edge_checks": 973305
+  },
+  "examples": {
+    "capped_cycle6_sphere_2": {
+      "base_vertices": 18,
+      "dimension_parameter": 7,
+      "facet_count": 1544,
+      "independence_upper_bound": 4,
+      "layers": 2,
+      "ridge_count": 5404,
+      "vertices": 38
+    },
+    "capped_cycle6_sphere_3": {
+      "base_vertices": 18,
+      "dimension_parameter": 7,
+      "facet_count": 2702,
+      "independence_upper_bound": 6,
+      "layers": 3,
+      "ridge_count": 9457,
+      "vertices": 56
+    },
+    "capped_cycle6_sphere_4": {
+      "base_vertices": 18,
+      "dimension_parameter": 7,
+      "facet_count": 3860,
+      "independence_upper_bound": 8,
+      "layers": 4,
+      "ridge_count": 13510,
+      "vertices": 74
+    },
+    "capped_cycle6_sphere_5": {
+      "base_vertices": 18,
+      "dimension_parameter": 7,
+      "facet_count": 5018,
+      "independence_upper_bound": 10,
+      "layers": 5,
+      "ridge_count": 17563,
+      "vertices": 92
+    },
+    "capped_square_2": {
+      "base_vertices": 4,
+      "dimension_parameter": 3,
+      "facet_count": 16,
+      "independence_upper_bound": 4,
+      "layers": 2,
+      "ridge_count": 24,
+      "vertices": 10
+    },
+    "capped_square_3": {
+      "base_vertices": 4,
+      "dimension_parameter": 3,
+      "facet_count": 24,
+      "independence_upper_bound": 6,
+      "layers": 3,
+      "ridge_count": 36,
+      "vertices": 14
+    },
+    "capped_theta_sphere_2": {
+      "base_vertices": 25,
+      "dimension_parameter": 9,
+      "facet_count": 12130,
+      "independence_upper_bound": 4,
+      "layers": 2,
+      "ridge_count": 54585,
+      "vertices": 52
+    },
+    "capped_theta_sphere_3": {
+      "base_vertices": 25,
+      "dimension_parameter": 9,
+      "facet_count": 21834,
+      "independence_upper_bound": 6,
+      "layers": 3,
+      "ridge_count": 98253,
+      "vertices": 77
+    },
+    "capped_theta_sphere_4": {
+      "base_vertices": 25,
+      "dimension_parameter": 9,
+      "facet_count": 31538,
+      "independence_upper_bound": 8,
+      "layers": 4,
+      "ridge_count": 141921,
+      "vertices": 102
+    },
+    "capped_theta_sphere_5": {
+      "base_vertices": 25,
+      "dimension_parameter": 9,
+      "facet_count": 41242,
+      "independence_upper_bound": 10,
+      "layers": 5,
+      "ridge_count": 185589,
+      "vertices": 127
+    },
+    "cycle6": {
+      "complement_edges": 31,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 6,
+      "facets": 193,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 6,
+      "triangle_free_complement": true,
+      "vertices": 18
+    },
+    "subdivided_complete_graph_10": {
+      "complement_edges": 850,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 55,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 90,
+      "triangle_free_complement": true,
+      "vertices": 200
+    },
+    "subdivided_complete_graph_11": {
+      "complement_edges": 1111,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 66,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 110,
+      "triangle_free_complement": true,
+      "vertices": 242
+    },
+    "subdivided_complete_graph_12": {
+      "complement_edges": 1420,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 78,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 132,
+      "triangle_free_complement": true,
+      "vertices": 288
+    },
+    "subdivided_complete_graph_13": {
+      "complement_edges": 1781,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 91,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 156,
+      "triangle_free_complement": true,
+      "vertices": 338
+    },
+    "subdivided_complete_graph_14": {
+      "complement_edges": 2198,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 105,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 182,
+      "triangle_free_complement": true,
+      "vertices": 392
+    },
+    "subdivided_complete_graph_15": {
+      "complement_edges": 2675,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 120,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 210,
+      "triangle_free_complement": true,
+      "vertices": 450
+    },
+    "subdivided_complete_graph_16": {
+      "complement_edges": 3216,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 136,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 240,
+      "triangle_free_complement": true,
+      "vertices": 512
+    },
+    "subdivided_complete_graph_17": {
+      "complement_edges": 3825,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 153,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 272,
+      "triangle_free_complement": true,
+      "vertices": 578
+    },
+    "subdivided_complete_graph_18": {
+      "complement_edges": 4506,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 171,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 306,
+      "triangle_free_complement": true,
+      "vertices": 648
+    },
+    "subdivided_complete_graph_19": {
+      "complement_edges": 5263,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 190,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 342,
+      "triangle_free_complement": true,
+      "vertices": 722
+    },
+    "subdivided_complete_graph_3": {
+      "complement_edges": 31,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 6,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 6,
+      "triangle_free_complement": true,
+      "vertices": 18
+    },
+    "subdivided_complete_graph_4": {
+      "complement_edges": 68,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 10,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 12,
+      "triangle_free_complement": true,
+      "vertices": 32
+    },
+    "subdivided_complete_graph_5": {
+      "complement_edges": 125,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 15,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 20,
+      "triangle_free_complement": true,
+      "vertices": 50
+    },
+    "subdivided_complete_graph_6": {
+      "complement_edges": 206,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 21,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 30,
+      "triangle_free_complement": true,
+      "vertices": 72
+    },
+    "subdivided_complete_graph_7": {
+      "complement_edges": 315,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 28,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 42,
+      "triangle_free_complement": true,
+      "vertices": 98
+    },
+    "subdivided_complete_graph_8": {
+      "complement_edges": 456,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 36,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 56,
+      "triangle_free_complement": true,
+      "vertices": 128
+    },
+    "subdivided_complete_graph_9": {
+      "complement_edges": 633,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 45,
+      "facets": null,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 72,
+      "triangle_free_complement": true,
+      "vertices": 162
+    },
+    "theta_3_3_3": {
+      "complement_edges": 50,
+      "conjectured_minimum": 3,
+      "dimension_parameter": 8,
+      "facets": 1213,
+      "maximum_independent_set_size_of_sphere_graph": 2,
+      "subdivisions": 9,
+      "triangle_free_complement": true,
+      "vertices": 25
+    }
+  }
+}
