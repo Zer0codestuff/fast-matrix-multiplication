@@ -1,0 +1,34 @@
+{
+  "controls": {
+    "actual_boundary_ramp_jacobian": 7347,
+    "actual_flux_energy": 2532,
+    "actual_truncated_ramp_power_bounds": 237,
+    "beta_physical_binomial_integral": 78,
+    "endpoint_lower_certificate": 2532,
+    "explicit_conjugacy_threshold": 4,
+    "linear_profile_exact": 84,
+    "literal_arc_segment_integral": 15492,
+    "literal_level_width_energy": 10128,
+    "literal_ramp_energy_antiderivative": 237,
+    "literal_running_max_domination": 3004,
+    "physical_large_endpoint_profiles": 168,
+    "running_max_physical_objectives": 3798,
+    "sharp_power_profile_energy": 84,
+    "small_profile_literal_B": 79,
+    "small_profile_literal_scaled_D": 79,
+    "small_profile_rational_lower": 79,
+    "uniform_upper_certificate": 2532
+  },
+  "exact_floors_10000_times_square_of_normalized_profile_quotient": {
+    "16_linear": 10460,
+    "16_sharp": 11583,
+    "256_linear": 12572,
+    "256_sharp": 18071,
+    "512_linear": 12651,
+    "512_sharp": 18388,
+    "64_linear": 12107,
+    "64_sharp": 16400
+  },
+  "status": "all exact controls passed",
+  "total": 48494
+}
