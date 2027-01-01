@@ -1,0 +1,21 @@
+# Independent release review
+
+**Conservative importance: 8.5/10.** Pure scalar probability theorem; no actual sampling, numerical optimization, GPU/LLM or measured performance claim. The proof resolves the full strictly positive-order range of the forward Hölder question, with the exact sharp constant and a realizing distribution. It does not settle the negative-order regime or classify all equality cases. No inflated 9.5/10 or 10/10 claim.
+
+## Statement and primary comparison
+
+For every nondegenerate centered real log-concave law and all 0 < p < q < infinity, the centered uniform interval maximizes the Lp/Lq ratio, attaining the factor (q+1)^(1/q)/(p+1)^(1/p). The statement is exactly the positive-order conjectural case in Melbourne–Roysdon–Tang–Tkocz, J. London Math. Soc. 2026, [Section 3.2](https://arxiv.org/html/2505.00944v2), [DOI](https://doi.org/10.1112/jlms.70461). The paper credits the even-unimodal case; its main results are reverse inequalities. Independent searches for the positive-order forward inequality, the uniform extremizer, and recent solutions in January 2027 did not identify an equal result. Recent work on sharp reverse Hölder constants and entropy of log-concave distributions is a different optimization direction; this is not a claim that either is new.
+
+## Independent proof and exact certificate checks
+
+Full source Sections 2–4 read and checked. The cited Fradelizi–Guédon [Theorem 2, p. 330](https://perso.math.u-pem.fr/guedon.olivier/Articles/02/Fradelizi-Guedon.pdf#page=4) is a constrained maximization of a convex upper-semicontinuous functional with one linear constraint, attained at a feasible point mass or a log-affine segment with zero constraint integral when s=0. The mean penalty leaves the alleged centered violation unchanged and excludes point masses as the penalty grows, including the p,q<1 regime. Truncation and recentering preserve log-concavity and converge in all fixed positive moments.
+
+For each normalized exponential needle, the absolute-radius density, boundary atoms, signed integration by parts and determinant expansion agree term by term. The positive tilted mass and its log-coordinate second moment increase with u; the negative moments decrease. The convexity bound on sinh and Gamma integrals give precisely n0,n1,n2. Positivity of the upward quadratic at a lower s and r establishes the Mellin log-convexity and the required secant inequality uniformly for every positive p,q.
+
+Independently checked the endpoint estimates: the b >= a/(1-2a/3) inequality follows by derivative comparison with denominator 1-a+4a^3/27; the continuous-to-atomic mass bound and small-length rational margin are valid. For L>=7, a>0.99,b>=6; the P0 bounds and the lower integral on [1,6] imply the stated W margin. The finite tail lower sum uses the decreasing t exp(-t) and increasing log^2(t) on this interval.
+
+The middle argument is an exact covering certificate, not a grid of point samples. Monotonic endpoints bound the whole a,b range. Each lower quadrature term uses positive factors v, exp(-w), and log(v/a1)^2, and the interval [a1,b0] lies inside the literal integration interval for every parameter in the cell. The exponential series upper tail is smaller than the final included term for inputs <=7; reciprocals and positive atanh-series terms are rounded in the certified direction. Verified sign and direction of the lower P0, upper P0, lower P2, lower W, upper n_j, lower D, and lower squared-margin operations, including positive denominators and D before squaring.
+
+Author source SHA256SUMS c1b9fd3b1337dfa5d4edc5ad62f96ddb261a08c33e1a6b4bb37707f29c19c06b; all four file SHA256 checks PASS. Independent default Python 3 -B execution with pipefail compared directly against the original evidence.json and was BYTE_IDENTICAL. 1,212 closed middle intervals, 77,568 literal middle quadrature subcells, 500 tail quadrature subcells, rational endpoint guards. Minimum D=33462232487399321, minimum squared margin=11087576822554, scale 10^20; certified tail integral lower 56372146191082988798 at that scale. No floating-point operation is used by the checker. The source and its evidence remain unchanged.
+
+This is mathematical verification and a current priority screen, not peer review or a claim of mechanized Lean verification.
