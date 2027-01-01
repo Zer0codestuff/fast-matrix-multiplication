@@ -1,0 +1,6 @@
+import H4FewResponderNine
+import H4FewResponderCode
+
+set_option pp.fullNames true
+#print axioms M3Integration.symbolic_h4_at_most_nine_impossible
+#print axioms M3Integration.symbolic_h4_moment_code_nonzero

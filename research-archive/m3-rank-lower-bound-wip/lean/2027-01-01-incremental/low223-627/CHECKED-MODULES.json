@@ -1,0 +1,384 @@
+{
+  "scope": "Complete local [6,29,27] physical terminal.",
+  "verification": "Previous incremental kernel-checked source/object receipt; not an archive replay. Object binaries and logs intentionally not distributed.",
+  "modules": [
+    {
+      "module": "AxisDummy627",
+      "source_sha256": "678b4ec391bbd50ab84730634c56aff36b59fa16f1e16ccee5917cc807767ad0",
+      "checked_object_sha256": "8db0e1bcd0a4beff6388249115655175ab52e975024871e1a88becd76abbe38b",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "AxisGauge627",
+      "source_sha256": "3f707ee504252b41d98ca0a74783172a42139b49cb029d6b76f1afa4c47f9ba4",
+      "checked_object_sha256": "9bf96c7d6a3d1d096db92a5c8db89e5faa789d017383b28721ace16f816014a3",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "AxisSupport627",
+      "source_sha256": "ed83f40cf2f4677bf8b92810faf3acb37cc942f14fac00d464212ce7e011bb10",
+      "checked_object_sha256": "834f2dfda2f33642c0a1c631f2b8ffdd0be5f7acdf8b66549089c9df551e538f",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "Chart627Core",
+      "source_sha256": "1653e422c6839eb3b342a9c7ab44082f6ac0392bb1d088417c988515b299608c",
+      "checked_object_sha256": "087a9c58739cfcb37c4a44117c77c969d9b4df51bd21d91f3ffdc0f0f4ad8b0a",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ChartFrames627",
+      "source_sha256": "43afade81f5beeae28b97b18f309a1a5b01ef20e79f1c4ad576fde2eb6149192",
+      "checked_object_sha256": "46fcb27f3f3fdd29fcd75a1d500036ec970ca80a1dbe379c87cfb9bb751598da",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ChartNormalize627",
+      "source_sha256": "2faeebaded1244f1701944f271e127d5872f468c060a22530e531b180d9cbf9f",
+      "checked_object_sha256": "32145d448766794fab6a2f243f60e6a3ecd58bff67c5a024489285cd0d8ec4b3",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ChartScales627",
+      "source_sha256": "c073e24ed6f8a96cf89ece6cc3e57921fa257f08c2971fc9d3822a521fb14cbe",
+      "checked_object_sha256": "dd5cb13e66eecdf615976a189200b41101c47ac37a5990d81886f2a0c4bfa844",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ChartWeights627",
+      "source_sha256": "90a0ee4757a2d1b8b63c6117d79c14cdfc3f4417857fcc15151fc63a1770ef0f",
+      "checked_object_sha256": "dc798d8d9248ae26bc834c125163087835d698f99ddc6de394690c79c706d1c8",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "CrossScales627",
+      "source_sha256": "9f8b15ea0c80e334b0a7d63f6c9a389baf99fed49b2d724a1f394a55b28be2fd",
+      "checked_object_sha256": "37be42f91780274882365b6f610b9132ae01a7a1a95ab8164c2551191b5e79be",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "E627FinalPack01",
+      "source_sha256": "1e969cb520aec70f8a3d2c5e010272d2f17580a1eac5518ea39c209ba327df8b",
+      "checked_object_sha256": "f688b8041a359b580ef672137e235b7c80e67c5ca9508daad1a800988e5af0ca",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "E627FinalPack02",
+      "source_sha256": "9fca5ab0bf77a30156bd50407571dc5443ee20acf1973858309897b034d15377",
+      "checked_object_sha256": "d0c741228aaba7193166b73b8a09f347f45d0e883598f46a56fcbd6284a10a4a",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "E627FinalPack03",
+      "source_sha256": "5f2cbf10419ad0d08170eda0d582ab92149210e1ee7c44bd255c19dc323a40ac",
+      "checked_object_sha256": "1ad4440cd111b237aa9236cb18b5758295beb44b2fac648e234dd02480db073f",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "E627FinalPack04",
+      "source_sha256": "889ceda3361c7062cc495d5393c2c5c0a47243e9c018e2b4e4b47bcce3c00b7c",
+      "checked_object_sha256": "4efde56aa31d817740bd7e194bfa717e554df8ded49ec8316183c346750c672f",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "FiveChart627",
+      "source_sha256": "b36babcd38ad07c8caa9c79faefe990713f5cf3a330b78a0f64005e22125fed6",
+      "checked_object_sha256": "0d03b7a55f64ed6d5a06be330043d1d543f6eaf80e3ef6782db6bdc4a5b4e143",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "FiveProbe627",
+      "source_sha256": "bca731f9c63d5b10adee0c2d3863ece1fc87fd138ee4ebcaf8d137fe5b6267de",
+      "checked_object_sha256": "dfd915b6070feb86400a6d6cf7187dceb513bc15680367bd005e5c727612cd83",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "FourTestsThreeColumns627",
+      "source_sha256": "33f32035c32177fcdf9ea4c57b1e29d5ff3d377169912c9e8bdf0d189678c638",
+      "checked_object_sha256": "8e4131d85e82092f1eccbbbe45de236fd120b95b4c62f72ff3d36c716c21b81e",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "FullUnknownU627",
+      "source_sha256": "ef18b98bc06589b5d85ddd3babfd62d684280c2f409838d6b59ee6f4b7a3b821",
+      "checked_object_sha256": "c8808933f574c5489c9ac153fad4f9e31c9240d602f69731757621051613a666",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "FullUnknownV627",
+      "source_sha256": "6fcb15cff12d79cb2f9584845d097d1ab71b82994fd205542835f946231ee8b9",
+      "checked_object_sha256": "3e057f46fbfc5afc8d80a0a4c9dcc4e808243add89e87b18e1ad40db551a64c5",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "FullUnknownW627",
+      "source_sha256": "55ea441d6631a6e70eab1ab4da78c322800fbdf4dd82ef0b7ac8fbd9d543f957",
+      "checked_object_sha256": "e2129a151b79d2b363286c5cd28b8671c4c5a45e0546ec705f1f74bd7455597e",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "Labeling627",
+      "source_sha256": "51958815be40972f627b3ebde73a02d057b57584dda35c648a5fbd45b20a0f64",
+      "checked_object_sha256": "7b577fb7316e12e8bb40820ce01ab4467e74c35a77deaa4eedb43241935b8518",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "Labeling627Reindex",
+      "source_sha256": "ff9874f450bfb3ccd8bf6926e21075f481d81c53c33927d600ce7107a649642f",
+      "checked_object_sha256": "5f7c336c741e823daafaa0edf7def1bca8afc32a8b743662c2b7d82eac975942",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "MixedBankIntersection627",
+      "source_sha256": "56b3b7013cb2ff4fb6d9d7ff829322f036f3f5cb639f072f849a8c081ca22690",
+      "checked_object_sha256": "baaf4c9fb261c4d62c230040b31060167e4b86b26580c266193739191b9bface",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "MixedRelationLift627",
+      "source_sha256": "b53dab33f5e8df41dc0e8719010b6258a76f7aa8a48e577935e96af1ed37c7bc",
+      "checked_object_sha256": "81932afe406db9719b375123abe96cddd385f9e8d5282af0e4160e3f8d8d6853",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "NativeProbe627",
+      "source_sha256": "09b9a1f233e2954df8057ed0efa31fa3b44c15738a13848f5ce46d943e790a9c",
+      "checked_object_sha256": "bc68ade05c121588a6c2f9e0d6b4bd1567f6f8fc498bb31a309548ca7f40daf3",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "NormalShape627",
+      "source_sha256": "216ba473e6a67962a6f9115e8d562e713665d6e78905be54d6188c3878da5223",
+      "checked_object_sha256": "e45fe934bc06bf3454346788030ee8155710d511e19e7908e625811478702fae",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "OppositeIncidence627",
+      "source_sha256": "dc1b50c8aeb844f3ca49444364f7f655f8e03e6b582711fb13eda9efb0744366",
+      "checked_object_sha256": "a73222fae7f03a90483ba81b7749499e58a05ec759d3de0318d87ee3d4c51e61",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "PairFiveChart627",
+      "source_sha256": "feac4680d543a6b1e4c08a9f92f19a222a0545483005a14660f155808d1ede84",
+      "checked_object_sha256": "0427a92afdb6396c5c2fbe96b1382f07c812c3c87cbecdd80eeedb179fb2bc1a",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "PairFiveTerminal627",
+      "source_sha256": "df1adddede995bafb063def429185f659e79c611e174e17432264ea6819d986c",
+      "checked_object_sha256": "cd6c8fcfc534b852583336dfdfb5e24fc1710a84ae32a6ef19c285d94abe7dcc",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "PairReciprocity627",
+      "source_sha256": "a7135b6d36c658f72b922feffe401bb78db0e2c4919ceb449985d557966dc9aa",
+      "checked_object_sha256": "ad07b3ad1f61f45d7362488cf38a200dd51ce54b7f3f0be8d0443fa2ef29e31f",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "PlaneChart627",
+      "source_sha256": "13ead2f0d685f03d6ab031ab14f7aea745ec5377b71870515ac43da0f98746b6",
+      "checked_object_sha256": "5ae1f72cac360f1ee3c777329cf6b147e70068e820d3f427f4094874b8c82b96",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "PlaneFiveRelation627",
+      "source_sha256": "eb23da9c9d06517128f182e25e8f810ec662dc2a92e385880ceb61ace527eddd",
+      "checked_object_sha256": "8c115a89cc832a815545a09a0c62a4582b6bd4c964f6b8498443a538a28194f9",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "PlaneFiveSelect627",
+      "source_sha256": "8a227cb4373d384027eb5e0f488d302850c9a09c50201cd67f9db1d09d71f818",
+      "checked_object_sha256": "0ef79d7a67e62eb16ca63e7a472de718223815ae4bc4b4101e21bd44e423f523",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "PlaneIncidence627",
+      "source_sha256": "0d8207353b838a499dc37410922de391afe010e77da3b335c8a6227080bd9b43",
+      "checked_object_sha256": "c7056334f34592329d5232f35a311f1570deaf85bbb70ec954280716058c100a",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ProjectiveChart627",
+      "source_sha256": "7b1e644bb15e61a3b8555fb93c88a4c2d844e174027211dc4218a1f42b43d524",
+      "checked_object_sha256": "387ac00c65b640c0c632acefc77fdb7a7d444d5bca413d1366d48ca508d4f029",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "RawGeometry627",
+      "source_sha256": "e31f3b154920c9f0547618727a68f0a9d244b78542942c1cbd6758c80306fc30",
+      "checked_object_sha256": "2ceb74c2523cf0101e399094bb51ef32e594e92d04ad6fa697b24f7b2da0dabb",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "RawStation627",
+      "source_sha256": "9f9d13a1d33928bae274e4795bb83a05d3d641b45ffc51df46534add3ce42a16",
+      "checked_object_sha256": "fdec2fde52c68488b84aa6d8832f41479a05455d1d4970b34821ce7cdc58bc5b",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ReciprocalAB627",
+      "source_sha256": "621785b8209ec07ebbf772b9fcee8ad67dfeaa557f4cd09ceffc38d14b9833a8",
+      "checked_object_sha256": "43ce24770abc8c38657842cee4b752078397270d5e10f4c9f4493e125e206270",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ReciprocalCorner627",
+      "source_sha256": "4d5a8640062bbcee2da45f0e2495fd14772b6d40644b69f3dc23bb1f0472f324",
+      "checked_object_sha256": "1a35a9e7d4de5803708aa59eb852e33ed5afa88c8c34d668d709f0290814da4a",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenAxisModes627",
+      "source_sha256": "af3b2528ccd36aac5af05edf588bac2c845ae7f0fa0b1dd338ebee6621914032",
+      "checked_object_sha256": "dbfa451637c808d90c8fdb08a5bba670dff6f48997c3b7f25cc771ef6b02c7cd",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenBase627",
+      "source_sha256": "33b061cf2f527e36476b8f0d0845c637930b9d24c211be0e6bf49d65f5b4202b",
+      "checked_object_sha256": "dbc98d4e1601d05624020516fcaf1779e6152aa8907ee8d8321bfd9cf7fd9007",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenConstruct627",
+      "source_sha256": "d6947d3cc40cc4868984cfd6572d698be2eae13d6df2f181f7a897dd6d81fcb7",
+      "checked_object_sha256": "3c7467386273925fb620f4545a1c223fce92a6f649f27443194baeaa64ad181a",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenCovered627",
+      "source_sha256": "0c60a119e668183ee3c83f1fb744cf0f70da6c6141248a1a079650376d4dc131",
+      "checked_object_sha256": "5d688c5703fcbc1e8171bf027d6c7a6e738e3c98c9ce5de10c18cfe4d6147d4d",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenCoveredIntersection627",
+      "source_sha256": "1ed5338fd35bb46ed65fbbedeb2eede0afb3305b9e8c9c309d4649ab8cfa0cfc",
+      "checked_object_sha256": "8c9be43cd28ec02705bde2a72c31bbac5ed72848255d76954509fadd58c885ce",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenCoveredRow627",
+      "source_sha256": "e4397de0a970ae4d5822674780ba839e3bf9701e68898c7d50191e858eb3655e",
+      "checked_object_sha256": "ff01294a606384b16e07dd733b3e452c14d45d2348a88daaa4297c82cb5f0a53",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenCoveredSpan627",
+      "source_sha256": "5ebb7099009263e4252f99a912872f9715c556c7dd92c0bb47bfd40aeeba71a8",
+      "checked_object_sha256": "7666edcbb8d3d6e5d4b72a44d9ce5f231dcf00e7621116e76b266cada83e1444",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenData627",
+      "source_sha256": "45fdd436c963742c00c3f36fa6379ef9bf50c8cd08de8a900a6a7884c8aa005b",
+      "checked_object_sha256": "421d321b89cc092c3f2b0c9425f02f0f5e8ed5b49159283ab6c96f937f3520b7",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenExtraClass627",
+      "source_sha256": "aab190027aa8ac322346fc3ecd3de862933abbec92571f5ebe0b5fdf2e877381",
+      "checked_object_sha256": "b5ea7a201f1c8cd719a7de3f07c5a5ff8fa179e33c3e1a09c110826ee170004f",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenMissingGuard627",
+      "source_sha256": "c5f2c6a377f621d05c6f57345afc02c55799c827f91a6d6b84fd19b988d2a7a5",
+      "checked_object_sha256": "378e2e55e4edfb85aa1c451623d1dbfc823caeebf6bc2fb0400469908f4ff4fa",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenNativeExtra627",
+      "source_sha256": "14f86fc9c1fdaf8d0887bea266386f7eb81f3f642f7d22522f377a09b97d3a8a",
+      "checked_object_sha256": "c0ed61978e86bf442afe96e9d221054be69804682d465b79c3881d5fcce5b325",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenOpposite627",
+      "source_sha256": "1b423d52a02a136f46d642b027c2e540b2005cf8313e950c750b7d1902e0dc04",
+      "checked_object_sha256": "5f4a48124b9b3d29133173aaf9ea5ba6b258560e9a19c98c100ff0634d289972",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenSetCards627",
+      "source_sha256": "9d539550ff6262df7646921ba374aec64c012d22c40756856e2de9c1307507b4",
+      "checked_object_sha256": "c94e71294bab7d08659ca509b87c5a51a023e3b245fa6797b5dc9e0f94d877c0",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SevenSetDefs627",
+      "source_sha256": "b329e6d2cf3826a9a48eafbe4e48b5c9cb3ae629ca827c8bfac072a01ab652d2",
+      "checked_object_sha256": "6c842844af8fe1589c9db9487aa8e9e1fbe8de910f936398d2d352ae9ac113fa",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SingleProbe627",
+      "source_sha256": "fc8c729ef6194d59d94937c398ce948be2678f20ac704e241bbcf497e15441c9",
+      "checked_object_sha256": "c6b06bc7160b2bf9f5d9fa7eda9c9970f67dfaf87b194438c9fab57b9927855d",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SixChart627",
+      "source_sha256": "549e18ec7807aac74c99e7468b135483912292e9579aeb26575f709b5a68570c",
+      "checked_object_sha256": "fbeaa8e2b252b8933e8a339438d2a648985cb8f34a4df9923f3152009321c4a6",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "SixSelector627",
+      "source_sha256": "a5e1c79ecd3610701d8decbcd1982e57736827c6f5162bc6fea311847d895a9c",
+      "checked_object_sha256": "2ee9017ef0c213f46dd86f5949324d9e524afae1c562a8a1faa2071893811125",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "TwoPivotNormalization627",
+      "source_sha256": "f554df8d96f4c891e9120b05453e1cec8335f99e09c72d0bedbd8554af2992f3",
+      "checked_object_sha256": "e4e2fb7b39704e58d67bb7a9ba73cef73d4ab4f2b1215dd489ddb2cd27a5ab4d",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "UProbeBank627",
+      "source_sha256": "e64f2858aba94598c0a33f129f9ae85ab26e41fddc8378e1bfd8b4dac416db62",
+      "checked_object_sha256": "ed1cf4da921635fa0de0e2f86fce7871f4b3c9c6ff855305f27f61252a59f053",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "UProbeEquations627",
+      "source_sha256": "9038c3f12a7853c4e887374de645062693555619a547b6f17eee64651e8a84fa",
+      "checked_object_sha256": "00cd2580204adac7546e0cfc0a8e4864728ad3ec498873a1a8899122754de831",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "UnknownNormal627",
+      "source_sha256": "72ded29b1a226a10f8a25090038fa1e408f44a3f26931e8c7a88bd9f4c8571b5",
+      "checked_object_sha256": "2b3815154d8b7a64f6bfb3b08a9b5b8739c964cbda9e1e4940c1e8df8a75dd58",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "VProbeBank627",
+      "source_sha256": "84a4a93ec9f65a3bb04dd799a80922046cff7865ce69f90262e63220f482659d",
+      "checked_object_sha256": "2776b5b1d861e8ace7edbad575ed9480e3beb765684c3bb0d40e256f59141dc8",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "VProbeEquations627",
+      "source_sha256": "4f7ee787fadae57d7ece9f9936d160c4e606ed1d31e27340788bebfaf855b54d",
+      "checked_object_sha256": "57a67a2236007cab3e431c34b85229207dc2eb98856f9a9df49e1e821624a7a8",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ZeroUtest627",
+      "source_sha256": "50647be3cd06274998b47cae2968f3ae12b72ba168e6654e7ae60feab4d5c5f0",
+      "checked_object_sha256": "5808eb7c81e194b025ba4bfccd528f81e1a9a9dd8428dea532ea24ed759aaec0",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    },
+    {
+      "module": "ZeroVtest627",
+      "source_sha256": "76c12e348b34aed4f0aede86644c4095e123f2e8f9106312bd98aff100601f3f",
+      "checked_object_sha256": "dca527c74dd21c8aecbf08ccf17f390e880de9f95939bc55e857e695fd6e2f21",
+      "prior_receipt_sha256": "33452e6d3449bf4d51ed025ebd4c9f831738e5255a0c5301e14a5286b7ac8b2e"
+    }
+  ]
+}

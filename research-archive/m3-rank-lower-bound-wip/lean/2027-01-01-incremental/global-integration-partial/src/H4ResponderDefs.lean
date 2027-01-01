@@ -1,0 +1,6 @@
+import H4ResponderActive
+import H4CommonBlockTerminal
+import H4PassiveLiteral
+
+set_option pp.fullNames true
+#print axioms M3Integration.symbolic_h4_active_pair

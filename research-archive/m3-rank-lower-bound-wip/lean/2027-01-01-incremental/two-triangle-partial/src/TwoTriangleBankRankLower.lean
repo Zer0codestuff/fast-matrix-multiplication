@@ -1,0 +1,7 @@
+import TwoTriangleRankU
+import TwoTriangleRankV
+import TwoTriangleRankW
+
+#print axioms M3TwoTriangle.ExactTriangleChart.residual_U_rank_lower
+#print axioms M3TwoTriangle.ExactTriangleChart.residual_V_rank_lower
+#print axioms M3TwoTriangle.ExactTriangleChart.residual_W_rank_lower

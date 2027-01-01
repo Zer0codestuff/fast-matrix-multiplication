@@ -1,0 +1,26 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "Low223PhysicalAllChecked": [
+      "Physical223Residual",
+      "Floor21Bridge",
+      "Low223Residual730",
+      "E627FinalPack04",
+      "E630Proof09",
+      "E1430Proof06",
+      "TwinGraphPhysical",
+      "OneMissGraphPhysical"
+    ]
+  },
+  "outside_snapshot": [
+    "E1430Proof06",
+    "E627FinalPack04",
+    "E630Proof09",
+    "Floor21Bridge",
+    "Low223Residual730",
+    "OneMissGraphPhysical",
+    "Physical223Residual",
+    "TwinGraphPhysical"
+  ],
+  "unavailable_project_import_names": []
+}

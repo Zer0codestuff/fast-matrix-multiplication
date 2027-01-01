@@ -1,0 +1,66 @@
+import BR09SparseCase26DataPack
+import BR09LocalEchelonCorePack
+
+
+/- SOURCE R09LocalDAGData26.lean -/
+namespace M3Graph.R09Loc
+open Fast
+set_option maxRecDepth 100000
+def localDAG26:Array LocalEchelonRow:=#[
+⟨[(0,[rawKeyTerm 0 (-1)]),(1,[rawKeyTerm 0 (1)])],[(0,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(1,[rawKeyTerm 0 (-1)]),(32,[rawKeyTerm 0 (1)])],[(1,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(2,[rawKeyTerm 0 (1)]),(3,[rawKeyTerm 0 (-1)])],[(0,[rawKeyTerm 0 (-1)]),(2,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(3,[rawKeyTerm 0 (1)]),(23,[rawKeyTerm 0 (-1)])],[(1,[rawKeyTerm 0 (-1)]),(3,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(4,[rawKeyTerm 0 (-1)]),(7,[rawKeyTerm 0 (-1)])],[(4,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(5,[rawKeyTerm 0 (1)])],[(4,[rawKeyTerm 0 (-1)]),(5,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(6,[rawKeyTerm 0 (-1)]),(45,[rawKeyTerm 0 (1)])],[(4,[rawKeyTerm 0 (1)]),(5,[rawKeyTerm 0 (1)]),(6,[rawKeyTerm 0 (-1)])],[],[],true⟩,
+⟨[(7,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 0 (1)])],[(6,[rawKeyTerm 0 (1)]),(7,[rawKeyTerm 0 (-1)])],[],[],true⟩,
+⟨[(8,[rawKeyTerm 0 (-1)])],[(7,[rawKeyTerm 0 (1)]),(8,[rawKeyTerm 0 (-1)])],[],[],true⟩,
+⟨[(9,[rawKeyTerm 0 (-1)]),(10,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (1)]),(30,[rawKeyTerm 0 (-1)])],[(9,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(10,[rawKeyTerm 0 (-1)]),(26,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(34,[rawKeyTerm 0 (1)])],[(10,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(11,[rawKeyTerm 0 (-1)]),(12,[rawKeyTerm 0 (1)]),(45,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 0 (1)])],[(11,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(12,[rawKeyTerm 0 (-1)]),(15,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 0 (-1)])],[(12,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(13,[rawKeyTerm 0 (1)]),(15,[rawKeyTerm 0 (1)])],[(12,[rawKeyTerm 0 (1)]),(13,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(14,[rawKeyTerm 0 (1)]),(45,[rawKeyTerm 0 (1)])],[(12,[rawKeyTerm 0 (-1)]),(13,[rawKeyTerm 0 (1)]),(14,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(15,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 0 (1)])],[(11,[rawKeyTerm 0 (-1)]),(13,[rawKeyTerm 0 (-1)]),(14,[rawKeyTerm 0 (1)]),(15,[rawKeyTerm 0 (-1)])],[],[],true⟩,
+⟨[(16,[rawKeyTerm 0 (1)]),(18,[rawKeyTerm 0 (1)]),(20,[rawKeyTerm 0 (-1)]),(24,[rawKeyTerm 0 (1)])],[(16,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(17,[rawKeyTerm 0 (1)]),(22,[rawKeyTerm 0 (1)]),(30,[rawKeyTerm 0 (-1)])],[(16,[rawKeyTerm 0 (1)]),(17,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(18,[rawKeyTerm 0 (1)]),(24,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)])],[(17,[rawKeyTerm 0 (1)]),(18,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(19,[rawKeyTerm 0 (1)]),(34,[rawKeyTerm 0 (-1)]),(37,[rawKeyTerm 0 (1)])],[(18,[rawKeyTerm 0 (1)]),(19,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(20,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(40,[rawKeyTerm 0 (-1)])],[(18,[rawKeyTerm 0 (1)]),(20,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(21,[rawKeyTerm 12 (1)]),(29,[rawKeyTerm 0 (-1)]),(52,[rawKeyTerm 0 (-1)])],[(18,[rawKeyTerm 0 (-1)]),(19,[rawKeyTerm 0 (1)]),(20,[rawKeyTerm 0 (1)]),(21,[rawKeyTerm 0 (1)])],[],[(5,1)],false⟩,
+⟨[(22,[rawKeyTerm 0 (1)]),(24,[rawKeyTerm 0 (-1)]),(45,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 0 (-1)])],[(2,[rawKeyTerm 0 (1)]),(22,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(23,[rawKeyTerm 0 (-1)])],[(3,[rawKeyTerm 0 (1)]),(22,[rawKeyTerm 0 (1)]),(23,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(24,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 0 (1)])],[(3,[rawKeyTerm 0 (1)]),(23,[rawKeyTerm 0 (-1)]),(24,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(25,[rawKeyTerm 0 (-1)]),(28,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(30,[rawKeyTerm 0 (1)]),(32,[rawKeyTerm 0 (-1)])],[(0,[rawKeyTerm 0 (-2)]),(2,[rawKeyTerm 0 (-1)]),(9,[rawKeyTerm 0 (-1)]),(23,[rawKeyTerm 0 (1)]),(25,[rawKeyTerm 0 (-1)])],[],[],true⟩,
+⟨[(26,[rawKeyTerm 0 (1)]),(28,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(34,[rawKeyTerm 0 (1)]),(44,[rawKeyTerm 0 (-1)])],[(1,[rawKeyTerm 0 (1)]),(3,[rawKeyTerm 0 (1),rawKeyTerm 6 (1)]),(10,[rawKeyTerm 0 (1)]),(23,[rawKeyTerm 6 (-1)]),(26,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(27,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (1)]),(42,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 0 (1)])],[(3,[rawKeyTerm 0 (-1)]),(18,[rawKeyTerm 0 (-1)]),(23,[rawKeyTerm 0 (1)]),(24,[rawKeyTerm 0 (1)]),(27,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(28,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(44,[rawKeyTerm 0 (-1)])],[(12,[rawKeyTerm 0 (-1)]),(27,[rawKeyTerm 0 (-1)]),(28,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(29,[rawKeyTerm 0 (-1)]),(34,[rawKeyTerm 0 (1)]),(37,[rawKeyTerm 0 (-1)])],[(1,[rawKeyTerm 0 (1)]),(3,[rawKeyTerm 0 (1)]),(18,[rawKeyTerm 0 (1)]),(19,[rawKeyTerm 0 (-1)]),(21,[rawKeyTerm 0 (1)]),(24,[rawKeyTerm 0 (-1)]),(27,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)])],[],[],true⟩,
+⟨[(30,[rawKeyTerm 0 (-1)]),(32,[rawKeyTerm 0 (1)])],[(0,[rawKeyTerm 12 (1)]),(1,[rawKeyTerm 0 (-1),rawKeyTerm 12 (1)]),(3,[rawKeyTerm 0 (-1)]),(24,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (1)]),(30,[rawKeyTerm 0 (-1)])],[(5,1)],[],true⟩,
+⟨[(31,[rawKeyTerm 0 (1)]),(42,[rawKeyTerm 0 (-1)]),(45,[rawKeyTerm 0 (1)])],[(11,[rawKeyTerm 0 (-1)]),(25,[rawKeyTerm 0 (1)]),(27,[rawKeyTerm 0 (1)]),(30,[rawKeyTerm 0 (1)]),(31,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(32,[rawKeyTerm 0 (-1)])],[(3,[rawKeyTerm 0 (-1)]),(17,[rawKeyTerm 0 (1)]),(18,[rawKeyTerm 0 (-1)]),(22,[rawKeyTerm 0 (-1)]),(23,[rawKeyTerm 0 (1)]),(27,[rawKeyTerm 0 (-1)]),(30,[rawKeyTerm 0 (-1)]),(31,[rawKeyTerm 0 (1)]),(32,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(33,[rawKeyTerm 0 (-1)]),(35,[rawKeyTerm 0 (1)]),(45,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 0 (-1)])],[(9,[rawKeyTerm 0 (1)]),(22,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(30,[rawKeyTerm 0 (1)]),(32,[rawKeyTerm 0 (1)]),(33,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(34,[rawKeyTerm 0 (-1)]),(37,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 6 (1)])],[(10,[rawKeyTerm 0 (1)]),(22,[rawKeyTerm 0 (-1)]),(24,[rawKeyTerm 6 (1)]),(26,[rawKeyTerm 0 (-1)]),(28,[rawKeyTerm 0 (1)]),(30,[rawKeyTerm 0 (-1)]),(32,[rawKeyTerm 0 (-1)]),(33,[rawKeyTerm 0 (1)]),(34,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(35,[rawKeyTerm 0 (1)]),(46,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 0 (-1)])],[(10,[rawKeyTerm 0 (-1)]),(24,[rawKeyTerm 0 (-1),rawKeyTerm 6 (-1)]),(26,[rawKeyTerm 0 (1)]),(28,[rawKeyTerm 0 (-1)]),(34,[rawKeyTerm 0 (1)]),(35,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(36,[rawKeyTerm 12 (1)]),(49,[rawKeyTerm 0 (1)]),(50,[rawKeyTerm 0 (-1)])],[(10,[rawKeyTerm 0 (1)]),(24,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (1)]),(35,[rawKeyTerm 0 (1)]),(36,[rawKeyTerm 0 (1)])],[],[(5,1)],false⟩,
+⟨[(37,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 6 (-1)])],[(1,[rawKeyTerm 0 (-2)]),(3,[rawKeyTerm 0 (-1)]),(10,[rawKeyTerm 0 (-1)]),(28,[rawKeyTerm 0 (1)]),(34,[rawKeyTerm 0 (-1)]),(36,[rawKeyTerm 0 (1)]),(37,[rawKeyTerm 0 (-1)])],[],[],true⟩,
+⟨[(38,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 0 (2),rawKeyTerm 6 (2)])],[(7,[rawKeyTerm 0 (1),rawKeyTerm 6 (1)]),(8,[rawKeyTerm 0 (-1)]),(12,[rawKeyTerm 0 (1)]),(15,[rawKeyTerm 0 (1)]),(27,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (1)]),(34,[rawKeyTerm 0 (1)]),(38,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(39,[rawKeyTerm 0 (-1)])],[(4,[rawKeyTerm 0 (1),rawKeyTerm 6 (1)]),(7,[rawKeyTerm 0 (-1),rawKeyTerm 6 (-1)]),(13,[rawKeyTerm 0 (-1)]),(15,[rawKeyTerm 0 (-1)]),(20,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(34,[rawKeyTerm 0 (-1)]),(38,[rawKeyTerm 0 (1)]),(39,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(40,[rawKeyTerm 0 (1)])],[(4,[rawKeyTerm 0 (1),rawKeyTerm 6 (1)]),(5,[rawKeyTerm 0 (1)]),(7,[rawKeyTerm 0 (-1),rawKeyTerm 6 (-1)]),(13,[rawKeyTerm 0 (-1)]),(15,[rawKeyTerm 0 (-1)]),(16,[rawKeyTerm 0 (-1)]),(18,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(34,[rawKeyTerm 0 (-1)]),(38,[rawKeyTerm 0 (1)]),(39,[rawKeyTerm 0 (-1)]),(40,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(41,[rawKeyTerm 0 (-1)]),(47,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 6 (1)])],[(13,[rawKeyTerm 0 (-1)]),(15,[rawKeyTerm 0 (-1)]),(20,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(34,[rawKeyTerm 0 (-1)]),(35,[rawKeyTerm 0 (1)]),(38,[rawKeyTerm 0 (1)]),(41,[rawKeyTerm 0 (1)])],[],[],true⟩,
+⟨[(42,[rawKeyTerm 0 (-1)]),(45,[rawKeyTerm 0 (1)])],[(4,[rawKeyTerm 0 (-1)]),(8,[rawKeyTerm 0 (1)]),(16,[rawKeyTerm 12 (1)]),(18,[rawKeyTerm 12 (-1)]),(20,[rawKeyTerm 0 (-1),rawKeyTerm 12 (1)]),(27,[rawKeyTerm 0 (-1)]),(31,[rawKeyTerm 12 (1)]),(39,[rawKeyTerm 0 (1)]),(40,[rawKeyTerm 12 (1)]),(42,[rawKeyTerm 0 (-1)])],[(5,1)],[],true⟩,
+⟨[(43,[rawKeyTerm 0 (1)]),(45,[rawKeyTerm 0 (-1)])],[(6,[rawKeyTerm 0 (-1)]),(7,[rawKeyTerm 0 (1),rawKeyTerm 6 (1)]),(8,[rawKeyTerm 0 (-1)]),(12,[rawKeyTerm 0 (1)]),(15,[rawKeyTerm 0 (1)]),(27,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (1)]),(31,[rawKeyTerm 0 (-1)]),(34,[rawKeyTerm 0 (1)]),(38,[rawKeyTerm 0 (-1)]),(42,[rawKeyTerm 0 (1)]),(43,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(44,[rawKeyTerm 0 (1)])],[(6,[rawKeyTerm 0 (-1)]),(7,[rawKeyTerm 0 (1)]),(8,[rawKeyTerm 0 (-1)]),(11,[rawKeyTerm 0 (-1)]),(25,[rawKeyTerm 0 (1)]),(27,[rawKeyTerm 0 (2)]),(28,[rawKeyTerm 0 (-1)]),(29,[rawKeyTerm 0 (2)]),(30,[rawKeyTerm 0 (1)]),(31,[rawKeyTerm 0 (-2)]),(34,[rawKeyTerm 0 (2)]),(38,[rawKeyTerm 0 (-1)]),(42,[rawKeyTerm 0 (1)]),(43,[rawKeyTerm 0 (-1)]),(44,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(45,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 6 (1)])],[(13,[rawKeyTerm 0 (-1)]),(14,[rawKeyTerm 0 (1)]),(15,[rawKeyTerm 0 (-1)]),(16,[rawKeyTerm 0 (-1)]),(18,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(33,[rawKeyTerm 0 (1)]),(34,[rawKeyTerm 0 (-1)]),(38,[rawKeyTerm 0 (1)]),(43,[rawKeyTerm 0 (1)]),(45,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(46,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 6 (-1)])],[(4,[rawKeyTerm 0 (1)]),(5,[rawKeyTerm 0 (1)]),(7,[rawKeyTerm 0 (-1)]),(13,[rawKeyTerm 0 (-1)]),(14,[rawKeyTerm 0 (1)]),(15,[rawKeyTerm 0 (-1)]),(16,[rawKeyTerm 0 (-2)]),(18,[rawKeyTerm 0 (2)]),(29,[rawKeyTerm 0 (-2)]),(33,[rawKeyTerm 0 (1)]),(34,[rawKeyTerm 0 (-2)]),(35,[rawKeyTerm 0 (-1)]),(38,[rawKeyTerm 0 (1)]),(39,[rawKeyTerm 0 (-1)]),(40,[rawKeyTerm 0 (-1)]),(43,[rawKeyTerm 0 (1)]),(45,[rawKeyTerm 0 (-1)]),(46,[rawKeyTerm 0 (1)])],[],[],false⟩,
+⟨[(47,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 0 (1),rawKeyTerm 6 (1)])],[(12,[rawKeyTerm 0 (-1)]),(13,[rawKeyTerm 0 (1)]),(15,[rawKeyTerm 0 (1)]),(25,[rawKeyTerm 12 (-1)]),(28,[rawKeyTerm 0 (-1),rawKeyTerm 12 (1)]),(29,[rawKeyTerm 0 (1)]),(30,[rawKeyTerm 12 (-1)]),(33,[rawKeyTerm 12 (-1)]),(34,[rawKeyTerm 0 (1)]),(35,[rawKeyTerm 0 (-1),rawKeyTerm 12 (1)]),(44,[rawKeyTerm 12 (1)]),(45,[rawKeyTerm 12 (1)]),(46,[rawKeyTerm 12 (1)]),(47,[rawKeyTerm 0 (-1)])],[],[],false⟩,
+⟨[(48,[rawKeyTerm 12 (-1)]),(51,[rawKeyTerm 0 (-1)]),(53,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 0 (1),rawKeyTerm 6 (1)])],[(4,[rawKeyTerm 0 (-1)]),(7,[rawKeyTerm 0 (1)]),(13,[rawKeyTerm 0 (1)]),(15,[rawKeyTerm 0 (1)]),(20,[rawKeyTerm 0 (-2)]),(29,[rawKeyTerm 0 (2)]),(34,[rawKeyTerm 0 (2)]),(35,[rawKeyTerm 0 (-1)]),(38,[rawKeyTerm 0 (-1)]),(39,[rawKeyTerm 0 (1)]),(41,[rawKeyTerm 0 (1)]),(48,[rawKeyTerm 0 (1)])],[],[(5,1)],true⟩,
+⟨[(49,[rawKeyTerm 0 (-1)]),(50,[rawKeyTerm 0 (1),rawKeyTerm 12 (-1)]),(52,[rawKeyTerm 0 (1),rawKeyTerm 12 (-1)]),(54,[rawKeyTerm 6 (1),rawKeyTerm 90 (-1)])],[(9,[rawKeyTerm 12 (-1)]),(21,[rawKeyTerm 0 (-1)]),(29,[rawKeyTerm 0 (1),rawKeyTerm 12 (-1)]),(30,[rawKeyTerm 12 (1)]),(32,[rawKeyTerm 12 (1)]),(34,[rawKeyTerm 0 (1),rawKeyTerm 12 (-1)]),(36,[rawKeyTerm 0 (-1)]),(49,[rawKeyTerm 12 (-1)])],[],[],true⟩,
+⟨[(50,[rawKeyTerm 0 (-1)]),(52,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 6 (-1)])],[(10,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 0 (-1)]),(37,[rawKeyTerm 0 (1)]),(49,[rawKeyTerm 0 (1)]),(50,[rawKeyTerm 0 (1)])],[(5,1)],[],true⟩,
+⟨[(51,[rawKeyTerm 0 (1)]),(52,[rawKeyTerm 0 (1),rawKeyTerm 12 (-2)]),(53,[rawKeyTerm 0 (-1),rawKeyTerm 12 (1)]),(54,[rawKeyTerm 0 (-1),rawKeyTerm 12 (1)])],[(9,[rawKeyTerm 12 (-1)]),(17,[rawKeyTerm 12 (1)]),(18,[rawKeyTerm 12 (-1)]),(19,[rawKeyTerm 12 (1)]),(21,[rawKeyTerm 0 (-2)]),(22,[rawKeyTerm 12 (-1)]),(29,[rawKeyTerm 0 (2)]),(34,[rawKeyTerm 0 (2),rawKeyTerm 12 (-1)]),(36,[rawKeyTerm 0 (-1)]),(45,[rawKeyTerm 12 (1)]),(48,[rawKeyTerm 0 (-1)]),(49,[rawKeyTerm 0 (-1)]),(50,[rawKeyTerm 12 (1)]),(51,[rawKeyTerm 12 (1)])],[],[],false⟩,
+⟨[(52,[rawKeyTerm 0 (-1)]),(54,[rawKeyTerm 6 (-1),rawKeyTerm 48 (-1)])],[(10,[rawKeyTerm 12 (-1)]),(17,[rawKeyTerm 12 (-1)]),(18,[rawKeyTerm 12 (1),rawKeyTerm 90 (1)]),(19,[rawKeyTerm 12 (-1)]),(21,[rawKeyTerm 0 (1)]),(22,[rawKeyTerm 12 (1)]),(24,[rawKeyTerm 90 (-1)]),(26,[rawKeyTerm 12 (1)]),(28,[rawKeyTerm 12 (-1)]),(29,[rawKeyTerm 0 (-1),rawKeyTerm 90 (-1)]),(30,[rawKeyTerm 12 (1)]),(32,[rawKeyTerm 12 (1)]),(34,[rawKeyTerm 0 (-1),rawKeyTerm 12 (1),rawKeyTerm 90 (-1)]),(45,[rawKeyTerm 12 (-1)]),(48,[rawKeyTerm 0 (1)]),(51,[rawKeyTerm 0 (1)]),(52,[rawKeyTerm 12 (1)])],[(5,1)],[],true⟩,
+⟨[(53,[rawKeyTerm 0 (1)]),(54,[rawKeyTerm 0 (1),rawKeyTerm 6 (2),rawKeyTerm 48 (2)])],[(10,[rawKeyTerm 0 (1)]),(18,[rawKeyTerm 0 (-1)]),(19,[rawKeyTerm 0 (1)]),(24,[rawKeyTerm 0 (1)]),(37,[rawKeyTerm 0 (1)]),(49,[rawKeyTerm 0 (1)]),(50,[rawKeyTerm 12 (-1)]),(51,[rawKeyTerm 0 (1)]),(52,[rawKeyTerm 12 (-2)]),(53,[rawKeyTerm 0 (-1)])],[(5,1)],[],false⟩,
+⟨[(54,[rawKeyTerm 0 (1)])],[(10,[rawKeyTerm 0 (1)]),(18,[rawKeyTerm 0 (-1),rawKeyTerm 6 (-1)]),(19,[rawKeyTerm 0 (1)]),(24,[rawKeyTerm 0 (1),rawKeyTerm 6 (1)]),(26,[rawKeyTerm 0 (-1)]),(28,[rawKeyTerm 0 (1)]),(29,[rawKeyTerm 6 (1)]),(34,[rawKeyTerm 0 (-1),rawKeyTerm 6 (1)]),(51,[rawKeyTerm 0 (1)]),(52,[rawKeyTerm 12 (-2)]),(53,[rawKeyTerm 12 (-1)]),(54,[rawKeyTerm 0 (1)])],[(3,2)],[],false⟩
+]
+end M3Graph.R09Loc

@@ -1,0 +1,293 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "AxisDummy627": [
+      "RawGeometry627",
+      "AxisFrame730",
+      "ChartFrames730"
+    ],
+    "AxisGauge627": [
+      "AxisDummy627"
+    ],
+    "AxisSupport627": [
+      "AxisGauge627",
+      "AxisSupport730"
+    ],
+    "Chart627Core": [
+      "Chart730Core",
+      "Chart730Table"
+    ],
+    "ChartFrames627": [
+      "AxisSupport627",
+      "ChartFrames730"
+    ],
+    "ChartNormalize627": [
+      "ChartWeights627",
+      "ChartScaleNormalize730"
+    ],
+    "ChartScales627": [
+      "ReciprocalAB627"
+    ],
+    "ChartWeights627": [
+      "ProjectiveChart627",
+      "ChartWeights730"
+    ],
+    "CrossScales627": [
+      "ChartFrames627",
+      "ChartCrossScales730"
+    ],
+    "E627FinalPack01": [
+      "SevenOpposite627",
+      "FourTestsThreeColumns627",
+      "RankFiveSliceObstruction"
+    ],
+    "E627FinalPack02": [
+      "E627FinalPack01"
+    ],
+    "E627FinalPack03": [
+      "E627FinalPack02"
+    ],
+    "E627FinalPack04": [
+      "E627FinalPack03",
+      "PairFiveChart627"
+    ],
+    "FiveChart627": [
+      "PlaneFiveSelect627"
+    ],
+    "FiveProbe627": [
+      "FiveChart627"
+    ],
+    "FourTestsThreeColumns627": [
+      "SevenMissingGuard627",
+      "NativeFourProportional"
+    ],
+    "FullUnknownU627": [
+      "ZeroUtest627"
+    ],
+    "FullUnknownV627": [
+      "ZeroVtest627"
+    ],
+    "FullUnknownW627": [
+      "UnknownNormal627"
+    ],
+    "Labeling627": [
+      "Labeling730"
+    ],
+    "Labeling627Reindex": [
+      "Labeling627",
+      "Chart627Core",
+      "Labeling730Reindex",
+      "PhysicalNumbering",
+      "Mathlib.Logic.Equiv.Fin.Basic"
+    ],
+    "MixedBankIntersection627": [
+      "MixedRelationLift627",
+      "ArbitraryPlaneFullA730"
+    ],
+    "MixedRelationLift627": [
+      "SevenCovered627",
+      "DoublePlaneCodeSetup"
+    ],
+    "NativeProbe627": [
+      "ChartNormalize627",
+      "Chart730Cancellation"
+    ],
+    "NormalShape627": [
+      "UProbeEquations627",
+      "VProbeEquations627",
+      "UnknownNormal627"
+    ],
+    "OppositeIncidence627": [
+      "SevenAxisModes627"
+    ],
+    "PairFiveChart627": [
+      "PairFiveTerminal627"
+    ],
+    "PairFiveTerminal627": [
+      "PairReciprocity627",
+      "PlaneFiveFinal730"
+    ],
+    "PairReciprocity627": [
+      "FiveProbe627",
+      "PlaneFiveCodeReciprocity730"
+    ],
+    "PlaneChart627": [
+      "PlaneIncidence627"
+    ],
+    "PlaneFiveRelation627": [
+      "PlaneChart627",
+      "PlaneFiveOldRelations730"
+    ],
+    "PlaneFiveSelect627": [
+      "PlaneFiveRelation627",
+      "KnownExtraGeometry730"
+    ],
+    "PlaneIncidence627": [
+      "ChartNormalize627",
+      "UnknownNormal627",
+      "PlaneSixExclusion730",
+      "PhysicalCompanionContains"
+    ],
+    "ProjectiveChart627": [
+      "ChartScales627"
+    ],
+    "RawGeometry627": [
+      "RawStation627",
+      "HeldTriple730",
+      "AtomPairAxes",
+      "ExactPlaneEight"
+    ],
+    "RawStation627": [
+      "Labeling627Reindex",
+      "RawStation730",
+      "Weighted233StationAxes",
+      "PhysicalAxisFamily",
+      "Floor21Bridge"
+    ],
+    "ReciprocalAB627": [
+      "ReciprocalCorner627",
+      "ChartBSolos730"
+    ],
+    "ReciprocalCorner627": [
+      "CrossScales627",
+      "ChartASolos730"
+    ],
+    "SevenAxisModes627": [
+      "SevenMissingGuard627"
+    ],
+    "SevenBase627": [
+      "SevenSetCards627"
+    ],
+    "SevenConstruct627": [
+      "SevenData627"
+    ],
+    "SevenCovered627": [
+      "SevenBase627"
+    ],
+    "SevenCoveredIntersection627": [
+      "SevenCoveredSpan627",
+      "RankFiveSliceObstruction"
+    ],
+    "SevenCoveredRow627": [
+      "MixedBankIntersection627",
+      "RankFiveSliceObstruction"
+    ],
+    "SevenCoveredSpan627": [
+      "SevenCoveredRow627",
+      "RankFiveSliceObstruction"
+    ],
+    "SevenData627": [
+      "SixChart627",
+      "ExactPlaneSevenMixed",
+      "PlaneSelectorDirection",
+      "MixedProjectedRelations",
+      "CommonRowReciprocal"
+    ],
+    "SevenExtraClass627": [
+      "SevenNativeExtra627"
+    ],
+    "SevenMissingGuard627": [
+      "SevenExtraClass627"
+    ],
+    "SevenNativeExtra627": [
+      "SevenCoveredIntersection627"
+    ],
+    "SevenOpposite627": [
+      "OppositeIncidence627"
+    ],
+    "SevenSetCards627": [
+      "SevenSetDefs627"
+    ],
+    "SevenSetDefs627": [
+      "SevenConstruct627"
+    ],
+    "SingleProbe627": [
+      "NormalShape627"
+    ],
+    "SixChart627": [
+      "SixSelector627"
+    ],
+    "SixSelector627": [
+      "FiveChart627",
+      "SelectorThreeOutside730"
+    ],
+    "TwoPivotNormalization627": [
+      "NativeProbe627",
+      "RestrictedTape",
+      "ConductorOverlap"
+    ],
+    "UProbeBank627": [
+      "NativeProbe627"
+    ],
+    "UProbeEquations627": [
+      "UProbeBank627"
+    ],
+    "UnknownNormal627": [
+      "TwoPivotNormalization627",
+      "LiteralWeakCaps"
+    ],
+    "VProbeBank627": [
+      "NativeProbe627"
+    ],
+    "VProbeEquations627": [
+      "VProbeBank627"
+    ],
+    "ZeroUtest627": [
+      "SingleProbe627"
+    ],
+    "ZeroVtest627": [
+      "SingleProbe627"
+    ]
+  },
+  "outside_snapshot": [
+    "ArbitraryPlaneFullA730",
+    "AtomPairAxes",
+    "AxisFrame730",
+    "AxisSupport730",
+    "Chart730Cancellation",
+    "Chart730Core",
+    "Chart730Table",
+    "ChartASolos730",
+    "ChartBSolos730",
+    "ChartCrossScales730",
+    "ChartFrames730",
+    "ChartScaleNormalize730",
+    "ChartWeights730",
+    "CommonRowReciprocal",
+    "ConductorOverlap",
+    "DoublePlaneCodeSetup",
+    "ExactPlaneEight",
+    "ExactPlaneSevenMixed",
+    "Floor21Bridge",
+    "HeldTriple730",
+    "KnownExtraGeometry730",
+    "Labeling730",
+    "Labeling730Reindex",
+    "LiteralWeakCaps",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "MixedProjectedRelations",
+    "NativeFourProportional",
+    "PhysicalAxisFamily",
+    "PhysicalCompanionContains",
+    "PhysicalNumbering",
+    "PlaneFiveCodeReciprocity730",
+    "PlaneFiveFinal730",
+    "PlaneFiveOldRelations730",
+    "PlaneSelectorDirection",
+    "PlaneSixExclusion730",
+    "RankFiveSliceObstruction",
+    "RawStation730",
+    "RestrictedTape",
+    "SelectorThreeOutside730",
+    "Weighted233StationAxes"
+  ],
+  "unavailable_project_import_names": [
+    "AtomPairAxes",
+    "CommonRowReciprocal",
+    "ConductorOverlap",
+    "DoublePlaneCodeSetup",
+    "ExactPlaneEight",
+    "NativeFourProportional",
+    "Weighted233StationAxes"
+  ]
+}

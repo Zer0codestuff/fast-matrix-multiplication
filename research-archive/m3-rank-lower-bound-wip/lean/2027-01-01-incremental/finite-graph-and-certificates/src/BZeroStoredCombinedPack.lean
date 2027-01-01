@@ -1,0 +1,259 @@
+import BZeroStoredProbePack
+import BStoredChunk01Pack
+import BStoredChunk05Pack
+import BStoredChunk09Pack
+import BStoredChunk13Pack
+import BStoredChunk17Pack
+import BStoredChunk21Pack
+import BStoredChunk25Pack
+import BStoredChunk29Pack
+import BStoredChunk33Pack
+import BStoredChunk37Pack
+import BStoredChunk41Pack
+import BStoredChunk45Pack
+import BStoredChunk49Pack
+import BStoredChunk53Pack
+import BStoredChunk57Pack
+import Mathlib.Tactic.IntervalCases
+
+
+/- SOURCE R09StoredCombined.lean -/
+namespace M3R09Linear
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem storedCheck_all : ∀j<231,storedCheck j=true:=by
+  intro j hj
+  interval_cases j
+  · exact Stored.c0
+  · exact Stored.c1
+  · exact Stored.c2
+  · exact Stored.c3
+  · exact Stored.c4
+  · exact Stored.c5
+  · exact Stored.c6
+  · exact Stored.c7
+  · exact Stored.c8
+  · exact Stored.c9
+  · exact Stored.c10
+  · exact Stored.c11
+  · exact Stored.c12
+  · exact Stored.c13
+  · exact Stored.c14
+  · exact Stored.c15
+  · exact Stored.c16
+  · exact Stored.c17
+  · exact Stored.c18
+  · exact Stored.c19
+  · exact Stored.c20
+  · exact Stored.c21
+  · exact Stored.c22
+  · exact Stored.c23
+  · exact Stored.c24
+  · exact Stored.c25
+  · exact Stored.c26
+  · exact Stored.c27
+  · exact Stored.c28
+  · exact Stored.c29
+  · exact Stored.c30
+  · exact Stored.c31
+  · exact Stored.c32
+  · exact Stored.c33
+  · exact Stored.c34
+  · exact Stored.c35
+  · exact Stored.c36
+  · exact Stored.c37
+  · exact Stored.c38
+  · exact Stored.c39
+  · exact Stored.c40
+  · exact Stored.c41
+  · exact Stored.c42
+  · exact Stored.c43
+  · exact Stored.c44
+  · exact Stored.c45
+  · exact Stored.c46
+  · exact Stored.c47
+  · exact Stored.c48
+  · exact Stored.c49
+  · exact Stored.c50
+  · exact Stored.c51
+  · exact Stored.c52
+  · exact Stored.c53
+  · exact Stored.c54
+  · exact Stored.c55
+  · exact Stored.c56
+  · exact Stored.c57
+  · exact Stored.c58
+  · exact Stored.c59
+  · exact Stored.c60
+  · exact Stored.c61
+  · exact Stored.c62
+  · exact Stored.c63
+  · exact Stored.c64
+  · exact Stored.c65
+  · exact Stored.c66
+  · exact Stored.c67
+  · exact Stored.c68
+  · exact Stored.c69
+  · exact Stored.c70
+  · exact Stored.c71
+  · exact Stored.c72
+  · exact Stored.c73
+  · exact Stored.c74
+  · exact Stored.c75
+  · exact Stored.c76
+  · exact Stored.c77
+  · exact Stored.c78
+  · exact Stored.c79
+  · exact Stored.c80
+  · exact Stored.c81
+  · exact Stored.c82
+  · exact Stored.c83
+  · exact Stored.c84
+  · exact Stored.c85
+  · exact Stored.c86
+  · exact Stored.c87
+  · exact Stored.c88
+  · exact Stored.c89
+  · exact Stored.c90
+  · exact Stored.c91
+  · exact Stored.c92
+  · exact Stored.c93
+  · exact Stored.c94
+  · exact Stored.c95
+  · exact Stored.c96
+  · exact Stored.c97
+  · exact Stored.c98
+  · exact Stored.c99
+  · exact Stored.c100
+  · exact Stored.c101
+  · exact Stored.c102
+  · exact Stored.c103
+  · exact Stored.c104
+  · exact Stored.c105
+  · exact Stored.c106
+  · exact Stored.c107
+  · exact Stored.c108
+  · exact Stored.c109
+  · exact Stored.c110
+  · exact Stored.c111
+  · exact Stored.c112
+  · exact Stored.c113
+  · exact Stored.c114
+  · exact Stored.c115
+  · exact Stored.c116
+  · exact Stored.c117
+  · exact Stored.c118
+  · exact Stored.c119
+  · exact Stored.c120
+  · exact Stored.c121
+  · exact Stored.c122
+  · exact Stored.c123
+  · exact Stored.c124
+  · exact Stored.c125
+  · exact Stored.c126
+  · exact Stored.c127
+  · exact Stored.c128
+  · exact Stored.c129
+  · exact Stored.c130
+  · exact Stored.c131
+  · exact Stored.c132
+  · exact Stored.c133
+  · exact Stored.c134
+  · exact Stored.c135
+  · exact Stored.c136
+  · exact Stored.c137
+  · exact Stored.c138
+  · exact Stored.c139
+  · exact Stored.c140
+  · exact Stored.c141
+  · exact Stored.c142
+  · exact Stored.c143
+  · exact Stored.c144
+  · exact Stored.c145
+  · exact Stored.c146
+  · exact Stored.c147
+  · exact Stored.c148
+  · exact Stored.c149
+  · exact Stored.c150
+  · exact Stored.c151
+  · exact Stored.c152
+  · exact Stored.c153
+  · exact Stored.c154
+  · exact Stored.c155
+  · exact Stored.c156
+  · exact Stored.c157
+  · exact Stored.c158
+  · exact Stored.c159
+  · exact Stored.c160
+  · exact Stored.c161
+  · exact Stored.c162
+  · exact Stored.c163
+  · exact Stored.c164
+  · exact Stored.c165
+  · exact Stored.c166
+  · exact Stored.c167
+  · exact Stored.c168
+  · exact Stored.c169
+  · exact Stored.c170
+  · exact Stored.c171
+  · exact Stored.c172
+  · exact Stored.c173
+  · exact Stored.c174
+  · exact Stored.c175
+  · exact Stored.c176
+  · exact Stored.c177
+  · exact Stored.c178
+  · exact Stored.c179
+  · exact Stored.c180
+  · exact Stored.c181
+  · exact Stored.c182
+  · exact Stored.c183
+  · exact Stored.c184
+  · exact Stored.c185
+  · exact Stored.c186
+  · exact Stored.c187
+  · exact Stored.c188
+  · exact Stored.c189
+  · exact Stored.c190
+  · exact Stored.c191
+  · exact Stored.c192
+  · exact Stored.c193
+  · exact Stored.c194
+  · exact Stored.c195
+  · exact Stored.c196
+  · exact Stored.c197
+  · exact Stored.c198
+  · exact Stored.c199
+  · exact Stored.c200
+  · exact Stored.c201
+  · exact Stored.c202
+  · exact Stored.c203
+  · exact Stored.c204
+  · exact Stored.c205
+  · exact Stored.c206
+  · exact Stored.c207
+  · exact Stored.c208
+  · exact Stored.c209
+  · exact Stored.c210
+  · exact Stored.c211
+  · exact Stored.c212
+  · exact Stored.c213
+  · exact Stored.c214
+  · exact Stored.c215
+  · exact Stored.c216
+  · exact Stored.c217
+  · exact Stored.c218
+  · exact Stored.c219
+  · exact Stored.c220
+  · exact Stored.c221
+  · exact Stored.c222
+  · exact Stored.c223
+  · exact Stored.c224
+  · exact Stored.c225
+  · exact Stored.c226
+  · exact Stored.c227
+  · exact Stored.c228
+  · exact Stored.c229
+  · exact Stored.c230
+end M3R09Linear
+#print axioms M3R09Linear.storedCheck_all

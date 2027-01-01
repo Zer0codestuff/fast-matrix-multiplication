@@ -1,0 +1,823 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "SecondConductorBound": [
+      "RectangularCodes"
+    ],
+    "MaxSecondConductor": [
+      "SecondConductorBound"
+    ],
+    "SplitPermutation": [
+      "PhysicalBound",
+      "MMRank.LinearRankSum"
+    ],
+    "SplitProportionalGroup": [
+      "SplitPermutation"
+    ],
+    "E6Saturation": [
+      "PhysicalBound"
+    ],
+    "TraceAnnihilator": [
+      "PhysicalBound",
+      "Mathlib.LinearAlgebra.Dual.Lemmas",
+      "Mathlib.LinearAlgebra.Matrix.Rank"
+    ],
+    "ExceptionalDirection": [
+      "TraceAnnihilator",
+      "SecondConductorBound"
+    ],
+    "E6Annihilator": [
+      "E6Saturation"
+    ],
+    "SaturatedTraceAnn": [
+      "TraceAnnihilator",
+      "E6Annihilator"
+    ],
+    "SaturatedResponse": [
+      "ExceptionalDirection",
+      "E6Annihilator"
+    ],
+    "MatrixLLD": [
+      "ExceptionalDirection",
+      "RankOneRelations",
+      "Mathlib.Tactic.Abel"
+    ],
+    "IdentityResidualRanges": [
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "SplitCommonColumn": [
+      "SplitPermutation",
+      "IdentityResidualRanges"
+    ],
+    "IvanovConductorBridge": [
+      "SecondConductorBound",
+      "Floor21ExactTapeBridge",
+      "MMRank.CriticalConductorDimensionsDirect"
+    ],
+    "GenericSingularAvoidance": [
+      "GenericMaskOpen",
+      "Mathlib.Algebra.MvPolynomial.Funext",
+      "Mathlib.LinearAlgebra.Dual.Lemmas"
+    ],
+    "E6Bound": [
+      "SaturatedTraceAnn",
+      "SaturatedResponse",
+      "SplitProportionalGroup",
+      "SplitCommonColumn",
+      "MatrixLLD",
+      "StrongPointcap",
+      "WeakPlane",
+      "MMRank.GenericMatrixDirections",
+      "MMRank.PhysicalConductor"
+    ],
+    "GenericE6": [
+      "E6Bound",
+      "GenericSingularAvoidance"
+    ],
+    "GenericInputPairOpen": [
+      "GenericPairRankExtension",
+      "BinaryQuarticRelation",
+      "TwoDimBank",
+      "Mathlib.Algebra.MvPolynomial.Monad"
+    ],
+    "StationaryPairUnique": [
+      "NativeStationaryWord",
+      "StationaryPencilNormal",
+      "NativeD0PairConic"
+    ],
+    "StationaryPairTwoTerminal": [
+      "StationaryPairUnique",
+      "TwoDimBank"
+    ],
+    "T3StationExtract": [
+      "NativeStationaryWord",
+      "AtomStationarity",
+      "SecondConductorPointWord",
+      "SecondConductorPhysical"
+    ],
+    "SecondProductHopf": [
+      "SecondConductorPhysical"
+    ],
+    "SecondProductRelation": [
+      "SecondPairRelation"
+    ],
+    "SecondEtaKernel": [
+      "SecondZeroSubcodeCapacity",
+      "NativePartialPair",
+      "GenericPairProjection"
+    ],
+    "EvalPlaneWeakNine": [
+      "GenericEvalPlaneOpen",
+      "TraceAnnihilator",
+      "NativeFour",
+      "RectangularRanks",
+      "SecondResponseBudget"
+    ],
+    "GenericSecondBudget": [
+      "EvalPlaneWeakNine",
+      "GenericE6",
+      "TwoConductorsM3",
+      "SecondConductorPointWord"
+    ],
+    "ConciseCubicBlock": [
+      "ChartCubicSymmetry",
+      "RankOneNetCompression"
+    ],
+    "T2ConciseProduct": [
+      "TapeQuadricNet",
+      "ConciseCubicBlock",
+      "RectangularRanks"
+    ],
+    "FirstRepConciseGuard": [
+      "T2ConciseProduct"
+    ],
+    "FullLiteralVBank": [
+      "GenericPairProjection",
+      "TraceAnnihilator"
+    ],
+    "T4ProjectiveGroups": [
+      "ThreeFourConic",
+      "GenericDyadGroups",
+      "FullLiteralVBank"
+    ],
+    "ResponseFibreGeometry": [
+      "ResponseFibreProjection"
+    ],
+    "ThreeConductorFibreClosure": [
+      "ResponseFibreGeometry",
+      "SecondEvalGroupCap",
+      "SmallDyadCapacity",
+      "StrongPointcap",
+      "SharpPlane"
+    ],
+    "T3RankFiveResponse": [
+      "ThreeConductorFibreClosure",
+      "InactiveBetaRestriction",
+      "SplitProportionalGroup"
+    ],
+    "ResponseDualPair": [
+      "SecondExactResponseFibres",
+      "WeakPointCap"
+    ],
+    "T2RankFiveResponse": [
+      "SecondPairRelation",
+      "ResponseDualPair",
+      "InactiveBetaRestriction"
+    ],
+    "PartialPairRankBudget": [
+      "PartialPairPhysical"
+    ],
+    "NativePartialPair": [
+      "PartialPairRankBudget",
+      "SecondResponseGeometry"
+    ],
+    "PartialPairRankOne": [
+      "PartialPairRankBudget",
+      "ThreeDimPairRankOne"
+    ],
+    "StationaryPencilNormal": [
+      "PartialPairRankOne"
+    ],
+    "PartialPairGenericConic": [
+      "PartialPairRankOne",
+      "NativePartialPair"
+    ],
+    "RankTwoImageFamily": [
+      "PairwisePlaneClique",
+      "RankOneNetCompression",
+      "SmallQuadricNet",
+      "Mathlib.LinearAlgebra.FreeModule.Finite.Matrix"
+    ],
+    "ThreeColumnNoHyperplane": [
+      "ThreeColumnHyperplane"
+    ],
+    "EvalPlaneCommonImage": [
+      "ThreeColumnNoHyperplane"
+    ],
+    "SecondBlockLift": [
+      "SecondResponseGeometry",
+      "SymmetrizedBlockRank"
+    ],
+    "SingularAlignedNet": [
+      "BlockCompressionRank",
+      "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "RankOneNetCompression": [
+      "BlockCompressionRank"
+    ],
+    "EvalLineSubspace": [
+      "EvalPlaneCommonImage",
+      "MatrixLLD",
+      "TraceAnnihilator",
+      "NativeBank"
+    ],
+    "GenericEvalLineOpen": [
+      "EvalLineSubspace",
+      "GenericPairProjection"
+    ],
+    "SecondZeroSubcode": [
+      "ExceptionalDirection",
+      "SecondConductorBound",
+      "SecondConductorPhysical",
+      "TraceAnnihilator",
+      "NativeSlice"
+    ],
+    "SecondZeroSubcodeCapacity": [
+      "SecondZeroSubcode",
+      "GenericEvalLineOpen",
+      "LiteralFiveCapacity",
+      "LiteralDownwardCapacity"
+    ],
+    "SecondEvalGroupCap": [
+      "SecondZeroSubcodeCapacity",
+      "SecondExactResponseFibres"
+    ],
+    "ResponseFibreProjection": [
+      "SecondExactResponseFibres",
+      "SmallQuadricNet"
+    ],
+    "PartialFirstConductor": [
+      "TwoConductorsM3",
+      "SecondConductorPhysical",
+      "WeakPointCap"
+    ],
+    "PartialPairStationarity": [
+      "PartialFirstConductor"
+    ],
+    "PartialPairPhysical": [
+      "PartialPairStationarity",
+      "ConductorIdentities"
+    ],
+    "SecondPairRelation": [
+      "SecondBlockBasis"
+    ],
+    "InactiveBetaRestriction": [
+      "FullLiteralVBank",
+      "SecondConductorPhysical"
+    ],
+    "NormalizedSymmetrizers": [
+      "TrilinearCentroid"
+    ],
+    "SymmetrizedBlockRank": [
+      "CommutingBlockRank",
+      "NormalizedSymmetrizers"
+    ],
+    "BlockCompressionRank": [
+      "SymmetrizedBlockRank"
+    ],
+    "ThreeSmallRowTerminal": [
+      "ThreeRankOneWordTerminal",
+      "ThreeDimPairRankOne"
+    ],
+    "T3D0Final": [
+      "GenericInputPairOpen",
+      "NativeD0PairConic",
+      "ThreeSmallRowTerminal",
+      "T3RankFiveResponse"
+    ],
+    "StationaryPairOneTerminal": [
+      "StationaryPairTwoTerminal",
+      "NativeRowRankThree"
+    ],
+    "NativeD1PairClosure": [
+      "StationaryPairOneTerminal"
+    ],
+    "T3D1Final": [
+      "GenericInputPairOpen",
+      "ThreeSmallRowTerminal",
+      "T3RankFiveResponse",
+      "NativeD1PairClosure"
+    ],
+    "GenericT3Budget": [
+      "T3D1Final",
+      "T3D0Final",
+      "T3StationExtract",
+      "GenericT4Budget",
+      "SecondProductHopf",
+      "TraceEvalPlaneOpen",
+      "GaugeConicBridge"
+    ],
+    "T2CriticalInactive": [
+      "SecondEtaKernel",
+      "TraceEvalPlaneOpen",
+      "InactiveBetaRestriction",
+      "ThreeConductorFibreClosure"
+    ],
+    "T2CriticalResponseFive": [
+      "T2RankFiveResponse",
+      "SecondProductRelation",
+      "SecondEtaKernel",
+      "ThreeConductorFibreClosure"
+    ],
+    "BinaryCommutingTranspose": [
+      "Mathlib.LinearAlgebra.Matrix.Rank",
+      "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+      "Mathlib.LinearAlgebra.Matrix.Notation",
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "DualRangeBudget": [
+      "Mathlib.LinearAlgebra.Dual.Lemmas",
+      "Mathlib.LinearAlgebra.Dimension.StrongRankCondition"
+    ],
+    "ChainPairRank": [
+      "Mathlib.LinearAlgebra.Dual.Lemmas",
+      "Mathlib.LinearAlgebra.Dimension.StrongRankCondition"
+    ],
+    "CriticalDyadFactors": [
+      "DyadMDS"
+    ],
+    "CriticalThreeFourMDS": [
+      "CriticalDyadFactors"
+    ],
+    "TwoConductorsM3": [
+      "RectangularRanks"
+    ],
+    "SecondConductorPointWord": [
+      "IvanovConductorBridge"
+    ],
+    "SecondConductorPhysical": [
+      "SecondConductorBound"
+    ],
+    "SecondResponseGeometry": [
+      "SecondConductorPhysical"
+    ],
+    "SecondResponseBudget": [
+      "SecondConductorPhysical"
+    ],
+    "BinaryQuarticRelation": [
+      "PartialPairGenericConic"
+    ],
+    "NativeD0PairConic": [
+      "BinaryQuarticRelation",
+      "SecondBlockBasis"
+    ],
+    "ThreeRankOneWordTerminal": [
+      "NativeRowRankThree",
+      "SecondResponseBudget"
+    ],
+    "GenericPairRankExtension": [
+      "NativeRowRankThree",
+      "MMRank.GenericMatrixDirections",
+      "Mathlib.LinearAlgebra.Matrix.Determinant.Basic"
+    ],
+    "TraceEvalPlaneOpen": [
+      "GenericEvalPlaneOpen",
+      "SecondZeroSubcodeCapacity"
+    ],
+    "SecondBlockBasis": [
+      "SecondSymmetrizerBridge",
+      "ExceptionalDirection"
+    ],
+    "SmallQuadricNet": [
+      "BlockCompressionRank"
+    ],
+    "FirstRepLinear": [
+      "SecondConductorPhysical"
+    ],
+    "ChartMatrixTransport": [
+      "RankTwoChart",
+      "Mathlib.LinearAlgebra.Matrix.Nondegenerate"
+    ],
+    "LiteralPairWedge": [
+      "EvalPlaneCommonImage",
+      "MMRank.GenericMatrixDirections"
+    ],
+    "GenericEvalPlaneOpen": [
+      "EvalPlaneCommonImage",
+      "WeakPlane",
+      "MMRank.GenericMatrixDirections"
+    ],
+    "TapeQuadricNet": [
+      "FirstRepLinear",
+      "SecondBlockBasis",
+      "SmallQuadricNet"
+    ],
+    "ChartCubicSymmetry": [
+      "ChartMatrixTransport"
+    ],
+    "GenericPairProjection": [
+      "LiteralPairWedge"
+    ],
+    "NativeStationaryWord": [
+      "NativePartialPair",
+      "PartialPairRankOne"
+    ],
+    "NativeRowRankThree": [
+      "NativePartialPair",
+      "RankTwoImageFamily",
+      "TwoDimBank",
+      "SecondPairRelation"
+    ],
+    "SecondBlockRankBridge": [
+      "SecondBlockLift",
+      "SecondResponseBudget"
+    ],
+    "SecondSymmetrizerBridge": [
+      "SecondBlockRankBridge",
+      "ConductorIdentities"
+    ],
+    "RankTwoSingularNet": [
+      "SingularAlignedNet",
+      "Mathlib.Tactic.FinCases"
+    ],
+    "RankTwoChart": [
+      "RankTwoSingularNet",
+      "Mathlib.LinearAlgebra.Projection"
+    ],
+    "ThreeFourQuotient": [
+      "CriticalThreeFourMDS",
+      "SmallQuadricNet",
+      "Mathlib.LinearAlgebra.Quotient.Basic"
+    ],
+    "ProjectedDyadBank": [
+      "ThreeFourQuotient"
+    ],
+    "ThreeFourConic": [
+      "ProjectedDyadBank",
+      "ZeroFreeHankelDichotomy",
+      "ConicAffineChart",
+      "ConicFiveUniqueness"
+    ],
+    "EvalPlaneEight": [
+      "EvalPlaneWeakNine",
+      "LiteralFiveCapacity",
+      "LiteralDownwardCapacity"
+    ],
+    "ConductorSupportGeneric": [
+      "FirstRepConciseGuard",
+      "MMRank.GenericMatrixDirections"
+    ],
+    "FirstRepExistence": [
+      "ConductorSupportGeneric",
+      "EvalPlaneEight",
+      "NativeThree"
+    ],
+    "TrilinearCentroid": [
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "CommutingBlockKernel": [
+      "TrilinearCentroid"
+    ],
+    "CommutingBlockInvertible": [
+      "CommutingBlockKernel",
+      "Mathlib.LinearAlgebra.Prod",
+      "Mathlib.Tactic.Abel"
+    ],
+    "CommutingBlockRank": [
+      "CommutingBlockInvertible"
+    ],
+    "ThreeColumnRigidity": [
+      "ExceptionalDirection",
+      "Mathlib.LinearAlgebra.Dual.Lemmas",
+      "Mathlib.Tactic.FinCases",
+      "Mathlib.Tactic.Abel"
+    ],
+    "ThreeColumnHyperplane": [
+      "ThreeColumnRigidity"
+    ],
+    "SecondExactResponseFibres": [
+      "SecondResponseBudget"
+    ],
+    "SmallDyadStructure": [
+      "ThreeFourQuotient"
+    ],
+    "SmallDyadCapacity": [
+      "SmallDyadStructure"
+    ],
+    "ThreeDimPairRankOne": [
+      "SmallQuadricNet",
+      "Mathlib.LinearAlgebra.Eigenspace.Charpoly",
+      "Mathlib.FieldTheory.IsAlgClosed.Basic"
+    ],
+    "PairwisePlaneClique": [
+      "SmallQuadricNet"
+    ],
+    "T4ConicTape": [
+      "T4ProjectiveGroups",
+      "MaxSecondConductor",
+      "SecondConductorPhysical"
+    ],
+    "GenericT4Budget": [
+      "T4ConicTape",
+      "GenericSecondBudget"
+    ],
+    "BinaryPencilGauge": [
+      "CoefficientGaugeRank",
+      "TraceAnnihilator",
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+    ],
+    "CoefficientGaugeRank": [
+      "BinaryCommutingTranspose",
+      "Mathlib.LinearAlgebra.Matrix.Kronecker"
+    ],
+    "CornerBlockRank": [
+      "CommutingBlockKernel"
+    ],
+    "FirstOneStationExtract": [
+      "T3StationExtract"
+    ],
+    "RelationProjectionBound": [
+      "ResponseRelationCancellation",
+      "TwoDimBank"
+    ],
+    "ResponseRelationCancellation": [
+      "ResponseSurplusMap",
+      "SecondEtaKernel",
+      "T2RankFiveResponse"
+    ],
+    "ResponseSurplusMap": [
+      "DualRangeBudget",
+      "ResponseDualPair",
+      "SecondResponseBudget"
+    ],
+    "SupportRankBudget": [
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "T2CriticalSetup": [
+      "CriticalPairVeronese",
+      "SecondPairRelation",
+      "BinaryQuarticRelation"
+    ],
+    "CriticalSecondData": [
+      "T2CriticalSetup",
+      "InactiveBetaRestriction",
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "ActiveResponseBudget": [
+      "SupportRankBudget",
+      "ResponseRelationCancellation",
+      "InactiveBetaRestriction"
+    ],
+    "ProjectedRowDyads": [
+      "ResponseRelationCancellation"
+    ],
+    "CoefficientPairBridge": [
+      "CoefficientGaugeRank",
+      "CornerBlockRank"
+    ],
+    "RelationChainBridge": [
+      "RelationProjectionBound",
+      "ChainPairRank",
+      "SmallQuadricNet"
+    ],
+    "BinaryRankOneNormalGauge": [
+      "BinaryPencilGauge"
+    ],
+    "CriticalActiveMoments": [
+      "CriticalSecondData",
+      "SupportRankBudget",
+      "ResponseRelationCancellation",
+      "ConductorReduction",
+      "VandermondeMoments"
+    ],
+    "CriticalWindowRank": [
+      "RelationProjectionBound",
+      "Mathlib.LinearAlgebra.Charpoly.Basic",
+      "Mathlib.Algebra.Polynomial.AlgebraMap"
+    ],
+    "E5CommonRowWitness": [
+      "NativeRankTwoE5",
+      "RankOneTerminalPack"
+    ],
+    "LargeSymmetryPencil": [
+      "PencilSymmetryGauge",
+      "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv"
+    ],
+    "NativeRankTwoE5": [
+      "LargeSymmetryPencil",
+      "SingularAlgebraPack",
+      "SecondBlockBasis"
+    ],
+    "PencilSymmetryGauge": [
+      "RankTwoPencilPenalty",
+      "RegularPencilPenalty",
+      "NativeCenterGauge"
+    ],
+    "RankTwoPencilPenalty": [
+      "SymmetryPenaltyProbes"
+    ],
+    "RegularPencilPenalty": [
+      "SymmetryPenaltyProbes"
+    ],
+    "SymmetryPenaltyBank": [
+      "RankTwoLinearChart",
+      "Mathlib.Data.Matrix.Basis"
+    ],
+    "SymmetryPenaltyProbes": [
+      "SymmetryPenaltyBank"
+    ],
+    "T1D2E5Exclusion": [
+      "NativeRankTwoE5",
+      "LowAtomRankTwoResponse"
+    ],
+    "BinaryRowFamilyAlternative": [
+      "RankTwoImageFamily"
+    ],
+    "BinarySymmetrizerRank": [
+      "ConciseCubicBlock",
+      "BinaryCommutingTranspose",
+      "Mathlib.LinearAlgebra.Matrix.ToLin"
+    ],
+    "CoefficientSpaceUnit": [
+      "CoefficientPairBridge",
+      "RankOneNetCompression",
+      "BinaryRankOneNormalGauge"
+    ],
+    "CriticalNativeWindows": [
+      "CriticalWindowPlane",
+      "CriticalSecondData"
+    ],
+    "CriticalPencilRankOne": [
+      "ProjectedRowDyads",
+      "CriticalActiveMoments",
+      "TwoDimBank"
+    ],
+    "CriticalWindowPlane": [
+      "CriticalWindowRank"
+    ],
+    "CubicRadicalQuotient": [
+      "ConciseCubicBlock"
+    ],
+    "NativeCommonLineCoefficients": [
+      "NativeCommonRowLine"
+    ],
+    "NativeCommonRowLine": [
+      "NativeRowRankThree",
+      "ThreeSmallRowTerminal",
+      "BinaryRowFamilyAlternative"
+    ],
+    "ResponseRankSplit": [
+      "RelationChainBridge",
+      "ProjectedRowDyads"
+    ],
+    "CommonLineTranspose": [
+      "NativeCommonLineCoefficients"
+    ],
+    "CriticalPlaneAnnihilator": [
+      "PlaneAnnPureQuotient",
+      "ThreeDimPairRankOne"
+    ],
+    "CriticalProjectedCount": [
+      "CriticalProjectedOne"
+    ],
+    "CriticalProjectedOne": [
+      "CriticalProjectedPlaneCount"
+    ],
+    "CriticalProjectedPlaneCount": [
+      "CriticalPencilRankOne",
+      "PhysicalRowPlaneCap"
+    ],
+    "CriticalResponseEvalRange": [
+      "CriticalNativeWindows",
+      "ThreeDimPairRankOne"
+    ],
+    "CubicRankTwoRadicals": [
+      "CubicThirdRadCodim",
+      "FirstRepConductorRank",
+      "NativeCommonRowLine"
+    ],
+    "CubicThirdRadCodim": [
+      "CubicRadicalQuotient"
+    ],
+    "FirstRepConductorRank": [
+      "FirstRepLinear",
+      "T2ConciseProduct"
+    ],
+    "NativeBinaryEncoding": [
+      "CoefficientSpaceUnit",
+      "ThreeSmallRowTerminal"
+    ],
+    "NativeSmallRowBinary": [
+      "NativeBinaryEncoding",
+      "SecondBlockBasis"
+    ],
+    "NormalizedT2Exclusion": [
+      "T2CriticalRankThree",
+      "T2StationarySmallRowFinal",
+      "CommonLineTranspose",
+      "T2RankTwoFirstFinal",
+      "TwoConductorsM3",
+      "SecondProductHopf",
+      "FirstRepExistence"
+    ],
+    "PhysicalRowPlaneCap": [
+      "ThreeConductorFibreClosure"
+    ],
+    "PlaneAnnPureQuotient": [
+      "CriticalResponseEvalRange"
+    ],
+    "T2CriticalRankFour": [
+      "CriticalProjectedCount",
+      "ActiveResponseBudget",
+      "RelationChainBridge",
+      "T2CriticalInactive"
+    ],
+    "T2CriticalRankThree": [
+      "T2CriticalRankFour",
+      "CriticalPlaneAnnihilator",
+      "ResponseRankSplit"
+    ],
+    "T2RankTwoFirstFinal": [
+      "CubicRankTwoRadicals",
+      "BinarySymmetrizerRank",
+      "QuotientPairBlockRank",
+      "QuotientPairBlockBottom",
+      "T2CriticalResponseFive"
+    ],
+    "T2StationarySmallRowFinal": [
+      "NativeSmallRowBinary",
+      "T2CriticalResponseFive",
+      "NativeD1PairClosure",
+      "GenericInputPairOpen",
+      "FirstOneStationExtract"
+    ]
+  },
+  "outside_snapshot": [
+    "AtomStationarity",
+    "ConductorIdentities",
+    "ConductorReduction",
+    "ConicAffineChart",
+    "ConicFiveUniqueness",
+    "CriticalPairVeronese",
+    "DyadMDS",
+    "Floor21ExactTapeBridge",
+    "GaugeConicBridge",
+    "GenericDyadGroups",
+    "GenericMaskOpen",
+    "LiteralDownwardCapacity",
+    "LiteralFiveCapacity",
+    "LowAtomRankTwoResponse",
+    "MMRank.CriticalConductorDimensionsDirect",
+    "MMRank.GenericMatrixDirections",
+    "MMRank.LinearRankSum",
+    "MMRank.PhysicalConductor",
+    "Mathlib.Algebra.MvPolynomial.Funext",
+    "Mathlib.Algebra.MvPolynomial.Monad",
+    "Mathlib.Algebra.Polynomial.AlgebraMap",
+    "Mathlib.Data.Matrix.Basis",
+    "Mathlib.FieldTheory.IsAlgClosed.Basic",
+    "Mathlib.LinearAlgebra.Charpoly.Basic",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dimension.StrongRankCondition",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.Eigenspace.Charpoly",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.FreeModule.Finite.Matrix",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Kronecker",
+    "Mathlib.LinearAlgebra.Matrix.Nondegenerate",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.LinearAlgebra.Matrix.Notation",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+    "Mathlib.LinearAlgebra.Prod",
+    "Mathlib.LinearAlgebra.Projection",
+    "Mathlib.LinearAlgebra.Quotient.Basic",
+    "Mathlib.Tactic.Abel",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Ring",
+    "NativeBank",
+    "NativeCenterGauge",
+    "NativeFour",
+    "NativeSlice",
+    "NativeThree",
+    "PhysicalBound",
+    "QuotientPairBlockBottom",
+    "QuotientPairBlockRank",
+    "RankOneRelations",
+    "RankOneTerminalPack",
+    "RankTwoLinearChart",
+    "RectangularCodes",
+    "RectangularRanks",
+    "SharpPlane",
+    "SingularAlgebraPack",
+    "StrongPointcap",
+    "TwoDimBank",
+    "VandermondeMoments",
+    "WeakPlane",
+    "WeakPointCap",
+    "ZeroFreeHankelDichotomy"
+  ],
+  "unavailable_project_import_names": [
+    "AtomStationarity",
+    "ConductorReduction",
+    "CriticalPairVeronese",
+    "GaugeConicBridge",
+    "LowAtomRankTwoResponse",
+    "MMRank.CriticalConductorDimensionsDirect",
+    "MMRank.GenericMatrixDirections",
+    "MMRank.LinearRankSum",
+    "MMRank.PhysicalConductor",
+    "RankOneTerminalPack",
+    "SingularAlgebraPack"
+  ]
+}

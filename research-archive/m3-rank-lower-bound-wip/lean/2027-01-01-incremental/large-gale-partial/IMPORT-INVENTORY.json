@@ -1,0 +1,101 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "GalePairSelectors": [
+      "NormalizedCorners"
+    ],
+    "GaleAffineDyads": [
+      "GalePairSelectors"
+    ],
+    "GaleGroupSums": [
+      "GaleAffineDyads"
+    ],
+    "GaleNormalizedSplit": [
+      "GaleGroupSums"
+    ],
+    "GaleCornerMoments": [
+      "GaleNormalizedSplit"
+    ],
+    "GaleSubgroupRank": [
+      "GaleCornerMoments"
+    ],
+    "GaleXDimension": [
+      "GaleSubgroupRank"
+    ],
+    "GaleProjectionRank": [
+      "GaleXDimension"
+    ],
+    "VFullactiveGroup": [
+      "GaleProjectionRank"
+    ],
+    "VGroupCorners": [
+      "VFullactiveGroup"
+    ],
+    "VGroupXCase": [
+      "VGroupCorners"
+    ],
+    "GaleTripleSingleton": [
+      "VGroupXCase"
+    ],
+    "VGroupPureZ": [
+      "GaleTripleSingleton",
+      "CapacityIntegration"
+    ],
+    "GaleXZeroAlgebra": [
+      "VGroupPureZ"
+    ],
+    "GaleXZeroDimension": [
+      "GaleXZeroAlgebra"
+    ],
+    "VGroupXZero": [
+      "GaleXZeroDimension"
+    ],
+    "VPlaneKnownCoeffs": [
+      "VGroupXZero",
+      "TriangleSupportSets"
+    ],
+    "VDoublePlaneAugment": [
+      "VPlaneKnownCoeffs",
+      "CNoConicProof07"
+    ],
+    "VGroupMixedSupport": [
+      "TriangleSupportSets",
+      "VDoublePlaneAugment"
+    ],
+    "VGroupMixedTerminal": [
+      "TriangleSupportSets",
+      "VGroupMixedSupport"
+    ],
+    "VGroupBothPurePlane": [
+      "VGroupMixedTerminal"
+    ],
+    "VGroupBothPureSupport": [
+      "TriangleSupportSets",
+      "VGroupBothPurePlane"
+    ],
+    "TwoTrianglePureTopCap": [
+      "TriangleSupportSets",
+      "VGroupBothPureSupport",
+      "FullPointSixCapacity"
+    ],
+    "GaleFactorDirections": [
+      "TwoTrianglePureTopCap"
+    ],
+    "VFullactiveConstruction": [
+      "GaleFactorDirections"
+    ],
+    "VFullactivePartition": [
+      "VFullactiveConstruction"
+    ]
+  },
+  "outside_snapshot": [
+    "CNoConicProof07",
+    "CapacityIntegration",
+    "FullPointSixCapacity",
+    "NormalizedCorners",
+    "TriangleSupportSets"
+  ],
+  "unavailable_project_import_names": [
+    "CapacityIntegration"
+  ]
+}

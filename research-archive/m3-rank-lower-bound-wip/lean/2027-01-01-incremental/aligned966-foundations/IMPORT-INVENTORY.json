@@ -1,0 +1,20 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "Aligned966IndexBase": [
+      "Tape"
+    ],
+    "Aligned966AxisBase": [
+      "Tape"
+    ],
+    "Aligned966Gauge": [
+      "TriangularGauge",
+      "Aligned966AxisBase"
+    ]
+  },
+  "outside_snapshot": [
+    "Tape",
+    "TriangularGauge"
+  ],
+  "unavailable_project_import_names": []
+}

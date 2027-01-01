@@ -1,0 +1,119 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "E630Proof01": [
+      "Chart730Core",
+      "Chart730Table",
+      "Labeling730",
+      "Labeling730Reindex",
+      "PhysicalNumbering",
+      "Mathlib.Logic.Equiv.Fin.Basic",
+      "RawStation730",
+      "Weighted233StationAxes",
+      "PhysicalAxisFamily",
+      "Floor21Bridge",
+      "HeldTriple730",
+      "AtomPairAxes",
+      "ExactPlaneEight"
+    ],
+    "E630Proof02": [
+      "E630Proof01",
+      "AxisDummy627",
+      "AxisFrame730",
+      "ChartFrames730",
+      "AxisSupport730"
+    ],
+    "E630Proof03": [
+      "E630Proof02",
+      "ChartCrossScales730",
+      "ChartScales627"
+    ],
+    "E630Proof04": [
+      "E630Proof03",
+      "ChartWeights730",
+      "ChartScaleNormalize730",
+      "ExactPlaneEight",
+      "ProjectedPairForbidden730"
+    ],
+    "E630Proof05": [
+      "E630Proof04",
+      "NativeProbe627",
+      "UnknownNormal627"
+    ],
+    "E630Proof06A": [
+      "E630Proof05"
+    ],
+    "E630Proof06B": [
+      "E630Proof06A",
+      "Mathlib.LinearAlgebra.Matrix.Rank"
+    ],
+    "E630Proof06": [
+      "E630Proof06B",
+      "E627FinalPack01"
+    ],
+    "E630Proof07A": [
+      "E630Proof06",
+      "NativeSlice"
+    ],
+    "E630Proof07B": [
+      "E630Proof07A"
+    ],
+    "E630Proof07": [
+      "E630Proof07B"
+    ],
+    "E630Proof08A": [
+      "E630Proof07",
+      "FullPointSixCapacity"
+    ],
+    "E630Proof08": [
+      "E630Proof08A"
+    ],
+    "E630Proof09A": [
+      "E630Proof08"
+    ],
+    "E630Proof09B": [
+      "E630Proof09A"
+    ],
+    "E630Proof09C": [
+      "E630Proof09B"
+    ],
+    "E630Proof09": [
+      "E630Proof09C"
+    ]
+  },
+  "outside_snapshot": [
+    "AtomPairAxes",
+    "AxisDummy627",
+    "AxisFrame730",
+    "AxisSupport730",
+    "Chart730Core",
+    "Chart730Table",
+    "ChartCrossScales730",
+    "ChartFrames730",
+    "ChartScaleNormalize730",
+    "ChartScales627",
+    "ChartWeights730",
+    "E627FinalPack01",
+    "ExactPlaneEight",
+    "Floor21Bridge",
+    "FullPointSixCapacity",
+    "HeldTriple730",
+    "Labeling730",
+    "Labeling730Reindex",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "NativeProbe627",
+    "NativeSlice",
+    "PhysicalAxisFamily",
+    "PhysicalNumbering",
+    "ProjectedPairForbidden730",
+    "RawStation730",
+    "UnknownNormal627",
+    "Weighted233StationAxes"
+  ],
+  "unavailable_project_import_names": [
+    "AtomPairAxes",
+    "ExactPlaneEight",
+    "Weighted233StationAxes"
+  ]
+}

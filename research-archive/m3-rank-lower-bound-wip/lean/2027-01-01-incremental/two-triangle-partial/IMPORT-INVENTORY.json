@@ -1,0 +1,596 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "ColoopOwnedOther": [
+      "ColoopOwnedExact"
+    ],
+    "DualMatroidClassTerminal": [
+      "DualMatroidParallel"
+    ],
+    "DualMatroidColoops": [
+      "DualMatroidClassTerminal"
+    ],
+    "DualMatroidParallel": [
+      "DualMatroidRestriction"
+    ],
+    "DualMatroidRestriction": [
+      "SupportedTestSections"
+    ],
+    "DyadTwoDimensional": [
+      "ProductCodeColumnRank"
+    ],
+    "GroupPlaneCoordinates": [
+      "TwoTriangleGroupPlanes"
+    ],
+    "NativeNineSliceAtom": [
+      "RankOneSupportSix",
+      "TwoTriangleBankSeven",
+      "CNoConicProof07"
+    ],
+    "NormalizedCorners": [
+      "GroupPlaneCoordinates"
+    ],
+    "NormalizedTester": [
+      "TwoTriangleDualWordRange"
+    ],
+    "ProductCodeColumnRank": [
+      "TwoTriangleProductCodes"
+    ],
+    "ProductRankClassification": [
+      "DyadTwoDimensional",
+      "CNoConicProof07"
+    ],
+    "RankOneSupportSix": [
+      "CapacityIntegration",
+      "AtomGraph"
+    ],
+    "RawFillBase": [
+      "TwoTriangleScaledCover"
+    ],
+    "RawFillU": [
+      "RawFillBase"
+    ],
+    "RawFillV": [
+      "RawFillBase"
+    ],
+    "RawFillW": [
+      "RawFillBase"
+    ],
+    "ReciprocalShears": [
+      "TwoTriangleReciprocal"
+    ],
+    "ReciprocalTriple": [
+      "ReciprocalShears"
+    ],
+    "SupportedRelationRank": [
+      "DualMatroidRestriction"
+    ],
+    "SupportedTestSections": [
+      "TwoTriangleNormalTester"
+    ],
+    "ThirdProbeRankBase": [
+      "TwoTrianglePhysicalChart",
+      "PlaneSelectors"
+    ],
+    "TriangleSupportSets": [
+      "TwoTriangleBankSeven"
+    ],
+    "TriangleSymmetryBase": [
+      "TwoTrianglePhysicalChart",
+      "NativePhysicalGauge"
+    ],
+    "TriangularGauge": [
+      "TwoTriangleAxes"
+    ],
+    "TwoTriangleAxes": [
+      "TwoTriangleLabels",
+      "PhysicalNumbering",
+      "AtomGraph"
+    ],
+    "TwoTriangleBankRankLower": [
+      "TwoTriangleRankU",
+      "TwoTriangleRankV",
+      "TwoTriangleRankW"
+    ],
+    "TwoTriangleBankSeven": [
+      "TwoTriangleBankRankLower"
+    ],
+    "TwoTriangleDualWordRange": [
+      "TwoTriangleProductCodes"
+    ],
+    "TwoTriangleGroupPlanes": [
+      "TwoTriangleOuterSection"
+    ],
+    "TwoTriangleKnownRays": [
+      "TwoTriangleShearExtraction",
+      "TwoTriangleChartExtras"
+    ],
+    "TwoTriangleLabels": [
+      "CWeighted233Proof11",
+      "PhysicalBroadPartial"
+    ],
+    "TwoTriangleMaximality": [
+      "TwoTrianglePhysicalChart",
+      "AtomExtensions"
+    ],
+    "TwoTriangleNormalAxes": [
+      "TriangularGauge"
+    ],
+    "TwoTriangleNormalTester": [
+      "NormalizedTester"
+    ],
+    "TwoTriangleOuterSection": [
+      "SupportedTestSections"
+    ],
+    "TwoTrianglePhysicalChart": [
+      "TwoTriangleRawAssembly"
+    ],
+    "TwoTriangleProductCodes": [
+      "TwoTriangleBankSeven"
+    ],
+    "TwoTriangleRankU": [
+      "ThirdProbeRankBase"
+    ],
+    "TwoTriangleRankV": [
+      "ThirdProbeRankBase"
+    ],
+    "TwoTriangleRankW": [
+      "ThirdProbeRankBase"
+    ],
+    "TwoTriangleRawAssembly": [
+      "RawFillU",
+      "RawFillV",
+      "RawFillW"
+    ],
+    "TwoTriangleRebaseCover": [
+      "TwoTriangleMaximality",
+      "TwoTriangleBankSeven"
+    ],
+    "TwoTriangleReciprocal": [
+      "TwoTriangleNormalAxes"
+    ],
+    "TwoTriangleScalars": [
+      "TwoTriangleKnownRays"
+    ],
+    "TwoTriangleScaledCover": [
+      "TwoTriangleScaledSupport"
+    ],
+    "TwoTriangleScaledSupport": [
+      "TwoTriangleScaledTape"
+    ],
+    "TwoTriangleScaledTape": [
+      "TwoTriangleStationSets"
+    ],
+    "TwoTriangleShearExtraction": [
+      "TwoTriangleStations"
+    ],
+    "TwoTriangleStationSets": [
+      "TwoTriangleSupportTransport"
+    ],
+    "TwoTriangleStations": [
+      "ReciprocalTriple"
+    ],
+    "TwoTriangleSupportTransport": [
+      "TwoTriangleTermScale"
+    ],
+    "TwoTriangleTermScale": [
+      "TwoTriangleScalars"
+    ],
+    "CommonStarFiveSupport": [
+      "TriangleSupportSets",
+      "CommonStarHeldRank",
+      "NativeFiveStrict"
+    ],
+    "CommonStarHeldRank": [
+      "SupportedRelationRank",
+      "CriticalMaskSets",
+      "NormalizedCorners",
+      "RestrictedTape"
+    ],
+    "CommonStarSandwichBase": [
+      "CommonStarFiveSupport"
+    ],
+    "CommonStarThirdStation": [
+      "NativeNineSliceAtom",
+      "TriangleSupportSets",
+      "TriangleSymmetryBase"
+    ],
+    "CommonTopNativeTests": [
+      "TriangleSupportSets",
+      "PointProjectionGeneral",
+      "CriticalMaskSets"
+    ],
+    "CommonTopQuotientChart": [
+      "PointProjectionCapacity"
+    ],
+    "CriticalMaskSets": [
+      "TwoTriangleProductCodes",
+      "CNoConicProof07",
+      "RankOneSupportSix"
+    ],
+    "PlaneFourAfterDeletion": [
+      "CriticalMaskSets",
+      "DualMatroidRestriction",
+      "NativeFourProportional"
+    ],
+    "PointComplementDim": [
+      "PointProjectionBudget",
+      "FullPointSixCapacity"
+    ],
+    "PointProjectionBudget": [
+      "ProjectedNativeRowBank"
+    ],
+    "PointProjectionCapacity": [
+      "PointComplementDim",
+      "CriticalMaskSets"
+    ],
+    "PointProjectionGeneral": [
+      "PointComplementDim"
+    ],
+    "ProjectedNativeRowBank": [
+      "DualMatroidClassTerminal",
+      "RankOneSupportSix",
+      "CNoConicProof07"
+    ],
+    "TriangleCycleLiteralU": [
+      "TriangleSymmetryBase"
+    ],
+    "TriangleCycleLiteralV": [
+      "TriangleSymmetryBase"
+    ],
+    "TriangleCycleLiteralW": [
+      "TriangleSymmetryBase"
+    ],
+    "TriangleRefEntries": [
+      "TriangleSymmetryBase"
+    ],
+    "TriangleSymmetryChart": [
+      "TriangleCycleLiteralU",
+      "TriangleCycleLiteralV",
+      "TriangleCycleLiteralW",
+      "TriangleSymmetryChartU",
+      "TriangleSymmetryChartV",
+      "TriangleSymmetryChartW"
+    ],
+    "TriangleSymmetryChartU": [
+      "TriangleRefEntries"
+    ],
+    "TriangleSymmetryChartV": [
+      "TriangleRefEntries"
+    ],
+    "TriangleSymmetryChartW": [
+      "TriangleRefEntries"
+    ],
+    "TriangleSymmetryExact": [
+      "TriangleSymmetrySupports",
+      "TwoTriangleRebaseCover"
+    ],
+    "TriangleSymmetrySupports": [
+      "TriangleSymmetryChart",
+      "TwoTriangleSupportTransport"
+    ],
+    "CommonRowEightPhysical": [
+      "CommonStarZ4Dim",
+      "RankOneSupportSix"
+    ],
+    "CommonStarFivePlane": [
+      "CommonStarFiveSupport",
+      "PlaneFourAfterDeletion"
+    ],
+    "CommonStarSandwichCoords": [
+      "CommonStarSandwichBase"
+    ],
+    "CommonStarZ4Dim": [
+      "TriangleSupportSets",
+      "CommonStarSandwichCoords"
+    ],
+    "CommonStarZ4ZeroPencil": [
+      "CommonRowEightPhysical"
+    ],
+    "CommonStarZ4ZeroTerminal": [
+      "TriangleSupportSets",
+      "CommonStarZ4ZeroPencil"
+    ],
+    "CommonTopMaskCaps": [
+      "TriangleSupportSets",
+      "CommonTopQuotientChart",
+      "LiteralFiveCapacity",
+      "CriticalMaskSets"
+    ],
+    "CommonTopSupportRank": [
+      "TriangleSupportSets",
+      "CommonTopMaskCaps",
+      "CommonTopNativeTests"
+    ],
+    "CommonTopZeroSurplusTerminal": [
+      "TriangleSupportSets",
+      "ZeroSurplusCommonColumn"
+    ],
+    "M2DetPolar": [
+      "M2NativeTiny"
+    ],
+    "M2NativeTiny": [
+      "DyadTwoDimensional",
+      "NativeDualSelectors"
+    ],
+    "M2SixBasis": [
+      "M2DetPolar",
+      "CNoConicProof07"
+    ],
+    "M2SixTerminal": [
+      "M2SixBasis"
+    ],
+    "PointBasisSaturation": [
+      "CommonTopSupportRank",
+      "DualMatroidColoops"
+    ],
+    "PureNativeRowFactor": [
+      "NativeNineSliceAtom",
+      "ProjectedNativeRowBank"
+    ],
+    "PureNativeSupportSplit": [
+      "PureNativeRowFactor"
+    ],
+    "StarGroupCodeRank": [
+      "TwoTriangleGroupPlanes",
+      "ProductCodeColumnRank"
+    ],
+    "StarGroupColumnAnn": [
+      "StarGroupCodeRank"
+    ],
+    "TriangleSymmetryAllMasks": [
+      "TriangleSymmetryMasks"
+    ],
+    "TriangleSymmetryMasks": [
+      "TriangleSymmetryExact",
+      "TriangleRefEntries",
+      "TwoTriangleProductCodes"
+    ],
+    "TwoTriangleCoreEvaluation": [
+      "TwoTriangleProductCodes"
+    ],
+    "TwoTriangleCoreM2": [
+      "TwoTriangleCoreEvaluation",
+      "DyadTwoDimensional"
+    ],
+    "ZeroSurplusCommonColumn": [
+      "PointBasisSaturation"
+    ],
+    "ColoopDoubleTop": [
+      "ColoopSelector"
+    ],
+    "ColoopKnownSupport": [
+      "ColoopDoubleTop",
+      "CommonStarSandwichBase",
+      "RankOneSupportSix"
+    ],
+    "ColoopSelector": [
+      "NormalizedCorners",
+      "ProductRankClassification"
+    ],
+    "CommonColSixSupport": [
+      "PointProjectionBudget"
+    ],
+    "CommonStarDirectionCounts": [
+      "CommonStarFiveDelete",
+      "CommonStarThirdStation",
+      "ProductRankClassification"
+    ],
+    "CommonStarFiveDelete": [
+      "CommonStarFivePlane",
+      "CommonTopMaskCaps",
+      "CommonStarZ4ZeroTerminal"
+    ],
+    "CommonStarMixedCount": [
+      "CommonStarDirectionCounts"
+    ],
+    "CommonTopExteriorProjection": [
+      "LiteralRestrictedIndices"
+    ],
+    "CommonTopMirrorSupport": [
+      "TriangleSupportSets",
+      "GeneralPointProjectionExact",
+      "CriticalMaskSets"
+    ],
+    "CommonTopTenColumns": [
+      "TriangleSupportSets",
+      "CommonTopTenMatroid"
+    ],
+    "CommonTopTenMatroid": [
+      "CommonTopExteriorProjection"
+    ],
+    "GeneralPointProjectionExact": [
+      "CommonTopTenColumns"
+    ],
+    "LiteralRestrictedIndices": [
+      "CommonTopZeroSurplusTerminal",
+      "DualMatroidClassTerminal"
+    ],
+    "M2ScalarRestriction": [
+      "TwoTriangleCoreMixed",
+      "M2ScalarRigidity"
+    ],
+    "M2ScalarRigidity": [
+      "M2ScalarStructure"
+    ],
+    "M2ScalarStructure": [
+      "M2SixTerminal"
+    ],
+    "StarGroupCap": [
+      "TriangleSupportSets",
+      "StarGroupColumnAnn",
+      "TriangleSymmetryBase",
+      "RankOneSupportSix"
+    ],
+    "TwoTriangleCoreMixed": [
+      "TwoTriangleCoreM2",
+      "M2ScalarStructure"
+    ],
+    "ColoopBothZero": [
+      "ColoopKnownSupport",
+      "ColoopZeroStarTerminal"
+    ],
+    "ColoopMixedIntersection": [
+      "PureNativeFourRow"
+    ],
+    "ColoopOneZeroData": [
+      "ColoopBothZero"
+    ],
+    "ColoopZeroStarData": [
+      "ColoopSelector",
+      "TriangleSymmetryBase",
+      "CommonStarSandwichBase",
+      "PointProjectionBudget"
+    ],
+    "ColoopZeroStarQuotients": [
+      "ColoopZeroStarSupport"
+    ],
+    "ColoopZeroStarSupport": [
+      "ColoopZeroStarData",
+      "CommonColSixSupport",
+      "NativeNineSliceAtom"
+    ],
+    "ColoopZeroStarTerminal": [
+      "ColoopZeroStarQuotients",
+      "TriangleSymmetryMasks"
+    ],
+    "CommonStarBTest": [
+      "CommonStarOverlapNine"
+    ],
+    "CommonStarOldSix": [
+      "CommonStarOldSixBase"
+    ],
+    "CommonStarOldSixBase": [
+      "CommonStarMixedCount",
+      "PureNativeSupportSplit"
+    ],
+    "CommonStarOverlapNine": [
+      "CommonStarOverlapTen"
+    ],
+    "CommonStarOverlapOne": [
+      "CommonStarOldSix"
+    ],
+    "CommonStarOverlapSlot": [
+      "CommonStarOverlapOne"
+    ],
+    "CommonStarOverlapTen": [
+      "CommonStarOverlapSlot"
+    ],
+    "CommonTopMirrorTerminal": [
+      "TriangleSupportSets",
+      "CommonTopMirrorSupport"
+    ],
+    "PureNativeFourEq": [
+      "PureNativeSupportSplit"
+    ],
+    "PureNativeFourRow": [
+      "PureNativeFourEq"
+    ],
+    "ColoopBothUnitPlane7": [
+      "ColoopBothUnitShape",
+      "PureNativeFourEq"
+    ],
+    "ColoopBothUnitShape": [
+      "ColoopBothZero"
+    ],
+    "ColoopCrossNormalized": [
+      "ColoopCrossRow"
+    ],
+    "ColoopCrossRow": [
+      "ColoopCrossSelector"
+    ],
+    "ColoopCrossSelector": [
+      "ColoopBothUnitPlane7",
+      "PlaneSelectorDirection"
+    ],
+    "ColoopOneZeroPlane": [
+      "ColoopOneZeroData",
+      "PureNativeFourEq",
+      "CriticalMaskSets"
+    ],
+    "ColoopOneZeroPlaneEight": [
+      "ColoopOneZeroPlane"
+    ],
+    "ColoopOwnedSlot": [
+      "ColoopTripleScalars",
+      "ColoopMixedIntersection"
+    ],
+    "ColoopTripleCore": [
+      "ColoopCrossNormalized"
+    ],
+    "ColoopTripleScalars": [
+      "ColoopTripleCore"
+    ],
+    "CommonStarBExtract": [
+      "CommonStarBFullSandwich"
+    ],
+    "CommonStarBFullSandwich": [
+      "CommonStarBTest"
+    ],
+    "CommonStarBNonzeroShear": [
+      "CommonStarBSupport",
+      "FibreCapacity"
+    ],
+    "CommonStarBSupport": [
+      "CommonStarBExtract"
+    ],
+    "CommonStarBSupportRanks": [
+      "CommonStarBNonzeroShear"
+    ],
+    "ColoopOwnedForms": [
+      "ColoopOwnedSlot"
+    ],
+    "ColoopOneZeroReindex": [
+      "ColoopOneZeroPlaneEight"
+    ],
+    "ColoopOwnedNativeSlice": [
+      "ColoopOwnedForms"
+    ],
+    "ColoopSectionLinear": [
+      "GroupPlaneCoordinates"
+    ],
+    "CommonStarBExtraRanks": [
+      "CommonStarBSupportRanks"
+    ],
+    "CommonStarBSupportFinal": [
+      "CommonStarBExtraRanks"
+    ],
+    "ColoopOwnedCoefficients": [
+      "ColoopOwnedNativeSlice"
+    ],
+    "CommonStarBTwoLabels": [
+      "CommonStarBSupportFinal"
+    ],
+    "ColoopOwnedExact": [
+      "ColoopOwnedCoefficients"
+    ]
+  },
+  "outside_snapshot": [
+    "AtomExtensions",
+    "AtomGraph",
+    "CNoConicProof07",
+    "CWeighted233Proof11",
+    "CapacityIntegration",
+    "FibreCapacity",
+    "FullPointSixCapacity",
+    "LiteralFiveCapacity",
+    "NativeDualSelectors",
+    "NativeFiveStrict",
+    "NativeFourProportional",
+    "NativePhysicalGauge",
+    "PhysicalBroadPartial",
+    "PhysicalNumbering",
+    "PlaneSelectorDirection",
+    "PlaneSelectors",
+    "RestrictedTape",
+    "TwoTriangleChartExtras"
+  ],
+  "unavailable_project_import_names": [
+    "AtomExtensions",
+    "AtomGraph",
+    "CapacityIntegration",
+    "NativeFourProportional",
+    "PlaneSelectors",
+    "TwoTriangleChartExtras"
+  ]
+}

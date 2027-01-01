@@ -1,0 +1,6 @@
+import H4ThreeResponders
+import H4PassiveReferencePhysical
+
+set_option pp.fullNames true
+#print axioms M3Integration.symbolic_h4_three_responders_impossible
+#print axioms M3Integration.symbolic_h4_passive_reference

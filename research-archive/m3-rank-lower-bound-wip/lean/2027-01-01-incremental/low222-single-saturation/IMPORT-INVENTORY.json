@@ -1,0 +1,111 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "SingleSaturationReindex": [
+      "OddCompanionStationTerminal",
+      "RawStation730"
+    ],
+    "SingleSaturationFrame": [
+      "SingleSaturationReindex",
+      "CHigh222Proof05"
+    ],
+    "SingleSaturationPhysical": [
+      "SingleSaturationFrame"
+    ],
+    "SingleSaturationOneFull": [
+      "SingleSaturationReindex",
+      "ArbitraryPlaneExtract730"
+    ],
+    "OneMiss222GraphData": [
+      "CHigh222Proof05",
+      "Weighted233StationAxes",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "ComplementaryPlaneHigh": [
+      "SingleSaturationFrame"
+    ],
+    "OneMiss222Stations": [
+      "ActualAtoms"
+    ],
+    "OneMiss222Setup": [
+      "OneMiss222Stations",
+      "PlaneSelectors"
+    ],
+    "OneMiss222Frame": [
+      "OneMiss222Stations",
+      "OneMiss222GraphData",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "ComplementaryGraphData": [
+      "OneMiss222GraphData"
+    ],
+    "OneMiss222Basic": [
+      "OneMiss222Stations"
+    ],
+    "OneMiss222Geometry": [
+      "OneMiss222Basic",
+      "PlaneSelectors",
+      "AtomGraph"
+    ],
+    "OneMiss222Companion": [
+      "OneMiss222Geometry",
+      "OneMiss222Setup",
+      "SingleSaturationOneFull"
+    ],
+    "OneMiss222Six": [
+      "OneMiss222Companion",
+      "OneMissSix"
+    ],
+    "OneMiss222Eight": [
+      "OneMiss222Companion",
+      "OneMissPlane",
+      "TwinPlaneSplit"
+    ],
+    "OneMiss222Local": [
+      "OneMiss222Six",
+      "OneMiss222Eight"
+    ],
+    "OneMiss222Reindex": [
+      "OneMiss222Local",
+      "OneMissReindex"
+    ],
+    "OneMiss222IncidenceSetup": [
+      "OneMiss222Frame",
+      "OneMiss222Setup",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "OneMiss222Physical": [
+      "OneMiss222Reindex",
+      "OneMiss222IncidenceSetup",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "R11GraphOneMiss": [
+      "OneMiss222GraphData"
+    ],
+    "R11PhysicalOneMiss": [
+      "R11GraphOneMiss",
+      "OneMiss222Physical"
+    ]
+  },
+  "outside_snapshot": [
+    "ActualAtoms",
+    "ArbitraryPlaneExtract730",
+    "AtomGraph",
+    "CHigh222Proof05",
+    "Mathlib.Tactic.Tauto",
+    "OddCompanionStationTerminal",
+    "OneMissPlane",
+    "OneMissReindex",
+    "OneMissSix",
+    "PlaneSelectors",
+    "RawStation730",
+    "TwinPlaneSplit",
+    "Weighted233StationAxes"
+  ],
+  "unavailable_project_import_names": [
+    "ActualAtoms",
+    "AtomGraph",
+    "PlaneSelectors",
+    "Weighted233StationAxes"
+  ]
+}

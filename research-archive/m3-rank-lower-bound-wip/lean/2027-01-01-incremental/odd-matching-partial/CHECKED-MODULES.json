@@ -1,0 +1,480 @@
+{
+  "scope": "Exact physical [6,6,6] odd matching prefix with explicit maximality, plane8/plane7/exact6, old-empty ranks, d2/e3, rebase and active original-axis support4. Full odd matching residual exclusion remains uncompiled.",
+  "verification": "Previous incremental kernel-checked source/object receipt; not an archive replay. Object binaries and logs intentionally not distributed.",
+  "modules": [
+    {
+      "module": "OddActiveAxisPack",
+      "source_sha256": "84b3fd6f01658cf76f49bedc545ddd3e26e6553a459e5be50c935a2c875e7b58",
+      "checked_object_sha256": "43ccbfbbaefee19a874b9ec642b6753b5c48385586aa1aff430edacf9c8dc805",
+      "prior_receipt_sha256": "907819e2e502d4cd1bc2c1afe6d4ee73f6f88a41a8e4fa594f7529328bbea7f5"
+    },
+    {
+      "module": "OddBIndependence",
+      "source_sha256": "88a2d768e3edc128b1e2dd86f2d0120353fe29253a2c8f08fada5c51f3528fdc",
+      "checked_object_sha256": "0fc07156df2c720780d507fc451a6a724d92ca5bb4dfc7c7b10f0aa8efb3a077",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddBothCsolo",
+      "source_sha256": "72276b2d2ab51ab535a8f7f914d024b9503982e571b3ed9ed5086474d7325e02",
+      "checked_object_sha256": "6915b1e62130ffefceaf84cdc5a9ee99caaaf1570116ae2e183d7227c6e8d7a4",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddCentralContraction",
+      "source_sha256": "11efed86d5823c7d5287a6b11aa77d3a266c0634f2d105abe66d7651a1af5705",
+      "checked_object_sha256": "3efa565bcf64e42b029355be8e9f7b9e7043d9497ca5685fb76a66ddb3951efa",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddColoopBasePack",
+      "source_sha256": "c991b8d09c181748efe700b7a041d9eed20a515f3fd45428207424009f338d92",
+      "checked_object_sha256": "9fa819f9a9ae3f83a6abe805461fb08f73c94625da3925aea6b68453427f221d",
+      "prior_receipt_sha256": "665caf9c9fa248a55cbf35889d7f1411dcf788980b8103b42798b266a8279c8b"
+    },
+    {
+      "module": "OddColoopRankPack",
+      "source_sha256": "9d952ad3c94396e3396b35d29117d6c8458a80fff86c8aa3e02fcdaf3761e169",
+      "checked_object_sha256": "25b9375dd75d434e6f3c327ea77edfc840ec6f81052a9e203fc0746c1a118b06",
+      "prior_receipt_sha256": "d46ae348bf77ea0c52388b0aa1c00d69a82cd5de47c714a835ef3d301d5a90a4"
+    },
+    {
+      "module": "OddCommonColumnPlane",
+      "source_sha256": "d4d88d20a352838938dbe36b577e90285b0b6dcc2dca66b0e2fbc5d730b2ed65",
+      "checked_object_sha256": "50065d1b706ee0be0b4a3c48aabc912386ae9648ce234cab1de6b6c06a83577a",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddCommonOutsideRow",
+      "source_sha256": "9f96743056c882599183080f62a77aa3b4d381beae82b60e907105f88dc67204",
+      "checked_object_sha256": "41f332036fe892d4810641b76602031ee09540a2f3184974e274e3668dfbd776",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddCompanionStationTerminal",
+      "source_sha256": "0d10764a3798619254ddf83d5d75a4553cfe5d5e4b51d455319066a949ab218a",
+      "checked_object_sha256": "356fbbf6d38af4d598a574bd2c158300558856fae939780af71d9916508814d1",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddCrossFrame",
+      "source_sha256": "63aa1841662aa06cb022a434b34b1584ca0a41c14ebd10530e77fb511a5bc7be",
+      "checked_object_sha256": "59ab0522412da184dc974605832b10bcf990724ec51f87dbe928e907ee64d7fe",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddD2E3Pack",
+      "source_sha256": "cbee0671f0bf9c2686ddaf96e53bcb256e9960e375acb916b37bbead2e66cf2b",
+      "checked_object_sha256": "b7a246d02331d57b1cb76f563e210e4c523d29ca926355256a7265f1b54a4208",
+      "prior_receipt_sha256": "8e08469fa799600185c3cc738d546eb7d0855da2fefc6410e8ab43260bfa1fc5"
+    },
+    {
+      "module": "OddDirectedCode",
+      "source_sha256": "0bdf17206a936036d1dd2e1eb50b31f3e59a376fd16972bac79d69dd9e64634c",
+      "checked_object_sha256": "62ae72f87a99250f8261ef6d7137cabf5bd5769bcf4dc70b14499ed802de5cfa",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddDirectedProductBound",
+      "source_sha256": "1cd4bb6e6e2d5161c667d02f7f7f9e6503a31823a9be950319fe109e677479a1",
+      "checked_object_sha256": "668eb95326c60be2a56f8f884c1ef84cac3b8f718ee53f2ce0dcf8636c702d74",
+      "prior_receipt_sha256": "9d02631a8d71a55c60560600005d0313f9fa901a5bf5ad88fbee5dcf420449f7"
+    },
+    {
+      "module": "OddExactSix",
+      "source_sha256": "f3c1f03bdd9237a0dd0d87a35bb227eec55570f8140b09f157d0be62b1359f17",
+      "checked_object_sha256": "63b28da5bff2758a4ba581e4363e61dc79afe67e0a5cf7961996a31fbd7dfd82",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddExteriorAWord",
+      "source_sha256": "451c835430ce18da8d66e1e894283906c653dfe74e9256ba014b514e4f51e315",
+      "checked_object_sha256": "009faef642b1ea0f634f81181ee8095afe080e5c1458a5ac315ba74c1034fe2e",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddExtraCount",
+      "source_sha256": "d6a8e551b674122ba009441020efdae83919ca5facd74f9c9923d09e3a877e5d",
+      "checked_object_sha256": "80f66566a31c1069dc1454d235947d93dd9d7f2719927b3df3c937aa5b827b10",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameActiveSupport",
+      "source_sha256": "05eff51fb5c44c15653c8c0b98948445103b4518148bbf1418993485109472f1",
+      "checked_object_sha256": "d52499cdbc1d9851924bf1e476a90ede8cb51294e7ac50822b4814a300716f48",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameForced",
+      "source_sha256": "d3a77fae58bb914918de95a872a72fcaa77c50f75df455418eca80b0476a5587",
+      "checked_object_sha256": "8dbb4f16a88d9b39597ff06e1f0dabd3b00bdb0ad1130b235c195258f807a387",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameFourRows",
+      "source_sha256": "caae00874dd5f8b0a012e06dda502784303261c39130ef9d79dc8d23c42b3738",
+      "checked_object_sha256": "4b98399ea9283f3396efeb7a7e2af33d827c7b8dff246b9c480a3ce9bdaf03d5",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameNormals",
+      "source_sha256": "6145002a9a1f85c0b6f33e79a38fc9b35240215888c38c3db150847f06406ea7",
+      "checked_object_sha256": "494324fcca2752877f0f5465e3dbe4b771cdd5b8f3d9f6932f93aca5636b71d1",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameOldCCount",
+      "source_sha256": "981d32fc4e291efad9cfb05ca6aade005f94cc7876001c4c52650c4b796b6551",
+      "checked_object_sha256": "d8db6cad0243454af105e8c1057b4af34540d9fab9de743f06e2bd0f1034e07d",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameOldCTwoOutside",
+      "source_sha256": "e9974763517696f55832ca2948ef911557e3f6590fedbd94a261d599f45220db",
+      "checked_object_sha256": "16d2968e15a5ff38f32a7fecb8bb67cdf40fa3aa71f2456101e844c90d286ea6",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameRelation",
+      "source_sha256": "814adca47d204d3ee4ccfb72adea3dea0365ab8ec450484d9fae04ee73b1f519",
+      "checked_object_sha256": "677c1997ee3360d06ddfd97ae38ad942efbabcbf39c8a78610a6c8cbf3848184",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameSelectorPlane",
+      "source_sha256": "90c28d62707e20ff5564337368920078622c4eadbf750155babf372a183a44bb",
+      "checked_object_sha256": "71683932779b93cded164cea22cfdc65df26cc2189858880f753c864293ab34b",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameUniquePair",
+      "source_sha256": "2d76890d961977e09f5f62d8365e6b1416d734293721428446932019c087256b",
+      "checked_object_sha256": "ebfa2b1739a8951dc97b0029f730e85ecd1b30fc4609c68017a77d007bf28cf4",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddFrameZeroRow",
+      "source_sha256": "4760c450a40913fe0c31b774c415b540b7891dab60970afa130aeb52888ff533",
+      "checked_object_sha256": "5db06418e632a7f3363c138786752493eb74f5294c9eec5e0c8115531d6bc20b",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddGrowthFlagFibre",
+      "source_sha256": "40c840bf5489e8d8bb30af60582dff4fa1b629c678ca863beb2963fe65e73b75",
+      "checked_object_sha256": "022e1d4204e9d0d07ab391170facfb48ddc2d496f92d5fa84c33a9f6234436be",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddGrowthFlagPolynomial",
+      "source_sha256": "158ee1ab1a5574d004be407eef5caae4bfaedd413cda98600e9c2373c4a08833",
+      "checked_object_sha256": "e4d342d36ae92c3602e967b8a4f566d7e297aa676242db52a92627a2cc3bba43",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddGrowthInactiveFibre",
+      "source_sha256": "1d4df0e977770469d749ec5e20f5596fabe82cca0120ec5de790bada43ccc7e7",
+      "checked_object_sha256": "f1f176ec3fa2a4f755c0c9cc30455773d13021ba8e589a31c79f3d8513b63672",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddGrowthNormalPlane",
+      "source_sha256": "2c78a93e1a9b152be66b77d0ac3cf412d340ef221b2cad88484aed88e2d42cc1",
+      "checked_object_sha256": "c9783e71b7922c0e69c23f023ddbc0a444dd482e880ea402b52e7e879f3e8b94",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddGrowthOffComplement",
+      "source_sha256": "1e18f9306a35db92333b399e2bc540f84c6d33f3cc84855366196ccb69815303",
+      "checked_object_sha256": "679c09dc41a94c86fe90456b46ce348ba2e7e8990165228202fc58902178a6a2",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddGrowthOffGroups",
+      "source_sha256": "8eace64a48f9e450e9c0a0d68dbeba815b314d8c56daa91aff575fc629990c4e",
+      "checked_object_sha256": "b682502382bfe6722f9c4a4aa7f230ce50b5d983c158e6e93db714e9ba34bf69",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddGrowthOffRows",
+      "source_sha256": "dd93a1ab3bba8ec48ddd1bd645b4a7aae244e8160a745a6e3d9d2dc5ec10c23c",
+      "checked_object_sha256": "cf12504811d733efa4984913751684c6471d29169f197058f84a3b68d5aa0764",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddGrowthOffTerminal",
+      "source_sha256": "b6dfd3dfd24f8df033236c554b30f45d1d165b67fe2e4c2bd7cbfaa875220aa3",
+      "checked_object_sha256": "e95422ef9bc7df3c9182d3058219678a5e12756db4ddae8e35de40927eb6ea93",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddLabels",
+      "source_sha256": "b54a8ef2e501b18c0bda2dd6f4dab4f15531adb9e4c65464d4a46f72c7fc6df5",
+      "checked_object_sha256": "8d9cc58aacceddc8a5079f318bece046b693b2078a2df6009109651e3cb97c51",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddMaximality",
+      "source_sha256": "6e462125bf3f3cc214a6e0f08f1e08463fcd5b8a21dd2feba21e607312223597",
+      "checked_object_sha256": "cb3777f2832bfe197ffa9019b68ea79e4fe88b08f4b4637b7e90f90c474fd1f9",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddMixedExtras",
+      "source_sha256": "7b96542e7bc229a795a3b2de40f5ed98b1eeee1b2b83a3498b5d26ce32cf90fa",
+      "checked_object_sha256": "a43470f8534450cc75244440b97311c2fe395373c8cee7251268c7828ac67f7d",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddNormal",
+      "source_sha256": "9bbd1be401c5aea7b34d8cd48a43ba0d71077ff23414dbf7ece7414a740cc5e0",
+      "checked_object_sha256": "b167307a903b6d4b13ff6b7a5a5ad85f1ac517b5cd1de7c4ecb71d914e724573",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddOldEmptyBasePack",
+      "source_sha256": "233a6fba46f0fcebcb4e054c83c2eee744a8b3048d045ee5380ad7146930ccae",
+      "checked_object_sha256": "5b49dc6dc22470881f1fae3e1fdfa8174657d54da33c14b5397d630f48b7bd4c",
+      "prior_receipt_sha256": "095a7d1045f630c08747359b53ee60a59756aeb84588652c93e5e2fe5ad76fcd"
+    },
+    {
+      "module": "OddOldEmptyCodePack",
+      "source_sha256": "fc73ac6225a0de4fd2a7706937383d5524b91593f934dac5fb782460aabe8f43",
+      "checked_object_sha256": "f3a2bbc25a4f0880ec958bd12a21c75cddf51722725e5a64a436314ac0d7a735",
+      "prior_receipt_sha256": "bde3706d551d767c85b826f334e8f0f9ade486512faad6d0cd1a461078fd43b9"
+    },
+    {
+      "module": "OddOldEmptyData",
+      "source_sha256": "33fb98384f2ccf7d4fe27c6d9c57ad22fa6c75d6e2815aa0d152aae7a28ccc67",
+      "checked_object_sha256": "110035bd39fac6bcf3136861843329c5491a41d33b89e16c375d3c7140efdbf9",
+      "prior_receipt_sha256": "9d02631a8d71a55c60560600005d0313f9fa901a5bf5ad88fbee5dcf420449f7"
+    },
+    {
+      "module": "OddOldEmptyDelete",
+      "source_sha256": "9568cf50537628a3b92e3f69990fb36da000e55be6d5f9beec43a8199f0407b5",
+      "checked_object_sha256": "9cadeeec13c8854f8e54a8a2079478b35834a4ea8725f67783d559afa61a9a83",
+      "prior_receipt_sha256": "9d02631a8d71a55c60560600005d0313f9fa901a5bf5ad88fbee5dcf420449f7"
+    },
+    {
+      "module": "OddOldEmptyFramePack",
+      "source_sha256": "f65aac6803de90ba06460dafb6eec1bad3a698bd4c8fa2baf31fa8cacd65ee2d",
+      "checked_object_sha256": "4cf75e68110818bcee9d3a590865e4850a86efeeccb1532d071393f98d75fe32",
+      "prior_receipt_sha256": "af81ae1d1437d6aa64e825c20718e7edb578673c12e329f7b3c63926038a4273"
+    },
+    {
+      "module": "OddOldEmptyRankPack",
+      "source_sha256": "f0a01ce1187f94193fa85e7fa4fecdc872d04e1fb50668c4435a5b808b847b84",
+      "checked_object_sha256": "953644017f1c2a53c2eb9bd4f0e087b5f8516755bb0daa8e1722f1d17839f6b8",
+      "prior_receipt_sha256": "70fb2c3ceefb4e7c9be2d9147834e64f64e310644f70c6d6574946bece125af9"
+    },
+    {
+      "module": "OddOldWordSupport",
+      "source_sha256": "41c1afba27335fb98bc938dd62a50ad6e98473eb548f4cd72cd50ac6da4ffa3c",
+      "checked_object_sha256": "50bf7fbbab464b62679edd3204429e6c0b2b39c77429da5f0b50327ac57e34c7",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddOldWordSupportA",
+      "source_sha256": "1c344b69d69e3e5ff8e311fa8fc162ba7dd14ac787b9ad4593f1cc1db2588b98",
+      "checked_object_sha256": "1601e7896864285aa06f60dbf83dafd32268b5ec266a996ddf0b308584f3b390",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddOldWordSupportB",
+      "source_sha256": "bdbba916782497599ad2b1cc60389cae0deaad9ded69cd9470dbcfe84848f0ef",
+      "checked_object_sha256": "ac99ccc314942e788c3490c08f46d796eea28f5e7e901043245d682096024191",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddOldWordSupportB1",
+      "source_sha256": "c39717c7294b03588a21e2aa5a3765dc8fa264c4de212d745eaa37b89339b59b",
+      "checked_object_sha256": "570349d6d15128521accaed0189ce5e8551a3e1e04dac27fa779f7c0620632f1",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddOldWordSupportB2",
+      "source_sha256": "8ed7cc8e7cd1f215d609969b4eed6b46865559674939326b7b1cdc4e14d00bb2",
+      "checked_object_sha256": "9570b690764e6c802bcc8b4deca2e07d767a3682b9d0ea77b2acbdff439c84d5",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddOldWordSupportC",
+      "source_sha256": "0a064f9d8348c0cad8153b2de33395fe7c389c6a39014185be8c5a951148903d",
+      "checked_object_sha256": "edefc2069b536e33a07a5aca6bbbc2e992bccd30866b6a38cbf28eb9b1460d65",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddOrientations",
+      "source_sha256": "9681007ce10e7e94d81f0919b67b3954ca4b1717cba012b0254f05764598a24e",
+      "checked_object_sha256": "a8f6ce0be8fb38d37d93a3449ed136bd4f515a8aa11c46601e5a82c270f09346",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddPairAndCompanion",
+      "source_sha256": "fda25ef373ce9fa91d7fcfa948c0eabb84f7f9016559f55b84b62d2413f31455",
+      "checked_object_sha256": "11af221027c1152f2b8f219d0962f82ed7ef420dc851bc93ec6622ae852ea255",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddPhysicalFullPoint",
+      "source_sha256": "0d0ee97b504a8cbdf065cf63a25976276cd328cbf0a2e913fa431ecb622901b5",
+      "checked_object_sha256": "05f1a7b85de5ba526bbb83e0b795fa20a568f1e2e0f5c59bc49fc8d1b32d7778",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddPlaneEightCount",
+      "source_sha256": "887ffc6a2d91e9a563565d51ec542c0e03ccd0800aa8a17279b421a787a90f7d",
+      "checked_object_sha256": "745ea8811d13e63b38e28c2cc5ef5fe0df26a4be992c7dd8afc020b9050bd3ac",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddPlaneEightExtras",
+      "source_sha256": "596add200113a7e59c42ffd692c8e3a2628097df97e6fe446eb7c45835dea844",
+      "checked_object_sha256": "322e8027261dfcaad607f83b872f19151758c5032818087a9d583fe603caddcb",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddPlaneSevenData",
+      "source_sha256": "40ab62c34af0995010abaeb3315708dfc3076c24009bad76c37f32a64a5cc39e",
+      "checked_object_sha256": "a9aebd599583c0d7e8f321117b266b9c57c5a84ed5e56bb4563a85accabb62d9",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddProbeRestriction",
+      "source_sha256": "f07202cb6ef1e27cc76d9d20baf1b0f6fcf742b8bee094047a3918934eca0650",
+      "checked_object_sha256": "05919a0712ab4d9f29a32bab49cb9b94be8d58e7c0dd92aaa9109c031e7aec78",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddRaw",
+      "source_sha256": "195c9e85970dc680cae21444813a10893634482fa25014716f75f1b0ba6f203a",
+      "checked_object_sha256": "9d1865bd92e45843411030627288165fb4f7fb9f27a1c27f4c95779c2e604ff3",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddRebaseCover",
+      "source_sha256": "a61eb43a7ecc6581eb1a223f0b9e4060101fd96f1919188a5f86a96887d15226",
+      "checked_object_sha256": "060527474d7a9434cf1a540715df4d0f259db724e48525945a7d4c1168461cc3",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddRebaseGroupPack",
+      "source_sha256": "0b399e6d34ebac8f6d553448118f9478351ad136b6435d4bef3ce3dcd2d2bd95",
+      "checked_object_sha256": "1b73dde436822d230eeb6875849d551a14bf41a31c41e7d751995be484281b18",
+      "prior_receipt_sha256": "e40d4d975819776a99c4d48616e8a0d78fd4e78c835ab8750b8f6323a6d45329"
+    },
+    {
+      "module": "OddResidualFramePack",
+      "source_sha256": "e07999036d1f954c4e2c2b4d3b87e68f18c3eca5ddf226a1d2aaef01033718de",
+      "checked_object_sha256": "486b5faee5a27a6e4d0ffd1bcc58c380916e717a5dd5dc34f3959c14e089a468",
+      "prior_receipt_sha256": "c3bde8524d17a31fcb903019dc47614f423e683a6012cf822d4cec19c967f1a7"
+    },
+    {
+      "module": "OddSelectedFibreSplit",
+      "source_sha256": "bd43369740730514689b89cec10a2e19b484973a5c714ba8831f21cc2487a166",
+      "checked_object_sha256": "797e26a61a53e8a9e94e54f49daf7a25617690dd66fae77dbf730dade4d73a78",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenDelete",
+      "source_sha256": "b65388d22247344307d9dc527c11eb816770135a4e8b430d8c26cae285fcfd65",
+      "checked_object_sha256": "f353971e63c41af9ef84042ba41576dc638876d913a02b8817bf96a61b98f81c",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenFibreRank",
+      "source_sha256": "1f3c260b41f6b364a8b998d05d42e7a59ffe8f821798fb47aa2eb3a1c650a9db",
+      "checked_object_sha256": "74caeca8d8288bee5f4d92f9d80b231095d915ecc5ca3295b5ed181f93b7f258",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenGroupGuard",
+      "source_sha256": "01fba741310b411c121fafa2182dd88b71ae13748e8ab430c69f7fff20c20f6b",
+      "checked_object_sha256": "1a00adc580499c9ed4df12e84508a189e7d2b200d7085883b8d7afd7db6fc942",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenInvariantCount",
+      "source_sha256": "7e8a45feb1e9c06e3809acb24a0e50f0c36cb9c389f68e145410cb1f83c869ae",
+      "checked_object_sha256": "68e82ebf4f0039c5edde4dc95155842bfbb83db410704f9b09f42021fb84b87b",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenInvariantData",
+      "source_sha256": "743a82ce6cc0c2678259c4468c1cb35dc8652b77cb2e504b90aabf38c6a2c28c",
+      "checked_object_sha256": "a93ebf54b0f2f71dcf05c60a58c7084be9ceae4456fe2978c0dda393557cb76d",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenInvariantTerminal",
+      "source_sha256": "5fa2cf3ac561cc587c83daefdb34b8fefdfcc405284ab38ba128079644ba04df",
+      "checked_object_sha256": "ef91bb2bad45ce3e1c67ad65580aaf5a97f5b9a41bdd149863c39255ffa4bf9c",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenRFrame",
+      "source_sha256": "287ea542c068e07e6836864692ed6e746133e18df555b1c556e93269d370158a",
+      "checked_object_sha256": "c613e5b41c32613c5206a9fe8d60ba8ab1480241c0d0f16c9518efefd2fa921d",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenRFrameGeometry",
+      "source_sha256": "5a4841797a54aeda94cd74293625a4faee7c1bbb85052333ee4ff22f842111ba",
+      "checked_object_sha256": "47fe40e54f33463b1a746b0f533cdb8eeaba8167fbb673b7bb163eddf9755c71",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenRStationaryCount",
+      "source_sha256": "4cfec4a27060ebc85edad628d2d2acce2303ef05583f546618e1341fe3b4dc47",
+      "checked_object_sha256": "14f4082f596219dfe20de5d45454bdc21afa80640129afcf426519d9fcc12ab0",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenRStationaryData",
+      "source_sha256": "60c62ead490498b754515ed78a866d8ae53d5364c6c296f3e573499ca4eee861",
+      "checked_object_sha256": "8c777785b2022f31446b4144b47857bbbfa2af400dfe48c7645418132cc7bcc2",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenRStationaryTerminal",
+      "source_sha256": "1c46d62cdf3bf7edadc3dc8e783e230ed694a5f450300e438750cf23aab98dda",
+      "checked_object_sha256": "234dfa455963cd71985c4aa810a5e49d10fb8b746eed7b4bd07930843a30cc69",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSevenTripleDelete",
+      "source_sha256": "1a3e4cef40609842af770d05c924ef780a8b8e2124c001a30a365bc562d4c5cb",
+      "checked_object_sha256": "da7dddc2dc812536e1f1eecf00f5700cdb4cc78c9646e3eadb00e06a5600b4ca",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddSingleOutsider",
+      "source_sha256": "3580cf0f63cb07aa2fabba25e2e0598af9d07b4ff01be9b101531dd5565d8d3c",
+      "checked_object_sha256": "419d5136772f422bc77c8219e2c079b9cbf9cd199a7439e0fb48828b4910bc73",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddStationaryEight",
+      "source_sha256": "81f5fd6e1da21447a5d356437f767c230a0e974994aab7fe48f2fd64190c42db",
+      "checked_object_sha256": "e7527449d9687684771d8ce30b1a582b2d83640517969e4c846c56b32e5959a6",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddTwoFullExterior",
+      "source_sha256": "b4d3fba9e6fa57ed2a54f325421d8c0da0d4e4e7d294335c885260e545feebcb",
+      "checked_object_sha256": "944dfb6baebd61fb3fd5d335bb0200c4716372667737404e19bc74e78ca6abbb",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    },
+    {
+      "module": "OddTwoKernelWords",
+      "source_sha256": "d4b747204b236f0beff71bbe28f64c13e0b8f5d6323788b2afec8c363741ce6c",
+      "checked_object_sha256": "b4db0b89a4be1498004478644fc68005b417d48f87b2f14158d9c55744e4b025",
+      "prior_receipt_sha256": "9d02631a8d71a55c60560600005d0313f9fa901a5bf5ad88fbee5dcf420449f7"
+    },
+    {
+      "module": "OddZSelector",
+      "source_sha256": "0e9f087df313c2ad991285eb701441ed435bd2d7a277ba06ee74c9d5805f2f11",
+      "checked_object_sha256": "2e0d9e7c313064010478e62b9aba4530c0e3bb95fa739ee0f640b87d0f804143",
+      "prior_receipt_sha256": "1f945a010928f6ad4ec7c6dc01425bcd711c9ad6512912bc92e8cb5f51e38278"
+    }
+  ]
+}

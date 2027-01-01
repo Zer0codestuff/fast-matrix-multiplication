@@ -1,0 +1,1005 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "RegularFixedGenericSource": [
+      "RegularMomentGaugeTransport",
+      "CommonSourceCompletePack"
+    ],
+    "RegularI4FixedChartQ6": [
+      "RegularFixedI4Q6",
+      "RegularFixedGenericSource",
+      "RegularI4QProfile"
+    ],
+    "RegularQ5GroupClosure": [
+      "RegularQ6GroupClosure"
+    ],
+    "RegularQ5CommonLeftConnector": [
+      "RegularQ5CommonLeft",
+      "RegularQ5GroupClosure"
+    ],
+    "RegularQ5RankTwo": [
+      "RegularQ5CommonLeftConnector"
+    ],
+    "RegularFiniteRankOpen4": [
+      "RegularFixedGenericSource"
+    ],
+    "RegularCrossProjection": [
+      "RegularFiniteRankOpen4",
+      "Mathlib.LinearAlgebra.CrossProduct"
+    ],
+    "RegularCrossFourInjective": [
+      "RegularCrossProjection",
+      "RegularDyadPairProbes"
+    ],
+    "RegularCrossPlaneFamily": [
+      "RegularCrossFourInjective"
+    ],
+    "RegularDyadNormal": [
+      "RegularDyadPairProbes"
+    ],
+    "RegularRankOneFamilyAlternative": [
+      "BinaryRowFamilyAlternative"
+    ],
+    "RegularNormalRulings": [
+      "RegularDyadNormal"
+    ],
+    "RegularTwoRulingNative": [
+      "RegularDyadNormal",
+      "RegularQ5CommonLeftConnector"
+    ],
+    "RegularCrossRankOpen": [
+      "RegularCrossPlaneFamily"
+    ],
+    "RegularCrossAxesSource": [
+      "RegularCrossRankOpen",
+      "RegularFixedGenericSource"
+    ],
+    "RegularMultiGroupMoment": [
+      "RegularQ5GroupClosure"
+    ],
+    "RegularProjectiveRepresentatives": [
+      "RegularDyadNormal",
+      "DyadMDS"
+    ],
+    "RegularCrossRankBridge": [
+      "RegularCrossRankOpen",
+      "RegularProjectiveLift"
+    ],
+    "RegularCrossPlaneTerminal": [
+      "RegularCrossRankBridge",
+      "RegularQ5GroupClosure"
+    ],
+    "RegularRankTwoNormalGroups": [
+      "RegularProjectiveRepresentatives",
+      "RegularMultiGroupMoment",
+      "RegularCrossPlaneTerminal"
+    ],
+    "RegularStationResponsePlane": [
+      "RegularTwoRulingNative",
+      "AtomReciprocity"
+    ],
+    "RegularStationInnerProjections": [
+      "RegularStationResponsePlane"
+    ],
+    "RegularBinaryPencilRoots": [
+      "RegularDyadNormal"
+    ],
+    "RegularI4Q5Projection": [
+      "RegularFixedI4Q6",
+      "RegularRankTwoNormalGroups",
+      "RegularNormalRulings"
+    ],
+    "RegularLinearProductZero": [
+      "RegularRankTwoNormalGroups"
+    ],
+    "RegularRulingWord": [
+      "RegularStationResponsePlane"
+    ],
+    "RegularStationBinaryResponse": [
+      "RegularBinaryPencilRoots",
+      "RegularStationInnerProjections"
+    ],
+    "RegularSpecialTwoRows": [
+      "RegularLinearProductZero"
+    ],
+    "RegularBinaryRankOne": [
+      "RegularRulingWord",
+      "RegularRankOneFamilyAlternative"
+    ],
+    "RegularStationRulingAssembly": [
+      "RegularI4Q5Projection",
+      "RegularStationBinaryResponse",
+      "RegularRulingWord"
+    ],
+    "RegularSemiCommonImage": [
+      "RegularBinaryRankOne"
+    ],
+    "RegularJordanRulingTerminal": [
+      "RegularSpecialTwoRows",
+      "RegularStationRulingAssembly"
+    ],
+    "RegularFiniteRankOpenN": [
+      "RegularFiniteRankOpen4"
+    ],
+    "RegularSemiBinaryTerminal": [
+      "RegularSemiCommonImage",
+      "RegularStationBinaryResponse"
+    ],
+    "RegularQ5L4Forced": [
+      "RegularJordanRulingTerminal",
+      "RegularSemiBinaryTerminal"
+    ],
+    "RegularI4AlphaInjective": [
+      "RegularI4Q5Projection"
+    ],
+    "RegularQ5CommonRowRelation": [
+      "RegularQ5RankTwo",
+      "RegularPartialProduct"
+    ],
+    "RegularQ5CommonRowCharts": [
+      "RegularQ5CommonRowRelation"
+    ],
+    "RegularLiteralPairDependence": [
+      "RegularFiniteRankOpenN",
+      "RegularRankOneFamilyAlternative"
+    ],
+    "RegularLiteralD8": [
+      "RegularI4AlphaInjective"
+    ],
+    "RegularQ5MomentSaturation": [
+      "RegularLiteralD8"
+    ],
+    "RegularRightProbe": [
+      "RegularLiteralD8"
+    ],
+    "RegularQ5ExtraMoment": [
+      "RegularQ5CommonRowCharts",
+      "RegularQ5MomentSaturation"
+    ],
+    "RegularQ5MomentCancellation": [
+      "RegularQ5ExtraMoment"
+    ],
+    "RegularLiteralPairRank": [
+      "RegularLiteralPairDependence",
+      "RegularPartialCount"
+    ],
+    "RegularFixedMaskOnPlane": [
+      "RegularI4Q5Projection"
+    ],
+    "RegularI4GeneralProjection": [
+      "RegularI4Q5Projection",
+      "RegularStationRulingAssembly"
+    ],
+    "RegularI4GeneralMoment": [
+      "RegularI4GeneralProjection"
+    ],
+    "RegularI4GeneralQ6": [
+      "RegularI4GeneralProjection",
+      "RegularI4FixedChartQ6"
+    ],
+    "RegularCommonZeroLinear": [
+      "RegularQ5CommonRowCharts"
+    ],
+    "RegularLiteralSingleton": [
+      "RegularLiteralD8"
+    ],
+    "RegularLawRankOpen": [
+      "RegularLiteralPairDependence",
+      "RegularCrossAxesSource"
+    ],
+    "RegularQ5CommonZero": [
+      "RegularQ5MomentCancellation",
+      "RegularCommonZeroLinear"
+    ],
+    "RegularLiteralDProjection": [
+      "RegularQ5MomentSaturation",
+      "RegularRightProbe"
+    ],
+    "RegularLawRankTransport": [
+      "RegularLawRankOpen"
+    ],
+    "RegularQ5JordanNoZero": [
+      "RegularQ5CommonZero"
+    ],
+    "RegularLiteralD8Assembly": [
+      "RegularLiteralDProjection"
+    ],
+    "RegularLawAxesOpen": [
+      "RegularLawRankTransport"
+    ],
+    "RegularLawGauge": [
+      "RegularLawAxesOpen"
+    ],
+    "RegularJordanQ5L4Terminal": [
+      "RegularQ5JordanNoZero",
+      "RegularRulingWord",
+      "RegularQ5MomentSaturation"
+    ],
+    "RegularJNoZeroLiteral": [
+      "RegularLiteralSingleton"
+    ],
+    "RegularLawLiteralRank": [
+      "RegularLawAxesOpen",
+      "RegularLiteralPairRank",
+      "PartialNativeBounds"
+    ],
+    "RegularI4JordanFixedQ5": [
+      "RegularI4FixedChartQ6",
+      "RegularCrossAxesSource",
+      "RegularQ5L4Forced",
+      "RegularJordanQ5L4Terminal"
+    ],
+    "RegularJLiteralGeometry": [
+      "RegularJNoZeroLiteral",
+      "RegularPartialCount"
+    ],
+    "RegularLawRankTerminal": [
+      "RegularLawLiteralRank",
+      "SingularResponseCorePack"
+    ],
+    "RegularGeneralMomentTest": [
+      "RegularQ5ExtraMoment"
+    ],
+    "RegularJActualRelation": [
+      "RegularJLiteralGeometry",
+      "RegularRightProbe"
+    ],
+    "RegularGeneralMomentCancellation": [
+      "RegularQ5MomentCancellation",
+      "RegularGeneralMomentTest",
+      "RegularCommonZeroLinear"
+    ],
+    "RegularGeneralCommonZero": [
+      "RegularGeneralMomentCancellation",
+      "RegularI4GeneralProjection",
+      "RegularQ5JordanNoZero"
+    ],
+    "RegularJSelectAtom": [
+      "RegularJActualRelation"
+    ],
+    "RegularJordanGeneralQ5L4Terminal": [
+      "RegularGeneralCommonZero",
+      "RegularRulingWord",
+      "RegularQ5MomentSaturation"
+    ],
+    "RegularJAtomCommonRow": [
+      "RegularJSelectAtom",
+      "RegularQ5MomentCancellation"
+    ],
+    "RegularI4JordanGeneralQ5": [
+      "RegularI4FixedChartQ6",
+      "RegularCrossAxesSource",
+      "RegularQ5L4Forced",
+      "RegularJordanGeneralQ5L4Terminal",
+      "RegularI4GeneralMoment"
+    ],
+    "RegularLawRankOneTerminal": [
+      "RegularLawRankTerminal",
+      "GenericDyadGroups",
+      "LiteralLineCapacity"
+    ],
+    "RegularI5TwoQuotient": [
+      "RegularI4GeneralMoment",
+      "RegularI4GeneralQ6"
+    ],
+    "RegularLawRankZeroTerminal": [
+      "RegularLawRankOneTerminal",
+      "RegularI4AlphaInjective"
+    ],
+    "RegularLawConicAlgebra": [
+      "RegularLawRankZeroTerminal",
+      "RegularCommonZeroLinear"
+    ],
+    "RegularSpecialMomentAlgebra": [
+      "RegularLawConicAlgebra",
+      "RegularJAtomCommonRow"
+    ],
+    "RegularMovingLawAlgebra": [
+      "RegularLawConicAlgebra",
+      "RegularProjectiveRepresentatives"
+    ],
+    "RegularQ5L4Terminal": [
+      "RegularStationRulingAssembly",
+      "RegularSpecialMomentAlgebra",
+      "RegularSemiBinaryTerminal",
+      "RegularJordanQ5L4Terminal",
+      "RegularLiteralD8Assembly",
+      "RegularFixedMaskOnPlane"
+    ],
+    "RegularI4FixedChartQ5": [
+      "RegularI4FixedChartQ6",
+      "RegularQ5L4Forced",
+      "RegularQ5L4Terminal",
+      "RegularI4JordanFixedQ5",
+      "RegularLawGauge"
+    ],
+    "RegularMovingLawOpen": [
+      "RegularLawGauge",
+      "RegularI4GeneralProjection"
+    ],
+    "RegularMovingLawGauge": [
+      "RegularMovingLawOpen"
+    ],
+    "RegularMovingSpecialMoment": [
+      "RegularMovingLawAlgebra",
+      "RegularGeneralCommonZero",
+      "RegularMovingLawGauge",
+      "RegularJAtomCommonRow"
+    ],
+    "RegularSemiGeneralQ5L4Terminal": [
+      "RegularQ5L4Terminal",
+      "RegularMovingSpecialMoment"
+    ],
+    "RegularI4SemiGeneralQ5": [
+      "RegularI4FixedChartQ5",
+      "RegularI4GeneralQ6",
+      "RegularI4GeneralMoment",
+      "RegularQ5L4Forced",
+      "RegularSemiGeneralQ5L4Terminal"
+    ],
+    "RegularI4GeneralTerminal": [
+      "RegularI4SemiGeneralQ5",
+      "RegularI4JordanGeneralQ5",
+      "RegularI4QProfile"
+    ],
+    "RegularI4ActualLaw": [
+      "RegularI4GeneralTerminal",
+      "RegularMovingLawGauge"
+    ],
+    "RegularI5InactiveCapacity": [
+      "RegularQ5CommonLeftConnector",
+      "GenericPairProjection",
+      "LiteralLineCapacity"
+    ],
+    "RegularSpecialPairCompat": [
+      "RegularPartialBlockShapes"
+    ],
+    "RegularI5Profile": [
+      "RegularI4Profile"
+    ],
+    "RegularSelectedFrame": [
+      "RegularSpecialPairCompat",
+      "RegularQLRank"
+    ],
+    "RegularSelectedBlockRank": [
+      "RegularSelectedFrame"
+    ],
+    "RegularSelectedCommonRow": [
+      "RegularQ5CommonRowRelation",
+      "RegularSpecialPairCompat"
+    ],
+    "RegularI5RetainedWRank": [
+      "RegularCommonZeroLinear",
+      "RegularI5Profile",
+      "LiteralWeakCaps"
+    ],
+    "RegularSelectedProductLower": [
+      "RegularSelectedFrame"
+    ],
+    "RegularLowPartialSource": [
+      "RegularSelectedBlockRank",
+      "RegularSelectedProductLower",
+      "RegularI5Profile",
+      "RegularI4GeneralQ6",
+      "RegularI5InactiveCapacity"
+    ],
+    "RegularI5CommonLeftNative": [
+      "RegularI5InactiveCapacity",
+      "RegularJLiteralGeometry",
+      "TraceAnnihilator"
+    ],
+    "RegularI5CommonLeftConnector": [
+      "RegularI5CommonLeftNative",
+      "RegularQ5RankTwo"
+    ],
+    "RegularI5Q5RankThree": [
+      "RegularI5CommonLeftConnector",
+      "RegularI5TwoQuotient",
+      "RegularTwoRulingNative",
+      "RegularI4Q5Projection",
+      "RegularRulingWord"
+    ],
+    "RegularI5StationOnly": [
+      "RegularStationResponsePlane",
+      "RegularStationBinaryResponse"
+    ],
+    "RegularI5ProjectedBank": [
+      "RegularLiteralDProjection",
+      "RegularLiteralD8",
+      "RegularLiteralSingleton",
+      "RegularI5TwoQuotient"
+    ],
+    "RegularI5ProjectedResponseAt": [
+      "RegularSemiBinaryTerminal",
+      "RegularJordanRulingTerminal",
+      "RegularI5ProjectedBank",
+      "RegularQLRank",
+      "RegularSpecialPairCompat"
+    ],
+    "RegularI5JordanProjectedAt": [
+      "RegularI5ProjectedResponseAt"
+    ],
+    "RegularLiteralD7Assembly": [
+      "RegularI5ProjectedBank",
+      "RegularLiteralD8Assembly"
+    ],
+    "RegularI5FixedR2Projection": [
+      "RegularI5JordanProjectedAt"
+    ],
+    "RegularI5JDimBound": [
+      "RegularLiteralD7Assembly",
+      "RegularJActualRelation",
+      "LiteralWeakCaps"
+    ],
+    "RegularI5RankOneQuotient": [
+      "RegularQ5CommonRowCharts",
+      "RegularSelectedFrame",
+      "RegularLiteralD7Assembly",
+      "RegularQ5CommonZero"
+    ],
+    "RegularI5BinaryFullProbe": [
+      "RegularI5FixedR2Projection",
+      "RegularI5StationOnly",
+      "RegularBinaryRankOne"
+    ],
+    "RegularI5JNoZero": [
+      "RegularI5JDimBound",
+      "RegularJNoZeroLiteral"
+    ],
+    "RegularI5BinaryChartProbe": [
+      "RegularI5BinaryFullProbe"
+    ],
+    "RegularI5FixedR2Ruling": [
+      "RegularI5BinaryChartProbe"
+    ],
+    "RegularI5FixedR2Q6": [
+      "RegularI5FixedR2Ruling"
+    ],
+    "RegularI5JSelect": [
+      "RegularI5JNoZero",
+      "RegularJSelectAtom"
+    ],
+    "RegularAtomFiveOverlap": [
+      "RegularI4AlphaInjective",
+      "CommonRowReciprocal"
+    ],
+    "RegularAtomSixBank": [
+      "RegularAtomFiveOverlap"
+    ],
+    "RegularFixedSubspaceOpen": [
+      "RegularLawRankOpen",
+      "Mathlib.LinearAlgebra.Projection"
+    ],
+    "RegularI5ExtraMoment": [
+      "RegularI5ProjectedResponseExact",
+      "RegularQ5ExtraMoment",
+      "RegularCommonZeroLinear"
+    ],
+    "RegularI5ExtraMomentBridge": [
+      "RegularI5ExtraMoment",
+      "RegularI5ProjectionLoss",
+      "RegularQ5CommonZero"
+    ],
+    "RegularI5FixedLowResidual": [
+      "RegularI4FixedChartQ5",
+      "RegularLowPartialSource",
+      "RegularI5FixedQuotient",
+      "RegularI5RetainedWRank"
+    ],
+    "RegularI5FixedQuotient": [
+      "RegularI5JordanRankOne",
+      "RegularI5FixedR2Q6",
+      "RegularFixedMaskOnPlane"
+    ],
+    "RegularI5JordanRankOne": [
+      "RegularI5RankOneStationRuling",
+      "RegularQ5JordanNoZero"
+    ],
+    "RegularI5OldMomentLine": [
+      "RegularQ5CommonZero",
+      "RegularJSelectAtom",
+      "RegularQ5L4Terminal"
+    ],
+    "RegularI5OldMomentZero": [
+      "RegularQ5CommonZero",
+      "RegularLiteralSingleton",
+      "GenericPairColumns"
+    ],
+    "RegularI5OneOldMoment": [
+      "RegularI5ExtraMomentBridge"
+    ],
+    "RegularI5ProjectedProbeNonzero": [
+      "RegularI5ProjectedResponseExact"
+    ],
+    "RegularI5ProjectedResponseExact": [
+      "RegularI5FixedR2Projection"
+    ],
+    "RegularI5ProjectionLoss": [
+      "RegularI5ProjectedResponseExact"
+    ],
+    "RegularI5RankOneStationRuling": [
+      "RegularQ5L4Terminal",
+      "RegularI5JSelect",
+      "RegularI5Q5RankThree",
+      "RegularI5StationOnly",
+      "RegularI5RankOneQuotient",
+      "RegularSemiBinaryTerminal"
+    ],
+    "RegularI5ThinMomentOpen": [
+      "RegularFixedSubspaceOpen",
+      "RegularLawAxesOpen"
+    ],
+    "RegularI5BinaryBank": [
+      "RegularAtomSixBank",
+      "RegularI5LiteralInactive",
+      "RegularSemiBinaryTerminal"
+    ],
+    "RegularI5ExtraMomentTerminal": [
+      "RegularI5ExtraMomentBridge",
+      "RegularI5OldMomentNonzero",
+      "RegularI5OldMomentZero"
+    ],
+    "RegularI5InactiveTwoProbe": [
+      "CapacityIntegration",
+      "RegularI5SemiCommonImage"
+    ],
+    "RegularI5LiteralInactive": [
+      "RegularI5ProjectedBank",
+      "RegularJActualRelation"
+    ],
+    "RegularI5OldMomentNonzero": [
+      "RegularI5ThinEight"
+    ],
+    "RegularI5OmittedUSelector": [
+      "RegularI5StationOnly",
+      "RegularI5RetainedWRank",
+      "RegularI4AlphaInjective"
+    ],
+    "RegularI5ProjectedContraction": [
+      "RegularI5ProjectedResponseExact"
+    ],
+    "RegularI5SemiCommonImage": [
+      "RegularI5BinaryFullProbe",
+      "RegularSelectedCommonRow"
+    ],
+    "RegularI5ThinEight": [
+      "RegularI5ThinMomentLine",
+      "CapacityIntegration",
+      "RegularI4AlphaInjective"
+    ],
+    "RegularI5ThinMomentGauge": [
+      "RegularI5ThinMomentOpen",
+      "RegularLawGauge"
+    ],
+    "RegularI5ThinMomentLine": [
+      "RegularI5ThinMomentSource",
+      "RegularI5ExtraMoment",
+      "RegularI5OldMomentLine",
+      "RegularI5FixedQuotient"
+    ],
+    "RegularI5ThinMomentSource": [
+      "RegularI5ThinMomentGauge",
+      "RegularI4ActualLaw"
+    ],
+    "RegularPartialExtension": [
+      "RegularActualBlockRank",
+      "RegularPartialSkewDefect",
+      "RegularPartialFrame"
+    ],
+    "RegularStationPairProbeOpen": [
+      "RegularFixedGenericSource",
+      "RegularI5ThinMomentSource"
+    ],
+    "RegularStationPairProbeSource": [
+      "RegularStationPairProbeOpen"
+    ],
+    "RegularDyadIndependentLeft": [
+      "RegularDyadTwo"
+    ],
+    "RegularDyadLeftSelectors": [
+      "RegularDyadIndependentLeft",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace"
+    ],
+    "RegularI5CommonImageRows": [
+      "RegularI5SemiCommonImage",
+      "RegularI5InactiveTwoProbe",
+      "RegularStationPairProbeSource"
+    ],
+    "RegularI5GroupLift": [
+      "RegularI5LiteralInactive",
+      "RegularLiteralD7Assembly"
+    ],
+    "RegularI5HalfProjection": [
+      "RegularI5ProjectedResponseExact",
+      "RegularI5BinaryBank"
+    ],
+    "RegularI5ThinPropagation": [
+      "RegularI5OmittedUSelector",
+      "RegularI5CommonImageRows",
+      "RegularI5ProjectedContraction"
+    ],
+    "RegularSimpleHeldSubtotal": [
+      "RegularAtomSixBank",
+      "TraceAnnihilator"
+    ],
+    "RegularStationSimpleCompression": [
+      "RegularSimpleHeldSubtotal",
+      "ReleaseAtom"
+    ],
+    "RegularBinaryMapPencil": [
+      "RegularSimpleHeldSubtotal",
+      "Mathlib.LinearAlgebra.Eigenspace.Triangularizable"
+    ],
+    "RegularEvalMaxTransport": [
+      "GenericEvalCapacityConnector",
+      "RegularLawGauge"
+    ],
+    "RegularI5GroupDualRanks": [
+      "RegularI5GroupMomentRanks"
+    ],
+    "RegularI5GroupMomentRanks": [
+      "RegularStationSimpleCompression",
+      "RegularI5HalfGroups"
+    ],
+    "RegularI5HalfGroups": [
+      "RegularI5HalfProjection",
+      "RegularDyadLeftSelectors"
+    ],
+    "RegularI5HalfKernel": [
+      "RegularI5HalfGroups"
+    ],
+    "RegularI5OmittedActivity": [
+      "RegularI5ThinPropagation",
+      "RegularPartialExtension",
+      "RegularI5BinaryChartProbe"
+    ],
+    "RegularI5PureGroupMass": [
+      "RegularPointTwoOutputMass"
+    ],
+    "RegularI5RankOneEvalTerminal": [
+      "RegularI5FixedLowResidual",
+      "RegularI5ThinFourteen"
+    ],
+    "RegularI5RightGroupFrame": [
+      "RegularI5HalfGroups"
+    ],
+    "RegularI5SemiRankProfile": [
+      "RegularI5RankOneEvalTerminal",
+      "RegularI5ExtraMomentTerminal",
+      "RegularI5ProjectedProbeNonzero"
+    ],
+    "RegularI5ThinFourteen": [
+      "RegularI5OmittedActivity"
+    ],
+    "RegularNativeThreeSimpleFamily": [
+      "RegularSimpleHeldSubtotal",
+      "PartialNativeBounds"
+    ],
+    "RegularPointTwoOutputMass": [
+      "RegularI5GroupLift",
+      "DoublePlaneGlobal"
+    ],
+    "RegularRankTwoHeldFactor": [
+      "RegularBinaryMapPencil",
+      "RegularNativeThreeSimpleFamily"
+    ],
+    "RegularTwoMapThreeSimple": [
+      "RegularRankTwoHeldFactor"
+    ],
+    "RegularI5GroupCommonKernel": [
+      "RegularI5GroupDualRanks"
+    ],
+    "RegularI5GroupInactiveRanks": [
+      "RegularI5GroupMomentRanks"
+    ],
+    "RegularI5HalfPureDirection": [
+      "RegularI5RightGroupFrame",
+      "RegularI5HalfKernel"
+    ],
+    "RegularI5NormalPlaneDefs": [
+      "RegularI5HalfKernel"
+    ],
+    "RegularI5RankTwoPureFrame": [
+      "RegularI5HalfPureDirection"
+    ],
+    "RegularI5ZeroMomentSpecial": [
+      "RegularI5ThinEight",
+      "RegularSemiPartialPoint"
+    ],
+    "RegularTwoSimpleSubtotals": [
+      "RegularNativeThreeSimpleFamily"
+    ],
+    "RegularI4FixedTerminal": [
+      "RegularI4FixedChartQ5"
+    ],
+    "RegularI5HalfStationImage": [
+      "RegularI5RankTwoPureFrame"
+    ],
+    "RegularI5RightGroupRank": [
+      "RegularI5GroupLift",
+      "RegularI5NormalPlaneDefs"
+    ],
+    "RegularI5PureEvalPlane": [
+      "RegularI5OneOldMoment",
+      "GenericEvalCapacityConnector"
+    ],
+    "RegularI5SingleMomentRankTwo": [
+      "RegularI5ThinMomentLine"
+    ],
+    "RegularI5GroupMinimum": [
+      "RegularI5GroupMomentRanks",
+      "RegularTwoSimpleSubtotals"
+    ],
+    "RegularI5DoubleGroupFive": [
+      "RegularI5GroupCommonKernel",
+      "RegularTwoMapThreeSimple",
+      "RegularTwoSimpleSubtotals"
+    ],
+    "RegularI5GroupCompression": [
+      "RegularI5GroupInactiveRanks"
+    ],
+    "RegularI5SingleMomentCancellation": [
+      "RegularQ5MomentCancellation"
+    ],
+    "RegularI5JordanRankOneEval": [
+      "RegularI5RankOneEvalTerminal",
+      "RegularJordanRulingTerminal"
+    ],
+    "RegularI5PureBasisWidth": [
+      "RegularI5HalfStationImage"
+    ],
+    "RegularI5PureGroupSize": [
+      "RegularI5GroupMinimum",
+      "RegularI5RightGroupRank",
+      "RegularI5PureGroupMass",
+      "RegularI5DoubleGroupFive"
+    ],
+    "RegularI5InactiveCancel": [
+      "RegularI5GroupCompression"
+    ],
+    "RegularI5InactiveSingle": [
+      "RegularI5GroupCompression"
+    ],
+    "RegularI5JordanMomentTerminal": [
+      "RegularI5ExtraMomentBridge",
+      "RegularI5SingleMomentCancellation",
+      "RegularI5JordanProjectedAt"
+    ],
+    "RegularI5JordanRankProfile": [
+      "RegularI5JordanRankOneEval",
+      "RegularI5JordanMomentTerminal",
+      "RegularI5ProjectedProbeNonzero"
+    ],
+    "RegularI5KernelPairOpen": [
+      "RegularI5ThinMomentGauge",
+      "RegularI5ThinMomentSource"
+    ],
+    "RegularI5JordanBinaryBank": [
+      "RegularAtomSixBank",
+      "RegularI5LiteralInactive",
+      "RegularJordanRulingTerminal"
+    ],
+    "RegularI5JordanHalfProjection": [
+      "RegularI5ProjectedResponseExact",
+      "RegularI5JordanBinaryBank"
+    ],
+    "RegularI5JordanHalfGroups": [
+      "RegularI5JordanHalfProjection",
+      "RegularDyadLeftSelectors"
+    ],
+    "RegularI5AbstractGroupProfile": [
+      "RegularI5DoubleGroupFive",
+      "RegularI5GroupMinimum",
+      "RegularI5RightGroupRank",
+      "RegularI5InactiveCancel",
+      "RegularI5InactiveSingle"
+    ],
+    "RegularI5ExactSeven": [
+      "RegularI5PureGroupUnified",
+      "RankOneSupportSix"
+    ],
+    "RegularI5HalfCrossFibre": [
+      "RegularI5RightGroupRank",
+      "RegularI5HalfPureDirection"
+    ],
+    "RegularI5HalfD6": [
+      "RegularI5HalfCrossFibre",
+      "RegularI5PureGroupMass",
+      "RegularI5GroupMinimum"
+    ],
+    "RegularI5JordanHalfCrossFibre": [
+      "RegularI5JordanRightGroupRank",
+      "RegularI5JordanHalfPureDirection"
+    ],
+    "RegularI5JordanHalfKernel": [
+      "RegularI5JordanHalfGroups",
+      "RegularI5HalfKernel"
+    ],
+    "RegularI5JordanHalfPureDirection": [
+      "RegularI5JordanRightGroupFrame",
+      "RegularI5JordanHalfKernel"
+    ],
+    "RegularI5JordanHalfStationImage": [
+      "RegularI5RankTwoPureFrame",
+      "RegularI5JordanHalfPureDirection"
+    ],
+    "RegularI5JordanPureBasisWidth": [
+      "RegularI5JordanHalfStationImage"
+    ],
+    "RegularI5JordanRightGroupFrame": [
+      "RegularI5JordanHalfGroups",
+      "RegularI5RightGroupFrame"
+    ],
+    "RegularI5JordanRightGroupRank": [
+      "RegularI5RightGroupRank",
+      "RegularI5JordanHalfProjection",
+      "RegularI5NormalPlaneDefs"
+    ],
+    "RegularI5NativeGroupMass": [
+      "RegularI5GroupLift",
+      "RegularI5GroupMomentRanks"
+    ],
+    "RegularI5PureFrameProfile": [
+      "RegularI5PureBasisWidth",
+      "RegularI5PureGroupUnified",
+      "RegularI5PureMaskGroups",
+      "RegularI5FixedLowResidual"
+    ],
+    "RegularI5PureGroupUnified": [
+      "RegularI5PureGroupSize",
+      "RegularI5HalfD6",
+      "RegularI5InactiveCancel",
+      "RegularI5InactiveSingle"
+    ],
+    "RegularI5PureMaskGroups": [
+      "RegularI5HalfD6",
+      "RegularI5ZeroMomentSpecial"
+    ],
+    "RegularI5JordanFzeroTerminal": [
+      "RegularI5JordanRankProfile",
+      "RegularI5JordanHalfCrossFibre",
+      "RegularI5JordanPureBasisWidth",
+      "RegularI5AbstractGroupProfile",
+      "RegularI5NativeGroupMass",
+      "RegularI5PureEvalPlane",
+      "RegularI5KernelPairOpen",
+      "RegularI5ThinMomentLine"
+    ],
+    "RegularI5OtherGroups": [
+      "RegularI5SevenIsolation",
+      "RegularI5RightGroupFrame"
+    ],
+    "RegularI5PureWLine": [
+      "RegularI5ExactSeven",
+      "RegularCommonZeroLinear"
+    ],
+    "RegularI5SevenBank": [
+      "RegularI5PureWLine"
+    ],
+    "RegularI5SevenIsolation": [
+      "RegularI5SevenBank"
+    ],
+    "RegularI5SingleMomentRankOne": [
+      "RegularI5ThinEight",
+      "RegularLargeEvalMatrix",
+      "RegularEvalMaxTransport"
+    ],
+    "RegularLargeEvalMatrix": [
+      "RegularLargeEvalPlane",
+      "GenericEvalCapacityConnector",
+      "LiteralWeakFourExact"
+    ],
+    "RegularLargeEvalPlane": [
+      "RegularI5NormalPlaneDefs"
+    ],
+    "RegularI5OmittedSkewLine": [
+      "RegularI5OmittedActivity"
+    ],
+    "RegularI5PureOldSupport": [
+      "RegularI5PureFrameProfile",
+      "RegularI5PureEvalPlane",
+      "RegularI5SingleMomentRankTwo",
+      "RegularI5SingleMomentRankOne",
+      "RegularI5ExactSeven",
+      "RegularQ5L4Terminal"
+    ],
+    "RegularI5PureSevenConnector": [
+      "RegularI5PureOldSupport",
+      "RegularI5OtherGroups"
+    ],
+    "RegularI5RightGroupWidth": [
+      "RegularI5RightGroupRank"
+    ],
+    "RegularI5SemiFzeroTerminal": [
+      "RegularI5PureSevenConnector",
+      "RegularI5SemiRankProfile"
+    ],
+    "RegularI5StationRowProjection": [
+      "RegularI5FixedLowResidual",
+      "RegularLawRankZeroTerminal"
+    ],
+    "RegularI5InversePairOpen": [
+      "RegularI5InactiveCapacity",
+      "RegularI5InactiveTwoProbe",
+      "GenericPairColumns",
+      "RestrictedGenericPolynomial",
+      "RegularI5InactiveTwoProbe"
+    ],
+    "RegularI5SingleSkewCompat": [
+      "RegularI5OmittedSkewLine",
+      "RegularI5StationRowProjection",
+      "RegularCommonZeroLinear"
+    ]
+  },
+  "outside_snapshot": [
+    "AtomReciprocity",
+    "BinaryRowFamilyAlternative",
+    "CapacityIntegration",
+    "CommonRowReciprocal",
+    "CommonSourceCompletePack",
+    "DoublePlaneGlobal",
+    "DyadMDS",
+    "GenericDyadGroups",
+    "GenericEvalCapacityConnector",
+    "GenericPairColumns",
+    "GenericPairProjection",
+    "LiteralLineCapacity",
+    "LiteralWeakCaps",
+    "LiteralWeakFourExact",
+    "Mathlib.LinearAlgebra.Basis.VectorSpace",
+    "Mathlib.LinearAlgebra.CrossProduct",
+    "Mathlib.LinearAlgebra.Eigenspace.Triangularizable",
+    "Mathlib.LinearAlgebra.Projection",
+    "PartialNativeBounds",
+    "RankOneSupportSix",
+    "RegularActualBlockRank",
+    "RegularDyadPairProbes",
+    "RegularDyadTwo",
+    "RegularFixedI4Q6",
+    "RegularI4Profile",
+    "RegularI4QProfile",
+    "RegularMomentGaugeTransport",
+    "RegularPartialBlockShapes",
+    "RegularPartialCount",
+    "RegularPartialFrame",
+    "RegularPartialProduct",
+    "RegularPartialSkewDefect",
+    "RegularProjectiveLift",
+    "RegularQ5CommonLeft",
+    "RegularQ6GroupClosure",
+    "RegularQLRank",
+    "RegularSemiPartialPoint",
+    "ReleaseAtom",
+    "RestrictedGenericPolynomial",
+    "SingularResponseCorePack",
+    "TraceAnnihilator"
+  ],
+  "unavailable_project_import_names": [
+    "AtomReciprocity",
+    "CapacityIntegration",
+    "CommonRowReciprocal",
+    "CommonSourceCompletePack",
+    "DoublePlaneGlobal",
+    "GenericEvalCapacityConnector",
+    "GenericPairColumns",
+    "RegularActualBlockRank",
+    "RegularDyadPairProbes",
+    "RegularDyadTwo",
+    "RegularFixedI4Q6",
+    "RegularI4Profile",
+    "RegularI4QProfile",
+    "RegularMomentGaugeTransport",
+    "RegularPartialBlockShapes",
+    "RegularPartialCount",
+    "RegularPartialFrame",
+    "RegularPartialProduct",
+    "RegularPartialSkewDefect",
+    "RegularProjectiveLift",
+    "RegularQ5CommonLeft",
+    "RegularQ6GroupClosure",
+    "RegularQLRank",
+    "RegularSemiPartialPoint",
+    "ReleaseAtom",
+    "SingularResponseCorePack"
+  ]
+}

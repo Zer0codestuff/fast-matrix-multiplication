@@ -1,0 +1,3 @@
+import OddOldWordSupportB2
+#print axioms M3Odd222.other_Bsolo_off_rowplane666
+#print axioms M3Odd222.old_B_eight_plane_impossible666

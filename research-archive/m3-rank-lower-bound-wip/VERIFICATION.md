@@ -1,5 +1,32 @@
 # Verification scope and provenance
 
+The **1 January 2027 incremental update** adds checked local source snapshots to the earlier 30 December archive. Neither snapshot has been replayed as one unified project. Files are exact source copies whose local source and kernel-produced object hashes were matched against the frozen receipts; the public copies contain source and normalized checksums, not objects or private build logs. All explicit transitive checks in these receipts were standard-only: subsets of [propext, Classical.choice, Quot.sound]. This is not a full new transitive declaration audit of the aggregate here.
+
+| Dated component | Exact checked source files | Scope |
+|---|---:|---|
+| [`776-abstract-foundations`](lean/2027-01-01-incremental/776-abstract-foundations/CHECKED-MODULES.json) | 1 | Local physical or abstract foundation only, not a complete residual theorem. |
+| [`776-physical-foundations`](lean/2027-01-01-incremental/776-physical-foundations/CHECKED-MODULES.json) | 8 | Local physical or abstract foundation only, not a complete residual theorem. |
+| [`aligned966-foundations`](lean/2027-01-01-incremental/aligned966-foundations/CHECKED-MODULES.json) | 3 | Local physical or abstract foundation only, not a complete residual theorem. |
+| [`conductor-saturation`](lean/2027-01-01-incremental/conductor-saturation/CHECKED-MODULES.json) | 172 | Verified native conductor shell, including local normalized second-conductor exclusions and dimension/saturation lemmas; exact stated premises remain, not a global atom-forcing theorem. |
+| [`finite-graph-and-certificates`](lean/2027-01-01-incremental/finite-graph-and-certificates/CHECKED-MODULES.json) | 802 | Physical finite graph census and conditional transfer, exact old50/55 rank and sparse certificates, zero and mixed literal closures. Physical R09/all-off-diagonal and final 333 dispatch remain uncompiled. |
+| [`global-integration-partial`](lean/2027-01-01-incremental/global-integration-partial/CHECKED-MODULES.json) | 486 | Incremental global-integration foundations and conditional public AB interface. Explicit unresolved forcing and graph-terminal premises remain; no unconditional public theorem. |
+| [`large-gale-partial`](lean/2027-01-01-incremental/large-gale-partial/CHECKED-MODULES.json) | 26 | Verified large-Gale [14,11,7] group/capacity foundations; no complete exclusion. |
+| [`low222-single-saturation`](lean/2027-01-01-incremental/low222-single-saturation/CHECKED-MODULES.json) | 21 | Verified exact physical local residual modules for keys [11,11,3], [15,11,1], [7,6,6], [15,6,6], [11,7,6], [11,6,6], under stated literal graph and minimality premises. |
+| [`low223-1430`](lean/2027-01-01-incremental/low223-1430/CHECKED-MODULES.json) | 18 | Complete local [14,30,22] physical terminal. |
+| [`low223-627`](lean/2027-01-01-incremental/low223-627/CHECKED-MODULES.json) | 63 | Complete local [6,29,27] physical terminal. |
+| [`low223-630`](lean/2027-01-01-incremental/low223-630/CHECKED-MODULES.json) | 17 | Complete local [6,30,27] physical terminal. |
+| [`low223-dispatch`](lean/2027-01-01-incremental/low223-dispatch/CHECKED-MODULES.json) | 1 | M3Graph.PhysicalNumbering.physical223_exclusion: all eight actual low223 graphs, algebraically closed field, actual physical numbering, minimal exact tape of length at most21. |
+| [`odd-matching-partial`](lean/2027-01-01-incremental/odd-matching-partial/CHECKED-MODULES.json) | 79 | Exact physical [6,6,6] odd matching prefix with explicit maximality, plane8/plane7/exact6, old-empty ranks, d2/e3, rebase and active original-axis support4. Full odd matching residual exclusion remains uncompiled. |
+| [`regular-conductor-partial`](lean/2027-01-01-incremental/regular-conductor-partial/CHECKED-MODULES.json) | 227 | Verified fixed I4 wrappers, q5 I5 R2 f(theta)=0 semisimple and Jordan terminals, and shared local rank/quotient/geometry primitives. Remaining f(theta) nonzero and global forcing are not compiled in this snapshot. |
+| [`two-triangle-partial`](lean/2027-01-01-incremental/two-triangle-partial/CHECKED-MODULES.json) | 158 | Checked [14,11,7] two-triangle prefix including group/coloop foundations. Full physical exclusion not compiled. |
+
+Total added checked Lean source files in dated snapshots: **2082** (some sources overlap across prior snapshots). Exact body packs are counted as one source file each; the original bodies are not separately claimed compiled. In the odd-matching package, exact pack membership and source-body hashes are supplied.
+
+For replay, use Lean 4.38.0-rc2 (f0762daa887268d43a6198ba4c4eed7f8e3ad59b), Mathlib bbbb05b640e11d0a3f7fbfa17418dee8d11a8e04, and the existing [foundation replay plan](lean/foundation/REPLAY.md). Each dated component has source hashes and an import inventory. The inventory identifies names not present in the archive and direct external names; name presence is not a dependency hash guarantee. Several component snapshots use overlapping module names and local import layouts. Resolve exact dependencies and reconstruct a single coherent source closure before attempting a fresh build, rather than importing overlapping snapshots together. A fresh aggregate build has not been run. The completion gate is an unconditional theorem of the exact public AB interface over arbitrary fields and finite indices, followed by a fresh full transitive audit.
+
+## Earlier snapshot (30 December 2026)
+
+
 All evidence below refers to **previous local Lean runs on the pinned compiler and Mathlib**, not a new unified build of this public source archive. Source-only snapshots have been checked against the exact cited source manifests. The allowed transitive axioms in the completed audits were exactly subsets of [propext, Classical.choice, Quot.sound], with no unresolved dependencies or sorryAx. A local audit does not discharge the mathematical or formal premises of another component.
 
 | Directory | Verified scope | Prior verification |

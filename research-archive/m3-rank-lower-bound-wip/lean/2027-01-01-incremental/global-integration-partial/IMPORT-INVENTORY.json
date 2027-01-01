@@ -1,0 +1,2279 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "ActiveResponseFactorization": [
+      "ActiveResponseSpace"
+    ],
+    "ActiveResponseSpace": [
+      "InactiveNormalBank",
+      "ConicSplitRowRank",
+      "NativeNormalResponse"
+    ],
+    "ActualConductorDyadData": [
+      "FiniteConductorFromZero"
+    ],
+    "AdjugateEntryForm": [
+      "AdjugateThreeMinors"
+    ],
+    "AdjugateKernel": [
+      "QuadraticAdjugate",
+      "Mathlib.LinearAlgebra.Matrix.Rank"
+    ],
+    "AdjugateNodeBudget": [
+      "PolynomialLowRankFactor",
+      "Mathlib.Algebra.Polynomial.Roots"
+    ],
+    "AdjugateNormalCombination": [
+      "AdjugateKernel",
+      "NormalEvalPolynomialRank"
+    ],
+    "AdjugateThreeMinors": [
+      "Mathlib.LinearAlgebra.Matrix.Adjugate",
+      "Lean.Elab.Tactic.Omega"
+    ],
+    "AffineAllLowLiteral": [
+      "AffineConductorNativeWords",
+      "AffineQuadMDS"
+    ],
+    "AffineConductorNativeWords": [
+      "AllLowConductorGroupBound"
+    ],
+    "AffineGroupData": [
+      "ProjectiveGroupZeroFree",
+      "ZeroFreeHankelDichotomy",
+      "ConicAffineChart"
+    ],
+    "AffineQuadMDS": [
+      "LowConicMoments",
+      "DyadMDS",
+      "Mathlib.LinearAlgebra.Vandermonde"
+    ],
+    "AllFieldFrobBasics": [
+      "FrobNormalDimension"
+    ],
+    "AllLowActiveCount": [
+      "FullSplitTwoFull",
+      "RestrictedSplitLow",
+      "FoundationIntegration"
+    ],
+    "AllLowConductorGroupBound": [
+      "ActualConductorDyadData",
+      "AffineGroupData",
+      "ConicWords"
+    ],
+    "ArbitraryGaugeHighSpan": [
+      "ArbitraryReferenceProjectiveDegree"
+    ],
+    "ArbitraryPrimitiveGauge": [
+      "HinvPrimitiveRankOne",
+      "HomogeneousFactor",
+      "FixedReferenceArbitraryGauge"
+    ],
+    "ArbitraryReferenceProjectiveDegree": [
+      "ArbitraryPrimitiveGauge",
+      "HinvSymbolicScalarMatrix",
+      "Mathlib.Algebra.MvPolynomial.Degrees"
+    ],
+    "AtomCountTransport": [
+      "SharpPlane",
+      "AtomExtensions",
+      "AtomGeometry"
+    ],
+    "BarycentricDual": [
+      "MomentNumerator",
+      "Mathlib.Algebra.Polynomial.Roots",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "BinaryPowerSpan": [
+      "Mathlib.Algebra.Polynomial.FieldDivision",
+      "Mathlib.RingTheory.Coprime.Lemmas",
+      "Mathlib.RingTheory.Polynomial.Basic"
+    ],
+    "BinaryResponsePencil": [
+      "PolynomialResponseMultiplicity",
+      "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+      "Mathlib.Tactic.FieldSimp"
+    ],
+    "CommonImageShiftRows": [
+      "N17ScalarShift",
+      "Mathlib.LinearAlgebra.Eigenspace.Basic",
+      "MMRank.GenericMatrixDirections"
+    ],
+    "CommonImageShiftTerminal": [
+      "CommonImageShiftRows",
+      "FullSplitTwoFull"
+    ],
+    "CommonRowNondominantTerminal": [
+      "CommonRowTangentSource",
+      "TangentNativeProbeBudget",
+      "TangentNondominantPhysical",
+      "LowResponseQuotient"
+    ],
+    "CommonRowTangentSource": [
+      "TangentProbeFrame",
+      "TangentGaugeNoQuad",
+      "TangentDominantCore",
+      "TangentProductRule",
+      "TangentTransverseSquare"
+    ],
+    "CompletionDetGauge": [
+      "QuadraticCompletionGauge",
+      "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv"
+    ],
+    "ConductorCaseReduction": [
+      "FirstConductorIntegration",
+      "TwoConductorsM3"
+    ],
+    "ConductorFiniteInterface": [
+      "GenericFiniteZeroStation",
+      "ConductorWordGeometry",
+      "Mathlib.LinearAlgebra.Dimension.Free"
+    ],
+    "ConductorNormalDet": [
+      "NormalResponseFrame",
+      "QuadraticNormalGuard",
+      "ConductorResponses",
+      "ConductorGeometry",
+      "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+      "Mathlib.LinearAlgebra.Dimension.Free",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace"
+    ],
+    "ConductorRescaleDimension": [
+      "FirstProductGeneric",
+      "RescaleAtomGeneric"
+    ],
+    "ConductorScalarExtension": [
+      "ConductorRescaleDimension",
+      "MatrixMapInjective",
+      "PolynomialDyadFrameOpen",
+      "AtomExtensions"
+    ],
+    "ConicAffineChart": [
+      "HankelRankone",
+      "Mathlib.FieldTheory.IsAlgClosed.Basic",
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.Data.Set.Finite.Lattice"
+    ],
+    "ConicDefectGroupRank": [
+      "NativeConicGroupSupport",
+      "NativeRowCaps"
+    ],
+    "ConicDefectRelation": [
+      "HankelNormalAvoidance",
+      "NativeNormalResponse",
+      "NativeConicMomentGauge"
+    ],
+    "ConicFibreExistence": [
+      "QuadraticPolynomial",
+      "FrobNormalDual",
+      "ConicFiveUniqueness",
+      "LowConicMoments",
+      "ConicWords",
+      "Mathlib.Algebra.Polynomial.Degree.Operations",
+      "Mathlib.Algebra.Polynomial.Roots"
+    ],
+    "ConicFirstGaugeNormal": [
+      "NativeMatchedGauge",
+      "FrobNormalDual"
+    ],
+    "ConicFiveUniqueness": [
+      "QuadraticCompletionGauge",
+      "VandermondeMoments"
+    ],
+    "ConicGroupProjectors": [
+      "FullSplitTwoFull",
+      "HankelSpan"
+    ],
+    "ConicGroupRankObstruction": [
+      "ConicGroupProjectors"
+    ],
+    "ConicMomentIdentity": [
+      "ConicGroupRankObstruction"
+    ],
+    "ConicMomentResponse": [
+      "MomentNumerator",
+      "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "ConicRowplaneFour": [
+      "NoFullConicRowbank",
+      "AffineQuadMDS"
+    ],
+    "ConicSplitRowRank": [
+      "NativeConicMomentGauge",
+      "RestrictedSplitDefectOne"
+    ],
+    "ConicWords": [
+      "ConicAffineChart",
+      "LowConicMoments",
+      "FiniteDyadAtomization"
+    ],
+    "CoupledChartFiniteNodes": [
+      "CoupledProductMoments"
+    ],
+    "CoupledProductMoments": [
+      "StationNativeInfinity",
+      "ConductorMoments"
+    ],
+    "CriticalCubicPhysical": [
+      "CriticalPairCubic",
+      "OneStationCriticalPair",
+      "PhysicalBound"
+    ],
+    "CriticalPairCubic": [
+      "CriticalPairVeronese"
+    ],
+    "CubicNormalCurve": [
+      "FrobNormalDual",
+      "QuadraticPolynomial",
+      "Mathlib.LinearAlgebra.CrossProduct",
+      "Mathlib.Algebra.Polynomial.Degree.Operations"
+    ],
+    "DefectNormalReduction": [
+      "FrobNormalDimension",
+      "AffineQuadMDS"
+    ],
+    "DefectOneRegularFibre": [
+      "FrobNormalDual",
+      "NativeRowCaps"
+    ],
+    "DefectRankOneCoordinate": [
+      "DefectNormalReduction"
+    ],
+    "DefectRelationGroups": [
+      "ConicSplitRowRank",
+      "Mathlib.Algebra.Polynomial.Degree.Operations",
+      "Mathlib.Algebra.Polynomial.BigOperators",
+      "Mathlib.Algebra.Polynomial.Eval.Degree"
+    ],
+    "DenseCommonRow": [
+      "DenseNormalizedSource",
+      "RationalCommonRow",
+      "E5CommonRowWitness"
+    ],
+    "DenseNormalizedSource": [
+      "CommonSourceCompletePack",
+      "ConductorRescaleDimension",
+      "PolynomialDenseSource"
+    ],
+    "DistinctChartCoordinates": [
+      "NormalizedBankFinite"
+    ],
+    "DyadCodeGeometry": [
+      "FiniteDyadAtomization",
+      "HopfBound"
+    ],
+    "DyadGauge": [
+      "OffDiagonalInfinite",
+      "DyadMDS"
+    ],
+    "DyadMDS": [
+      "DyadCodeGeometry"
+    ],
+    "DyadSelectors": [
+      "FiniteConductorHigh"
+    ],
+    "ExactSplitOrthogonality": [
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.LinearAlgebra.Dimension.Constructions"
+    ],
+    "ExtensionAtomCountInvariant": [
+      "AtomExtensions"
+    ],
+    "FiniteAvoidanceMDS": [
+      "PolynomialMDSsample",
+      "ConicRowplaneFour"
+    ],
+    "FiniteConductorFromZero": [
+      "ConductorFiniteInterface",
+      "ZeroStationNoZero"
+    ],
+    "FiniteConductorGroups": [
+      "AtomCountTransport",
+      "LocalNative"
+    ],
+    "FiniteConductorHigh": [
+      "FiniteConductorGroups"
+    ],
+    "FiniteDyadAtomization": [
+      "DyadSelectors"
+    ],
+    "FiniteNormalGeometry": [
+      "OffDiagonalInfinite",
+      "FiniteConductorGroups",
+      "WeakPointCap"
+    ],
+    "FiniteRankoneConductor": [
+      "NormalizeDyadBank",
+      "ProjectiveGroupZeroFree",
+      "FiniteConductorFromZero"
+    ],
+    "FiniteZeroStation": [
+      "DyadMDS"
+    ],
+    "FirstConductorIntegration": [
+      "FoundationIntegration",
+      "FirstConductorActual",
+      "FirstConductorOpen",
+      "FiniteRankoneConductor",
+      "FiniteConductorFromZero"
+    ],
+    "FirstKernelPolynomial": [
+      "SecondKernelEquiv",
+      "IvanovConductorBridge"
+    ],
+    "FirstProductGeneric": [
+      "FirstKernelPolynomial"
+    ],
+    "FiveAffineConicCoefficients": [
+      "SmoothConicNoLine",
+      "VandermondeMoments",
+      "QuadraticAlternating"
+    ],
+    "FiveFixedConicQuadratic": [
+      "FiveAffineConicCoefficients",
+      "SymbolicGroupLowHigh"
+    ],
+    "FixedConicBankFromFibres": [
+      "NativeMatchedGauge",
+      "FixedConicRowMatching"
+    ],
+    "FixedConicRowMatching": [
+      "FiniteAvoidanceMDS",
+      "ZeroFreeHankelDichotomy",
+      "ConicFibreExistence",
+      "GenericDyadGroups"
+    ],
+    "FixedConicZeroDefect16": [
+      "NativeMatchedGauge",
+      "FixedConicRowMatching",
+      "NativeConicGroupSupport",
+      "NativeRowCaps"
+    ],
+    "FixedReferenceArbitraryGauge": [
+      "FixedGaugeUFD",
+      "HinvMatrixPolynomial"
+    ],
+    "FoundationIntegration": [
+      "AtomCountTransport",
+      "StrongPointcap",
+      "AtomIncidence"
+    ],
+    "FourFixedLowAssignment": [
+      "FourFixedLowAssignmentBase"
+    ],
+    "FourFixedLowAssignmentBase": [
+      "FourFixedLowFactorDichotomy"
+    ],
+    "FourFixedLowFactorDichotomy": [
+      "FourFixedLowPolynomialFactors",
+      "FourFixedLowFactorFrame"
+    ],
+    "FourFixedLowFactorFrame": [
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "FourFixedLowPencilGeometry": [
+      "FourFixedLowAssignment",
+      "SymbolicFixedConicLiteral",
+      "FiveAffineConicCoefficients"
+    ],
+    "FourFixedLowPolynomialFactors": [
+      "HinvPrimitiveRankOne",
+      "HomogeneousFactor",
+      "LinearPolynomialPrime"
+    ],
+    "FourFixedReferenceFrame": [
+      "SymbolicReferenceFrameGauge",
+      "ArbitraryReferenceProjectiveDegree",
+      "MovingResponseFrame"
+    ],
+    "FourReferenceGauge": [
+      "FourReferenceScalar",
+      "FourReferenceHomogeneous"
+    ],
+    "FourReferenceHomogeneous": [
+      "FourReferenceScalar",
+      "FourReferenceHomogeneousDiagonal"
+    ],
+    "FourReferenceHomogeneousDiagonal": [
+      "FourReferenceHomogeneousProduct"
+    ],
+    "FourReferenceHomogeneousProduct": [
+      "HinvMatrixPolynomial"
+    ],
+    "FourReferenceScalar": [
+      "Mathlib.LinearAlgebra.Matrix.Nondegenerate",
+      "Mathlib.LinearAlgebra.Matrix.Adjugate",
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+    ],
+    "FrobNormalDimension": [
+      "FrobNormalDual",
+      "Mathlib.LinearAlgebra.Dual.Lemmas"
+    ],
+    "FrobNormalDual": [
+      "QuadraticNormalGuard"
+    ],
+    "FullPointSixBasis": [
+      "FullPointSixDual"
+    ],
+    "FullPointSixCapacity": [
+      "FullPointSixNativeThree",
+      "RestrictedTape"
+    ],
+    "FullPointSixDual": [
+      "NativeDualSelectors"
+    ],
+    "FullPointSixFrame": [
+      "FullPointSixBasis"
+    ],
+    "FullPointSixNativeThree": [
+      "FullPointSixSupport",
+      "FullPointSixProjection",
+      "FullPointSixRowGuard",
+      "FoundationIntegration"
+    ],
+    "FullPointSixProjection": [
+      "NativeProjectionMinimum",
+      "FullPointSixDual",
+      "FullPointFiveCapacity"
+    ],
+    "FullPointSixRowGuard": [
+      "FullPointSixDual",
+      "NativeProjectionMinimum"
+    ],
+    "FullPointSixSupport": [
+      "FullPointSixFrame",
+      "FullPointFiveCapacity"
+    ],
+    "FullSplitTwoFull": [
+      "ExactSplitOrthogonality",
+      "SplitPermutation",
+      "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv"
+    ],
+    "GenericDyadGroups": [
+      "FiniteZeroStation",
+      "GenericTwoSource",
+      "PolynomialDirections"
+    ],
+    "GenericFiniteZeroStation": [
+      "GenericDyadGroups"
+    ],
+    "GenericProjectedSpanBudget": [
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.LinearAlgebra.Dimension.Constructions"
+    ],
+    "GlobalTheoremShape": [
+      "FoundationIntegration"
+    ],
+    "GroundDyadGroupTransfer": [
+      "PolynomialDyadFrameOpen",
+      "GenericDyadGroups"
+    ],
+    "GroupNativeQuarticCost": [
+      "RestrictedGroupCost",
+      "RationalNativeQuartic",
+      "NormalDoubleResponse"
+    ],
+    "H4CommonBlockMatrix": [
+      "HankelFourInvertibleBlock",
+      "HankelFourMatchedBank"
+    ],
+    "H4CommonBlockNative": [
+      "H4ResponsePair",
+      "H4CommonBlockMatrix",
+      "HinvProjectedBankKernel"
+    ],
+    "H4CommonBlockTerminal": [
+      "H4CommonInvertibleBlock",
+      "H4CommonSingularBlock"
+    ],
+    "H4CommonInvertibleBlock": [
+      "H4CommonBlockNative",
+      "HankelFourInvertibleBlock",
+      "HankelTwoGaugeTangent",
+      "HinvProjectedBankKernel",
+      "SymbolicNoQuadratic"
+    ],
+    "H4CommonSingularBlock": [
+      "H4SingularGaugePairing",
+      "HankelFourInvertibleBlock",
+      "HankelTwoGaugeTangent",
+      "HinvProjectedBankKernel",
+      "SymbolicNoQuadratic"
+    ],
+    "H4FewResponderAligned": [
+      "H4ResponderGroups",
+      "H4NativeProjectedMoments"
+    ],
+    "H4FewResponderCode": [
+      "H4FewResponderAligned"
+    ],
+    "H4FewResponderMoments": [
+      "H4FewResponderNine",
+      "H4FewResponderCode"
+    ],
+    "H4FewResponderNine": [
+      "H4FewResponderAligned"
+    ],
+    "H4NativeProjectedMoments": [
+      "H4NineMomentBank",
+      "NonzeroProjectedGroupBank",
+      "RationalDyadGauge"
+    ],
+    "H4NineMomentBank": [
+      "HankelSymmetricGroupMoments",
+      "AffineQuadMDS"
+    ],
+    "H4NormalCoordinates": [
+      "H4ResponsePair",
+      "HankelCommonImageTangent"
+    ],
+    "H4PassiveCount": [
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.Fintype.Card"
+    ],
+    "H4PassiveHighLabels": [
+      "H4PassiveReferenceBudget",
+      "H4PassiveReferenceGeometry"
+    ],
+    "H4PassiveLiteral": [
+      "H4ResponsePair",
+      "H5ProjectedCommonColumn"
+    ],
+    "H4PassiveReferenceBudget": [
+      "ArbitraryGaugeHighSpan",
+      "CapacityIntegration",
+      "LiteralThreeCapacityTerminal"
+    ],
+    "H4PassiveReferenceGeometry": [
+      "FourFixedReferenceFrame",
+      "SymbolicNativeTape",
+      "AffineQuadMDS"
+    ],
+    "H4PassiveReferencePhysical": [
+      "H4ResponderDefs"
+    ],
+    "H4PhysicalPassiveBudget": [
+      "H4FewResponderMoments",
+      "H4PassiveHighLabels",
+      "H4PassiveCount"
+    ],
+    "H4PhysicalShortGuard": [
+      "H4RationalChain",
+      "MovingHankelPhysicalNormal"
+    ],
+    "H4PureShortKernel": [
+      "HankelFourMatchedBank",
+      "RationalHankelPencilChain",
+      "QuadraticNormalGuard"
+    ],
+    "H4RationalChain": [
+      "H4ShortScalarExtension"
+    ],
+    "H4RationalRowGaugeEval": [
+      "SymbolicHankelRank"
+    ],
+    "H4ResponderActive": [
+      "H4ResponderPairDefs",
+      "H4SymbolicEvalGate"
+    ],
+    "H4ResponderDefs": [
+      "H4ResponderActive",
+      "H4CommonBlockTerminal",
+      "H4PassiveLiteral"
+    ],
+    "H4ResponderGroups": [
+      "H4ThreeResponders",
+      "H4PassiveReferencePhysical"
+    ],
+    "H4ResponderPairDefs": [
+      "H4ResponsePair"
+    ],
+    "H4ResponsePair": [
+      "SymbolicH4MatchedGauge",
+      "HankelFourCommonBlock"
+    ],
+    "H4RowGaugeScale": [
+      "H4RationalRowGaugeEval"
+    ],
+    "H4ShortScalarExtension": [
+      "H4PureShortKernel",
+      "ScalarExtensionSpanRank"
+    ],
+    "H4SingletonAligned": [
+      "H4NativeProjectedMoments",
+      "SymbolicLowGroupCapacity"
+    ],
+    "H4SingletonProjected": [
+      "H4SingletonAligned",
+      "H5ProjectedCommonColumn"
+    ],
+    "H4SingularGaugePairing": [
+      "H4NormalCoordinates",
+      "H4SingularProbe",
+      "HankelTwoGaugeTangent"
+    ],
+    "H4SingularProbe": [
+      "H4ResponsePair",
+      "HankelFourInvertibleBlock"
+    ],
+    "H4SymbolicEvalGate": [
+      "H4RowGaugeScale",
+      "SymbolicZeroStationMovingData"
+    ],
+    "H4TenGroupProjected": [
+      "H4SingletonProjected"
+    ],
+    "H4ThreeResponders": [
+      "H4ResponderDefs"
+    ],
+    "H5CanonicalRootGamma": [
+      "H5FiniteRootPhysical"
+    ],
+    "H5CommonKernelGCD": [
+      "HinvPrimitiveRankOne",
+      "HinvWeightedHomogeneity"
+    ],
+    "H5CommonProjectedOutput": [
+      "H5LiteralCommonColumn",
+      "H5OrdinaryNormalEvaluation",
+      "H5ShiftedResponse",
+      "SymbolicZeroStationMovingData"
+    ],
+    "H5CrossPolynomialDegree": [
+      "H5CommonKernelGCD",
+      "H5PrimitiveResponse"
+    ],
+    "H5DisjointGroupFullRebase": [
+      "H5DisjointGroupRebase"
+    ],
+    "H5DisjointGroupRebase": [
+      "PairBankRebase",
+      "RestrictedGroupCost"
+    ],
+    "H5EvaluationCoefficients": [
+      "H5NormalFrame",
+      "HinvCoordinateChart"
+    ],
+    "H5EvaluationNativeColumns": [
+      "H5EvaluationCoefficients",
+      "H5GroupedPhysicalResponse"
+    ],
+    "H5ExtraNativeBank": [
+      "H5NativeExtension"
+    ],
+    "H5ExtraUQuotient": [
+      "H5RootNativeProjection"
+    ],
+    "H5FibreRank": [
+      "H5ShortFrame"
+    ],
+    "H5FiniteRootPhysical": [
+      "H5RootTestRelease",
+      "H5EvaluationNativeColumns",
+      "NativeSubspaceNormalGuard",
+      "HinvMappedProbes",
+      "AffineQuadMDS"
+    ],
+    "H5FixedCurveGenericAvoidance": [
+      "SymbolicNativeTape",
+      "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
+      "Mathlib.RingTheory.Adjoin.Polynomial.Basic",
+      "Mathlib.FieldTheory.IsAlgClosed.Basic"
+    ],
+    "H5FixedKernelFromOffConic": [
+      "H5ZeroRestriction",
+      "MovingHankelPhysicalNormal"
+    ],
+    "H5GroupedPhysicalResponse": [
+      "H5NativeGroupMoments"
+    ],
+    "H5GroupedScalarLine": [
+      "H5GroupedPhysicalResponse",
+      "H5ScalarJointRestriction"
+    ],
+    "H5GroupedSubtotalCapacity": [
+      "WeightedDyadSylvester",
+      "PolynomialDyadFrameOpen",
+      "LiteralTwoCapacity",
+      "LiteralThreeCapacityTerminal",
+      "LiteralWeakFourExact"
+    ],
+    "H5HighOuterReflection": [
+      "H5ExtraUQuotient",
+      "SymbolicGroupLowHigh"
+    ],
+    "H5HomogeneousEvalDual": [
+      "H5HomogeneousLinearBank",
+      "Mathlib.LinearAlgebra.Dual.Lemmas"
+    ],
+    "H5HomogeneousLinearBank": [
+      "HinvHomogeneousDimension",
+      "HinvProjectedBankKernel",
+      "Mathlib.Algebra.Algebra.Tower"
+    ],
+    "H5InfinityRank": [
+      "H5EvaluationCoefficients",
+      "HinvHomRootFactor"
+    ],
+    "H5JointLineBasis": [
+      "H5ScalarJointRestriction"
+    ],
+    "H5JointRestriction": [
+      "VandermondeMoments",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "H5LeftNull": [
+      "H5FibreRank",
+      "H5RootNativeTest"
+    ],
+    "H5LeftNullExtension": [
+      "H5LeftNull"
+    ],
+    "H5LinearProductIntersection": [
+      "H5HomogeneousLinearBank",
+      "FourFixedLowPolynomialFactors"
+    ],
+    "H5LiteralBankBaseChange": [
+      "HinvScalarExtensionGroup",
+      "H5RootNativeProjection"
+    ],
+    "H5LiteralCommonColumn": [
+      "H5ProjectedCommonColumn"
+    ],
+    "H5MappedRawFrame": [
+      "H5LeftNullExtension",
+      "H5NormalFrame",
+      "ScalarExtensionSpanRank"
+    ],
+    "H5NativeExtension": [
+      "H5LeftNullExtension",
+      "H5ThinOrdinaryTerminal",
+      "H5HighOuterReflection",
+      "SymbolicLowGroupCapacity",
+      "SymbolicHankelRank"
+    ],
+    "H5NativeGroupMoments": [
+      "H5PhysicalResponseFrame",
+      "NonzeroProjectedGroupBank"
+    ],
+    "H5NormalFrame": [
+      "H5LeftNull",
+      "MovingResponseFrame"
+    ],
+    "H5OrdinaryNormalEvaluation": [
+      "H5NormalFrame"
+    ],
+    "H5PassiveResponse": [
+      "HinvAdjugateKernelCross",
+      "Mathlib.LinearAlgebra.Matrix.Rank"
+    ],
+    "H5PhysicalResponseFrame": [
+      "H5CommonProjectedOutput",
+      "H5ScalarJointRestriction"
+    ],
+    "H5PrimitiveResponse": [
+      "HinvPrimitiveRankOne",
+      "H5ScalarRestriction",
+      "Mathlib.RingTheory.Polynomial.UniqueFactorization"
+    ],
+    "H5ProjectedCommonColumn": [
+      "HinvProjectedBankKernel",
+      "H5RootNativeProjection"
+    ],
+    "H5ProjectiveInterpolationFrame": [
+      "Mathlib.LinearAlgebra.Vandermonde",
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+    ],
+    "H5QuarticIsolate": [
+      "Mathlib.Algebra.Polynomial.BigOperators",
+      "RationalSevenGroupExclusion"
+    ],
+    "H5RankTwoAdjugate": [
+      "H5InfinityRank",
+      "ActualAtoms",
+      "HinvAdjugateKernelCross",
+      "Mathlib.LinearAlgebra.Matrix.Rank"
+    ],
+    "H5RestrictedNativeRow": [
+      "H5RootSupportRelease",
+      "MovingResponseGeometry",
+      "TangentNativeSandwich"
+    ],
+    "H5RootGroupTerminal": [
+      "H5ExtraUQuotient"
+    ],
+    "H5RootNativeProjection": [
+      "H5RootSupportRelease",
+      "AllFieldFrobBasics",
+      "MovingHankelPhysicalNormal"
+    ],
+    "H5RootNativeTest": [
+      "MovingHankelPhysicalNormal",
+      "RationalNativeQuartic"
+    ],
+    "H5RootOrdinarySubtotal": [
+      "H5GroupedSubtotalCapacity",
+      "H5RowbankIntersection"
+    ],
+    "H5RootRebaseAbsorption": [
+      "H5DisjointGroupFullRebase",
+      "H5RootOrdinarySubtotal"
+    ],
+    "H5RootSameRowCount": [
+      "H5FiniteRootPhysical"
+    ],
+    "H5RootSupportRelease": [
+      "FoundationIntegration",
+      "OffDiagonalConic",
+      "Mathlib.LinearAlgebra.LinearIndependent.Lemmas"
+    ],
+    "H5RootTestRelease": [
+      "H5LeftNull",
+      "H5RootGroupTerminal"
+    ],
+    "H5RootTwoSubtotalColumnPlane": [
+      "H5RootWeightRigidity",
+      "H5RootNativeProjection",
+      "PolynomialDyadFrameOpen"
+    ],
+    "H5RootWeightRigidity": [
+      "WeightedDyadSylvester",
+      "H5LeftNull"
+    ],
+    "H5RowbankIntersection": [
+      "H5RootNativeProjection"
+    ],
+    "H5ScalarJointRestriction": [
+      "H5JointRestriction",
+      "MovingResponseFrame"
+    ],
+    "H5ScalarNumeratorPhysical": [
+      "H5GroupedScalarLine",
+      "H5EvaluationNativeColumns",
+      "H5PrimitiveResponse"
+    ],
+    "H5ScalarPlusPointBank": [
+      "H5RootNativeProjection",
+      "H5ExtraUQuotient",
+      "N17ScalarShift"
+    ],
+    "H5ScalarRestriction": [
+      "ConicMomentResponse",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "H5ShiftedResponse": [
+      "SymbolicH5RawSetup",
+      "H5FixedKernelFromOffConic",
+      "SymbolicNoQuadratic"
+    ],
+    "H5ShortFrame": [
+      "H4ShortScalarExtension",
+      "HankelFibreDimension",
+      "HinvPhysicalEvaluation"
+    ],
+    "H5ThinOrdinaryTerminal": [
+      "H5RootTestRelease",
+      "Mathlib.FieldTheory.IsAlgClosed.Basic",
+      "Mathlib.Data.Multiset.Count"
+    ],
+    "H5ZeroRestriction": [
+      "HinvProjectedBankKernel",
+      "NativeNormalResponse"
+    ],
+    "HankelCommonImageTangent": [
+      "RankOneConicTangent",
+      "SymbolicT1E5Terminal",
+      "BinaryQuarticRelation",
+      "HankelRankone"
+    ],
+    "HankelDefectGroup": [
+      "RestrictedSplitDefectOne",
+      "HankelDistinctFibre",
+      "NativeNormalResponse",
+      "HankelNormalAvoidance"
+    ],
+    "HankelDistinctFibre": [
+      "ConicWords",
+      "AffineQuadMDS",
+      "HankelRankone"
+    ],
+    "HankelFibreDimension": [
+      "MovingHankelFibre",
+      "PolynomialResponseMultiplicity"
+    ],
+    "HankelFourCommonBlock": [
+      "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.LinearAlgebra.Dimension.Finrank"
+    ],
+    "HankelFourInvertibleBlock": [
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+    ],
+    "HankelFourMatchedBank": [
+      "MovingHankelRank",
+      "HankelRankone"
+    ],
+    "HankelNormalAvoidance": [
+      "FrobNormalDual",
+      "HankelRankone",
+      "Mathlib.Algebra.Polynomial.Roots"
+    ],
+    "HankelRankone": [
+      "QuadraticCompletionGauge",
+      "Mathlib.LinearAlgebra.Dimension.Constructions"
+    ],
+    "HankelResponseRelation": [
+      "HankelSingularShift"
+    ],
+    "HankelSingularShift": [
+      "HankelNormalAvoidance",
+      "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff",
+      "Mathlib.LinearAlgebra.Dual.Lemmas"
+    ],
+    "HankelSpan": [
+      "HankelRankone",
+      "DyadGauge",
+      "Mathlib.LinearAlgebra.Vandermonde"
+    ],
+    "HankelSymmetricGroupMoments": [
+      "MovingZeroProjectedGroups",
+      "VandermondeMoments"
+    ],
+    "HankelTwoGaugeTangent": [
+      "HankelCommonImageTangent",
+      "QuadraticAlternating"
+    ],
+    "HeldPairCompression": [
+      "RestrictedOutputCompletion"
+    ],
+    "HinvAbstractGeometryTerminal": [
+      "HinvResponseNormal",
+      "HinvDetDistinctTerminal"
+    ],
+    "HinvAbstractResponseGroups": [
+      "HinvCommonOutput",
+      "HinvResponseNodeCount"
+    ],
+    "HinvAdjugateBinaryFactor": [
+      "HinvBinaryDegreeRigidity",
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "HinvAdjugateImageLower": [
+      "HinvAdjugateBinaryFactor",
+      "HinvBinaryCoprime",
+      "HinvRestrictionImage"
+    ],
+    "HinvAdjugateKernelCross": [
+      "AdjugateKernel",
+      "OffDiagonalConic",
+      "HinvPrimitiveRankOne",
+      "HinvMatrixPolynomial"
+    ],
+    "HinvBinaryCoprime": [
+      "HinvBinaryDegreeRigidity",
+      "MMRank.GenericMatrixDirections",
+      "Mathlib.Algebra.Polynomial.Roots"
+    ],
+    "HinvBinaryDegreeRigidity": [
+      "HinvBinaryHomogeneousRoot"
+    ],
+    "HinvBinaryHomogeneousRoot": [
+      "HinvWeightedSubstitution",
+      "HomogeneousFactor",
+      "Mathlib.RingTheory.Coprime.Lemmas",
+      "Mathlib.FieldTheory.IsAlgClosed.Basic",
+      "Mathlib.Algebra.Polynomial.Eval.Defs"
+    ],
+    "HinvBinaryQuadricSplit": [
+      "HinvQuadricFactor",
+      "MovingResponseFrame"
+    ],
+    "HinvChartResponseGuard": [
+      "HinvMappedProbes"
+    ],
+    "HinvCommonOutput": [
+      "HinvResponseLinearMaps",
+      "RationalNativeQuartic"
+    ],
+    "HinvConeConstantRank": [
+      "HinvPlaneConstantRank",
+      "HinvConeKernelDegree"
+    ],
+    "HinvConeDescent": [
+      "HinvWeightedSubstitution",
+      "Mathlib.RingTheory.MvPolynomial.Homogeneous"
+    ],
+    "HinvConeKernelDegree": [
+      "HinvConeDescent",
+      "HinvHomogeneousCurveSubstitution",
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "HinvCoordinateChart": [
+      "HinvPhysicalEvaluation",
+      "HinvPolynomialParameter",
+      "HinvResponseNodeCount"
+    ],
+    "HinvDetDistinctTerminal": [
+      "HinvAdjugateKernelCross",
+      "HinvAdjugateImageLower"
+    ],
+    "HinvGroupCostRigidity": [
+      "HinvProjectedBankKernel",
+      "SymbolicLowGroupCapacity"
+    ],
+    "HinvHomRootFactor": [
+      "MovingHankelFibre"
+    ],
+    "HinvHomVeronese": [
+      "HinvHomRootFactor",
+      "Mathlib.RingTheory.MvPolynomial.Homogeneous"
+    ],
+    "HinvHomogeneousCurveSubstitution": [
+      "HinvWeightedSubstitution",
+      "HinvBinaryDegreeRigidity"
+    ],
+    "HinvHomogeneousDimension": [
+      "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+      "Mathlib.Algebra.Order.Antidiag.Pi",
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.RingTheory.Polynomial.Basic"
+    ],
+    "HinvHomogeneousMultiplicity": [
+      "HinvBinaryCoprime",
+      "PolynomialResponseMultiplicity",
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "HinvHyperplaneTerminal": [
+      "HinvPlaneConstantRank",
+      "HinvPolynomialParameter",
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "HinvMappedCommonRowFrame": [
+      "HinvMappedGroupCounts",
+      "HinvResponseLinearMaps"
+    ],
+    "HinvMappedCostThree": [
+      "HinvMappedCommonRowFrame",
+      "HinvAbstractResponseGroups"
+    ],
+    "HinvMappedFrame": [
+      "HinvChartResponseGuard"
+    ],
+    "HinvMappedFrameDefs": [
+      "HinvNodeResponse",
+      "SymbolicHankelRank"
+    ],
+    "HinvMappedGroupCounts": [
+      "HinvMappedGroupGeometry",
+      "GroupNativeQuarticCost"
+    ],
+    "HinvMappedGroupGeometry": [
+      "HinvMappedFrame",
+      "HinvScalarExtensionGroup"
+    ],
+    "HinvMappedLargeFrame": [
+      "HinvMappedNonsingularFrame",
+      "HinvMappedCostThree"
+    ],
+    "HinvMappedNativeTests": [
+      "HinvMappedShort"
+    ],
+    "HinvMappedNonsingularFrame": [
+      "HinvMappedGroupCounts",
+      "HinvAbstractResponseGroups"
+    ],
+    "HinvMappedProbes": [
+      "HinvMappedNativeTests",
+      "ScalarExtensionSpanRank"
+    ],
+    "HinvMappedShort": [
+      "HinvMappedFrameDefs"
+    ],
+    "HinvMappedSmallFrame": [
+      "HinvMappedGroupCounts",
+      "HinvAbstractResponseGroups"
+    ],
+    "HinvMatrixPolynomial": [
+      "AdjugateEntryForm",
+      "HinvHomogeneousCurveSubstitution"
+    ],
+    "HinvNodeResponse": [
+      "HinvCoordinateChart",
+      "HinvGroupCostRigidity"
+    ],
+    "HinvParamCurve": [
+      "HinvHomVeronese"
+    ],
+    "HinvPhysicalEvaluation": [
+      "HinvParamCurve",
+      "MovingHankelPhysicalNormal",
+      "HinvProjectedResponseGroup",
+      "FiveFixedConicQuadratic"
+    ],
+    "HinvPlaneConstantRank": [
+      "HinvPrimitiveKernelFamily",
+      "HinvDetDistinctTerminal",
+      "HinvPlaneKernelDegree"
+    ],
+    "HinvPlaneKernelDegree": [
+      "HinvHomogeneousCurveSubstitution",
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "HinvPolynomialParameter": [
+      "HinvParamCurve",
+      "HinvBinaryDegreeRigidity"
+    ],
+    "HinvPrimitiveKernelFamily": [
+      "FoundationIntegration",
+      "HinvWeightedPrimitiveVector",
+      "HinvAdjugateKernelCross",
+      "HinvWeightedSubstitution"
+    ],
+    "HinvPrimitiveRankOne": [
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.RingTheory.UniqueFactorizationDomain.GCDMonoid",
+      "Mathlib.RingTheory.UniqueFactorizationDomain.NormalizedFactors",
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.Algebra.MvPolynomial.NoZeroDivisors"
+    ],
+    "HinvProjectedBankKernel": [
+      "HinvProjectedResponseGroup",
+      "HinvSymbolicCommonRow"
+    ],
+    "HinvProjectedResponseGroup": [
+      "MovingResponseFrame",
+      "SymbolicPairProjection",
+      "RestrictedGroupCost"
+    ],
+    "HinvQuadricFactor": [
+      "HinvHyperplaneTerminal",
+      "HomogeneousFactor",
+      "HinvBinaryDegreeRigidity"
+    ],
+    "HinvRelationDimension": [
+      "HinvHomogeneousDimension",
+      "HomogeneousFactor"
+    ],
+    "HinvResponseGaugeTerminal": [
+      "HinvSmoothConstantRank",
+      "HinvConeConstantRank",
+      "HinvSplitResponseTerminal"
+    ],
+    "HinvResponseLinearMaps": [
+      "HinvNodeResponse",
+      "PolynomialDirections"
+    ],
+    "HinvResponseNodeCount": [
+      "HinvAbstractGeometryTerminal",
+      "HinvSexticResponseRelations"
+    ],
+    "HinvResponseNormal": [
+      "HinvResponseRankGauge",
+      "MovingHankelPhysicalNormal"
+    ],
+    "HinvResponseRankGauge": [
+      "HinvResponseGaugeTerminal"
+    ],
+    "HinvRestrictionImage": [
+      "HinvRelationDimension",
+      "BinaryPowerSpan"
+    ],
+    "HinvScalarExtensionGroup": [
+      "ScalarExtensionSpanRank",
+      "HinvGroupCostRigidity"
+    ],
+    "HinvSegreFactor": [
+      "HinvPrimitiveKernelFamily",
+      "HinvSmoothKernelDegree"
+    ],
+    "HinvSegreKernelVariation": [
+      "HinvSegreFactor",
+      "HinvDetDistinctTerminal"
+    ],
+    "HinvSexticResponseRelations": [
+      "HinvHomogeneousMultiplicity",
+      "HinvPolynomialParameter",
+      "HinvHomogeneousCurveSubstitution"
+    ],
+    "HinvSmoothConstantRank": [
+      "HinvSegreKernelVariation",
+      "HinvPlaneConstantRank"
+    ],
+    "HinvSmoothKernelDegree": [
+      "HinvHomogeneousCurveSubstitution",
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "HinvSplitResponseTerminal": [
+      "HinvBinaryQuadricSplit",
+      "HinvHyperplaneTerminal",
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "HinvSymbolicCommonRow": [
+      "HinvSymbolicScalarMatrix",
+      "SymbolicConicGaugeHelpers",
+      "Mathlib.LinearAlgebra.Matrix.Adjugate"
+    ],
+    "HinvSymbolicScalarMatrix": [
+      "SymbolicFixedLine",
+      "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv"
+    ],
+    "HinvWeightedHomogeneity": [
+      "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+      "Mathlib.Algebra.MvPolynomial.NoZeroDivisors"
+    ],
+    "HinvWeightedPrimitiveVector": [
+      "HinvWeightedHomogeneity",
+      "HinvPrimitiveRankOne",
+      "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+      "Mathlib.RingTheory.Polynomial.UniqueFactorization"
+    ],
+    "HinvWeightedSubstitution": [
+      "HinvWeightedPrimitiveVector",
+      "Mathlib.RingTheory.MvPolynomial.Homogeneous"
+    ],
+    "HomogeneousFactor": [
+      "HinvWeightedHomogeneity",
+      "Mathlib.RingTheory.MvPolynomial.Homogeneous"
+    ],
+    "HomogeneousGauge": [
+      "FixedGaugeUFD",
+      "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+      "Mathlib.LinearAlgebra.Matrix.Adjugate"
+    ],
+    "InactiveNormalBank": [
+      "FrobNormalDual",
+      "RestrictedSplitLow",
+      "HankelResponseRelation"
+    ],
+    "LinearPolynomialPrime": [
+      "HinvPrimitiveRankOne",
+      "HinvBinaryDegreeRigidity"
+    ],
+    "LiteralLineIntegration": [
+      "WeakFourIntegration",
+      "LiteralLineCapacity"
+    ],
+    "LiteralTwoIntegration": [
+      "WeakFourIntegration",
+      "LiteralTwoCapacity"
+    ],
+    "LowAtomForcingAssembly": [
+      "GlobalTheoremShape",
+      "CommonSourceCompletePack"
+    ],
+    "LowAtomForcingExtensionProfiles": [
+      "LowAtomForcingGenericReduced"
+    ],
+    "LowAtomForcingGenericReduced": [
+      "LowAtomForcingReduced",
+      "SymbolicT1E5Terminal"
+    ],
+    "LowAtomForcingReduced": [
+      "LowAtomForcingAssembly",
+      "T1D2E5Exclusion"
+    ],
+    "LowAtomForcingT0Dispatch": [
+      "LowAtomForcingGenericReduced",
+      "SymbolicZeroStationMovingData",
+      "OneStationGenericSource"
+    ],
+    "LowConicMoments": [
+      "VandermondeMoments",
+      "FiniteConductorGroups",
+      "DyadGauge"
+    ],
+    "LowDegreeProjectiveFactor": [
+      "HomogeneousGauge",
+      "LinearPolynomialPrime"
+    ],
+    "LowResponseQuotient": [
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.LinearAlgebra.Dimension.Constructions"
+    ],
+    "MatrixMapInjective": [
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace"
+    ],
+    "MomentNumerator": [
+      "Mathlib.Algebra.Polynomial.BigOperators",
+      "Mathlib.Algebra.Polynomial.Degree.Lemmas",
+      "Mathlib.Algebra.Polynomial.Eval.Defs"
+    ],
+    "MovingHankelFibre": [
+      "MovingHankelKernel",
+      "VandermondeMoments"
+    ],
+    "MovingHankelKernel": [
+      "AllFieldFrobBasics",
+      "Mathlib.LinearAlgebra.Matrix.Rank"
+    ],
+    "MovingHankelPhysicalNormal": [
+      "MovingHankelRank",
+      "MovingResponseFrame",
+      "TangentPhysicalGauge"
+    ],
+    "MovingHankelRank": [
+      "MovingHankelKernel",
+      "PolynomialDyadFrameOpen",
+      "QuadraticNormalGuard"
+    ],
+    "MovingHighCommonKernel": [
+      "NonzeroProjectedGroupBank"
+    ],
+    "MovingResponseFrame": [
+      "MovingResponseGeometry",
+      "QuadraticNormalGuard"
+    ],
+    "MovingResponseGeometry": [
+      "ProjectedPhysicalBudget",
+      "ConductorGeometry"
+    ],
+    "MovingZeroProjectedGroups": [
+      "ZeroStationSevenGroupExclusion"
+    ],
+    "N16CommonImageResponse": [
+      "CommonImageShiftTerminal",
+      "NativeInactiveOneRelationResponse",
+      "N17ScalarShift"
+    ],
+    "N16NormalPlaneFromNodes": [
+      "DefectNormalReduction",
+      "PrimitiveLinearImage",
+      "NormalEvalAffine",
+      "Mathlib.Algebra.Polynomial.Roots"
+    ],
+    "N16RankOneQuotient": [
+      "NormalEvalAffine",
+      "AdjugateNormalCombination",
+      "AdjugateNodeBudget",
+      "DefectOneRegularFibre",
+      "ConicFibreExistence"
+    ],
+    "N17FullSiteRows": [
+      "N17UniqueNormal"
+    ],
+    "N17InactiveFullCount": [
+      "AllLowActiveCount"
+    ],
+    "N17NoJointFull": [
+      "N17ScalarShift",
+      "ThreeDimPairRankOne"
+    ],
+    "N17NoRankOneFactor": [
+      "N17RankOneResponseKernel"
+    ],
+    "N17RankOneResponseKernel": [
+      "N17UniqueNormal"
+    ],
+    "N17ScalarShift": [
+      "FullSplitTwoFull",
+      "SelectorRankOne",
+      "HankelRankone"
+    ],
+    "N17TerminalPack": [
+      "N17FullSiteRows",
+      "N17UniqueNormal",
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "N17NoRankOneFactor",
+      "FullSplitTwoFull",
+      "FrobNormalDimension",
+      "N17InactiveFullCount",
+      "SmallResponsePad",
+      "NativeAnyLowResponse",
+      "NativeConicN15",
+      "AffineAllLowLiteral",
+      "ConductorNormalDet",
+      "FirstConductorIntegration"
+    ],
+    "N17UniqueNormal": [
+      "N17NoJointFull",
+      "ConductorResponses"
+    ],
+    "NativeAllLowN16CommonImage": [
+      "N16CommonImageResponse",
+      "FrobNormalDimension",
+      "FullSplitTwoFull",
+      "NativeAnyLowResponse"
+    ],
+    "NativeAnyLowResponse": [
+      "ActiveResponseSpace"
+    ],
+    "NativeConicGroupSupport": [
+      "NativeConicMomentGauge"
+    ],
+    "NativeConicMomentGauge": [
+      "NativeNineMoments"
+    ],
+    "NativeConicN15": [
+      "NativeConicScalarRelease",
+      "FixedConicRowMatching",
+      "RestrictedSplitLow",
+      "NativeRowCaps"
+    ],
+    "NativeConicN16": [
+      "N16RankOneQuotient",
+      "FixedConicZeroDefect16",
+      "NativeHankelSymmetric16",
+      "FixedConicBankFromFibres",
+      "DefectRelationGroups",
+      "DefectRankOneCoordinate",
+      "N16NormalPlaneFromNodes",
+      "NativeConicN16CommonImage",
+      "ConicFirstGaugeNormal"
+    ],
+    "NativeConicN16CommonImage": [
+      "NativeAllLowN16CommonImage",
+      "N16CommonImageResponse",
+      "FrobNormalDimension",
+      "FullSplitTwoFull"
+    ],
+    "NativeConicScalarRelease": [
+      "AffineQuadMDS",
+      "NativeConicGroupSupport",
+      "VandermondeMoments"
+    ],
+    "NativeHankelDefectOne16": [
+      "HankelDefectGroup",
+      "ConicDefectRelation",
+      "ConicDefectGroupRank",
+      "NativeConicScalarRelease",
+      "NativeHankelZeroDefect16"
+    ],
+    "NativeHankelSymmetric16": [
+      "NativeHankelDefectOne16",
+      "NativeMatchedGauge"
+    ],
+    "NativeHankelZeroDefect16": [
+      "HankelResponseRelation",
+      "NativeSandwich",
+      "RestrictedSplitLow"
+    ],
+    "NativeInactiveBasisResponse": [
+      "ActiveResponseFactorization",
+      "NativeSandwich"
+    ],
+    "NativeInactiveOneRelationResponse": [
+      "NativeInactiveBasisResponse"
+    ],
+    "NativeMatchedGauge": [
+      "HankelSpan",
+      "NativePhysicalGauge",
+      "NativeHankelZeroDefect16"
+    ],
+    "NativeNineMoments": [
+      "ConicWords",
+      "ConicMomentIdentity",
+      "DoubleBankTape"
+    ],
+    "NativeNormalResponse": [
+      "NativeSandwich",
+      "FrobNormalDual",
+      "ConicWords",
+      "HankelRankone"
+    ],
+    "NativeRowCaps": [
+      "FoundationIntegration",
+      "SharpPlane"
+    ],
+    "NativeSandwich": [
+      "FoundationIntegration"
+    ],
+    "NativeSubspaceNormalGuard": [
+      "MovingResponseFrame",
+      "MovingHankelPhysicalNormal",
+      "FrobNormalDimension",
+      "NoFullConicRowbank"
+    ],
+    "NoFullConicRowbank": [
+      "CubicNormalCurve",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace",
+      "Mathlib.LinearAlgebra.Dimension.OrzechProperty"
+    ],
+    "NonzeroProjectedGroupBank": [
+      "RationalSevenGroupExclusion"
+    ],
+    "NormalEvalAffine": [
+      "NormalEvalPolynomialRank",
+      "LowConicMoments"
+    ],
+    "NormalEvalPencil": [
+      "NormalEvalPolynomialRank"
+    ],
+    "NormalEvalPolynomialRank": [
+      "PolynomialLowRankFactor",
+      "QuadraticPolynomial",
+      "QuadraticNormalGuard"
+    ],
+    "NormalResponseFrame": [
+      "QuadraticNormalGuard",
+      "ConductorResponses",
+      "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+      "Mathlib.LinearAlgebra.Dimension.Free",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace"
+    ],
+    "NormalizeDyadBank": [
+      "DistinctChartCoordinates"
+    ],
+    "NormalizedBankFinite": [
+      "DyadGauge"
+    ],
+    "OffDiagonalConic": [
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.FinCases",
+      "Mathlib.LinearAlgebra.Dimension.Finite"
+    ],
+    "OffDiagonalInfinite": [
+      "OffDiagonalSelector",
+      "Mathlib.Data.Set.Finite.Lattice"
+    ],
+    "OffDiagonalSelector": [
+      "OffDiagonalConic",
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "OneStationAtomChoice": [
+      "RescaleAtomGeneric"
+    ],
+    "OneStationCriticalPair": [
+      "CriticalPairVeronese"
+    ],
+    "OneStationGenericSource": [
+      "OneStationAtomChoice",
+      "DenseNormalizedSource",
+      "OneStationPhysicalChart"
+    ],
+    "OneStationPhysicalChart": [
+      "StationPhysicalHankel"
+    ],
+    "PolynomialAllSubsetRanks": [
+      "PolynomialRankOpen"
+    ],
+    "PolynomialDenseSource": [
+      "PolynomialOpenIdentity"
+    ],
+    "PolynomialDyadFrameOpen": [
+      "PolynomialGroupStability",
+      "PolynomialDenseSource",
+      "OffDiagonalConic",
+      "DyadMDS"
+    ],
+    "PolynomialDyadSymbolicMDS": [
+      "PolynomialDyadFrameOpen",
+      "RationalAffineChart"
+    ],
+    "PolynomialFrameGauge": [
+      "FourReferenceGauge",
+      "MMRank.GenericMatrixDirections"
+    ],
+    "PolynomialGroupStability": [
+      "PolynomialAllSubsetRanks"
+    ],
+    "PolynomialInjectivityOpen": [
+      "PolynomialKernelOpen",
+      "MatrixMapInjective"
+    ],
+    "PolynomialKernelOpen": [
+      "PolynomialRankOpen",
+      "Mathlib.LinearAlgebra.Matrix.Rank"
+    ],
+    "PolynomialLowRankFactor": [
+      "Mathlib.Algebra.Polynomial.FieldDivision",
+      "Mathlib.Algebra.EuclideanDomain.Basic",
+      "Mathlib.Data.Matrix.Mul",
+      "Mathlib.Tactic.FinCases",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.ByContra",
+      "Mathlib.Tactic.Choose"
+    ],
+    "PolynomialMDSsample": [
+      "FiniteNormalGeometry",
+      "Mathlib.Algebra.Polynomial.Roots",
+      "Mathlib.Data.Set.Finite.Lattice",
+      "Mathlib.LinearAlgebra.LinearIndependent.Lemmas"
+    ],
+    "PolynomialOpenIdentity": [
+      "Mathlib.Algebra.MvPolynomial.Funext"
+    ],
+    "PolynomialRankOpen": [
+      "CNoConicFinalPack",
+      "Mathlib.LinearAlgebra.Dimension.StrongRankCondition"
+    ],
+    "PolynomialResponseMultiplicity": [
+      "Mathlib.Algebra.Polynomial.Roots",
+      "Mathlib.Algebra.Polynomial.Degree.Defs"
+    ],
+    "PrimitiveLinearImage": [
+      "NormalEvalPencil",
+      "Mathlib.Algebra.Polynomial.Degree.SmallDegree"
+    ],
+    "ProjectedPhysicalBudget": [
+      "GenericProjectedSpanBudget",
+      "ActiveResponseSpace",
+      "PhysicalBound",
+      "Mathlib.LinearAlgebra.Matrix.Rank"
+    ],
+    "ProjectiveGroupZeroFree": [
+      "GenericDyadGroups",
+      "OffDiagonalInfinite"
+    ],
+    "PublicABBridge": [
+      "Tape",
+      "Mathlib.Data.Matrix.Basis"
+    ],
+    "PublicConditionalAssembly": [
+      "PublicUniverseBridge",
+      "GlobalTheoremShape"
+    ],
+    "PublicUniverseBridge": [
+      "PublicABBridge"
+    ],
+    "QuadraticAdjugate": [
+      "PolynomialLowRankFactor",
+      "QuadraticPolynomial",
+      "AdjugateEntryForm",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "QuadraticAlternating": [
+      "TangentWeightedDyads",
+      "NoQuadraticProductSpan"
+    ],
+    "QuadraticCompletionGauge": [
+      "OffDiagonalConic",
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "QuadraticGaugeChange": [
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+      "Mathlib.LinearAlgebra.Matrix.ToLin"
+    ],
+    "QuadraticNormalGuard": [
+      "FiniteNormalGeometry",
+      "Mathlib.FieldTheory.IsAlgClosed.Basic",
+      "Mathlib.Algebra.Polynomial.Degree.Defs"
+    ],
+    "QuadraticPolynomial": [
+      "Mathlib.Algebra.Polynomial.Degree.Operations",
+      "Mathlib.LinearAlgebra.Matrix.Determinant.Basic"
+    ],
+    "QuotientPairBlockBottom": [
+      "QuotientPairBlockRank",
+      "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv"
+    ],
+    "QuotientPairBlockRank": [
+      "SymmetrizedBlockRank",
+      "Mathlib.LinearAlgebra.Quotient.Basic",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+    ],
+    "RankOneConicTangent": [
+      "CommonRowTangentSource"
+    ],
+    "RationalAffineChart": [
+      "RationalMDSHankel",
+      "Mathlib.FieldTheory.IsAlgClosed.Basic",
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.Data.Set.Finite.Lattice"
+    ],
+    "RationalChartActive": [
+      "SymbolicFixedLowTransfer",
+      "ZeroStationSevenGroupExclusion",
+      "SymbolicInactiveBank"
+    ],
+    "RationalChartMDS": [
+      "DistinctChartCoordinates",
+      "RationalChartPencil"
+    ],
+    "RationalChartPencil": [
+      "RationalDyadGauge"
+    ],
+    "RationalCommonRow": [
+      "PolynomialKernelOpen",
+      "PolynomialDenseSource",
+      "OffDiagonalConic"
+    ],
+    "RationalCriticalProductFour": [
+      "CriticalConductorPair"
+    ],
+    "RationalDyadGauge": [
+      "OffDiagonalInfinite",
+      "DyadMDS"
+    ],
+    "RationalGroupAffineData": [
+      "RationalProjectiveGroups"
+    ],
+    "RationalHankelPencilChain": [
+      "BinaryConductorPencil"
+    ],
+    "RationalHankelSpan": [
+      "HankelSpan",
+      "RationalChartMDS"
+    ],
+    "RationalMDSHankel": [
+      "RationalHankelSpan",
+      "CompletionDetGauge"
+    ],
+    "RationalNativeQuartic": [
+      "RationalGroupAffineData",
+      "ZeroStationPhysicalHankel",
+      "NativeConicMomentGauge",
+      "FullPointSixFrame",
+      "StationMaskCoordinates"
+    ],
+    "RationalPencilChain": [
+      "BinaryConductorPencil"
+    ],
+    "RationalProjectiveGroups": [
+      "RationalAffineChart",
+      "FiniteZeroStation",
+      "GenericTwoSource",
+      "PolynomialDirections"
+    ],
+    "RationalSevenGroupExclusion": [
+      "ZeroStationSevenGroupExclusion",
+      "RationalNativeQuartic"
+    ],
+    "RationalTangentDerivation": [
+      "Mathlib.Algebra.TrivSqZeroExt.Basic",
+      "Mathlib.Algebra.MvPolynomial.Eval",
+      "Mathlib.RingTheory.Localization.FractionRing"
+    ],
+    "RawStationAffineBasis": [
+      "RawStationPairBasis",
+      "StationPairBasis",
+      "RationalAffineChart"
+    ],
+    "RawStationCouplingInfinity": [
+      "StationCouplingInfinity",
+      "RawStationPairBasis"
+    ],
+    "RawStationCubicWords": [
+      "CriticalPairCubic"
+    ],
+    "RawStationMaskCoordinates": [
+      "StationMaskCoordinates",
+      "RawStationCouplingInfinity"
+    ],
+    "RawStationPairBasis": [
+      "OneStationCriticalPair"
+    ],
+    "RawStationPhysicalChart": [
+      "OneStationPhysicalChart",
+      "RawStationPhysicalHankel"
+    ],
+    "RawStationPhysicalHankel": [
+      "StationPhysicalHankel",
+      "RawStationCubicWords",
+      "RawStationMaskCoordinates"
+    ],
+    "RawStationProjection": [
+      "CriticalPairProjection"
+    ],
+    "RestrictedGroupCost": [
+      "HeldPairCompression",
+      "RestrictedOutputScalarExtension"
+    ],
+    "RestrictedOutputCompletion": [
+      "NativeFiveStrict",
+      "AllFieldFrobBasics",
+      "ConductorMoments"
+    ],
+    "RestrictedOutputScalarExtension": [
+      "RestrictedOutputCompletion",
+      "ConductorScalarExtension",
+      "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure"
+    ],
+    "RestrictedSplitDefectOne": [
+      "RestrictedSplitLow"
+    ],
+    "RestrictedSplitLow": [
+      "FiniteConductorGroups",
+      "Mathlib.LinearAlgebra.Dimension.Constructions"
+    ],
+    "ScalarExtensionSpanRank": [
+      "MatrixMapInjective",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.LinearAlgebra.Dimension.Constructions"
+    ],
+    "SecondKernelEquiv": [
+      "SecondKernelPolynomial"
+    ],
+    "SecondKernelPolynomial": [
+      "PolynomialKernelOpen",
+      "SecondConductorPhysical",
+      "OffDiagonalConic"
+    ],
+    "SharpAllLowActiveCount": [
+      "AllLowActiveCount",
+      "N17TerminalPack"
+    ],
+    "SmallResponsePad": [
+      "NativeInactiveBasisResponse"
+    ],
+    "SmoothConicNoLine": [
+      "ConicFiveUniqueness",
+      "TangentGaugeNoQuad"
+    ],
+    "StationActiveSupport": [
+      "OneStationPhysicalChart",
+      "SharpAllLowActiveCount"
+    ],
+    "StationCouplingInfinity": [
+      "StationPairBasis",
+      "FirstConductorIntegration"
+    ],
+    "StationMaskCoordinates": [
+      "FullSplitTwoFull",
+      "StationCouplingInfinity",
+      "NativeMatchedGauge"
+    ],
+    "StationNativeInfinity": [
+      "OneStationPhysicalChart",
+      "CoupledStationMoment"
+    ],
+    "StationPairBasis": [
+      "OneStationCriticalPair",
+      "ConicAffineChart"
+    ],
+    "StationPhysicalHankel": [
+      "StationMaskCoordinates",
+      "CriticalCubicPhysical"
+    ],
+    "SymbolicAnnihilatorProbe": [
+      "SymbolicZeroStationLowGroups",
+      "RationalSevenGroupExclusion"
+    ],
+    "SymbolicCommonRowData": [
+      "SymbolicCommonSymmetry",
+      "SymbolicNoQuadratic",
+      "SymbolicInactiveBank",
+      "TangentGaugeNoQuad"
+    ],
+    "SymbolicCommonSymmetry": [
+      "SymbolicFirstTestSpace",
+      "DenseCommonRow",
+      "ConductorIdentities"
+    ],
+    "SymbolicConicGaugeHelpers": [
+      "SymbolicLiteralLowRay",
+      "ZeroStationSevenGroupExclusion",
+      "SymbolicInactiveBank"
+    ],
+    "SymbolicFirstTestSpace": [
+      "SymbolicNativeTape",
+      "DenseNormalizedSource"
+    ],
+    "SymbolicFixedConicLiteral": [
+      "FiveFixedConicQuadratic",
+      "SymbolicNoQuadratic"
+    ],
+    "SymbolicFixedLine": [
+      "SymbolicNativeTape",
+      "BinaryQuarticRelation",
+      "NativeFourSupport"
+    ],
+    "SymbolicFixedLowNodesQuadric": [
+      "SymbolicConicGaugeHelpers",
+      "ZeroStationSevenGroupExclusion",
+      "SymbolicInactiveBank"
+    ],
+    "SymbolicFixedLowTransfer": [
+      "SymbolicWordGroundZero",
+      "SymbolicFixedConicLiteral",
+      "ZeroStationFixedAllLow",
+      "SymbolicInactiveBank"
+    ],
+    "SymbolicGroupLowHigh": [
+      "SymbolicZeroStationNativeData",
+      "PolynomialDirections",
+      "SmoothConicNoLine"
+    ],
+    "SymbolicH4MatchedGauge": [
+      "H4PhysicalShortGuard",
+      "SymbolicHankelRank"
+    ],
+    "SymbolicH5RawSetup": [
+      "H5NormalFrame",
+      "SymbolicH4MatchedGauge"
+    ],
+    "SymbolicHankelRank": [
+      "MovingHankelPhysicalNormal",
+      "ConductorScalarExtension",
+      "SymbolicSupportExtension",
+      "SymbolicZeroStationNativeData",
+      "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure"
+    ],
+    "SymbolicHighGroupCount": [
+      "SymbolicLowGroupCount",
+      "SymbolicAnnihilatorProbe",
+      "RationalSevenGroupExclusion"
+    ],
+    "SymbolicHinvTerminal": [
+      "HinvMappedSmallFrame",
+      "HinvMappedLargeFrame"
+    ],
+    "SymbolicInactiveBank": [
+      "SymbolicFixedLine",
+      "AtomGeometry"
+    ],
+    "SymbolicLiteralLowRay": [
+      "RationalChartActive",
+      "ZeroStationSevenGroupExclusion",
+      "SymbolicInactiveBank"
+    ],
+    "SymbolicLowGroupCapacity": [
+      "SymbolicZeroStationMovingData",
+      "SymbolicFixedConicLiteral",
+      "CapacityIntegration",
+      "RestrictedGroupCost"
+    ],
+    "SymbolicLowGroupCount": [
+      "SymbolicLowGroupDefinition"
+    ],
+    "SymbolicLowGroupDefinition": [
+      "SymbolicGroupLowHigh"
+    ],
+    "SymbolicNativeTape": [
+      "FirstKernelPolynomial",
+      "RationalTangentDerivation"
+    ],
+    "SymbolicNoQuadratic": [
+      "SymbolicNativeTape",
+      "DenseNormalizedSource",
+      "TangentWeightedDyads"
+    ],
+    "SymbolicPairProjection": [
+      "SymbolicNativeTape",
+      "GenericPairProjection",
+      "SymbolicInactiveBank"
+    ],
+    "SymbolicProfileDimensions": [
+      "SymbolicFirstTestSpace",
+      "ConductorRescaleDimension"
+    ],
+    "SymbolicReferenceFrameGauge": [
+      "PolynomialFrameGauge",
+      "ArbitraryPrimitiveGauge"
+    ],
+    "SymbolicSupportDichotomy": [
+      "MatrixMapInjective",
+      "SymbolicNativeTape",
+      "DenseNormalizedSource",
+      "PolynomialAllSubsetRanks"
+    ],
+    "SymbolicSupportExtension": [
+      "SymbolicSupportDichotomy"
+    ],
+    "SymbolicT1E5Terminal": [
+      "SymbolicCommonRowData",
+      "CommonRowNondominantTerminal"
+    ],
+    "SymbolicWordGroundZero": [
+      "SymbolicZeroStationNativeData",
+      "ConductorFiniteInterface"
+    ],
+    "SymbolicZeroStationChart": [
+      "PolynomialDyadSymbolicMDS",
+      "ZeroStationPolynomialGround",
+      "RationalGroupAffineData",
+      "SymbolicNativeTape"
+    ],
+    "SymbolicZeroStationFinite": [
+      "SymbolicZeroStationChart",
+      "GroundDyadGroupTransfer",
+      "GenericFiniteZeroStation"
+    ],
+    "SymbolicZeroStationLowGroups": [
+      "SymbolicFixedLowNodesQuadric",
+      "ZeroStationSevenGroupExclusion",
+      "SymbolicInactiveBank"
+    ],
+    "SymbolicZeroStationMovingData": [
+      "SymbolicHighGroupCount",
+      "SymbolicZeroStationLowGroups",
+      "RationalSevenGroupExclusion"
+    ],
+    "SymbolicZeroStationNativeData": [
+      "SymbolicZeroStationFinite",
+      "RationalNativeQuartic",
+      "SymbolicFixedLine"
+    ],
+    "TangentDerivativeRank": [
+      "TangentProductRule",
+      "TangentPhysicalGauge"
+    ],
+    "TangentDominantCore": [
+      "TangentNativeSandwich",
+      "TangentResponseGauge"
+    ],
+    "TangentGaugeNoQuad": [
+      "TangentPhysicalGauge",
+      "TangentNativeSandwich"
+    ],
+    "TangentNativeProbeBudget": [
+      "TangentPhysicalGauge",
+      "TangentResponseRank"
+    ],
+    "TangentNativeSandwich": [
+      "TangentWeightedDyads",
+      "NativeNormalResponse"
+    ],
+    "TangentNondominantPhysical": [
+      "TangentNondominantReconstruction",
+      "TangentDerivativeRank"
+    ],
+    "TangentNondominantReconstruction": [
+      "TangentTransverseSquare",
+      "TangentNativeSandwich"
+    ],
+    "TangentPhysicalGauge": [
+      "ProjectedPhysicalBudget",
+      "QuadraticAlternating"
+    ],
+    "TangentProbeFrame": [
+      "NativeFourSupport"
+    ],
+    "TangentProductRule": [
+      "TangentWeightedDyads",
+      "RationalTangentDerivation"
+    ],
+    "TangentResponseGauge": [
+      "TangentPhysicalGauge",
+      "TangentResponseRank"
+    ],
+    "TangentResponseRank": [
+      "TangentWeightedDyads"
+    ],
+    "TangentTransverseSquare": [
+      "TangentWeightedDyads",
+      "QuadraticAlternating"
+    ],
+    "TangentWeightedDyads": [
+      "AllFieldFrobBasics"
+    ],
+    "VandermondeMoments": [
+      "Mathlib.LinearAlgebra.Vandermonde",
+      "Mathlib.LinearAlgebra.Dimension.Constructions"
+    ],
+    "WeakFourIntegration": [
+      "FoundationIntegration",
+      "LiteralWeakFourExact",
+      "LiteralFiveCapacity"
+    ],
+    "WeightedDyadSylvester": [
+      "DyadSelectors"
+    ],
+    "ZeroFreeHankelDichotomy": [
+      "NormalizeDyadBank",
+      "CompletionDetGauge",
+      "HankelSpan"
+    ],
+    "ZeroStationFixedAllLow": [
+      "NativeConicN15",
+      "NativeConicN16",
+      "N17TerminalPack",
+      "ZeroStationFixedN15",
+      "AllLowActiveCount"
+    ],
+    "ZeroStationFixedN15": [
+      "AffineAllLowLiteral",
+      "ConductorNormalDet",
+      "NativeConicN15",
+      "FirstConductorIntegration"
+    ],
+    "ZeroStationFixedN16": [
+      "AffineAllLowLiteral",
+      "ConductorNormalDet",
+      "NativeConicN16",
+      "FirstConductorIntegration"
+    ],
+    "ZeroStationNoZero": [
+      "ConductorWordGeometry"
+    ],
+    "ZeroStationPhysicalHankel": [
+      "AffineConductorNativeWords",
+      "FullPointSixFrame",
+      "StationMaskCoordinates"
+    ],
+    "ZeroStationPolynomialGround": [
+      "DenseNormalizedSource",
+      "FirstConductorIntegration",
+      "DyadMDS",
+      "StationMaskCoordinates"
+    ],
+    "ZeroStationSevenGroupExclusion": [
+      "ZeroStationSevenMoments",
+      "TangentNativeSandwich",
+      "AffineConductorNativeWords"
+    ],
+    "ZeroStationSevenMoments": [
+      "ZeroStationPhysicalHankel",
+      "StationNativeInfinity",
+      "VandermondeMoments",
+      "AffineQuadMDS"
+    ]
+  },
+  "outside_snapshot": [
+    "ActualAtoms",
+    "AtomExtensions",
+    "AtomGeometry",
+    "AtomIncidence",
+    "BinaryConductorPencil",
+    "BinaryQuarticRelation",
+    "CNoConicFinalPack",
+    "CapacityIntegration",
+    "CommonSourceCompletePack",
+    "ConductorGeometry",
+    "ConductorIdentities",
+    "ConductorMoments",
+    "ConductorResponses",
+    "ConductorWordGeometry",
+    "CoupledStationMoment",
+    "CriticalConductorPair",
+    "CriticalPairProjection",
+    "CriticalPairVeronese",
+    "DoubleBankTape",
+    "E5CommonRowWitness",
+    "FirstConductorActual",
+    "FirstConductorOpen",
+    "FixedGaugeUFD",
+    "FullPointFiveCapacity",
+    "GenericPairProjection",
+    "GenericTwoSource",
+    "HopfBound",
+    "IvanovConductorBridge",
+    "Lean.Elab.Tactic.Omega",
+    "LiteralFiveCapacity",
+    "LiteralLineCapacity",
+    "LiteralThreeCapacityTerminal",
+    "LiteralTwoCapacity",
+    "LiteralWeakFourExact",
+    "LocalNative",
+    "MMRank.GenericMatrixDirections",
+    "Mathlib.Algebra.Algebra.Tower",
+    "Mathlib.Algebra.EuclideanDomain.Basic",
+    "Mathlib.Algebra.GCDMonoid.Finset",
+    "Mathlib.Algebra.MvPolynomial.Degrees",
+    "Mathlib.Algebra.MvPolynomial.Eval",
+    "Mathlib.Algebra.MvPolynomial.Funext",
+    "Mathlib.Algebra.MvPolynomial.NoZeroDivisors",
+    "Mathlib.Algebra.Order.Antidiag.Pi",
+    "Mathlib.Algebra.Polynomial.BigOperators",
+    "Mathlib.Algebra.Polynomial.Degree.Defs",
+    "Mathlib.Algebra.Polynomial.Degree.Lemmas",
+    "Mathlib.Algebra.Polynomial.Degree.Operations",
+    "Mathlib.Algebra.Polynomial.Degree.SmallDegree",
+    "Mathlib.Algebra.Polynomial.Eval.Defs",
+    "Mathlib.Algebra.Polynomial.Eval.Degree",
+    "Mathlib.Algebra.Polynomial.FieldDivision",
+    "Mathlib.Algebra.Polynomial.Roots",
+    "Mathlib.Algebra.TrivSqZeroExt.Basic",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Matrix.Basis",
+    "Mathlib.Data.Matrix.Mul",
+    "Mathlib.Data.Multiset.Count",
+    "Mathlib.Data.Set.Finite.Lattice",
+    "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
+    "Mathlib.FieldTheory.IsAlgClosed.Basic",
+    "Mathlib.LinearAlgebra.Basis.VectorSpace",
+    "Mathlib.LinearAlgebra.CrossProduct",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dimension.Finite",
+    "Mathlib.LinearAlgebra.Dimension.Finrank",
+    "Mathlib.LinearAlgebra.Dimension.Free",
+    "Mathlib.LinearAlgebra.Dimension.OrzechProperty",
+    "Mathlib.LinearAlgebra.Dimension.StrongRankCondition",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.Eigenspace.Basic",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
+    "Mathlib.LinearAlgebra.Matrix.Adjugate",
+    "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff",
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.LinearAlgebra.Matrix.Nondegenerate",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.LinearAlgebra.Matrix.ToLin",
+    "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+    "Mathlib.LinearAlgebra.Quotient.Basic",
+    "Mathlib.LinearAlgebra.Vandermonde",
+    "Mathlib.RingTheory.Adjoin.Polynomial.Basic",
+    "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
+    "Mathlib.RingTheory.Coprime.Lemmas",
+    "Mathlib.RingTheory.Localization.FractionRing",
+    "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+    "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+    "Mathlib.RingTheory.Polynomial.Basic",
+    "Mathlib.RingTheory.Polynomial.UniqueFactorization",
+    "Mathlib.RingTheory.UniqueFactorizationDomain.GCDMonoid",
+    "Mathlib.RingTheory.UniqueFactorizationDomain.NormalizedFactors",
+    "Mathlib.Tactic.ByContra",
+    "Mathlib.Tactic.Choose",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.Ring",
+    "NativeDualSelectors",
+    "NativeFiveStrict",
+    "NativeFourSupport",
+    "NativePhysicalGauge",
+    "NativeProjectionMinimum",
+    "NoQuadraticProductSpan",
+    "NormalDoubleResponse",
+    "PairBankRebase",
+    "PhysicalBound",
+    "PolynomialDirections",
+    "RescaleAtomGeneric",
+    "RestrictedTape",
+    "SecondConductorPhysical",
+    "SelectorRankOne",
+    "SharpPlane",
+    "SplitPermutation",
+    "StrongPointcap",
+    "SymmetrizedBlockRank",
+    "T1D2E5Exclusion",
+    "Tape",
+    "ThreeDimPairRankOne",
+    "TwoConductorsM3",
+    "WeakPointCap"
+  ],
+  "unavailable_project_import_names": [
+    "ActualAtoms",
+    "AtomExtensions",
+    "AtomGeometry",
+    "AtomIncidence",
+    "BinaryConductorPencil",
+    "CNoConicFinalPack",
+    "CapacityIntegration",
+    "CommonSourceCompletePack",
+    "ConductorGeometry",
+    "ConductorMoments",
+    "ConductorResponses",
+    "ConductorWordGeometry",
+    "CoupledStationMoment",
+    "CriticalConductorPair",
+    "CriticalPairProjection",
+    "CriticalPairVeronese",
+    "FirstConductorActual",
+    "FirstConductorOpen",
+    "FixedGaugeUFD",
+    "FullPointFiveCapacity",
+    "MMRank.GenericMatrixDirections",
+    "NativeProjectionMinimum",
+    "NoQuadraticProductSpan",
+    "PairBankRebase",
+    "RescaleAtomGeneric",
+    "SelectorRankOne"
+  ]
+}

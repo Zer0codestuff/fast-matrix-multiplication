@@ -1,0 +1,1079 @@
+{
+  "scope": "Checked [14,11,7] two-triangle prefix including group/coloop foundations. Full physical exclusion not compiled.",
+  "verification": "Previous incremental kernel-checked source/object receipt; not an archive replay. Object binaries and logs intentionally not distributed.",
+  "modules": [
+    {
+      "module": "ColoopBothUnitPlane7",
+      "source_sha256": "bfe97a34e4ca0eabb9d57da6d7f3d7651e7ac17bd8709fcb5e39719ac27b4fb1",
+      "checked_object_sha256": "7f24751d04178adc247757db0b7f6b87f462881c8bc1eccc786458077fa9f487",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "ColoopBothUnitShape",
+      "source_sha256": "f5f1dc92b4d47c4dfcebbb30fb3a05db7826916d82cc44c588235056596c36ba",
+      "checked_object_sha256": "fa9921e9e45143afcf120133cafaab9123ad14fe46599c7536954e04193386d0",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "ColoopBothZero",
+      "source_sha256": "1f2b8a07e8c32c4f819831caeae3089e84610ec81936394f262c4b1e96e9f1f3",
+      "checked_object_sha256": "6e2d4878db3d7ab9a1869182d4ae0efc0e7a59c68ca28bdd2cd358934e25f538",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "ColoopCrossNormalized",
+      "source_sha256": "97319fc72b0c35aa308b9ff0a28d03be33e59a4aec8a44f3e0003327c06e3664",
+      "checked_object_sha256": "cc6bd59a6a5bbff82358d18e4e24e024dcad2ba01885040ccdc5e4b4fef19844",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "ColoopCrossRow",
+      "source_sha256": "3ad486595b648f69df68d84d6f16959c21b0597c905a915956dc814e7bb8ec8a",
+      "checked_object_sha256": "760b896858c1fab91b8794128e90084c11671b76dba0bea9fe0deca2199177cc",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "ColoopCrossSelector",
+      "source_sha256": "0931467f79d393d90eabb78f7485d8074adc815cfa95178c01cbe0d0096ba85a",
+      "checked_object_sha256": "02e6ae99a2d502e03f3c2f7d2c9d71a65bd52f77269559e2b4186cb9c51c1d95",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "ColoopDoubleTop",
+      "source_sha256": "6ebc7da36e213279d21d7c3c68fa4131027b15f6fb6ee6a2cd2f47e775ae2adf",
+      "checked_object_sha256": "82375f222170d34f1611e9cab6f00f0d58be9330c7528944e7e4d3e956884f69",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "ColoopKnownSupport",
+      "source_sha256": "cf45a07040b23fa21edd59b352db10b5286d01c3e6f1df877fd3c09e9eea164d",
+      "checked_object_sha256": "581aff645acac1e7cc2552176394cf30f5a9a68b733af3fcbcaed3dcaa7c0089",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "ColoopMixedIntersection",
+      "source_sha256": "30a7eac81ec58d06a70feda29ec93ca878e5b469d97fb52c1975db93f823354d",
+      "checked_object_sha256": "a4287a1a621f3855df235fba9daffac222eb0d5b559b9996f92d79f87e947315",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "ColoopOneZeroData",
+      "source_sha256": "b57596eebea091866fb5df91961ff0fb6c53902f370a095b231117f784376481",
+      "checked_object_sha256": "f6c5ea82f0bbbd1243c6b15ddf74a3122823deb537d970776549bc91d2ec117c",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "ColoopOneZeroPlane",
+      "source_sha256": "4fe0a2eb3a0ef4c54a504cb66302dfb0d24d212eb7f264a91dfe324540a5c506",
+      "checked_object_sha256": "9a4898d6d4ecae6ff62085260418a6b8ad48f835201616f9eb0f3076207dc8c0",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "ColoopOneZeroPlaneEight",
+      "source_sha256": "36bd1f8b546fa90f75589c7f340a01a5a69cbed76db1f06c8138f258ca0d2469",
+      "checked_object_sha256": "1ac1b2944e01eab5df0061efb66345e2c4e440dfaaa98d4305b10fa8adecc3cd",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "ColoopOneZeroReindex",
+      "source_sha256": "27afe1bcfcabfec70dc25f08ef46862e1d16a9c8af9d26d5a3dac232ab35247e",
+      "checked_object_sha256": "b202b2b17d2f97cfbc9e20d335c6408c70a6f469fae27d4238b3a2f2a1a1f642",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 8
+    },
+    {
+      "module": "ColoopOwnedCoefficients",
+      "source_sha256": "9d59a5e452d3cad1979873008b40a319f65449ebf761a3473e2f11e5552c7551",
+      "checked_object_sha256": "920cd4860db32e7348383d1ae3b19174e39d1afab340d5e050667eeff5b05a49",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "ColoopOwnedExact",
+      "source_sha256": "6cc0d5f4fff4f4c3d6194fded9df71703bbfef4cda1a2d7302c40856d5e09718",
+      "checked_object_sha256": "01b99d79baeb0d9bcf32bd5bf7806a2ea051ec373b0b5509e56b38d04d3cd4e1",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "ColoopOwnedForms",
+      "source_sha256": "d272a168ab4912a400f9f73edbc8944ffcad29b141430af3fb4b0ff8c59ac3db",
+      "checked_object_sha256": "7ecb2ecce987634de593befb4a0f11cfe87d51d4daee8d6468a0f2c5ea91b638",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "ColoopOwnedNativeSlice",
+      "source_sha256": "6197bec88245dfa092c19452efb28e1cf07b36bcca39deb7cfe974cb66b2ad0d",
+      "checked_object_sha256": "20e00eb328d5c765fb7d3418887c2382d6d961cf57d0e512daa1f568afad4f3a",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "ColoopOwnedOther",
+      "source_sha256": "2b74f4aa18cb2ee8ec48586e64e75f46d45a0921cc181b19e1a5f40ebee74c80",
+      "checked_object_sha256": "fb4ed9e41c674cae1a6a6a73911f1175b11a5c85cd4654edfff7f984bd1e4dd0",
+      "prior_receipt_sha256": "ee4053f91581742e8ab66ba2c98718c792be2b09d6f31cf75c2ccb79a07e5724"
+    },
+    {
+      "module": "ColoopOwnedSlot",
+      "source_sha256": "878462c3d4ce0cec4a6922322bc19cc2f1ae549239fea9ed77f47a4d014d674d",
+      "checked_object_sha256": "8b9d488cb490eab6cfb07041bcd8d4a3372fadd6bab1b53e70f9e4a5d4c19ec6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "ColoopSectionLinear",
+      "source_sha256": "b71cb5f587ff2aedeeaed4526aab435a9ae0ca70d6d390f3717680796de765ff",
+      "checked_object_sha256": "3a8af80f99513b12675ec720a7ad4c798f149ee07d28a5c0d12244d9c143a27c",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "ColoopSelector",
+      "source_sha256": "12803d849cf4cec60066ae28cdedca0f8e28ef0578fb564711cd5fd83c7a5f9e",
+      "checked_object_sha256": "7082e5e155858cf400f656420202ca990237f30418891c25ebff052ff61c3af1",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "ColoopTripleCore",
+      "source_sha256": "d28d8d23925fe2c4a3a0415e374a68cbef82754a2761ddd78740b75fa9e3aac5",
+      "checked_object_sha256": "51945feedcab67a5cb6d4a12d1316b25c2fd477360c4192ac098463de02143b5",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "ColoopTripleScalars",
+      "source_sha256": "874f3f635fa4fb616b2a3bc66005ac1461c8c204348f7525474319aa9da03221",
+      "checked_object_sha256": "b8f66e747815b43247787f3302ca544322e8edfd578183688f7d11228270ef6d",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "ColoopZeroStarData",
+      "source_sha256": "ab5cf302df3bb177b617e2e596aa7c601b8a2e76c7f19cec17bb1f6edc49ea44",
+      "checked_object_sha256": "c12165cdcf4adbb7c64f98cfaedc5812eb864eb273a521ebb47a5834816023af",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "ColoopZeroStarQuotients",
+      "source_sha256": "a925c6492ad5ca408ad6d12b1267d236857bb77b2d96b910b1c7bb960de64f37",
+      "checked_object_sha256": "ee6aee399beae68d6d36cc31d8affbe494de3a82bfa9697c4d9eb4de63c3def6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "ColoopZeroStarSupport",
+      "source_sha256": "3ee036a1c6dc932026f7fb728bcde280bd510b7db6203d0f0e12c5c55dc84b79",
+      "checked_object_sha256": "e08d5cd1316293cd7cabb547dc82fbf5c8f952cbeae6cbb360030acf537010ac",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "ColoopZeroStarTerminal",
+      "source_sha256": "84f39175d8376e623d540b7bd4805aca403d30f6e5cb6cf029f998095f9f03e9",
+      "checked_object_sha256": "2e9b73ca8656ebc5f232d17a319f348d2a2424216209c17eb971c693c22efcc1",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "CommonColSixSupport",
+      "source_sha256": "7f1d73998574e323d3bc770324faf1797634f2473716b49a845857612eff01b1",
+      "checked_object_sha256": "9455f1a71d2081475dd8aa5007a945fe730ff5aa1c7ca5b0e136d3ab58a7bd1c",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "CommonRowEightPhysical",
+      "source_sha256": "967d6f1f141564cd112081fee851b1f7ff6f05d6c5f400b7b63b582acd83fb76",
+      "checked_object_sha256": "3dd5a3b64de353459e0c5c139053b9d32772b491bb5a97ff8f89df60445a236f",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "CommonStarBExtraRanks",
+      "source_sha256": "47dfb9bd3c74c6434c844b9773757f78498ea0d8cfe635ea3f507bdc7e5378f5",
+      "checked_object_sha256": "8b7537203ca78274f56ff788164f2032e515c5524a74dd6c211cb3ec1d965f06",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarBExtract",
+      "source_sha256": "6402ff88d67b69c72be71058499900a1378fce42d21f35e337917c146fc31c40",
+      "checked_object_sha256": "7d42d31e89db83c801b8dc7688049364ed693fd6541300962f5e33c44dda3c53",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "CommonStarBFullSandwich",
+      "source_sha256": "832ab535255ac1dca98000cca5c03f9cb3059853470941a8fba60d3acd63f705",
+      "checked_object_sha256": "ca991f362efd609e9eb48cc3f0c8a5b4abc521ad2b705f3b01ad8c51048627f6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarBNonzeroShear",
+      "source_sha256": "b3aea4383b3fa68e70c3fc246d449fa9d806cdffc3d1ac96f828f020a6efd150",
+      "checked_object_sha256": "8d366eec2cbde759f7ce2c9fff71d7659db80fd2ac21fd6b60bd1c4a82c46538",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "CommonStarBSupport",
+      "source_sha256": "d495ea02a2a2cc57f0d9949c6c7ac3dce2167ad34bc5ea3e1b4f7bc178de18ab",
+      "checked_object_sha256": "35663e21482954c568fdd17c6e471c7e43365b4b2eebf222c417c13c50f707f3",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarBSupportFinal",
+      "source_sha256": "3dc51d722bddb1727a50413a801826648b43f49dbca70892939155a076f7ebc8",
+      "checked_object_sha256": "1610234b2d74c243ecaae83900b46e5ac0b14340d5e97d6109f8efdd45fcbc1d",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "CommonStarBSupportRanks",
+      "source_sha256": "c73248ba3498e793b77911df9596b43e848791abdd6121a566e1708dc454a4fd",
+      "checked_object_sha256": "5d138bfa815bd661fbb955f31e81019ed3df6bb004778adc8872ac8dd95986ab",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarBTest",
+      "source_sha256": "792bea5abb9e7b6ce2b0f643086c397c3d4dbc7d9974214ba392522757499dd3",
+      "checked_object_sha256": "7a1dda5b89783492eec207b90b9284a88214bb4a97ff48167207b92715505403",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarBTwoLabels",
+      "source_sha256": "aa0e63c5b6f571c2b20e0fa1123d714613ef88c5dec1cd090454c6a512fcfb68",
+      "checked_object_sha256": "d5804f1fc41096d633bce201b5fd5a3b1036e9076eb4fa5215a8d6c698a181bd",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarDirectionCounts",
+      "source_sha256": "b91d975f839800df4d2be90ffcd9b9d99ac66d2321b6aaf8ca9816fd3e3b1203",
+      "checked_object_sha256": "b70d1467cb2915f5915b9da62ddb0b32a81469dd8302d93efcadb0b41c98917b",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarFiveDelete",
+      "source_sha256": "8a903d14a447a6451f14de929dac7426c1e2c97e60f19c22dccf3626290c8988",
+      "checked_object_sha256": "55963fdb3f0be9d99d5b4a54e3c067c068aa3a04c5308d39aac4218266a9f1be",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarFivePlane",
+      "source_sha256": "b334852b9058206eb210d1e5ebee83902488476787adccf3223f8863da226f9c",
+      "checked_object_sha256": "22c1f027a6266fd4962e704b5b304c318014e4c5e0a764fa244ca6b3f8b21b9c",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarFiveSupport",
+      "source_sha256": "3f8ce57079a7d0b94f523f674624df7e9653dc83736d8029b661c8697ef37fd5",
+      "checked_object_sha256": "cf8c60ed4de4166ea14155dd5bafbb979a96da83b4e19ff1d5d5d6fd1a175fee",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarHeldRank",
+      "source_sha256": "4f3c8e8ed074ee9d0089f2efa6630c2957eb77af6c8633fd361b9238a6f5f99b",
+      "checked_object_sha256": "de6836fa79c605f6f61687118b7f49bc89613c51c25436fc18efd8675cf51cd6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarMixedCount",
+      "source_sha256": "5db5da26e1ae5e456b66d7b6a5e58f601f5d12e72e057ecd42d5374668e0df2c",
+      "checked_object_sha256": "30594b471773ff484e327b229b3e4bfbbcf8a7a46b22589f7e0f45aca7899b67",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarOldSix",
+      "source_sha256": "f473604a50efb3cda6e82f23346bc5238cb4f3ee288713d8aaa7d59884fc52da",
+      "checked_object_sha256": "935661da38296ceb5680de508755aafc160f76c752799585a833c83472a5dac6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "CommonStarOldSixBase",
+      "source_sha256": "84e1ee6f5c11e679c6fdf0865d7b2b32c09631461d77d0a84f5f334f2c31de04",
+      "checked_object_sha256": "ba2d2ed74719f22ffa3d5b0f5e3877a429041a43aec206fb4b7d10c0ba6d441f",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarOverlapNine",
+      "source_sha256": "aff4a2a3a1c15d35b73018ef4ff8b091d76f4926626aac00740398e27099818a",
+      "checked_object_sha256": "a7ba146cb183d73d5c4edea347086d6a5b3069d25af229262ca70e80e9021e8a",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "CommonStarOverlapOne",
+      "source_sha256": "c9972437668dfdd13d3effbfe94b3d811deba7a3d46cf4bfd91466c79948f83e",
+      "checked_object_sha256": "e0ae5f7d4bc43e4f878f6febbe1e72f4cf369f1c420dd1bad7afc0e8f193e731",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "CommonStarOverlapSlot",
+      "source_sha256": "6c41f5d57b086a191ef7ca5a4539298c682ef4ccda63132fbe116d55f70e63d9",
+      "checked_object_sha256": "b61f79b96853d8974f8bdc366547ab39d4153d91996c272d64c3d25e1d6e234d",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "CommonStarOverlapTen",
+      "source_sha256": "0fae30a87ae9b8b50db31175093ed43ac600970327c11bd12206d6073e85994d",
+      "checked_object_sha256": "9c4f1faf75afb7ae2fd96027e34c6281566e765321e64f2ceb17341dde55d5a3",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "CommonStarSandwichBase",
+      "source_sha256": "fc167fb2035e1b3ee5df940fe5cec9e95ba379d25bba27c2df23db9a32d8fd1a",
+      "checked_object_sha256": "f6948509f802fcac0f0adc8e8ab01ecc2efdf1873d98f2e046c096886f5f735f",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "CommonStarSandwichCoords",
+      "source_sha256": "67e48a367410c29dcb40fb8e92ab5c53a2fabc9144cf8396ad4906dfcc7ae942",
+      "checked_object_sha256": "18af846dddea74efbeb821d2ca6d97f17dabb7307cb86dc494a7cb97ff225035",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "CommonStarThirdStation",
+      "source_sha256": "caef6925c1f0f043dc1c974d3a0d669dbbe3ffe10764df5b8574c2416549710e",
+      "checked_object_sha256": "f730f9e04a239a6d32ba77919456d9519d7aab0953649417094593ef17d365cc",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarZ4Dim",
+      "source_sha256": "6a701d25c1b8f5c7b70eb6b0701d54b2278f793ae520c991e6f3e4d3e1dbcb7b",
+      "checked_object_sha256": "39aa7c74821e63003a6873d893f1e4b2cef9f8af7b07e9f298be431346fbd688",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarZ4ZeroPencil",
+      "source_sha256": "b0139ec962af4c46a86bb84542872e350516e3decaf59b8ccb1511953a5b9bb1",
+      "checked_object_sha256": "664b5f6db6be6c5de506a8fa0206b88b7134968efc8887acf88f419dd318ed4d",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonStarZ4ZeroTerminal",
+      "source_sha256": "a2384eb633b35057ab008b495c3c122f81017c6e47f8af42113b397b44aca43a",
+      "checked_object_sha256": "e3f3efa8b46849ff45af90201a1d35863c32c2d0e7e3017db929d1cfce725f5e",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "CommonTopExteriorProjection",
+      "source_sha256": "192050e2d59965901c20c508ec7efa9993f16172c681c5e6873ed400fbbd9bb7",
+      "checked_object_sha256": "f1e62f401b857b5a818d147e5949ce51b9c69fb109d59eb0adb5f0b79e08f6a5",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonTopMaskCaps",
+      "source_sha256": "1c7b954c8c9fec7c52d0f576a2e381189d0c538b4b2abd90eb82dabc24ab8cf1",
+      "checked_object_sha256": "a13cdbfc16709b8e7f17d3d617182b6a02a0145ec3e2e4dcfa58cef48b19afb5",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonTopMirrorSupport",
+      "source_sha256": "8e0f3fe540b28b1c9f99c01a39e3fa37679bf31ea67197222a9487cfd0baa139",
+      "checked_object_sha256": "1ed537009579f3b3c8960dd86142990382e69d75f2613e7c10f4c087418c23d0",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonTopMirrorTerminal",
+      "source_sha256": "c608fa09bec5486e6e2665186aa30d2cbac2b3b05f61aeb069dc49ca7aa5cc6e",
+      "checked_object_sha256": "c809e38069cc5013fec8974932168d9bd8560b04d89dc6be8686a6abeb192582",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "CommonTopNativeTests",
+      "source_sha256": "2ab6da498765197fbb57c3c487a0a90d770b2fdfd44de6d65e91bbe4b8603e65",
+      "checked_object_sha256": "0fd3f422c417e566eb8fc387bb7c50181aef1049e869c3a5e54615eb9f5b9820",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "CommonTopQuotientChart",
+      "source_sha256": "d6a16bb2ab4a86d34b5600aedb85e995dfbf573ffdf92b5fc917399b3ddd8a31",
+      "checked_object_sha256": "172dd97da10198f4ef15b8113d13c27cc13f4c8663063d1084a31667444d0c71",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "CommonTopSupportRank",
+      "source_sha256": "33570c10d68c9253692295ebe798c40c97e1e5e0226d6dd92ff0aa41fa7dbe64",
+      "checked_object_sha256": "1438ff32756110acdc097127fce9cace165bd25f9116f9d9b13c716e28e0569f",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "CommonTopTenColumns",
+      "source_sha256": "7b519ce209c3c9652b174d6ee95d7354ba1b2740bcbc123796d1b9db67a81e01",
+      "checked_object_sha256": "80fc20253516743606e8b8975bb9e1002d8a3de2e665b4e4a45069f6b26a2961",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonTopTenMatroid",
+      "source_sha256": "3e3f36740ca1369fd59c6cd2228932dc879f9faad53b3715f8f03873b5f0f8fa",
+      "checked_object_sha256": "9d383f4627ee5b8325f2abca3fb42fc190de339d11ee097b39c6dc9f5b455299",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "CommonTopZeroSurplusTerminal",
+      "source_sha256": "7d4a154c4debd20bb6dcf4c9999e5b50b7ab298bf43790ba4b179b7bd3e07238",
+      "checked_object_sha256": "10d924fefb7bd8296904ba4b697150f3f4dddb9fdee6a32e6e10b5688ddc7fc7",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "CriticalMaskSets",
+      "source_sha256": "cfaf99e61f5abf8303679fbd44a6e9b544f7c6bb9a65664eeefe1885848c1cbb",
+      "checked_object_sha256": "e524d6c8456bb085ff1a9c67eb83b3f14b8929b14c3fbeec729b16a2cfd80ba9",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "DualMatroidClassTerminal",
+      "source_sha256": "d932134ad6adb825ea55518fbec653b397f33f9261af6e18461ae29dadc4c2af",
+      "checked_object_sha256": "f8299f6c9dcf09a43c98a21be107242e38b12dbb6d56eda9b4118501cab010e6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "DualMatroidColoops",
+      "source_sha256": "429a6f06766eb80dd5c028ea6f782366968aca8b6ee15b487df4f61662fa3651",
+      "checked_object_sha256": "8c325455ded10f99e2b4c7e0198ba94935ab1b303ef62f524768fbff446811ce",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "DualMatroidParallel",
+      "source_sha256": "839a37f3451b50ffac8fcd48c758ab9a29bdca11d5fa98ddef9d5f383f4f2f18",
+      "checked_object_sha256": "962a883e8a17958d8dd56e3800d424a95a3ffec8ab31c373864d5f35756ffc70",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "DualMatroidRestriction",
+      "source_sha256": "aedf6e731a8a38c3e944528370eb96b729361dfd087252a626d5fead6cd9ce4c",
+      "checked_object_sha256": "efb03f19e6c4f5723a08c3693b4163d8f9a3416265f43c50ddcf0eb1968746e4",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "DyadTwoDimensional",
+      "source_sha256": "c3e516fab28b121db5d1dd2f8e988db282291cab27d8f1c561ac56bce2b15aa0",
+      "checked_object_sha256": "102560bf1e987625704d70e24ddbe508edee75fb5225714dc61f5b4aa26b817e",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "GeneralPointProjectionExact",
+      "source_sha256": "a376b4cc2041adc48735145d89d513d45b303f9cfbc0aa40104db579d213e2ce",
+      "checked_object_sha256": "01bedc874e6ed3b244af760520e2726447d51d8df6ce2620b4334e481e6b64c6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "GroupPlaneCoordinates",
+      "source_sha256": "1d0090985d73da6775ac40e6c97354d7c9ecdc2620888f24bee514a2543e1717",
+      "checked_object_sha256": "cb096290859d4822a7e1bb0aee0dd5961decfcac91c730f9e98700d8d23b7116",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "LiteralRestrictedIndices",
+      "source_sha256": "2f069bfb7d8d64c7c1503dc04a5f273260f9046e7c03dcc5a1a3584ac0f8bf45",
+      "checked_object_sha256": "a89d8d3034a490bb780cf8759adc796e53205c1f677f90676bae94f2636e9522",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "M2DetPolar",
+      "source_sha256": "7968e4bb134ca24065427d5dbcec69ba2ccc526f99dc1068e8d3ccb9d2f36108",
+      "checked_object_sha256": "936544a05c248b69a9a89cf62ddeba62d5f95952da7d1a509a3d2b09b6654023",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "M2NativeTiny",
+      "source_sha256": "070e1162f65c4f0887c483fd60f614dc344bf71cbefe87ef14dc4b03772104c7",
+      "checked_object_sha256": "d059bdb1ae49a8d9fb03cb3bcbd9483e71be5e702936b9c63b49246831c97289",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "M2ScalarRestriction",
+      "source_sha256": "000d43a0c66ec6b0622adb2b3b6b0e4b21876671f15cfe860fabb65728333b94",
+      "checked_object_sha256": "0406c654d6ab087fd5ee36c62d97de847a0b362f5177986221906bd535668a22",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "M2ScalarRigidity",
+      "source_sha256": "1a89843f9c6d1963982f4a73902e631ca12bd37a2321f040e643348de20026cf",
+      "checked_object_sha256": "9b88d1943911389d42a84c32d36448c0ae58eb5e75ee1d1937850238a537af5e",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "M2ScalarStructure",
+      "source_sha256": "461976c5184aee4eb86cb7e8f10608f21824d60fee3f538d02b4bd5774e6ee05",
+      "checked_object_sha256": "558493e298ea2749dacb7764259b4c5f5c7a71047ffb790241a292e52cd40ad5",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "M2SixBasis",
+      "source_sha256": "dfa88644d62c749667f6fd32985f763447891c0a3ffb308517c06eb701b52bb6",
+      "checked_object_sha256": "6ae4f27d418df48f4fe88df9182d9baa1869d5ec9a80ded78feba009bd382178",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "M2SixTerminal",
+      "source_sha256": "5c69c85b5ad0ff92ea3f5a27bfb9d3580a63a7b70a5c49716feb83d1722d2257",
+      "checked_object_sha256": "1e528372fc525bf3f5fd6893e64e5ded6b27a4a7f3d8ca27d7ad5a52b6784fb5",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 6
+    },
+    {
+      "module": "NativeNineSliceAtom",
+      "source_sha256": "d038b5be437e4cd01b521c39471ba95fb0dd9bfc46b3b0ed1bbcc757e5892f7d",
+      "checked_object_sha256": "f7a88856ab953a4dacfb5564e0b853e73ac3b598f9e8dab0c21e80684bfdfa31",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "NormalizedCorners",
+      "source_sha256": "7cf2a06706b2b9b8c7902a41931c45cfe8195d561982f54701daeaa428f6a81a",
+      "checked_object_sha256": "6afec2834b2970ab203199c42d97ca11df8d937d1267bf4cee9aeb3ce3735d35",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "NormalizedTester",
+      "source_sha256": "17b7eaf975e4c24238abd92c802be40b602d89929465984d72c932efa45b0a5e",
+      "checked_object_sha256": "20e3563b5cea3441706b1eacd78ad1d372c40af75fa8aabafa77bfc5a01dbe16",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "PlaneFourAfterDeletion",
+      "source_sha256": "cbe17e6cfca277555aeef4ce6a249d9b402a6cebdac9f3b1d22199f3b8c601b2",
+      "checked_object_sha256": "6f10a941bf201399c420db6ae0371ab386de5dead57ac8bd523a106ef01b1ce0",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "PointBasisSaturation",
+      "source_sha256": "4d9b25fed6959ae247966afaf6e91aec21d51fba3b5541ee9f9284a6bb92208b",
+      "checked_object_sha256": "66a997395343875daee007ad6f10fd5705fd1551c48baf168ac8b9f05aee14b3",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "PointComplementDim",
+      "source_sha256": "8e10a387d5f07f9416876b943faba784afc2e3f79112b767da05b1c79e9391c9",
+      "checked_object_sha256": "3e7d5ffe70fd440cd9148ab7efb339c9f4f2e9fb8631936b029c0538117be123",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "PointProjectionBudget",
+      "source_sha256": "a2c74fdee0382627ee033b026381fefd5ad0d1940e2cae8e6e1eeb62c544eeb6",
+      "checked_object_sha256": "c5553f6fac067689231bd495c3d6ce5d9420f965c0baa3e47725690915c51e73",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "PointProjectionCapacity",
+      "source_sha256": "c718be3e1871d7df201f60e3b21ff0020dfb52db5b3cfc7ca1515dbae01fc421",
+      "checked_object_sha256": "c2a49dca49011d600aa584fa7d6fd2b1202d4d7662feb209ec0821958c798fc3",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "PointProjectionGeneral",
+      "source_sha256": "74366bbd4e07b0ba6c02f5bb04a7d088854b771e4aaac046024c08c0fb009a18",
+      "checked_object_sha256": "10b30eca763f83bdb52ba5c25c9f5f6d5ceaaf2d9c80864de33a0f5226030a8e",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "ProductCodeColumnRank",
+      "source_sha256": "847e8635982ee15638b134b3f91a488909457d3f53bda1a319d690db6d63d726",
+      "checked_object_sha256": "8dfd07b5289fa0f1844157cd6762006b0d27e5ee45dc9e02a86ce8053112b027",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "ProductRankClassification",
+      "source_sha256": "8cea86ddc36ac5a05dc6f1dd073ca812fea157075244817e09dd326e2b6a572c",
+      "checked_object_sha256": "85a7cca05f7ef1b388d820346931205ac1e3172c31a579b58749d1f261355d22",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "ProjectedNativeRowBank",
+      "source_sha256": "a0ead830569b5e4d7b26e42d0908f6cc17bf328cf892d6c6d5c0917312cb2d05",
+      "checked_object_sha256": "ce6be6336b70e60c1602f2b8c2b06b80f06d08a305f263e1edf6139bc6018f30",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "PureNativeFourEq",
+      "source_sha256": "61d655a23743e8b75d806cf6054e9c640de46bdb28f8c30e3a30b8af97a73f10",
+      "checked_object_sha256": "08f4c7bcc309c40b2371a0dc2d09edde7b4f8236dfe68b32e79f79ff7d80cde6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "PureNativeFourRow",
+      "source_sha256": "093271db2f81363f0547022b0f467846571f6557098ab77a2d6161b98adf9d49",
+      "checked_object_sha256": "a11645d783e4ae873f59224d9bfc30e21b2d204890e15f21e300cd5f9aa882f8",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "PureNativeRowFactor",
+      "source_sha256": "39dfb970adce0ab4dc580ffc4aade9a4e52a12bd152573db958ad8b3183d6288",
+      "checked_object_sha256": "1482c30f1227553c12e314bfe2e481b0280dcc332796c12a9bea0f4c0413a7bc",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "PureNativeSupportSplit",
+      "source_sha256": "4fbd09a708035e49cb4775f9ba599f6e9f520cfd9d456fefcddb48e470a35b41",
+      "checked_object_sha256": "058308f9bd1b745be02136c3a39f2be4ed0d0ffe081bb9928996b6d38475ed17",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "RankOneSupportSix",
+      "source_sha256": "a9e0041667681573011bb8dbf477fe26647bb5982779be07fcd75df37886d309",
+      "checked_object_sha256": "99c5abb38f8ab7c7feae06767d2c93dbb0ec454634e880b633964f784ce05199",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "RawFillBase",
+      "source_sha256": "2e704d58d9497357f4aa8c11988ad6ccb93e2e6b2c61a1cea44e84ec0737d3ec",
+      "checked_object_sha256": "0c3b44f151257747c3d5641c85a9a9d28190c2a5630c19435a5757d61b42cba5",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "RawFillU",
+      "source_sha256": "dbb51a7fb017ae04efbc68bb286c764df975925ba00822148cac4bc32c6289e3",
+      "checked_object_sha256": "e4fb1ce3e4649f738a371e06551b8cac135faa0e69f33075d12fef5e5a8a3cda",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "RawFillV",
+      "source_sha256": "a424cebf6c3a8dec0266b0411f09c4c3dcff9d114f3c0f786eb34b63ca278f47",
+      "checked_object_sha256": "e2a12c8c14f21fef981cbe70f6384eb499e9620c294bf092e71314e58dd742cb",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "RawFillW",
+      "source_sha256": "34cb713503cc54f9c7197f3edd89ce90e984d73f3eb7e392dff31d75ce5d82f4",
+      "checked_object_sha256": "1bcff4334cb517f4dc1d9c05fae0a30e32de4f5489be525ea342dc11e4201575",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "ReciprocalShears",
+      "source_sha256": "ca5e9381e28d816b3f13c810710cdf4b5832b4b670b6147a4151b9f360e5f2b4",
+      "checked_object_sha256": "327cabe001188290929740d69fc9ab8bc5c4a06d7bfb73329314db45b571fd8d",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "ReciprocalTriple",
+      "source_sha256": "37bd4fa3225cd2f4c131a1af00fc8c6220f4acf0e1d44519c0b27664e97c044d",
+      "checked_object_sha256": "bbbef03f87f9a8c6864255325b6a1a134049b879a56143ad47ffc75ac02babec",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "StarGroupCap",
+      "source_sha256": "8f1f435641c22734d0bc46f7e1dd1a9b0fc9e6b589ed7f5cdfeef2c59eeaed5f",
+      "checked_object_sha256": "02d777ba7a1b1b9d8be0339da6d858404f103df09884ed992007c5bcee2857b8",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "StarGroupCodeRank",
+      "source_sha256": "e67f16e1dcce623ce7df42d04b336ff53618859b798467d17cddcb1b1d1b9058",
+      "checked_object_sha256": "73f5dd4b34fac9c9df66c50b5a8c0afecac96fb632e44eeeda9ff982782af1d3",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "StarGroupColumnAnn",
+      "source_sha256": "6a3bd49bb4a888482a01e2be1c254f25bf74679946ba8c819bc7af93eb8991a2",
+      "checked_object_sha256": "f25148f6edab406840b628b89b1867f32a6a655e11fe18002ea0e31079dec633",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "SupportedRelationRank",
+      "source_sha256": "9abda0e77389c2b2973c8735f66023aba3deb2eac8d2f89b0a76aa15f632f728",
+      "checked_object_sha256": "4b76513cf777dfdb3c209997fe9f819254f654aab197718f4bd614e5f3f1c9ef",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "SupportedTestSections",
+      "source_sha256": "5d6c5f8a2c63acd206ae010239ab9c1ee794dafc54c0adf66a09154777d2e8f5",
+      "checked_object_sha256": "058a82cb7e47ab1045ea8b70fc023e08d66788f2baef5da97fe60eb66684b682",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "ThirdProbeRankBase",
+      "source_sha256": "e2f142bcc31cd1a95502b7c01eba11763528e86b39a0b2eb0779ce2117df948a",
+      "checked_object_sha256": "766b38d875e1b948037e08c774fc5c3e1c922c9863eb495ffb92a8a3be825909",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TriangleCycleLiteralU",
+      "source_sha256": "34bdbad8e8f805df3c13538c5ea27405bf21e602e4ebcf7a84802e963b4a7a72",
+      "checked_object_sha256": "c99f0455a57b67ae05a870f0708ee81649487f1b5850f91834ef8ced47ac32d3",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "TriangleCycleLiteralV",
+      "source_sha256": "099b8a4cb109648958964a9867bf69580b2acf0e669f002666baabf7173527f8",
+      "checked_object_sha256": "890c9987f371c8bc09288b26c731eb7f1bfdfb3b87f13d9c2bc0d1ef1d23694a",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "TriangleCycleLiteralW",
+      "source_sha256": "fdfc9b1f1070cffba46c7d6f18b7b052baeb8c75cd7276f3e9c8a486cf74c605",
+      "checked_object_sha256": "6c0ad4422cc986a570363382614d8dddf677ed66352507d00d84e587526aad48",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "TriangleRefEntries",
+      "source_sha256": "de69c207e641145778288e19c9c4c1abd61a0edaf9cde97449c4952013225734",
+      "checked_object_sha256": "f511ff64c0d47c8e7206cd4e705efe67ae385547eca55583fb1f7c5edcd98491",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "TriangleSupportSets",
+      "source_sha256": "19b216c1d64882dd93a6eae1dd110a41d551650cbbd499377ac07765da2b008d",
+      "checked_object_sha256": "c5e1d67b220e0df8529929ac30fc196537c74e633eec6eb716ec582fdcb41fca",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "TriangleSymmetryAllMasks",
+      "source_sha256": "0f5a0f98719d7093287777dda3a8dcf7c2e1825afdf2fa6ae7889d5673736c14",
+      "checked_object_sha256": "1e15cdcb190a41b3e8926068c726f5cc8aeeef63a9158a4d5ca0748d38ad1e5b",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 5
+    },
+    {
+      "module": "TriangleSymmetryBase",
+      "source_sha256": "ea88187a33e83c13e1f0ee572f32f675211dea25c4e6f0d08658f0d5f73f54b5",
+      "checked_object_sha256": "542ec2377ff4a7763d62934caeec34c646ce0e54713de9aab750691c058bbc19",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "TriangleSymmetryChart",
+      "source_sha256": "3ea0f4edc1f880364b1531b5e7f105897cf140e73c2544bbf03384b684a14d79",
+      "checked_object_sha256": "a83e942efef6e1d07271f30f7448c07d088a4f1d6b399e8a0e19b30d75bcb56c",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "TriangleSymmetryChartU",
+      "source_sha256": "0c62f57f09eb35dc6cfd577fd1ca90c51ffdf936937fdd44a05cda3fd19905ba",
+      "checked_object_sha256": "c996f58d4d1de33124c60347c63d872d51432ad299e32589caf4afbb71e863ff",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "TriangleSymmetryChartV",
+      "source_sha256": "5ac89a72165fc2bfb37963adf22672ce13f1f8eb8701583c78ed0e54eec729e0",
+      "checked_object_sha256": "9b0aca185b699258fb8b9a98a84e45bad87349571cdcda692cafdbeff3579b81",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "TriangleSymmetryChartW",
+      "source_sha256": "0bef9103075501d486dd2654a40f586300c05fb9c1256685e5dd87c5f8828186",
+      "checked_object_sha256": "ab4b16346bd342f66f22de5a7a290d5a8f735cbb670bf004c84fbf9e2acecdf5",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "TriangleSymmetryExact",
+      "source_sha256": "b4f23cc6643347c097e85bb1edc3349d2011e42a53ff7c59370bfe5599456395",
+      "checked_object_sha256": "8acd0eb9b60c812e03f8600e2d17012341ec2b5891fd611a508ac54ca08140d7",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "TriangleSymmetryMasks",
+      "source_sha256": "3c106466b3928eec29d8c7473eb921ac8fed09dc31006155c351a0199b254efa",
+      "checked_object_sha256": "5cce3473c157ebedc0b33cdb4a1d96a0f08192187e7d677b9acd1518bc321346",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 7
+    },
+    {
+      "module": "TriangleSymmetrySupports",
+      "source_sha256": "fe1780d09032181764de07d81a7ae28cecd004d90a0d3e2275bde5649949100b",
+      "checked_object_sha256": "1e74815609190b381b31990259df954d5e84ed966d2d885137fbc74b56d18ae0",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 6
+    },
+    {
+      "module": "TriangularGauge",
+      "source_sha256": "dadcd02d92bee915d8089b97e1eac78752be360ae56da876215b4a75b7f5b0b3",
+      "checked_object_sha256": "470b33f143b349a7efb50b81943b98e36fe37e06b03f520e2076e38c4eb1720d",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleAxes",
+      "source_sha256": "2738f043b4ad415da5ec33d6865f155d4e357f2f3ec0d5b424cf5731f48a0791",
+      "checked_object_sha256": "7a4d0d225ccc912961e33b96b00d627ff0af69c857782dc9d7c10e4d970ec21d",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleBankRankLower",
+      "source_sha256": "7ceb4db04b7eef85e894fdd69f003b9699e3a9b2a013e81af3d950301b214c56",
+      "checked_object_sha256": "0cd93c522b8de30811f959309082809949885626ad521843a93ba99dfa46a609",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleBankSeven",
+      "source_sha256": "dcdcdd3afdf23e72a5fd893f45d80b3c0009e5d7b718336a8907e3a43fa7fc68",
+      "checked_object_sha256": "fdf4f4c86b114ad814e0fa1c0f9cc86d7af4ab61a69dfe85ea1ea38a6b0a77f4",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleCoreEvaluation",
+      "source_sha256": "785df1c8c5321402df258fdab3777d32b284e6a727265604c861265ea3a99c4d",
+      "checked_object_sha256": "bf14a541af56a525a4bd491103e4521579e7ae6a34e576733b4098adbc01056a",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "TwoTriangleCoreM2",
+      "source_sha256": "d5a4d887a4a3d68907cf892ef6fc2b598544809f554a028b0ba52f181ce9efa8",
+      "checked_object_sha256": "a503caa797e0a5d232590e71c48b0b6e5c57a3a74d5346a8fcee6bac08a42a0b",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "TwoTriangleCoreMixed",
+      "source_sha256": "efcba695e0dba3ffae89d0aade7f9853cd5e08dad6cdf2bf08e4631dad851fbf",
+      "checked_object_sha256": "fb87f4b404412c48b0eec85afa563e08799fdeab477a35c17076690a98b26490",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 1
+    },
+    {
+      "module": "TwoTriangleDualWordRange",
+      "source_sha256": "c984056cf5c07600acbeea4d2fb45ee7d366881ff2a13ec7435acbfb01407f40",
+      "checked_object_sha256": "4e2c9a2bae39dc5e6c995a76e4b9148d9549fd1ecb10c522f9159cccd77c390c",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleGroupPlanes",
+      "source_sha256": "6f82f3a0372f810b713e025befefa95218c90cd8f6c3d486bd51c669041e5234",
+      "checked_object_sha256": "90f6f301412effa6c39e7846c2837ff24c9c91a47e989bc3ec94a88cd95a55a0",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "TwoTriangleKnownRays",
+      "source_sha256": "1302e76b64034e0537093eb32882b07b191f7862c1486774feab4afe71eae354",
+      "checked_object_sha256": "b935b50eb8716e29422176819bb8233c2b21ade7edc93387f5be6c319c02acef",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleLabels",
+      "source_sha256": "167ab0282cf88efd8afe57efa30c190dadc49d9f7364b3a189e4e7bb3b29d6b5",
+      "checked_object_sha256": "47ed5be0c904e4bcb3f08fc3776e6d16c1ebbf21b4e9c53ae94f5e881ce1d0c6",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleMaximality",
+      "source_sha256": "60b5278ff477ca3f619894414dcc596f420d0e46b349068a74b09d3bc972204f",
+      "checked_object_sha256": "a7798c727fd901be617b9c83243245755bcc138699c5f5f936ca7176a88f8ced",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "TwoTriangleNormalAxes",
+      "source_sha256": "d01e2ef559418f63faf47de46695814d8b32876a801ae4a0d66ea58addb75001",
+      "checked_object_sha256": "100b61df5f8e6388637f2b57c49bffd948d1c960f9acd3f040898346a2afb5c2",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleNormalTester",
+      "source_sha256": "e89143db0438381c0c636d154e7229af93825fddba22e68d0e63ed219a573d2a",
+      "checked_object_sha256": "a552222b3e8cbe01753039fb8f81432a84bdebfe546c7406206e2ebccadffc7b",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 4
+    },
+    {
+      "module": "TwoTriangleOuterSection",
+      "source_sha256": "4de094bb2008b06c1cb58e12afbe8f7b29c493613767c3f83f5ac904aec58bea",
+      "checked_object_sha256": "c540272d440e2272dc153f7b6e56234b1c0c8980849ebfe6dffc56df52e5ad80",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 2
+    },
+    {
+      "module": "TwoTrianglePhysicalChart",
+      "source_sha256": "8600e914435123839260a6f3042320c8566ecbbff23befe019bdd43a4612313b",
+      "checked_object_sha256": "0966421f9c0ba1a8fe3622331619b6f7e1dfaabfb36ea58860fdd32bb9d61856",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleProductCodes",
+      "source_sha256": "acdbc4a9c3b227f4dd30bb54dd4c373612475dcd8c5fe47fda30f7133b2e08ed",
+      "checked_object_sha256": "1a87815e6ce49b7a41e2f4ccd3c11a7bc55fafcae32452e8cb62b59498f103fc",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleRankU",
+      "source_sha256": "460301b0ab18089fa7393e29592b2fb23ba6ad78ecdd315675d1db9f4e14ab94",
+      "checked_object_sha256": "63372be82a6fb5f1504310e263d66e22a6e5428edc81ad250710abcb798df6ca",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleRankV",
+      "source_sha256": "6dbe601ba8fa7c1675f2ea739d441ab1ac3b1351ceb0233f47531ff787ecb239",
+      "checked_object_sha256": "7a8b1837278565c0f8c60d96313469f865aa0b296c61aff14b78e92d710c2a21",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleRankW",
+      "source_sha256": "794c927e3dda67d81ebeb9234e05e0b8c859db5b010030f1daa17147b5568f37",
+      "checked_object_sha256": "223115fcd55225c8e144cf4a9d4c7eb118ed1d4e044be9aad1fca3792d17d665",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleRawAssembly",
+      "source_sha256": "27c0efc22d6886ed966acec95284a213ebdd021e4aee3e5e49dd6c14aacfd9cf",
+      "checked_object_sha256": "7adb3a6c01547fa76502b2ae6d6e466465b750364f2aa5f51112947917a06c53",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleRebaseCover",
+      "source_sha256": "67dbdb8f2075dcbf87ef9e13c2074cae212dfc7a831887e85f1a01eebcf65441",
+      "checked_object_sha256": "6ecf52d143140911641abfd3f392fc9a9e37e6f5665235054805f70a5f0b9556",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    },
+    {
+      "module": "TwoTriangleReciprocal",
+      "source_sha256": "3b4c1d8c30d46f0c860d74d18a70c971794316a5919c88465bda815908b5e516",
+      "checked_object_sha256": "a16e95545d101df7f752eb22e02d66c067073760f44fffb1554305bab64ac800",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleScalars",
+      "source_sha256": "0669b72e952747adc3b032c4773fc752ce7a68d29705de39e9b365e657177bfa",
+      "checked_object_sha256": "3c928c776fa8f8453ef35b2e0065566e2d60fe3f624f9691b2b8ec0df4643429",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleScaledCover",
+      "source_sha256": "cabeb80750e41695390da327f142a72f8c44b960fe453d15de9adeeb89d57242",
+      "checked_object_sha256": "56dee3feab30e112801b117a8cbf565f9f18a6767c79629af7055c47f3805880",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleScaledSupport",
+      "source_sha256": "70c9d5ccbebf013433153d69e57e32728676766af6acb001cd3917b517ba696c",
+      "checked_object_sha256": "a98d1a83c2f2a958590f53261a40fa0ab73ce11a9950737415e6892e07253435",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleScaledTape",
+      "source_sha256": "9984596c3376dfec32162c9f117a2cf275c59a30a17f6e605e949b20bac63198",
+      "checked_object_sha256": "fee3a619ac26fa631ea6dd03018a1d0f93ffc2e273de38fdb19324721782049c",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleShearExtraction",
+      "source_sha256": "a07aa104d987eb8ad5c8b873e76cb4fdaaa2b5aefbb479d56e4cd868766ad8c6",
+      "checked_object_sha256": "ba8acf467f57e4a6ecb5a39f3bc4197a139df261eafc2467ba15e2d6c09a3f96",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleStationSets",
+      "source_sha256": "7e8e0805b94bfe51db76dae2c6eb9d060494206439c289f5ee0ab6b6eea9ef38",
+      "checked_object_sha256": "92d10c52224c6ef8b8c2f5e9436ac11e64654d44c6c30a5bbf8247f4bb0ff009",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleStations",
+      "source_sha256": "d4f4a4d743f9e1a40957aaf33309b21d79bc2568f09c693197c7f4ba824be3de",
+      "checked_object_sha256": "d41812d80f0e5867de8623700c62092a7de891169ceac64f01c683a2ef63cb72",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleSupportTransport",
+      "source_sha256": "45b0de6cfc754e1f2d837c3adb54bfb9ffc341b8ddc60b021ed76f53dfde36d7",
+      "checked_object_sha256": "6e7e9c5116833951c0aedf3377d0923188cc3704f17362267cef8ec6d6ffc5ca",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "TwoTriangleTermScale",
+      "source_sha256": "a8fc6bf4ea2b0ec48b6bc76e5fa2b7daa2685cabf508cf08f5af07edc952a912",
+      "checked_object_sha256": "d48f31a95cc5967ea0b5cebd77155158893711f5bd676b06dc4a56807f75fd41",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292"
+    },
+    {
+      "module": "ZeroSurplusCommonColumn",
+      "source_sha256": "d05926b61e9c72892d863add239333ffa5c41a693b3fbfa3d94d8b2528da5c57",
+      "checked_object_sha256": "d24d514c01d9da8ac937b38a7a5dbc5007e52cd5a9532900a5217a95f09f796b",
+      "prior_receipt_sha256": "57a91516abbf824bd89f02ae5d8ea2cc48b6b8b49fd0d4dca39834a40cf54292",
+      "prior_explicit_axiom_prints": 3
+    }
+  ]
+}

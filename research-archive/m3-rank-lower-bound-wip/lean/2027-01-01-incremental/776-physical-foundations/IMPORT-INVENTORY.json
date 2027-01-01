@@ -1,0 +1,53 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "R776FiveGraph": [
+      "OneMiss222GraphData"
+    ],
+    "R776SharedGraph": [
+      "R776FiveGraph",
+      "Mathlib.Tactic.Tauto"
+    ],
+    "R776BothFiveTerminal": [
+      "PairFiveTerminal627"
+    ],
+    "R776FrameStations": [
+      "OneMiss222Frame"
+    ],
+    "R776FiveStationData": [
+      "OneMiss222Geometry",
+      "OneMissPlane",
+      "Chart730Planes"
+    ],
+    "R776FiveNoSelector": [
+      "R776FiveStationData",
+      "OneMissSelector"
+    ],
+    "R776FiveRelation": [
+      "R776FiveStationData",
+      "PlaneFiveOldRelations730"
+    ],
+    "R776SingleFiveProbe": [
+      "R776FiveNoSelector",
+      "R776FiveRelation",
+      "FiveProbe627",
+      "PlaneFiveHyperplane730",
+      "PlaneSmallRank730"
+    ]
+  },
+  "outside_snapshot": [
+    "Chart730Planes",
+    "FiveProbe627",
+    "Mathlib.Tactic.Tauto",
+    "OneMiss222Frame",
+    "OneMiss222Geometry",
+    "OneMiss222GraphData",
+    "OneMissPlane",
+    "OneMissSelector",
+    "PairFiveTerminal627",
+    "PlaneFiveHyperplane730",
+    "PlaneFiveOldRelations730",
+    "PlaneSmallRank730"
+  ],
+  "unavailable_project_import_names": []
+}

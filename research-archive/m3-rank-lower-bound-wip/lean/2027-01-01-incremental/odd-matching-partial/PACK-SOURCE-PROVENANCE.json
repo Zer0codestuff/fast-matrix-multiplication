@@ -1,0 +1,403 @@
+[
+  {
+    "pack": "OddOldEmptyBasePack",
+    "pack_source_sha256": "233a6fba46f0fcebcb4e054c83c2eee744a8b3048d045ee5380ad7146930ccae",
+    "module_bodies": [
+      {
+        "module": "OddOldResidualW",
+        "body_original_start_line": 2,
+        "source_sha256": "405b7e27ce0f73c001aa37221793a20bc21026f74668fcf41ce6849a724a33c6",
+        "body_sha256": "57f237d3366bd5df621a6c084736e12719360fb6e9c401c757d4e7a177f96da5",
+        "pack_body_start_line": 6
+      },
+      {
+        "module": "OddOldResidualCorrection",
+        "body_original_start_line": 2,
+        "source_sha256": "324a635c1ae40ddf7024158702243b910a3b3c34bba4e3a39e6ae4e5087604ea",
+        "body_sha256": "57d7fcf88c70c16eff17b76c6f3f440f4975c9d22b24ad0e05e271c82731afa7",
+        "pack_body_start_line": 131
+      },
+      {
+        "module": "OddOldGammaLift",
+        "body_original_start_line": 4,
+        "source_sha256": "247d670e2364fa45ab3060067f54e307bd19e54a35cdd4b9ab4c8e345f52b41a",
+        "body_sha256": "ebc27c8b85c0b90fd889945051f8f2f6f8fdf6c29ab3f6997dcce23b01649db7",
+        "pack_body_start_line": 236
+      }
+    ],
+    "imports": [
+      "OddOldEmptyDelete",
+      "LiteralFiveCapacity",
+      "FullPointSixCapacity"
+    ]
+  },
+  {
+    "pack": "OddOldEmptyRankPack",
+    "pack_source_sha256": "f0a01ce1187f94193fa85e7fa4fecdc872d04e1fb50668c4435a5b808b847b84",
+    "module_bodies": [
+      {
+        "module": "OddCsoloGamma",
+        "body_original_start_line": 2,
+        "source_sha256": "2691aac964883cb2390e6d7665680a19b6be9dd6b0069ee0263f0f7c4f20afb4",
+        "body_sha256": "aec01dce9e8c5eb3585be031a1ff945a0264c39d463a004279fd5da20e07fe67",
+        "pack_body_start_line": 4
+      },
+      {
+        "module": "OddOldEmptyRankOne",
+        "body_original_start_line": 2,
+        "source_sha256": "016fc312488a6ae4c3b4449cd680d768d587aa0f4ade58351123b7b5967e6263",
+        "body_sha256": "885a50ade8e92b39b8df3b2301845d9296945457f6948227d8eef60b8244f299",
+        "pack_body_start_line": 84
+      },
+      {
+        "module": "OddOldEmptyParitySupport",
+        "body_original_start_line": 2,
+        "source_sha256": "a2a3accb1f7fe7ed78411758d75296f64cdca4fd663321cf82e1baa5858001fd",
+        "body_sha256": "1ed4033a72f30d50f17e479e507da32a69e0fb216c715f2c70d64b3f0bfcca0e",
+        "pack_body_start_line": 231
+      },
+      {
+        "module": "OddOldEmptyParityTerminal",
+        "body_original_start_line": 2,
+        "source_sha256": "021b55790efb884d36bb230958cd67ac489f02144fabea5263be0c29ccc92073",
+        "body_sha256": "76e05d7d463a0008305b66b9aa0cc1bcb611e64360310cd25dc988c8e35cde19",
+        "pack_body_start_line": 357
+      }
+    ],
+    "imports": [
+      "OddOldEmptyBasePack"
+    ]
+  },
+  {
+    "pack": "OddColoopBasePack",
+    "pack_source_sha256": "c991b8d09c181748efe700b7a041d9eed20a515f3fd45428207424009f338d92",
+    "module_bodies": [
+      {
+        "module": "OddColoopSelector",
+        "body_original_start_line": 2,
+        "source_sha256": "c686dde00a0a2f20e00cf41b2db54327c2395584650562616306fbf07f30f766",
+        "body_sha256": "b2135b3d75f482690d0a6191bf1e85cf55a4176ea2182ff34c66f68ec52eb692",
+        "pack_body_start_line": 5
+      },
+      {
+        "module": "OddColoopDualBanks",
+        "body_original_start_line": 3,
+        "source_sha256": "b27b227340746b006c3e6ff516ab034507afd83581c020425f12372eb4d3dfcc",
+        "body_sha256": "96963ded70dc5538e8d5714225e5816eebfbad598aade1b6d1a805637663c929",
+        "pack_body_start_line": 123
+      },
+      {
+        "module": "OddColoopSupportProjection",
+        "body_original_start_line": 2,
+        "source_sha256": "8cf222946c3352f8d7b056eb58d35479f1e21f97ea6b3dac34ccfa1569542de4",
+        "body_sha256": "d1b1a765c68c0f450c9fe5a2988c79b62f1e1bb04fecfe70c83e5473b4b35abb",
+        "pack_body_start_line": 260
+      }
+    ],
+    "imports": [
+      "OddOldEmptyRankPack",
+      "OddBIndependence"
+    ]
+  },
+  {
+    "pack": "OddColoopRankPack",
+    "pack_source_sha256": "9d952ad3c94396e3396b35d29117d6c8458a80fff86c8aa3e02fcdaf3761e169",
+    "module_bodies": [
+      {
+        "module": "OddColoopPureRow",
+        "body_original_start_line": 2,
+        "source_sha256": "f0e78657cf0faabb6e54e4da5a2d1d07fe0ef7a52ecefb2f958d04002fa76d78",
+        "body_sha256": "5ab7ea72fe76e67350dfdcc4b08b513e7f4ce5aa48f95c0f9c5377c8df6e4b7c",
+        "pack_body_start_line": 4
+      },
+      {
+        "module": "OddOldEmptyColoopTerminal",
+        "body_original_start_line": 2,
+        "source_sha256": "246e2b46dde46a6025513e4b160763029d7b944a82c34dec66ebcd9cd0a815bc",
+        "body_sha256": "dabd7e20c008f0f2ad12bb0ce193fb29d732e036d1729d00a5ea3140d699dbc2",
+        "pack_body_start_line": 128
+      },
+      {
+        "module": "OddRowCodeRank",
+        "body_original_start_line": 2,
+        "source_sha256": "5cb1af88edb2a7be7963b718ae5517d9c14b66a91e4129ad52a06b15d0ea3016",
+        "body_sha256": "eeb32c62d43e3f06014a5a3ae04c02c02a81483531e088e38085b181173d680c",
+        "pack_body_start_line": 282
+      },
+      {
+        "module": "OddOldEmptyProductRank",
+        "body_original_start_line": 2,
+        "source_sha256": "abf7665c7d3bd3540c3b5d45e291f5bac44f92cc6506401a7108f41c0819bd8f",
+        "body_sha256": "d9309a209dc09b1d76645214ee9540df5c55514d6fa84201dad24d3abe9ee2ae",
+        "pack_body_start_line": 348
+      }
+    ],
+    "imports": [
+      "OddColoopBasePack"
+    ]
+  },
+  {
+    "pack": "OddOldEmptyCodePack",
+    "pack_source_sha256": "fc73ac6225a0de4fd2a7706937383d5524b91593f934dac5fb782460aabe8f43",
+    "module_bodies": [
+      {
+        "module": "OddOldEmptyExactU",
+        "body_original_start_line": 3,
+        "source_sha256": "3909db620a9c0c035bfffb0ed95e1aeb2ad9fa42357a42c58ade3b32e94a4483",
+        "body_sha256": "b6c7dbaec1abab86dfd4ef02e59e2f4f7d1e4582522ed3ebf2c5bac323eba349",
+        "pack_body_start_line": 5
+      },
+      {
+        "module": "OddOldEmptyInvariant",
+        "body_original_start_line": 2,
+        "source_sha256": "14a7d1f68709404e381756d237dae1c06f0830a9ede792a7f52cd48e1c34776f",
+        "body_sha256": "177089cc24ff5311ccb12b22bdb26490e01255c0e264593fe81a57bb0c6ca98b",
+        "pack_body_start_line": 166
+      },
+      {
+        "module": "OddOldEmptyFibre",
+        "body_original_start_line": 2,
+        "source_sha256": "1435f767b191679ea96171ca4307b0043d32cc7918d896dd456e70ce07ab141a",
+        "body_sha256": "53163188a7b35ba695205d7a99c4405707e07f6a45969fc9c77b10d6e464b215",
+        "pack_body_start_line": 327
+      }
+    ],
+    "imports": [
+      "OddColoopRankPack",
+      "OddOldEmptyBasePack"
+    ]
+  },
+  {
+    "pack": "OddOldEmptyFramePack",
+    "pack_source_sha256": "f65aac6803de90ba06460dafb6eec1bad3a698bd4c8fa2baf31fa8cacd65ee2d",
+    "module_bodies": [
+      {
+        "module": "OddOldEmptyThreeGroups",
+        "body_original_start_line": 2,
+        "source_sha256": "4e5968548df46ef9d9737cfb115e3ef0020781a0c1748a5f7c285226b292d567",
+        "body_sha256": "7dba7d0983d58b6686220bea4d94eef1726773ad3d233060cddde1098be937e2",
+        "pack_body_start_line": 4
+      },
+      {
+        "module": "OddOldEmptyGroupRows",
+        "body_original_start_line": 2,
+        "source_sha256": "63b6bf1028bb61d08df32d37cc5d0763f3d166f9ea341a0089a69b6904b2e25e",
+        "body_sha256": "7f1607992217b8b3a2bdb0dd13aa1d482b815e2b34456330f6266b001af1b2fd",
+        "pack_body_start_line": 178
+      },
+      {
+        "module": "OddInvariantFibreWord",
+        "body_original_start_line": 2,
+        "source_sha256": "5b38a7ceb3055f783a7bfb16e2c73d583c6329b6c458e15c32a3cdfa077c1597",
+        "body_sha256": "60c93bd90692a7d53bbf8b6ac47f568189d64e2fea8c706f0648779f6726fe0c",
+        "pack_body_start_line": 277
+      },
+      {
+        "module": "OddInvariantThreeFrame",
+        "body_original_start_line": 2,
+        "source_sha256": "61374a5f918cb697eb2f23e7c36afb2a6a90fadefc5446d2f562d74e2c354e20",
+        "body_sha256": "e013296d45e6416efb1c34639372d2f536aea0ebc845a2f5b46959fefe7a3134",
+        "pack_body_start_line": 360
+      },
+      {
+        "module": "OddInvariantAxisImage",
+        "body_original_start_line": 2,
+        "source_sha256": "ee349ec478dfda4c22f6a8ea408a83d9554705826fe50be793bbe4aef2cdb645",
+        "body_sha256": "a9d450eac8e2133ef8f5ed22e81d35b54043f921a0dad47b6b00b28875666532",
+        "pack_body_start_line": 447
+      },
+      {
+        "module": "OddNoEmptyGammaRank",
+        "body_original_start_line": 2,
+        "source_sha256": "b95948ab8e456608949ffa943d08b926697672be8a543bcccc27782c5fc7776f",
+        "body_sha256": "b0c5e00f2348f2dfdb34fb2e2e3e859218e5ba5ec39560b3ed7d55c728690d55",
+        "pack_body_start_line": 556
+      }
+    ],
+    "imports": [
+      "OddOldEmptyCodePack"
+    ]
+  },
+  {
+    "pack": "OddResidualFramePack",
+    "pack_source_sha256": "e07999036d1f954c4e2c2b4d3b87e68f18c3eca5ddf226a1d2aaef01033718de",
+    "module_bodies": [
+      {
+        "module": "OddOldResidualBank",
+        "body_original_start_line": 3,
+        "source_sha256": "316c3d33bcbb02e67efa927927d76ecbe3237b994be8cf66c84a67438d3e56b6",
+        "body_sha256": "923809cf63f197074293749d8376201bf2f74281ee0b8a027a2d0045a322b2e5",
+        "pack_body_start_line": 7
+      },
+      {
+        "module": "OddOldBFrame",
+        "body_original_start_line": 3,
+        "source_sha256": "bb1382fbaea00959be7ab9710a8c4f996858fa2313ae8bf6c969f179f7ab981f",
+        "body_sha256": "61964909699bad5a8566f1436c2b2b2f751b6b276459e4569ac0344c783f64f8",
+        "pack_body_start_line": 95
+      },
+      {
+        "module": "OddOldBFrameGeometry",
+        "body_original_start_line": 2,
+        "source_sha256": "12afa43ae39e9a4351af0a2e15b896dcff9635f56ab0ec8f74d485c0c29a6d36",
+        "body_sha256": "d97ffa3cab5771ef3c3126043f1e8dbca9a2238c117ad83ab6fd941489045212",
+        "pack_body_start_line": 210
+      },
+      {
+        "module": "OddOldBCorrectionSpaces",
+        "body_original_start_line": 2,
+        "source_sha256": "d38ade914063a2035b5b60d64ba4333d4e6ad8690f98ce36a3df613ef3b67155",
+        "body_sha256": "d360f61f24db5b85df174e53e32cf071129f92fc3ebe7ee1502dc4dee55851b3",
+        "pack_body_start_line": 327
+      },
+      {
+        "module": "OddOldUUnion",
+        "body_original_start_line": 3,
+        "source_sha256": "6772157b660308dd7045786d0ece70c3f97a7be2e15e932e63ab1499de8a4d56",
+        "body_sha256": "cad9c5e9de53913f84b9554343dbe224bd815a1ed3a14634e77ed4c6eaf43cc3",
+        "pack_body_start_line": 491
+      }
+    ],
+    "imports": [
+      "OddOldEmptyBasePack",
+      "OddColoopBasePack",
+      "AtomReciprocity",
+      "OddOldEmptyCodePack"
+    ]
+  },
+  {
+    "pack": "OddD2E3Pack",
+    "pack_source_sha256": "cbee0671f0bf9c2686ddaf96e53bcb256e9960e375acb916b37bbead2e66cf2b",
+    "module_bodies": [
+      {
+        "module": "OddOldZeroSolo",
+        "body_original_start_line": 3,
+        "source_sha256": "bb0a58f742e2827604ec56e05c6e9898beda3fff8d23b359eab68c65111a11d9",
+        "body_sha256": "d7aa12fe7753c20017022b49a13b52d36eb2ad2b7bf515ea84c3e1bf135689e4",
+        "pack_body_start_line": 7
+      },
+      {
+        "module": "OddOldZeroSoloTerminal",
+        "body_original_start_line": 2,
+        "source_sha256": "c34f9164dc4b1ca8762729dc583bc4c4122a78cfb57c219e996e1df4a23c8c4f",
+        "body_sha256": "ddcb9ce6b0c3f89e1199d67a3452de97cd4c8c44120794f253a5661785ac44d8",
+        "pack_body_start_line": 139
+      },
+      {
+        "module": "OddOldD2E3OneCross",
+        "body_original_start_line": 2,
+        "source_sha256": "91122b7bb5e097126fc798df0c9ba4e44595922cbccc5c7c53ea0f0e5e58cf7f",
+        "body_sha256": "78fbeca3f992654df6fe7a192817cabc3a485de25f9a2e7a8ddf2f9d56eb82ae",
+        "pack_body_start_line": 248
+      },
+      {
+        "module": "OddOldD2E3Terminal",
+        "body_original_start_line": 4,
+        "source_sha256": "38a4a166d192ac3d9eac8a3b2b1e60f86483bfc2c9775329ad7bd27ff7679ebb",
+        "body_sha256": "52105a7aedaebe6da9baad722b5d16f6f15f7922c7223080bc7591529a9340b0",
+        "pack_body_start_line": 386
+      }
+    ],
+    "imports": [
+      "OddResidualFramePack",
+      "NormalGeometry",
+      "LiteralLineCapacity",
+      "LiteralFiveCapacity"
+    ]
+  },
+  {
+    "pack": "OddRebaseGroupPack",
+    "pack_source_sha256": "0b399e6d34ebac8f6d553448118f9478351ad136b6435d4bef3ce3dcd2d2bd95",
+    "module_bodies": [
+      {
+        "module": "OddRebaseSix",
+        "body_original_start_line": 3,
+        "source_sha256": "d3b64cb69228bf4a0cafb6347da4820aba5e211b4af9e98ecbae090436ea4408",
+        "body_sha256": "48f0f777088a1173effffa3800f3b5be619a07ba8350ff3351e38bd94811b58d",
+        "pack_body_start_line": 9
+      },
+      {
+        "module": "OddSixGroupGuard",
+        "body_original_start_line": 2,
+        "source_sha256": "196c4afabdb047f82a14a87c3d6a31ab9a30415a960f405094652ca66509ded8",
+        "body_sha256": "49651125f04ef66b6752c737db9d6df7a4f240a94f0f737dbbf6794d13139f9a",
+        "pack_body_start_line": 92
+      },
+      {
+        "module": "OddInvariantGroupSizes",
+        "body_original_start_line": 4,
+        "source_sha256": "2266024b48a0e9f5cf77a4441975bb2daa22b9212ade3c06264b6e3a5432876c",
+        "body_sha256": "d7b7b2d2f6d9afc9be501c8ba15cf3c91db03fca5ad1aa0d4c8414954755323f",
+        "pack_body_start_line": 140
+      },
+      {
+        "module": "OddInvariantGroupCaps",
+        "body_original_start_line": 4,
+        "source_sha256": "ede052bca9ffd0585b8576c069c96a0aecc6be29e82cc4b125803222c1a1a026",
+        "body_sha256": "6d6876f5684d2c25cc7e8c14801d2d7ab066814e88e8158f123cc717249504f2",
+        "pack_body_start_line": 241
+      },
+      {
+        "module": "OddInvariantFrameCount",
+        "body_original_start_line": 2,
+        "source_sha256": "fdb3284781593d4ed496d970b05d2c4b03b68c2e9ba3db50319f1ac2f648e7a0",
+        "body_sha256": "7678b17815ee2b0e450122671346a1471e1de80fa13189346b22bd236c942eef",
+        "pack_body_start_line": 345
+      }
+    ],
+    "imports": [
+      "OddExactSix",
+      "OddRebaseCover",
+      "RegularPartialCount",
+      "OddOldEmptyFramePack",
+      "FullPointSixCapacity",
+      "OddOldEmptyBasePack"
+    ]
+  },
+  {
+    "pack": "OddActiveAxisPack",
+    "pack_source_sha256": "84b3fd6f01658cf76f49bedc545ddd3e26e6553a459e5be50c935a2c875e7b58",
+    "module_bodies": [
+      {
+        "module": "OddActiveAxisSupport",
+        "body_original_start_line": 3,
+        "source_sha256": "2287b84d0f6a30256897bd9b6654bc555b24612030968a447b6466196a8e6c66",
+        "body_sha256": "9a0331c0d99d501edfd1fc38c645cc6d3002eec0b315ed6a42fe4f816ad5cef2",
+        "pack_body_start_line": 6
+      },
+      {
+        "module": "OddActiveAxisBankRank",
+        "body_original_start_line": 2,
+        "source_sha256": "66fc26bf4a8316546797ce17b5c683aeca222ddf0c0fc62c8e2c2db1ce54ad86",
+        "body_sha256": "01b7e84318603fe5f559127cf7e13971b2a95c42247b054a43907c087c5cacbb",
+        "pack_body_start_line": 145
+      },
+      {
+        "module": "OddActiveAxisVMass",
+        "body_original_start_line": 3,
+        "source_sha256": "ef69cf24e0d501d1dbbc5bfcec287990d71f5f9613424a3535b7fca0a400dd2d",
+        "body_sha256": "242d834291e9fa503c009e18bd276f38cad7679dacef8b45ed1326d2536d0186",
+        "pack_body_start_line": 270
+      },
+      {
+        "module": "OddActiveAxisUMass",
+        "body_original_start_line": 2,
+        "source_sha256": "7a99ab461ee3938deef0d83bf5004e4d8d9cdc9ec9295987fd2145da24fdaf5c",
+        "body_sha256": "c5d184f75a04f05b98400241187fa67f187a3cc926275d2bdf32a924f1a7ef03",
+        "pack_body_start_line": 421
+      },
+      {
+        "module": "OddActiveAxisTerminal",
+        "body_original_start_line": 2,
+        "source_sha256": "4c44b10bf8af289639010066da235d00efe44a6880fda23c2ba0a752d2861ae6",
+        "body_sha256": "297821c13f0fc3e7f86b6b079c9638443eea297aae9a5c2e7495632959281841",
+        "pack_body_start_line": 543
+      }
+    ],
+    "imports": [
+      "OddRebaseGroupPack",
+      "OddOldEmptyRankPack",
+      "OddColoopRankPack"
+    ]
+  }
+]

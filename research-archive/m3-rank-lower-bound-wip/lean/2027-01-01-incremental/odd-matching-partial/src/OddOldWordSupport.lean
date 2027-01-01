@@ -1,0 +1,5 @@
+import OddOldWordSupportC
+
+#print axioms M3Odd222.old_B_two_support_subset666
+#print axioms M3Odd222.other_Bsolo_off_rowplane666
+#print axioms M3Odd222.old_beta_word_support_five666

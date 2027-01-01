@@ -1,0 +1,5 @@
+import H4CommonInvertibleBlock
+import H4CommonSingularBlock
+
+#print axioms M3Integration.symbolic_h4_common_invertible_block_impossible
+#print axioms M3Integration.symbolic_h4_common_singular_block_impossible

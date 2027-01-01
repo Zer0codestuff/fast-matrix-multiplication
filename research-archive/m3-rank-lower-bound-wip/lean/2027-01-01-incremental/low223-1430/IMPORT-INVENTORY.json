@@ -1,0 +1,128 @@
+{
+  "scope": "Direct import names, distinct snapshots may overlap and must not be loaded together without coherent replay. Name presence does not establish exact dependency-version closure.",
+  "direct_imports": {
+    "E1430Proof01A": [
+      "Labeling730",
+      "Mathlib.Tactic.FinCases",
+      "Chart730Table"
+    ],
+    "E1430Proof01B": [
+      "E1430Proof01A",
+      "Labeling730Reindex",
+      "PhysicalNumbering",
+      "Mathlib.Logic.Equiv.Fin.Basic",
+      "RawStation730",
+      "Weighted233StationAxes",
+      "PhysicalAxisFamily",
+      "Floor21Bridge"
+    ],
+    "E1430Proof01": [
+      "E1430Proof01B",
+      "HeldTriple730",
+      "AtomPairAxes",
+      "ExactPlaneEight"
+    ],
+    "E1430Proof02A": [
+      "E1430Proof01",
+      "ChartFrames730"
+    ],
+    "E1430Proof02B": [
+      "E1430Proof02A",
+      "ProjectedPairForbidden730",
+      "Chart730Planes",
+      "PlaneSelectorDirection"
+    ],
+    "E1430Proof02": [
+      "E1430Proof02B"
+    ],
+    "E1430Proof03A": [
+      "E1430Proof02B",
+      "MixedBankIntersection627",
+      "PlaneSixCompanion730"
+    ],
+    "E1430Proof03B": [
+      "E1430Proof03A",
+      "E1430Proof02B"
+    ],
+    "E1430Proof03": [
+      "E1430Proof03B",
+      "E1430Proof02"
+    ],
+    "E1430Proof04A": [
+      "E1430Proof03",
+      "OneMissProbe"
+    ],
+    "E1430Proof04B": [
+      "HighSplitSecond",
+      "Chart730Core",
+      "E1430Proof02B"
+    ],
+    "E1430Proof04": [
+      "E1430Proof04A",
+      "E1430Proof04B"
+    ],
+    "E1430Proof05A": [
+      "E1430Proof03",
+      "OneMissSelector"
+    ],
+    "E1430Proof05B": [
+      "E1430Proof04",
+      "E1430Proof05A"
+    ],
+    "E1430Proof05": [
+      "E1430Proof05B",
+      "PlaneSixPartition730",
+      "PlaneSixCode730"
+    ],
+    "E1430Proof06A": [
+      "E1430Proof05B",
+      "Weighted233NativeBanks"
+    ],
+    "E1430Proof06B": [
+      "E1430Proof06A",
+      "ChartSevenClosure730"
+    ],
+    "E1430Proof06": [
+      "E1430Proof05",
+      "E1430Proof06B",
+      "PlaneSmallRank730"
+    ]
+  },
+  "outside_snapshot": [
+    "AtomPairAxes",
+    "Chart730Core",
+    "Chart730Planes",
+    "Chart730Table",
+    "ChartFrames730",
+    "ChartSevenClosure730",
+    "ExactPlaneEight",
+    "Floor21Bridge",
+    "HeldTriple730",
+    "HighSplitSecond",
+    "Labeling730",
+    "Labeling730Reindex",
+    "Mathlib.Logic.Equiv.Fin.Basic",
+    "Mathlib.Tactic.FinCases",
+    "MixedBankIntersection627",
+    "OneMissProbe",
+    "OneMissSelector",
+    "PhysicalAxisFamily",
+    "PhysicalNumbering",
+    "PlaneSelectorDirection",
+    "PlaneSixCode730",
+    "PlaneSixCompanion730",
+    "PlaneSixPartition730",
+    "PlaneSmallRank730",
+    "ProjectedPairForbidden730",
+    "RawStation730",
+    "Weighted233NativeBanks",
+    "Weighted233StationAxes"
+  ],
+  "unavailable_project_import_names": [
+    "AtomPairAxes",
+    "ExactPlaneEight",
+    "HighSplitSecond",
+    "Weighted233NativeBanks",
+    "Weighted233StationAxes"
+  ]
+}
