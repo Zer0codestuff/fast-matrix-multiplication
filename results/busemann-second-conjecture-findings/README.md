@@ -1,5 +1,7 @@
 # Busemann G-spaces: Second Conjecture (Partial Findings and Reductions)
 
+> **Newer results and the current open question are in [STATUS.md](STATUS.md).** Read that first. The text below is the state at 11:00 CET on 2 January 2027.
+
 **Work-in-progress research findings, 2027-01-02.** The unrestricted second Busemann conjecture (that every finite-dimensional classical Busemann G-space of covering dimension $n \ge 5$ is a topological manifold) remains **open**. This folder preserves all proved conditional criteria, structural theorems, sharp surgery and geometric obstructions, cross-audits, and the exact remaining open frontiers so work can continue cleanly on another machine.
 
 - **Companion result (First Busemann Conjecture, finite covering dimension):** [../busemann-finite-covering-dimension-conjecture/README.md](../busemann-finite-covering-dimension-conjecture/README.md) (original manuscript at [../busemann-finite-covering-dimension-conjecture/original/README.md](../busemann-finite-covering-dimension-conjecture/original/README.md), referred to as `first.md` in internal cross-references).
