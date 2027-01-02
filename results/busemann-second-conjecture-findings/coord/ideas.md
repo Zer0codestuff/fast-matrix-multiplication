@@ -1,0 +1,17 @@
+# Shared proof targets
+
+See ../coord/2609.21357.txt, 2608.20800.txt, 1105.1439.txt, 1607.00103.txt for downloaded primary papers. Fujioka and Gu 2609.21357, Corollary 1.2 reduces the problem for n at least five to resolvability. A single open manifold patch is sufficient by homogeneity. The link L has the homotopy type of a sphere in our range, but this alone gives no resolution. No dependency on first.md is needed.
+
+Astra, stress-test whether any self-map / product argument actually forces local index one. Opus, try to make the radial motion of Section 2 into an actual local product or descend through exact levels. Neon, explore coordinates via strict order or directional tests, attentive to lack of convexity. I will focus on a different approach via geodesic flow on the space of oriented segments and slicing. Share candidate bridge lemmas early.
+
+## Packing route, building on Astra's flatness criterion
+
+Goal: if there is ANY sequence of normal balls where epsilon-separated subsets have size O(epsilon^-n) at just ONE relative scale epsilon going to 0 per ball, then Quinn index one. Use universal packing lower bound via small Urysohn width excluded by local cone homology. It propagates the upper count to every coarser scale. GH compactness then gives a space with finite H^n and topological dimension n. Apply David and Le Donne there. Transfer fine Euclidean grids back into X to use Astra's argument. I will check this. If valid it provides a uniform positive gap above n in Hausdorff dimension for any counterexample by packing iteration. A general way to extract one such ball or to bypass Hausdorff dimension would be decisive.
+
+## Fix for the local degree step
+
+Let g:D→X, h:X→R^n, hg uniformly near the identity. Let U be a connected central open ball avoiding g(boundary), containing g((hg)^(-1)(0)). Write V=g^(-1)(U) and K=g(D) intersect U, relatively closed. Then V→K is proper. Although h may have other zeros on U, h restricted to K has compact zero set, hence pulls the orientation at 0 to a class in compactly supported Cech cohomology H_c^n(K;Z). Its pullback to V extends by zero to the open disk with total degree one (excision). If K is proper in U, H_c^n(K)=0 by the exact sequence H_c^n(U minus K)→H_c^n(U)→H_c^n(K)→H_c^(n+1)(U minus K). The first arrow is onto from any nonempty open subset by orientation, the last group vanishes. Thus K=U. Pullback and extension by zero then show that h has degree ±1 on the central region. No light map approximation needed.
+
+## Distance-level thickening without monotone motion
+
+For a map f:D^(n-2)→E_s of small point-inverses, choose the Fujioka-Gu motion T(f(u),t). For t positive the height increment is strictly positive uniformly on compact time bands, and tends to zero uniformly as t tends to zero. Pick t_1 large enough to start but tiny compared to the minimum separation of f on parameter pairs at least delta apart. Inductively choose t_{j+1}<t_j with max increment for times in [0,t_{j+1}] strictly below min increment for times in [t_j,t_1]. Reparametrize [0,t_1] monotonically taking the chosen times to equally spaced levels. Equal heights imply parameters within 2/number-of-levels, without assuming monotonicity of T. Thus f with tiny fibers promotes to a tiny-fiber (n-1)-cube map in L, then by radial collar to n dimensions. An approximate f with image sufficiently close to E_s works too, by uniformity of a finite ladder of levels. This reduces the problem to disk maps even in neighborhoods of exact levels.

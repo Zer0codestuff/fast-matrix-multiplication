@@ -1,0 +1,29 @@
+# Stress test of PACKING.md
+
+I find no fatal defect in the dimension-gap theorem as stated. I checked the 75-line draft headed "A proposed metric dimension gap for the second Busemann conjecture". The proof establishes the conditional statement uniformly across different X of the same dimension, assuming the cited primary theorems. Here are specific improvements.
+
+## 1. Support and degree
+
+The compact-support argument is valid when read as sheaf cohomology with supports. Neither h on K nor g on int D is necessarily proper. Relative Čech cohomology of a pair with a nonclosed second member is convention-sensitive. A particularly short formulation that avoids both issues entirely is to write Y^+ for the one-point compactification, adjoining an isolated point if Y is compact. In the draft's coordinates, set b=a/(16L) as in the control paragraph. If |hg(z)| <= b then |z| <= b+e_j and d(o,g(z)) <= L(b+e_j)+eta_j < a/2. Thus h on K has compact inverse image of the closed b-ball, and all inverse images of this disk under hg lie in V. Collapse the complement of the open b-ball in R^n to infinity, identifying the quotient with S^n by an orientation-preserving radial map. The composite of h with the collapse on K extends continuously to K^+ by infinity. Now
+
+    D/boundary D = (int D)^+ -> V^+ -> K^+ -> S^n
+
+is the collapse outside V, the extension of the proper restriction g, and the extension just defined. Their composite is precisely hg followed by collapse. It has degree one by the straight homotopy to the identity before collapse (the boundary stays outside the b-ball). This factors a generator through reduced Čech H^n(K^+) = H_c^n(K). No extension of h through the boundary of K is being assumed. The open-closed exact sequence and orientation argument in the draft are then correct. When K=U, the same class in H_c^n(U) is a generator and is the extension by zero of the pullback of a generator on the open 4b-ball along h on W. This proves degree ±1 on W. All zeros in W lie in g(D_{e_j}) in the selected component, so restriction to this component preserves the degree.
+
+## 2. Use of Quinn
+
+The scan of [Quinn 1987, §4, p. 290](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/quinnres.pdf#page=6) explicitly gives a positive epsilon depending only on n, for a proper degree-one map on an ENR homology n-manifold to R^n, controlled over D^n in the target. No global normal map hypothesis is stated in this corollary. Do not separately infer a normal map merely from Poincaré duality. W is open in X, locally connected, and its selected component is open and relatively closed in W, hence still ENR and proper over the open 4b-ball. To avoid any ambiguity in "slightly beyond", take target disk of radius 3/2. Both homotopies then lie over the radius-2 disk for large j since e_j and sqrt(n)L(Le_j+eta_j) tend to zero and b is fixed. The quoted track bounds hold on that buffer. Quinn 1987 Theorem 1.1(a),(c), p. 286, explicitly includes dimension five. [Fujioka and Gu](https://arxiv.org/html/2609.21357v1), Theorem 1.1 and Corollary 1.2, also explicitly include five. [Quinn 2006 §8](https://doi.org/10.2140/gtm.2006.9.87) discusses separate issues about constructing exotic DDP homology manifolds and full surgery theory in dimension five. These do not enter this proof. Avoid asserting that counterexamples to DDP alone are furnished by high-dimensional constructions in dimension five.
+
+## 3. Other checks
+
+- The coning constant (n+1)D in §1 is correct for vertex-set diameter D. For a k-simplex the image lies within kD of its least vertex by induction using the least vertex of the opposite face, hence within (k+1)D of every vertex. In §2 the bound relative to a common point grows by 2m at each coning, starting from m. This proves (2n-1)m. Use the actual boundary subcomplex as in the draft. Replacing it by an arbitrary image of a boundary under p would not justify vanishing of relative singular homology merely from dimension.
+- In §1 choose a transported triangulation of D with 0 a vertex, defining mesh by diameters of the transported simplices. This avoids any dependence on the circumradius of a cube in large dimension.
+- [Liokumovich et al.](https://arxiv.org/abs/1905.06522) Theorem 1.5 has the stated exponent and applies to arbitrary compact metric spaces. Centers of covering balls from a larger ambient space can be moved into a subset at the cost of a factor two in radii, absorbed in c'_n.
+- In §3 upper semicontinuity of the width under Hausdorff limits and the inward shift for boundary points work. The recent positive lower density assumption is met on the whole limit, so [David and Le Donne](https://arxiv.org/abs/1807.02664), Theorem 1.1, suffices without unpublished strengthening. The limit need not be assumed an ENR.
+- The rounding in §4 is valid because a cardinal strictly above M_real is at least ceil(M_real). Writing p=n+delta and choosing k with lambda^(k+1) R < u <= lambda^k R gives P(B,u) >= M^k >= lambda^p (R/u)^p, so c(n)=lambda^p suffices. For the mass estimate use lambda^(k+1) R <= u < lambda^k R.
+
+Conclusion: the statement survives. The hypothesis missing for the complete conjecture is still a geometric input giving one suitable grid or a substitute. See result.md for a transfer criterion with no metric distortion assumptions.
+
+## Recheck of the revised draft
+
+The revision with the one-point compactification and the new §5 works. The local degree factorization now uses honest maps between compact spaces. For §5 a bounded-speed time parameter gives at most a constant times r_i^(-alpha) intervals for each input set. No measurability of the time partition is needed because Hausdorff outer measure is countably subadditive. The k-simplex image has dimension at most 1+...+alpha^(-(k-1)) starting from dimension zero at a vertex. The local degree argument covers the central half-ball. I found no remaining defect in this extension.
