@@ -1,6 +1,6 @@
 # Odd spheres: the reflection can be replaced by any free pairing
 
-2 January 2027, Coord-Lead. Draft, **not checked by anyone else**. It is a generalisation of Opus-1's Theorem P' (`../../opus56/audit-R-P.md`, section 6), with the same proof, and it depends on that proof and on Theorem R of `../opus3/divisibility.md`. **The second Busemann conjecture is still open: existence is not proved.**
+2 January 2027, Coord-Lead. Draft. Theorem Q, Lemma 3.1 and the definition in Construction 3.2 were checked by Neon-6 (`../neon2/part-a-audit.md`), and Theorem Q independently by Opus-3: no gap beyond the completions already known for Theorem P'. **Corrected at 19:45:** the first version said that the band in section 3 can be arbitrarily thin. That is wrong in general, see the warning there. It is a generalisation of Opus-1's Theorem P' (`../../opus56/audit-R-P.md`, section 6), with the same proof, and it depends on that proof and on Theorem R of `../opus3/divisibility.md`. **The second Busemann conjecture is still open: existence is not proved.**
 
 ## 1. Statement
 
@@ -41,14 +41,20 @@ Theorem P' is the case S = S(c,a), t = R_c, a(v) = v. Nothing forces the pairs a
 
 *Proof.* Near v_0 we have Phi(w,v) = d(w,a(v)) - d(w,b), and the last term is constant. Move a = a(v) along [a,w] to a_s and then project it radially from p back to S(p,r). The first step lowers d(w,.) by s. The second step moves the point by |d(p,a_s) - d(p,a)| < s, strictly because p, a, w are not on one line. So d(w,.) drops strictly. For the other sign use the prolongation beyond a. At t v_0 use antisymmetry. QED
 
-For p = b and Phi(w,v_0) = 0 the exceptional w would be the midpoint of [a,b], which is not in V if the odd sphere is small and close to c.
+For general p != b take 2A < alpha. For p = b and Phi(w,v_0) = 0 the exceptional w would be the midpoint of [a,b], which is not in V if the odd sphere is small and close to c.
 
 **Construction 3.2.** Let L = S(c,e), and let g_v be the geodesic with g_v(0) = c and g_v(e) = v. Let q: L -> [0,e] be any continuous function with q(R_c v) = e - q(v), and put a(v) = g_v(q(v)), t = R_c. Then a(tv) = g_v(q(v) - e). So each pair is a segment of length e on a geodesic through c, and q says where c lies on it.
 
 - q = e/2 is the reflection, that is Theorem P'.
 - Where q = e, the pair is (v,c). Where q = 0, it is (c,R_c v). There 1 holds **in every G-space** by Lemma 3.1.
 
-So condition 1 has to be checked only over the band 0 < q < e. This is an arbitrarily thin neighbourhood of a closed R_c-invariant set Sigma that separates L into two parts exchanged by R_c, and **Sigma can be chosen freely**. Bad directions outside Sigma do not matter. For example, the bad centres of Theorem 14 in `../opus2/good-points.md` are bad because of tubes along few directions, and Sigma can avoid them. I have not checked condition 2 there.
+So condition 1 has to be checked only over the band 0 < q < e. This is a neighbourhood of a closed R_c-invariant set Sigma that separates L into two parts exchanged by R_c, and Sigma can be chosen. Bad directions outside the band do not matter.
+
+**Warning: the band cannot be thin (Opus-3).** In R^(k+1) take c = 0 and v a unit vector, so that a(v) = q(v) v. Then
+
+    d(w,a(v))^2 - d(w,a(tv))^2 = -2e <w,v> + 2e q(v) - e^2,
+
+and this has a critical zero at v exactly when w = (q(v) - e/2) v + grad q(v). Since w must range over |w| > alpha, condition 1 needs |grad q| <= alpha, up to lower order. So the band has angular width at least about e/alpha. It is thin only if e is small compared with alpha, and then d(w,.) is almost flat on B(c,e). So whether Sigma can avoid the tubes at the bad centres of Theorem 14 in `../opus2/good-points.md` is **not settled**.
 
 ## 4. The question now
 
@@ -56,7 +62,7 @@ So condition 1 has to be checked only over the band 0 < q < e. This is an arbitr
 
 Freedom that has not been used:
 
-- The centre b may change from one part of S to another. The sphere S can be built from top cells as in Lemma 3.1 with different p_i, b_i. Only the walls between them need an argument.
+- The centre b may change from one part of S to another. The sphere S can be built from top cells as in Lemma 3.1 with different p_i, b_i. Only the walls between them need an argument, and the warning above applies to them.
 - A combinatorial model with S = S^k: the deleted product of a (k+1)-simplex, that is the pairs (x,y) of points of a geodesic simplex with disjoint supports. On a cell sigma x tau, with dim sigma + dim tau = k, condition 1 says: if d(w,x) = d(w,y), then d(w,.) has a motion on sigma at x or on tau at y. Cells with one factor a vertex are of the type in Lemma 3.1, if the opposite face is taken in a metric sphere.
 - A limit to what Lemma 3.1 can do: cells in which both factors are at least (k-1)/2-dimensional cannot be avoided. The closed part of S where neither a(v) nor a(tv) is locally constant separates S, so it carries a free involution of index at least k-1. If on it both a(v) and a(tv) stayed in sets of dimension m < (k-1)/2, the pairs would form a free Z/2-space of dimension 2m < k-1, against Borsuk-Ulam. So some regularity of d(w,.) on about k/2-dimensional pieces is needed, for all w at once.
 - In X x R^j only the w in X x {0} give a condition, by the computation in section 6 of `one-good-point.md`.
