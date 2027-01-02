@@ -1,6 +1,6 @@
 # One good point is enough
 
-2 January 2027, Coord-Lead. Internal draft. Opus-2-old reached the same statement independently, with a different computation of the signature. An adversarial audit is in progress. It depends on Theorem R of `../opus3/divisibility.md` (and on what that draft cites). **The second Busemann conjecture is still open: the existence of a good point is not proved.**
+2 January 2027, Coord-Lead. Internal draft. Opus-2-old reached the same statement independently, with a different computation of the signature. Opus-1 audited this file and Theorem R line by line (`../../opus56/audit-R-P.md`): both hold with the fixes F1 to F7 given there. In particular F7 there proves the first sentence of Step 5, and section 6 there has a version that needs one sphere S(c,a) only. The result depends on Theorem R of `../opus3/divisibility.md` and on what that draft cites. Section 6 below (products) has not been read by anyone else. **The second Busemann conjecture is still open: the existence of a good point is not proved.**
 
 ## 1. Statement
 
@@ -15,6 +15,8 @@ X is a G-space of dimension n >= 5. Put X' = X x R^j with the l^2 product metric
 This is the hypothesis of the motion criterion, Lemma 2.2 of `../../opus56/result.md`.
 
 **Theorem P.** If X' has one good point c, then X is a topological manifold.
+
+By section 6 it is enough that X itself has one good point.
 
 The condition is infinitesimal at c (u -> c with w fixed) and concerns one point only. E-2 needed the slices for every m in a whole sphere L.
 
@@ -77,3 +79,34 @@ Ways to weaken the hypothesis further:
 1. Step 5, first sentence: the value of the class on an open interval as a signature of restricted cohomology, when the pushforward is not constructible.
 2. Step 4: Theorem R is stated with a closed M. I use the same proof with W proper over an interval.
 3. Is N, a product of balls, an ENR homology manifold of the kind (P3) needs? I think so, because B is an ENR.
+
+## 6. A good point in X is enough: products
+
+Opus-2 and Opus-1 both pointed out that Theorem P asks for a good point of X' = X x R^j, and that "c good in X" was not known to give this. It does, after a change of function that does not change the set W.
+
+**Lemma 6.1.** Let c be a good point of X, j >= 1, c' = (c,0) in X' = X x R^j, R' = R_{c'} and Phi'(w,u) = d'(w,u) - d'(w,R'u). For every w_0 != c' there are, for w near w_0 and u near c', a continuous function H(w,u) with
+
+- H(w,R'u) = -H(w,u), and H and Phi' have the same sign at every (w,u);
+- a continuous motion u_t with w fixed, u_0 = u, and H(w,u_t) < H(w,u) < H(w,u_{-t}) for small t > 0.
+
+*Proof.* Write w = (x,s), u = (y,q), with x, y in X and s, q in R^j. Then R'u = (R_c y,-q). Put a = d(x,y), b = d(x,R_c y), D_1 = d'(w,u), D_2 = d'(w,R'u). So D_1^2 = a^2 + |s-q|^2, D_2^2 = b^2 + |s+q|^2 and
+
+    D_1^2 - D_2^2 = a^2 - b^2 - 4 s.q.
+
+*Case w_0 = (x_0,s_0) with s_0 != 0.* Take H = Phi'. Let v = s_0/|s_0|, keep y fixed and put q_t = q + tv. The derivative of D_1 is -(s-q_t).v/D_1 < 0 and that of D_2 is (s+q_t).v/D_2 > 0, for s near s_0 and q_t near 0. So Phi' decreases strictly. **No hypothesis on X is used here.**
+
+*Case s_0 = 0.* Then x_0 != c, and a + b > 0 near (w_0,c'). Put
+
+    H = (D_1^2 - D_2^2)/(a + b) = (a - b) - 4 s.q/(a + b).
+
+It has the sign of D_1 - D_2. Replacing u by R'u exchanges a and b and changes the sign of q, so H is antisymmetric. Let y_t be the motion for the good point c and the point x, and a_t, b_t the two distances along it. Put q_t = q (a_t + b_t)/(a + b). Then
+
+    H(w,u_t) = (a_t - b_t) - 4 s.q_t/(a_t + b_t) = (a_t - b_t) - 4 s.q/(a + b).
+
+The last term does not depend on t, and a_t - b_t = Phi(x,y_t) is strictly monotone in the required sense. QED
+
+**Corollary 6.2.** If X, of dimension n >= 5, has one good point, then X is a manifold.
+
+*Proof.* Choose j >= 1 with n + j = k + 1, k >= 6 even. In the proof of Theorem P the motion near u = c' serves only to show that W = {Phi' = 0} -> w is a pullable family near the section, and that the closure of A = {Phi' < 0} has the cohomology of A. Both statements are about the sets {Phi' < 0}, {Phi' = 0}, {Phi' > 0}, which are the same for H. So Lemma 2.2 of `../../opus56/result.md` and F5 of the audit are applied to H. Away from u = c' the motion of w and the function Phi' are used as before. QED
+
+**Remark.** At c' only the points w in X x {0} impose a condition. I do not know whether the one-sphere version (section 6 of the audit) passes to products in the same way.

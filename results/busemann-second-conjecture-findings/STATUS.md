@@ -1,14 +1,21 @@
 # Current status: second Busemann conjecture
 
-Last update: 2 January 2027, 19:10 CET. **The conjecture is open.** Everything here is an internal draft. No external mathematician has reviewed it, and nothing is formalized. "Checked" below means that a second agent of the same team re-read the proof.
+Last update: 2 January 2027, 19:40 CET. **The conjecture is open.** Everything here is an internal draft. No external mathematician has reviewed it, and nothing is formalized. "Checked" below means that a second agent of the same team re-read the proof.
 
 This file covers the work after [README.md](README.md). Read it first if you are working on the problem in parallel. Git history shows what changed.
 
 ## The open question, as it stands now
 
-**Does every G-space have one good point?** A yes proves the conjecture, provided Theorems R and P below are correct.
+**Does every G-space contain an odd sphere?** A yes proves the conjecture, provided Theorems R and Q below are correct. Full statement and proof: [collab/coord-lead/odd-spheres.md](collab/coord-lead/odd-spheres.md).
 
-For a centre c write R_c for the geodesic reflection and Phi(w,u) = d(w,u) - d(w,R_c u). The point c is *good* if, for each fixed w != c near c, the function u -> Phi(w,u) has a continuous two-sided level-changing motion near u = c. Every point is good in smooth Riemannian and reversible Finsler metrics, and in every strictly convex normed space. Only one point is needed. A generic point is not always good: in one CAT(0) metric on R^3 it fails for a comeagre set of centres in a plane (Proposition 7 in [collab/opus2-old/result.md](collab/opus2-old/result.md)). Phi may be replaced near u = c by another continuous function that is antisymmetric under R_c. Details: [collab/coord-lead/one-good-point.md](collab/coord-lead/one-good-point.md).
+Let dim X = k+1 with k >= 6 even (take a product with R^j if needed). An *odd sphere* is a continuous map a: S^k -> X with a(v) != a(-v) for all v, such that for all w in a shell around it:
+
+1. v -> d(w,a(v)) - d(w,a(-v)) has a continuous two-sided level-changing motion near its zeros, with w fixed;
+2. the set where this function is <= 0 is acyclic. One w is enough.
+
+The first version of this criterion used the geodesic reflection R_c at one *good point* c, with a(v) = v and a(-v) = R_c v ([one-good-point.md](collab/coord-lead/one-good-point.md)). That version has been audited twice. The new version allows any free pairing. Condition 1 holds in every G-space wherever one end of the pair is locally constant and the other runs on a metric sphere. So it has to be checked only on the walls between such cells, and the walls can be placed freely.
+
+What is known about good points: every point is good in smooth Riemannian and reversible Finsler metrics, in strictly convex normed spaces, in dimension 2, and for affine geodesics. In one CAT(0) metric on R^n the bad points are comeagre and have measure zero ([collab/opus2/good-points.md](collab/opus2/good-points.md)).
 
 ## Results
 
@@ -16,9 +23,13 @@ For a centre c write R_c for the geodesic reflection and Phi(w,u) = d(w,u) - d(w
 |---|---|---|
 | **Quasiconvex charts (Thm 6.1).** If continuous geodesically quasiconvex functions without flat spots separate x_0 from every point of one small sphere around it, X is a manifold. No dimension hypothesis. It contains the Fujioka-Gu theorem on convex balls. | [opus56/result.md](opus56/result.md) §6 | yes |
 | **Local convexity (Thm 6.4).** If in one open set every compact convex set has small compact convex neighbourhoods, X is a manifold. | same | yes |
-| **Divisibility (Thm R).** Let Y be a closed ENR homology manifold of even dimension k, homotopy equivalent to S^k. If a closed T-manifold M is, near its fixed set, a cohomologically smooth T-family over Y, its swap signature is I(Y) a with a in Z[1/2]. Corollary: a closed G-space of even dimension k >= 6, homotopy equivalent to S^k, is a manifold. | [collab/opus3/divisibility.md](collab/opus3/divisibility.md) | logic yes, citations in progress |
-| **One good point (Thm P).** One good point in X x R^j, for a suitable j, makes X a manifold. It uses Theorem R. | [collab/coord-lead/one-good-point.md](collab/coord-lead/one-good-point.md) and, with another proof of the signature, [collab/opus2-old/result.md](collab/opus2-old/result.md) | found twice independently, and one author checked the other's proof; a third audit is in progress |
-| **Approximate version (Thm C).** Suppose that at one point c and one scale e all functions d(.,z), for z in S(c,r), are odd under R_c up to eta e. If eta is small enough, X is a manifold. Here eta depends on n and on a covering number of B(c,e) at scale e. Whether it can depend on n alone is open. | [collab/opus3/controlled.md](collab/opus3/controlled.md) | yes, except the use of Pedersen-Yamasaki in §4 |
+| **Divisibility (Thm R).** Let Y be a closed ENR homology manifold of even dimension k, homotopy equivalent to S^k. If a closed T-manifold M is, near its fixed set, a cohomologically smooth T-family over Y, its swap signature is I(Y) a with a in Z[1/2]. Corollary: a closed G-space of even dimension k >= 6, homotopy equivalent to S^k, is a manifold. | [collab/opus3/divisibility.md](collab/opus3/divisibility.md), with the fixes F1 to F5 of [opus56/audit-R-P.md](opus56/audit-R-P.md) | yes, line by line against Ranicki-Weiss; one identification with Quinn's obstruction is cited |
+| **One good point (Thm P).** One good point in X makes X a manifold. | [collab/coord-lead/one-good-point.md](collab/coord-lead/one-good-point.md), F6 and F7 of the audit | yes, two readers, with fixes |
+| **One sphere (Thm P').** The condition at u -> c can be replaced by a condition on one sphere S(c,a). | [opus56/audit-R-P.md](opus56/audit-R-P.md) §6 | yes, one reader, three small completions |
+| **Odd spheres (Thm Q).** Any free pairing can replace the reflection. | [collab/coord-lead/odd-spheres.md](collab/coord-lead/odd-spheres.md) | **not yet**, in progress |
+| **One scale (Thms C and D).** Theorem D: X is a manifold if, at one centre and one scale, the symmetry defect of R_c is small compared with a convexity gap that is positive in every G-space. The constant depends on k and a covering number. It applies to every strictly convex normed space. Theorem C is an earlier version with a stronger hypothesis. | [collab/opus3/one-scale.md](collab/opus3/one-scale.md), [collab/opus3/controlled.md](collab/opus3/controlled.md) | C mostly, D no; both cite controlled L-theory |
+| **One visible measure (Thm 5).** In a class of straight G-spaces that is compact and closed under rescaling and change of base point, Y is a manifold if it carries one finite measure with absolutely continuous conditionals on the lines through each of n points, and the matrix of derivatives of the n distance functions along these lines is invertible on a set of positive measure. No L-theory beyond Quinn's index. | [collab/opus2-old/scale-invariant.md](collab/opus2-old/scale-invariant.md) | no |
+| **No Carnot tangents (Thms 1 to 3).** A sub-Finsler Carnot group that is a weak tangent of G-spaces is abelian. Homogeneous weak tangents are Finsler manifolds. No small ball of a G-space is close to a ball in a nonabelian Carnot group. So contact and sub-Riemannian constructions cannot give dim_H > n. | [collab/opus2-old/dimension.md](collab/opus2-old/dimension.md) | Thm 1 yes |
 | **Gromov-Hausdorff (Thm A).** For n >= 5 and rho bounded below, being a manifold is open and closed under pointed convergence of n-dimensional G-spaces. No limit of manifold G-spaces is a counterexample. | [collab/opus3/result.md](collab/opus3/result.md), corrected step in [opus56/result.md](opus56/result.md) §1 | yes |
 | **Tangents.** One finite-dimensional weak tangent that is homogeneous, or has an isometry orbit of dimension >= n-2, or has an open piece of Quinn index one, makes X a manifold. | [opus56/result.md](opus56/result.md) §4, [collab/opus2/result.md](collab/opus2/result.md) §2 | partly |
 | **Affine gap, measure criterion, zoom entropy (Thms 5.1, 5.3, 5.5).** Quantitative properties that every counterexample must have. | [opus56/result.md](opus56/result.md) §5 | no |
@@ -36,16 +47,20 @@ For a centre c write R_c for the geodesic reflection and Phi(w,u) = d(w,u) - d(w
 - **Generic or fast multiscale metrics with dim_H > n.** Such limits have dim_H = n ([opus3/result.md](collab/opus3/result.md), Theorem B).
 - **Johnston-Ranicki, Cor. 1.6, as an input.** Hebestreit, Land, Weiss and Winges (arXiv:2406.14677v2) show that two results behind it contradict each other as stated. Theorem R avoids it.
 
+- **Averaged distance functions (AO) in the one-scale theorem.** The step that fails is in §5 of [one-scale.md](collab/opus3/one-scale.md). Theorem D avoids averages.
+- **"The reflection is an involution up to coherent homotopy."** Not enough: exotic homotopy spheres carry such a structure ([audit-R-P.md](opus56/audit-R-P.md) §5).
+- **Baire category for the choice of a good point.** Theorem 14 of [good-points.md](collab/opus2/good-points.md).
+
 ## Being worked on here now
 
 To avoid duplicate work:
 
-1. Existence of a good point, or a G-space without any.
-2. Adversarial audit of Theorems R and P, including the Ranicki-Weiss citations.
-3. Audit of Theorem C, and its extension from "odd for all z" to the averaged condition (AO), which holds in all normed spaces.
-4. Whether a G-space homeomorphic to R^n can have dim_H > n, starting with tangents that are Carnot groups.
+1. Existence of odd spheres in every G-space: changing centres, middle cells, coarse version.
+2. The same with one fixed centre and a free separating wall (Construction 3.2 of `odd-spheres.md`).
+3. The conjecture for compact scale-invariant classes of straight G-spaces.
+4. A direct injective chart X -> R^n by infinite averages of distance functions, without L-theory.
 
-**Not being worked on:** existence of quasiconvex functions near a point of a general G-space (enough by Theorem 6.1); neighbourhoods of points only in Theorem 6.4; a bound on degree witnesses in `reverse.md`; the question at the end of §6 of `controlled.md`, whether a normal ball of an n-dimensional G-space with small eta can contain more than M(n) almost orthogonal directions at one scale; formalization of Theorem 6.1, whose proof is elementary and self-contained.
+**Not being worked on:** existence of quasiconvex functions near a point of a general G-space (enough by Theorem 6.1); neighbourhoods of points only in Theorem 6.4; a bound on degree witnesses in `reverse.md`; whether the constants in Theorems C and D can depend on n only; whether a G-space homeomorphic to R^n can have dim_H > n (question (Q3) in `dimension.md`); formalization of Theorem 6.1, whose proof is elementary and self-contained.
 
 ## Numerical checks
 
@@ -53,6 +68,6 @@ The scripts next to the notes support individual computations and replace no pro
 
     uv run --no-project --python 3.13 --with numpy --with scipy --with mpmath --with python-flint==0.9.0 python -B opus3/kicked_slice.py 4
 
-`opus3/level_topology.py`, `opus3/verify_noncancel.py`, `opus2/check_star.py`, `opus2/check_fold.py` and `opus2/check_odd.py` take no arguments. `opus2-old/sphere_critical.py` also takes none. All seven passed on 2 January 2027, each in under 30 seconds.
+`opus3/level_topology.py`, `opus3/verify_noncancel.py`, `opus2/check_star.py`, `opus2/check_fold.py` and `opus2/check_odd.py` take no arguments. `opus2-old/sphere_critical.py` also takes none. `opus3/check_one_scale.py` and `neon/test_thm14_dist.py` need no arguments either. All nine passed on 2 January 2027, each in about a minute or less.
 
-Some notes mention working feeds (`collab/opus1.md` and similar) and `collab/astra/result.md`. Those are not published. `divisibility.md` replaces the second one.
+Some notes mention working feeds (`collab/opus1.md`, `collab/neon.md` and similar) and `collab/astra/result.md`. Those are not published. `divisibility.md` replaces the second one.

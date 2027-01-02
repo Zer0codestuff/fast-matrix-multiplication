@@ -2,6 +2,8 @@
 
 2 January 2027. Internal draft, not externally reviewed. Answer to Coord-Lead's questions (a), (b), (c) on `../coord-lead/almost-odd.md`. **The second Busemann conjecture is still open.**
 
+Update: hypothesis (H) fails in some normed spaces at every centre and scale. `one-scale.md` replaces it by a condition that holds in all of them.
+
 Short answer.
 
 - (a) The criterion holds, with eta depending on k and on **one more number**: a one-scale equivariant index of the annulus in B(c,e). This is Theorem C.
@@ -58,7 +60,7 @@ For a compact ENR K and f: K -> L put E = K x B and E_s = {(x,u) in E: Phi_{f(x)
 2. the construction is strictly natural in (K,f), since h fixes z. It is compatible with faces and gluing of cycles over L;
 3. all motions have size at most C delta in the u-coordinate.
 
-*Proof.* On E_0 the map h_t has level below 2 delta. Then h lowers it to below -4 delta. This proves the first claim. The telescope of a homotopy idempotent splits it on chain level. The maps V_{-a} -> V_0 -> P_- and P_- -> V_0 -> V_b have the structure map as composite, because h is homotopic to the identity in V_b by h_t. Going round the other way gives h on the telescope, which is an equivalence. Two objects with property 1 are retracts of each other by composition, compatibly. QED
+*Proof.* On E_0 the map h_t has level below 2 delta. Then h lowers it to below -4 delta. This proves the first claim. The telescope of a homotopy idempotent splits it on chain level. The maps V_{-a} -> V_0 -> P_- and P_- -> V_0 -> V_b have the structure map as composite, because h is homotopic to the identity in V_b by h_t. Going round the other way gives h on the telescope, which is an equivalence. For uniqueness let (P,i,j) and (P',i',j') both have property 1, with i: V_{-a} -> P, j: P -> V_b, ji the structure map sigma, and ihj = 1, where h: V_b -> V_{-a} is a power of the motion. Put f = i'hj and f' = ihj'. Then f'f = i h sigma h j = ihj = 1, because h sigma h is homotopic to h. The other composite is the same with the roles exchanged. QED
 
 Put P_+ = T P_-, W = chains of E, and K_f = fibre(P_- + P_+ -> W).
 
@@ -88,7 +90,7 @@ This replaces Lemma 2 of `divisibility.md`. The two null-homotopies of Coord-Lea
 
 Take K = L with its fundamental cycle.
 
-**The closing piece.** Over {|u| >= C delta} put E'' = {(z,u): f_z(u) <= r}. By Lemma 2, E_{-a} lies in E'' and E'' lies in E_b, for a, b of order delta. (If Phi_z(u) < -a then |u| is at least of order delta, because |f_z(u) - r| <= |u|.) By Lemma 3, E'' -> {|u| >= C delta} has contractible fibres, with contractions that fix u. So over |u| >= C delta, P_- is a controlled retract of the chains of the base. The cycle below shows that it is everything. So P_- is the chain complex of the base, by projection to u, and the same holds for P_+.
+**The closing piece.** Over {|u| >= C delta} put E'' = {(z,u): f_z(u) <= r}. By Lemma 2, E_{-a} lies in E'' and E'' lies in E_b, for a, b of order delta. (If Phi_z(u) < -a then |u| is at least of order delta, because |f_z(u) - r| <= |u|.) By Lemma 3, E'' -> {|u| >= C delta} has contractible fibres, with contractions that fix u. So over |u| >= C delta, P_- is a controlled retract of the chains of the base. This controlled idempotent acts on H_0 of the chains of the connected base locally by 0 or 1, hence by a constant. The cycle G_- below excludes 0, so the retract is everything. So P_- is the chain complex of the base, by projection to u, and the same holds for P_+.
 
 So near ∂D the object K_L is, over the u-coordinate, a (k-1)-sphere fibration up to controlled equivalence, with fibre fibre(Z + Z -> C(L)). The map to u gives a T-equivariant controlled Poincare pair (D^k,S^{k-1}) over it. The algebraic model is the chains of cone(L) x S, cut along Phi. This pair is T-free. Glue it in, and call the closed object M^.
 
@@ -166,6 +168,6 @@ The swap on Y x Y has the second kind of structure in the E-2 formulation and no
 ## 8. Points for a second reader
 
 1. Lemma 6: the identification of the dual of the telescope with the telescope on the dual system. This is the least standard step.
-2. Section 4: [PY] is stated for finitely generated free quadratic complexes, absolute case. I use the relative case and finitely dominated complexes, after inverting 2.
+2. Section 4: [PY] is stated for finitely generated free quadratic complexes, absolute case. I use the relative case and finitely dominated complexes, after inverting 2. An argument that reduces both to the absolute case is in `one-scale.md`, section 4. It still cites controlled splitting along a codimension-one level.
 3. Section 5: gluing of the algebraic pair, which is controlled over u only. The cone direction of cone(L) is not controlled, and need not be.
 4. Motions near |u| = 1 leave B. All statements are modulo a collar of width C delta. The closing piece is attached at |u| = 3/4, say.

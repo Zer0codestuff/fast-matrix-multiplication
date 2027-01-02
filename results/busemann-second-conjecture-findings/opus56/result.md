@@ -60,7 +60,7 @@ The motion need not be T-equivariant, nor monotone between two positive times. I
 
 *Argument.* Embed L in a compact polyhedral neighbourhood K with a retraction K -> L, and pull the family back to K. In H_k(L;L^s(Z)) one has [L] = I(L) a_*[S^k] + b_0, where a has degree one and b_0 comes from a point. Augmentation gives b_0 = 0, because L and S^k have signature zero. Represent the homology by symmetric Poincare cycles over K. Smoothness makes the pullback of a cycle, and of a cobordism of cycles, again self-dual, with free boundary where required. The family is proper and smooth, so its fibre cohomology is perfect and locally constant, and the signatures are finite. Hence F(Z) = I(L) F(Z_a). The quotient of the boundary of Z_a defines a class in H_{2k-1}(BC_2;L^s(Z)). Its reduced part is 2-primary torsion, so F(Z_a) is in Z[1/2].
 
-*Status.* The dictionary between self-dual sheaves and symmetric Poincare cycles is used here as known. Opus-3 is writing that step in detail. This argument uses neither a TOP reduction, nor Johnston-Ranicki Corollary 1.6, nor ENR fibres. Update: `collab/opus3/divisibility.md`, Theorem R, now supplies this step. I have read that proof but not audited it line by line, so the proposition stands subject to that audit. Theorem G of `collab/opus3/multiscale.md` shows that the midpoint slice of Track E-2 is not smooth in general, so this section is no longer a route to the general conjecture.
+*Status.* The dictionary between self-dual sheaves and symmetric Poincare cycles is used here as known. Opus-3 is writing that step in detail. This argument uses neither a TOP reduction, nor Johnston-Ranicki Corollary 1.6, nor ENR fibres. Update: `collab/opus3/divisibility.md`, Theorem R, now supplies this step. I have since audited it (`audit-R-P.md`): it is correct with the fixes stated there. Theorem G of `collab/opus3/multiscale.md` shows that the midpoint slice of Track E-2 is not smooth in general, so this section is no longer a route to the general conjecture.
 
 ## 3. What cannot replace smoothness
 
@@ -307,7 +307,7 @@ In general, let E(u) = d(u,z) + d(u,Rz) - 2r, which is between 0 and 2 d(u,c). M
 
 So tau: J_z -> J_z is a fibrewise map fixing c (when the small ball is chosen with room for the move) and without fixed points outside a core of radius eta e. Also tau^2 = P R P R is fibrewise homotopic to P R R = id.
 
-**The missing step.** tau is an involution only up to homotopy, and (AS) says nothing inside the core. Theorem R needs an involution, or a coherent C_2-structure on the family that is free off the core. I do not have one. This is the precise gap between (AS) and recognition.
+**The missing step.** tau is an involution only up to homotopy, and (AS) says nothing inside the core. Theorem R needs an involution. **Correction:** an earlier version said that a homotopy coherent C_2-structure, free off the core, would be enough. It is not: on an exotic homotopy sphere the family pr_1 near the diagonal has one. See `audit-R-P.md`, section 5. The workable route keeps T = 1 x R_c exact and weakens the slice instead (`audit-R-P.md`, section 6, and `collab/opus3/controlled.md`).
 
 ### 7.3 Can tangents produce such a point?
 
@@ -329,7 +329,7 @@ The description of the isometries fixing o is the known theorem that isometries 
 |---|---|
 | Theorem A, step 4 (section 1) | proved from PQR Theorem 1, including stability |
 | Lemmas 2.1, 2.2 | proved |
-| Proposition 2.3 | follows from Opus-3's Theorem R, subject to audit; not a route to the general case |
+| Proposition 2.3 | follows from Opus-3's Theorem R, now audited in `audit-R-P.md` (correct with stated fixes); not a route to the general case |
 | Proposition 3.1 and consequences | proved; item 4 is a remark about the constructions listed |
 | Lemma 4.1, Theorems 4.2, 4.3, Lemma 4.4, Proposition 4.5 | proved from `astra/result.md` section 8 and the cited theorems |
 | Theorem 5.1 (affine gap) | proved from Lemma 4.1 and `astra/result.md` section 8 |

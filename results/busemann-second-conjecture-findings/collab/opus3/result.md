@@ -12,6 +12,9 @@ Status, 2 January 2027. **The second Busemann conjecture is still open.** No cou
 | Theorem G: the midpoint slice can fail at every scale for a fixed L | `multiscale.md` | proved, one step certified in interval arithmetic |
 | Theorem C: one almost-odd point forces I = 1, with eta depending on k and a one-scale index | `controlled.md` | proved modulo controlled L-theory as quoted; needs audit |
 | The same with eta depending on n only | `controlled.md` section 6 | **open**; missing input isolated |
+| Theorem D: one centre and one scale where the symmetry defect of R_c is below the convexity gap forces I = 1. Holds in all strictly convex normed spaces | `one-scale.md` | proved modulo Theorem R and controlled L-theory; needs audit |
+| Theorem C for the averaged hypothesis (AO) | `one-scale.md` section 5 | **not proved**; failing step stated |
+| Theorem D's inequality somewhere in every G-space | `one-scale.md` section 7 | **open** |
 
 Notation: closed balls B(x,r), spheres S(x,r), local extension radius rho, P(K,d,t) = largest cardinality of a subset of K with all mutual d-distances >= t. [FG] = arXiv:2609.21357, [BHR] = arXiv:1105.1439, [BFMW] = Ann. of Math. 143 (1996), local text `coord/resol.txt`.
 
@@ -91,7 +94,7 @@ The internal steps of `../astra/result.md` sections 2 and 3 are correct, but the
 
 `check_link_reflection.py` (vectorised search) and `verify_noncancel.py` (separate scalar code, standard library only) give the non-cancellation in Audit C. The second reproduces three examples with all distance identities satisfied to about 1e-15. The numpy scripts run with `uv run --with numpy python <script>`.
 
-Further scripts: `seam_intertwiner.py`, `seam_injectivity.py SEED EPS` and `hemisphere_ula.py SEED EPS` (THREE-BALLS, standard library). The scripts for Theorem G are described in `multiscale.md`. `controlled.md` uses no computation.
+Further scripts: `seam_intertwiner.py`, `seam_injectivity.py SEED EPS` and `hemisphere_ula.py SEED EPS` (THREE-BALLS, standard library). The scripts for Theorem G are described in `multiscale.md`. `controlled.md` uses no computation. `check_one_scale.py` samples two inequalities of `one-scale.md`.
 
 ## Attempts that failed
 
