@@ -1,0 +1,21 @@
+Brezis.brezis_boundary_blowup_all_dimensions : Brezis.Statement
+def Brezis.Statement : Prop :=
+∀ (n : ℕ),
+  2 ≤ n →
+    ∀ (f F : ℝ → ℝ) (u : Brezis.E n → ℝ),
+      ContDiff ℝ 1 f → Brezis.KellerOsserman f F → Brezis.LargeSolution f u → Brezis.RadialStrict u
+def Brezis.KellerOsserman : (ℝ → ℝ) → (ℝ → ℝ) → Prop :=
+fun f F =>
+  (∀ (t : ℝ), HasDerivAt F (f t) t) ∧
+    ∃ T,
+      (∀ t ≥ T, 0 ≤ f t ∧ 0 < F t) ∧ MeasureTheory.IntegrableOn (fun t => (√(F t))⁻¹) (Set.Ioi T) MeasureTheory.volume
+def Brezis.LargeSolution : {n : ℕ} → (ℝ → ℝ) → (Brezis.E n → ℝ) → Prop :=
+fun {n} f u =>
+  ContDiffOn ℝ 2 u (Brezis.unitBall n) ∧
+    (∀ x ∈ Brezis.unitBall n, InnerProductSpace.laplacianWithin u (Brezis.unitBall n) x = f (u x)) ∧
+      Brezis.BoundaryBlowup u
+def Brezis.RadialStrict : {n : ℕ} → (Brezis.E n → ℝ) → Prop :=
+fun {n} u =>
+  (∀ x ∈ Brezis.unitBall n, ∀ y ∈ Brezis.unitBall n, ‖x‖ = ‖y‖ → u x = u y) ∧
+    ∀ x ∈ Brezis.unitBall n, x ≠ 0 → 0 < (fderivWithin ℝ u (Brezis.unitBall n) x) x
+'Brezis.brezis_boundary_blowup_all_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]

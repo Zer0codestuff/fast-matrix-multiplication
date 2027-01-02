@@ -1,0 +1,11 @@
+# Faithful formalization of the unrestricted all-dimensional Brézis boundary blow-up theorem
+
+The exact full theorem is `Brezis.brezis_boundary_blowup_all_dimensions : Brezis.Statement` at the end of `src/ActualGoodAnnulus.lean`. The original proposition and its original hypotheses/conclusion are in `src/Statement.lean`. The independent audit module `src/ExactStatementAudit.lean` prints the exact full proposition, the Keller--Osserman hypothesis, classical large-solution definition, both radiality and strict outward derivative conclusions, and the final theorem's axiom dependencies.
+
+The full faithful mathematical proof is included, not a finite certificate, not a weaker conditional theorem, and not an assertion of external results as axioms. The work includes literal radial collar existence, inverse-speed comparison by the two-weight Volterra estimate, dyadic record windows and intermediate radial scale, mixed energy and divergence/curl repair, genuine noncritical affine C1 compactness, actual original good annuli, and the actual moving-plane conclusion. No extra assumptions of monotonicity of the reaction or any gradient regularity are added.
+
+Source: 176 actual proof/prelude Lean modules, plus one explicit statement/axiom audit module. The exact final theorem's initial working build reports ordinary axioms only: `[propext, Classical.choice, Quot.sound]`.
+
+Pinned official Lean 4.38.0-rc2, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b; official mathlib pinned detached revision bbbb05b640e11d0a3f7fbfa17418dee8d11a8e04. The sole targeted Mathlib prelude imports named official modules; no modified mathlib definitions. The official Mathlib cache may be populated using its own `lake exe cache get` for the dependencies in the source files.
+
+Cold replay: with that exact official toolchain and mathlib checkout/cache, run `bash replay.sh /absolute/pinned/mathlib /absolute/new/build-dir 3`. The destination must be absent; no proof object files are shipped. Every frozen source hash is checked, every local module is rebuilt in dependency order into the new destination, the literal full theorem is checked, and its exact standard axiom report is required. The source remains untouched.
