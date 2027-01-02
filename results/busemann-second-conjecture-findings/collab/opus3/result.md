@@ -15,6 +15,9 @@ Status, 2 January 2027. **The second Busemann conjecture is still open.** No cou
 | Theorem D: one centre and one scale where the symmetry defect of R_c is below the convexity gap forces I = 1. Holds in all strictly convex normed spaces | `one-scale.md` | proved modulo Theorem R and controlled L-theory; needs audit |
 | Theorem C for the averaged hypothesis (AO) | `one-scale.md` section 5 | **not proved**; failing step stated |
 | Theorem D's inequality somewhere in every G-space | `one-scale.md` section 7 | **open** |
+| Theorem Q': an odd sphere with condition 1 and H_w connected for one w forces I = 1 | `odd-spheres.md` | proved modulo Theorem R; needs audit |
+| Thin walls violate condition 1 in Euclidean space; width >= e/alpha | `odd-spheres.md` section 3 | proved |
+| Existence of an odd sphere in every G-space | `odd-spheres.md` section 4 | **open** |
 
 Notation: closed balls B(x,r), spheres S(x,r), local extension radius rho, P(K,d,t) = largest cardinality of a subset of K with all mutual d-distances >= t. [FG] = arXiv:2609.21357, [BHR] = arXiv:1105.1439, [BFMW] = Ann. of Math. 143 (1996), local text `coord/resol.txt`.
 
